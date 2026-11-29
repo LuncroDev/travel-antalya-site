@@ -515,54 +515,27 @@
   "page": "https://www.wyndhamhotels.com/ramada/antalya-turkiye/ramada-plaza-antalya/overview",
   "images": [
    "https://www.wyndhamhotels.com/is/image/WyndhamProd/22986_exterior_1?wid=1600&op_usm=3%2C0.3&fit=constrain&resMode=sharp2&bfc=on&network=on",
-   "https://www.wyndhamhotels.com/is/image/WyndhamProd/22986_pool_view_3?wid=1600&op_usm=3%2C0.3&fit=constrain&resMode=sharp2&bfc=on&network=on",
-   "https://www.wyndhamhotels.com/is/image/WyndhamProd/22986_beach_1-1?wid=1600&op_usm=3%2C0.3&fit=constrain&resMode=sharp2&bfc=on&network=on",
-   "https://www.wyndhamhotels.com/is/image/WyndhamProd/22986_beach_bar_1?wid=1600&op_usm=3%2C0.3&fit=constrain&resMode=sharp2&bfc=on&network=on",
-   "https://www.wyndhamhotels.com/is/image/WyndhamProd/22986_guest_room_3?wid=1600&op_usm=3%2C0.3&fit=constrain&resMode=sharp2&bfc=on&network=on",
-   "https://www.wyndhamhotels.com/is/image/WyndhamProd/22986_suite_1?wid=1600&op_usm=3%2C0.3&fit=constrain&resMode=sharp2&bfc=on&network=on",
    "https://www.wyndhamhotels.com/is/image/WyndhamProd/22986_beach_2?wid=1600&op_usm=3%2C0.3&fit=constrain&resMode=sharp2&bfc=on&network=on",
    "https://www.wyndhamhotels.com/is/image/WyndhamProd/22986_pool_view_4-1?wid=1600&op_usm=3%2C0.3&fit=constrain&resMode=sharp2&bfc=on&network=on",
-   "https://www.wyndhamhotels.com/adobe/dynamicmedia/deliver/dm-aid--717b0870-eb32-4810-a3c3-f3ae708918f6/22986-restaurant-verona-1.jpg?width=1600&preferwebp=true"
+   "https://www.wyndhamhotels.com/is/image/WyndhamProd/22986_pool_view_3?wid=1600&op_usm=3%2C0.3&fit=constrain&resMode=sharp2&bfc=on&network=on"
   ]
  },
  "hotels/sirene-belek-hotel": {
   "page": "https://www.sirene.com.tr/en/our-hotels/sirene-belek-hotel/",
   "images": [
    "https://www.sirene.com.tr/media/dajaefye/sirene-belek-hotel-plaj-havuzlar-slider-desktop.jpg",
-   "https://www.sirene.com.tr/media/4dynujyf/sirene-belek-hotel-pier-slider-desktop.jpg",
    "https://www.sirene.com.tr/media/no1oefui/palacepoolweb.jpg",
    "https://www.sirene.com.tr/media/ahqjj0if/sirene-belek-hotel-kapali-havuz-card-desktop.jpg",
-   "https://www.sirene.com.tr/media/vnbdyuy4/sirene-belek-hotel-junior-suit-deniz-highlight-desktop.jpg",
-   "https://www.sirene.com.tr/media/q21ffvpa/sirene-belek-hotel-kybele-ana-restaurant-card-desktop.jpg",
    "https://www.sirene.com.tr/media/hnqdxsnc/sirene-belek-hotel-aquapark-card-desktop.jpg"
   ]
  },
  "restaurants/semus-restaurant-dosemealti": {
   "page": "https://www.semusrestaurant.com/tr/galeri",
   "images": [
-   "https://www.semusrestaurant.com/upload/semus1.jpg",
-   "https://www.semusrestaurant.com/upload/semus2.jpg",
-   "https://www.semusrestaurant.com/upload/semus8.jpg",
    "https://www.semusrestaurant.com/upload/image00001.jpeg",
-   "https://www.semusrestaurant.com/upload/image00015.jpeg",
-   "https://www.semusrestaurant.com/upload/image00018.jpeg",
-   "https://www.semusrestaurant.com/upload/image00026.jpeg",
+   "https://www.semusrestaurant.com/upload/semus8.jpg",
    "https://www.semusrestaurant.com/upload/image00030.jpeg",
-   "https://www.semusrestaurant.com/upload/image00033.jpeg",
-   "https://www.semusrestaurant.com/upload/image00038.jpeg"
-  ]
- },
- "things-to-do/rhodiapolis-ancient-city": {
-  "page": "https://vikianitlariseviyor.toolforge.org/monuments/Q2148209",
-  "images": [
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Rhodiapolis.JPG/1920px-Rhodiapolis.JPG",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Rhodiapolis.JPG/1280px-Rhodiapolis.JPG",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Rhodiapolis_Opramoas.JPG/1920px-Rhodiapolis_Opramoas.JPG",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Rhodiapolis_Opramoas.JPG/1280px-Rhodiapolis_Opramoas.JPG",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Rhodiapolis_Meeting_hall_SE_of_theatre_stage_building_in_2016_0477.jpg/1920px-Rhodiapolis_Meeting_hall_SE_of_theatre_stage_building_in_2016_0477.jpg",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Rhodiapolis%2C_Lycia%2C_Turkey_(16213885664).jpg/1920px-Rhodiapolis%2C_Lycia%2C_Turkey_(16213885664).jpg",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Rhodiapolis%2C_Lycia%2C_Turkey_(16216278783).jpg/1920px-Rhodiapolis%2C_Lycia%2C_Turkey_(16216278783).jpg",
-   "https://upload.wikimedia.org/wikipedia/commons/8/81/Rhodiapolis.JPG"
+   "https://www.semusrestaurant.com/upload/image00015.jpeg"
   ]
  }
 }

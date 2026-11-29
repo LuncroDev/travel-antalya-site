@@ -604,12 +604,7 @@
    "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-1.avif",
    "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-2.avif",
    "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-3.avif",
-   "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-4.avif",
-   "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-5.avif",
-   "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-6.avif",
-   "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-7.avif",
-   "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-8.avif",
-   "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-9.webp"
+   "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-4.avif"
   ],
   "errors": []
  },
@@ -619,10 +614,7 @@
    "/images/uploads/venue-sirene-belek-hotel-1.jpg",
    "/images/uploads/venue-sirene-belek-hotel-2.jpg",
    "/images/uploads/venue-sirene-belek-hotel-3.jpg",
-   "/images/uploads/venue-sirene-belek-hotel-4.jpg",
-   "/images/uploads/venue-sirene-belek-hotel-5.jpg",
-   "/images/uploads/venue-sirene-belek-hotel-6.jpg",
-   "/images/uploads/venue-sirene-belek-hotel-7.jpg"
+   "/images/uploads/venue-sirene-belek-hotel-4.jpg"
   ],
   "errors": []
  },
@@ -632,29 +624,8 @@
    "/images/uploads/venue-semus-restaurant-dosemealti-1.jpg",
    "/images/uploads/venue-semus-restaurant-dosemealti-2.jpg",
    "/images/uploads/venue-semus-restaurant-dosemealti-3.jpg",
-   "/images/uploads/venue-semus-restaurant-dosemealti-4.jpg",
-   "/images/uploads/venue-semus-restaurant-dosemealti-5.jpg",
-   "/images/uploads/venue-semus-restaurant-dosemealti-6.jpg",
-   "/images/uploads/venue-semus-restaurant-dosemealti-7.jpg",
-   "/images/uploads/venue-semus-restaurant-dosemealti-8.jpg",
-   "/images/uploads/venue-semus-restaurant-dosemealti-9.jpg",
-   "/images/uploads/venue-semus-restaurant-dosemealti-10.jpg"
+   "/images/uploads/venue-semus-restaurant-dosemealti-4.jpg"
   ],
   "errors": []
- },
- "things-to-do/rhodiapolis-ancient-city": {
-  "page": "https://vikianitlariseviyor.toolforge.org/monuments/Q2148209",
-  "saved": [
-   "/images/uploads/venue-rhodiapolis-ancient-city-1.jpg",
-   "/images/uploads/venue-rhodiapolis-ancient-city-2.jpg"
-  ],
-  "errors": [
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Rhodiapolis_Opramoas.JPG/1920px-Rhodiapolis_Opramoas.JPG: 429 text/html",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Rhodiapolis_Opramoas.JPG/1280px-Rhodiapolis_Opramoas.JPG: 429 text/html",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Rhodiapolis_Meeting_hall_SE_of_theatre_stage_building_in_2016_0477.jpg/1920px-Rhodiapolis_Meeting_hall_SE_of_theatre_stage_building_in_2016_0477.jpg: 429 text/html",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Rhodiapolis%2C_Lycia%2C_Turkey_(16213885664).jpg/1920px-Rhodiapolis%2C_Lycia%2C_Turkey_(16213885664).jpg: 429 text/html",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Rhodiapolis%2C_Lycia%2C_Turkey_(16216278783).jpg/1920px-Rhodiapolis%2C_Lycia%2C_Turkey_(16216278783).jpg: 429 text/html",
-   "https://upload.wikimedia.org/wikipedia/commons/8/81/Rhodiapolis.JPG: 429 text/html"
-  ]
  }
 }
