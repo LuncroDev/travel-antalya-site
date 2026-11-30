@@ -537,5 +537,67 @@
    "https://www.semusrestaurant.com/upload/image00030.jpeg",
    "https://www.semusrestaurant.com/upload/image00015.jpeg"
   ]
+ },
+ "hotels/mirage-park-resort": {
+  "page": "https://www.mirageparkresort.com.tr/en/pool-beach",
+  "images": [
+   "https://www.mirageparkresort.com.tr/img/anasayfa-plaj.jpg?w=3840&q=75&v=ave087",
+   "https://www.mirageparkresort.com.tr/img/havuz-ana.jpg?w=3840&q=75&v=ztl5gs",
+   "https://www.mirageparkresort.com.tr/img/f3a836ebab7fce87.webp?w=3840&q=75&v=pu03y",
+   "https://www.mirageparkresort.com.tr/img/fs-aquapark.jpg?w=3840&q=75&v=13leqks",
+   "https://www.mirageparkresort.com.tr/img/fs-iskele-aksam.jpg?w=3840&q=75&v=1dys7yo",
+   "https://www.mirageparkresort.com.tr/img/fs-oda-park-bina-deluxe.jpg?w=3840&q=75&v=11yozcs",
+   "https://www.mirageparkresort.com.tr/img/havuz-swim-up.webp?w=3840&q=75&v=1gki3u8",
+   "https://www.mirageparkresort.com.tr/img/fs-olympos-1.jpg?w=3840&q=75&v=fjsurr"
+  ]
+ },
+ "hotels/dobedan-exclusive-hotel-spa": {
+  "page": "https://dobedanhotels.com/en/hotels/dobedan-exclusive-hotel-spa/beach-pools/",
+  "images": [
+   "https://dobedanhotels.com/media/3liajwjn/beach_1.jpg",
+   "https://dobedanhotels.com/media/1z2fbh4z/beach-pier-_1.jpg",
+   "https://dobedanhotels.com/media/sp0lo0do/dobedan-exclusive-belek-ana-havuz-cardd.jpg",
+   "https://dobedanhotels.com/media/5lilxvgm/dobedan-exclusive-belek-kaydirakli-havuz-list-card.jpg",
+   "https://dobedanhotels.com/media/fs0licga/deluxe-restaurant_1.jpg",
+   "https://dobedanhotels.com/media/zzvfnqt4/general-area_5-gallery.jpg",
+   "https://dobedanhotels.com/media/fz0nabbc/madonna-suite_1.jpg",
+   "https://dobedanhotels.com/media/tjgbjozb/deluxe-building-indoor-pool_2.jpg"
+  ]
+ },
+ "restaurants/salonika-1881-kalkan": {
+  "page": "https://www.salonika1881.com/",
+  "images": [
+   "https://www.salonika1881.com/outside-min.jpg",
+   "https://salonika1881.com/outside2.jpg",
+   "https://www.salonika1881.com/outside3-min.jpg",
+   "https://salonika1881.com/DSCF3610.jpg",
+   "https://salonika1881.com/DSCF3121.jpg",
+   "https://www.salonika1881.com/new/kalkan-old-town-bougainvillea.jpg",
+   "https://www.salonika1881.com/new/meze-spread-marble.jpg",
+   "https://www.salonika1881.com/new/restaurant-postcard-evening.jpg"
+  ]
+ },
+ "restaurants/ali-baba-pide-kebap-salonu-kepez": {
+  "page": "https://antalyaalibabapidekebap.com.tr/",
+  "images": [
+   "https://antalyaalibabapidekebap.com.tr/wp-content/uploads/2026/06/ziyafet.jpg",
+   "https://antalyaalibabapidekebap.com.tr/wp-content/uploads/2026/06/PIDE1-1.jpg",
+   "https://antalyaalibabapidekebap.com.tr/wp-content/uploads/2026/06/kirpidesi-1.jpg",
+   "https://antalyaalibabapidekebap.com.tr/wp-content/uploads/2026/06/lahmacunlar.jpg",
+   "https://antalyaalibabapidekebap.com.tr/wp-content/uploads/2026/06/IZGARA01.jpg",
+   "https://antalyaalibabapidekebap.com.tr/wp-content/uploads/2026/06/durumler01.jpg",
+   "https://antalyaalibabapidekebap.com.tr/wp-content/uploads/2026/06/EKMEK-ARASI.jpg",
+   "https://antalyaalibabapidekebap.com.tr/wp-content/uploads/2026/06/tatliii.jpg"
+  ]
+ },
+ "things-to-do/damlatas-cave": {
+  "page": "https://vikianitlariseviyor.toolforge.org/monuments/Q1158600",
+  "images": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Damlata%C5%9F.jpg/1920px-Damlata%C5%9F.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/7/77/Damlata%C5%9F.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Damlata%C5%9F_Ma%C4%9Faras%C4%B1_01.jpg/1920px-Damlata%C5%9F_Ma%C4%9Faras%C4%B1_01.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Damlatash%C3%B6hle-wm_archiv.jpg/1920px-Damlatash%C3%B6hle-wm_archiv.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Damlata%C5%9F_Cave.jpg/1920px-Damlata%C5%9F_Cave.jpg"
+  ]
  }
 }
