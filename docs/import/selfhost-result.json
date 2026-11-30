@@ -627,5 +627,73 @@
    "/images/uploads/venue-semus-restaurant-dosemealti-4.jpg"
   ],
   "errors": []
+ },
+ "hotels/mirage-park-resort": {
+  "page": "https://www.mirageparkresort.com.tr/en/pool-beach",
+  "saved": [
+   "/images/uploads/venue-mirage-park-resort-1.webp",
+   "/images/uploads/venue-mirage-park-resort-2.webp",
+   "/images/uploads/venue-mirage-park-resort-3.webp",
+   "/images/uploads/venue-mirage-park-resort-4.webp",
+   "/images/uploads/venue-mirage-park-resort-5.webp",
+   "/images/uploads/venue-mirage-park-resort-6.webp",
+   "/images/uploads/venue-mirage-park-resort-7.webp",
+   "/images/uploads/venue-mirage-park-resort-8.webp"
+  ],
+  "errors": []
+ },
+ "hotels/dobedan-exclusive-hotel-spa": {
+  "page": "https://dobedanhotels.com/en/hotels/dobedan-exclusive-hotel-spa/beach-pools/",
+  "saved": [
+   "/images/uploads/venue-dobedan-exclusive-hotel-spa-1.jpg",
+   "/images/uploads/venue-dobedan-exclusive-hotel-spa-2.jpg",
+   "/images/uploads/venue-dobedan-exclusive-hotel-spa-3.jpg",
+   "/images/uploads/venue-dobedan-exclusive-hotel-spa-4.jpg",
+   "/images/uploads/venue-dobedan-exclusive-hotel-spa-5.jpg",
+   "/images/uploads/venue-dobedan-exclusive-hotel-spa-6.jpg",
+   "/images/uploads/venue-dobedan-exclusive-hotel-spa-7.jpg",
+   "/images/uploads/venue-dobedan-exclusive-hotel-spa-8.jpg"
+  ],
+  "errors": []
+ },
+ "restaurants/salonika-1881-kalkan": {
+  "page": "https://www.salonika1881.com/",
+  "saved": [
+   "/images/uploads/venue-salonika-1881-kalkan-1.jpg",
+   "/images/uploads/venue-salonika-1881-kalkan-2.jpg",
+   "/images/uploads/venue-salonika-1881-kalkan-3.jpg",
+   "/images/uploads/venue-salonika-1881-kalkan-4.jpg",
+   "/images/uploads/venue-salonika-1881-kalkan-5.jpg",
+   "/images/uploads/venue-salonika-1881-kalkan-6.jpg",
+   "/images/uploads/venue-salonika-1881-kalkan-7.jpg",
+   "/images/uploads/venue-salonika-1881-kalkan-8.jpg"
+  ],
+  "errors": []
+ },
+ "restaurants/ali-baba-pide-kebap-salonu-kepez": {
+  "page": "https://antalyaalibabapidekebap.com.tr/",
+  "saved": [
+   "/images/uploads/venue-ali-baba-pide-kebap-salonu-kepez-1.jpg",
+   "/images/uploads/venue-ali-baba-pide-kebap-salonu-kepez-2.jpg",
+   "/images/uploads/venue-ali-baba-pide-kebap-salonu-kepez-3.jpg",
+   "/images/uploads/venue-ali-baba-pide-kebap-salonu-kepez-4.jpg",
+   "/images/uploads/venue-ali-baba-pide-kebap-salonu-kepez-5.jpg",
+   "/images/uploads/venue-ali-baba-pide-kebap-salonu-kepez-6.jpg",
+   "/images/uploads/venue-ali-baba-pide-kebap-salonu-kepez-7.jpg",
+   "/images/uploads/venue-ali-baba-pide-kebap-salonu-kepez-8.jpg"
+  ],
+  "errors": []
+ },
+ "things-to-do/damlatas-cave": {
+  "page": "https://vikianitlariseviyor.toolforge.org/monuments/Q1158600",
+  "saved": [
+   "/images/uploads/venue-damlatas-cave-1.jpg",
+   "/images/uploads/venue-damlatas-cave-2.jpg"
+  ],
+  "errors": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Damlata%C5%9F_Ma%C4%9Faras%C4%B1_01.jpg/1920px-Damlata%C5%9F_Ma%C4%9Faras%C4%B1_01.jpg: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Damlatash%C3%B6hle-wm_archiv.jpg/1920px-Damlatash%C3%B6hle-wm_archiv.jpg: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Damlata%C5%9F_Cave.jpg/1920px-Damlata%C5%9F_Cave.jpg: 429 text/html"
+  ]
  }
 }
