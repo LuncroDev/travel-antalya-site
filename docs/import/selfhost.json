@@ -568,25 +568,17 @@
  "hotels/corendon-playa-kemer": {
   "page": "https://www.corendonhotels.com.tr/corendon-playa-kemer/en",
   "images": [
-   "https://www.corendonhotels.com.tr/storage/pages/May2026/jMgjk5AhkuM8jvMBBq0U.jpg",
-   "https://www.corendonhotels.com.tr/storage/pages/May2026/ILYHq9q4EyAMFHXAsdgr.jpg",
-   "https://www.corendonhotels.com.tr/storage/galleries/May2026/H00smGC7GPXe435i2qiv.webp",
-   "https://www.corendonhotels.com.tr/storage/galleries/May2026/wMJAQQsoJQLq1tkNX0Ge.webp",
    "https://www.corendonhotels.com.tr/storage/slides/March2026/Fjm0Vwcol27ZFZPli4dN.jpg",
-   "https://www.corendonhotels.com.tr/storage/slides/March2026/LpGekhpc6fN36WEW6m6b.jpg",
-   "https://www.corendonhotels.com.tr/storage/rooms/March2026/EFaQWfGlZvU7UIcSMM4x.jpg",
-   "https://www.corendonhotels.com.tr/storage/parts/May2026/UPbgmy7G14pry0NErxz8.jpg"
+   "https://www.corendonhotels.com.tr/storage/pages/May2026/ILYHq9q4EyAMFHXAsdgr.jpg",
+   "https://www.corendonhotels.com.tr/storage/pages/May2026/jMgjk5AhkuM8jvMBBq0U.jpg",
+   "https://www.corendonhotels.com.tr/storage/rooms/March2026/EFaQWfGlZvU7UIcSMM4x.jpg"
   ]
  },
  "hotels/club-hotel-sera": {
   "page": "https://clubhotelsera.com.tr/en/",
   "images": [
-   "https://clubhotelsera.com.tr/wp-content/uploads/2026/08/tanitim-kapak.jpg",
-   "https://clubhotelsera.com.tr/wp-content/uploads/2026/08/std-0-1920x1080-1.webp",
    "https://clubhotelsera.com.tr/wp-content/uploads/2026/08/std-2-1920x1080-1.webp",
    "https://clubhotelsera.com.tr/wp-content/uploads/2026/08/FMILY-1.webp",
-   "https://clubhotelsera.com.tr/wp-content/uploads/2026/08/deluxe-suit-1.webp",
-   "https://clubhotelsera.com.tr/wp-content/uploads/2026/08/superior-0.webp",
    "https://clubhotelsera.com.tr/wp-content/uploads/2026/08/ottoman-1.webp",
    "https://clubhotelsera.com.tr/wp-content/uploads/2026/08/clbstd-1.jpg"
   ]
@@ -594,41 +586,10 @@
  "restaurants/7-kapi-ocakbasi-muratpasa": {
   "page": "https://7kapiocakbasi.com/",
   "images": [
-   "https://7kapiocakbasi.com/wp-content/uploads/2026/09/7kapi-main01-683x1024.jpg",
-   "https://7kapiocakbasi.com/wp-content/uploads/2026/09/7kapi-main02-683x1024.jpg",
    "https://7kapiocakbasi.com/wp-content/uploads/2026/09/galeri13.jpg",
-   "https://7kapiocakbasi.com/wp-content/uploads/2026/09/galeri10.jpg",
    "https://7kapiocakbasi.com/wp-content/uploads/2026/09/galeri28.jpg",
-   "https://7kapiocakbasi.com/wp-content/uploads/2026/09/1.jpg",
-   "https://7kapiocakbasi.com/wp-content/uploads/2026/09/2.jpg",
-   "https://7kapiocakbasi.com/wp-content/uploads/2026/09/3.jpg",
    "https://7kapiocakbasi.com/wp-content/uploads/2026/09/7kapi-02-1024x683.jpg",
    "https://7kapiocakbasi.com/wp-content/uploads/2026/09/7kapi-05-1024x683.jpg"
-  ]
- },
- "restaurants/kanatci-ali-asker-sirinyali": {
-  "page": "https://www.kanatcialiasker.com/galeri-tr",
-  "images": [
-   "https://www.kanatcialiasker.com/images/speasyimagegallery/albums/11/images/asker-1.jpg",
-   "https://www.kanatcialiasker.com/images/speasyimagegallery/albums/11/images/asker-2.jpg",
-   "https://www.kanatcialiasker.com/images/speasyimagegallery/albums/11/images/asker-3.jpg",
-   "https://www.kanatcialiasker.com/images/speasyimagegallery/albums/11/images/kanatci-1.jpg",
-   "https://www.kanatcialiasker.com/images/speasyimagegallery/albums/11/images/kanatci-2.jpg",
-   "https://www.kanatcialiasker.com/images/speasyimagegallery/albums/11/images/kanatci-3.jpg",
-   "https://www.kanatcialiasker.com/images/2026/05/23/kaa.jpg",
-   "https://www.kanatcialiasker.com/images/2026/09/18/ka.jpeg",
-   "https://www.kanatcialiasker.com/images/2026/05/25/kanat.jpg",
-   "https://www.kanatcialiasker.com/images/2026/05/25/adana.jpg"
-  ]
- },
- "things-to-do/antalya-old-harbour": {
-  "page": "https://commons.wikimedia.org/wiki/File:Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_(1).jpg",
-  "images": [
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_%281%29.jpg/1920px-Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_%281%29.jpg",
-   "https://upload.wikimedia.org/wikipedia/commons/e/ec/Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_%281%29.jpg",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Kalei%C3%A7i_g%C3%B6r%C3%BCn%C3%BCm%C3%BC.JPG/1920px-Kalei%C3%A7i_g%C3%B6r%C3%BCn%C3%BCm%C3%BC.JPG",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/ANTALYA_KALE%C4%B0%C3%87%C4%B0_YAT_L%C4%B0MANI_-_panoramio_-_cankurtaran.jpg/1920px-ANTALYA_KALE%C4%B0%C3%87%C4%B0_YAT_L%C4%B0MANI_-_panoramio_-_cankurtaran.jpg",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/%C4%B0skele_Camii.JPG/1920px-%C4%B0skele_Camii.JPG"
   ]
  }
 }

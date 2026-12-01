@@ -6869,5 +6869,32 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Damlata%C5%9F.jpg",
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Damlata%C5%9F.jpg",
   "usage_note": "Commons file pages returned url_not_found on 2026-11-30; author (Kostya Wiki) and licence (CC BY-SA 2.5) taken from the Wiki Loves Monuments Turkey monument page for Damlataş Cave (vikianitlariseviyor.toolforge.org/monuments/Q1158600), which lists this Commons file as the Wikidata lead image. Date not given. Checked by eye: the cave interior with its stairway, railing and visitors under lit stalactites."
+ },
+ {
+  "id": "kaleici-old-harbour",
+  "src": "/images/editorial/kaleici-old-harbour.jpg",
+  "alt": "Looking down over red-tiled old-town roofs and trees to Antalya's old harbour, with wooden gulets and motor boats moored in the basin, a long breakwater with a small lighthouse, the cliff-top houses of Kaleiçi and the open sea",
+  "caption": "Antalya's old harbour below Kaleiçi, with its gulets, breakwater and cliffs, October 2014",
+  "region": "muratpasa",
+  "kind": "destination",
+  "author": "rheins",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_(1).jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_%281%29.jpg",
+  "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_%281%29.jpg/1920px-Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_%281%29.jpg",
+  "attribution": "Antalya old harbour (Kaleiçi Yat Limanı), October 2014. Photo: rheins / Wikimedia Commons / CC BY 3.0.",
+  "width": 1920,
+  "height": 1440,
+  "changes": "Downloaded as the 1920-pixel Commons thumbnail of the 4,608 × 3,456 original; no compositional alteration.",
+  "verifiedOn": "2026-12-01",
+  "notPropertyPhotography": true,
+  "area": "muratpasa",
+  "district_slug": "muratpasa",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_(1).jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_%281%29.jpg",
+  "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_%281%29.jpg/1920px-Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_%281%29.jpg",
+  "usage_note": "Commons and Wikipedia file pages returned url_not_found on 2026-12-01. Author (rheins, Panoramio import) and licence (CC BY 3.0) taken from Mapcarta's page for OSM node 1420290795 'Antalya Harbour' (mapcarta.com/N1420290795), which shows this Commons file as its main image; the date (October 2014) comes from the file title. Checked by eye: the harbour basin with gulets, the breakwater and lighthouse, the cliffs and Kaleiçi, seen from above the quay."
  }
 ]
