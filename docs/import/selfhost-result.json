@@ -657,5 +657,77 @@
    "/images/uploads/venue-salonika-1881-kalkan-4.jpg"
   ],
   "errors": []
+ },
+ "hotels/corendon-playa-kemer": {
+  "page": "https://www.corendonhotels.com.tr/corendon-playa-kemer/en",
+  "saved": [
+   "/images/uploads/venue-corendon-playa-kemer-1.jpg",
+   "/images/uploads/venue-corendon-playa-kemer-2.jpg",
+   "/images/uploads/venue-corendon-playa-kemer-3.webp",
+   "/images/uploads/venue-corendon-playa-kemer-4.webp",
+   "/images/uploads/venue-corendon-playa-kemer-5.jpg",
+   "/images/uploads/venue-corendon-playa-kemer-6.jpg",
+   "/images/uploads/venue-corendon-playa-kemer-7.jpg",
+   "/images/uploads/venue-corendon-playa-kemer-8.jpg"
+  ],
+  "errors": []
+ },
+ "hotels/club-hotel-sera": {
+  "page": "https://clubhotelsera.com.tr/en/",
+  "saved": [
+   "/images/uploads/venue-club-hotel-sera-1.jpg",
+   "/images/uploads/venue-club-hotel-sera-2.webp",
+   "/images/uploads/venue-club-hotel-sera-3.webp",
+   "/images/uploads/venue-club-hotel-sera-4.webp",
+   "/images/uploads/venue-club-hotel-sera-5.webp",
+   "/images/uploads/venue-club-hotel-sera-6.webp",
+   "/images/uploads/venue-club-hotel-sera-7.webp",
+   "/images/uploads/venue-club-hotel-sera-8.jpg"
+  ],
+  "errors": []
+ },
+ "restaurants/7-kapi-ocakbasi-muratpasa": {
+  "page": "https://7kapiocakbasi.com/",
+  "saved": [
+   "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-1.jpg",
+   "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-2.jpg",
+   "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-3.jpg",
+   "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-4.jpg",
+   "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-5.jpg",
+   "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-6.jpg",
+   "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-7.jpg",
+   "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-8.jpg",
+   "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-9.jpg",
+   "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-10.jpg"
+  ],
+  "errors": []
+ },
+ "restaurants/kanatci-ali-asker-sirinyali": {
+  "page": "https://www.kanatcialiasker.com/galeri-tr",
+  "saved": [],
+  "errors": [
+   "https://www.kanatcialiasker.com/images/speasyimagegallery/albums/11/images/asker-1.jpg: fetch failed",
+   "https://www.kanatcialiasker.com/images/speasyimagegallery/albums/11/images/asker-2.jpg: fetch failed",
+   "https://www.kanatcialiasker.com/images/speasyimagegallery/albums/11/images/asker-3.jpg: fetch failed",
+   "https://www.kanatcialiasker.com/images/speasyimagegallery/albums/11/images/kanatci-1.jpg: fetch failed",
+   "https://www.kanatcialiasker.com/images/speasyimagegallery/albums/11/images/kanatci-2.jpg: fetch failed",
+   "https://www.kanatcialiasker.com/images/speasyimagegallery/albums/11/images/kanatci-3.jpg: fetch failed",
+   "https://www.kanatcialiasker.com/images/2026/05/23/kaa.jpg: fetch failed",
+   "https://www.kanatcialiasker.com/images/2026/09/18/ka.jpeg: fetch failed",
+   "https://www.kanatcialiasker.com/images/2026/05/25/kanat.jpg: fetch failed",
+   "https://www.kanatcialiasker.com/images/2026/05/25/adana.jpg: fetch failed"
+  ]
+ },
+ "things-to-do/antalya-old-harbour": {
+  "page": "https://commons.wikimedia.org/wiki/File:Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_(1).jpg",
+  "saved": [
+   "/images/uploads/venue-antalya-old-harbour-1.jpg",
+   "/images/uploads/venue-antalya-old-harbour-2.jpg"
+  ],
+  "errors": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Kalei%C3%A7i_g%C3%B6r%C3%BCn%C3%BCm%C3%BC.JPG/1920px-Kalei%C3%A7i_g%C3%B6r%C3%BCn%C3%BCm%C3%BC.JPG: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/ANTALYA_KALE%C4%B0%C3%87%C4%B0_YAT_L%C4%B0MANI_-_panoramio_-_cankurtaran.jpg/1920px-ANTALYA_KALE%C4%B0%C3%87%C4%B0_YAT_L%C4%B0MANI_-_panoramio_-_cankurtaran.jpg: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/%C4%B0skele_Camii.JPG/1920px-%C4%B0skele_Camii.JPG: 429 text/html"
+  ]
  }
 }
