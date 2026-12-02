@@ -687,5 +687,59 @@
    "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-4.jpg"
   ],
   "errors": []
+ },
+ "hotels/swandor-topkapi-palace": {
+  "page": "https://www.swandorhotels.com/swandor-topkapi-palace/home",
+  "saved": [
+   "/images/uploads/venue-swandor-topkapi-palace-1.jpg",
+   "/images/uploads/venue-swandor-topkapi-palace-2.jpg",
+   "/images/uploads/venue-swandor-topkapi-palace-3.jpg",
+   "/images/uploads/venue-swandor-topkapi-palace-4.jpg",
+   "/images/uploads/venue-swandor-topkapi-palace-5.webp",
+   "/images/uploads/venue-swandor-topkapi-palace-6.webp",
+   "/images/uploads/venue-swandor-topkapi-palace-7.webp",
+   "/images/uploads/venue-swandor-topkapi-palace-8.jpg",
+   "/images/uploads/venue-swandor-topkapi-palace-9.avif",
+   "/images/uploads/venue-swandor-topkapi-palace-10.webp"
+  ],
+  "errors": []
+ },
+ "hotels/luna-hotel-kas": {
+  "page": "https://www.lunakas.com/",
+  "saved": [
+   "/images/uploads/venue-luna-hotel-kas-1.webp",
+   "/images/uploads/venue-luna-hotel-kas-2.webp",
+   "/images/uploads/venue-luna-hotel-kas-3.webp",
+   "/images/uploads/venue-luna-hotel-kas-4.webp",
+   "/images/uploads/venue-luna-hotel-kas-5.webp",
+   "/images/uploads/venue-luna-hotel-kas-6.webp",
+   "/images/uploads/venue-luna-hotel-kas-7.webp",
+   "/images/uploads/venue-luna-hotel-kas-8.webp",
+   "/images/uploads/venue-luna-hotel-kas-9.webp",
+   "/images/uploads/venue-luna-hotel-kas-10.webp"
+  ],
+  "errors": []
+ },
+ "restaurants/hawaii-restaurant-bar-side": {
+  "page": "https://hawaiirestaurantbar.com/",
+  "saved": [
+   "/images/uploads/venue-hawaii-restaurant-bar-side-1.jpg",
+   "/images/uploads/venue-hawaii-restaurant-bar-side-2.jpg",
+   "/images/uploads/venue-hawaii-restaurant-bar-side-3.jpg",
+   "/images/uploads/venue-hawaii-restaurant-bar-side-4.jpg",
+   "/images/uploads/venue-hawaii-restaurant-bar-side-5.jpg",
+   "/images/uploads/venue-hawaii-restaurant-bar-side-6.jpg",
+   "/images/uploads/venue-hawaii-restaurant-bar-side-7.jpg",
+   "/images/uploads/venue-hawaii-restaurant-bar-side-8.jpg",
+   "/images/uploads/venue-hawaii-restaurant-bar-side-9.jpg"
+  ],
+  "errors": []
+ },
+ "things-to-do/dim-cave": {
+  "page": "https://commons.wikimedia.org/wiki/File:Turkey,_Alanya_-_Dim_river_02.jpg",
+  "saved": [
+   "/images/uploads/venue-dim-cave-1.jpg"
+  ],
+  "errors": []
  }
 }
