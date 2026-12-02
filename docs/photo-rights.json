@@ -4511,6 +4511,90 @@
       "src": "/images/uploads/event-antalya-ataturk-kultur-merkezi.webp",
       "source_page": "https://www.petarpejcic.com/concerts/antalya",
       "accepted_on": "2026-12-01"
+    },
+    {
+      "venue_slug": "swandor-topkapi-palace",
+      "venue_title": "Swandor Topkapı Palace",
+      "src": "/images/uploads/venue-swandor-topkapi-palace-1.jpg",
+      "source_page": "https://www.swandorhotels.com/swandor-topkapi-palace/home",
+      "accepted_on": "2026-12-02"
+    },
+    {
+      "venue_slug": "swandor-topkapi-palace",
+      "venue_title": "Swandor Topkapı Palace",
+      "src": "/images/uploads/venue-swandor-topkapi-palace-2.jpg",
+      "source_page": "https://www.swandorhotels.com/swandor-topkapi-palace/home",
+      "accepted_on": "2026-12-02"
+    },
+    {
+      "venue_slug": "swandor-topkapi-palace",
+      "venue_title": "Swandor Topkapı Palace",
+      "src": "/images/uploads/venue-swandor-topkapi-palace-3.jpg",
+      "source_page": "https://www.swandorhotels.com/swandor-topkapi-palace/experiences",
+      "accepted_on": "2026-12-02"
+    },
+    {
+      "venue_slug": "swandor-topkapi-palace",
+      "venue_title": "Swandor Topkapı Palace",
+      "src": "/images/uploads/venue-swandor-topkapi-palace-4.jpg",
+      "source_page": "https://www.swandorhotels.com/swandor-topkapi-palace/rooms/deluxe-room",
+      "accepted_on": "2026-12-02"
+    },
+    {
+      "venue_slug": "luna-hotel-kas",
+      "venue_title": "Luna Hotel Kaş",
+      "src": "/images/uploads/venue-luna-hotel-kas-1.webp",
+      "source_page": "https://www.lunakas.com/room/sea-view-suite-with-terrace/",
+      "accepted_on": "2026-12-02"
+    },
+    {
+      "venue_slug": "luna-hotel-kas",
+      "venue_title": "Luna Hotel Kaş",
+      "src": "/images/uploads/venue-luna-hotel-kas-2.webp",
+      "source_page": "https://www.lunakas.com/",
+      "accepted_on": "2026-12-02"
+    },
+    {
+      "venue_slug": "luna-hotel-kas",
+      "venue_title": "Luna Hotel Kaş",
+      "src": "/images/uploads/venue-luna-hotel-kas-3.webp",
+      "source_page": "https://www.lunakas.com/room/family-sea-view-suite/",
+      "accepted_on": "2026-12-02"
+    },
+    {
+      "venue_slug": "luna-hotel-kas",
+      "venue_title": "Luna Hotel Kaş",
+      "src": "/images/uploads/venue-luna-hotel-kas-4.webp",
+      "source_page": "https://www.lunakas.com/",
+      "accepted_on": "2026-12-02"
+    },
+    {
+      "venue_slug": "hawaii-restaurant-bar-side",
+      "venue_title": "Hawaii Restaurant & Bar",
+      "src": "/images/uploads/venue-hawaii-restaurant-bar-side-1.jpg",
+      "source_page": "https://hawaiirestaurantbar.com/",
+      "accepted_on": "2026-12-02"
+    },
+    {
+      "venue_slug": "hawaii-restaurant-bar-side",
+      "venue_title": "Hawaii Restaurant & Bar",
+      "src": "/images/uploads/venue-hawaii-restaurant-bar-side-2.jpg",
+      "source_page": "https://hawaiirestaurantbar.com/",
+      "accepted_on": "2026-12-02"
+    },
+    {
+      "venue_slug": "hawaii-restaurant-bar-side",
+      "venue_title": "Hawaii Restaurant & Bar",
+      "src": "/images/uploads/venue-hawaii-restaurant-bar-side-3.jpg",
+      "source_page": "https://hawaiirestaurantbar.com/gallery/",
+      "accepted_on": "2026-12-02"
+    },
+    {
+      "venue_slug": "hawaii-restaurant-bar-side",
+      "venue_title": "Hawaii Restaurant & Bar",
+      "src": "/images/uploads/venue-hawaii-restaurant-bar-side-4.jpg",
+      "source_page": "https://hawaiirestaurantbar.com/gallery/",
+      "accepted_on": "2026-12-02"
     }
   ]
 }

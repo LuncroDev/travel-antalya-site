@@ -597,49 +597,26 @@
   "images": [
    "https://offload-assets.framercoder.com/66454b3a-4086-47fd-bfa4-4dbfa7265cd1/07b91da1-d377-4d8d-bc72-90a9afaa3d13_syYYXC9lB29mttJ2lbmZE9fQEk.jpg?width=2400&height=1200",
    "https://offload-assets.framercoder.com/66454b3a-4086-47fd-bfa4-4dbfa7265cd1/bc3c141a-07c4-45e2-8698-0b9228430893_JNS5AyvY1ZuHYll39Tl7IcuyXmw.jpg?width=2400&height=1200",
-   "https://offload-assets.framercoder.com/66454b3a-4086-47fd-bfa4-4dbfa7265cd1/894bb933-da25-4cbf-a886-468e8fa32e7b_CvNXWPDDPcu2QRCOmBQBJkx6lk.jpg?width=2400&height=1200",
    "https://offload-assets.framercoder.com/66454b3a-4086-47fd-bfa4-4dbfa7265cd1/6663b6a8-73c3-439b-9de1-500bcc0319fb_Spx2cWPGkZ2n7v9vGZDQL5u9eg.jpg?width=1200&height=750",
-   "https://offload-assets.framercoder.com/66454b3a-4086-47fd-bfa4-4dbfa7265cd1/d3579c4e-0fd2-43e1-9c89-dba720c8abb5_aqua.webp?width=1200&height=750",
-   "https://offload-assets.framercoder.com/66454b3a-4086-47fd-bfa4-4dbfa7265cd1/515bfde0-793c-411f-beaf-f870bc71ca63_pool.webp?width=1200&height=750",
-   "https://framerusercontent.com/images/EkhnPMhalYnAtT6tjQVXmLAwk.jpg?width=1920&height=1280",
-   "https://framerusercontent.com/images/9Fwx3sC30GwXF2VLRRQSxLaoo9U.jpg?width=1600&height=1067",
-   "https://framerusercontent.com/images/rcq71aNAxxN8ugvNSPGmwDqS7lI.jpg?width=1600&height=1067",
-   "https://offload-assets.framercoder.com/66454b3a-4086-47fd-bfa4-4dbfa7265cd1/893e806d-470f-4bd1-9a69-aa81ea0e9aae_qKt23CcnRpRIytfknSliaJ4Wdic.webp?width=1160&height=600"
+   "https://framerusercontent.com/images/9Fwx3sC30GwXF2VLRRQSxLaoo9U.jpg?width=1600&height=1067"
   ]
  },
  "hotels/luna-hotel-kas": {
   "page": "https://www.lunakas.com/",
   "images": [
    "https://www.lunakas.com/wp-content/uploads/2025/11/ER0A4670-scaled.jpg",
-   "https://www.lunakas.com/wp-content/uploads/2025/11/ER0A4653-scaled.jpg",
-   "https://www.lunakas.com/wp-content/uploads/2025/11/ER0A4662-scaled.jpg",
-   "https://www.lunakas.com/wp-content/uploads/2025/11/ER0A6450-scaled.jpg",
-   "https://www.lunakas.com/wp-content/uploads/2025/11/ER0A6455-scaled.jpg",
-   "https://www.lunakas.com/wp-content/uploads/2026/02/DSC03503-HDR-1024x683.jpg.webp",
    "https://www.lunakas.com/wp-content/uploads/2026/02/DSC03715-HDR-1024x683.jpg.webp",
-   "https://www.lunakas.com/wp-content/uploads/2026/03/edit-2-1024x682.jpg.webp",
-   "https://www.lunakas.com/wp-content/uploads/2026/02/DSC03461-HDR-1024x683.jpg.webp",
-   "https://www.lunakas.com/wp-content/uploads/2026/02/IMG_6473-1-1170x779_c-1024x682.jpg.webp"
+   "https://www.lunakas.com/wp-content/uploads/2025/11/ER0A6450-scaled.jpg",
+   "https://www.lunakas.com/wp-content/uploads/2026/02/DSC03461-HDR-1024x683.jpg.webp"
   ]
  },
  "restaurants/hawaii-restaurant-bar-side": {
   "page": "https://hawaiirestaurantbar.com/",
   "images": [
-   "https://hawaiirestaurantbar.com/static/img/hawaii-restoran.jpg",
-   "https://hawaiirestaurantbar.com/media/gallery/IMG-20240701-WA0006.jpg",
-   "https://hawaiirestaurantbar.com/media/gallery/IMG-20240701-WA0007.jpg",
-   "https://hawaiirestaurantbar.com/media/gallery/20250423_190328.jpg",
-   "https://hawaiirestaurantbar.com/media/gallery/IMG-20220712-WA0004.jpg",
    "https://hawaiirestaurantbar.com/media/menu_items/IMG-20250405-WA0000.jpg",
-   "https://hawaiirestaurantbar.com/media/menu_items/20250719_194803.jpg",
    "https://hawaiirestaurantbar.com/media/menu_items/20250422_143016.jpg",
-   "https://hawaiirestaurantbar.com/media/gallery/20260430_122321.jpg"
-  ]
- },
- "things-to-do/dim-cave": {
-  "page": "https://commons.wikimedia.org/wiki/File:Turkey,_Alanya_-_Dim_river_02.jpg",
-  "images": [
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Turkey%2C_Alanya_-_Dim_river_02.jpg/1920px-Turkey%2C_Alanya_-_Dim_river_02.jpg"
+   "https://hawaiirestaurantbar.com/media/gallery/20250423_190328.jpg",
+   "https://hawaiirestaurantbar.com/media/gallery/IMG-20240701-WA0007.jpg"
   ]
  }
 }

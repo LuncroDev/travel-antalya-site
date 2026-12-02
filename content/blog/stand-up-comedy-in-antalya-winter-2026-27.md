@@ -10,7 +10,7 @@ inline_photos:
   - "konyaalti-cliffs"
   - "commons-antalya-turkey-feb-2022-tram"
 featured: false
-last_checked: "2026-11-30"
+last_checked: "2026-12-02"
 source_url: "https://www.biletix.com/mekan/070B6/TURKIYE/tr"
 source_urls: ["https://www.biletix.com/mekan/070B6/TURKIYE/tr", "https://www.biletix.com/mekan/070TT/ANTALYA/tr", "https://www.biletix.com/mekan/070A1/TURKIYE/en", "https://www.biletix.com/etkinlik-grup/336154645/ANTALYA/en/komedi-stand-up", "https://www.biletix.com/etkinlik/5MSAR/ANTALYA/tr/ilker-gumusoluk-stand-up-02-12-2026-antalya", "https://www.biletix.com/etkinlik/5FU53/TURKIYE/tr/sefa-doganay-tek-mi-sandiniz-13-12-2026-antalya", "https://www.biletix.com/etkinlik/5T9P8/ANTALYA/tr/anlatanadam-18-12-2026-antalya", "https://biletinial.com/tr-tr/tiyatro/antalya", "https://biletinial.com/tr-tr/mekan/antalya-turkan-soray-kultur-merkezi", "https://biletinial.com/tr-tr/tiyatro/pinar-fidan-stand-up-modasahne", "https://biletinial.com/tr-tr/tiyatro/fazli-polat-saka-saka-stand-up", "https://biletinial.com/tr-tr/tiyatro/ozgur-turhan-yepyenisi", "https://biletinial.com/tr-tr/tiyatro/emrah-kaman-yuksek-gelirim-versiyon-iki?cinemaBranchId=15160", "https://biletinial.com/tr-tr/tiyatro/musti-kusti-stand-up-yeni-gosteri", "https://biletinial.com/tr-tr/tiyatro/sefa-doganay-kokpit", "https://biletinial.com/tr-tr/tiyatro/morkomedyen", "https://biletinial.com/tr-tr/tiyatro/dogru-kaynana-nasil-secilir-odullu-stand-up", "https://biletinial.com/tr-tr/tiyatro/bengi-apak-stand-up?cinemaBranchId=15160", "https://biletinial.com/tr-tr/tiyatro/ali-congun-adliye-cayi-stand-up", "https://biletinial.com/tr-tr/tiyatro/sergen-deveci-ketenpere-olan-stand-up"]
 ---
@@ -27,17 +27,17 @@ All times are Antalya time. Prices are the lowest price the seller showed on 30 
 | Wed 2 Dec 2026 | [İlker Gümüşoluk – Stand Up](/events/ilker-gumusoluk-stand-up-2026-12-02-konyaalti/) | Nazım Hikmet, Konyaaltı | 20:30 | 550 TL | Biletix |
 | Sat 5 Dec 2026 | Pınar Fidan Stand Up | Nazım Hikmet, Konyaaltı | 20:30 | 840 TL | Biletinial |
 | Wed 9 Dec 2026 | [Fazlı Polat – Şaka Şaka](/events/fazli-polat-saka-saka-2026-12-09-muratpasa/) | Türkan Şoray, Muratpaşa | 20:30 | Sold out on Biletix | Biletix, Biletinial |
-| Thu 10 Dec 2026 | Özgür Turhan – Yepyenisi | Nazım Hikmet, Konyaaltı | 20:30 | 1,120 TL | Biletinial |
+| Thu 10 Dec 2026 | [Özgür Turhan – Yepyenisi](/events/ozgur-turhan-yepyenisi-2026-12-10-konyaalti/) | Nazım Hikmet, Konyaaltı | 20:30 | 1,120 TL | Biletinial |
 | Fri 11 Dec 2026 | [Emrah Kaman – Yüksek Gelirim 2](/events/emrah-kaman-yuksek-gelirim-2-2026-12-11-muratpasa/) | Türkan Şoray, Muratpaşa | 20:30 | 1,008 TL | Biletinial |
 | Fri 11 Dec 2026 | Musti Kusti – Stand Up (Yeni Gösteri) | Mehmet Akif Ersoy KM, Kumluca | 20:30 | 750 TL | Biletinial |
 | Sat 12 Dec 2026 | Musti Kusti – Stand Up (Yeni Gösteri) | Nazım Hikmet, Konyaaltı | 20:00 | 750 TL | Biletinial |
 | Sun 13 Dec 2026 | [Sefa Doğanay – Tek mi Sandınız?](/events/sefa-doganay-tek-mi-sandiniz-2026-12-13-muratpasa/) | Türkan Şoray, Muratpaşa | 20:00 | 950 TL | Biletix |
 | Mon 14 Dec 2026 | Morkomedyen (Murat Genç) | AKM, Muratpaşa | 20:00 | 1,299 TL | Biletinial |
-| Mon 14 Dec 2026 | Musti Kusti – Stand Up (Yeni Gösteri) | Alanya Kültür Merkezi, A Salonu | 20:30 | 750 TL | Biletinial |
+| Mon 14 Dec 2026 | [Musti Kusti – Stand Up (Yeni Gösteri)](/events/musti-kusti-stand-up-2026-12-14-alanya/) | Alanya Kültür Merkezi, A Salonu | 20:30 | 750 TL | Biletinial |
 | Fri 18 Dec 2026 | [Anlatanadam](/events/anlatanadam-stand-up-2026-12-18-konyaalti/) | Nazım Hikmet, Konyaaltı | 20:30 | 950 TL | Biletix |
 | Fri 25 Dec 2026 | [Doğru Kaynana Nasıl Seçilir?](/events/dogru-kaynana-nasil-secilir-2026-12-25-muratpasa/) | Türkan Şoray, Muratpaşa | 20:15 | 335 TL | Biletinial |
 | Sun 17 Jan 2027 | Bengi Apak – Büyülü Değil | Türkan Şoray, Muratpaşa | 20:00 | 548 TL (pre-sale) | Biletinial |
-| Thu 21 Jan 2027 | Özgür Turhan – Yepyenisi | Türkan Şoray, Muratpaşa | 20:00 | 1,120 TL | Biletinial |
+| Fri 22 Jan 2027 | Özgür Turhan – Yepyenisi | Türkan Şoray, Muratpaşa | 20:00 | 1,120 TL | Biletinial |
 | Wed 27 Jan 2027 | [Ali Congun – Adliye Çayı](/events/ali-congun-adliye-cayi-2027-01-27-muratpasa/) | Türkan Şoray, Muratpaşa | 20:30 | 1,344 TL (category 2) | Biletinial |
 | Fri 29 Jan 2027 | [Sergen Deveci – Ketenpere / Olan](/events/sergen-deveci-ketenpere-olan-2027-01-29-konyaalti/) | Nazım Hikmet, Tarık Akan Salonu | 21:00 | 750 TL | Biletinial |
 
@@ -72,7 +72,7 @@ Biletix also lists *Günay De Bana Lütfen – Tek Dişilik Gösteri*, a one-wom
 January has four nights, all in the second half of the month:
 
 - **Bengi Apak, 17 January.** The final season of her one-woman show *Büyülü Değil* ("Not Magical"), 70 minutes, 16+, organised by Sud Yapım. Seats were on pre-sale at 548–877 TL.
-- **Özgür Turhan, 21 January.** A second Antalya date for *Yepyenisi*, this time at Türkan Şoray, same prices as in December.
+- **Özgür Turhan, 22 January.** A second Antalya date for *Yepyenisi*, this time at Türkan Şoray, same prices as in December. (We first listed it as 21 January; on 2 December 2026 Biletinial's event page showed Friday 22 January for Antalya, with 21 January in Burdur.)
 - **Ali Congun, 27 January.** *Adliye Çayı* runs 75 minutes in one act, 16+. Category 2 is 1,344 TL, category 1 is 1,568 TL and protocol seats 1,848 TL. The venue list says "from ₺1000".
 - **Sergen Deveci, 29 January.** *Ketenpere / Olan*, 75 minutes, 18+, organised by Tight Five, from 750 TL. Biletinial was running a "2 Biletin 1'i Bedava" offer (one of two tickets free).
 
