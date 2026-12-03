@@ -618,5 +618,54 @@
    "https://hawaiirestaurantbar.com/media/gallery/20250423_190328.jpg",
    "https://hawaiirestaurantbar.com/media/gallery/IMG-20240701-WA0007.jpg"
   ]
+ },
+ "hotels/corendon-grand-park-lara": {
+  "page": "https://www.corendonhotels.com.tr/corendon-grand-park-lara/en",
+  "images": [
+   "https://cdn.woxxtech.com/corendon-lara/ix5lgeu46j2oomc8vfjs-1796063099407_w1600.webp",
+   "https://cdn.woxxtech.com/corendon-lara/bxfqtu2a0n69gpxeyhg4-1796063099498_w1600.webp",
+   "https://cdn.woxxtech.com/corendon-lara/6fqlaguwkkpj3r4e7aqk-1796063086467.webp",
+   "https://cdn.woxxtech.com/corendon-lara/hczvxcnqc9vecn8tab6r-1796063086776.webp",
+   "https://cdn.woxxtech.com/corendon-lara/a21pex46kgcbrgpt29t9-1796063079507_w1600.webp",
+   "https://cdn.woxxtech.com/corendon-lara/wrweppqjeqxggujnb1lo-1796063081764_w1600.webp",
+   "https://www.corendonhotels.com.tr/storage/restaurants/June2026/4im97Jc4MAKY0tezLIhf.jpg",
+   "https://www.corendonhotels.com.tr/storage/restaurants/June2026/qJkYHoUeYYfMXBeX4LRg.jpg"
+  ]
+ },
+ "hotels/tui-blue-barut-andiz": {
+  "page": "https://www.tui-blue.com/en/en/hotels/tui-blue-barut-andiz/",
+  "images": [
+   "https://www.tui-blue.com/fileadmin/media/_processed_/3/a/csm_tui-blue-barut-andiz-main-pool-7_ffe6e33255.jpeg",
+   "https://www.tui-blue.com/media/hotels/Barut_Andiz/stage/tui-blue-barut-andiz.jpg",
+   "https://www.tui-blue.com/fileadmin/media/_processed_/b/e/csm_tui-blue-barut-andiz-beach-3_52529d11f0.jpeg",
+   "https://www.tui-blue.com/fileadmin/media/_processed_/f/4/csm_tui-blue-barut-andiz-beach_64596e7291.jpeg",
+   "https://www.tui-blue.com/fileadmin/media/_processed_/c/6/csm_tui-blue-barut-andiz-sunset-bar-2_0d9a370fea.jpeg",
+   "https://www.tui-blue.com/fileadmin/media/_processed_/c/c/csm_tui-blue-barut-andiz-double-room-swim-up_e91b368502.jpeg",
+   "https://www.tui-blue.com/fileadmin/media/_processed_/1/c/csm_tui-blue-barut-andiz-standard-double-room-with-balcony-2_dee8896d28.jpeg",
+   "https://www.tui-blue.com/fileadmin/media/_processed_/e/e/csm_tui-blue-barut-andiz-culinarium-restaurant_f4ccf52125.jpeg"
+  ]
+ },
+ "restaurants/fiaba-brasserie-alanya": {
+  "page": "https://fiababrasserie.com.tr/foto/fiaba.html",
+  "images": [
+   "https://fiababrasserie.com.tr/tema/restaurant/uploads/fotogaleri/diger/Fiaba__4111_Large.jpeg",
+   "https://fiababrasserie.com.tr/tema/restaurant/uploads/fotogaleri/diger/Fiaba__1311_Large.jpeg",
+   "https://fiababrasserie.com.tr/tema/restaurant/uploads/fotogaleri/diger/Fiaba__122_Large.jpeg",
+   "https://fiababrasserie.com.tr/tema/restaurant/uploads/fotogaleri/diger/Fiaba__24_Large.jpeg",
+   "https://fiababrasserie.com.tr/tema/restaurant/uploads/fotogaleri/diger/Fiaba__104_Large.jpeg",
+   "https://fiababrasserie.com.tr/tema/restaurant/uploads/fotogaleri/diger/Fiaba__18_Large.jpeg",
+   "https://fiababrasserie.com.tr/tema/restaurant/uploads/fotogaleri/diger/Fiaba__9_Large.jpeg",
+   "https://fiababrasserie.com.tr/tema/restaurant/uploads/fotogaleri/diger/Fiaba__8_Large.jpeg"
+  ]
+ },
+ "restaurants/the-irishman-pub-kaleici": {
+  "page": "https://www.theirishmanpub.com.tr/",
+  "images": [
+   "https://www.theirishmanpub.com.tr/wp-content/uploads/2024/12/irishman-bar-grey-1536x1152.jpg",
+   "https://www.theirishmanpub.com.tr/wp-content/uploads/2024/12/bar-desk1-1536x644.jpg",
+   "https://www.theirishmanpub.com.tr/wp-content/uploads/2024/12/bar-desk2-1536x644.jpg",
+   "https://www.theirishmanpub.com.tr/wp-content/uploads/2026/10/DSC00281.jpg",
+   "https://www.theirishmanpub.com.tr/wp-content/uploads/2026/10/DSC00281-200x300.jpg"
+  ]
  }
 }
