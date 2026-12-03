@@ -42,7 +42,7 @@ Golf: the Turkish Amateur Open (10–12 December, Kaya Palazzo) and the Golf Mad
 
 - **14 Dec:** [Shirley Valentine](/events/shirley-valentine-2026-12-14-muratpasa/), theatre, Türkan Şoray, 20:30.
 - **15 Dec:** [Erkek Aklı Oksimoron](/events/erkek-akli-oksimoron-2026-12-15-muratpasa/), theatre, 20:30.
-- **18 Dec:** the Antalya State Symphony Orchestra's İsmet İnönü Commemoration Concert, per Hürriyet Daily News; see our [orchestra guide](/blog/antalya-state-symphony-orchestra-2026-27/).
+- **18 Dec:** the Antalya State Symphony Orchestra's İsmet İnönü Commemoration Concert, now listed as [Bruckner's Fourth Symphony at AKM](/events/brucknerin-gorkemli-dunyasi-2026-12-18-muratpasa/) at 20:30; see our [orchestra guide](/blog/antalya-state-symphony-orchestra-2026-27/).
 - **19 Dec:** [Emir Can İğrek](/events/emir-can-igrek-konseri-2026-12-19-muratpasa/) at The Bar Kaleiçi, 22:00.
 - **20 Dec:** [Ayna](/events/ayna-konseri-2026-12-20-muratpasa/), concert, Türkan Şoray, 20:00.
 

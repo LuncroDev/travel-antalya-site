@@ -724,14 +724,9 @@
    "/images/uploads/venue-corendon-grand-park-lara-1.webp",
    "/images/uploads/venue-corendon-grand-park-lara-2.webp",
    "/images/uploads/venue-corendon-grand-park-lara-3.webp",
-   "/images/uploads/venue-corendon-grand-park-lara-4.webp",
-   "/images/uploads/venue-corendon-grand-park-lara-5.webp",
-   "/images/uploads/venue-corendon-grand-park-lara-6.webp"
+   "/images/uploads/venue-corendon-grand-park-lara-4.webp"
   ],
-  "errors": [
-   "https://www.corendonhotels.com.tr/storage/restaurants/June2026/4im97Jc4MAKY0tezLIhf.jpg: 404 application/json",
-   "https://www.corendonhotels.com.tr/storage/restaurants/June2026/qJkYHoUeYYfMXBeX4LRg.jpg: 404 application/json"
-  ]
+  "errors": []
  },
  "hotels/tui-blue-barut-andiz": {
   "page": "https://www.tui-blue.com/en/en/hotels/tui-blue-barut-andiz/",
@@ -739,11 +734,7 @@
    "/images/uploads/venue-tui-blue-barut-andiz-1.jpg",
    "/images/uploads/venue-tui-blue-barut-andiz-2.jpg",
    "/images/uploads/venue-tui-blue-barut-andiz-3.jpg",
-   "/images/uploads/venue-tui-blue-barut-andiz-4.jpg",
-   "/images/uploads/venue-tui-blue-barut-andiz-5.jpg",
-   "/images/uploads/venue-tui-blue-barut-andiz-6.jpg",
-   "/images/uploads/venue-tui-blue-barut-andiz-7.jpg",
-   "/images/uploads/venue-tui-blue-barut-andiz-8.jpg"
+   "/images/uploads/venue-tui-blue-barut-andiz-4.jpg"
   ],
   "errors": []
  },
@@ -753,11 +744,7 @@
    "/images/uploads/venue-fiaba-brasserie-alanya-1.jpg",
    "/images/uploads/venue-fiaba-brasserie-alanya-2.jpg",
    "/images/uploads/venue-fiaba-brasserie-alanya-3.jpg",
-   "/images/uploads/venue-fiaba-brasserie-alanya-4.jpg",
-   "/images/uploads/venue-fiaba-brasserie-alanya-5.jpg",
-   "/images/uploads/venue-fiaba-brasserie-alanya-6.jpg",
-   "/images/uploads/venue-fiaba-brasserie-alanya-7.jpg",
-   "/images/uploads/venue-fiaba-brasserie-alanya-8.jpg"
+   "/images/uploads/venue-fiaba-brasserie-alanya-4.jpg"
   ],
   "errors": []
  },
@@ -765,12 +752,8 @@
   "page": "https://www.theirishmanpub.com.tr/",
   "saved": [
    "/images/uploads/venue-the-irishman-pub-kaleici-1.jpg",
-   "/images/uploads/venue-the-irishman-pub-kaleici-2.jpg",
-   "/images/uploads/venue-the-irishman-pub-kaleici-3.jpg",
-   "/images/uploads/venue-the-irishman-pub-kaleici-4.jpg"
+   "/images/uploads/venue-the-irishman-pub-kaleici-2.jpg"
   ],
-  "errors": [
-   "https://www.theirishmanpub.com.tr/wp-content/uploads/2026/10/DSC00281-200x300.jpg: unexpected size 6708"
-  ]
+  "errors": []
  }
 }

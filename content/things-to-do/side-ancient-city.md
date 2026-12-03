@@ -29,4 +29,4 @@ The old town has narrow lanes with shops and restaurants, and there are long san
 - Reach Side by dolmuş (minibus) from Antalya's bus station, by taxi or on a tour.
 - Visit the temple area at sunset.
 - The town is busiest in high summer; spring and autumn are calmer.
-- The theatre is closed for restoration (see above). Check the Side Museum's hours and ticket details before you go.
+- The theatre is closed for restoration (see above). Check the [Side Museum](/things-to-do/side-museum/)'s hours and ticket details before you go.

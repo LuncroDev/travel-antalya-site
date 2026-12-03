@@ -33,14 +33,17 @@ The report lists several special concerts. The ones that fall within the winter 
 | Date | Concert |
 |---|---|
 | 13 Nov | Atatürk Commemoration Concert |
-| 18 Dec | İsmet İnönü Commemoration Concert |
+| 18 Dec | İsmet İnönü Commemoration Concert: [Bruckner's Fourth Symphony](/events/brucknerin-gorkemli-dunyasi-2026-12-18-muratpasa/) |
 | 25 Dec | New Year's Special Concert |
+| 15 Jan 2027 | [Dvořák's Cello Concerto and Pictures at an Exhibition](/events/iki-basyapit-unutulmaz-bir-gece-2027-01-15-muratpasa/), with Maximilian Hornung (from Biletinial, not the report) |
 | 23 Apr 2027 | Antalya Children's Choir, third performance |
 | 28 May 2027 | Season finale at Aspendos |
 
 The orchestra also plays events for the Antalya Diplomacy Forum, the International Astronautical Congress and COP31, and several concerts in the Culture Road Festival, according to the same report. The report gives no dates for those.
 
 ## What we could not confirm
+
+**Update, 3 December 2026:** Biletinial now sells the 18 December and 15 January concerts, at ₺430.01 full price and ₺355.01 discounted; see each event page for the details.
 
 The article does not give ticket prices or say where to buy tickets. It says many concerts sold out days in advance, and the orchestra's director said occupancy was 40–50 per cent in 2024 and 80–90 per cent at the end of last season. That is a sign you should book early, but we have not seen the seller's page. Look for the concert on the ticket sellers we use for other Antalya events, Biletix, Biletinial and iTicket, and confirm the date, hall and start time before you travel.
 
