@@ -755,5 +755,84 @@
    "/images/uploads/venue-the-irishman-pub-kaleici-2.jpg"
   ],
   "errors": []
+ },
+ "hotels/swandor-kemer": {
+  "page": "https://www.swandorhotels.com/swandor-kemer/experiences",
+  "saved": [
+   "/images/uploads/venue-swandor-kemer-1.jpg",
+   "/images/uploads/venue-swandor-kemer-2.jpg",
+   "/images/uploads/venue-swandor-kemer-3.jpg",
+   "/images/uploads/venue-swandor-kemer-4.jpg",
+   "/images/uploads/venue-swandor-kemer-5.jpg",
+   "/images/uploads/venue-swandor-kemer-6.jpg",
+   "/images/uploads/venue-swandor-kemer-7.jpg"
+  ],
+  "errors": []
+ },
+ "hotels/tui-blue-sensatori-akra-sorgun": {
+  "page": "https://www.akrahotels.com/en/hotels/akra-sorgun/beach-and-pools/",
+  "saved": [
+   "/images/uploads/venue-tui-blue-sensatori-akra-sorgun-1.jpg",
+   "/images/uploads/venue-tui-blue-sensatori-akra-sorgun-2.jpg",
+   "/images/uploads/venue-tui-blue-sensatori-akra-sorgun-3.jpg",
+   "/images/uploads/venue-tui-blue-sensatori-akra-sorgun-4.jpg",
+   "/images/uploads/venue-tui-blue-sensatori-akra-sorgun-5.jpg",
+   "/images/uploads/venue-tui-blue-sensatori-akra-sorgun-6.jpg",
+   "/images/uploads/venue-tui-blue-sensatori-akra-sorgun-7.jpg",
+   "/images/uploads/venue-tui-blue-sensatori-akra-sorgun-8.jpg"
+  ],
+  "errors": []
+ },
+ "restaurants/sofraya-buyurun-konyaalti": {
+  "page": "https://sofrayabuyurun.com/",
+  "saved": [
+   "/images/uploads/venue-sofraya-buyurun-konyaalti-1.webp",
+   "/images/uploads/venue-sofraya-buyurun-konyaalti-2.webp",
+   "/images/uploads/venue-sofraya-buyurun-konyaalti-3.webp",
+   "/images/uploads/venue-sofraya-buyurun-konyaalti-4.webp",
+   "/images/uploads/venue-sofraya-buyurun-konyaalti-5.webp",
+   "/images/uploads/venue-sofraya-buyurun-konyaalti-6.webp",
+   "/images/uploads/venue-sofraya-buyurun-konyaalti-7.webp"
+  ],
+  "errors": [
+   "https://sofrayabuyurun.com/uploads/dishes/20261121-bb07f36adc81_t.webp: unexpected size 10732"
+  ]
+ },
+ "restaurants/panorama-restaurant-kalkan": {
+  "page": "https://panoramakalkan.com/",
+  "saved": [
+   "/images/uploads/venue-panorama-restaurant-kalkan-1.jpg",
+   "/images/uploads/venue-panorama-restaurant-kalkan-2.jpg",
+   "/images/uploads/venue-panorama-restaurant-kalkan-4.jpg",
+   "/images/uploads/venue-panorama-restaurant-kalkan-5.jpg",
+   "/images/uploads/venue-panorama-restaurant-kalkan-6.jpg",
+   "/images/uploads/venue-panorama-restaurant-kalkan-7.jpg",
+   "/images/uploads/venue-panorama-restaurant-kalkan-8.jpg",
+   "/images/uploads/venue-panorama-restaurant-kalkan-9.jpg"
+  ],
+  "errors": [
+   "https://panoramakalkan.com/wp-content/uploads/2026/06/Bar-2.jpg: This operation was aborted"
+  ]
+ },
+ "things-to-do/eurymedon-bridge": {
+  "page": "https://commons.wikimedia.org/wiki/Category:Eurymedon_Bridge_(Aspendos)",
+  "saved": [
+   "/images/uploads/venue-eurymedon-bridge-1.jpg",
+   "/images/uploads/venue-eurymedon-bridge-2.jpg"
+  ],
+  "errors": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Aspendos_Eurymedon_Bridge_4575.jpg/1920px-Aspendos_Eurymedon_Bridge_4575.jpg: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/5/5e/Aspendos_Eurymedon_Bridge_4575.jpg: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/AspendosBr%C3%BCcke1.jpg/1920px-AspendosBr%C3%BCcke1.jpg: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/d/d5/AspendosBr%C3%BCcke1.jpg: 429 text/html"
+  ]
+ },
+ "blog/cukurbag-peninsula-kas": {
+  "page": "https://commons.wikimedia.org/wiki/File:%C3%87ukurba%C4%9F_Peninsula.jpg",
+  "saved": [],
+  "errors": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/%C3%87ukurba%C4%9F_Peninsula.jpg/1920px-%C3%87ukurba%C4%9F_Peninsula.jpg: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/7/7a/%C3%87ukurba%C4%9F_Peninsula.jpg: 429 text/html"
+  ]
  }
 }
