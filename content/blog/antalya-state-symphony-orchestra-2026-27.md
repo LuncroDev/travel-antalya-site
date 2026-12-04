@@ -36,6 +36,7 @@ The report lists several special concerts. The ones that fall within the winter 
 | 18 Dec | İsmet İnönü Commemoration Concert: [Bruckner's Fourth Symphony](/events/brucknerin-gorkemli-dunyasi-2026-12-18-muratpasa/) |
 | 25 Dec | New Year's Special Concert |
 | 15 Jan 2027 | [Dvořák's Cello Concerto and Pictures at an Exhibition](/events/iki-basyapit-unutulmaz-bir-gece-2027-01-15-muratpasa/), with Maximilian Hornung (from Biletinial, not the report) |
+| 22 Jan 2027 | [Brahms's Concerto for Violin and Cello and Debussy's La Mer](/events/22-ocak-konseri-2027-01-22-muratpasa/), with Luka and Leo İspir (from Biletinial, not the report) |
 | 23 Apr 2027 | Antalya Children's Choir, third performance |
 | 28 May 2027 | Season finale at Aspendos |
 
