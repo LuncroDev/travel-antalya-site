@@ -692,9 +692,7 @@
   "page": "https://dobedanhotels.com/en/hotels/dobedan-world-palace-kemer/gallery/",
   "images": [
    "https://dobedanhotels.com/media/g5ahybne/dobedan-world-palace-beach-52.jpg",
-   "https://dobedanhotels.com/media/mpil511r/dobedan-world-palace-pool-114.jpg",
    "https://dobedanhotels.com/media/tgenivjs/dobedan-world-palace-superior-swim-up-room-219.jpg",
-   "https://dobedanhotels.com/media/s0ad4dw2/beach-4-gallery.jpg",
    "https://dobedanhotels.com/media/vyphglzu/outdoor-pool-3-gallery.jpg",
    "https://dobedanhotels.com/media/horgrlv5/aqua-tower-interactive-kids-water-slides-pool-3-gallery.jpg"
   ]
@@ -702,32 +700,19 @@
  "hotels/dobedan-beach-resort-comfort": {
   "page": "https://www.dobedanhotels.com/en/hotels/dobedan-beach-resort-comfort-side/beach-pools/",
   "images": [
-   "https://www.dobedanhotels.com/media/2crjvoey/dobedan-beach-resort-plaj-ve-havuzlar-slider.jpg",
+   "https://www.dobedanhotels.com/media/45zpsgcv/dobedan-beach-resort-galeri-general-area-card03.jpg",
    "https://www.dobedanhotels.com/media/rztfenpb/dobedan-beach-resort-ana-havuz-slider.jpg",
-   "https://www.dobedanhotels.com/media/ljcj5rfv/dobedan-beach-resort-kaydirakli-havuz-list-card.jpg",
-   "https://www.dobedanhotels.com/media/izth2ytn/dobedan-beach-resort-standart-oda-slider-d.jpg",
    "https://www.dobedanhotels.com/media/o2xf2gdp/dobeda-beach-resort-plaj-list-card.jpg",
-   "https://www.dobedanhotels.com/media/wowh1wdt/dobedan-hotel-beach-resort-royal-suit-slider-d.jpg",
-   "https://www.dobedanhotels.com/media/45zpsgcv/dobedan-beach-resort-galeri-general-area-card03.jpg"
+   "https://www.dobedanhotels.com/media/izth2ytn/dobedan-beach-resort-standart-oda-slider-d.jpg"
   ]
  },
  "restaurants/zizi-beach-club-alanya": {
   "page": "https://www.zizibeach.com/",
   "images": [
-   "https://www.zizibeach.com/assets/photos/dining-sea.jpg",
    "https://www.zizibeach.com/assets/photos/hero.jpg",
+   "https://www.zizibeach.com/assets/photos/dining-sea.jpg",
    "https://www.zizibeach.com/assets/photos/zizi-restaurant-meerblick-galerie-1000.webp",
-   "https://www.zizibeach.com/assets/photos/food-truffle-pasta.jpg",
    "https://www.zizibeach.com/assets/photos/zizi-cabanas-schiff-meerblick.jpg"
-  ]
- },
- "things-to-do/oluk-bridge": {
-  "page": "https://commons.wikimedia.org/wiki/Category:Oluk_Bridge",
-  "images": [
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/K%C3%B6pr%C3%BCl%C3%BC_Kanyon_06_04_2016_Oluk_K%C3%B6pr%C3%BC.jpg/1920px-K%C3%B6pr%C3%BCl%C3%BC_Kanyon_06_04_2016_Oluk_K%C3%B6pr%C3%BC.jpg",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Eurymedon_Bridge_5058.jpg/1920px-Eurymedon_Bridge_5058.jpg",
-   "https://upload.wikimedia.org/wikipedia/commons/e/e3/K%C3%B6pr%C3%BCl%C3%BC_Kanyon_06_04_2016_Oluk_K%C3%B6pr%C3%BC.jpg",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Eurymedon_Bridge%2C_Selge%2C_Turkey._Pic_02.jpg/1920px-Eurymedon_Bridge%2C_Selge%2C_Turkey._Pic_02.jpg"
   ]
  }
 }

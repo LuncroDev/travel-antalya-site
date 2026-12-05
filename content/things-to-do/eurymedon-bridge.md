@@ -59,7 +59,7 @@ The ministry's Serik page describes hot, dry summers and mild, rainy winters. In
 - **Navigate by coordinates.** Our sources use five names: Belkıs, Köprüpazar, Köprü Pazar, Köprü Çayı and Sultan Alaeddin Köprüsü. The directorate calls it the historic Aspendos Bridge (Tarihi Aspendos Köprüsü).
 - **Find the inscription** on the downstream face, at the north-west end.
 - **Look for the pipe stones** from the aqueduct in the outer walls.
-- **Don't mix it up with the canyon bridge.** GoTürkiye notes another Roman bridge further upstream, half-way to ancient Selge. Its list of historic bridges also describes the Roman Oluk Bridge in Köprülü Canyon National Park, thought to date from the 2nd century.
+- **Don't mix it up with the canyon bridge.** GoTürkiye notes another Roman bridge further upstream, half-way to ancient Selge. Its list of historic bridges also describes the Roman [Oluk Bridge](/things-to-do/oluk-bridge/) in Köprülü Canyon National Park, thought to date from the 2nd century.
 
 ## What's nearby
 

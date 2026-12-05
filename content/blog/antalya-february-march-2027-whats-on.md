@@ -24,7 +24,7 @@ Antalya in February and March 2027 is a quieter, cheaper city than in summer, bu
 | Sat 13 Feb | Grand Prix Antalya | Antalya | Cycling |
 | 20–21 Feb | Grand Prix Alaiye and Grand Prix Alanya | Alanya | Cycling |
 | Thu 25 Feb | Kocamın Karısı | Türkan Şoray Kültür Merkezi | Theatre |
-| Fri 26 Feb | Olağanüstü Bir Gece | Türkan Şoray Kültür Merkezi | Theatre |
+| Fri 26 Feb | [Olağanüstü Bir Gece](/events/olaganustu-bir-gece-2027-02-26-muratpasa/) | Türkan Şoray Kültür Merkezi | Theatre |
 | Sat 27 Feb | Grand Prix Pedalia | Antalya | Cycling |
 | Sun 28 Feb | Fehim Paşa Konağı | Nazım Hikmet, Konyaaltı | Theatre |
 | 4–7 Mar | Tour of Antalya | Antalya province | Cycling |
@@ -43,7 +43,7 @@ Linked titles have their own page on our [events calendar](/events/). The rest a
 
 - **Rammstein Symphonic Experience**, Wednesday 3 February, 20:00, from ₺2,190 — the highest starting price on this list.
 - **Kocamın Karısı** ("My Husband's Wife"), Thursday 25 February, 20:00. A comedy about a ship's captain who sails between the two sides of the Aegean and keeps a wife on each, until Leda and Leyla find out about each other. Serkan Budak adapts and directs a story by Leda Sotirios, with Selda Özbek Orpak, Ebru Karanfilci and Hakkı Ergök. Biletinial sold it from ₺1,072 and Biletix from ₺1,430.
-- **Olağanüstü Bir Gece**, Friday 26 February, 20:30, from ₺750 on Biletix.
+- **[Olağanüstü Bir Gece](/events/olaganustu-bir-gece-2027-02-26-muratpasa/)**, Friday 26 February, 20:30, from ₺750 on Biletix (Biletinial showed from ₺900 on 5 December).
 - **[Cambazın Cenazesi](/events/cambazin-cenazesi-2027-03-18-muratpasa/)**, Thursday 18 March, 20:00: Firuze Engin's comedy-drama about a tightrope walker's funeral, with Ünal Yeter and Bülent Seyran.
 - **Soytarılar**, Thursday 25 March, 20:00, from ₺780 on Biletix.
 - **Boşanma Teklifi** ("A Divorce Proposal"), Wednesday 31 March, 20:30. Barbaros Uzunöner wrote it and plays opposite Merve Sevi: a man who backs the government and a woman who backs the opposition run their marriage like a quarrelsome coalition, until one asks the other for a divorce. It runs 75 minutes and is for ages 13 and up. Biletinial started at ₺900 and Biletix at ₺750.

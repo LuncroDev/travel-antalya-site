@@ -801,9 +801,7 @@
    "/images/uploads/venue-dobedan-world-palace-1.jpg",
    "/images/uploads/venue-dobedan-world-palace-2.jpg",
    "/images/uploads/venue-dobedan-world-palace-3.jpg",
-   "/images/uploads/venue-dobedan-world-palace-4.jpg",
-   "/images/uploads/venue-dobedan-world-palace-5.jpg",
-   "/images/uploads/venue-dobedan-world-palace-6.jpg"
+   "/images/uploads/venue-dobedan-world-palace-4.jpg"
   ],
   "errors": []
  },
@@ -813,10 +811,7 @@
    "/images/uploads/venue-dobedan-beach-resort-comfort-1.jpg",
    "/images/uploads/venue-dobedan-beach-resort-comfort-2.jpg",
    "/images/uploads/venue-dobedan-beach-resort-comfort-3.jpg",
-   "/images/uploads/venue-dobedan-beach-resort-comfort-4.jpg",
-   "/images/uploads/venue-dobedan-beach-resort-comfort-5.jpg",
-   "/images/uploads/venue-dobedan-beach-resort-comfort-6.jpg",
-   "/images/uploads/venue-dobedan-beach-resort-comfort-7.jpg"
+   "/images/uploads/venue-dobedan-beach-resort-comfort-4.jpg"
   ],
   "errors": []
  },
@@ -826,20 +821,8 @@
    "/images/uploads/venue-zizi-beach-club-alanya-1.webp",
    "/images/uploads/venue-zizi-beach-club-alanya-2.webp",
    "/images/uploads/venue-zizi-beach-club-alanya-3.webp",
-   "/images/uploads/venue-zizi-beach-club-alanya-4.webp",
-   "/images/uploads/venue-zizi-beach-club-alanya-5.jpg"
+   "/images/uploads/venue-zizi-beach-club-alanya-4.jpg"
   ],
   "errors": []
- },
- "things-to-do/oluk-bridge": {
-  "page": "https://commons.wikimedia.org/wiki/Category:Oluk_Bridge",
-  "saved": [
-   "/images/uploads/venue-oluk-bridge-1.jpg",
-   "/images/uploads/venue-oluk-bridge-2.jpg"
-  ],
-  "errors": [
-   "https://upload.wikimedia.org/wikipedia/commons/e/e3/K%C3%B6pr%C3%BCl%C3%BC_Kanyon_06_04_2016_Oluk_K%C3%B6pr%C3%BC.jpg: 429 text/html",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Eurymedon_Bridge%2C_Selge%2C_Turkey._Pic_02.jpg/1920px-Eurymedon_Bridge%2C_Selge%2C_Turkey._Pic_02.jpg: 429 text/html"
-  ]
  }
 }

@@ -34,7 +34,7 @@ The Köprüçay rises in the Taurus Mountains and reaches the Mediterranean sout
 
 The Ministry of Culture and Tourism describes the rafting route like this:
 
-1. **The put-in.** Less experienced groups usually start at the Oluk Bridge. About 100 m upstream of the bridge the river widens into a calm pool.
+1. **The put-in.** Less experienced groups usually start at the [Oluk Bridge](/things-to-do/oluk-bridge/). About 100 m upstream of the bridge the river widens into a calm pool.
 2. **The first canyon.** It is about 3 km long, with class 2–3 water.
 3. **The take-out for beginners.** A concrete bridge stands about 10 km downstream, and the ministry says novices should finish just before it.
 4. **The second canyon.** The ministry says it is strictly off limits.
