@@ -17,6 +17,11 @@ photos_official:
   - src: "/images/uploads/venue-belconti-resort-hotel-p02.webp"
   - src: "https://www.belconti.com/uploads/belconti/2026/alacarte/SRF_2373.jpg"
   - src: "https://www.belconti.com/uploads/belconti/2026/anarestorant/SRF_3049.jpg"
+  - src: "/images/uploads/venue-belconti-resort-hotel-r01.jpg"
+    alt: "Aerial view of a large curved pool with a small round whirlpool, sunloungers under umbrellas, water slides and palm trees, with the sea and mountains beyond."
+    caption: "The main pool"
+    credit: "belconti.com"
+    source: "https://www.belconti.com/en/about-us"
 photo_source: "https://www.belconti.com/en"
 ---
 A Belek resort established in 1997, with pine surroundings and a 300-metre private beach. The official facilities page reports a 2024–2025 renovation and an ultra-all-inclusive concept.

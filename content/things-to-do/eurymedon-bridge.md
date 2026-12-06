@@ -12,6 +12,13 @@ seo_description: "The Eurymedon Bridge (Belkıs or Köprüpazar Köprüsü) near
 source_url: "https://www.kulturportali.gov.tr/portal/tarihin-taniklari-kopruler"
 source_urls: ["https://www.kulturportali.gov.tr/portal/tarihin-taniklari-kopruler","https://antalya.ktb.gov.tr/TR-67535/aspendos.html","https://gorivers.goturkiye.com/rivers-mediterranean-turkiye","https://goturkiye.com/blog/10-historic-bridges-across-anatolia","https://goturkiye.com/locations/aspendos","https://whc.unesco.org/en/tentativelists/6036/","https://tanitma.ktb.gov.tr/TR-22655/serik.html","https://www.antalya.gov.tr/kurumlar/antalya.gov.tr/Site/sehir_kartlari/antik_kentler/antalya_muzesi_bagli/aspendos.pdf","https://muze.gov.tr/muze-detay?SectionId=ASP01&DistId=ASP","https://www.turkishmuseums.com/museum/detail/1963-antalya-aspendos-archaeological-site/1963/4","https://en.wikipedia.org/wiki/Eurymedon_Bridge_(Aspendos)","https://en.wikipedia.org/wiki/List_of_bridges_in_Turkey","https://commons.wikimedia.org/wiki/Category:Eurymedon_Bridge_(Aspendos)"]
 last_checked: "2026-12-04"
+photos_official:
+  - src: "/images/uploads/venue-eurymedon-bridge-r01.jpg"
+    alt: "Pale limestone bridge with a pointed arch resting on squared stone piers, spanning a fast white-water river among cypress and pine trees."
+    caption: "Arches over the Köprüçay"
+    credit: "commons.wikimedia.org"
+    source: "https://commons.wikimedia.org/wiki/File:Aspendos_Eurymedon_Bridge_4587.jpg"
+photo_source: "https://commons.wikimedia.org/wiki/File:Aspendos_Eurymedon_Bridge_4587.jpg"
 ---
 The Eurymedon Bridge is the old stone bridge over the Köprüçay river below Aspendos, in Serik. Seljuk builders raised it on the piers of a Roman bridge, and its roadway kinks across the water in a zigzag. Turkish sources also call it the Belkıs, Köprüpazar or Sultan Alaeddin Köprüsü. On 4 December 2026 we read the culture ministry's Kültür Portalı, the Antalya culture and tourism directorate, GoTürkiye, the Aspendos ticket pages and UNESCO's tentative-list entry, with Wikipedia for background.
 

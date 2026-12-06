@@ -22,6 +22,16 @@ photos_official:
   - src: "https://www.ayarmeyhanesi.com/images/about-inset.jpg"
   - src: "https://www.ayarmeyhanesi.com/images/oduller_1.jpg"
   - src: "https://www.ayarmeyhanesi.com/images/oduller_2.jpg"
+  - src: "/images/uploads/venue-ayar-meyhanesi-r01.jpg"
+    alt: "Corner Ottoman-style house with a white upper storey and red awnings, an Ayar Meyhanesi sign, a Turkish flag and outdoor tables on a cobbled street."
+    caption: "The restaurant building"
+    credit: "cdn-europe.dugunbuketi.com"
+    source: "https://cdn-europe.dugunbuketi.com/media/139577/conversions/ayar-meyhanesi-0u8ExQm-lg.jpg"
+  - src: "/images/uploads/venue-ayar-meyhanesi-r02.jpg"
+    alt: "Illuminated fish display counter labelled Fish House outside a stone-walled restaurant at night, beneath a round Ayar Meyhanesi sign."
+    caption: "The fresh fish counter"
+    credit: "antalya-direkt.de"
+    source: "https://www.antalya-direkt.de/media/b7/ba/14/1734007790/Meyhanesi_007.jpg"
 photo_source: "https://www.ayarmeyhanesi.com/en"
 ---
 Ayar Meyhanesi has served in Kaleiçi since 2017. The restaurant’s official introduction centres on fresh seafood and meze. It is located on Hesapçı Sokak in the old town.

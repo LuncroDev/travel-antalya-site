@@ -10,6 +10,18 @@ featured: false
 source_url: "https://www.turkishmuseums.com/museum/detail/1951-antalya-ethnography-museum/1951/4"
 source_urls: ["https://www.turkishmuseums.com/museum/detail/1951-antalya-ethnography-museum/1951/4","https://www.turkishmuseums.com/museum/detail/1951-antalya-etnografya-muzesi/1951/1","https://muze.gov.tr/muze-detay?SectionId=AEN01&DistId=MRK","https://antalya.ktb.gov.tr/TR-261630/antalya-etnografya-muzesi.html","https://antalya.ktb.gov.tr/TR-294470/muzeler.html","https://kvmgm.ktb.gov.tr/TR-281274/antalya-muze-mudurlugu.html","https://www.antalya.bel.tr/tr/kaleici","https://www.turkishmuseums.com/museum/detail/1952-antalya-mevlevi-lodge-museum/1952/4","https://muze.gov.tr/s3/MysFileLibrary/42886ce6-c208-4b41-a0e0-45f86f4750a1.pdf"]
 last_checked: "2026-11-25"
+photos_official:
+  - src: "/images/uploads/venue-antalya-ethnography-museum-r01.jpg"
+    alt: "Two restored ochre-painted Ottoman mansions with dark timber trim above a paved courtyard with green picnic tables, iron railings and a marble fountain."
+    caption: "The museum's two mansions"
+    credit: "celebritycruises.com"
+    source: "https://www.celebritycruises.com/blog/content/uploads/2025/11/antalya-old-town-do-antalya-ethnographic-museum.jpg"
+  - src: "/images/uploads/venue-antalya-ethnography-museum-r02.jpg"
+    alt: "Reconstructed Ottoman sitting room with mannequins in traditional dress on a cushioned divan, red velvet curtains, a patterned carpet, a brass brazier and a carved sideboard."
+    caption: "A furnished period room"
+    credit: "trthaberstatic.cdn.wp.trt.com.tr"
+    source: "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2170000/2171481.jpg"
+photo_source: "https://www.celebritycruises.com/blog/content/uploads/2025/11/antalya-old-town-do-antalya-ethnographic-museum.jpg"
 ---
 The Antalya Ethnography Museum fills two neighbouring 19th-century mansions in Kaleiçi, the walled old town, with the everyday and decorative objects of Seljuk and Ottoman Antalya. The Ministry of Culture and Tourism says the museum was created by arranging the two Ottoman-period houses and opened to visitors in 2019. It belongs to the Antalya Museum Directorate. Entry is free.
 

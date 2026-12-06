@@ -18,12 +18,18 @@ tagline: "Sabahattin Ali's novel of love and injustice in a small Anatolian town
 admission_note: "On 26 November 2026 Biletinial showed the Antalya session from ₺858, with VIP seats at ₺965. Running time 70 minutes; age limit 10+. The play is in Turkish and no surtitles are mentioned. Earlier in November, Biletinial's Konyaaltı venue list showed ₺800, so compare prices before you buy."
 verification_note: "Biletinial's event page lists 27 sessions of the Sirius Entertainment tour under month headings from 'Kasım 2026' to 'Şubat 2027'. Under 'Ocak 2027' it shows day 14 as 'Antalya Perşembe 2027 · 20:00' at Antalya Konyaaltı Nazım Hikmet Kültür Merkezi, from 858 ₺ (VIP 965 ₺), with no cancelled, postponed or sold-out label. 14 January 2027 is a Thursday. Credits from Biletinial: Sabahattin Ali (writer), Atakan Yılmaz (adaptation and director), Nur Koyuncu (set and costume), Senay Arslan (movement), Berk Atasoy (sound), Lev Lebovicky (lighting), Hande Akman and Selin Özdemir (assistant directors), Mahmut Eker (producer), Mehmet Yiğit Eker (assistant producer); Yusuf Arslan is the only performer listed. Checked 26 November 2026."
 photos_official:
+  - src: "/images/uploads/venue-kuyucakli-yusuf-2027-01-14-konyaalti-r01.jpg"
+    alt: "Warm-toned poster for Kuyucaklı Yusuf showing a young man with a moustache embracing a woman in a floral dress, seen through sheer curtains."
+    caption: "The Kuyucaklı Yusuf poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius"
+    label: "Event announcement image"
   - src: "/images/uploads/event-nazim-hikmet-kongre-merkezi.webp"
+    alt: "Konyaaltı Nazım Hikmet Congress Centre, the event venue"
+    caption: "Konyaaltı Nazım Hikmet Congress Centre"
     credit: "biletimgo.com"
     source: "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966"
     label: "Venue photo · Konyaaltı Nazım Hikmet Congress Centre"
-    caption: "Konyaaltı Nazım Hikmet Congress Centre"
-    alt: "Konyaaltı Nazım Hikmet Congress Centre, the event venue"
 photo_source: "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966"
 ---
 **Kuyucaklı Yusuf**, a stage version of Sabahattin Ali's novel, comes to the **Konyaaltı Belediyesi Nazım Hikmet Fuar ve Kongre Merkezi** on **Thursday 14 January 2027 at 20:00**. Sirius Entertainment produces the tour, which visits 27 cities and districts between late November 2026 and February 2027.

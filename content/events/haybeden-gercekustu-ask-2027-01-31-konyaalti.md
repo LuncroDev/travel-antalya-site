@@ -18,12 +18,18 @@ tagline: "Yılmaz Erdoğan's book turned into a two-hander comedy that follows o
 admission_note: "Biletinial's venue page listed tickets from ₺920 on 20 November 2026, and the event page sets a 13+ age limit. Biletinial says tickets not used on the day and time are void and can't be refunded or changed; if you can't attend for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start. The organiser may refuse entry or change seats, ID is required at the venue for age-limited and discounted tickets, and Biletinial is not responsible for admitting latecomers."
 verification_note: "Biletinial's Nazım Hikmet venue page lists Haybeden Gerçeküstü Aşk on '31 Ocak 2027' (English version: '31 January 2027') from ₺920, and its Antalya theatre list shows '31 Ocak 2027' at 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi'; both link to the KYB production page. That event page gives the credits, '90 dakika', two acts and a 13+ limit, and counts one Antalya session, but shows no date or time. No start time appears on any page opened. Biletix's group page for the play names KYB Medya as producer but Cengiz Sezgin as director (Biletinial: Nail Ercah) and lists no dates. A different production with the same title, by Tiyatro Punta, also sells on Biletinial; this listing is the KYB one. Checked 20 November 2026."
 photos_official:
+  - src: "/images/uploads/venue-haybeden-gercekustu-ask-2027-01-31-konyaalti-r01.jpg"
+    alt: "Illustrated poster for Haybeden Gerçeküstü Aşk: a couple in silhouette on a park bench under a yellow lamp beam, with a heart-shaped hot-air balloon."
+    caption: "The play's poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/haybeden-gercekustu-ask-kyb"
+    label: "Event announcement image"
   - src: "/images/uploads/event-nazim-hikmet-kongre-merkezi.webp"
+    alt: "Konyaaltı Nazım Hikmet Congress Centre, the event venue"
+    caption: "Konyaaltı Nazım Hikmet Congress Centre"
     credit: "biletimgo.com"
     source: "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966"
     label: "Venue photo · Konyaaltı Nazım Hikmet Congress Centre"
-    caption: "Konyaaltı Nazım Hikmet Congress Centre"
-    alt: "Konyaaltı Nazım Hikmet Congress Centre, the event venue"
 photo_source: "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966"
 ---
 **Haybeden Gerçeküstü Aşk** is a two-person Turkish comedy adapted from Yılmaz Erdoğan's book *Haybeden Gerçeküstü Konuşmalar*. It plays the **Konyaaltı Belediyesi Nazım Hikmet Fuar ve Kongre Merkezi** on **Sunday 31 January 2027**. The play is in Turkish.

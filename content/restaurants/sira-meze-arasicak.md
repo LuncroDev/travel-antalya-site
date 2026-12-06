@@ -20,9 +20,11 @@ photos_official:
   - src: "/images/uploads/venue-sira-meze-arasicak-2.jpg"
     alt: "A dining room under a ceiling of wooden slats and hanging lights, with rows of wooden tables and chairs"
     caption: "The dining room at the Lara branch"
-  - src: "/images/uploads/venue-sira-meze-arasicak-3.jpg"
-    alt: "Red wine poured from a carafe into a glass over a table of meze plates"
-    caption: "Table service at the Lara branch"
+  - src: "/images/uploads/venue-sira-meze-arasicak-r01.jpg"
+    alt: "Dining room with a ceiling of wooden slats, glass globe pendants, rattan sculptures, potted palms and tables set beside tall windows"
+    caption: "The dining room"
+    credit: "siramezearasicak.com"
+    source: "https://siramezearasicak.com/index-en.html"
 photo_source: "https://siramezearasicak.com/index-en.html"
 ---
 Sıra Meze Arasıcak is built around two parts of a Turkish meal: meze, the small cold plates, and ara sıcak, the hot starters that come before the main course. Its website says the aim is to carry classic recipes to a new generation of diners, with modern presentation, fresh ingredients and plates made for sharing. There are two branches in Antalya, one in Gürsu in Konyaaltı and one in Çağlayan in Lara. The site carries a © 2026 footer and also advertises franchising.

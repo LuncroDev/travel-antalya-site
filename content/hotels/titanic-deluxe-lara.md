@@ -17,6 +17,11 @@ booking_note: Use the current Lara hotel name and confirm the exact meal and bev
 photos_official:
   - src: "/images/uploads/venue-titanic-deluxe-lara-p01.webp"
   - src: "/images/uploads/venue-titanic-deluxe-lara-p02.webp"
+  - src: "/images/uploads/venue-titanic-deluxe-lara-r01.jpg"
+    alt: "Twin room with two beds under blue floral bedspreads, an upholstered headboard wall, a wooden desk, herringbone floor and sheer curtains over a balcony door"
+    caption: "A Standard Room"
+    credit: "titanic.com.tr"
+    source: "https://www.titanic.com.tr/titanic-deluxe-lara"
 photo_source: "https://www.titanic.com.tr/titanic-deluxe-lara"
 ---
 Titanic's themed Lara resort overlooks a sandy Mediterranean beach and advertises an all-inclusive concept. Its official Güzeloba address is in Muratpaşa, separate from the hotel's Belek sister property.

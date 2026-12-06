@@ -16,7 +16,13 @@ photos_official:
   - src: "/images/uploads/venue-kaya-palazzo-golf-club-p01.webp"
   - src: "/images/uploads/venue-kaya-palazzo-golf-club-p02.webp"
   - src: "/images/uploads/venue-kaya-palazzo-golf-club-p03.webp"
-  - src: "https://www.kayapalazzohotels.com/golf-club/saha-bilgileri/1170x600-4.jpg"
+  - src: "/images/uploads/venue-kaya-palazzo-golf-club-r01.jpg"
+    source: "https://www.kayapalazzohotels.com/en/kaya-palazzo-golf-club-2/course-information/"
+  - src: "/images/uploads/venue-kaya-palazzo-golf-club-r02.jpg"
+    alt: "Aerial view over a pond with a fountain, a green guarded by a bunker and striped fairways among pines, with resort buildings in the distance."
+    caption: "The course from above"
+    credit: "kayapalazzohotels.com"
+    source: "https://www.kayapalazzohotels.com/en/kaya-palazzo-golf-club-2/course-information/"
 photo_source: "https://www.kayapalazzohotels.com/en/kaya-palazzo-golf-club-2/course-information/"
 ---
 Kaya Palazzo Golf Club’s official course page describes an 18-hole layout on a pine-forest site of roughly 650,000 square metres. The course combines broad fairways with strategically positioned bunkers.

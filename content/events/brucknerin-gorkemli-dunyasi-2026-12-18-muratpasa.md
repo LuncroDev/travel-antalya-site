@@ -18,12 +18,18 @@ tagline: "A one-symphony Friday night with Oğuzhan Kavruk, held in memory of İ
 admission_note: "On 3 December 2026 Biletinial's event page listed 'Tam' (full price) at ₺430.01 and 'İndirimli' (discounted) at ₺355.01, plus a 'Başlangıç Fiyatı' (starting price) of ₺215.01 that matches no named category; the orchestra's Biletinial venue list also showed ₺215. Children aged six and under are not admitted and everyone over six needs a ticket ('6 yaş ve altı çocuklar etkinliğe alınmamaktadır'). Latecomers are let in only during applause and shown to seats where they won't disturb others; food and drink are not allowed in the hall; seats can't be changed during the concert; anyone who leaves may return only during applause; and the orchestra may change the time, date, hall or programme. Refunds: tickets bought while logged in can be cancelled under 'BİLETLERİM' up to 48 hours before the start, and others by email to Biletinial within the same deadline; only online tickets not yet printed at the box office qualify. Biletinial's page for the orchestra's 8 January concert, read on 21 November, said unused tickets could not be refunded or exchanged, so check the terms when you buy. No running time or interval is published."
 verification_note: "Biletinial's event page shows the month heading 'Aralık 2026' ('1 seans') with the session line 'ARA 18 · Antalya Cuma · 20:30' at 'A K M Aspendos Salonu', from ₺215.01, with no İptal, Ertelendi or Tükendi label; the summary reads 'Antalya'da 1 seans · 18 Aralık – 18 Aralık'. 18 December 2026 is a Friday, matching 'Cuma'. The description gives 'Şef: Oğuzhan KAVRUK', 'Program: A. Bruckner Senfoni No.4', the organiser 'Antalya Devlet Senfoni Orkestrası Müdürlüğü' and the subtitle '“İsmet İnönü’yü Anma Konseri”'; the page title adds 'DenizBank Konserleri'. No soloist, running time or interval is given. Biletinial's Antalya Devlet Senfoni Orkestrası venue page lists the concert on '18 Aralık' from ₺215, without a year or time. An older Biletinial page titled 'İsmet İnönü'yü Anma Konseri' shows no session or year and was not used. Background on the symphony comes from Wikipedia's article on Bruckner's Symphony No. 4, and İnönü's dates from Wikipedia's article on him. Checked 3 December 2026."
 photos_official:
+  - src: "/images/uploads/venue-brucknerin-gorkemli-dunyasi-2026-12-18-muratpasa-r01.jpg"
+    alt: "Concert poster showing conductor Oğuzhan Kavruk in evening dress raising a baton, with the date 18 December 2026, AKM Aspendos Hall and Bruckner's Symphony No. 4."
+    caption: "The concert poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/muzik/brucknerin-gorkemli-dunyasi-antalya-devlet-senfoni-orkestrasi?cinemaBranchId=700"
+    label: "Event announcement image"
   - src: "/images/uploads/event-antalya-ataturk-kultur-merkezi.webp"
+    alt: "Antalya Atatürk Cultural Centre, the event venue"
+    caption: "Antalya Atatürk Cultural Centre"
     credit: "petarpejcic.com"
     source: "https://www.petarpejcic.com/concerts/antalya"
     label: "Venue photo · Antalya Atatürk Cultural Centre"
-    caption: "Antalya Atatürk Cultural Centre"
-    alt: "Antalya Atatürk Cultural Centre, the event venue"
 photo_source: "https://www.petarpejcic.com/concerts/antalya"
 ---
 **Bruckner’ın Görkemli Dünyası** ("Bruckner's Magnificent World") is a concert by the **Antalya State Symphony Orchestra** (ADSO) in the **Aspendos Hall of Antalya's Atatürk Cultural Centre (AKM)** on **Friday 18 December 2026 at 20:30**. Biletinial also bills it as the orchestra's İsmet İnönü commemoration concert. We read the event page and the orchestra's venue list on 3 December 2026.

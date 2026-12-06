@@ -17,6 +17,14 @@ excerpt: "Veriko Tchumburidze and four players open the Antalya Chamber Music Fe
 tagline: "The festival's opening night in Kaleiçi: one Romantic piano quintet, five players and a small hall."
 admission_note: "On 23 November 2026 Biletinial's event page showed a starting price of ₺1,232, while its Re22 venue listing showed ₺1,100 for the same concert; no other price bands were shown. Age limit 8+. Biletinial's rules: unused tickets can't be refunded or changed; if you can't attend, contact Biletinial at least 48 hours before the start; the organiser may change the seating; ID is checked for age-limited and discounted tickets; late arrivals are not guaranteed entry."
 verification_note: "Biletinial's event page shows one Antalya session: summary '05 December – 05 December', month heading 'December 2026', session line 'Antalya Saturday · 20:00'. 5 December 2026 is a Saturday. The festival pass page shows the same session ('Aralık 2026', 'Antalya Cumartesi · 20:00'); the Re22 venue listing shows '5 Aralık' without a year. The event page names the five players, the work (Op. 81) and the organiser, Re22 Kültür Sanat. No cancellation or sold-out notice was shown. Checked 23 November 2026."
+photos_official:
+  - src: "/images/uploads/venue-bir-basyapit-dvorak-2026-12-05-muratpasa-r01.jpg"
+    alt: "Festival poster for Bir Başyapıt: Dvořák on 5 December 2026 at Re22 Kültür Sanat, with the performer list and a smiling violinist holding her instrument."
+    caption: "Concert poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/en-tr/music/bir-basyapit-dvoak?cinemaBranchId=13605"
+    label: "Event announcement image"
+photo_source: "https://biletinial.com/en-tr/music/bir-basyapit-dvoak?cinemaBranchId=13605"
 ---
 **Bir Başyapıt: Dvořák** ("A Masterpiece: Dvořák") opens the second International Antalya Chamber Music Festival at **Re22 Kültür Sanat** in Kaleiçi on **Saturday 5 December 2026 at 20:00**. One work fills the evening: **Antonín Dvořák's Piano Quintet No. 2 in A major, Op. 81**.
 

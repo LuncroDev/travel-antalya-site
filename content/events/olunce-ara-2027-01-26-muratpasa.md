@@ -18,12 +18,18 @@ tagline: "A two-hander comedy about infidelity and forgiveness, on a one-night s
 admission_note: "On 21 November 2026 Biletinial listed four price bands for the Antalya date: 950 TL, 1,200 TL (category 2), 1,450 TL (category 1) and 1,650 TL (VIP). The play is for ages 15 and up. Biletinial says tickets not used on the day and time are void and can't be refunded or changed, and that for events linked to Anıl Medya tickets are refunded only for health problems backed by a medical report. ID is checked at the venue for age-limited and discounted tickets, and Biletinial is not responsible for admitting latecomers."
 verification_note: "Biletinial's event page lists one Antalya session in its January 2027 calendar: day 26, 'Antalya Salı 2027 · 20:30' at Antalya Türkan Şoray Kültür Merkezi; 26 January 2027 is a Tuesday. Biletinial's Antalya theatre list also shows '26 Ocak 2027' at the same venue from ₺950. The event page gives the credits, '80 dakika' and a 15+ age limit; the venue page gives the address. No cancellation or sold-out notice was shown. Checked 21 November 2026."
 photos_official:
+  - src: "/images/uploads/venue-olunce-ara-2027-01-26-muratpasa-r01.jpg"
+    alt: "Ölünce Ara poster on a lime-green background: Murat Ergür wrapped in cling film beside Pamela in black leather, holding a red rotary telephone."
+    caption: "The Ölünce Ara poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/olunce-ara"
+    label: "Event announcement image"
   - src: "/images/uploads/event-turkan-soray-kultur-merkezi.webp"
+    alt: "Aerial view of the Türkan Şoray Kültür Merkezi in Muratpaşa, the event venue"
+    caption: "Türkan Şoray Kültür Merkezi, Muratpaşa"
     credit: "muratpasa-bld.gov.tr"
     source: "https://muratpasa-bld.gov.tr/haber/4876/muratpasa-ya-mimarlik-odulu"
     label: "Venue photo · Türkan Şoray Kültür Merkezi"
-    caption: "Türkan Şoray Kültür Merkezi, Muratpaşa"
-    alt: "Aerial view of the Türkan Şoray Kültür Merkezi in Muratpaşa, the event venue"
 photo_source: "https://muratpasa-bld.gov.tr/haber/4876/muratpasa-ya-mimarlik-odulu"
 ---
 **Ölünce Ara** ("Call Me When You're Dead") is a Turkish comedy starring **Pamela** and **Murat Ergür**. It plays **Türkan Şoray Kültür Merkezi** in Muratpaşa on **Tuesday 26 January 2027 at 20:30**. The play is in Turkish.

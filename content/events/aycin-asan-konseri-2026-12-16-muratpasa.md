@@ -15,6 +15,26 @@ excerpt: "Ayçin Asan Konseri: a concert at The Bar Kaleiçi, 2026-12-16 at 22:0
 tagline: "Ayçin Asan Konseri: a concert at The Bar Kaleiçi, 2026-12-16 at 22:00."
 time_display: "22:00"
 verification_note: "Date, start time and venue were read from the event's own Bubilet page on 23 November 2026 (listed as Wednesday 2026-12-16, 22:00 local time). End time, running time and seating plan were not verified. Check the linked source before travel."
+photos_official:
+  - src: "/images/uploads/venue-aycin-asan-konseri-2026-12-16-muratpasa-r01.jpg"
+    alt: "Ayçin Asan sings into a microphone in a shimmering gold long-sleeved dress, eyes closed and one hand outstretched, amid stage smoke and blue light."
+    caption: "Ayçin Asan in concert"
+    credit: "cdn.bubilet.com.tr"
+    source: "https://cdn.bubilet.com.tr/files/Etkinlik/aycin-asan-konseri-74745.png"
+    label: "Artist promo photo"
+  - src: "/images/uploads/venue-aycin-asan-konseri-2026-12-16-muratpasa-r02.jpg"
+    alt: "A singer with slicked-back platinum hair sings into a stand microphone in a leopard-print dress, lit purple and blue by stage spotlights."
+    caption: "Live on stage"
+    credit: "jjticketingstorage.blob.core.windows.net"
+    source: "https://jjticketingstorage.blob.core.windows.net/content/9ae65418-abc6-4ae2-bda5-d11da64f328a.jpg"
+    label: "Artist promo photo"
+  - src: "/images/uploads/venue-aycin-asan-konseri-2026-12-16-muratpasa-r03.jpg"
+    alt: "Black-and-white stage shot of Ayçin Asan in a sequined top singing into a handheld microphone, her long ponytail swinging against a dotted LED backdrop."
+    caption: "Ayçin Asan on stage"
+    credit: "cdn.bubilet.com.tr"
+    source: "https://cdn.bubilet.com.tr/files/Etkinlik/aycin-asan-konseri--97764.jpg"
+    label: "Artist promo photo"
+photo_source: "https://cdn.bubilet.com.tr/files/Etkinlik/aycin-asan-konseri-74745.png"
 ---
 Ayçin Asan Konseri: a concert at The Bar Kaleiçi, 2026-12-16 at 22:00.
 

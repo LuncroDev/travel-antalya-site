@@ -19,6 +19,16 @@ photos_official:
   - src: "/images/uploads/venue-limak-limra-hotel-resort-p02.webp"
   - src: "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/GENEL+ALAN1-1920w.jpg"
   - src: "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/RESTAURANT1-2880w.jpg"
+  - src: "/images/uploads/venue-limak-limra-hotel-resort-r01.jpg"
+    alt: "Stepped brick hotel building with balconies beside a long pool and palm gardens, with a beach, boats on the sea and mountains in the distance."
+    caption: "The hotel and beach"
+    credit: "limakhotels.com"
+    source: "https://www.limakhotels.com/limra"
+  - src: "/images/uploads/venue-limak-limra-hotel-resort-r02.jpg"
+    alt: "Shallow round indoor pool on a dark marble floor, with white plastic chairs along floor-to-ceiling glass walls looking into the lit hotel interior."
+    caption: "The indoor pool"
+    credit: "limakhotels.com"
+    source: "https://www.limakhotels.com/limra"
 photo_source: "https://www.limakhotels.com/limra"
 ---
 A family resort in the Kemer region where the coast meets the mountain landscape. Limak describes large green grounds and an ultra-all-inclusive concept, making it a resort-based option rather than a town-centre hotel.

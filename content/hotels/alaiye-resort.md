@@ -16,7 +16,8 @@ booking_note: İncekum is not Alanya’s town centre. Confirm transfer arrangeme
 photos_official:
   - src: "/images/uploads/venue-alaiye-resort-p01.webp"
   - src: "/images/uploads/venue-alaiye-resort-p02.webp"
-  - src: "https://www.alaiyeresorthotel.com/content/opt/restoran-d-0515366130f73290c11.70313667.jpeg"
+  - src: "/images/uploads/venue-alaiye-resort-r01.jpg"
+    source: "https://www.alaiyeresorthotel.com/en"
   - src: "https://www.alaiyeresorthotel.com/content/files/eg-lence-1-386176a3285e0b8bdb3.61423927.jpg"
 photo_source: "https://www.alaiyeresorthotel.com/en"
 ---

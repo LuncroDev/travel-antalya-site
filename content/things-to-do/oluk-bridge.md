@@ -12,6 +12,13 @@ seo_description: "Oluk Bridge (Oluk Köprü) in Köprülü Canyon: a single-arch
 source_url: "https://www.ktb.gov.tr/EN-99777/antalya---koprulu-canyon-national-park.html"
 source_urls: ["https://www.ktb.gov.tr/EN-99777/antalya---koprulu-canyon-national-park.html","https://www.ktb.gov.tr/EN-99424/antalya-koprucay-river.html","https://antalya.ktb.gov.tr/TR-317582/selge.html","https://antalya.ktb.gov.tr/Eklenti/8695,617-dundenbuguneantalya-1cilt-manavgatpdf.pdf?0=&_tag1=213D08237CF4E319F1E8A8F84F62E2B75DFF3B8D","https://goturkiye.com/blog/10-historic-bridges-across-anatolia","https://gorivers.goturkiye.com/rivers-mediterranean-turkiye","https://www.manavgat.bel.tr/gezi-rehberi","https://kulturenvanteri.com/yer/oluklu-kopru/","https://kulturenvanteri.com/en/yer/koprulu-kanyon-bugrum-koprusu/","https://en.wikipedia.org/wiki/Eurymedon_Bridge_(Selge)","https://en.wikipedia.org/wiki/K%C3%B6pr%C3%BCl%C3%BC_Canyon","https://en.wikipedia.org/wiki/List_of_bridges_in_Turkey"]
 last_checked: "2026-12-05"
+photos_official:
+  - src: "/images/uploads/venue-oluk-bridge-r01.jpg"
+    alt: "Single-arch stone bridge spanning a narrow limestone gorge high above a calm turquoise river, with trees clinging to the cliffs under a blue sky."
+    caption: "The bridge over the canyon"
+    credit: "easyvoyage.com"
+    source: "https://www.easyvoyage.com/news/article-16202"
+photo_source: "https://www.easyvoyage.com/news/article-16202"
 ---
 Oluk Bridge (Oluk Köprü) is a single-arch Roman bridge over the Köprüçay river in Köprülü Canyon National Park, in Manavgat district. It stands on the ancient route between the coast and the mountain city of Selge, and the modern road to Selge still crosses it. Beginners' rafting trips usually start here. You will also see it called Oluklu Köprü, or the Eurymedon Bridge after the river's ancient name. On 5 December 2026 we read the culture ministry, the Antalya culture and tourism directorate, GoTürkiye and Manavgat Municipality, with Wikipedia and the Kültür Envanteri heritage inventory for background.
 

@@ -19,6 +19,11 @@ photos_official:
   - src: "/images/uploads/venue-seraser-fine-dining-p02.webp"
   - src: "https://framerusercontent.com/images/emvdNYNXbfClsId6omZdgvSKw.webp?width=4000&height=2709"
   - src: "https://framerusercontent.com/images/DvclPURgSZoRYFwB3KbIF1EVk.webp?width=2250&height=2813"
+  - src: "/images/uploads/venue-seraser-fine-dining-r01.jpg"
+    alt: "Long dining table with white cloths, place settings and glasses, lit by a row of gold cordless lamps in a dimly lit room."
+    caption: "A long table set for dinner"
+    credit: "seraserrestaurant.com"
+    source: "https://www.seraserrestaurant.com/en/"
 photo_source: "https://www.seraserrestaurant.com/en/"
 ---
 Seraser occupies a historic residence in Antalya’s old town. Its current culinary story emphasizes ingredients from the Taurus Mountains, Mediterranean fisheries and Anatolian producers, moving beyond its earlier international focus.

@@ -15,7 +15,8 @@ booking_note: "Check the exact hotel location and seasonal waterpark operation b
 photos_official:
   - src: "/images/uploads/venue-side-star-resort-p01.webp"
   - src: "/images/uploads/venue-side-star-resort-p02.webp"
-  - src: "https://www.sidestarhotels.com/storage/rooms/January2026/HvC0LpdwEnM50GKEsBab-medium.webp"
+  - src: "/images/uploads/venue-side-star-resort-r01.jpg"
+    source: "https://travel-antalya.com/hotels/side-star-resort/"
   - src: "https://www.sidestarhotels.com/storage/dinings/January2026/sQYJ2zVaPo139P4MWIbZ-medium.webp"
 photo_source: "https://www.sidestarhotels.com/resort/en/activity/beach-and-pools"
 seo_title: "Side Star Resort Antalya: Waterpark Hotel Guide"

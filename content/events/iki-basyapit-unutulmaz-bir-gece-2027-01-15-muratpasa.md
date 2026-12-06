@@ -18,12 +18,18 @@ tagline: "Dvořák's Cello Concerto and Mussorgsky's Pictures at an Exhibition, 
 admission_note: "On 3 December 2026 Biletinial's event page listed 'Tam' (full price) at ₺430.01 and 'İndirimli' (discounted) at ₺355.01, plus a 'Başlangıç Fiyatı' (starting price) of ₺215.01 that matches no named category; the orchestra's Biletinial venue list also showed ₺215. A pop-up on the page asks for the first eight digits of a bank card to join a pre-sale ('Bu ön satışa katılmak için kartınızın ilk 8 hanesini giriniz') but doesn't say which cards qualify; DenizBank is named as main sponsor. Children aged six and under are not admitted and everyone over six needs a ticket ('6 yaş ve altı çocuklar etkinliğe alınmamaktadır'). Latecomers are let in only during applause ('yalnızca alkış arasında') and shown to seats where they won't disturb others; food and drink are not allowed in the hall; seats can't be changed during the concert; anyone who leaves may return only during applause; and the orchestra may change the time, date, hall or programme. The event page prints no refund terms, only a link to Biletinial's general cancellation, refund and exchange page, which we did not open. No running time or interval is published."
 verification_note: "Biletinial's event page shows the month heading 'Ocak 2027' ('1 seans') with the session line 'OCA 15 · Antalya Cuma 2027 · 20:30' at 'A K M Aspendos Salonu', organiser 'Antalya Devlet Senfoni Orkestrası & DenizBank Konserleri', from ₺215.01, with no İptal, Ertelendi or Tükendi label; the summary reads 'Antalya'da 1 seans · 15 Ocak – 15 Ocak'. The description repeats 'Tarih: 15 Ocak 2027 Cuma', 'Saat: 20.30' and 'Yer: Atatürk Kültür Merkezi Aspendos Salonu', and names 'Şef: Michał NESTEROWICZ', 'Viyolonsel: Maximilian HORNUNG' and the programme 'A. Dvořák: Viyolonsel Konçertosu, Op. 104' and 'M. Mussorgsky: Bir Sergiden Tablolar'. 15 January 2027 is a Friday, matching 'Cuma'. Biletinial's Antalya Devlet Senfoni Orkestrası venue page lists the concert on '15 Ocak 2027' from ₺215. Hornung's biography is from his management's page (Intermusica), which does not mention Antalya. Checked 3 December 2026."
 photos_official:
+  - src: "/images/uploads/venue-iki-basyapit-unutulmaz-bir-gece-2027-01-15-muratpasa-r01.jpg"
+    alt: "Orchestra poster featuring conductor Michał Nesterowicz in a white shirt and cellist Maximilian Hornung holding his cello, with the 15 January 2027 AKM date."
+    caption: "The concert poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/muzik/iki-basyapit-unutulmaz-bir-gece-adso?cinemaBranchId=700"
+    label: "Event announcement image"
   - src: "/images/uploads/event-antalya-ataturk-kultur-merkezi.webp"
+    alt: "Antalya Atatürk Cultural Centre, the event venue"
+    caption: "Antalya Atatürk Cultural Centre"
     credit: "petarpejcic.com"
     source: "https://www.petarpejcic.com/concerts/antalya"
     label: "Venue photo · Antalya Atatürk Cultural Centre"
-    caption: "Antalya Atatürk Cultural Centre"
-    alt: "Antalya Atatürk Cultural Centre, the event venue"
 photo_source: "https://www.petarpejcic.com/concerts/antalya"
 ---
 **İki Başyapıt, Unutulmaz Bir Gece** ("Two Masterpieces, One Unforgettable Night") brings the cellist **Maximilian Hornung** to the **Antalya State Symphony Orchestra** (ADSO), with **Michał Nesterowicz** conducting. It plays the **Aspendos Hall of Antalya's Atatürk Cultural Centre (AKM)** on **Friday 15 January 2027 at 20:30**. We read Biletinial's event page, the orchestra's venue list and Hornung's management page on 3 December 2026.

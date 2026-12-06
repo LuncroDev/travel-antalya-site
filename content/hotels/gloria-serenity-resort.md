@@ -17,7 +17,8 @@ booking_note: Ask which Gloria facilities, restaurants and golf benefits your sp
 photos_official:
   - src: "/images/uploads/venue-gloria-serenity-resort-p01.webp"
   - src: "/images/uploads/venue-gloria-serenity-resort-p02.webp"
-  - src: "https://www.gloria.com.tr/media/klinynue/gloria-serenity-resort-presidential-villa.jpg"
+  - src: "/images/uploads/venue-gloria-serenity-resort-r01.jpg"
+    source: "https://travel-antalya.com/hotels/gloria-serenity-resort/"
   - src: "https://www.gloria.com.tr/media/3rykpplz/serenity-list-photo.jpg"
 photo_source: "https://www.gloria.com.tr/en/hotels/gloria-serenity-resort/"
 ---

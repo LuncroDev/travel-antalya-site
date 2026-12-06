@@ -18,12 +18,18 @@ tagline: "Aziz Nesin's two-hander about a pair of circus acrobats, their shared 
 admission_note: "On 27 November 2026 Biletinial's event page sold the Antalya session from ₺1,096, with category 1 seats at ₺1,315, while the Konyaaltı venue list showed ₺1,000 — compare before you buy. Running time 70 minutes; age limit 13+. The play is in Turkish, with no surtitles mentioned."
 verification_note: "Biletinial's event page shows one session under the month heading 'Ocak 2027': day 24, 'Antalya Pazar 2027 · 20:00' at Antalya Konyaaltı Nazım Hikmet Kültür Merkezi, organised by F Prodüksiyon, with no cancelled, postponed or sold-out label. 24 January 2027 is a Sunday. Biletinial's Konyaaltı venue page also lists '24 Ocak 2027'. Credits from the event page: Aziz Nesin (writer), Fatih Çağırtekin (director), Ceyhun Yağmurlar (dramaturg), Ece Yaşar (choreographer), Gözde Mutluer (visual director), Orkun Pınar (lighting), Elif Öner (costumes). Checked 27 November 2026."
 photos_official:
+  - src: "/images/uploads/venue-tut-elimden-rovni-2027-01-24-konyaalti-r01.jpg"
+    alt: "Tut Elimden Rovni poster: an actress in a red dress and pale stage make-up stretches her arms up beneath circus rigging, with cast names above."
+    caption: "The Tut Elimden Rovni poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/tut-elimden-rovni-tiyatro?cinemaBranchId=17215"
+    label: "Event announcement image"
   - src: "/images/uploads/event-nazim-hikmet-kongre-merkezi.webp"
+    alt: "Konyaaltı Nazım Hikmet Congress Centre, the event venue"
+    caption: "Konyaaltı Nazım Hikmet Congress Centre"
     credit: "biletimgo.com"
     source: "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966"
     label: "Venue photo · Konyaaltı Nazım Hikmet Congress Centre"
-    caption: "Konyaaltı Nazım Hikmet Congress Centre"
-    alt: "Konyaaltı Nazım Hikmet Congress Centre, the event venue"
 photo_source: "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966"
 ---
 **Tut Elimden Rovni** ("Hold My Hand, Rovni") is a stage version of a play by **Aziz Nesin**, one of Türkiye's best-known satirists. F Prodüksiyon brings it to the **Konyaaltı Belediyesi Nazım Hikmet Fuar ve Kongre Merkezi** on **Sunday 24 January 2027 at 20:00**.

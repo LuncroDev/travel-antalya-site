@@ -18,6 +18,16 @@ photos_official:
   - src: "/images/uploads/venue-rixos-sungate-p02.webp"
   - src: "https://www.ahstatic.com/photos/b1k1_ho_00_p_2048x1536.jpg"
   - src: "https://www.ahstatic.com/photos/b1k1_ho_02_p_2048x1536.jpg"
+  - src: "/images/uploads/venue-rixos-sungate-r01.jpg"
+    alt: "Top-down aerial view of hotel buildings, blue pools and gardens beside a sandy beach, with a pier and a stone breakwater reaching into turquoise water."
+    caption: "The beach and piers from above"
+    credit: "all.accor.com"
+    source: "https://all.accor.com/hotel/B1K1/index.en.shtml"
+  - src: "/images/uploads/venue-rixos-sungate-r02.jpg"
+    alt: "Overhead drone view of a long white-canopied pier extending from a sandy beach lined with sunbeds into clear blue-green sea."
+    caption: "The pier from above"
+    credit: "all.accor.com"
+    source: "https://all.accor.com/hotel/B1K1/index.en.shtml"
 photo_source: "https://all.accor.com/hotel/B1K1/index.en.shtml"
 ---
 A large resort in Beldibi on the Kemer coast, between the sea and mountain landscapes.

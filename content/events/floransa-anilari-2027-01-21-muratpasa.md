@@ -17,6 +17,14 @@ excerpt: "Tchaikovsky's Souvenir de Florence with Cihat Aşkın, Gözde Yaşar a
 tagline: "A string sextet closing night in Kaleiçi: Tchaikovsky's Florence souvenir, played by six string players."
 admission_note: "On 22 November 2026 Biletinial's event page showed a starting price of ₺1,232, while its venue listing showed ₺1,100 for the same concert; the full price bands did not load. Age limit 8+. Biletinial's rules: unused tickets can't be refunded or changed, changes are at the organiser's discretion, ID is checked for age-limited and discounted tickets, and late arrivals are not guaranteed entry."
 verification_note: "Biletinial's event page shows one Antalya session: month heading 'Ocak 2027', session line 'Antalya Perşembe 2027 · 20:00', '21 Ocak – 21 Ocak'. 21 January 2027 is a Thursday. The Re22 venue listing on Biletinial also shows '21 Ocak 2027'. The event page names the six players, the work and the organiser (Re22 Kültür Sanat) and calls it the festival's closing concert. No cancellation or sold-out notice was shown. Checked 22 November 2026."
+photos_official:
+  - src: "/images/uploads/venue-floransa-anilari-2027-01-21-muratpasa-r01.jpg"
+    alt: "Festival poster for Floransa Anıları on 21 January 2027 at Re22, a Tchaikovsky programme with Cihat Aşkın and Cameratalia, showing a violinist in a dark suit."
+    caption: "Concert poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/muzik/floransa-anilari-cihat-askin-gozde-yasar-ve-cameratalia?cinemaBranchId=13605"
+    label: "Event announcement image"
+photo_source: "https://biletinial.com/tr-tr/muzik/floransa-anilari-cihat-askin-gozde-yasar-ve-cameratalia?cinemaBranchId=13605"
 ---
 **Floransa Anıları** ("Souvenir de Florence") is the closing concert of the second International Antalya Chamber Music Festival, at **Re22 Kültür Sanat** in Kaleiçi on **Thursday 21 January 2027 at 20:00**. The whole evening is built around one work: **Tchaikovsky's *Souvenir de Florence***, written for string sextet.
 

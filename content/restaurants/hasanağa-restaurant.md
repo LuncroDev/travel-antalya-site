@@ -24,6 +24,11 @@ photos_official:
   - src: "https://medya.barobirlik.org.tr/BaroWebSite/Banner/7/1-baronet.jpg"
   - src: "https://medya.barobirlik.org.tr/BaroWebSite/Banner/7/3-20200720-115041_222.jpg"
   - src: "https://medya.barobirlik.org.tr/BaroWebSite/Banner/7/sag-yapayhesap.jpg"
+  - src: "/images/uploads/venue-hasanaga-restaurant-r01.jpg"
+    alt: "Garden restaurant under a canopy of vines and trees, with tables in beige cloths, wicker chairs on green matting and a glazed dining room behind."
+    caption: "The garden under the vines"
+    credit: "mekanlar.com"
+    source: "https://mekanlar.com/mekan/hasanaga-restaurant-barbaros-antalya"
 photo_source: "https://www.antalyabarosu.org.tr/Detay/karma-kalec-restoran-309000"
 ---
 Hasanağa’s restaurant-hosted Eatbu page identifies a Turkish restaurant at Mescit Sokak No:15 in Kaleiçi, serving fish and grills. A more recent Antalya Bar Association listing dated 23 July 2025 names the same address Karma Kaleiçi Restoran and refers to it as Hasanağa Karma. These sources establish the location but leave the current operating name and continuity unresolved.

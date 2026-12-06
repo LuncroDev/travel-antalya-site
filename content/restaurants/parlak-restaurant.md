@@ -17,7 +17,8 @@ michelin_note: No verified Michelin distinction for this Antalya venue in the 20
 photos_official:
   - src: "/images/uploads/venue-parlak-restaurant-p01.webp"
   - src: "/images/uploads/venue-parlak-restaurant-p02.webp"
-  - src: "https://www.parlakrestaurant.com/wp-content/uploads/2023/06/Yaprak-cigeri-tavuk-cigeri.jpg"
+  - src: "/images/uploads/venue-parlak-restaurant-r01.jpg"
+    source: "https://travel-antalya.com/restaurants/parlak-restaurant/"
 photo_source: "https://www.parlakrestaurant.com/"
 ---
 Founded in 1954, Parlak is set inside the historic Zincirli Han near Antalya’s clock tower. Its official site lists Turkish pot dishes, meze, charcoal-grilled chicken, meat and fish.

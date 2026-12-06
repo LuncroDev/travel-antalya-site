@@ -18,7 +18,8 @@ michelin_note: No verified Michelin distinction for this Antalya venue in the 20
 photos_official:
   - src: "/images/uploads/venue-ravza-restaurant-p01.webp"
   - src: "/images/uploads/venue-ravza-restaurant-p02.webp"
-  - src: "https://www.ravzarestaurant.com/wp-content/uploads/2021/05/huluklu-corba-950x634.jpg"
+  - src: "/images/uploads/venue-ravza-restaurant-r01.jpg"
+    source: "https://www.ravzarestaurant.com/"
   - src: "https://www.ravzarestaurant.com/wp-content/uploads/2021/05/alanya-sealight-950x633.webp"
 photo_source: "https://www.ravzarestaurant.com/"
 ---

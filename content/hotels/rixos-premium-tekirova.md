@@ -18,6 +18,16 @@ photos_official:
   - src: "/images/uploads/venue-rixos-premium-tekirova-p02.webp"
   - src: "https://www.ahstatic.com/photos/b1j3_ho_00_p_2048x1536.jpg"
   - src: "https://www.ahstatic.com/photos/b1j3_ho_02_p_2048x1536.jpg"
+  - src: "/images/uploads/venue-rixos-premium-tekirova-r01.jpg"
+    alt: "Aerial view of the main hotel buildings around a large free-form pool, with rows of beach loungers in front and a forested mountain rising behind."
+    caption: "The main pool and buildings"
+    credit: "all.accor.com"
+    source: "https://all.accor.com/hotel/B1J3/index.en.shtml"
+  - src: "/images/uploads/venue-rixos-premium-tekirova-r02.jpg"
+    alt: "Aerial view of a seaside resort with red-roofed villa blocks, tennis courts and white hotel buildings among pine trees, with the sea and distant hills behind."
+    caption: "Villas and tennis courts"
+    credit: "all.accor.com"
+    source: "https://all.accor.com/hotel/B1J3/index.en.shtml"
 photo_source: "https://all.accor.com/hotel/B1J3/index.en.shtml"
 ---
 A Rixos resort in Tekirova, south of Kemer, with a Mediterranean and Taurus mountain setting. The official listing includes family-focused resort facilities and a Land of Legends access concept.

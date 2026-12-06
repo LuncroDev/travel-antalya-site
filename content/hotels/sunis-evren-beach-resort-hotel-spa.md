@@ -18,7 +18,8 @@ photos_official:
   - src: "/images/uploads/venue-sunis-evren-beach-resort-hotel-spa-p01.webp"
   - src: "/images/uploads/venue-sunis-evren-beach-resort-hotel-spa-p02.webp"
   - src: "https://evrenbeachresort.com/wp-content/uploads/2024/12/RiECQ80Nj6cJ-700x467.jpg"
-  - src: "https://evrenbeachresort.com/wp-content/uploads/2019/08/juhAanwbdkEY.jpg"
+  - src: "/images/uploads/venue-sunis-evren-beach-resort-hotel-spa-r01.jpg"
+    source: "https://evrenbeachresort.com/"
 photo_source: "https://evrenbeachresort.com/"
 ---
 The Evren Beach property is Sunis's Evrenseki resort, distinct from its Kumköy hotel. Its beach-resort and spa identity suits a base west of ancient Side.

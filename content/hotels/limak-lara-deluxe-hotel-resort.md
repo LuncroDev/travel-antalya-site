@@ -19,6 +19,16 @@ photos_official:
   - src: "/images/uploads/venue-limak-lara-deluxe-hotel-resort-p02.webp"
   - src: "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/Restorant-1920w.jpg"
   - src: "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/Alacarte-1920w.jpg"
+  - src: "/images/uploads/venue-limak-lara-deluxe-hotel-resort-r01.jpg"
+    alt: "Lobby lounge with grey sofas around wooden tables, large ring-shaped pendant lights and purple seating near tall windows looking out to the pool."
+    caption: "The lobby lounge"
+    credit: "limakhotels.com"
+    source: "https://www.limakhotels.com/lara"
+  - src: "/images/uploads/venue-limak-lara-deluxe-hotel-resort-r02.jpg"
+    alt: "Bright restaurant with teal velvet chairs, tables laid with white napkins, dark wooden columns and tall windows along the walls."
+    caption: "The main restaurant"
+    credit: "limakhotels.com"
+    source: "https://www.limakhotels.com/lara"
 photo_source: "https://www.limakhotels.com/lara"
 ---
 Limak's Lara hotel uses an Asian-influenced design and advertises all-inclusive holiday concepts. The property is in Kemerağzı on the Lara–Kundu coast, rather than in Antalya's old town.

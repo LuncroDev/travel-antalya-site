@@ -17,12 +17,11 @@ photos_official:
   - src: "/images/uploads/venue-simge-kitchen-cirali-1.jpg"
     alt: "A pizza on a peel at the mouth of a wood-fired oven with flames behind"
     caption: "A pizza going into the wood-fired oven"
-  - src: "/images/uploads/venue-simge-kitchen-cirali-2.jpg"
-    alt: "A bartender garnishing an amber cocktail with tweezers at a bar lined with bottles"
-    caption: "Cocktails at the bar"
-  - src: "/images/uploads/venue-simge-kitchen-cirali-3.jpg"
-    alt: "A coffee cocktail topped with foam and three beans, resting on a wooden chair arm in front of a cactus"
-    caption: "A coffee cocktail on the terrace"
+  - src: "/images/uploads/venue-simge-kitchen-cirali-r01.jpg"
+    alt: "Garden bar under a vine-covered pergola with woven rattan lampshades, high wooden tables and stools, cacti along a white wall and a round SİMGE sign"
+    caption: "The garden bar"
+    credit: "dynamic-media-cdn.tripadvisor.com"
+    source: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/58/45/64/caption.jpg?h=1100&s=1&w=1100"
 photo_source: "https://www.simgekitchen.com/"
 ---
 Simge Kitchen is a restaurant and cocktail bar in Çıralı, the beach village beside the ruins of Olympos. It sells itself on three things: pizzas baked over a wood fire, plates of its own design, and cocktails, with music treated as part of the evening. The address on the site is simply Çıralı No:25, Kemer; the ministry places the neighbouring Olympos site in Kumluca district, so you'll see both names on maps. The footer still carries a template copyright line, but the site's blog posts are dated June and August 2026, and the whole menu is priced in lira.

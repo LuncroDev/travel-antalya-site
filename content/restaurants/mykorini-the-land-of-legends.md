@@ -14,9 +14,11 @@ excerpt: "MykOrini at The Land of Legends, Kadriye: Greek meze and seafood, sirt
 booking_note: "Book through the online form or WhatsApp +90 507 634 08 34. The dress code is 'elegant', and New Year's Eve, Valentine's Day and public holidays need pre-payment."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:
-  - src: "/images/uploads/venue-mykorini-the-land-of-legends-1.jpg"
-    alt: "Two diners clinking glasses over a white marble table of meze, grilled octopus, fish and a lamb dish"
-    caption: "Meze, octopus and a toast"
+  - src: "/images/uploads/venue-mykorini-the-land-of-legends-r01.jpg"
+    alt: "White Aegean-style dining room with blue cushioned banquettes and suspended light fittings, seen through an arch framed by pink bougainvillea"
+    caption: "The dining room through bougainvillea"
+    credit: "mykorini.com"
+    source: "https://www.mykorini.com/antalya/home"
 photo_source: "https://www.mykorini.com/antalya/events"
 ---
 MykOrini is a Greek island-themed restaurant at The Land of Legends, the theme-park complex in Kadriye, Belek. The address is Kadriye Mahallesi, Atatürk Caddesi No. 515/1. SWOT Hospitality runs it, and its menus are dated October 2026. Some page titles on the site still mention Istanbul, so make sure you are reading the Antalya pages.

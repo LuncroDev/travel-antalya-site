@@ -17,6 +17,14 @@ excerpt: "Violist Marc Sabbah joins Olgu Kızılay and friends for string quinte
 tagline: "Two viola quintets on a Tuesday night in Kaleiçi, the second concert of the Antalya Chamber Music Festival."
 admission_note: "On 23 November 2026 Biletinial's event page showed a starting price of ₺1,232, while its Re22 venue listing showed ₺1,100 for the same concert; the full price bands were not shown. Age limit 8+. Biletinial's rules: unused tickets can't be refunded or changed; if you can't attend, contact Biletinial at least 48 hours before the start; the organiser may change the seating; ID is checked for age-limited and discounted tickets; late arrivals are not guaranteed entry."
 verification_note: "Biletinial's event page shows one Antalya session: summary '22 December – 22 December', month heading 'December 2026', session line 'Antalya Tuesday · 20:00'. 22 December 2026 is a Tuesday. The Re22 venue listing on Biletinial shows '22 Aralık' without a year. The event page names the five players, both works with opus numbers and the organiser, Re22 Kültür Sanat. No cancellation or sold-out notice was shown. Checked 23 November 2026."
+photos_official:
+  - src: "/images/uploads/venue-romantizmin-iki-ustasi-2026-12-22-muratpasa-r01.jpg"
+    alt: "Festival poster for Romantizmin İki Ustası on 22 December 2026 at Re22, a Mendelssohn and Brahms programme, with a portrait of a dark-haired musician."
+    caption: "Concert poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/en-tr/music/romantizmin-iki-ustasi-marc-sabbah-ile-mendelssohn-ve-brahms?cinemaBranchId=13605"
+    label: "Event announcement image"
+photo_source: "https://biletinial.com/en-tr/music/romantizmin-iki-ustasi-marc-sabbah-ile-mendelssohn-ve-brahms?cinemaBranchId=13605"
 ---
 **Romantizmin İki Ustası** ("Two Masters of Romanticism") brings violist **Marc Sabbah** to **Re22 Kültür Sanat** in Kaleiçi on **Tuesday 22 December 2026 at 20:00**. It is the second of five concerts in the second International Antalya Chamber Music Festival, and it pairs two string quintets written for two violas.
 

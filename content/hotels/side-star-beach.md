@@ -15,7 +15,8 @@ booking_note: "Ask about the room outlook and the walking route to the ancient t
 photos_official:
   - src: "/images/uploads/venue-side-star-beach-p01.webp"
   - src: "/images/uploads/venue-side-star-beach-p02.webp"
-  - src: "https://www.sidestarhotels.com/storage/rooms/July2026/kqnFZfugpL5AyYK0SjXs-medium.webp"
+  - src: "/images/uploads/venue-side-star-beach-r01.jpg"
+    source: "https://travel-antalya.com/hotels/side-star-beach/"
   - src: "https://www.sidestarhotels.com/storage/dinings/July2026/u9cI9csQJEoxVzEMIAL5-medium.webp"
 photo_source: "https://www.sidestarhotels.com/beach/en/activity/beach-and-pools"
 ---

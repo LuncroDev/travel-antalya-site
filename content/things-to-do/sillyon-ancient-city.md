@@ -13,6 +13,13 @@ featured: false
 source_url: "https://www.pau.edu.tr/sillyon/en/sayfa/sightseeing-route"
 source_urls: ["https://www.pau.edu.tr/sillyon/en/sayfa/sightseeing-route","https://www.pau.edu.tr/sillyon/en/sayfa/location-and-transportation","https://www.pau.edu.tr/sillyon/en/sayfa/history-25","https://www.pau.edu.tr/sillyon/en/sayfa/2021-17","https://www.pau.edu.tr/sillyon/en/sayfa/2022-9","https://haber.pau.edu.tr/Haber/pau-arkeo-jeolojik-bir-park-olan-antik-kent-sillyonda","https://kulturenvanteri.com/en/yer/sillyon/","https://www.hurriyetdailynews.com/ancient-walls-of-sillyon-restored-220847"]
 last_checked: "2026-11-26"
+photos_official:
+  - src: "/images/uploads/venue-sillyon-ancient-city-r01.jpg"
+    alt: "Aerial view of a ruined ancient stone wall and tower on a scrubby, boulder-strewn hillside, with farmland visible beyond the edge of the plateau."
+    caption: "Ruined walls on the hillside"
+    credit: "matob.org"
+    source: "https://matob.org/"
+photo_source: "https://matob.org/"
 ---
 Sillyon (Silyon in Turkish) is an ancient city on a steep, flat-topped hill in the Serik district, between [Perge](/things-to-do/perge-ancient-city/) and [Aspendos](/things-to-do/aspendos-theatre/). It has no ticket office or visitor centre, and parts of it have slid off the hill in landslides. What remains is one of the most atmospheric ruin walks near Antalya: Hellenistic walls, a stadium at the foot of the cliffs and a medieval Turkish masjid on the summit. We used the Pamukkale University excavation team's own site, read on 26 November 2026.
 

@@ -16,8 +16,14 @@ booking_note: Compare the exact room and meal package rather than assuming every
 photos_official:
   - src: "/images/uploads/venue-calista-luxury-resort-p01.webp"
   - src: "/images/uploads/venue-calista-luxury-resort-p02.webp"
-  - src: "https://www.calista.com.tr/media/usnlnl2v/calista-luxury-resort-villa-leo-galeri3.jpg"
+  - src: "/images/uploads/venue-calista-luxury-resort-r01.jpg"
+    source: "https://www.calista.com.tr/en"
   - src: "https://www.calista.com.tr/media/2fvjxbvf/calista-luxury-resort-villa-leo-galeri4.jpg"
+  - src: "/images/uploads/venue-calista-luxury-resort-r02.jpg"
+    alt: "A curved two-storey villa with glass walls and balconies lit at dusk, beside a lit swimming pool with sunloungers and white umbrellas under trees."
+    caption: "Villa Leo at dusk"
+    credit: "calista.com.tr"
+    source: "https://www.calista.com.tr/en"
 photo_source: "https://www.calista.com.tr/en"
 ---
 A resort in Belek with a pine-woodland coastal setting, away from Antalya’s city centre.

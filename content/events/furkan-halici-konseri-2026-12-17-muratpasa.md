@@ -17,12 +17,19 @@ time_display: "21:00"
 admission_note: "Bubilet's page says some nights have an age limit and that ID may be checked."
 verification_note: "Date, start time and venue were read from the event's own Bubilet page on 23 November 2026 (listed as Thursday 2026-12-17, 21:00 local time). End time, running time and seating plan were not verified. Check the linked source before travel."
 photos_official:
+  - src: "/images/uploads/venue-furkan-halici-konseri-2026-12-17-muratpasa-r01.jpg"
+    alt: "Furkan Halıcı, bearded and in an open brown shirt, stands on a rocky shoreline in warm low sunlight with the sea behind him."
+    caption: "Furkan Halıcı"
+    credit: "bubilet.com.tr"
+    source: "https://www.bubilet.com.tr/izmir/etkinlik/furkan-halici-konseri-"
+    label: "Artist promo photo"
   - src: "/images/uploads/event-holly-stone-antalya.webp"
+    alt: "Holly Stone Performance Hall Antalya, the event venue"
+    caption: "Holly Stone Performance Hall Antalya"
     credit: "antalyacityzone.com"
     source: "https://antalyacityzone.com/en/antalya-city-guide/nightlife/holly-stone-performance-hall/142"
     label: "Venue photo · Holly Stone Performance Hall Antalya"
-    caption: "Holly Stone Performance Hall Antalya"
-    alt: "Holly Stone Performance Hall Antalya, the event venue"
+photo_source: "https://www.bubilet.com.tr/izmir/etkinlik/furkan-halici-konseri-"
 ---
 Furkan Halıcı Konseri: a concert at Holly Stone Performance Hall Antalya, 2026-12-17 at 21:00.
 

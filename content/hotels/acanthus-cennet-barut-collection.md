@@ -15,8 +15,17 @@ excerpt: A resort in Side offering a base for combining beach days with the area
 booking_note: Check the current meal concept, restaurant arrangements and route to the old town before booking.
 photos_official:
   - src: "/images/uploads/venue-acanthus-cennet-barut-collection-p01.webp"
-  - src: "/images/uploads/venue-acanthus-cennet-barut-collection-p02.webp"
   - src: "https://barutacanthuscennet.com/uploads/12-2025/achantus-cennet-barut-collection-ac-gorsel_1764667214.jpg"
+  - src: "/images/uploads/venue-acanthus-cennet-barut-collection-r01.jpg"
+    alt: "A long rectangular pool reflecting palm trees at dusk, lined on both sides by wooden decks with sunbeds and green parasols, with a lit pool bar beyond."
+    caption: "The main pool at dusk"
+    credit: "bayouacanthus.com"
+    source: "https://bayouacanthus.com/"
+  - src: "/images/uploads/venue-acanthus-cennet-barut-collection-r02.jpg"
+    alt: "A wide lawn with tall palm trees at sunset, beyond which a row of closed parasols lines the beach in front of a calm sea."
+    caption: "Palm garden by the beach"
+    credit: "bayouacanthus.com"
+    source: "https://bayouacanthus.com/"
 photo_source: "https://barutacanthuscennet.com/en"
 ---
 A resort in Side offering a base for combining beach days with the area’s ancient-town heritage.

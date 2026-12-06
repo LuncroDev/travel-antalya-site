@@ -16,7 +16,8 @@ booking_note: Confirm the age policy and room access. Kalkan’s hills make exac
 photos_official:
   - src: "/images/uploads/venue-fidanka-hotel-p01.webp"
   - src: "/images/uploads/venue-fidanka-hotel-p02.webp"
-  - src: "https://fidanka.com/dacegug/2025/06/5216_4337_3297-01.jpg"
+  - src: "/images/uploads/venue-fidanka-hotel-r01.jpg"
+    source: "https://travel-antalya.com/hotels/fidanka-hotel/"
   - src: "https://fidanka.com/dacegug/2025/06/5216_4337_3296-02.jpg"
 photo_source: "https://fidanka.com/en/"
 ---

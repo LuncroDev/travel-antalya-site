@@ -22,6 +22,11 @@ photos_official:
   - src: "https://alppasa.com/wp-content/uploads/antalya-kaleici-16.webp"
   - src: "https://alppasa.com/wp-content/uploads/antalya-kaleici-1.webp"
   - src: "https://alppasa.com/wp-content/uploads/antalya-kaleici-2.webp"
+  - src: "/images/uploads/venue-alp-pasa-hotel-r01.jpg"
+    alt: "Courtyard pool in an old stone mansion, with cushioned loungers, a wrought-iron table with drinks, a bar under a vine-covered pergola and palm trees."
+    caption: "The courtyard pool"
+    credit: "alppasa.com"
+    source: "https://alppasa.com/en/en-photo-gallery/"
 photo_source: "https://alppasa.com/en/"
 ---
 Restored Ottoman buildings, courtyards and gardens in Antalya’s historic old town.

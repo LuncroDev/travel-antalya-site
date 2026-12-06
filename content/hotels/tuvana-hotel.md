@@ -16,7 +16,8 @@ booking_note: 'Ask for current car access and arrival instructions: old-town lan
 photos_official:
   - src: "/images/uploads/venue-tuvana-hotel-p01.webp"
   - src: "/images/uploads/venue-tuvana-hotel-p02.webp"
-  - src: "https://tuvanahotel.com/wp-content/uploads/2012/07/tuvanahotel2-1024x525.jpg"
+  - src: "/images/uploads/venue-tuvana-hotel-r01.jpg"
+    source: "https://travel-antalya.com/hotels/tuvana-hotel/"
   - src: "https://tuvanahotel.com/wp-content/uploads/2012/07/tuvanahotel3-1024x525.jpg"
 photo_source: "https://tuvanahotel.com/"
 ---

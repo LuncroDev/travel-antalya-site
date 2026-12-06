@@ -20,6 +20,11 @@ photos_official:
   - src: "/images/uploads/venue-national-golf-club-p02.webp"
   - src: "/images/uploads/venue-national-golf-club-p03.webp"
   - src: "https://nationalturkey.com/wp-content/uploads/2025/05/2B6A9399-2048x1152.jpg"
+  - src: "/images/uploads/venue-national-golf-club-r01.jpg"
+    alt: "Aerial view of tree-lined fairways with sand bunkers, a green and a small lake in low evening sun, with mountains on the horizon."
+    caption: "The course at sunset"
+    credit: "nationalturkey.com"
+    source: "https://nationalturkey.com/"
 photo_source: "https://nationalturkey.com/"
 ---
 National’s championship course was designed by David Feherty and David Jones and opened on 18 November 1994. It runs through pine and eucalyptus woodland. The current official course page lists 18 holes, with the final nine floodlit.

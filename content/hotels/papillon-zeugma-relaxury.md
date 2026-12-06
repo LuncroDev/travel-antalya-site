@@ -15,7 +15,8 @@ booking_note: "Confirm pool-suite inclusions and stairs or bedroom layout in dup
 photos_official:
   - src: "/images/uploads/venue-papillon-zeugma-relaxury-p01.webp"
   - src: "/images/uploads/venue-papillon-zeugma-relaxury-p02.webp"
-  - src: "https://papillon.com.tr/wp-content/uploads/2025/12/Papillon-Zeugma-Restaurant-Farfelle-04-min-scaled.webp"
+  - src: "/images/uploads/venue-papillon-zeugma-relaxury-r01.jpg"
+    source: "https://travel-antalya.com/hotels/papillon-zeugma-relaxury/"
   - src: "https://papillon.com.tr/wp-content/uploads/2025/12/Papillon-Zeugma-Oda-Luxury-Pool-Suite-3217-01-min-scaled.jpg"
 photo_source: "https://papillon.com.tr/zeugma/"
 ---

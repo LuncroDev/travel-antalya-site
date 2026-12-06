@@ -18,7 +18,13 @@ photos_official:
   - src: "/images/uploads/venue-7-mehmet-p01.webp"
   - src: "/images/uploads/venue-7-mehmet-p02.webp"
   - src: "https://7mehmet.com/images/restaurant/1_7-mehmet-antalya_0.jpg"
-  - src: "https://7mehmet.com/images/restaurant/1_7-mehmet-antalya_3.jpg?v=2.02"
+  - src: "/images/uploads/venue-7-mehmet-r01.jpg"
+    source: "https://7mehmet.com/en/7-mehmet-antalya"
+  - src: "/images/uploads/venue-7-mehmet-r02.jpg"
+    alt: "Table laid with a white cloth, plates, glasses and a small black lamp on a garden lawn with palm trees at dusk."
+    caption: "A table in the garden"
+    credit: "7mehmet.com"
+    source: "https://7mehmet.com/en/7-mehmet-antalya"
 photo_source: "https://7mehmet.com/en/7-mehmet-antalya"
 ---
 7 Mehmet traces its history to 1937. Its Antalya restaurant is in Atatürk Kültür Parkı in Meltem, rather than inside Kaleiçi. The kitchen describes a seasonal approach rooted in local producers and traditional Turkish dishes interpreted with modern Mediterranean techniques.

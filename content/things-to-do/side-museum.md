@@ -12,6 +12,13 @@ seo_description: "Side Museum in Side, Manavgat: the Roman Agora Bath building, 
 source_url: "https://turkishmuseums.com/museum/detail/1959-antalya-side-museum/1959/4"
 source_urls: ["https://turkishmuseums.com/museum/detail/1959-antalya-side-museum/1959/4","https://www.dailysabah.com/arts/side-museum-rich-collection-reflecting-ancient-history-in-turkiye/news","https://www.gazetevatan.com/galeri/side-muzesi-yeniden-ziyarete-acildi-roma-ve-bizans-donemlerine-ait-eserler-ziyaretcileri-bekliyor-2248200"]
 last_checked: "2026-12-03"
+photos_official:
+  - src: "/images/uploads/venue-side-museum-r01.jpg"
+    alt: "Headless marble statue on a plinth in an open-air museum garden, with columns, an inscribed column drum and a ruined stone arch framing the sea behind."
+    caption: "The museum's sculpture garden"
+    credit: "okuldisiogrenme.eba.gov.tr"
+    source: "https://okuldisiogrenme.eba.gov.tr/mekan-detay/side-muzesi-874"
+photo_source: "https://okuldisiogrenme.eba.gov.tr/mekan-detay/side-muzesi-874"
 ---
 Side Museum is the small archaeological museum of ancient Side, the Roman port town on a peninsula south-west of Manavgat. It sits inside a Roman bath on the town's main street, so the building is as old as most of what it shows. Locally it is the **Side Müzesi**. On 3 December 2026 we read the Ministry of Culture and Tourism's Turkish Museums page for the museum, plus Anadolu Agency's report on its reopening as carried by Daily Sabah and Vatan.
 

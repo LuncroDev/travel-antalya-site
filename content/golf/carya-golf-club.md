@@ -16,10 +16,8 @@ category: Golf club
 tagline: An 18-hole heathland-inspired course with full-course floodlights in Kadriye.
 source_label: Official venue information
 photos_official:
-  - src: "/images/uploads/venue-carya-golf-club-p01.webp"
-  - src: "/images/uploads/venue-carya-golf-club-p02.webp"
-  - src: "/images/uploads/venue-carya-golf-club-p03.webp"
-  - src: "https://www.caryagolf.com/media/bg2k140w/carya-golf-club26-min-min-min.jpg"
+  - src: "/images/uploads/venue-carya-golf-club-r01.jpg"
+    source: "https://www.caryagolf.com/en/"
 photo_source: "https://www.caryagolf.com/en/"
 seo_title: "Carya Golf Course Belek: 18 Holes and Floodlights"
 seo_description: "Carya golf course in Belek (Kadriye): an 18-hole heathland-inspired course with full-course floodlights. Location, facts and booking notes."

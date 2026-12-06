@@ -18,6 +18,11 @@ photos_official:
   - src: "/images/uploads/venue-paloma-grida-p01.webp"
   - src: "/images/uploads/venue-paloma-grida-p02.webp"
   - src: "https://www.palomahotels.com/Content/imgUpload/image-17-04-2026-10-51-03web%20slider%20grida2.jpg"
+  - src: "/images/uploads/venue-paloma-grida-r01.jpg"
+    alt: "Aerial view of a resort with red-roofed buildings and a tower among pools and gardens, a sandy beach with sunloungers and a pier on turquoise sea."
+    caption: "Aerial view of the resort"
+    credit: "palomahotels.com"
+    source: "https://www.palomahotels.com/en/contact"
 photo_source: "https://www.palomahotels.com/en/paloma-grida"
 ---
 Paloma Grida is laid out like a Mediterranean village along the Belek coast. Family Lagoon Suites, adults-only Lake Suites with pool access and the on-site Palomaqua Belek waterpark create distinct choices within the same resort.

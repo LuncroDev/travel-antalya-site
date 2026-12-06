@@ -18,12 +18,18 @@ tagline: "A Friday-night symphony concert by Antalya's state orchestra, with a g
 admission_note: "On 21 November 2026 Biletinial listed tickets at ₺430.01 full price and ₺355.01 discounted, with a lowest price of ₺215.01 that it doesn't explain. Biletinial says tickets not used on the day and time are void and can't be refunded or changed, refunds can't be requested through Biletinial, ID is checked at the venue for age-limited and discounted tickets, and it is not responsible for admitting latecomers."
 verification_note: "Biletinial's event page gives 'Tarih: 8 Ocak 2027 Perşembe', 'Saat: 20.30' and 'Atatürk Kültür Merkezi – Aspendos Salonu, Antalya'; its session list shows 8 January 2027, 'Cuma', 20:30. 8 January 2027 is a Friday, so the 'Perşembe' (Thursday) in the detail line looks like a slip. Biletinial's Antalya concert list shows the same date with the year. The page names the conductor, soloist, organiser (Antalya Devlet Senfoni Orkestrası Müdürlüğü) and main sponsor (DenizBank), but lists no works. Checked 21 November 2026."
 photos_official:
+  - src: "/images/uploads/venue-dogudan-batiya-senfonik-renkler-2027-01-08-muratpasa-r01.jpg"
+    alt: "Antalya State Symphony Orchestra poster with viola player Diyang Mei and conductor Fuad Ibrahimov, listing 8 January 2027, 20:30, AKM Aspendos Hall and the programme."
+    caption: "The concert poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/muzik/dogudan-batiya-senfonik-renkler"
+    label: "Event announcement image"
   - src: "/images/uploads/event-antalya-ataturk-kultur-merkezi.webp"
+    alt: "Antalya Atatürk Cultural Centre, the event venue"
+    caption: "Antalya Atatürk Cultural Centre"
     credit: "petarpejcic.com"
     source: "https://www.petarpejcic.com/concerts/antalya"
     label: "Venue photo · Antalya Atatürk Cultural Centre"
-    caption: "Antalya Atatürk Cultural Centre"
-    alt: "Antalya Atatürk Cultural Centre, the event venue"
 photo_source: "https://www.petarpejcic.com/concerts/antalya"
 ---
 **Doğudan Batıya Senfonik Renkler** ("Symphonic Colours from East to West") is a concert by the **Antalya State Symphony Orchestra** (Antalya Devlet Senfoni Orkestrası) at the **Aspendos Hall of Antalya's Atatürk Cultural Centre (AKM)** on **Friday 8 January 2027 at 20:30**.

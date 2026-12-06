@@ -17,7 +17,13 @@ booking_note: Check the exact room building and resort inclusions, especially if
 photos_official:
   - src: "/images/uploads/venue-sunis-kumkoy-beach-resort-hotel-spa-p01.webp"
   - src: "/images/uploads/venue-sunis-kumkoy-beach-resort-hotel-spa-p02.webp"
-  - src: "https://www.kumkoybeachresort.com/wp-content/uploads/2019/08/DJI_0537-scaled.jpg"
+  - src: "/images/uploads/venue-sunis-kumkoy-beach-resort-hotel-spa-r01.jpg"
+    source: "https://www.kumkoybeachresort.com/"
+  - src: "/images/uploads/venue-sunis-kumkoy-beach-resort-hotel-spa-r02.jpg"
+    alt: "Aerial view of a long hotel building with a domed rotunda, pools and gardens leading to a wide sandy beach lined with sunbeds and turquoise sea."
+    caption: "The resort and beach"
+    credit: "kumkoybeachresort.com"
+    source: "https://www.kumkoybeachresort.com/"
 photo_source: "https://www.kumkoybeachresort.com/"
 ---
 A Sunis hotel on Sahil Caddesi in Kumköy, west of Side. The official property presents a five-star resort-and-spa concept in the Manavgat coastal area.

@@ -13,6 +13,23 @@ featured: false
 last_checked: "2026-11-20"
 source_url: "https://antalya.tc/explore/mountains-highlands/saklikent-ski-center"
 source_urls: ["https://antalya.tc/explore/mountains-highlands/saklikent-ski-center", "https://www.ktb.gov.tr/EN-99228/antalya-saklikent.html", "https://www.dailysabah.com/turkiye/heavy-snowfall-opens-turkiyes-ski-season-ahead-of-new-year/news", "https://www.skiresort.com/en/ski-resort/saklikent/snow-report/", "https://www.snow-forecast.com/resorts/Saklikent/reviews?sort_direction=asc"]
+photos_official:
+  - src: "/images/uploads/venue-saklikent-ski-day-trip-from-antalya-r01.jpg"
+    alt: "Snowboarders ride a chairlift above a busy ski base area, with lodge buildings, a domed mosque and pine-covered ridges stretching towards distant hazy valleys."
+    caption: "The busy base area"
+    credit: "antalya.gov.tr"
+    source: "https://antalya.gov.tr/saklikent"
+  - src: "/images/uploads/venue-saklikent-ski-day-trip-from-antalya-r02.jpg"
+    alt: "View down a chairlift line to the base lodges and car park of a ski centre, with skiers scattered across broad snowy slopes."
+    caption: "Looking down to the base"
+    credit: "antalya.gov.tr"
+    source: "https://antalya.gov.tr/saklikent"
+  - src: "/images/uploads/venue-saklikent-ski-day-trip-from-antalya-r03.jpg"
+    alt: "Skiers ride a chairlift up from a ski village whose chalets and lodges dot the snow-covered hillside below the lift line."
+    caption: "Chairlift over the ski village"
+    credit: "antalya.gov.tr"
+    source: "https://antalya.gov.tr/saklikent"
+photo_source: "https://antalya.gov.tr/saklikent"
 ---
 Saklıkent Ski Center sits in the Bey Mountains above Antalya, and on a good winter day you can see snow from the beach at Konyaaltı. It is a small, modest ski area, not an Alpine resort, but it is the only one this close to the Mediterranean coast and it makes an unusual winter day trip. This guide sets out what the published sources say, where they disagree, and why you should check conditions before you drive up.
 

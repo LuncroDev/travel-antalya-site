@@ -17,6 +17,23 @@ inline_photos:
   - commons-miracle-wasserrutsche
 source_doc: >-
   https://docs.google.com/document/d/1v011IgjUNhzEZoPTg63YllqTeu_KVpXngQ6xacivlIM/edit
+photos_official:
+  - src: "/images/uploads/venue-antalya-weather-in-june-perfect-summer-or-too-hot-to-explore-r01.jpg"
+    alt: "Elevated view of a long beach crowded with parasols and swimmers along deep blue water, backed by apartment blocks and rugged grey mountains."
+    caption: "Konyaaltı in high summer"
+    credit: "cdn.gezelim.com"
+    source: "https://cdn.gezelim.com/2024/02/batch_konyaalti.jpg"
+  - src: "/images/uploads/venue-antalya-weather-in-june-perfect-summer-or-too-hot-to-explore-r02.jpg"
+    alt: "Crowded pebble beach on a hot day, packed with colourful parasols and sun loungers, swimmers in clear turquoise water and a speedboat moored offshore."
+    caption: "A packed summer beach"
+    credit: "image.hurimg.com"
+    source: "https://image.hurimg.com/i/hurriyet/75/0x0/62c18ba64e3fe028644a2549.jpg"
+  - src: "/images/uploads/venue-antalya-weather-in-june-perfect-summer-or-too-hot-to-explore-r03.jpg"
+    alt: "Long sweep of Konyaaltı's pebble beach curving beside turquoise water, with the city's apartment blocks and snow-dusted Beydağları peaks rising behind."
+    caption: "Konyaaltı Beach from above"
+    credit: "tripventura.com"
+    source: "https://tripventura.com/blogs/antalya/antalya-in-june"
+photo_source: "https://cdn.gezelim.com/2024/02/batch_konyaalti.jpg"
 ---
 {% raw %}
 Antalya is one of the most popular travel destinations in Turkey, especially for people who love sunshine, beaches, and beautiful sea views. Every year, millions of tourists visit this Mediterranean city to enjoy its warm climate, clear blue water, ancient ruins, and relaxed holiday lifestyle. One of the most common questions travelers ask is whether June is a good time to visit. Many people wonder if the weather is perfect for summer activities or if it becomes too hot to explore comfortably.Understanding [**Antalya weather in June**](https://travel-antalya.com/) is very important before planning your trip. June marks the beginning of the true summer season in Antalya. The days are long, the sun is strong, and the sea becomes very inviting. At the same time, temperatures rise compared to spring months, which can affect sightseeing and outdoor plans.  

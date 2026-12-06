@@ -18,12 +18,18 @@ tagline: "The third show in Özgür Turhan's Aynısı–Yenisi run, 90 minutes i
 admission_note: "On 2 December 2026 Biletinial's event page sold the Antalya date from ₺1,120, with '1. Kategori' at ₺1,344 and 'Protokol Fiyat' at ₺1,680; the same site's Nazım Hikmet venue list and its Özgür Turhan artist page showed 'from ₺1000'. No age limit is printed: the page's general rules say the event's age limits apply and ID must be shown at the venue for age-restricted and discount tickets. Running time 90 minutes in one act ('Tek Perde'), with an opening comedian who is not named. The page warns that the show contains swearing and slang ('Küfür, argo vs içermektedir'). Its rules say tickets are valid only for the printed date and time and cannot be refunded or exchanged if unused; anyone who cannot attend should contact Biletinial at least 48 hours before the start; the organiser may change seats or the layout; and Biletinial is not responsible for admitting latecomers. The show is in Turkish."
 verification_note: "Biletinial's event page shows the month heading 'Aralık 2026' ('15 seans') with the session line 'ARA 10 · Antalya Perşembe · 20:30' at Antalya Konyaaltı Nazım Hikmet Kültür Merkezi, from ₺1,120, with no İptal, Ertelendi or Tükendi label. Under 'Ocak 2027' ('8 seans') it lists a second Antalya session, 'OCA 22 · Antalya Cuma 2027 · 20:00' at Antalya Türkan Şoray Kültür Merkezi, at the same prices; the line above it, 'OCA 21 · Burdur Perşembe 2027 · 20:00', is at Burdur Kültür Merkezi. Our stand-up guide gave the Türkan Şoray date as 21 January; the page we read today says Friday 22 January. The tour summary reads '13 şehirde 23 seans · 08 Aralık – 30 Ocak'. 10 December 2026 is a Thursday, matching 'Perşembe'. Biletinial's venue page for the hall (Pınarbaşı, 734. Sk. No:36, Konyaaltı) lists 'Özgür Turhan - Yepyenisi' on '10 Aralık' from ₺1000, without a year. No organiser is named on either Antalya session line. Biletinial's artist page says Turhan was born in Kayseri in 1992 and is a comedian, actor and writer. Checked 2 December 2026."
 photos_official:
+  - src: "/images/uploads/venue-ozgur-turhan-yepyenisi-2026-12-10-konyaalti-r01.jpg"
+    alt: "Bright yellow poster for Özgür Turhan's Yepyenisi, with his bearded face set inside huge black letters spelling his name."
+    caption: "The Yepyenisi tour poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/ozgur-turhan-yepyenisi"
+    label: "Event announcement image"
   - src: "/images/uploads/event-nazim-hikmet-kongre-merkezi.webp"
+    alt: "Konyaaltı Nazım Hikmet Congress Centre, the event venue"
+    caption: "Konyaaltı Nazım Hikmet Congress Centre"
     credit: "biletimgo.com"
     source: "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966"
     label: "Venue photo · Konyaaltı Nazım Hikmet Congress Centre"
-    caption: "Konyaaltı Nazım Hikmet Congress Centre"
-    alt: "Konyaaltı Nazım Hikmet Congress Centre, the event venue"
 photo_source: "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966"
 ---
 **Özgür Turhan** brings his stand-up show **Yepyenisi** to the **Konyaaltı Belediyesi Nazım Hikmet Fuar ve Kongre Merkezi** on **Thursday 10 December 2026 at 20:30**. We read Biletinial's event page, its venue list and the comedian's artist page on 2 December 2026. A second Antalya night follows in January.

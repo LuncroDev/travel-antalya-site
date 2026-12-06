@@ -16,8 +16,12 @@ source_label: Official venue information
 michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
 photos_official:
   - src: "/images/uploads/venue-sirali-kebap-antalya-p01.webp"
-  - src: "/images/uploads/venue-sirali-kebap-antalya-p02.webp"
   - src: "https://www.siralikebap.com/wp-content/uploads/2022/10/slider_1-1500x550.jpg"
+  - src: "/images/uploads/venue-sirali-kebap-antalya-r01.jpg"
+    alt: "Overhead view of meze bowls on a marble table, including a white dip topped with pomegranate, a herb salad, flatbread, cashews and fresh carrots"
+    caption: "A spread of meze"
+    credit: "siralikebap.com"
+    source: "https://www.siralikebap.com/"
 photo_source: "https://www.siralikebap.com/"
 ---
 Sıralı reworks Turkish and Ottoman culinary traditions with contemporary presentation. Its official site identifies the Antalya restaurant on Eski Lara Caddesi in Çağlayan and provides a branch-specific telephone number.

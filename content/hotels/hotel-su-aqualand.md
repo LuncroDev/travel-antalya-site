@@ -16,7 +16,8 @@ booking_note: This is not a Lara resort. Older listings use “SU & Aqualand”;
 photos_official:
   - src: "/images/uploads/venue-hotel-su-aqualand-p01.webp"
   - src: "/images/uploads/venue-hotel-su-aqualand-p02.webp"
-  - src: "https://www.hotelsu.com.tr/wp-content/uploads/2025/01/TEK_2926-700x955.jpg"
+  - src: "/images/uploads/venue-hotel-su-aqualand-r01.jpg"
+    source: "https://travel-antalya.com/hotels/hotel-su-aqualand/"
   - src: "https://www.hotelsu.com.tr/wp-content/uploads/2025/01/95-HAFTA-3-1024x683.jpg"
 photo_source: "https://www.hotelsu.com.tr/"
 ---

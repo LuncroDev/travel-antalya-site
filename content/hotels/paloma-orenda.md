@@ -15,7 +15,11 @@ last_checked: '2026-11-09'
 excerpt: Paloma Orenda combines low-rise buildings and gardens with a 350-metre beach in the Sorgun–Titreyengöl area.
 booking_note: Sports tuition, equipment hire and waterpark operations may have separate rules or seasonal limits.
 photos_official:
-  - src: "/images/uploads/venue-paloma-orenda-p01.webp"
+  - src: "/images/uploads/venue-paloma-orenda-r01.jpg"
+    alt: "Aerial view of a sandy beach with rows of parasols and a beach restaurant, with low-rise hotel blocks and pools set in pine forest above turquoise water"
+    caption: "Aerial view of the beach"
+    credit: "palomahotels.com"
+    source: "https://www.palomahotels.com/en/contact"
   - src: "/images/uploads/venue-paloma-orenda-p02.webp"
   - src: "https://www.palomahotels.com/Content/imgUpload/12-20-2020-5-50-27-PM10-6-2020-1-19-55-pmorenda-index1.jpg"
 photo_source: "https://www.palomahotels.com/en/paloma-orenda"

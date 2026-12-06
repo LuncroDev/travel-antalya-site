@@ -92,7 +92,9 @@
     "scope": "Photos published on each hotel's, restaurant's or golf club's own official website, shown on that venue's listing with credit and a link to the source page, resized via Netlify Image CDN. Photos the owner later adds to a venue's listing (admin panel) are covered by the same decision; excluded assets stay blocked.",
     "basis": "The site owner directed that these photos be used and accepted responsibility for usage rights (chat instructions on 2026-11-09 and 2026-11-10). This records an owner decision; it is not a licence and not a claim that rights holders granted permission.",
     "takedown": "Remove any photo promptly on request from the venue or photographer (contact page), and add it to 'excluded'.",
-    "auto_accept_listed": true
+    "auto_accept_listed": true,
+    "extended_on": "2026-12-06",
+    "extension": "On 2026-12-06 the site owner supplied a list of candidate photos (venue, booking, review, ticketing and news sites) and directed that any of them be used where the photo really shows the right venue, event or place, whatever the source site. Each was checked by eye before use; the source is credited on the listing. This is an owner decision, not a licence."
   },
   "owner_accepted": [
     {
@@ -4965,6 +4967,2197 @@
       "venue_title": "L'apéro",
       "src": "/images/uploads/venue-lapero-kas-4.webp",
       "source_page": "https://laperokas.com/en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "delphin-deluxe",
+      "venue_title": "Delphin Deluxe",
+      "src": "/images/uploads/venue-delphin-deluxe-r01.jpg",
+      "source_page": "https://images.etstur.com/imgproxy/resize/2560x1440/files/images/hotelImages/etsrooms/492/Delphin_Deluxe_Resort_Alanya_20251118143617_11.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "delphin-deluxe",
+      "venue_title": "Delphin Deluxe",
+      "src": "/images/uploads/venue-delphin-deluxe-r02.jpg",
+      "source_page": "https://media-cdn.holidaycheck.com/w_1280%2Ch_720%2Cc_fit%2Cq_auto%2Cf_auto/ugc/images/5b3534a5-2ca1-468d-b914-bc6327416d19",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "club-med-palmiye",
+      "venue_title": "Club Med Palmiye",
+      "src": "/images/uploads/venue-club-med-palmiye-r01.jpg",
+      "source_page": "https://www.clubmed.us/r/palmiye/y",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sherwood-exclusive-lara",
+      "venue_title": "Sherwood Exclusive Lara",
+      "src": "/images/uploads/venue-sherwood-exclusive-lara-r01.jpg",
+      "source_page": "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-lara/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sherwood-exclusive-lara",
+      "venue_title": "Sherwood Exclusive Lara",
+      "src": "/images/uploads/venue-sherwood-exclusive-lara-r02.jpg",
+      "source_page": "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-lara/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sherwood-exclusive-lara",
+      "venue_title": "Sherwood Exclusive Lara",
+      "src": "/images/uploads/venue-sherwood-exclusive-lara-r03.jpg",
+      "source_page": "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-lara/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kaleici-meyhanesi-alanya",
+      "venue_title": "Kaleiçi Meyhanesi Alanya",
+      "src": "/images/uploads/venue-kaleici-meyhanesi-alanya-r01.jpg",
+      "source_page": "https://menu.kaleicimeyhanesi.com/en",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "gloria-golf-resort",
+      "venue_title": "Gloria Golf Resort",
+      "src": "/images/uploads/venue-gloria-golf-resort-r01.jpg",
+      "source_page": "https://www.gloria.com.tr/en/hotels/gloria-golf-resort/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "gloria-golf-resort",
+      "venue_title": "Gloria Golf Resort",
+      "src": "/images/uploads/venue-gloria-golf-resort-r02.jpg",
+      "source_page": "https://www.gloria.com.tr/en/hotels/gloria-golf-resort/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "gloria-golf-resort",
+      "venue_title": "Gloria Golf Resort",
+      "src": "/images/uploads/venue-gloria-golf-resort-r03.jpg",
+      "source_page": "https://www.gloria.com.tr/en/hotels/gloria-golf-resort/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "gloria-verde-resort",
+      "venue_title": "Gloria Verde Resort",
+      "src": "/images/uploads/venue-gloria-verde-resort-r01.jpg",
+      "source_page": "https://www.gloria.com.tr/en/hotels/gloria-verde-resort/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "gloria-verde-resort",
+      "venue_title": "Gloria Verde Resort",
+      "src": "/images/uploads/venue-gloria-verde-resort-r02.jpg",
+      "source_page": "https://www.gloria.com.tr/en/hotels/gloria-verde-resort/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "gloria-verde-resort",
+      "venue_title": "Gloria Verde Resort",
+      "src": "/images/uploads/venue-gloria-verde-resort-r03.jpg",
+      "source_page": "https://www.gloria.com.tr/en/hotels/gloria-verde-resort/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "antalya-street-markets-by-day",
+      "venue_title": "Antalya Street Markets by Day: Muratpaşa's Weekly Pazars",
+      "src": "/images/uploads/venue-antalya-street-markets-by-day-r01.jpg",
+      "source_page": "https://www.antalyakorfez.com/antalyada-bir-cuma-senligi-muratpasa-cuma-pazarinda-guncel-fiyatlar-domates-biber",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "antalya-street-markets-by-day",
+      "venue_title": "Antalya Street Markets by Day: Muratpaşa's Weekly Pazars",
+      "src": "/images/uploads/venue-antalya-street-markets-by-day-r02.jpg",
+      "source_page": "https://antalyakorfezcom.teimg.com/antalyakorfez-com/uploads/2024/08/cuma-pazari-domates-2.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "antalya-street-markets-by-day",
+      "venue_title": "Antalya Street Markets by Day: Muratpaşa's Weekly Pazars",
+      "src": "/images/uploads/venue-antalya-street-markets-by-day-r03.jpg",
+      "source_page": "https://antalyakorfezcom.teimg.com/antalyakorfez-com/uploads/2024/08/cuma-pazari-tezgahlar-meyve.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "saklikent-ski-day-trip-from-antalya",
+      "venue_title": "Saklıkent Ski Day Trip from Antalya: Season, Access, Tips",
+      "src": "/images/uploads/venue-saklikent-ski-day-trip-from-antalya-r01.jpg",
+      "source_page": "https://antalya.gov.tr/saklikent",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "saklikent-ski-day-trip-from-antalya",
+      "venue_title": "Saklıkent Ski Day Trip from Antalya: Season, Access, Tips",
+      "src": "/images/uploads/venue-saklikent-ski-day-trip-from-antalya-r02.jpg",
+      "source_page": "https://antalya.gov.tr/saklikent",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "saklikent-ski-day-trip-from-antalya",
+      "venue_title": "Saklıkent Ski Day Trip from Antalya: Season, Access, Tips",
+      "src": "/images/uploads/venue-saklikent-ski-day-trip-from-antalya-r03.jpg",
+      "source_page": "https://antalya.gov.tr/saklikent",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "hasanaga-restaurant",
+      "venue_title": "Hasanağa Restaurant",
+      "src": "/images/uploads/venue-hasanaga-restaurant-r01.jpg",
+      "source_page": "https://mekanlar.com/mekan/hasanaga-restaurant-barbaros-antalya",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kanatci-ali-asker-sirinyali",
+      "venue_title": "Kanatçı Ali Asker",
+      "src": "/images/uploads/venue-kanatci-ali-asker-sirinyali-r01.jpg",
+      "source_page": "https://cdn-europe.dugunbuketi.com/media/139851/conversions/kanatci-ali-asker-restaurant-6sJ4O1G-display.webp",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kumm-balik-lara",
+      "venue_title": "Kumm Balık",
+      "src": "/images/uploads/venue-kumm-balik-lara-r01.jpg",
+      "source_page": "https://tonzo.com.tr/isletme/kumm-balik-restoran",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kumm-balik-lara",
+      "venue_title": "Kumm Balık",
+      "src": "/images/uploads/venue-kumm-balik-lara-r02.jpg",
+      "source_page": "https://www.suelteknik.com/assets/front/images/haber/e2ebaac79711bdb8068501a26c036ce6.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "aycin-asan-konseri-2026-12-16-muratpasa",
+      "venue_title": "Ayçin Asan Konseri",
+      "src": "/images/uploads/venue-aycin-asan-konseri-2026-12-16-muratpasa-r01.jpg",
+      "source_page": "https://cdn.bubilet.com.tr/files/Etkinlik/aycin-asan-konseri-74745.png",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "aycin-asan-konseri-2026-12-16-muratpasa",
+      "venue_title": "Ayçin Asan Konseri",
+      "src": "/images/uploads/venue-aycin-asan-konseri-2026-12-16-muratpasa-r02.jpg",
+      "source_page": "https://jjticketingstorage.blob.core.windows.net/content/9ae65418-abc6-4ae2-bda5-d11da64f328a.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "aycin-asan-konseri-2026-12-16-muratpasa",
+      "venue_title": "Ayçin Asan Konseri",
+      "src": "/images/uploads/venue-aycin-asan-konseri-2026-12-16-muratpasa-r03.jpg",
+      "source_page": "https://cdn.bubilet.com.tr/files/Etkinlik/aycin-asan-konseri--97764.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "bir-basyapit-dvorak-2026-12-05-muratpasa",
+      "venue_title": "Bir Başyapıt: Dvořák",
+      "src": "/images/uploads/venue-bir-basyapit-dvorak-2026-12-05-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/en-tr/music/bir-basyapit-dvoak?cinemaBranchId=13605",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "floransa-anilari-2027-01-21-muratpasa",
+      "venue_title": "Floransa Anıları",
+      "src": "/images/uploads/venue-floransa-anilari-2027-01-21-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/muzik/floransa-anilari-cihat-askin-gozde-yasar-ve-cameratalia?cinemaBranchId=13605",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "renkler-ve-yansimalar-2027-01-18-muratpasa",
+      "venue_title": "Renkler ve Yansımalar",
+      "src": "/images/uploads/venue-renkler-ve-yansimalar-2027-01-18-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/muzik/renkler-ve-yansimalar-aslihan-and-say-can-ozhan-ve-muge-hendekli?cinemaBranchId=13605",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "romantizmin-iki-ustasi-2026-12-22-muratpasa",
+      "venue_title": "Romantizmin İki Ustası: Marc Sabbah ile Mendelssohn ve Brahms",
+      "src": "/images/uploads/venue-romantizmin-iki-ustasi-2026-12-22-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/en-tr/music/romantizmin-iki-ustasi-marc-sabbah-ile-mendelssohn-ve-brahms?cinemaBranchId=13605",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "antalya-ethnography-museum",
+      "venue_title": "Antalya Ethnography Museum",
+      "src": "/images/uploads/venue-antalya-ethnography-museum-r01.jpg",
+      "source_page": "https://www.celebritycruises.com/blog/content/uploads/2025/11/antalya-old-town-do-antalya-ethnographic-museum.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "antalya-ethnography-museum",
+      "venue_title": "Antalya Ethnography Museum",
+      "src": "/images/uploads/venue-antalya-ethnography-museum-r02.jpg",
+      "source_page": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2170000/2171481.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "dim-cave",
+      "venue_title": "Dim Cave",
+      "src": "/images/uploads/venue-dim-cave-r01.jpg",
+      "source_page": "https://www.antalyaekspres.com.tr/turkiyenin-ziyarete-acilan-ikinci-buyuk-magarasi-dim",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "dim-cave",
+      "venue_title": "Dim Cave",
+      "src": "/images/uploads/venue-dim-cave-r02.jpg",
+      "source_page": "https://images.musement.com/cover/0172/03/thumb_17102613_cover_header.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "eurymedon-bridge",
+      "venue_title": "Eurymedon Bridge",
+      "src": "/images/uploads/venue-eurymedon-bridge-r01.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Aspendos_Eurymedon_Bridge_4587.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "oluk-bridge",
+      "venue_title": "Oluk Bridge",
+      "src": "/images/uploads/venue-oluk-bridge-r01.jpg",
+      "source_page": "https://www.easyvoyage.com/news/article-16202",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "side-museum",
+      "venue_title": "Side Museum",
+      "src": "/images/uploads/venue-side-museum-r01.jpg",
+      "source_page": "https://okuldisiogrenme.eba.gov.tr/mekan-detay/side-muzesi-874",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sillyon-ancient-city",
+      "venue_title": "Sillyon Ancient City",
+      "src": "/images/uploads/venue-sillyon-ancient-city-r01.jpg",
+      "source_page": "https://matob.org/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "accessible-beaches-in-antalya",
+      "venue_title": "Accessible Beaches in Antalya for Wheelchair Users",
+      "src": "/images/uploads/venue-accessible-beaches-in-antalya-r01.jpg",
+      "source_page": "https://www.karamanhabercisi.com/d/other/2024/07/26/antalya-buyuksehir-belediyesinin-konyaalti-ve-lara-sahillerindeki-002.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "antalya-weather-in-june-perfect-summer-or-too-hot-to-explore",
+      "venue_title": "Antalya Weather in June: Perfect Summer or Too Hot to Explore?",
+      "src": "/images/uploads/venue-antalya-weather-in-june-perfect-summer-or-too-hot-to-explore-r01.jpg",
+      "source_page": "https://cdn.gezelim.com/2024/02/batch_konyaalti.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "antalya-weather-in-june-perfect-summer-or-too-hot-to-explore",
+      "venue_title": "Antalya Weather in June: Perfect Summer or Too Hot to Explore?",
+      "src": "/images/uploads/venue-antalya-weather-in-june-perfect-summer-or-too-hot-to-explore-r02.jpg",
+      "source_page": "https://image.hurimg.com/i/hurriyet/75/0x0/62c18ba64e3fe028644a2549.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "antalya-weather-in-june-perfect-summer-or-too-hot-to-explore",
+      "venue_title": "Antalya Weather in June: Perfect Summer or Too Hot to Explore?",
+      "src": "/images/uploads/venue-antalya-weather-in-june-perfect-summer-or-too-hot-to-explore-r03.jpg",
+      "source_page": "https://tripventura.com/blogs/antalya/antalya-in-june",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kekova-boat-trips",
+      "venue_title": "Kekova Boat Trips From Üçağız and Kaş: What to Expect",
+      "src": "/images/uploads/venue-kekova-boat-trips-r01.jpg",
+      "source_page": "https://a0.muscache.com/im/pictures/Mt/MtTemplate-3800336/original/d1144c14-bb5c-47d2-81b2-c95fac184d33.jpeg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kekova-boat-trips",
+      "venue_title": "Kekova Boat Trips From Üçağız and Kaş: What to Expect",
+      "src": "/images/uploads/venue-kekova-boat-trips-r02.jpg",
+      "source_page": "https://www.kekovaholiday.com/files/IMG_635_1719314447.jpeg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sueno-golf-club",
+      "venue_title": "Sueno Golf Club",
+      "src": "/images/uploads/venue-sueno-golf-club-r01.jpg",
+      "source_page": "https://golfenturquie.fr/fr/golf/sueno-golf-club",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sueno-golf-club",
+      "venue_title": "Sueno Golf Club",
+      "src": "/images/uploads/venue-sueno-golf-club-r02.jpg",
+      "source_page": "https://www.greenfeeturkey.com/assets/images/uploads/sg_golf_course_49_sn-jpg-%28kopyala%29.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sueno-golf-club",
+      "venue_title": "Sueno Golf Club",
+      "src": "/images/uploads/venue-sueno-golf-club-r03.jpg",
+      "source_page": "https://images.squarespace-cdn.com/content/v1/65677ff7ea84747c86f76357/7be75f58-96d8-4751-a64e-f812fa0bfd71/Turkey-Course-Sueno-Dunes-Existing-10.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "alp-pasa-hotel",
+      "venue_title": "Alp Paşa Hotel",
+      "src": "/images/uploads/venue-alp-pasa-hotel-r01.jpg",
+      "source_page": "https://alppasa.com/en/en-photo-gallery/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "arycanda-kirman-premium",
+      "venue_title": "Arycanda Kirman Premium",
+      "src": "/images/uploads/venue-arycanda-kirman-premium-r01.jpg",
+      "source_page": "https://images.etstur.com/imgproxy/files/images/hotelImages/TR/212294/l/Kirman-Arycanda-De-Luxe-Genel-351221.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "arycanda-kirman-premium",
+      "venue_title": "Arycanda Kirman Premium",
+      "src": "/images/uploads/venue-arycanda-kirman-premium-r02.jpg",
+      "source_page": "https://tools.vakantiediscounter.nl/images/cache/1200/570197a6e7708918fa2356167cfac3188c66df2621c5a61b0514ea0c945c8015.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "calyptus-kirman-premium",
+      "venue_title": "Calyptus Kirman Premium",
+      "src": "/images/uploads/venue-calyptus-kirman-premium-r01.jpg",
+      "source_page": "https://www.holidaycheck.de/hm/bilder-videos-kirman-calyptus-resort-spa/0fe220d8-09ca-47d8-80f7-f2bc1c22adb9/-/m/picture/mediaId/b82b6134-21df-4d98-b1df-67931f18e845",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "calyptus-kirman-premium",
+      "venue_title": "Calyptus Kirman Premium",
+      "src": "/images/uploads/venue-calyptus-kirman-premium-r02.jpg",
+      "source_page": "https://www.coraltravel.pl/_next/image?q=95&url=https%3A%2F%2Fcontent.coraltravel.pl%2Fresize%2F1600x900%2Fmedia%2Fimage%2F1%2F33417%2F638406767912322747.jpg&w=1920",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "calyptus-kirman-premium",
+      "venue_title": "Calyptus Kirman Premium",
+      "src": "/images/uploads/venue-calyptus-kirman-premium-r03.jpg",
+      "source_page": "https://www.kirmanpremium.com/image/icerik/_675d46a75d829.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "delphin-be-grand-resort",
+      "venue_title": "Delphin Be Grand Resort",
+      "src": "/images/uploads/venue-delphin-be-grand-resort-r01.jpg",
+      "source_page": "https://delphin-be-grand-resort.hotelsantalyaturkey.net/de/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "delphin-be-grand-resort",
+      "venue_title": "Delphin Be Grand Resort",
+      "src": "/images/uploads/venue-delphin-be-grand-resort-r02.jpg",
+      "source_page": "https://panel.sebagolf.com/uploads/hotel_15097/orginal/photo-15097-fq5N8pQZl4K7mgs.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "delphin-botanik-platinum",
+      "venue_title": "Delphin Botanik Platinum",
+      "src": "/images/uploads/venue-delphin-botanik-platinum-r01.jpg",
+      "source_page": "https://irfandogan.com.tr/tr/delphin-botanik-platinum",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "delphin-botanik-platinum",
+      "venue_title": "Delphin Botanik Platinum",
+      "src": "/images/uploads/venue-delphin-botanik-platinum-r02.jpg",
+      "source_page": "https://images.etstur.com/imgproxy/resize/2560x1440/files/images/hotelImages/etsrooms/449/Botanik_Platinum_20251118125102_15.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "delphin-botanik-platinum",
+      "venue_title": "Delphin Botanik Platinum",
+      "src": "/images/uploads/venue-delphin-botanik-platinum-r03.jpg",
+      "source_page": "https://i.wakacje.pl/no-index/hotel/turcja/botanik-platinum-pokoj-826131730-955-716.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "delphin-diva",
+      "venue_title": "Delphin Diva",
+      "src": "/images/uploads/venue-delphin-diva-r01.jpg",
+      "source_page": "https://1atravel.ba/UPLOADS-1ATRAVEL-BA/2025/01/Delphin-Diva-Resort-media.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "delphin-diva",
+      "venue_title": "Delphin Diva",
+      "src": "/images/uploads/venue-delphin-diva-r02.jpg",
+      "source_page": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/73/e8/30/caption.jpg?h=1200&s=1&w=1200",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "delphin-palace",
+      "venue_title": "Delphin Palace",
+      "src": "/images/uploads/venue-delphin-palace-r01.jpg",
+      "source_page": "https://img.fischer.cz/hotels/turecko/turecka-riviera/lara/hotel-delphin-palace-lara/35-Recepce.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "leodikya-kirman-premium",
+      "venue_title": "Leodikya Kirman Premium",
+      "src": "/images/uploads/venue-leodikya-kirman-premium-r01.jpg",
+      "source_page": "https://www.kirmanpremium.com/leodikya-kirman-premium/tr/galeri-3",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "leodikya-kirman-premium",
+      "venue_title": "Leodikya Kirman Premium",
+      "src": "/images/uploads/venue-leodikya-kirman-premium-r02.jpg",
+      "source_page": "https://www.kirmanpremium.com/image/icerik/_67a21ee36548a.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "nickelodeon-hotels-resorts-antalya",
+      "venue_title": "Nickelodeon Hotels & Resorts Antalya",
+      "src": "/images/uploads/venue-nickelodeon-hotels-resorts-antalya-r01.jpg",
+      "source_page": "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "nickelodeon-hotels-resorts-antalya",
+      "venue_title": "Nickelodeon Hotels & Resorts Antalya",
+      "src": "/images/uploads/venue-nickelodeon-hotels-resorts-antalya-r02.jpg",
+      "source_page": "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "nickelodeon-hotels-resorts-antalya",
+      "venue_title": "Nickelodeon Hotels & Resorts Antalya",
+      "src": "/images/uploads/venue-nickelodeon-hotels-resorts-antalya-r03.jpg",
+      "source_page": "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "nickelodeon-hotels-resorts-antalya",
+      "venue_title": "Nickelodeon Hotels & Resorts Antalya",
+      "src": "/images/uploads/venue-nickelodeon-hotels-resorts-antalya-r04.jpg",
+      "source_page": "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "nirvana-cosmopolitan",
+      "venue_title": "Nirvana Cosmopolitan",
+      "src": "/images/uploads/venue-nirvana-cosmopolitan-r01.jpg",
+      "source_page": "https://tools.vakantiediscounter.nl/images/cache/1200/2e25f225536db6f7fd0a6f2f16e72b29e190cb7c5579847fd4c34f27e39aa059.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "nirvana-cosmopolitan",
+      "venue_title": "Nirvana Cosmopolitan",
+      "src": "/images/uploads/venue-nirvana-cosmopolitan-r02.jpg",
+      "source_page": "https://cdn.tatildenince.com/media/oteller/Nirvana-Cosmopolitan/Nirvana-Cosmopolitan-Resim-78.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "paloma-finesse-side",
+      "venue_title": "Paloma Finesse Side",
+      "src": "/images/uploads/venue-paloma-finesse-side-r01.jpg",
+      "source_page": "https://n-104-1.cdn.redgalaxy.com/file/o2/TUI/hotels/AYT48022/S20/15084931.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "paloma-finesse-side",
+      "venue_title": "Paloma Finesse Side",
+      "src": "/images/uploads/venue-paloma-finesse-side-r02.jpg",
+      "source_page": "https://eu-images.contentstack.com/v3/assets/blte218090c2a6fb1e2/blt27c698a3de1cdaf1/62fe4e5ed797034246cd93af/tuerkei-paloma-finesse-poollandschaft-der-atc_AYT14000B_S22_4.jpg?auto=webp&quality=45&width=1440",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "paloma-finesse-side",
+      "venue_title": "Paloma Finesse Side",
+      "src": "/images/uploads/venue-paloma-finesse-side-r03.jpg",
+      "source_page": "https://cdn.tui.be/img/static/im1000/15400/15470/15470A.JPG",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "papillon-belvil",
+      "venue_title": "Papillon Belvil",
+      "src": "/images/uploads/venue-papillon-belvil-r01.jpg",
+      "source_page": "https://papillon.com.tr/en/accommodation/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "papillon-belvil",
+      "venue_title": "Papillon Belvil",
+      "src": "/images/uploads/venue-papillon-belvil-r02.jpg",
+      "source_page": "https://papillon.com.tr/en/accommodation/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "papillon-belvil",
+      "venue_title": "Papillon Belvil",
+      "src": "/images/uploads/venue-papillon-belvil-r03.jpg",
+      "source_page": "https://papillon.com.tr/en/accommodation/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "papillon-belvil",
+      "venue_title": "Papillon Belvil",
+      "src": "/images/uploads/venue-papillon-belvil-r04.jpg",
+      "source_page": "https://papillon.com.tr/en/accommodation/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "papillon-belvil",
+      "venue_title": "Papillon Belvil",
+      "src": "/images/uploads/venue-papillon-belvil-r05.jpg",
+      "source_page": "https://papillon.com.tr/en/accommodation/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sidemarin-kirman-premium",
+      "venue_title": "Sidemarin Kirman Premium",
+      "src": "/images/uploads/venue-sidemarin-kirman-premium-r01.jpg",
+      "source_page": "https://resize.onlinetours.ru/pUMb4HDh3FcKSZMGtwcr00xM7YMG_tuQobptWBnydWU/rs%3Afit%3A8192%3A800%3A0%3A0/g%3Ace/aHR0cHM6Ly9zdGF0/aWM1Lm9sdC5zdS9z/eXN0ZW0vdXBsb2Fk/cy9ob3RlbF9waG90/by9pbWFnZS8yNi84/MC84OC8xMy81ZWVi/M2I4ZTE4MjA3Lmpw/ZWc_dGltZXN0YW1w/PTE3NDA0OTUwOTY.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sueno-hotels-beach-side",
+      "venue_title": "Sueno Hotels Beach Side",
+      "src": "/images/uploads/venue-sueno-hotels-beach-side-r01.jpg",
+      "source_page": "https://beach.sueno.com.tr/en/anasayfa-en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sueno-hotels-beach-side",
+      "venue_title": "Sueno Hotels Beach Side",
+      "src": "/images/uploads/venue-sueno-hotels-beach-side-r02.jpg",
+      "source_page": "https://beach.sueno.com.tr/en/anasayfa-en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sueno-hotels-beach-side",
+      "venue_title": "Sueno Hotels Beach Side",
+      "src": "/images/uploads/venue-sueno-hotels-beach-side-r03.jpg",
+      "source_page": "https://beach.sueno.com.tr/en/anasayfa-en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sueno-hotels-beach-side",
+      "venue_title": "Sueno Hotels Beach Side",
+      "src": "/images/uploads/venue-sueno-hotels-beach-side-r04.jpg",
+      "source_page": "https://beach.sueno.com.tr/en/anasayfa-en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sueno-hotels-deluxe-belek",
+      "venue_title": "Sueno Hotels Deluxe Belek",
+      "src": "/images/uploads/venue-sueno-hotels-deluxe-belek-r01.jpg",
+      "source_page": "https://deluxe.sueno.com.tr/en/anasayfa-en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sueno-hotels-deluxe-belek",
+      "venue_title": "Sueno Hotels Deluxe Belek",
+      "src": "/images/uploads/venue-sueno-hotels-deluxe-belek-r02.jpg",
+      "source_page": "https://deluxe.sueno.com.tr/en/anasayfa-en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sueno-hotels-golf-belek",
+      "venue_title": "Sueno Hotels Golf Belek",
+      "src": "/images/uploads/venue-sueno-hotels-golf-belek-r01.jpg",
+      "source_page": "https://golf.sueno.com.tr/en/anasayfa-en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sueno-hotels-golf-belek",
+      "venue_title": "Sueno Hotels Golf Belek",
+      "src": "/images/uploads/venue-sueno-hotels-golf-belek-r02.jpg",
+      "source_page": "https://golf.sueno.com.tr/en/anasayfa-en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sunprime-c-lounge",
+      "venue_title": "Sunprime C-Lounge",
+      "src": "/images/uploads/venue-sunprime-c-lounge-r01.jpg",
+      "source_page": "https://www.c-loungehotel.com/sunprime_clounge_hotel_gallery",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sunprime-c-lounge",
+      "venue_title": "Sunprime C-Lounge",
+      "src": "/images/uploads/venue-sunprime-c-lounge-r02.jpg",
+      "source_page": "https://www.c-loungehotel.com/sunprime_clounge_hotel_gallery",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "bi-lokma-restaurant",
+      "venue_title": "Bi Lokma Restaurant",
+      "src": "/images/uploads/venue-bi-lokma-restaurant-r01.jpg",
+      "source_page": "https://mekanlar.com/mekan/bi-lokma-bahce-antalya-kas",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "bi-lokma-restaurant",
+      "venue_title": "Bi Lokma Restaurant",
+      "src": "/images/uploads/venue-bi-lokma-restaurant-r02.jpg",
+      "source_page": "https://cdn-europe.dugunbuketi.com/media/141308/conversions/bi-lokma-restaurant-4ZgpyV4-lg.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "guverte-restaurant-alanya",
+      "venue_title": "Güverte Restaurant",
+      "src": "/images/uploads/venue-guverte-restaurant-alanya-r01.jpg",
+      "source_page": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/25/4c/e4/3a/caption.jpg?h=1200&s=1&w=1200",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "vahap-usta-et-restaurant",
+      "venue_title": "Vahap Usta Et Restaurant",
+      "src": "/images/uploads/venue-vahap-usta-et-restaurant-r01.jpg",
+      "source_page": "https://coinventmediastorage.blob.core.windows.net/restaurant/b60624c921d6707a49b5c3e3b2edccb9cf43d25752ad6f5320823ab8cd0962bb",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "acanthus-cennet-barut-collection",
+      "venue_title": "Acanthus Cennet Barut Collection",
+      "src": "/images/uploads/venue-acanthus-cennet-barut-collection-r01.jpg",
+      "source_page": "https://bayouacanthus.com/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "acanthus-cennet-barut-collection",
+      "venue_title": "Acanthus Cennet Barut Collection",
+      "src": "/images/uploads/venue-acanthus-cennet-barut-collection-r02.jpg",
+      "source_page": "https://bayouacanthus.com/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ali-bey-club-manavgat",
+      "venue_title": "Ali Bey Club Manavgat",
+      "src": "/images/uploads/venue-ali-bey-club-manavgat-r01.jpg",
+      "source_page": "https://content.tui.co.uk/adamtui/2023_2/28_15/f1895b16-3ff7-40c4-bc45-afb70101bfc8/ACC_038787_TUR_35_F2B01_WEBWebOriginalCompressed.jpg?i10c=img.resize%28width%3A1080%29%3Bimg.crop%28width%3A1080%2Cheight%3A608%29",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "akka-antedon",
+      "venue_title": "AKKA Antedon",
+      "src": "/images/uploads/venue-akka-antedon-r01.jpg",
+      "source_page": "https://www.reisebuero-bamberg.de/wp-content/uploads/2021/10/tuerkei-kemer-akka-antedon-die-wasserrutschen.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "akra-v",
+      "venue_title": "Akra V",
+      "src": "/images/uploads/venue-akra-v-r01.jpg",
+      "source_page": "https://www.akrahotels.com/en/hotels/akra-v/about-us/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "arum-barut-collection",
+      "venue_title": "Arum Barut Collection",
+      "src": "/images/uploads/venue-arum-barut-collection-r01.jpg",
+      "source_page": "https://barutarum.com/en",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ela-excellence-resort-belek",
+      "venue_title": "Ela Excellence Resort Belek",
+      "src": "/images/uploads/venue-ela-excellence-resort-belek-r01.jpg",
+      "source_page": "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ela-excellence-resort-belek",
+      "venue_title": "Ela Excellence Resort Belek",
+      "src": "/images/uploads/venue-ela-excellence-resort-belek-r02.jpg",
+      "source_page": "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ela-excellence-resort-belek",
+      "venue_title": "Ela Excellence Resort Belek",
+      "src": "/images/uploads/venue-ela-excellence-resort-belek-r03.jpg",
+      "source_page": "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ela-excellence-resort-belek",
+      "venue_title": "Ela Excellence Resort Belek",
+      "src": "/images/uploads/venue-ela-excellence-resort-belek-r04.jpg",
+      "source_page": "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ela-excellence-resort-belek",
+      "venue_title": "Ela Excellence Resort Belek",
+      "src": "/images/uploads/venue-ela-excellence-resort-belek-r05.jpg",
+      "source_page": "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "hideaway-hotel",
+      "venue_title": "Hideaway Hotel",
+      "src": "/images/uploads/venue-hideaway-hotel-r01.jpg",
+      "source_page": "https://www.hotelhideaway.com/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "hideaway-hotel",
+      "venue_title": "Hideaway Hotel",
+      "src": "/images/uploads/venue-hideaway-hotel-r02.jpg",
+      "source_page": "https://www.hotelhideaway.com/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kaya-side",
+      "venue_title": "Kaya Side",
+      "src": "/images/uploads/venue-kaya-side-r01.jpg",
+      "source_page": "https://www.kayahotels.com/en/oteller/kaya-side",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "limak-arcadia-sport-resort",
+      "venue_title": "Limak Arcadia Sport Resort",
+      "src": "/images/uploads/venue-limak-arcadia-sport-resort-r01.jpg",
+      "source_page": "https://www.limakhotels.com/arcadia",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "limak-arcadia-sport-resort",
+      "venue_title": "Limak Arcadia Sport Resort",
+      "src": "/images/uploads/venue-limak-arcadia-sport-resort-r02.jpg",
+      "source_page": "https://www.limakhotels.com/arcadia",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "limak-arcadia-sport-resort",
+      "venue_title": "Limak Arcadia Sport Resort",
+      "src": "/images/uploads/venue-limak-arcadia-sport-resort-r03.jpg",
+      "source_page": "https://www.limakhotels.com/arcadia",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "limak-arcadia-sport-resort",
+      "venue_title": "Limak Arcadia Sport Resort",
+      "src": "/images/uploads/venue-limak-arcadia-sport-resort-r04.jpg",
+      "source_page": "https://www.limakhotels.com/arcadia",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ng-phaselis-bay",
+      "venue_title": "NG Phaselis Bay",
+      "src": "/images/uploads/venue-ng-phaselis-bay-r01.jpg",
+      "source_page": "https://ngphaselisbay.com/en/gallery-album/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ng-phaselis-bay",
+      "venue_title": "NG Phaselis Bay",
+      "src": "/images/uploads/venue-ng-phaselis-bay-r02.jpg",
+      "source_page": "https://ngphaselisbay.com/en/gallery-album/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "paloma-orenda",
+      "venue_title": "Paloma Orenda",
+      "src": "/images/uploads/venue-paloma-orenda-r01.jpg",
+      "source_page": "https://www.palomahotels.com/en/contact",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sherwood-exclusive-kemer",
+      "venue_title": "Sherwood Exclusive Kemer",
+      "src": "/images/uploads/venue-sherwood-exclusive-kemer-r01.jpg",
+      "source_page": "https://www.sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-kemer/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sherwood-exclusive-kemer",
+      "venue_title": "Sherwood Exclusive Kemer",
+      "src": "/images/uploads/venue-sherwood-exclusive-kemer-r02.jpg",
+      "source_page": "https://www.sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-kemer/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sherwood-exclusive-kemer",
+      "venue_title": "Sherwood Exclusive Kemer",
+      "src": "/images/uploads/venue-sherwood-exclusive-kemer-r03.jpg",
+      "source_page": "https://www.sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-kemer/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sherwood-exclusive-kemer",
+      "venue_title": "Sherwood Exclusive Kemer",
+      "src": "/images/uploads/venue-sherwood-exclusive-kemer-r04.jpg",
+      "source_page": "https://www.sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-kemer/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "side-star-elegance",
+      "venue_title": "Side Star Elegance",
+      "src": "/images/uploads/venue-side-star-elegance-r01.jpg",
+      "source_page": "https://travel-antalya.com/hotels/side-star-elegance/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "the-land-of-legends-kingdom-hotel",
+      "venue_title": "The Land of Legends Kingdom Hotel",
+      "src": "/images/uploads/venue-the-land-of-legends-kingdom-hotel-r01.jpg",
+      "source_page": "https://www.thelandoflegends.com/en/hotels/kingdom-hotel",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "the-land-of-legends-kingdom-hotel",
+      "venue_title": "The Land of Legends Kingdom Hotel",
+      "src": "/images/uploads/venue-the-land-of-legends-kingdom-hotel-r02.jpg",
+      "source_page": "https://www.thelandoflegends.com/en/hotels/kingdom-hotel",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "the-land-of-legends-kingdom-hotel",
+      "venue_title": "The Land of Legends Kingdom Hotel",
+      "src": "/images/uploads/venue-the-land-of-legends-kingdom-hotel-r03.jpg",
+      "source_page": "https://www.thelandoflegends.com/en/hotels/kingdom-hotel",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "the-marmara-antalya",
+      "venue_title": "The Marmara Antalya",
+      "src": "/images/uploads/venue-the-marmara-antalya-r01.jpg",
+      "source_page": "https://www.themarmarahotels.com/en/hotels/the-marmara-antalya",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "the-marmara-antalya",
+      "venue_title": "The Marmara Antalya",
+      "src": "/images/uploads/venue-the-marmara-antalya-r02.jpg",
+      "source_page": "https://www.themarmarahotels.com/en/hotels/the-marmara-antalya",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "titanic-deluxe-lara",
+      "venue_title": "Titanic Deluxe Lara",
+      "src": "/images/uploads/venue-titanic-deluxe-lara-r01.jpg",
+      "source_page": "https://www.titanic.com.tr/titanic-deluxe-lara",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-aspendos-beach",
+      "venue_title": "Trendy Aspendos Beach",
+      "src": "/images/uploads/venue-trendy-aspendos-beach-r01.jpg",
+      "source_page": "https://trendy.com.tr/en/trendy-aspendos-beach/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-palm-beach",
+      "venue_title": "Trendy Palm Beach",
+      "src": "/images/uploads/venue-trendy-palm-beach-r01.jpg",
+      "source_page": "https://trendy.com.tr/en/galeri/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "xanadu-resort-belek",
+      "venue_title": "Xanadu Resort",
+      "src": "/images/uploads/venue-xanadu-resort-belek-r01.jpg",
+      "source_page": "https://ejh-web-prod-images.s3-eu-west-1.amazonaws.com/TRAN0060_Xanadu_Resort_Hotel/Large/TRAN0060_11.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "xanadu-resort-belek",
+      "venue_title": "Xanadu Resort",
+      "src": "/images/uploads/venue-xanadu-resort-belek-r02.jpg",
+      "source_page": "https://assets.sunshine.co.uk/m/5436758f9a6f5a12/Xanadu-Resort-General-view-10",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "xanadu-resort-belek",
+      "venue_title": "Xanadu Resort",
+      "src": "/images/uploads/venue-xanadu-resort-belek-r03.jpg",
+      "source_page": "https://fly.pl/wycieczka/turcja%2Cbelek%2Cc/xanadu-resort/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "xanadu-resort-belek",
+      "venue_title": "Xanadu Resort",
+      "src": "/images/uploads/venue-xanadu-resort-belek-r04.jpg",
+      "source_page": "https://a.loveholidays.com/hotels/7889/835dc61e4b8ab364cac51537cef25911d0f5776f.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "etna-fish-house-kas",
+      "venue_title": "Etna Fish House",
+      "src": "/images/uploads/venue-etna-fish-house-kas-r01.jpg",
+      "source_page": "https://etnafishhouse.com/en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "hawaii-restaurant-bar-side",
+      "venue_title": "Hawaii Restaurant & Bar",
+      "src": "/images/uploads/venue-hawaii-restaurant-bar-side-r01.jpg",
+      "source_page": "https://hawaiirestaurantbar.com/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "hawaii-restaurant-bar-side",
+      "venue_title": "Hawaii Restaurant & Bar",
+      "src": "/images/uploads/venue-hawaii-restaurant-bar-side-r02.jpg",
+      "source_page": "https://hawaiirestaurantbar.com/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "lara-balik-isiklar",
+      "venue_title": "Lara Balık Işıklar",
+      "src": "/images/uploads/venue-lara-balik-isiklar-r01.jpg",
+      "source_page": "https://imagedelivery.net/zoXpF7NA9PJGSgF8n4OxPQ/7870fe56-5714-48b8-9ef3-9d5ebbaa3200/public",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "lara-balik-isiklar",
+      "venue_title": "Lara Balık Işıklar",
+      "src": "/images/uploads/venue-lara-balik-isiklar-r02.jpg",
+      "source_page": "https://cdn.odarama.com/wp-content/uploads/2024/10/Lara-Balik-Isiklar8.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "lara-balik-isiklar",
+      "venue_title": "Lara Balık Işıklar",
+      "src": "/images/uploads/venue-lara-balik-isiklar-r03.jpg",
+      "source_page": "https://yandex.com.tr/maps/org/lara_balik/1228145546/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "mykorini-the-land-of-legends",
+      "venue_title": "MykOrini",
+      "src": "/images/uploads/venue-mykorini-the-land-of-legends-r01.jpg",
+      "source_page": "https://www.mykorini.com/antalya/home",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "simge-kitchen-cirali",
+      "venue_title": "Simge Kitchen",
+      "src": "/images/uploads/venue-simge-kitchen-cirali-r01.jpg",
+      "source_page": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/58/45/64/caption.jpg?h=1100&s=1&w=1100",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sira-meze-arasicak",
+      "venue_title": "Sıra Meze Arasıcak",
+      "src": "/images/uploads/venue-sira-meze-arasicak-r01.jpg",
+      "source_page": "https://siramezearasicak.com/index-en.html",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sirali-kebap-antalya",
+      "venue_title": "Sıralı Kebap Antalya",
+      "src": "/images/uploads/venue-sirali-kebap-antalya-r01.jpg",
+      "source_page": "https://www.siralikebap.com/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "vanilla-lounge",
+      "venue_title": "Vanilla Restaurant",
+      "src": "/images/uploads/venue-vanilla-lounge-r01.jpg",
+      "source_page": "https://vanillaantalya.com/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "antalya-golf-club",
+      "venue_title": "Antalya Golf Club",
+      "src": "/images/uploads/venue-antalya-golf-club-r01.jpg",
+      "source_page": "https://golfenturquie.fr/images/golf/4_antalya-golf-club_4.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "carya-golf-club",
+      "venue_title": "Carya Golf Club",
+      "src": "/images/uploads/venue-carya-golf-club-r01.jpg",
+      "source_page": "https://www.caryagolf.com/en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "antalya-piano-festival",
+      "venue_title": "Antalya Piano Festival 2026",
+      "src": "/images/uploads/venue-antalya-piano-festival-r01.jpg",
+      "source_page": "https://apf.com.tr/progam/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "antalya-piano-festival",
+      "venue_title": "Antalya Piano Festival 2026",
+      "src": "/images/uploads/venue-antalya-piano-festival-r02.jpg",
+      "source_page": "https://apf.com.tr/progam/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "antalya-piano-festival",
+      "venue_title": "Antalya Piano Festival 2026",
+      "src": "/images/uploads/venue-antalya-piano-festival-r03.jpg",
+      "source_page": "https://apf.com.tr/progam/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "pinar-fidan-stand-up-2026-12-05-konyaalti",
+      "venue_title": "Pınar Fidan Stand Up",
+      "src": "/images/uploads/venue-pinar-fidan-stand-up-2026-12-05-konyaalti-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/TIYATRO/pinar-fidan-stand-up-modasahne",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ozgur-turhan-yepyenisi-2026-12-10-konyaalti",
+      "venue_title": "Özgür Turhan – Yepyenisi",
+      "src": "/images/uploads/venue-ozgur-turhan-yepyenisi-2026-12-10-konyaalti-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/ozgur-turhan-yepyenisi",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "morkomedyen-stand-up-2026-12-14-muratpasa",
+      "venue_title": "Morkomedyen Stand Up – Murat Genç",
+      "src": "/images/uploads/venue-morkomedyen-stand-up-2026-12-14-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/en-tr/tiyatro/morkomedyen",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "musti-kusti-stand-up-2026-12-14-alanya",
+      "venue_title": "Musti Kusti Stand Up (Yeni Gösteri)",
+      "src": "/images/uploads/venue-musti-kusti-stand-up-2026-12-14-alanya-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/musti-kusti-stand-up-yeni-gosteri",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "shirley-valentine-2026-12-15-konyaalti",
+      "venue_title": "Shirley Valentine – Sumru Yavrucuk",
+      "src": "/images/uploads/venue-shirley-valentine-2026-12-15-konyaalti-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/shirley-valetine-ozkyorg?cinemaBranchId=17215",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "shirley-valentine-2026-12-15-konyaalti",
+      "venue_title": "Shirley Valentine – Sumru Yavrucuk",
+      "src": "/images/uploads/venue-shirley-valentine-2026-12-15-konyaalti-r02.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/shirley-valetine-ozkyorg?cinemaBranchId=17215",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "furkan-halici-konseri-2026-12-17-muratpasa",
+      "venue_title": "Furkan Halıcı Konseri",
+      "src": "/images/uploads/venue-furkan-halici-konseri-2026-12-17-muratpasa-r01.jpg",
+      "source_page": "https://www.bubilet.com.tr/izmir/etkinlik/furkan-halici-konseri-",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "anlatanadam-stand-up-2026-12-18-konyaalti",
+      "venue_title": "Anlatanadam Stand Up",
+      "src": "/images/uploads/venue-anlatanadam-stand-up-2026-12-18-konyaalti-r01.jpg",
+      "source_page": "https://www.bubilet.com.tr/istanbul/etkinlik/anlatanadam-stand-up-special?srsltid=AfmBOopx7rsOiZZRPlm1k3Xlu-kVkwLlQ8V9KclFze6v_E9i5wk3zAsK",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "anlatanadam-stand-up-2026-12-18-konyaalti",
+      "venue_title": "Anlatanadam Stand Up",
+      "src": "/images/uploads/venue-anlatanadam-stand-up-2026-12-18-konyaalti-r02.jpg",
+      "source_page": "https://antalyagundemcomtr.teimg.com/crop/1280x720/antalyagundem-com-tr/uploads/2025/09/anlatanadam-3.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "brucknerin-gorkemli-dunyasi-2026-12-18-muratpasa",
+      "venue_title": "Bruckner’ın Görkemli Dünyası",
+      "src": "/images/uploads/venue-brucknerin-gorkemli-dunyasi-2026-12-18-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/muzik/brucknerin-gorkemli-dunyasi-antalya-devlet-senfoni-orkestrasi?cinemaBranchId=700",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ogun-sanlisoy-konseri-2026-12-18-muratpasa",
+      "venue_title": "Ogün Sanlısoy Konseri",
+      "src": "/images/uploads/venue-ogun-sanlisoy-konseri-2026-12-18-muratpasa-r01.jpg",
+      "source_page": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/1e1aa35e4e8d459090c8f96a49fff692.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ogun-sanlisoy-konseri-2026-12-18-muratpasa",
+      "venue_title": "Ogün Sanlısoy Konseri",
+      "src": "/images/uploads/venue-ogun-sanlisoy-konseri-2026-12-18-muratpasa-r02.jpg",
+      "source_page": "https://ogunsanlisoy.com.tr/images/photos/g%C4%B1t_album/g%C4%B1t_4.webp",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "dogru-kaynana-nasil-secilir-2026-12-25-muratpasa",
+      "venue_title": "Doğru Kaynana Nasıl Seçilir? Stand-Up",
+      "src": "/images/uploads/venue-dogru-kaynana-nasil-secilir-2026-12-25-muratpasa-r01.jpg",
+      "source_page": "https://www.bubilet.com.tr/gaziantep/etkinlik/dogru-kaynana-nasil-secilir-odullu-stand-up-",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti",
+      "venue_title": "New Year's Eve Gala at Megasaray Westbeach",
+      "src": "/images/uploads/venue-megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti-r01.jpg",
+      "source_page": "https://www.megasarayhotels.com/new-year-event-antalya",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ahududu-2027-01-04-muratpasa",
+      "venue_title": "Ahududu",
+      "src": "/images/uploads/venue-ahududu-2027-01-04-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/ahududu-ss",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ahududu-2027-01-04-muratpasa",
+      "venue_title": "Ahududu",
+      "src": "/images/uploads/venue-ahududu-2027-01-04-muratpasa-r02.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/ahududu-ss",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ahududu-2027-01-04-muratpasa",
+      "venue_title": "Ahududu",
+      "src": "/images/uploads/venue-ahududu-2027-01-04-muratpasa-r03.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/ahududu-ss",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ben-fidel-2027-01-08-konyaalti",
+      "venue_title": "Ben Fidel",
+      "src": "/images/uploads/venue-ben-fidel-2027-01-08-konyaalti-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/ben-fidel",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "dogudan-batiya-senfonik-renkler-2027-01-08-muratpasa",
+      "venue_title": "Doğudan Batıya Senfonik Renkler",
+      "src": "/images/uploads/venue-dogudan-batiya-senfonik-renkler-2027-01-08-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/muzik/dogudan-batiya-senfonik-renkler",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kuyucakli-yusuf-2027-01-14-konyaalti",
+      "venue_title": "Kuyucaklı Yusuf",
+      "src": "/images/uploads/venue-kuyucakli-yusuf-2027-01-14-konyaalti-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "iki-basyapit-unutulmaz-bir-gece-2027-01-15-muratpasa",
+      "venue_title": "İki Başyapıt, Unutulmaz Bir Gece",
+      "src": "/images/uploads/venue-iki-basyapit-unutulmaz-bir-gece-2027-01-15-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/muzik/iki-basyapit-unutulmaz-bir-gece-adso?cinemaBranchId=700",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "bengi-apak-buyulu-degil-2027-01-17-muratpasa",
+      "venue_title": "Bengi Apak: Büyülü Değil",
+      "src": "/images/uploads/venue-bengi-apak-buyulu-degil-2027-01-17-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/theatre/bengi-apak-stand-up",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "22-ocak-konseri-2027-01-22-muratpasa",
+      "venue_title": "22 Ocak Konseri: Brahms and Debussy",
+      "src": "/images/uploads/venue-22-ocak-konseri-2027-01-22-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/muzik/22-ocak-konseri-antalya-devlet-senfoni-orkestrasi",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "tut-elimden-rovni-2027-01-24-konyaalti",
+      "venue_title": "Tut Elimden Rovni",
+      "src": "/images/uploads/venue-tut-elimden-rovni-2027-01-24-konyaalti-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/tut-elimden-rovni-tiyatro?cinemaBranchId=17215",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "olunce-ara-2027-01-26-muratpasa",
+      "venue_title": "Ölünce Ara",
+      "src": "/images/uploads/venue-olunce-ara-2027-01-26-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/olunce-ara",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ali-congun-adliye-cayi-2027-01-27-muratpasa",
+      "venue_title": "Ali Congun: Adliye Çayı Stand-Up",
+      "src": "/images/uploads/venue-ali-congun-adliye-cayi-2027-01-27-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/en-tr/theatre/ali-congun-adliye-cayi-stand-up",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "29-ocak-konseri-2027-01-29-muratpasa",
+      "venue_title": "29 Ocak Konseri: Handel, Vivaldi and Tchaikovsky",
+      "src": "/images/uploads/venue-29-ocak-konseri-2027-01-29-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/muzik/29-ocak-konseri-antalya-devlet-senfoni-orkestrasi?cinemaBranchId=700",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "mavi-gri-konseri-2027-01-29-muratpasa",
+      "venue_title": "Mavi Gri Konseri",
+      "src": "/images/uploads/venue-mavi-gri-konseri-2027-01-29-muratpasa-r01.jpg",
+      "source_page": "https://www.baridahotels.com/isparta/images/barida_63ffa4046ef72.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "mavi-gri-konseri-2027-01-29-muratpasa",
+      "venue_title": "Mavi Gri Konseri",
+      "src": "/images/uploads/venue-mavi-gri-konseri-2027-01-29-muratpasa-r02.jpg",
+      "source_page": "https://cdn.iticket.com.tr/artist/poster/ggYKWgbSYjWkcDJhgBM5f8OMI2oTCwxSeueV23Po.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sergen-deveci-ketenpere-olan-2027-01-29-konyaalti",
+      "venue_title": "Sergen Deveci: Ketenpere / Olan",
+      "src": "/images/uploads/venue-sergen-deveci-ketenpere-olan-2027-01-29-konyaalti-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/sergen-deveci-ketenpere-olan-stand-up",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sergen-deveci-ketenpere-olan-2027-01-29-konyaalti",
+      "venue_title": "Sergen Deveci: Ketenpere / Olan",
+      "src": "/images/uploads/venue-sergen-deveci-ketenpere-olan-2027-01-29-konyaalti-r02.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/sergen-deveci-ketenpere-olan-stand-up",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "haybeden-gercekustu-ask-2027-01-31-konyaalti",
+      "venue_title": "Haybeden Gerçeküstü Aşk",
+      "src": "/images/uploads/venue-haybeden-gercekustu-ask-2027-01-31-konyaalti-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/haybeden-gercekustu-ask-kyb",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kocamin-karisi-2027-02-25-muratpasa",
+      "venue_title": "Kocamın Karısı",
+      "src": "/images/uploads/venue-kocamin-karisi-2027-02-25-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/en-tr/tiyatro/kocamin-karisi-tiyatro-oyunu",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kocamin-karisi-2027-02-25-muratpasa",
+      "venue_title": "Kocamın Karısı",
+      "src": "/images/uploads/venue-kocamin-karisi-2027-02-25-muratpasa-r02.jpg",
+      "source_page": "https://biletinial.com/en-tr/tiyatro/kocamin-karisi-tiyatro-oyunu",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kocamin-karisi-2027-02-25-muratpasa",
+      "venue_title": "Kocamın Karısı",
+      "src": "/images/uploads/venue-kocamin-karisi-2027-02-25-muratpasa-r03.jpg",
+      "source_page": "https://biletinial.com/en-tr/tiyatro/kocamin-karisi-tiyatro-oyunu",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "olaganustu-bir-gece-2027-02-26-muratpasa",
+      "venue_title": "Olağanüstü Bir Gece",
+      "src": "/images/uploads/venue-olaganustu-bir-gece-2027-02-26-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "olaganustu-bir-gece-2027-02-26-muratpasa",
+      "venue_title": "Olağanüstü Bir Gece",
+      "src": "/images/uploads/venue-olaganustu-bir-gece-2027-02-26-muratpasa-r02.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "cambazin-cenazesi-2027-03-18-muratpasa",
+      "venue_title": "Cambazın Cenazesi",
+      "src": "/images/uploads/venue-cambazin-cenazesi-2027-03-18-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/cambazin-cenazesi-bati",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "cambazin-cenazesi-2027-03-18-muratpasa",
+      "venue_title": "Cambazın Cenazesi",
+      "src": "/images/uploads/venue-cambazin-cenazesi-2027-03-18-muratpasa-r02.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/cambazin-cenazesi-bati",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "cambazin-cenazesi-2027-03-18-muratpasa",
+      "venue_title": "Cambazın Cenazesi",
+      "src": "/images/uploads/venue-cambazin-cenazesi-2027-03-18-muratpasa-r03.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/cambazin-cenazesi-bati",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "bosanma-teklifi-2027-03-31-muratpasa",
+      "venue_title": "Boşanma Teklifi",
+      "src": "/images/uploads/venue-bosanma-teklifi-2027-03-31-muratpasa-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/tiyatro/bosanma-teklifi",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "lady-macbeth-2027-04-03-konyaalti",
+      "venue_title": "Lady Macbeth",
+      "src": "/images/uploads/venue-lady-macbeth-2027-04-03-konyaalti-r01.jpg",
+      "source_page": "https://www.biletix.com/etkinlik/6PST0/ANTALYA/tr/lady-macbeth-03-04-2027-antalya",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "emir-can-igrek-konseri-2027-04-10-konyaalti",
+      "venue_title": "Emir Can İğrek Konseri",
+      "src": "/images/uploads/venue-emir-can-igrek-konseri-2027-04-10-konyaalti-r01.jpg",
+      "source_page": "https://biletinial.com/tr-tr/muzik/emir-can-igrek-jj",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "emir-can-igrek-konseri-2027-04-10-konyaalti",
+      "venue_title": "Emir Can İğrek Konseri",
+      "src": "/images/uploads/venue-emir-can-igrek-konseri-2027-04-10-konyaalti-r02.jpg",
+      "source_page": "https://jjticketingstorage.blob.core.windows.net/content/646312d4-1caf-4f36-a488-829999b6562c.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "emir-can-igrek-konseri-2027-04-10-konyaalti",
+      "venue_title": "Emir Can İğrek Konseri",
+      "src": "/images/uploads/venue-emir-can-igrek-konseri-2027-04-10-konyaalti-r03.jpg",
+      "source_page": "https://avrupagazetecouk.teimg.com/crop/1280x720/avrupagazete-co-uk/uploads/2025/02/agency/igf/emir-can-igrek-bostancida-tarih-yazdi.webp",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kaya-palazzo-golf-club",
+      "venue_title": "Kaya Palazzo Golf Club",
+      "src": "/images/uploads/venue-kaya-palazzo-golf-club-r01.jpg",
+      "source_page": "https://www.kayapalazzohotels.com/en/kaya-palazzo-golf-club-2/course-information/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kaya-palazzo-golf-club",
+      "venue_title": "Kaya Palazzo Golf Club",
+      "src": "/images/uploads/venue-kaya-palazzo-golf-club-r02.jpg",
+      "source_page": "https://www.kayapalazzohotels.com/en/kaya-palazzo-golf-club-2/course-information/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "montgomerie-maxx-royal-golf-club",
+      "venue_title": "Montgomerie Maxx Royal Golf Club",
+      "src": "/images/uploads/venue-montgomerie-maxx-royal-golf-club-r01.jpg",
+      "source_page": "https://www.montgomeriemaxxroyal.com/championship",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "montgomerie-maxx-royal-golf-club",
+      "venue_title": "Montgomerie Maxx Royal Golf Club",
+      "src": "/images/uploads/venue-montgomerie-maxx-royal-golf-club-r02.jpg",
+      "source_page": "https://www.montgomeriemaxxroyal.com/championship",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "montgomerie-maxx-royal-golf-club",
+      "venue_title": "Montgomerie Maxx Royal Golf Club",
+      "src": "/images/uploads/venue-montgomerie-maxx-royal-golf-club-r03.jpg",
+      "source_page": "https://www.montgomeriemaxxroyal.com/championship",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "national-golf-club",
+      "venue_title": "National Golf Club",
+      "src": "/images/uploads/venue-national-golf-club-r01.jpg",
+      "source_page": "https://nationalturkey.com/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "akra-hotel",
+      "venue_title": "Akra Antalya",
+      "src": "/images/uploads/venue-akra-hotel-r01.jpg",
+      "source_page": "https://www.akrahotels.com/en/hotels/akra-antalya/contact/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "akra-kemer",
+      "venue_title": "Akra Kemer",
+      "src": "/images/uploads/venue-akra-kemer-r01.jpg",
+      "source_page": "https://www.akrahotels.com/en/hotels/akra-kemer/about-us/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "akra-kemer",
+      "venue_title": "Akra Kemer",
+      "src": "/images/uploads/venue-akra-kemer-r02.jpg",
+      "source_page": "https://www.akrahotels.com/en/hotels/akra-kemer/about-us/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "alaiye-resort",
+      "venue_title": "Alaiye Resort & Spa",
+      "src": "/images/uploads/venue-alaiye-resort-r01.jpg",
+      "source_page": "https://www.alaiyeresorthotel.com/en",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ali-bey-resort-sorgun",
+      "venue_title": "Ali Bey Resort Sorgun",
+      "src": "/images/uploads/venue-ali-bey-resort-sorgun-r01.jpg",
+      "source_page": "https://images.etstur.com/files/images/hotelImages/TR/51886/l/Ali-Bey-Resort-Genel-342720.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ali-bey-resort-sorgun",
+      "venue_title": "Ali Bey Resort Sorgun",
+      "src": "/images/uploads/venue-ali-bey-resort-sorgun-r02.jpg",
+      "source_page": "https://alibey-resort.side-hotels.com/data/Pics/OriginalPhoto/17468/1746853/1746853321/pic-ali-bey-resort-sorgun-side-40.JPEG",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "belconti-resort-hotel",
+      "venue_title": "Belconti Resort Hotel",
+      "src": "/images/uploads/venue-belconti-resort-hotel-r01.jpg",
+      "source_page": "https://www.belconti.com/en/about-us",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "calista-luxury-resort",
+      "venue_title": "Calista Luxury Resort",
+      "src": "/images/uploads/venue-calista-luxury-resort-r01.jpg",
+      "source_page": "https://www.calista.com.tr/en",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "calista-luxury-resort",
+      "venue_title": "Calista Luxury Resort",
+      "src": "/images/uploads/venue-calista-luxury-resort-r02.jpg",
+      "source_page": "https://www.calista.com.tr/en",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "carruba-boutique-hotel-kas",
+      "venue_title": "Carruba Boutique Hotel",
+      "src": "/images/uploads/venue-carruba-boutique-hotel-kas-r01.jpg",
+      "source_page": "https://www.etstur.com/Carruba-Boutique-Hotel",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "carruba-boutique-hotel-kas",
+      "venue_title": "Carruba Boutique Hotel",
+      "src": "/images/uploads/venue-carruba-boutique-hotel-kas-r02.jpg",
+      "source_page": "https://images.odamax.com/imgproxy/img/1024x768/odamax/image/upload/fbmquybii1iybrtbe0lm.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "carruba-boutique-hotel-kas",
+      "venue_title": "Carruba Boutique Hotel",
+      "src": "/images/uploads/venue-carruba-boutique-hotel-kas-r03.jpg",
+      "source_page": "https://carrubahotel.com/app/files/2515_6225_7261-1bohemgenel.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "carruba-boutique-hotel-kas",
+      "venue_title": "Carruba Boutique Hotel",
+      "src": "/images/uploads/venue-carruba-boutique-hotel-kas-r04.jpg",
+      "source_page": "https://carrubahotel.com/app/files/9215_6225_7252-1beyazgenel.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "casa-bi-kas",
+      "venue_title": "Casa Bi",
+      "src": "/images/uploads/venue-casa-bi-kas-r01.jpg",
+      "source_page": "https://casabi.com.tr/hakkimizda/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "casa-bi-kas",
+      "venue_title": "Casa Bi",
+      "src": "/images/uploads/venue-casa-bi-kas-r02.jpg",
+      "source_page": "https://casabi.com.tr/hakkimizda/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "concorde-de-luxe-resort",
+      "venue_title": "Concorde De Luxe Resort",
+      "src": "/images/uploads/venue-concorde-de-luxe-resort-r01.jpg",
+      "source_page": "https://media-cdn.holidaycheck.com/w_1280%2Ch_720%2Cc_fit%2Cq_auto%2Cf_auto/ugc/images/822ff5b5-d183-4a31-95af-2754630ec672",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "concorde-de-luxe-resort",
+      "venue_title": "Concorde De Luxe Resort",
+      "src": "/images/uploads/venue-concorde-de-luxe-resort-r02.jpg",
+      "source_page": "https://www.tatilsepeti.com/concorde-de-luxe-resort",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "concorde-de-luxe-resort",
+      "venue_title": "Concorde De Luxe Resort",
+      "src": "/images/uploads/venue-concorde-de-luxe-resort-r03.jpg",
+      "source_page": "https://www.vtours.com/vtours.de/daten/hotel/AYT1032/870/ayt1032_concorde_de_luxe_resort_1101234_1.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "cullinan-belek",
+      "venue_title": "Cullinan Belek",
+      "src": "/images/uploads/venue-cullinan-belek-r01.jpg",
+      "source_page": "https://www.cullinanhotels.com/tr/multimedya",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "cullinan-belek",
+      "venue_title": "Cullinan Belek",
+      "src": "/images/uploads/venue-cullinan-belek-r02.jpg",
+      "source_page": "https://www.premiergolfholidays.com/uploads/hotels/hotel102364/hotel102364_9894_org.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "cullinan-belek",
+      "venue_title": "Cullinan Belek",
+      "src": "/images/uploads/venue-cullinan-belek-r03.jpg",
+      "source_page": "https://image-tc.galaxy.tf/wijpeg-d52psyauht4tcyu9974qjuhe3/010-cullinan-belek-exterior.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "cullinan-belek",
+      "venue_title": "Cullinan Belek",
+      "src": "/images/uploads/venue-cullinan-belek-r04.jpg",
+      "source_page": "https://image-tc.galaxy.tf/wijpeg-9l42e6y352bljln551v3zpp39/292-cullinan-azure-pool-bar_wide.jpg?crop=0%2C100%2C1920%2C1080",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "eftalia-ocean-hotel",
+      "venue_title": "Eftalia Ocean Hotel",
+      "src": "/images/uploads/venue-eftalia-ocean-hotel-r01.jpg",
+      "source_page": "https://reservation.eftaliahotels.com/en/hotels/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "eftalia-ocean-hotel",
+      "venue_title": "Eftalia Ocean Hotel",
+      "src": "/images/uploads/venue-eftalia-ocean-hotel-r02.jpg",
+      "source_page": "https://reservation.eftaliahotels.com/en/hotels/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "eftalia-ocean-hotel",
+      "venue_title": "Eftalia Ocean Hotel",
+      "src": "/images/uploads/venue-eftalia-ocean-hotel-r03.jpg",
+      "source_page": "https://reservation.eftaliahotels.com/en/hotels/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "fidanka-hotel",
+      "venue_title": "Fidanka Hotel",
+      "src": "/images/uploads/venue-fidanka-hotel-r01.jpg",
+      "source_page": "https://travel-antalya.com/hotels/fidanka-hotel/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "gloria-serenity-resort",
+      "venue_title": "Gloria Serenity Resort",
+      "src": "/images/uploads/venue-gloria-serenity-resort-r01.jpg",
+      "source_page": "https://travel-antalya.com/hotels/gloria-serenity-resort/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "hotel-su-aqualand",
+      "venue_title": "Hotel SU",
+      "src": "/images/uploads/venue-hotel-su-aqualand-r01.jpg",
+      "source_page": "https://travel-antalya.com/hotels/hotel-su-aqualand/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ic-hotels-airport",
+      "venue_title": "IC Hotels Airport",
+      "src": "/images/uploads/venue-ic-hotels-airport-r01.jpg",
+      "source_page": "https://travel-antalya.com/hotels/ic-hotels-airport/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ic-hotels-green-palace-villas",
+      "venue_title": "IC Hotels Green Palace & Villas",
+      "src": "/images/uploads/venue-ic-hotels-green-palace-villas-r01.jpg",
+      "source_page": "https://www.obilet.com/otel/antalya-kundu-ic-hotels-green-palace-villas",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ic-hotels-green-palace-villas",
+      "venue_title": "IC Hotels Green Palace & Villas",
+      "src": "/images/uploads/venue-ic-hotels-green-palace-villas-r02.jpg",
+      "source_page": "https://www.ichotels.com.tr/media/onsb1euz/ic-hotels-green-palace-big-pools-galeri-2.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ic-hotels-green-palace-villas",
+      "venue_title": "IC Hotels Green Palace & Villas",
+      "src": "/images/uploads/venue-ic-hotels-green-palace-villas-r03.jpg",
+      "source_page": "https://www.ichotels.com.tr/media/mdol3d4m/ic-hotels-green-palace-aquapark-galeri-7.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ic-hotels-santai-family-resort",
+      "venue_title": "IC Hotels Santai Family Resort",
+      "src": "/images/uploads/venue-ic-hotels-santai-family-resort-r01.jpg",
+      "source_page": "https://travel-antalya.com/hotels/ic-hotels-santai-family-resort/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kaya-palazzo-golf-resort-belek",
+      "venue_title": "Kaya Palazzo Golf Resort Belek",
+      "src": "/images/uploads/venue-kaya-palazzo-golf-resort-belek-r01.jpg",
+      "source_page": "https://www.kayapalazzohotels.com/kaya-palazzo-golf-resort/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kaya-palazzo-golf-resort-belek",
+      "venue_title": "Kaya Palazzo Golf Resort Belek",
+      "src": "/images/uploads/venue-kaya-palazzo-golf-resort-belek-r02.jpg",
+      "source_page": "https://www.kayapalazzohotels.com/kaya-palazzo-golf-resort/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kaya-palazzo-golf-resort-belek",
+      "venue_title": "Kaya Palazzo Golf Resort Belek",
+      "src": "/images/uploads/venue-kaya-palazzo-golf-resort-belek-r03.jpg",
+      "source_page": "https://www.kayapalazzohotels.com/kaya-palazzo-golf-resort/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kempinski-hotel-the-dome-belek",
+      "venue_title": "Kempinski Hotel The Dome Belek",
+      "src": "/images/uploads/venue-kempinski-hotel-the-dome-belek-r01.jpg",
+      "source_page": "https://www.kempinski.com/en/hotel-the-dome/overview",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kempinski-hotel-the-dome-belek",
+      "venue_title": "Kempinski Hotel The Dome Belek",
+      "src": "/images/uploads/venue-kempinski-hotel-the-dome-belek-r02.jpg",
+      "source_page": "https://www.kempinski.com/en/hotel-the-dome/overview",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kempinski-hotel-the-dome-belek",
+      "venue_title": "Kempinski Hotel The Dome Belek",
+      "src": "/images/uploads/venue-kempinski-hotel-the-dome-belek-r03.jpg",
+      "source_page": "https://www.kempinski.com/en/hotel-the-dome/overview",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "limak-atlantis-deluxe-hotel-resort",
+      "venue_title": "Limak Atlantis Deluxe Hotel & Resort",
+      "src": "/images/uploads/venue-limak-atlantis-deluxe-hotel-resort-r01.jpg",
+      "source_page": "https://www.limakhotels.com/atlantis",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "limak-atlantis-deluxe-hotel-resort",
+      "venue_title": "Limak Atlantis Deluxe Hotel & Resort",
+      "src": "/images/uploads/venue-limak-atlantis-deluxe-hotel-resort-r02.jpg",
+      "source_page": "https://www.limakhotels.com/atlantis",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "limak-atlantis-deluxe-hotel-resort",
+      "venue_title": "Limak Atlantis Deluxe Hotel & Resort",
+      "src": "/images/uploads/venue-limak-atlantis-deluxe-hotel-resort-r03.jpg",
+      "source_page": "https://www.limakhotels.com/atlantis",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "limak-lara-deluxe-hotel-resort",
+      "venue_title": "Limak Lara Deluxe Hotel & Resort",
+      "src": "/images/uploads/venue-limak-lara-deluxe-hotel-resort-r01.jpg",
+      "source_page": "https://www.limakhotels.com/lara",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "limak-lara-deluxe-hotel-resort",
+      "venue_title": "Limak Lara Deluxe Hotel & Resort",
+      "src": "/images/uploads/venue-limak-lara-deluxe-hotel-resort-r02.jpg",
+      "source_page": "https://www.limakhotels.com/lara",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "limak-limra-hotel-resort",
+      "venue_title": "Limak Limra Hotel & Resort",
+      "src": "/images/uploads/venue-limak-limra-hotel-resort-r01.jpg",
+      "source_page": "https://www.limakhotels.com/limra",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "limak-limra-hotel-resort",
+      "venue_title": "Limak Limra Hotel & Resort",
+      "src": "/images/uploads/venue-limak-limra-hotel-resort-r02.jpg",
+      "source_page": "https://www.limakhotels.com/limra",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "nirvana-dolce-vita",
+      "venue_title": "Nirvana Dolce Vita",
+      "src": "/images/uploads/venue-nirvana-dolce-vita-r01.jpg",
+      "source_page": "https://www.reisiekspert.ee/et/hotell/1570-nirvana-dolce-vita",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "nirvana-dolce-vita",
+      "venue_title": "Nirvana Dolce Vita",
+      "src": "/images/uploads/venue-nirvana-dolce-vita-r02.jpg",
+      "source_page": "https://amara-dolce-vita-luxury-tekirova.flagman.travel/upload/resize_cache/iblock/f14/800_600_1a1fde8d5e7dcaa11be442336c9d37f5e/f14210a18bfccd0968c987d00df457b6.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "nirvana-mediterranean-excellence",
+      "venue_title": "Nirvana Mediterranean Excellence",
+      "src": "/images/uploads/venue-nirvana-mediterranean-excellence-r01.jpg",
+      "source_page": "https://media.joinup.travel/storage/hotel/30946/photos/Hotel-Nirvana-Mediterranean-Excellence-%282%29.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "nirvana-mediterranean-excellence",
+      "venue_title": "Nirvana Mediterranean Excellence",
+      "src": "/images/uploads/venue-nirvana-mediterranean-excellence-r02.jpg",
+      "source_page": "https://www.kayak.ie/Goeynuek-Antalya--Hotels-Nirvana-Lagoon-Villas-Suites-Spa.2016132.ksp",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "nirvana-mediterranean-excellence",
+      "venue_title": "Nirvana Mediterranean Excellence",
+      "src": "/images/uploads/venue-nirvana-mediterranean-excellence-r03.jpg",
+      "source_page": "https://images.trvl-media.com/lodging/9000000/8310000/8309500/8309490/6df0be29.jpg?h=800&impolicy=fcrop&w=1200",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "paloma-grida",
+      "venue_title": "Paloma Grida",
+      "src": "/images/uploads/venue-paloma-grida-r01.jpg",
+      "source_page": "https://www.palomahotels.com/en/contact",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "papillon-zeugma-relaxury",
+      "venue_title": "Papillon Zeugma Relaxury",
+      "src": "/images/uploads/venue-papillon-zeugma-relaxury-r01.jpg",
+      "source_page": "https://travel-antalya.com/hotels/papillon-zeugma-relaxury/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "regnum-carya",
+      "venue_title": "Regnum Carya",
+      "src": "/images/uploads/venue-regnum-carya-r01.jpg",
+      "source_page": "https://www.regnumhotels.com/en/hotels/regnum-carya/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "regnum-carya",
+      "venue_title": "Regnum Carya",
+      "src": "/images/uploads/venue-regnum-carya-r02.jpg",
+      "source_page": "https://www.regnumhotels.com/en/hotels/regnum-carya/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "regnum-carya",
+      "venue_title": "Regnum Carya",
+      "src": "/images/uploads/venue-regnum-carya-r03.jpg",
+      "source_page": "https://www.regnumhotels.com/en/hotels/regnum-carya/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "regnum-carya",
+      "venue_title": "Regnum Carya",
+      "src": "/images/uploads/venue-regnum-carya-r04.jpg",
+      "source_page": "https://www.regnumhotels.com/en/hotels/regnum-carya/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "rixos-downtown-antalya",
+      "venue_title": "Rixos Downtown Antalya",
+      "src": "/images/uploads/venue-rixos-downtown-antalya-r01.jpg",
+      "source_page": "https://all.accor.com/hotel/B1K0/index.en.shtml",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "rixos-park-belek",
+      "venue_title": "Rixos Park Belek",
+      "src": "/images/uploads/venue-rixos-park-belek-r01.jpg",
+      "source_page": "https://all.accor.com/hotel/C1D1/index.en.shtml",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "rixos-park-belek",
+      "venue_title": "Rixos Park Belek",
+      "src": "/images/uploads/venue-rixos-park-belek-r02.jpg",
+      "source_page": "https://all.accor.com/hotel/C1D1/index.en.shtml",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "rixos-premium-belek",
+      "venue_title": "Rixos Premium Belek",
+      "src": "/images/uploads/venue-rixos-premium-belek-r01.jpg",
+      "source_page": "https://all.accor.com/hotel/B1J5/index.en.shtml",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "rixos-premium-belek",
+      "venue_title": "Rixos Premium Belek",
+      "src": "/images/uploads/venue-rixos-premium-belek-r02.jpg",
+      "source_page": "https://all.accor.com/hotel/B1J5/index.en.shtml",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "rixos-premium-tekirova",
+      "venue_title": "Rixos Premium Tekirova",
+      "src": "/images/uploads/venue-rixos-premium-tekirova-r01.jpg",
+      "source_page": "https://all.accor.com/hotel/B1J3/index.en.shtml",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "rixos-premium-tekirova",
+      "venue_title": "Rixos Premium Tekirova",
+      "src": "/images/uploads/venue-rixos-premium-tekirova-r02.jpg",
+      "source_page": "https://all.accor.com/hotel/B1J3/index.en.shtml",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "rixos-sungate",
+      "venue_title": "Rixos Sungate",
+      "src": "/images/uploads/venue-rixos-sungate-r01.jpg",
+      "source_page": "https://all.accor.com/hotel/B1K1/index.en.shtml",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "rixos-sungate",
+      "venue_title": "Rixos Sungate",
+      "src": "/images/uploads/venue-rixos-sungate-r02.jpg",
+      "source_page": "https://all.accor.com/hotel/B1K1/index.en.shtml",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "side-star-beach",
+      "venue_title": "Side Star Beach",
+      "src": "/images/uploads/venue-side-star-beach-r01.jpg",
+      "source_page": "https://travel-antalya.com/hotels/side-star-beach/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "side-star-park",
+      "venue_title": "Side Star Park",
+      "src": "/images/uploads/venue-side-star-park-r01.jpg",
+      "source_page": "https://travel-antalya.com/hotels/side-star-park/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "side-star-resort",
+      "venue_title": "Side Star Resort",
+      "src": "/images/uploads/venue-side-star-resort-r01.jpg",
+      "source_page": "https://travel-antalya.com/hotels/side-star-resort/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sidera-kirman-premium",
+      "venue_title": "Sidera Kirman Premium",
+      "src": "/images/uploads/venue-sidera-kirman-premium-r01.jpg",
+      "source_page": "https://cdn.tatildenince.com/media/oteller/Kirman-Sidera-Luxury-Spa/Kirman-Sidera-Luxury-Spa-Resim-14.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sidera-kirman-premium",
+      "venue_title": "Sidera Kirman Premium",
+      "src": "/images/uploads/venue-sidera-kirman-premium-r02.jpg",
+      "source_page": "https://cdng.jollytur.com/files/cms/media/hotel/ecd5e384-2740-4e5e-8b11-a30350a16def-1024.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sunis-evren-beach-resort-hotel-spa",
+      "venue_title": "Sunis Evren Beach Resort Hotel & Spa",
+      "src": "/images/uploads/venue-sunis-evren-beach-resort-hotel-spa-r01.jpg",
+      "source_page": "https://evrenbeachresort.com/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sunis-kumkoy-beach-resort-hotel-spa",
+      "venue_title": "Sunis Kumköy Beach Resort Hotel & Spa",
+      "src": "/images/uploads/venue-sunis-kumkoy-beach-resort-hotel-spa-r01.jpg",
+      "source_page": "https://www.kumkoybeachresort.com/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sunis-kumkoy-beach-resort-hotel-spa",
+      "venue_title": "Sunis Kumköy Beach Resort Hotel & Spa",
+      "src": "/images/uploads/venue-sunis-kumkoy-beach-resort-hotel-spa-r02.jpg",
+      "source_page": "https://www.kumkoybeachresort.com/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-lara",
+      "venue_title": "Trendy Lara",
+      "src": "/images/uploads/venue-trendy-lara-r01.jpg",
+      "source_page": "https://travel-antalya.com/hotels/trendy-lara/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-lara",
+      "venue_title": "Trendy Lara",
+      "src": "/images/uploads/venue-trendy-lara-r02.jpg",
+      "source_page": "https://trendy.com.tr/en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-lara",
+      "venue_title": "Trendy Lara",
+      "src": "/images/uploads/venue-trendy-lara-r03.jpg",
+      "source_page": "https://trendy.com.tr/en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-lara",
+      "venue_title": "Trendy Lara",
+      "src": "/images/uploads/venue-trendy-lara-r04.jpg",
+      "source_page": "https://trendy.com.tr/en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-lara",
+      "venue_title": "Trendy Lara",
+      "src": "/images/uploads/venue-trendy-lara-r05.jpg",
+      "source_page": "https://trendy.com.tr/en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-lara",
+      "venue_title": "Trendy Lara",
+      "src": "/images/uploads/venue-trendy-lara-r06.jpg",
+      "source_page": "https://trendy.com.tr/en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-side-beach",
+      "venue_title": "Trendy Side Beach",
+      "src": "/images/uploads/venue-trendy-side-beach-r01.jpg",
+      "source_page": "https://travel-antalya.com/hotels/trendy-side-beach/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-side-beach",
+      "venue_title": "Trendy Side Beach",
+      "src": "/images/uploads/venue-trendy-side-beach-r02.jpg",
+      "source_page": "https://trendy.com.tr/en/trendy-side-beach/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-side-beach",
+      "venue_title": "Trendy Side Beach",
+      "src": "/images/uploads/venue-trendy-side-beach-r03.jpg",
+      "source_page": "https://trendy.com.tr/en/trendy-side-beach/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-verbena-beach",
+      "venue_title": "Trendy Verbena Beach",
+      "src": "/images/uploads/venue-trendy-verbena-beach-r01.jpg",
+      "source_page": "https://trendy.com.tr/en/trendy-verbena-beach/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-verbena-beach",
+      "venue_title": "Trendy Verbena Beach",
+      "src": "/images/uploads/venue-trendy-verbena-beach-r02.jpg",
+      "source_page": "https://trendy.com.tr/en/trendy-verbena-beach/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "trendy-verbena-beach",
+      "venue_title": "Trendy Verbena Beach",
+      "src": "/images/uploads/venue-trendy-verbena-beach-r03.jpg",
+      "source_page": "https://trendy.com.tr/en/trendy-verbena-beach/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "tuvana-hotel",
+      "venue_title": "Tuvana Hotel",
+      "src": "/images/uploads/venue-tuvana-hotel-r01.jpg",
+      "source_page": "https://travel-antalya.com/hotels/tuvana-hotel/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "villa-mahal",
+      "venue_title": "Villa Mahal",
+      "src": "/images/uploads/venue-villa-mahal-r01.jpg",
+      "source_page": "https://villamahal.com/overview/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "villa-mahal",
+      "venue_title": "Villa Mahal",
+      "src": "/images/uploads/venue-villa-mahal-r02.jpg",
+      "source_page": "https://villamahal.com/overview/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "villa-mahal",
+      "venue_title": "Villa Mahal",
+      "src": "/images/uploads/venue-villa-mahal-r03.jpg",
+      "source_page": "https://villamahal.com/overview/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "voyage-belek-golf-spa",
+      "venue_title": "Voyage Belek Golf & Spa",
+      "src": "/images/uploads/venue-voyage-belek-golf-spa-r01.jpg",
+      "source_page": "https://www.etstur.com/Voyage-Belek-Golf-Spa",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "voyage-belek-golf-spa",
+      "venue_title": "Voyage Belek Golf & Spa",
+      "src": "/images/uploads/venue-voyage-belek-golf-spa-r02.jpg",
+      "source_page": "https://www.coraltravel.lv/_next/image?q=95&url=https%3A%2F%2Fcontent.coraltravel.lv%2Fresize%2F1600x900%2Fmedia%2Fimage%2F1%2F982%2F637612627751040585.jpg&w=3840",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "voyage-belek-golf-spa",
+      "venue_title": "Voyage Belek Golf & Spa",
+      "src": "/images/uploads/venue-voyage-belek-golf-spa-r03.jpg",
+      "source_page": "https://images.etstur.com/imgproxy/files/images/hotelImages/TR/50292/l/Voyage-Belek-Golf---Spa-Genel-366453.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "voyage-belek-golf-spa",
+      "venue_title": "Voyage Belek Golf & Spa",
+      "src": "/images/uploads/venue-voyage-belek-golf-spa-r04.jpg",
+      "source_page": "https://www.haystravel.co.uk/mediaLocal/gtah4rt2/image-7-min.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "voyage-sorgun",
+      "venue_title": "Voyage Sorgun",
+      "src": "/images/uploads/venue-voyage-sorgun-r01.jpg",
+      "source_page": "https://www.voyagehotel.com/en/voyage-sorgun",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "7-mehmet",
+      "venue_title": "7 Mehmet",
+      "src": "/images/uploads/venue-7-mehmet-r01.jpg",
+      "source_page": "https://7mehmet.com/en/7-mehmet-antalya",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "7-mehmet",
+      "venue_title": "7 Mehmet",
+      "src": "/images/uploads/venue-7-mehmet-r02.jpg",
+      "source_page": "https://7mehmet.com/en/7-mehmet-antalya",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "asmani-restaurant",
+      "venue_title": "Asmani Restaurant",
+      "src": "/images/uploads/venue-asmani-restaurant-r01.jpg",
+      "source_page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/asmani-restaurant/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "asmani-restaurant",
+      "venue_title": "Asmani Restaurant",
+      "src": "/images/uploads/venue-asmani-restaurant-r02.jpg",
+      "source_page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/asmani-restaurant/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "asmani-restaurant",
+      "venue_title": "Asmani Restaurant",
+      "src": "/images/uploads/venue-asmani-restaurant-r03.jpg",
+      "source_page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/asmani-restaurant/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ayar-meyhanesi",
+      "venue_title": "Ayar Meyhanesi",
+      "src": "/images/uploads/venue-ayar-meyhanesi-r01.jpg",
+      "source_page": "https://cdn-europe.dugunbuketi.com/media/139577/conversions/ayar-meyhanesi-0u8ExQm-lg.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ayar-meyhanesi",
+      "venue_title": "Ayar Meyhanesi",
+      "src": "/images/uploads/venue-ayar-meyhanesi-r02.jpg",
+      "source_page": "https://www.antalya-direkt.de/media/b7/ba/14/1734007790/Meyhanesi_007.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "barinak-balik-evi-lara",
+      "venue_title": "Barınak Balık Evi Lara",
+      "src": "/images/uploads/venue-barinak-balik-evi-lara-r01.jpg",
+      "source_page": "https://antalyacityzone.com/images/cityguideplaces/barinak-balik-evi/barinak1532075068.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kale-panorama-restaurant",
+      "venue_title": "Kale Panorama Restaurant",
+      "src": "/images/uploads/venue-kale-panorama-restaurant-r01.jpg",
+      "source_page": "https://alanyapanorama.com/upload/galeri/thump_1624466390.jpg",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kale-panorama-restaurant",
+      "venue_title": "Kale Panorama Restaurant",
+      "src": "/images/uploads/venue-kale-panorama-restaurant-r02.jpg",
+      "source_page": "https://www.explorealanya.com/places/kale-panorama-restaurant",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "kale-panorama-restaurant",
+      "venue_title": "Kale Panorama Restaurant",
+      "src": "/images/uploads/venue-kale-panorama-restaurant-r03.jpg",
+      "source_page": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/73/de/f4/kale-panorama-restaurant.jpg?h=-1&s=1&w=900",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "naturel-restaurant-kas",
+      "venue_title": "Naturel Restaurant Kaş",
+      "src": "/images/uploads/venue-naturel-restaurant-kas-r01.jpg",
+      "source_page": "https://www.naturelrestoran.com/en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "pablito-bistro",
+      "venue_title": "Pablito Bistro",
+      "src": "/images/uploads/venue-pablito-bistro-r01.jpg",
+      "source_page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "pablito-bistro",
+      "venue_title": "Pablito Bistro",
+      "src": "/images/uploads/venue-pablito-bistro-r02.jpg",
+      "source_page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "pablito-bistro",
+      "venue_title": "Pablito Bistro",
+      "src": "/images/uploads/venue-pablito-bistro-r03.jpg",
+      "source_page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "parlak-restaurant",
+      "venue_title": "Parlak Restaurant",
+      "src": "/images/uploads/venue-parlak-restaurant-r01.jpg",
+      "source_page": "https://travel-antalya.com/restaurants/parlak-restaurant/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "ravza-restaurant",
+      "venue_title": "Ravza Restaurant",
+      "src": "/images/uploads/venue-ravza-restaurant-r01.jpg",
+      "source_page": "https://www.ravzarestaurant.com/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "seraser-fine-dining",
+      "venue_title": "Seraser Fine Dining",
+      "src": "/images/uploads/venue-seraser-fine-dining-r01.jpg",
+      "source_page": "https://www.seraserrestaurant.com/en/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "sisci-ibo",
+      "venue_title": "Şişçi İbo",
+      "src": "/images/uploads/venue-sisci-ibo-r01.jpg",
+      "source_page": "https://travel-antalya.com/restaurants/sisci-ibo/",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "tirmis",
+      "venue_title": "Tirmis",
+      "src": "/images/uploads/venue-tirmis-r01.jpg",
+      "source_page": "https://bayoulara.com/en/gastronomy/tirmis",
+      "accepted_on": "2026-12-06"
+    },
+    {
+      "venue_slug": "tirmis",
+      "venue_title": "Tirmis",
+      "src": "/images/uploads/venue-tirmis-r02.jpg",
+      "source_page": "https://bayoulara.com/en/gastronomy/tirmis",
       "accepted_on": "2026-12-06"
     }
   ]

@@ -18,7 +18,8 @@ booking_note: Confirm transfer availability and terminal pickup details. This is
 photos_official:
   - src: "/images/uploads/venue-ic-hotels-airport-p01.webp"
   - src: "/images/uploads/venue-ic-hotels-airport-p02.webp"
-  - src: "https://www.ichotels.com.tr/media/32whhfyz/ic-airport-konaklama-deluxe-engelli-oda-card-d.jpg"
+  - src: "/images/uploads/venue-ic-hotels-airport-r01.jpg"
+    source: "https://travel-antalya.com/hotels/ic-hotels-airport/"
   - src: "https://www.ichotels.com.tr/media/5omfvloo/ic-airport-gastronomi-bristol-restoran-banner-main-card-d.jpg"
 photo_source: "https://www.ichotels.com.tr/en/our-hotels/airport/"
 ---

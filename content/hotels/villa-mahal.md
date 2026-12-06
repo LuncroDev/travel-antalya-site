@@ -16,7 +16,18 @@ booking_note: Discuss steps and mobility needs before booking. Check beach-club 
 photos_official:
   - src: "/images/uploads/venue-villa-mahal-p01.webp"
   - src: "/images/uploads/venue-villa-mahal-p02.webp"
-  - src: "https://villamahal.com/images/anasayfa1.jpg"
+  - src: "/images/uploads/venue-villa-mahal-r01.jpg"
+    source: "https://villamahal.com/overview/"
+  - src: "/images/uploads/venue-villa-mahal-r02.jpg"
+    alt: "Infinity pool at sunset reflecting the sky, with a glass-fronted building and bougainvillea on the left and a hilly headland across the calm sea."
+    caption: "The infinity pool at sunset"
+    credit: "villamahal.com"
+    source: "https://villamahal.com/overview/"
+  - src: "/images/uploads/venue-villa-mahal-r03.jpg"
+    alt: "Overhead view of a wooden sea deck on a rocky shore with white parasols, sunloungers and a thatched shade, above clear turquoise water."
+    caption: "The sea deck from above"
+    credit: "villamahal.com"
+    source: "https://villamahal.com/overview/"
 photo_source: "https://villamahal.com/overview/"
 ---
 A boutique property on a hillside overlooking Kalkan Bay on the Lycian coast.

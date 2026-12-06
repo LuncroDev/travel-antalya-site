@@ -15,7 +15,8 @@ booking_note: "Verify the route and distance to its beach facilities; do not ass
 photos_official:
   - src: "/images/uploads/venue-side-star-park-p01.webp"
   - src: "/images/uploads/venue-side-star-park-p02.webp"
-  - src: "https://www.sidestarhotels.com/storage/dinings/January2026/492B7iESGK9dG0kGSUIk-medium.webp"
+  - src: "/images/uploads/venue-side-star-park-r01.jpg"
+    source: "https://travel-antalya.com/hotels/side-star-park/"
   - src: "https://www.sidestarhotels.com/storage/activities/January2026/XuRYxye9hOPVwIKw6vBF-medium.webp"
 photo_source: "https://www.sidestarhotels.com/park/en/activity/beach-and-pools"
 ---

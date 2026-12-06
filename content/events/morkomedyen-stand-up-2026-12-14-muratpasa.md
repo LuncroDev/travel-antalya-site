@@ -18,12 +18,18 @@ tagline: "A taboo-baiting stand-up night on astrology, quantum physics, relation
 admission_note: "On 1 December 2026 Biletinial sold the Antalya date from ₺1,299, with 2nd category ₺1,599, 1st category ₺1,799, VIP ₺2,099 and 'Protokol Fiyat' ₺2,299; its AKM venue list also showed ₺1,299. Age limit 16+, with ID checked at the venue for age and discount tickets. Biletinial lists the running time as 210 minutes and mentions no interval, which is very long for a stand-up show, so treat it with caution. Its rules say bought tickets cannot be cancelled or refunded, unused tickets are void, the organiser may change seats, and Biletinial is not responsible for admitting latecomers. The show is in Turkish."
 verification_note: "Biletinial's event page shows the month heading 'December 2026' (14 sessions) with the session line 'DEC 14 · Antalya Monday · 20:00' at Antalya Atatürk Kültür Merkezi, 'Organization: BAM Yapım', priced from ₺1,299 and with no cancelled, postponed or sold-out label (only the 1 December Tekirdağ date is marked 'SOLD OUT'). The tour summary reads '29 sessions in 21 cities · 01 December – 28 February', and 14 December is the only Antalya session. 14 December 2026 is a Monday. Biletinial's venue page, whose address is akm-aspendos-salonu and which is titled 'Antalya Atatürk Kültür Merkezi' (Meltem, Sakıp Sabancı Blv. No: 7, Muratpaşa), lists 'Morkomedyen Stand Up' on '14 Aralık' from ₺1299, without a year. The session line itself does not name the hall; we use the Aspendos Salonu name on the strength of that venue page. Credits: Murat Genç (sole performer); Batuhan Mümünoğlu is listed backstage as organiser. Running time 210 minutes and age 16+ as printed. Checked 1 December 2026."
 photos_official:
+  - src: "/images/uploads/venue-morkomedyen-stand-up-2026-12-14-muratpasa-r01.jpg"
+    alt: "Poster for Murat Genç's Morkomedyen: the comedian in a purple suit and hat sits in a leather armchair holding a white cat, before purple curtains."
+    caption: "The Morkomedyen poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/en-tr/tiyatro/morkomedyen"
+    label: "Event announcement image"
   - src: "/images/uploads/event-antalya-ataturk-kultur-merkezi.webp"
+    alt: "Antalya Atatürk Cultural Centre, the event venue"
+    caption: "Antalya Atatürk Cultural Centre"
     credit: "petarpejcic.com"
     source: "https://www.petarpejcic.com/concerts/antalya"
     label: "Venue photo · Antalya Atatürk Cultural Centre"
-    caption: "Antalya Atatürk Cultural Centre"
-    alt: "Antalya Atatürk Cultural Centre, the event venue"
 photo_source: "https://www.petarpejcic.com/concerts/antalya"
 ---
 **Morkomedyen**, the stand-up show of comedian **Murat Genç**, comes to Antalya's **Atatürk Kültür Merkezi (AKM)** on **Monday 14 December 2026 at 20:00**. We read Biletinial's event page and its AKM venue list on 1 December 2026. It is the only Antalya night on a 29-date tour that runs to the end of February.

@@ -15,8 +15,8 @@ excerpt: A beachfront resort in the Side area with room and suite options.
 booking_note: Ask which pools and outdoor services are operating in your travel season; do not assume summer facilities operate all year.
 photos_official:
   - src: "/images/uploads/venue-arum-barut-collection-p01.webp"
-  - src: "/images/uploads/venue-arum-barut-collection-p02.webp"
-  - src: "https://api.baruthotelsgroup.com/uploads/pages/67225f93-49b0-97fd-c9c9-c57bf6fc983c/837363c7f0de2c03519ce6bccba30300.jpg"
+  - src: "/images/uploads/venue-arum-barut-collection-r01.jpg"
+    source: "https://barutarum.com/en"
   - src: "https://api.baruthotelsgroup.com/uploads/pages/67225f93-49b0-97fd-c9c9-c57bf6fc983c/28d4706eab8d32a8eed6128eef93f79c.jpg"
 photo_source: "https://barutarum.com/en"
 ---

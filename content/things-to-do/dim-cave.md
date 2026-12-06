@@ -12,6 +12,18 @@ seo_description: "Dim Cave (Dim Mağarası) near Alanya: its galleries and under
 source_url: "https://www.dimcave.com.tr/dim-magarasi"
 source_urls: ["https://www.dimcave.com.tr/dim-magarasi","https://www.dimcave.com.tr/bilet-fiyatlari","https://www.dimcave.com.tr/blog/dim-magarasi-tarihcesi","https://www.dimcave.com.tr/kir-kahvesi","https://www.dimcave.com.tr/iletisim","https://www.alanya.bel.tr/S/569/Dim-Magarasi","https://www.ktb.gov.tr/EN-99359/caverns-of-antalya.html","https://antalya.ktb.gov.tr/TR-175458/magara-turizmi.html","https://goturkiye.com/cruising/alanya-port","https://mapcarta.com/28483636"]
 last_checked: "2026-12-02"
+photos_official:
+  - src: "/images/uploads/venue-dim-cave-r01.jpg"
+    alt: "Railed walkway inside a cave above stalagmites, overlooking an underground pool glowing blue, with orange-lit dripstone walls rising around a few visitors."
+    caption: "The underground lake"
+    credit: "antalyaekspres.com.tr"
+    source: "https://www.antalyaekspres.com.tr/turkiyenin-ziyarete-acilan-ikinci-buyuk-magarasi-dim"
+  - src: "/images/uploads/venue-dim-cave-r02.jpg"
+    alt: "Railed walkway with floor lights winding through a cave gallery whose walls are covered in golden-lit stalactites and flowstone, with a visitor taking a photo."
+    caption: "Dripstone galleries"
+    credit: "images.musement.com"
+    source: "https://images.musement.com/cover/0172/03/thumb_17102613_cover_header.jpg"
+photo_source: "https://www.antalyaekspres.com.tr/turkiyenin-ziyarete-acilan-ikinci-buyuk-magarasi-dim"
 ---
 Dim Cave (Dim Mağarası) is the large show cave in the hills east of Alanya, reached by road through Kestel and the Dim Çayı valley. A lit route leads through galleries of stalactites and stalagmites to a small lake at the far end, and the air stays cool all year. On 2 December 2026 we read the operator's website, Alanya Municipality's cave page, two Ministry of Culture and Tourism pages and GoTürkiye.
 

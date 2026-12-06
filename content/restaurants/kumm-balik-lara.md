@@ -13,6 +13,18 @@ last_checked: "2026-11-21"
 excerpt: "Sea-view fish restaurant on Lara Caddesi: set menus from 2,400 TL with meze, salad and grilled sea bass, plus a supervised kids' play area."
 booking_note: "Book by phone or WhatsApp on 0546 242 17 17. The site publishes no opening hours and prices most fish only at the table, so ask both when you book."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+photos_official:
+  - src: "/images/uploads/venue-kumm-balik-lara-r01.jpg"
+    alt: "Bright glass-walled dining room with white tablecloths, blue upholstered chairs, white service stations and amber pendant lamps, with daylight streaming through the windows."
+    caption: "The dining room"
+    credit: "tonzo.com.tr"
+    source: "https://tonzo.com.tr/isletme/kumm-balik-restoran"
+  - src: "/images/uploads/venue-kumm-balik-lara-r02.jpg"
+    alt: "Restaurant frontage on a seaside promenade with the Kumm Balık sign above the entrance, a glazed terrace lined with planters and apartment towers behind."
+    caption: "The restaurant from the promenade"
+    credit: "suelteknik.com"
+    source: "https://www.suelteknik.com/assets/front/images/haber/e2ebaac79711bdb8068501a26c036ce6.jpg"
+photo_source: "https://tonzo.com.tr/isletme/kumm-balik-restoran"
 ---
 Kumm Balık is a fish restaurant at Lara Caddesi No. 321 in Çağlayan, on the Lara side of Antalya. The website calls it a sea-view fish restaurant and makes a point of its play area, which makes it one of the easier seafood dinners in Lara for families. Its set-menu page was last updated on 6 October 2026.
 

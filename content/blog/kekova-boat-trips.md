@@ -12,6 +12,18 @@ featured: false
 last_checked: "2026-11-18"
 source_url: "https://antalya.ktb.gov.tr/TR-175446/muzeler-ve-oren-yerleri.html"
 source_urls: ["https://antalya.ktb.gov.tr/TR-175446/muzeler-ve-oren-yerleri.html","https://antalya.ktb.gov.tr/TR-317606/teimiussa.html","https://turkishmuseums.com/museum/detail/1972-antalya-simena-archeological-site/1972/4","https://webdosya.csb.gov.tr/db/tabiat/icerikler/kekova-20211124130122.pdf","https://webdosya.csb.gov.tr/db/tabiat/editordosya/Kas_Kekova_YP.pdf","https://goislands.goturkiye.com/islands-mediterranean-turkiye","https://www.demre.bel.tr/haberler/681-en-iyi-turizm-koyu-kale-ucagiz-koyu.html","https://www.hurriyet.com.tr/seyahat/kekovada-batik-kente-dalis-icin-uc-nokta-belirlendi-41658798"]
+photos_official:
+  - src: "/images/uploads/venue-kekova-boat-trips-r01.jpg"
+    alt: "Hillside village with a stone castle on its summit above a rocky cove, where a wooden tour boat and a motor yacht are anchored in turquoise water."
+    caption: "Village and castle above the bay"
+    credit: "a0.muscache.com"
+    source: "https://a0.muscache.com/im/pictures/Mt/MtTemplate-3800336/original/d1144c14-bb5c-47d2-81b2-c95fac184d33.jpeg"
+  - src: "/images/uploads/venue-kekova-boat-trips-r02.jpg"
+    alt: "Aerial view of a wooden tour boat with a canopied deck floating in clear turquoise shallows beside a small rocky, scrub-covered island."
+    caption: "A tour boat by an islet"
+    credit: "kekovaholiday.com"
+    source: "https://www.kekovaholiday.com/files/IMG_635_1719314447.jpeg"
+photo_source: "https://a0.muscache.com/im/pictures/Mt/MtTemplate-3800336/original/d1144c14-bb5c-47d2-81b2-c95fac184d33.jpeg"
 ---
 Kekova boat trips are the easiest way to see one of the strangest sights on the Lycian coast: the stairs and house walls of a town that slipped under the sea. Boats leave from the village of Üçağız and from Kaş. They pass over the sunken remains off Kekova Island and stop at Kaleköy, ancient Simena, where a castle stands on the hill above the water. This guide explains what you see, where to start, which rules apply in the protected area, and what the official sources leave out. Our facts come from the Ministry of Culture and Tourism, its Antalya directorate, the Ministry of Environment and GoTürkiye, as we found them on 18 November 2026.
 

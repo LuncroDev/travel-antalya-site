@@ -18,12 +18,18 @@ tagline: "A government supporter and an opposition supporter fall in love and en
 admission_note: "On 29 November 2026 Biletinial sold the Antalya date from ₺900 and Biletix from ₺750 (its 'Avantajlı Bilet'), so compare totals at checkout. Biletinial gives the running time as 75 minutes and the age limit as 13+. Biletix's rules say tickets cannot be cancelled, refunded or changed, no one is admitted after the start, and you should arrive 30 minutes early. The play is in Turkish; no surtitles are mentioned."
 verification_note: "Biletinial's event page lists 20 sessions in 15 cities from 29 November to 31 March. Under the heading 'Mart 2027' it shows day 31 as 'Antalya Çarşamba 2027 · 20:30' at Antalya Türkan Şoray Kültür Merkezi, the last date of the run, with no cancelled, postponed or sold-out label. Biletix's Türkan Şoray venue page lists 'Çarşamba, 31 Mart 2027 • 20:30' as on sale, and its event page shows '31 Mar 2027 • 20:30'. 31 March 2027 is a Wednesday. Credits on both sellers: Barbaros Uzunöner (writer) with Merve Sevi and Barbaros Uzunöner (cast); no director or organiser is named for the Antalya session. An older Biletinial English page with no sessions names a different co-star and an award; we did not use it. Checked 29 November 2026."
 photos_official:
+  - src: "/images/uploads/venue-bosanma-teklifi-2027-03-31-muratpasa-r01.jpg"
+    alt: "Boşanma Teklifi poster: Merve Sevi in a red dress and Barbaros Uzunöner in white sit back to back on a bench by a lake."
+    caption: "The Boşanma Teklifi poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/bosanma-teklifi"
+    label: "Event announcement image"
   - src: "/images/uploads/event-turkan-soray-kultur-merkezi.webp"
+    alt: "Aerial view of the Türkan Şoray Kültür Merkezi in Muratpaşa, the event venue"
+    caption: "Türkan Şoray Kültür Merkezi, Muratpaşa"
     credit: "muratpasa-bld.gov.tr"
     source: "https://muratpasa-bld.gov.tr/haber/4876/muratpasa-ya-mimarlik-odulu"
     label: "Venue photo · Türkan Şoray Kültür Merkezi"
-    caption: "Türkan Şoray Kültür Merkezi, Muratpaşa"
-    alt: "Aerial view of the Türkan Şoray Kültür Merkezi in Muratpaşa, the event venue"
 photo_source: "https://muratpasa-bld.gov.tr/haber/4876/muratpasa-ya-mimarlik-odulu"
 ---
 **Boşanma Teklifi** ("The Divorce Proposal") is a Turkish stage comedy written by **Barbaros Uzunöner**, who also stars in it with **Merve Sevi**. It plays **Türkan Şoray Kültür Merkezi** in Muratpaşa on **Wednesday 31 March 2027 at 20:30**, the last stop of a national tour. The play is in Turkish.

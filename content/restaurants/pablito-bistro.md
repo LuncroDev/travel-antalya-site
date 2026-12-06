@@ -17,8 +17,15 @@ michelin_note: No verified Michelin distinction for this Antalya venue in the 20
 photos_official:
   - src: "/images/uploads/venue-pablito-bistro-p01.webp"
   - src: "/images/uploads/venue-pablito-bistro-p02.webp"
-  - src: "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/pkuopn5v/akra-antalya-pablito-bistro-banner2.jpg"
-  - src: "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/jgeign43/akra-antalya-pablito-bistro-banner3.jpg"
+  - src: "/images/uploads/venue-pablito-bistro-r01.jpg"
+    source: "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
+  - src: "/images/uploads/venue-pablito-bistro-r02.jpg"
+    source: "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
+  - src: "/images/uploads/venue-pablito-bistro-r03.jpg"
+    alt: "Long dining room with a red patterned banquette, Matisse-style prints on the wall, green and mauve chairs, a lattice ceiling and green-tiled columns."
+    caption: "Banquette seating"
+    credit: "akrahotels.com"
+    source: "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
 photo_source: "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
 ---
 Pablito offers a broad international menu within Akra Antalya. Cuban-inspired decor, coffee and cocktails are part of its identity, while the food ranges across grills, pizzas and locally influenced fusion dishes.

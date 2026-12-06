@@ -10,6 +10,23 @@ featured: false
 last_checked: "2026-11-22"
 source_url: "https://muratpasa-bld.gov.tr/pazar-yerleri"
 source_urls: ["https://muratpasa-bld.gov.tr/pazar-yerleri","https://www.muratpasa-bld.gov.tr/haber/6076/muratpasa-kapali-pazar-yeri-aciliyor"]
+photos_official:
+  - src: "/images/uploads/venue-antalya-street-markets-by-day-r01.jpg"
+    alt: "Shoppers with trolleys walk between street-market stalls piled with bananas, strawberries, tomatoes and cucumbers under blue and red umbrellas at Muratpaşa's Friday market."
+    caption: "Muratpaşa's Friday market"
+    credit: "antalyakorfez.com"
+    source: "https://www.antalyakorfez.com/antalyada-bir-cuma-senligi-muratpasa-cuma-pazarinda-guncel-fiyatlar-domates-biber"
+  - src: "/images/uploads/venue-antalya-street-markets-by-day-r02.jpg"
+    alt: "Market stall heaped with large red tomatoes, green beans and courgettes in crates, with shoppers and more striped-umbrella stalls along the street behind."
+    caption: "Tomatoes at a weekly market"
+    credit: "antalyakorfezcom.teimg.com"
+    source: "https://antalyakorfezcom.teimg.com/antalyakorfez-com/uploads/2024/08/cuma-pazari-domates-2.jpg"
+  - src: "/images/uploads/venue-antalya-street-markets-by-day-r03.jpg"
+    alt: "Shoppers walk down a residential street lined with canopied market stalls selling peaches and other produce, with apartment blocks rising behind."
+    caption: "A street market in full swing"
+    credit: "antalyakorfezcom.teimg.com"
+    source: "https://antalyakorfezcom.teimg.com/antalyakorfez-com/uploads/2024/08/cuma-pazari-tezgahlar-meyve.jpg"
+photo_source: "https://www.antalyakorfez.com/antalyada-bir-cuma-senligi-muratpasa-cuma-pazarinda-guncel-fiyatlar-domates-biber"
 ---
 Antalya's street markets are where the city does its weekly shop. Every neighbourhood has a **semt pazarı**, a market that sets up on the same street on the same day each week, selling fruit, vegetables, cheese, olives and household goods. They are not tourist bazaars, which is exactly why they are worth an hour of a holiday. This guide lists every market on the official list of **Muratpaşa**, the central district that covers Kaleiçi, Lara and most of the city east of the old town, day by day.
 

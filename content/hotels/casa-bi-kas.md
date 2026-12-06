@@ -20,6 +20,16 @@ photos_official:
   - src: "/images/uploads/venue-casa-bi-kas-p02.webp"
   - src: "https://casabi.com.tr/qaqiruv/webp-express/webp-images/uploads/2024/07/6-scaled.jpg.webp"
   - src: "https://casabi.com.tr/qaqiruv/webp-express/webp-images/uploads/2024/07/8-2-scaled.jpg.webp"
+  - src: "/images/uploads/venue-casa-bi-kas-r01.jpg"
+    alt: "Lit blue pool on a wooden terrace at dusk, with sunloungers, a bar, a covered dining area and the sea and mountains in the background."
+    caption: "The pool terrace at dusk"
+    credit: "casabi.com.tr"
+    source: "https://casabi.com.tr/hakkimizda/"
+  - src: "/images/uploads/venue-casa-bi-kas-r02.jpg"
+    alt: "Turkish breakfast spread on a blue striped tablecloth: eggs in a copper pan, cheeses, olives, fruit, fries, tea and orange juice, with the sea below."
+    caption: "Breakfast on the terrace"
+    credit: "casabi.com.tr"
+    source: "https://casabi.com.tr/hakkimizda/"
 photo_source: "https://casabi.com.tr/"
 ---
 Casa Bi is a small hotel on the Çukurbağ Peninsula in Kaş. It has 16 rooms, all looking out to sea, and some come with their own pool. The owners, Işın and İsmail Erdoğmuş, say they first came to the peninsula looking for somewhere to retire. They built on the rocky slope and later opened the house to guests.

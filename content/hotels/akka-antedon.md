@@ -15,23 +15,22 @@ last_checked: '2026-11-09'
 excerpt: AKKA Antedon is the group's Beldibi resort on Başkomutan Atatürk Caddesi in Kemer district.
 booking_note: Check the Antedon room or villa concept and seasonal beach-pavilion arrangements.
 photos_official:
-  - src: "/images/uploads/venue-akka-antedon-p01.webp"
+  - src: "/images/uploads/venue-akka-antedon-r01.jpg"
+    alt: "A pool with several colourful water slides among pine trees, surrounded by sunbeds and parasols, with forested mountains rising in the background."
+    caption: "The water slides"
+    credit: "reisebuero-bamberg.de"
+    source: "https://www.reisebuero-bamberg.de/wp-content/uploads/2021/10/tuerkei-kemer-akka-antedon-die-wasserrutschen.jpg"
   - src: "/images/uploads/venue-akka-antedon-p02.webp"
   - src: "/images/uploads/venue-akka-antedon-g01.webp"
+    alt: "AKKA Antedon"
+    caption: "AKKA Antedon"
     credit: "akkahotels.com"
     source: "https://www.akkahotels.com/en/media-center"
-    caption: "AKKA Antedon"
-    alt: "AKKA Antedon"
-  - src: "/images/uploads/venue-akka-antedon-g02.webp"
-    credit: "akkahotels.com"
-    source: "https://www.akkahotels.com/antedon/en"
-    caption: "AKKA Antedon"
-    alt: "AKKA Antedon"
   - src: "/images/uploads/venue-akka-antedon-g03.webp"
+    alt: "AKKA Antedon"
+    caption: "AKKA Antedon"
     credit: "akkahotels.com"
     source: "https://www.akkahotels.com/antedon/en"
-    caption: "AKKA Antedon"
-    alt: "AKKA Antedon"
 photo_source: "https://www.akkahotels.com/antedon/en"
 ---
 AKKA Antedon is the group's Beldibi resort on Başkomutan Atatürk Caddesi in Kemer district. It is distinct from AKKA Alinda in Kiriş, which affects transfer planning.

@@ -17,7 +17,8 @@ booking_note: Check children's age groups, swim-up safety rules and restaurant b
 photos_official:
   - src: "/images/uploads/venue-ic-hotels-santai-family-resort-p01.webp"
   - src: "/images/uploads/venue-ic-hotels-santai-family-resort-p02.webp"
-  - src: "https://www.ichotels.com.tr/media/0zehtv5e/ic-hotels-santai-family-junior-suite-card.jpg"
+  - src: "/images/uploads/venue-ic-hotels-santai-family-resort-r01.jpg"
+    source: "https://travel-antalya.com/hotels/ic-hotels-santai-family-resort/"
   - src: "https://www.ichotels.com.tr/media/sosjcsah/ic-hotels-santai-family-resort-konaklama-kids-suite-card.jpg"
 photo_source: "https://www.ichotels.com.tr/en/our-hotels/santai-family-resort/"
 ---

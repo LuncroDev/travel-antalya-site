@@ -14,8 +14,8 @@ excerpt: "A Side resort linked to the seaside promenade leading towards the anci
 booking_note: "Confirm room position, access gradients and the promenade route if mobility matters."
 photos_official:
   - src: "/images/uploads/venue-side-star-elegance-p01.webp"
-  - src: "/images/uploads/venue-side-star-elegance-p02.webp"
-  - src: "https://www.sidestarhotels.com/storage/rooms/January2026/vl4aMJxBeZgn3ZYwuSXV-medium.webp"
+  - src: "/images/uploads/venue-side-star-elegance-r01.jpg"
+    source: "https://travel-antalya.com/hotels/side-star-elegance/"
   - src: "https://www.sidestarhotels.com/storage/dinings/January2026/rhH0hNJDgjsqwsmcsRXO-medium.webp"
 photo_source: "https://www.sidestarhotels.com/elegance/en/activity/beach-and-pools"
 ---

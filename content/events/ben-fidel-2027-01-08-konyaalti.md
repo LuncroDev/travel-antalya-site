@@ -18,12 +18,18 @@ tagline: "Fidel Castro tells his own story in a one-act Turkish drama with a sin
 admission_note: "On 24 November 2026 Biletinial's event page showed a starting price of ₺1,120 for the Antalya session, while its Konyaaltı venue listing showed ₺1,000; the event page also showed a single '1. Kategori' price of ₺840 without saying which session it belongs to. Age limit 12+, with ID checked at the venue. Biletinial's rules: tickets not used on the day are void, with no refund or exchange of the price or service fee; if you can't attend for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start; the organiser may change seating; ID is also checked for discounted tickets; Biletinial is not responsible for admitting latecomers."
 verification_note: "Biletinial's event page lists the Antalya session under the month heading 'Ocak 2027' as '8 Ocak, Cuma, 20:00', Antalya, Konyaaltı Nazım Hikmet Kültür Merkezi, organiser Tiyatro Kavuk, with no cancellation, postponement or sold-out notice. 8 January 2027 is a Friday. Biletinial's en-tr venue page lists Ben Fidel on '8 January 2027' from ₺1000, without a time. The event page gives the 80-minute running time, the 12+ age limit, 'Tek Perde' (one act), genre drama, and credits: Tolga Pancaroğlu (cast and producer), Onur Erbilen (writer and director), Ozan Çobanoğlu (dramaturg), Abdullah Akbaş (lighting design). The show does not appear on Biletix's page for the same venue, and the Bubilet event page failed to open. Checked 24 November 2026."
 photos_official:
+  - src: "/images/uploads/venue-ben-fidel-2027-01-08-konyaalti-r01.jpg"
+    alt: "Ben Fidel poster joining two half faces, a bearded man in an olive military uniform and a younger bearded man, over a yellow circle."
+    caption: "The Ben Fidel poster"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/ben-fidel"
+    label: "Event announcement image"
   - src: "/images/uploads/event-nazim-hikmet-kongre-merkezi.webp"
+    alt: "Konyaaltı Nazım Hikmet Congress Centre, the event venue"
+    caption: "Konyaaltı Nazım Hikmet Congress Centre"
     credit: "biletimgo.com"
     source: "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966"
     label: "Venue photo · Konyaaltı Nazım Hikmet Congress Centre"
-    caption: "Konyaaltı Nazım Hikmet Congress Centre"
-    alt: "Konyaaltı Nazım Hikmet Congress Centre, the event venue"
 photo_source: "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966"
 ---
 **Ben Fidel** ("I, Fidel" or "I Am Fidel") is a one-act drama about Fidel Castro, and it comes to the **Konyaaltı Belediyesi Nazım Hikmet Fuar ve Kongre Merkezi** on **Friday 8 January 2027 at 20:00**. Tiyatro Kavuk organises the Antalya date, and **Tolga Pancaroğlu** is the only actor on the cast list.
