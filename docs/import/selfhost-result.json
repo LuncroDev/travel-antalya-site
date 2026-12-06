@@ -850,14 +850,14 @@
   "errors": []
  },
  "restaurants/nasreddin-et-ve-tandir-konyaalti": {
-  "page": "https://www.nasreddinrestoran.com/hakkimizda/",
+  "page": "https://nasreddinrestoran.com/hakkimizda/",
   "saved": [],
   "errors": [
-   "https://www.nasreddinrestoran.com/wp-content/uploads/2026/01/Nasreddin-Restaurant2-1.webp: 403 text/html",
-   "https://www.nasreddinrestoran.com/wp-content/uploads/2026/02/Tas-Firinin-Sirri-1.webp: 403 text/html",
-   "https://www.nasreddinrestoran.com/wp-content/uploads/2026/01/Kuzu-Tandir-2.webp: 403 text/html",
-   "https://www.nasreddinrestoran.com/wp-content/uploads/2026/01/KABURGA-scaled-1.webp: 403 text/html",
-   "https://www.nasreddinrestoran.com/wp-content/uploads/2026/03/20191013_152453-1024x576.jpg: 403 text/html"
+   "https://nasreddinrestoran.com/wp-content/uploads/2026/01/Nasreddin-Restaurant2-1.webp: 403 text/html",
+   "https://nasreddinrestoran.com/wp-content/uploads/2026/02/Tas-Firinin-Sirri-1.webp: 403 text/html",
+   "https://nasreddinrestoran.com/wp-content/uploads/2026/01/Kuzu-Tandir-2.webp: 403 text/html",
+   "https://nasreddinrestoran.com/wp-content/uploads/2026/01/KABURGA-scaled-1.webp: 403 text/html",
+   "https://nasreddinrestoran.com/wp-content/uploads/2026/03/20191013_152453-1024x576.jpg: 403 text/html"
   ]
  },
  "restaurants/lapero-kas": {
