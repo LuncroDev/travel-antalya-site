@@ -1,0 +1,36 @@
+name: Download photo candidates (staging)
+# Runs only on the photo-candidates branch. Downloads candidate photos listed in
+# candidates/queue.json as review copies; nothing here reaches main.
+on:
+  push:
+    branches: [photo-candidates]
+    paths: ['candidates/queue.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: photo-candidates
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - run: node candidates/fetch.js
+      - run: python3 candidates/shrink.py
+      - name: Commit review copies to the staging branch
+        run: |
+          git config user.name "travel-antalya-importer"
+          git config user.email "actions@users.noreply.github.com"
+          git add candidates
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "candidates: review copies [skip netlify]"
+          for i in 1 2 3; do git pull --rebase origin photo-candidates && git push origin HEAD:photo-candidates && break; sleep 5; done

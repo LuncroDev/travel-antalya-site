@@ -1,0 +1,5010 @@
+[
+{
+"id": 1,
+"kind": "hotels",
+"slug": "delphin-deluxe",
+"file": "delphin-deluxe/31",
+"url": "https://images.etstur.com/imgproxy/resize/2560x1440/files/images/hotelImages/etsrooms/492/Delphin_Deluxe_Resort_Alanya_20251118143617_11.jpg",
+"page": "https://images.etstur.com/imgproxy/resize/2560x1440/files/images/hotelImages/etsrooms/492/Delphin_Deluxe_Resort_Alanya_20251118143617_11.jpg"
+},
+{
+"id": 2,
+"kind": "hotels",
+"slug": "delphin-deluxe",
+"file": "delphin-deluxe/32",
+"url": "https://dcontent.inviacdn.net/shared/img/web-1200x1024/2019/11/4/d3/22779834-delphin-deluxe-resort.jpg",
+"page": "https://dcontent.inviacdn.net/shared/img/web-1200x1024/2019/11/4/d3/22779834-delphin-deluxe-resort.jpg"
+},
+{
+"id": 3,
+"kind": "hotels",
+"slug": "delphin-deluxe",
+"file": "delphin-deluxe/33",
+"url": "https://media-cdn.holidaycheck.com/w_1280%2Ch_720%2Cc_fit%2Cq_auto%2Cf_auto/ugc/images/5b3534a5-2ca1-468d-b914-bc6327416d19",
+"page": "https://media-cdn.holidaycheck.com/w_1280%2Ch_720%2Cc_fit%2Cq_auto%2Cf_auto/ugc/images/5b3534a5-2ca1-468d-b914-bc6327416d19"
+},
+{
+"id": 4,
+"kind": "hotels",
+"slug": "club-med-palmiye",
+"file": "club-med-palmiye/01",
+"url": "https://assets.dream.clubmed/pm_7531_712_712065-imdg059h64-swhr.jpg",
+"page": "https://www.clubmed.us/r/palmiye/y"
+},
+{
+"id": 5,
+"kind": "hotels",
+"slug": "sherwood-exclusive-lara",
+"file": "sherwood-exclusive-lara/01",
+"url": "https://sherwoodhotels.com.tr/media/o1yhtcv4/sherwood-exclusive-lara-anasayfa-banner-desktop.jpg",
+"page": "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-lara/"
+},
+{
+"id": 6,
+"kind": "hotels",
+"slug": "sherwood-exclusive-lara",
+"file": "sherwood-exclusive-lara/02",
+"url": "https://sherwoodhotels.com.tr/media/h4xbbo2y/sherwood-lara-konaklama-deluxe-room-card.jpg?width=780&format=webp&quality=75",
+"page": "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-lara/"
+},
+{
+"id": 7,
+"kind": "hotels",
+"slug": "sherwood-exclusive-lara",
+"file": "sherwood-exclusive-lara/03",
+"url": "https://sherwoodhotels.com.tr/media/cfbp5uik/sherwood-lara-konaklama-engelli-odasi-card.jpg?width=780&format=webp&quality=75",
+"page": "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-lara/"
+},
+{
+"id": 8,
+"kind": "hotels",
+"slug": "sherwood-exclusive-lara",
+"file": "sherwood-exclusive-lara/04",
+"url": "https://sherwoodhotels.com.tr/media/wculdfxe/sherwood-lara-konaklama-family-suite-card.jpg?width=780&format=webp&quality=75",
+"page": "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-lara/"
+},
+{
+"id": 9,
+"kind": "hotels",
+"slug": "sherwood-exclusive-lara",
+"file": "sherwood-exclusive-lara/05",
+"url": "https://sherwoodhotels.com.tr/media/z3onbs4m/sherwood-lara-konaklama-junior-family-suite-card.jpg?width=780&format=webp&quality=75",
+"page": "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-lara/"
+},
+{
+"id": 10,
+"kind": "hotels",
+"slug": "lukka-exclusive-hotel",
+"file": "lukka-exclusive-hotel/01",
+"url": "https://luvicdn.net/img/Lukka/000_a.jpg?q=75&auto=true,enhance,format,compress&fit=crop&w=900",
+"page": "https://www.lukkahotel.com/contact/"
+},
+{
+"id": 11,
+"kind": "hotels",
+"slug": "lukka-exclusive-hotel",
+"file": "lukka-exclusive-hotel/02",
+"url": "https://luvicdn.net/img/Lukka/antalya-kas.jpg?q=50&fit=crop&w=1000&h=800&auto=format&dpr=2",
+"page": "https://www.lukkahotel.com/gallery/"
+},
+{
+"id": 13,
+"kind": "restaurants",
+"slug": "kaleici-meyhanesi-alanya",
+"file": "kaleici-meyhanesi-alanya/05",
+"url": "https://menu.kaleicimeyhanesi.com/fark/resim.php?resim=17-6a5841522d50b-tekirdag-tombulko-fte.jpg&etiket=0&wm=0&dil=2&en=1000&boy=1000",
+"page": "https://menu.kaleicimeyhanesi.com/en"
+},
+{
+"id": 14,
+"kind": "hotels",
+"slug": "gloria-golf-resort",
+"file": "gloria-golf-resort/01",
+"url": "https://www.gloria.com.tr/media/mtgdloi2/ggr_anasayfa_1920x920.jpg",
+"page": "https://www.gloria.com.tr/en/hotels/gloria-golf-resort/"
+},
+{
+"id": 15,
+"kind": "hotels",
+"slug": "gloria-golf-resort",
+"file": "gloria-golf-resort/02",
+"url": "https://www.gloria.com.tr/media/1aqombiq/gloria-golf-resort-owner-villa.jpg",
+"page": "https://www.gloria.com.tr/en/hotels/gloria-golf-resort/"
+},
+{
+"id": 16,
+"kind": "hotels",
+"slug": "gloria-golf-resort",
+"file": "gloria-golf-resort/03",
+"url": "https://www.gloria.com.tr/media/rmafuzol/gloria-golf-resort-executive-villa.jpg",
+"page": "https://www.gloria.com.tr/en/hotels/gloria-golf-resort/"
+},
+{
+"id": 17,
+"kind": "hotels",
+"slug": "gloria-golf-resort",
+"file": "gloria-golf-resort/04",
+"url": "https://www.gloria.com.tr/media/dlejd1sz/gloria-golf-resort-gloria-villa.jpg",
+"page": "https://www.gloria.com.tr/en/hotels/gloria-golf-resort/"
+},
+{
+"id": 18,
+"kind": "hotels",
+"slug": "gloria-golf-resort",
+"file": "gloria-golf-resort/05",
+"url": "https://www.gloria.com.tr/media/o4bhv34y/gloria-golf-resort-king-suite.jpg",
+"page": "https://www.gloria.com.tr/en/hotels/gloria-golf-resort/"
+},
+{
+"id": 19,
+"kind": "hotels",
+"slug": "gloria-verde-resort",
+"file": "gloria-verde-resort/01",
+"url": "https://www.gloria.com.tr/media/i4spr22o/gvr_anasayfa_1920x920.jpg",
+"page": "https://www.gloria.com.tr/en/hotels/gloria-verde-resort/"
+},
+{
+"id": 20,
+"kind": "hotels",
+"slug": "gloria-verde-resort",
+"file": "gloria-verde-resort/02",
+"url": "https://www.gloria.com.tr/media/igmfam2b/presidential-villa-2.jpg",
+"page": "https://www.gloria.com.tr/en/hotels/gloria-verde-resort/"
+},
+{
+"id": 21,
+"kind": "hotels",
+"slug": "gloria-verde-resort",
+"file": "gloria-verde-resort/03",
+"url": "https://www.gloria.com.tr/media/w3flclxv/select-villa.jpg",
+"page": "https://www.gloria.com.tr/en/hotels/gloria-verde-resort/"
+},
+{
+"id": 22,
+"kind": "hotels",
+"slug": "gloria-verde-resort",
+"file": "gloria-verde-resort/04",
+"url": "https://www.gloria.com.tr/media/3qrcjp24/king-suite.jpg",
+"page": "https://www.gloria.com.tr/en/hotels/gloria-verde-resort/"
+},
+{
+"id": 23,
+"kind": "hotels",
+"slug": "gloria-verde-resort",
+"file": "gloria-verde-resort/05",
+"url": "https://www.gloria.com.tr/media/jktlwz2i/deluxe-suite.jpg",
+"page": "https://www.gloria.com.tr/en/hotels/gloria-verde-resort/"
+},
+{
+"id": 24,
+"kind": "golf",
+"slug": "gloria-golf-club",
+"file": "gloria-golf-club/01",
+"url": "https://www.gloria.com.tr/media/pynl4y0c/sahakapak.jpg",
+"page": "https://www.gloria.com.tr/en/experiences/golf/courses/"
+},
+{
+"id": 25,
+"kind": "golf",
+"slug": "gloria-golf-club",
+"file": "gloria-golf-club/02",
+"url": "https://www.gloria.com.tr/media/fv5fg5np/glorianewcourse10_golfclub18th_l.jpg",
+"page": "https://www.gloria.com.tr/en/experiences/golf/courses/"
+},
+{
+"id": 26,
+"kind": "golf",
+"slug": "gloria-golf-club",
+"file": "gloria-golf-club/03",
+"url": "https://www.gloria.com.tr/media/5bupo5fp/gloriaoldcourse33_golfclub_l.jpg",
+"page": "https://www.gloria.com.tr/en/experiences/golf/courses/"
+},
+{
+"id": 27,
+"kind": "golf",
+"slug": "gloria-golf-club",
+"file": "gloria-golf-club/04",
+"url": "https://www.gloria.com.tr/media/2gclvmqr/gloriaverdecourse9_golfclub7th_l.jpg",
+"page": "https://www.gloria.com.tr/en/experiences/golf/courses/"
+},
+{
+"id": 28,
+"kind": "blog",
+"slug": "antalya-street-markets-by-day",
+"file": "antalya-street-markets-by-day/30",
+"url": "https://antalyakorfezcom.teimg.com/antalyakorfez-com/uploads/2024/02/muratpasa-cuma-pazari.JPG",
+"page": "https://www.antalyakorfez.com/antalyada-bir-cuma-senligi-muratpasa-cuma-pazarinda-guncel-fiyatlar-domates-biber"
+},
+{
+"id": 29,
+"kind": "blog",
+"slug": "antalya-street-markets-by-day",
+"file": "antalya-street-markets-by-day/31",
+"url": "https://antalyakorfezcom.teimg.com/antalyakorfez-com/uploads/2024/11/cuma-pazari-muz-ananas-meyve.jpg",
+"page": "https://antalyakorfezcom.teimg.com/antalyakorfez-com/uploads/2024/11/cuma-pazari-muz-ananas-meyve.jpg"
+},
+{
+"id": 30,
+"kind": "blog",
+"slug": "antalya-street-markets-by-day",
+"file": "antalya-street-markets-by-day/32",
+"url": "https://antalyakorfezcom.teimg.com/antalyakorfez-com/uploads/2024/08/cuma-pazari-tezgahlar-meyve.jpg",
+"page": "https://antalyakorfezcom.teimg.com/antalyakorfez-com/uploads/2024/08/cuma-pazari-tezgahlar-meyve.jpg"
+},
+{
+"id": 31,
+"kind": "blog",
+"slug": "antalya-street-markets-by-day",
+"file": "antalya-street-markets-by-day/33",
+"url": "https://antalyakorfezcom.teimg.com/antalyakorfez-com/uploads/2024/08/cuma-pazari-domates-2.jpg",
+"page": "https://antalyakorfezcom.teimg.com/antalyakorfez-com/uploads/2024/08/cuma-pazari-domates-2.jpg"
+},
+{
+"id": 32,
+"kind": "blog",
+"slug": "saklikent-ski-day-trip-from-antalya",
+"file": "saklikent-ski-day-trip-from-antalya/02",
+"url": "https://antalya.gov.tr/kurumlar/antalya.gov.tr/Site/sehir_kartlari/saklikent/ana_saklikent.JPG",
+"page": "https://antalya.gov.tr/saklikent"
+},
+{
+"id": 33,
+"kind": "blog",
+"slug": "saklikent-ski-day-trip-from-antalya",
+"file": "saklikent-ski-day-trip-from-antalya/03",
+"url": "https://antalya.gov.tr/kurumlar/antalya.gov.tr/Site/sehir_kartlari/saklikent/01_saklikent.jpg",
+"page": "https://antalya.gov.tr/saklikent"
+},
+{
+"id": 34,
+"kind": "blog",
+"slug": "saklikent-ski-day-trip-from-antalya",
+"file": "saklikent-ski-day-trip-from-antalya/04",
+"url": "https://antalya.gov.tr/kurumlar/antalya.gov.tr/Site/sehir_kartlari/saklikent/02_saklikent.jpg",
+"page": "https://antalya.gov.tr/saklikent"
+},
+{
+"id": 35,
+"kind": "blog",
+"slug": "saklikent-ski-day-trip-from-antalya",
+"file": "saklikent-ski-day-trip-from-antalya/05",
+"url": "https://antalya.gov.tr/kurumlar/antalya.gov.tr/Site/sehir_kartlari/saklikent/03_saklikent.jpg",
+"page": "https://antalya.gov.tr/saklikent"
+},
+{
+"id": 36,
+"kind": "restaurants",
+"slug": "4-kose-restaurant-konyaalti",
+"file": "4-kose-restaurant-konyaalti/01",
+"url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/54/b5/41/caption.jpg?h=1200&s=1&w=1200",
+"page": "https://www.tripadvisor.com/Hotel_Review-g297962-d28138860-Reviews-Four_Hills_Hotel-Antalya_Turkish_Mediterranean_Coast.html"
+},
+{
+"id": 37,
+"kind": "restaurants",
+"slug": "4-kose-restaurant-konyaalti",
+"file": "4-kose-restaurant-konyaalti/02",
+"url": "https://cdng.jollytur.com/files/cms/media/hotel/5c498cc6-4422-46b8-846f-c21d749e46f3-1024.jpg",
+"page": "https://cdng.jollytur.com/files/cms/media/hotel/5c498cc6-4422-46b8-846f-c21d749e46f3-1024.jpg"
+},
+{
+"id": 38,
+"kind": "restaurants",
+"slug": "4-kose-restaurant-konyaalti",
+"file": "4-kose-restaurant-konyaalti/03",
+"url": "https://cdng.jollytur.com/files/cms/media/hotel/de7d3e6a-bd7d-452f-bfcf-650d29494700-1024.jpg",
+"page": "https://cdng.jollytur.com/files/cms/media/hotel/de7d3e6a-bd7d-452f-bfcf-650d29494700-1024.jpg"
+},
+{
+"id": 39,
+"kind": "restaurants",
+"slug": "4-kose-restaurant-konyaalti",
+"file": "4-kose-restaurant-konyaalti/04",
+"url": "https://cdn.tatilsepeti.com/Files/Images/Tesis/14505/1050X700/tsr14505638673666274730547.jpg",
+"page": "https://cdn.tatilsepeti.com/Files/Images/Tesis/14505/1050X700/tsr14505638673666274730547.jpg"
+},
+{
+"id": 41,
+"kind": "restaurants",
+"slug": "hasanaga-restaurant",
+"file": "hasanaga-restaurant/40",
+"url": "https://mekanlar.com/img/img137/365a617670fe1d0a7723d706840110c9cc020f40_plc_d1266d5d1bb6b5bd7b8044ac8525c7b7.jpg",
+"page": "https://mekanlar.com/mekan/hasanaga-restaurant-barbaros-antalya"
+},
+{
+"id": 42,
+"kind": "restaurants",
+"slug": "kanatci-ali-asker-sirinyali",
+"file": "kanatci-ali-asker-sirinyali/30",
+"url": "https://www.travelassistant24.com/partner-images/kanatci-ali-asker.jpg",
+"page": "https://www.travelassistant24.com/partner/150/en/kanatci-ali-asker"
+},
+{
+"id": 43,
+"kind": "restaurants",
+"slug": "kanatci-ali-asker-sirinyali",
+"file": "kanatci-ali-asker-sirinyali/31",
+"url": "https://cdn-europe.dugunbuketi.com/media/139851/conversions/kanatci-ali-asker-restaurant-6sJ4O1G-display.webp",
+"page": "https://cdn-europe.dugunbuketi.com/media/139851/conversions/kanatci-ali-asker-restaurant-6sJ4O1G-display.webp"
+},
+{
+"id": 44,
+"kind": "restaurants",
+"slug": "kanatci-ali-asker-sirinyali",
+"file": "kanatci-ali-asker-sirinyali/32",
+"url": "https://img-s2.onedio.com/id-67f8faab5752d2fe10aa5257/rev-0/w-600/h-400/f-jpg/s-1aa4f5420f5377008d9a06ca6b8a336d451f6e45.jpg",
+"page": "https://img-s2.onedio.com/id-67f8faab5752d2fe10aa5257/rev-0/w-600/h-400/f-jpg/s-1aa4f5420f5377008d9a06ca6b8a336d451f6e45.jpg"
+},
+{
+"id": 45,
+"kind": "restaurants",
+"slug": "kumm-balik-lara",
+"file": "kumm-balik-lara/01",
+"url": "https://cdn.tonzo.com.tr/isletme-resimleri/kumm-balik-restoran-1726575527.jpg",
+"page": "https://tonzo.com.tr/isletme/kumm-balik-restoran"
+},
+{
+"id": 46,
+"kind": "restaurants",
+"slug": "kumm-balik-lara",
+"file": "kumm-balik-lara/03",
+"url": "https://www.suelteknik.com/assets/front/images/haber/e2ebaac79711bdb8068501a26c036ce6.jpg",
+"page": "https://www.suelteknik.com/assets/front/images/haber/e2ebaac79711bdb8068501a26c036ce6.jpg"
+},
+{
+"id": 47,
+"kind": "restaurants",
+"slug": "panorama-lake-manavgat",
+"file": "panorama-lake-manavgat/01",
+"url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/88/97/7c/musterilerimiz-gol-manzarasind.jpg?h=500&s=1&w=900",
+"page": "https://en.tripadvisor.com.hk/Restaurant_Review-g297967-d8812897-Reviews-Panorama_Lake_Restaurant-Manavgat_Turkish_Mediterranean_Coast.html"
+},
+{
+"id": 48,
+"kind": "restaurants",
+"slug": "panorama-lake-manavgat",
+"file": "panorama-lake-manavgat/02",
+"url": "https://media-cdn.holidaycheck.com/w_768%2Ch_432%2Cc_fill%2Cq_auto%2Cf_auto/ugc/images/d659314a-88ff-34c7-995e-bb000f1e0eb7",
+"page": "https://media-cdn.holidaycheck.com/w_768%2Ch_432%2Cc_fill%2Cq_auto%2Cf_auto/ugc/images/d659314a-88ff-34c7-995e-bb000f1e0eb7"
+},
+{
+"id": 50,
+"kind": "events",
+"slug": "aycin-asan-konseri-2026-12-16-muratpasa",
+"file": "aycin-asan-konseri-2026-12-16-muratpasa/01",
+"url": "https://cdn.bubilet.com.tr/files/Etkinlik/aycin-asan-konseri---91135.png",
+"page": "https://konserlist.com/aycin-asan-akustik-arabesk-7-aralik-2025-hayal-kahvesi-kocaeli/"
+},
+{
+"id": 51,
+"kind": "events",
+"slug": "aycin-asan-konseri-2026-12-16-muratpasa",
+"file": "aycin-asan-konseri-2026-12-16-muratpasa/02",
+"url": "https://cdn.bubilet.com.tr/files/Etkinlik/aycin-asan-konseri--97764.jpg",
+"page": "https://cdn.bubilet.com.tr/files/Etkinlik/aycin-asan-konseri--97764.jpg"
+},
+{
+"id": 52,
+"kind": "events",
+"slug": "aycin-asan-konseri-2026-12-16-muratpasa",
+"file": "aycin-asan-konseri-2026-12-16-muratpasa/03",
+"url": "https://cdn.bubilet.com.tr/files/Etkinlik/aycin-asan-konseri-74745.png",
+"page": "https://cdn.bubilet.com.tr/files/Etkinlik/aycin-asan-konseri-74745.png"
+},
+{
+"id": 53,
+"kind": "events",
+"slug": "aycin-asan-konseri-2026-12-16-muratpasa",
+"file": "aycin-asan-konseri-2026-12-16-muratpasa/04",
+"url": "https://jjticketingstorage.blob.core.windows.net/content/9ae65418-abc6-4ae2-bda5-d11da64f328a.jpg",
+"page": "https://jjticketingstorage.blob.core.windows.net/content/9ae65418-abc6-4ae2-bda5-d11da64f328a.jpg"
+},
+{
+"id": 54,
+"kind": "events",
+"slug": "bir-basyapit-dvorak-2026-12-05-muratpasa",
+"file": "bir-basyapit-dvorak-2026-12-05-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-basyapit-dvok-2026111317212127227083860845b8965ae48ebaaeeca2.jpg",
+"page": "https://biletinial.com/en-tr/music/bir-basyapit-dvoak?cinemaBranchId=13605"
+},
+{
+"id": 55,
+"kind": "events",
+"slug": "floransa-anilari-2027-01-21-muratpasa",
+"file": "floransa-anilari-2027-01-21-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/floransa-anilari-cihat-askin-gozde-yasar-ve-cameratalia-20261113172821216a303ac334c469c578ce4ca55a709.jpg",
+"page": "https://biletinial.com/tr-tr/muzik/floransa-anilari-cihat-askin-gozde-yasar-ve-cameratalia?cinemaBranchId=13605"
+},
+{
+"id": 56,
+"kind": "events",
+"slug": "renkler-ve-yansimalar-2027-01-18-muratpasa",
+"file": "renkler-ve-yansimalar-2027-01-18-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/renkler-ve-yansimalar-aslihan-and-say-can-ozhan-ve-muge-hendekli-202611131725501ab02087732540f2a170155dbec09384.jpg",
+"page": "https://biletinial.com/tr-tr/muzik/renkler-ve-yansimalar-aslihan-and-say-can-ozhan-ve-muge-hendekli?cinemaBranchId=13605"
+},
+{
+"id": 57,
+"kind": "events",
+"slug": "romantizmin-iki-ustasi-2026-12-22-muratpasa",
+"file": "romantizmin-iki-ustasi-2026-12-22-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/romantizmin-iki-ustasi-marc-sabbah-ile-mendelssohn-ve-brahms-20261113172331cc3828b0dd7449bd931756ce25daf1fc.jpg",
+"page": "https://biletinial.com/en-tr/music/romantizmin-iki-ustasi-marc-sabbah-ile-mendelssohn-ve-brahms?cinemaBranchId=13605"
+},
+{
+"id": 58,
+"kind": "things-to-do",
+"slug": "antalya-ethnography-museum",
+"file": "antalya-ethnography-museum/30",
+"url": "https://image.hurimg.com/i/hurriyet/90/750x422/60054cb37152d814bc3c14d4.jpg",
+"page": "https://www.hurriyet.com.tr/sosyal/gezi/tarihte-yolculuk-antalya-etnografya-muzesi-41717508"
+},
+{
+"id": 59,
+"kind": "things-to-do",
+"slug": "antalya-ethnography-museum",
+"file": "antalya-ethnography-museum/31",
+"url": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2170000/2171481.jpg",
+"page": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2170000/2171481.jpg"
+},
+{
+"id": 60,
+"kind": "things-to-do",
+"slug": "antalya-ethnography-museum",
+"file": "antalya-ethnography-museum/32",
+"url": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2170000/2171500.jpg",
+"page": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2170000/2171500.jpg"
+},
+{
+"id": 61,
+"kind": "things-to-do",
+"slug": "antalya-ethnography-museum",
+"file": "antalya-ethnography-museum/33",
+"url": "https://www.celebritycruises.com/blog/content/uploads/2025/11/antalya-old-town-do-antalya-ethnographic-museum.jpg",
+"page": "https://www.celebritycruises.com/blog/content/uploads/2025/11/antalya-old-town-do-antalya-ethnographic-museum.jpg"
+},
+{
+"id": 62,
+"kind": "things-to-do",
+"slug": "dim-cave",
+"file": "dim-cave/30",
+"url": "https://antalyaeksprescomtr.teimg.com/antalyaekspres-com-tr/uploads/2023/11/kapak-magara-2.jpg",
+"page": "https://www.antalyaekspres.com.tr/turkiyenin-ziyarete-acilan-ikinci-buyuk-magarasi-dim"
+},
+{
+"id": 63,
+"kind": "things-to-do",
+"slug": "dim-cave",
+"file": "dim-cave/31",
+"url": "https://images.musement.com/cover/0172/03/thumb_17102613_cover_header.jpg",
+"page": "https://images.musement.com/cover/0172/03/thumb_17102613_cover_header.jpg"
+},
+{
+"id": 64,
+"kind": "things-to-do",
+"slug": "dim-cave",
+"file": "dim-cave/33",
+"url": "https://web.villaciniz.com.tr/uploads/images/dim-magarasi-giris-ucreti.jpg",
+"page": "https://web.villaciniz.com.tr/uploads/images/dim-magarasi-giris-ucreti.jpg"
+},
+{
+"id": 65,
+"kind": "things-to-do",
+"slug": "eurymedon-bridge",
+"file": "eurymedon-bridge/50",
+"url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Aspendos_Eurymedon_Bridge_4587.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Aspendos_Eurymedon_Bridge_4587.jpg"
+},
+{
+"id": 66,
+"kind": "things-to-do",
+"slug": "oluk-bridge",
+"file": "oluk-bridge/30",
+"url": "https://ims.easyvoyage.info/medium_shutterstock_1938623764_aa3630553e/medium_shutterstock_1938623764_aa3630553e.jpg",
+"page": "https://www.easyvoyage.com/news/article-16202"
+},
+{
+"id": 67,
+"kind": "things-to-do",
+"slug": "oluk-bridge",
+"file": "oluk-bridge/32",
+"url": "https://antalyagundemcomtr.teimg.com/antalyagundem-com-tr/uploads/2024/04/kopru-manavgat-antalya-small.jpg",
+"page": "https://antalyagundemcomtr.teimg.com/antalyagundem-com-tr/uploads/2024/04/kopru-manavgat-antalya-small.jpg"
+},
+{
+"id": 68,
+"kind": "things-to-do",
+"slug": "oluk-bridge",
+"file": "oluk-bridge/33",
+"url": "https://mybelektours.com/public/content/images/Blogs/big/Koprulu-Canyon-in-Belek_1628350979.png",
+"page": "https://mybelektours.com/public/content/images/Blogs/big/Koprulu-Canyon-in-Belek_1628350979.png"
+},
+{
+"id": 69,
+"kind": "things-to-do",
+"slug": "side-museum",
+"file": "side-museum/05",
+"url": "https://okuldisiogrenme-cdn-small.eba.gov.tr/uploads/places/68f5dc5ca1ed7.jpg",
+"page": "https://okuldisiogrenme.eba.gov.tr/mekan-detay/side-muzesi-874"
+},
+{
+"id": 70,
+"kind": "things-to-do",
+"slug": "sillyon-ancient-city",
+"file": "sillyon-ancient-city/50",
+"url": "https://matob.org/kulturel-miras/img/silyon-antik-kenti.jpg",
+"page": "https://matob.org/"
+},
+{
+"id": 71,
+"kind": "blog",
+"slug": "accessible-beaches-in-antalya",
+"file": "accessible-beaches-in-antalya/30",
+"url": "https://www.karamanhabercisi.com/d/other/2023/07/24/yeni-kesfettik-yurume-engelli-halil-onal-da-engelli-plaj-sandalyesiyle.jpg",
+"page": "https://www.karamanhabercisi.com/konyaalti-engelsiz-plaji-bu-yil-da-engellilerin-gozdesi-79288h.htm"
+},
+{
+"id": 72,
+"kind": "blog",
+"slug": "accessible-beaches-in-antalya",
+"file": "accessible-beaches-in-antalya/31",
+"url": "https://yorumgazetesi.com/resimler/2022-8/29/953291997119776.jpg",
+"page": "https://yorumgazetesi.com/resimler/2022-8/29/953291997119776.jpg"
+},
+{
+"id": 73,
+"kind": "blog",
+"slug": "accessible-beaches-in-antalya",
+"file": "accessible-beaches-in-antalya/32",
+"url": "https://www.karamanhabercisi.com/d/other/2024/07/26/antalya-buyuksehir-belediyesinin-konyaalti-ve-lara-sahillerindeki-002.jpg",
+"page": "https://www.karamanhabercisi.com/d/other/2024/07/26/antalya-buyuksehir-belediyesinin-konyaalti-ve-lara-sahillerindeki-002.jpg"
+},
+{
+"id": 74,
+"kind": "blog",
+"slug": "antalya-weather-in-june-perfect-summer-or-too-hot-to-explore",
+"file": "antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/30",
+"url": "https://tripventura.com/cdn/shop/articles/Konyaalti-beach-in-Antalya_1758d1d1-505c-4427-8e5f-6af432324be9.jpg?v=1777045995&width=800",
+"page": "https://tripventura.com/blogs/antalya/antalya-in-june"
+},
+{
+"id": 75,
+"kind": "blog",
+"slug": "antalya-weather-in-june-perfect-summer-or-too-hot-to-explore",
+"file": "antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/31",
+"url": "https://image.hurimg.com/i/hurriyet/75/0x0/62c18ba64e3fe028644a2549.jpg",
+"page": "https://image.hurimg.com/i/hurriyet/75/0x0/62c18ba64e3fe028644a2549.jpg"
+},
+{
+"id": 76,
+"kind": "blog",
+"slug": "antalya-weather-in-june-perfect-summer-or-too-hot-to-explore",
+"file": "antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/32",
+"url": "https://cdn.gezelim.com/2025/07/batch_KONYAALTI-SAHILINDE-HAFTA-SONU-YOGUNLUG_802181_237442.jpg",
+"page": "https://cdn.gezelim.com/2025/07/batch_KONYAALTI-SAHILINDE-HAFTA-SONU-YOGUNLUG_802181_237442.jpg"
+},
+{
+"id": 77,
+"kind": "blog",
+"slug": "antalya-weather-in-june-perfect-summer-or-too-hot-to-explore",
+"file": "antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/33",
+"url": "https://cdn.gezelim.com/2024/02/batch_konyaalti.jpg",
+"page": "https://cdn.gezelim.com/2024/02/batch_konyaalti.jpg"
+},
+{
+"id": 78,
+"kind": "blog",
+"slug": "cop-town-kaleici-antalya-climate-talks-exhibitions-2026",
+"file": "cop-town-kaleici-antalya-climate-talks-exhibitions-2026/01",
+"url": "https://muratpasa-bld.gov.tr/Uploads/d13602d8dccb4ec4b0cd65fbd016a90a.jpg",
+"page": "https://muratpasa-bld.gov.tr/haber/11126/cop-town-da-atiklar-sanata-eski-kotlar-modaya-donusuyor"
+},
+{
+"id": 79,
+"kind": "blog",
+"slug": "cop-town-kaleici-antalya-climate-talks-exhibitions-2026",
+"file": "cop-town-kaleici-antalya-climate-talks-exhibitions-2026/03",
+"url": "https://iklim.muratpasa-bld.gov.tr/Uploads/2af01563a2934199b92cbdb9fb0a10bc.jpeg",
+"page": "https://iklim.muratpasa-bld.gov.tr/etkinlik/3202/kaleici-nde-sanatla-cevresel-donusum-cagrisi"
+},
+{
+"id": 80,
+"kind": "blog",
+"slug": "cop-town-kaleici-antalya-climate-talks-exhibitions-2026",
+"file": "cop-town-kaleici-antalya-climate-talks-exhibitions-2026/04",
+"url": "https://iklim.muratpasa-bld.gov.tr/Uploads/026e8359ebbb4eda90e1f8b5ef32534b.jpg",
+"page": "https://iklim.muratpasa-bld.gov.tr/etkinlik/3202/kaleici-nde-sanatla-cevresel-donusum-cagrisi"
+},
+{
+"id": 81,
+"kind": "blog",
+"slug": "cop-town-kaleici-antalya-climate-talks-exhibitions-2026",
+"file": "cop-town-kaleici-antalya-climate-talks-exhibitions-2026/05",
+"url": "https://iklim.muratpasa-bld.gov.tr/Uploads/33e7fda224844445b429e315b81da424.jpeg",
+"page": "https://iklim.muratpasa-bld.gov.tr/etkinlik/3202/kaleici-nde-sanatla-cevresel-donusum-cagrisi"
+},
+{
+"id": 84,
+"kind": "blog",
+"slug": "diving-in-kas",
+"file": "diving-in-kas/01",
+"url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/ae/eb/02/adalya-diving-center.jpg?h=1200&s=1&w=1200",
+"page": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/ae/eb/02/adalya-diving-center.jpg?h=1200&s=1&w=1200"
+},
+{
+"id": 85,
+"kind": "blog",
+"slug": "diving-in-kas",
+"file": "diving-in-kas/02",
+"url": "https://cdn.vigotours.com/33697/conversions/115-1602675726-5f86e40e9e13d-gallery.jpg",
+"page": "https://vigotours.com/kas-turkey/scuba-diving-in-kas"
+},
+{
+"id": 86,
+"kind": "blog",
+"slug": "diving-in-kas",
+"file": "diving-in-kas/04",
+"url": "https://naturablue.com/upload/natura.jpg",
+"page": "https://naturablue.com/upload/natura.jpg"
+},
+{
+"id": 87,
+"kind": "blog",
+"slug": "kekova-boat-trips",
+"file": "kekova-boat-trips/30",
+"url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/12/6d/cf/44.jpg",
+"page": "https://www.aaa.com/tripcanvas/thing-to-do/from-ucagiz-day-trip-to-kekova-by-boat-331325P188"
+},
+{
+"id": 88,
+"kind": "blog",
+"slug": "kekova-boat-trips",
+"file": "kekova-boat-trips/32",
+"url": "https://a0.muscache.com/im/pictures/Mt/MtTemplate-3800336/original/d1144c14-bb5c-47d2-81b2-c95fac184d33.jpeg",
+"page": "https://a0.muscache.com/im/pictures/Mt/MtTemplate-3800336/original/d1144c14-bb5c-47d2-81b2-c95fac184d33.jpeg"
+},
+{
+"id": 89,
+"kind": "blog",
+"slug": "kekova-boat-trips",
+"file": "kekova-boat-trips/33",
+"url": "https://www.kekovaholiday.com/files/IMG_635_1719314447.jpeg",
+"page": "https://www.kekovaholiday.com/files/IMG_635_1719314447.jpeg"
+},
+{
+"id": 90,
+"kind": "blog",
+"slug": "kundu-hotels-compared",
+"file": "kundu-hotels-compared/01",
+"url": "https://miraclehotel.com/img/slider/miracle-resort-hotel-havuz-bina.jpg",
+"page": "https://miraclehotel.com/en/"
+},
+{
+"id": 91,
+"kind": "blog",
+"slug": "kundu-hotels-compared",
+"file": "kundu-hotels-compared/02",
+"url": "https://miraclehotel.com/img/slider/miracle-resort-hotel-live-the-miracle.jpg",
+"page": "https://miraclehotel.com/en/"
+},
+{
+"id": 92,
+"kind": "blog",
+"slug": "lara-public-beaches",
+"file": "lara-public-beaches/30",
+"url": "https://cdn.trav3l.net/tatilkalbi.com/uploads/08-01_front_img_5228.jpg",
+"page": "https://www.tatilkalbi.com/blog/antalya-buyuksehir-belediyesi-lara-halk-plaji"
+},
+{
+"id": 93,
+"kind": "blog",
+"slug": "lara-public-beaches",
+"file": "lara-public-beaches/31",
+"url": "https://antalyaeksprescomtr.teimg.com/antalyaekspres-com-tr/uploads/2024/05/lara-plaji-kumsal.jpg",
+"page": "https://antalyaeksprescomtr.teimg.com/antalyaekspres-com-tr/uploads/2024/05/lara-plaji-kumsal.jpg"
+},
+{
+"id": 94,
+"kind": "blog",
+"slug": "lara-public-beaches",
+"file": "lara-public-beaches/32",
+"url": "https://cdn.restgeo.com/static/image/detail/turtsiya/dostoprimechatelnosti-antalii/thumbnail/728x485/plyazh-lara.jpg",
+"page": "https://cdn.restgeo.com/static/image/detail/turtsiya/dostoprimechatelnosti-antalii/thumbnail/728x485/plyazh-lara.jpg"
+},
+{
+"id": 95,
+"kind": "blog",
+"slug": "lara-public-beaches",
+"file": "lara-public-beaches/33",
+"url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/462572909.jpg?k=fb605b567440c4bd3d8fa143d3c5a09054bb3a008cbb0f92ffe889ab2ea58ca9&o=",
+"page": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/462572909.jpg?k=fb605b567440c4bd3d8fa143d3c5a09054bb3a008cbb0f92ffe889ab2ea58ca9&o="
+},
+{
+"id": 96,
+"kind": "blog",
+"slug": "where-to-eat-in-lara-antalya",
+"file": "where-to-eat-in-lara-antalya/60",
+"url": "https://avatars.mds.yandex.net/get-altay/13604236/2a00000191f0f5609f5eadc5467624d2e857/XXL_height",
+"page": "https://yandex.com.tr/maps/org/lara_balik/1228145546/"
+},
+{
+"id": 97,
+"kind": "blog",
+"slug": "where-to-eat-in-lara-antalya",
+"file": "where-to-eat-in-lara-antalya/61",
+"url": "https://imagedelivery.net/zoXpF7NA9PJGSgF8n4OxPQ/7870fe56-5714-48b8-9ef3-9d5ebbaa3200/public",
+"page": "https://imagedelivery.net/zoXpF7NA9PJGSgF8n4OxPQ/7870fe56-5714-48b8-9ef3-9d5ebbaa3200/public"
+},
+{
+"id": 98,
+"kind": "golf",
+"slug": "lykia-links-antalya",
+"file": "lykia-links-antalya/05",
+"url": "https://offload-assets.framercoder.com/66454b3a-4086-47fd-bfa4-4dbfa7265cd1/1a897ad6-22a3-4fd6-99c1-05f2ed511a8f_2FBrA7UntXxiSHs6pmrT8osmJBw.jpg?width=1650&height=810",
+"page": "https://lykiaworld.com/golf"
+},
+{
+"id": 99,
+"kind": "golf",
+"slug": "robinson-nobilis-golf-club",
+"file": "robinson-nobilis-golf-club/40",
+"url": "https://www.tuerkei-golfplaetze.info/img/tuerkei-golfplaetze/nobilis/nobilis2-min.jpg",
+"page": "https://www.tuerkei-golfplaetze.info/Nobilis-Golf-Club-tuerkeigolfplaetze/13101.html"
+},
+{
+"id": 100,
+"kind": "golf",
+"slug": "robinson-nobilis-golf-club",
+"file": "robinson-nobilis-golf-club/41",
+"url": "https://www.tgf.org.tr/Images/haberler/orjinal/2025-tgf-turkiye-golf-turu-antalya%E2%80%99da-basladi-10.jpeg",
+"page": "https://www.tgf.org.tr/Images/haberler/orjinal/2025-tgf-turkiye-golf-turu-antalya%E2%80%99da-basladi-10.jpeg"
+},
+{
+"id": 101,
+"kind": "golf",
+"slug": "robinson-nobilis-golf-club",
+"file": "robinson-nobilis-golf-club/42",
+"url": "https://cdn.sanity.io/images/03mhssoh/production/40a002433ce5d90c744c8ccf2bf9bd8fbf20aedf-2400x1600.jpg?auto=format&fit=max&q=60&w=1200",
+"page": "https://cdn.sanity.io/images/03mhssoh/production/40a002433ce5d90c744c8ccf2bf9bd8fbf20aedf-2400x1600.jpg?auto=format&fit=max&q=60&w=1200"
+},
+{
+"id": 102,
+"kind": "golf",
+"slug": "robinson-nobilis-golf-club",
+"file": "robinson-nobilis-golf-club/43",
+"url": "https://www.lauragolf.com/uploads/3--zlg9vqep0w9.jpg",
+"page": "https://www.lauragolf.com/uploads/3--zlg9vqep0w9.jpg"
+},
+{
+"id": 103,
+"kind": "golf",
+"slug": "sueno-golf-club",
+"file": "sueno-golf-club/30",
+"url": "https://golfenturquie.fr/images/golf/6_sueno-golf-club_5.jpg",
+"page": "https://golfenturquie.fr/fr/golf/sueno-golf-club"
+},
+{
+"id": 104,
+"kind": "golf",
+"slug": "sueno-golf-club",
+"file": "sueno-golf-club/31",
+"url": "https://www.greenfeeturkey.com/assets/images/uploads/sg_golf_course_49_sn-jpg-%28kopyala%29.jpg",
+"page": "https://www.greenfeeturkey.com/assets/images/uploads/sg_golf_course_49_sn-jpg-%28kopyala%29.jpg"
+},
+{
+"id": 105,
+"kind": "golf",
+"slug": "sueno-golf-club",
+"file": "sueno-golf-club/32",
+"url": "https://images.squarespace-cdn.com/content/v1/65677ff7ea84747c86f76357/7be75f58-96d8-4751-a64e-f812fa0bfd71/Turkey-Course-Sueno-Dunes-Existing-10.jpg",
+"page": "https://images.squarespace-cdn.com/content/v1/65677ff7ea84747c86f76357/7be75f58-96d8-4751-a64e-f812fa0bfd71/Turkey-Course-Sueno-Dunes-Existing-10.jpg"
+},
+{
+"id": 106,
+"kind": "golf",
+"slug": "sueno-golf-club",
+"file": "sueno-golf-club/33",
+"url": "https://www.teeofftravel.com/images/golf/pines-dunes-golf-courses_5.jpg",
+"page": "https://www.teeofftravel.com/images/golf/pines-dunes-golf-courses_5.jpg"
+},
+{
+"id": 107,
+"kind": "hotels",
+"slug": "alp-pasa-hotel",
+"file": "alp-pasa-hotel/03",
+"url": "https://alppasa.com/wp-content/uploads/antalya-kaleici-12.webp",
+"page": "https://alppasa.com/en/en-photo-gallery/"
+},
+{
+"id": 108,
+"kind": "hotels",
+"slug": "alp-pasa-hotel",
+"file": "alp-pasa-hotel/05",
+"url": "https://alppasa.com/wp-content/uploads/genel-gorunum-6.webp",
+"page": "https://alppasa.com/en/en-photo-gallery/"
+},
+{
+"id": 109,
+"kind": "hotels",
+"slug": "arycanda-kirman-premium",
+"file": "arycanda-kirman-premium/40",
+"url": "https://bynder.onthebeach.co.uk/cdn-cgi/image/width%3D1400%2Cquality%3D80%2Cfit%3Dcover%2Cformat%3Dauto/m/6d358cf642823e75/original/Arycanda-Kirman-Premium-General-view-1.jpg",
+"page": "https://www.onthebeach.ie/hotels/turkey/antalya/alanya/arycanda-kirman-premium"
+},
+{
+"id": 110,
+"kind": "hotels",
+"slug": "arycanda-kirman-premium",
+"file": "arycanda-kirman-premium/41",
+"url": "https://images.etstur.com/imgproxy/files/images/hotelImages/TR/212294/l/Kirman-Arycanda-De-Luxe-Genel-351221.jpg",
+"page": "https://images.etstur.com/imgproxy/files/images/hotelImages/TR/212294/l/Kirman-Arycanda-De-Luxe-Genel-351221.jpg"
+},
+{
+"id": 111,
+"kind": "hotels",
+"slug": "arycanda-kirman-premium",
+"file": "arycanda-kirman-premium/43",
+"url": "https://tools.vakantiediscounter.nl/images/cache/1200/570197a6e7708918fa2356167cfac3188c66df2621c5a61b0514ea0c945c8015.jpg",
+"page": "https://tools.vakantiediscounter.nl/images/cache/1200/570197a6e7708918fa2356167cfac3188c66df2621c5a61b0514ea0c945c8015.jpg"
+},
+{
+"id": 112,
+"kind": "hotels",
+"slug": "calyptus-kirman-premium",
+"file": "calyptus-kirman-premium/40",
+"url": "https://media-cdn.holidaycheck.com/w_1280%2Ch_720%2Cc_fit%2Cq_auto%2Cf_auto/ugc/images/b82b6134-21df-4d98-b1df-67931f18e845",
+"page": "https://www.holidaycheck.de/hm/bilder-videos-kirman-calyptus-resort-spa/0fe220d8-09ca-47d8-80f7-f2bc1c22adb9/-/m/picture/mediaId/b82b6134-21df-4d98-b1df-67931f18e845"
+},
+{
+"id": 113,
+"kind": "hotels",
+"slug": "calyptus-kirman-premium",
+"file": "calyptus-kirman-premium/41",
+"url": "https://www.kirmanpremium.com/image/icerik/_67af593cd534f.jpg",
+"page": "https://www.kirmanpremium.com/image/icerik/_67af593cd534f.jpg"
+},
+{
+"id": 114,
+"kind": "hotels",
+"slug": "calyptus-kirman-premium",
+"file": "calyptus-kirman-premium/42",
+"url": "https://www.kirmanpremium.com/image/icerik/_675d46a75d829.jpg",
+"page": "https://www.kirmanpremium.com/image/icerik/_675d46a75d829.jpg"
+},
+{
+"id": 115,
+"kind": "hotels",
+"slug": "calyptus-kirman-premium",
+"file": "calyptus-kirman-premium/43",
+"url": "https://www.coraltravel.pl/_next/image?q=95&url=https%3A%2F%2Fcontent.coraltravel.pl%2Fresize%2F1600x900%2Fmedia%2Fimage%2F1%2F33417%2F638406767912322747.jpg&w=1920",
+"page": "https://www.coraltravel.pl/_next/image?q=95&url=https%3A%2F%2Fcontent.coraltravel.pl%2Fresize%2F1600x900%2Fmedia%2Fimage%2F1%2F33417%2F638406767912322747.jpg&w=1920"
+},
+{
+"id": 116,
+"kind": "hotels",
+"slug": "delphin-be-grand-resort",
+"file": "delphin-be-grand-resort/30",
+"url": "https://delphin-be-grand-resort.hotelsantalyaturkey.net/data/Photos/OriginalPhoto/16468/1646898/1646898522.JPEG",
+"page": "https://delphin-be-grand-resort.hotelsantalyaturkey.net/de/"
+},
+{
+"id": 117,
+"kind": "hotels",
+"slug": "delphin-be-grand-resort",
+"file": "delphin-be-grand-resort/31",
+"url": "https://www.easyjet.com/holidays/_next/image?q=75&url=https%3A%2F%2Fejh-web-prod-images.s3-eu-west-1.amazonaws.com%2FTRAN0114%2FLarge%2FTRAN0114_114.jpg&w=3840",
+"page": "https://www.easyjet.com/holidays/_next/image?q=75&url=https%3A%2F%2Fejh-web-prod-images.s3-eu-west-1.amazonaws.com%2FTRAN0114%2FLarge%2FTRAN0114_114.jpg&w=3840"
+},
+{
+"id": 118,
+"kind": "hotels",
+"slug": "delphin-be-grand-resort",
+"file": "delphin-be-grand-resort/33",
+"url": "https://panel.sebagolf.com/uploads/hotel_15097/orginal/photo-15097-fq5N8pQZl4K7mgs.jpg",
+"page": "https://panel.sebagolf.com/uploads/hotel_15097/orginal/photo-15097-fq5N8pQZl4K7mgs.jpg"
+},
+{
+"id": 119,
+"kind": "hotels",
+"slug": "delphin-botanik-hotel-resort",
+"file": "delphin-botanik-hotel-resort/30",
+"url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/45/85/70/caption.jpg?h=-1&s=1&w=1200",
+"page": "https://www.tripadvisor.com.au/Hotel_Review-g950910-d6539725-Reviews-Botanik_Platinum_Hotel-Okurcalar_Alanya_Turkish_Mediterranean_Coast.html"
+},
+{
+"id": 120,
+"kind": "hotels",
+"slug": "delphin-botanik-hotel-resort",
+"file": "delphin-botanik-hotel-resort/31",
+"url": "https://aviatur.md/content/gallery/cac9u6r0ut.jpg",
+"page": "https://aviatur.md/content/gallery/cac9u6r0ut.jpg"
+},
+{
+"id": 121,
+"kind": "hotels",
+"slug": "delphin-botanik-hotel-resort",
+"file": "delphin-botanik-hotel-resort/33",
+"url": "https://pics.dertour.ro/hotels/720/turecko/turecka-riviera/okurcular/delphin-botanik-lares/2-bazen.JPG",
+"page": "https://pics.dertour.ro/hotels/720/turecko/turecka-riviera/okurcular/delphin-botanik-lares/2-bazen.JPG"
+},
+{
+"id": 122,
+"kind": "hotels",
+"slug": "delphin-botanik-platinum",
+"file": "delphin-botanik-platinum/30",
+"url": "https://irfandogan.com.tr/resize/slider/af5b705c27hnk.jpg",
+"page": "https://irfandogan.com.tr/tr/delphin-botanik-platinum"
+},
+{
+"id": 123,
+"kind": "hotels",
+"slug": "delphin-botanik-platinum",
+"file": "delphin-botanik-platinum/31",
+"url": "https://images.etstur.com/imgproxy/resize/2560x1440/files/images/hotelImages/etsrooms/449/Botanik_Platinum_20251118140818_6.jpg",
+"page": "https://images.etstur.com/imgproxy/resize/2560x1440/files/images/hotelImages/etsrooms/449/Botanik_Platinum_20251118140818_6.jpg"
+},
+{
+"id": 124,
+"kind": "hotels",
+"slug": "delphin-botanik-platinum",
+"file": "delphin-botanik-platinum/32",
+"url": "https://i.wakacje.pl/no-index/hotel/turcja/botanik-platinum-pokoj-826131730-955-716.jpg",
+"page": "https://i.wakacje.pl/no-index/hotel/turcja/botanik-platinum-pokoj-826131730-955-716.jpg"
+},
+{
+"id": 125,
+"kind": "hotels",
+"slug": "delphin-botanik-platinum",
+"file": "delphin-botanik-platinum/33",
+"url": "https://images.etstur.com/imgproxy/resize/2560x1440/files/images/hotelImages/etsrooms/449/Botanik_Platinum_20251118125102_15.jpg",
+"page": "https://images.etstur.com/imgproxy/resize/2560x1440/files/images/hotelImages/etsrooms/449/Botanik_Platinum_20251118125102_15.jpg"
+},
+{
+"id": 126,
+"kind": "hotels",
+"slug": "delphin-diva",
+"file": "delphin-diva/32",
+"url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/73/e8/30/caption.jpg?h=1200&s=1&w=1200",
+"page": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/73/e8/30/caption.jpg?h=1200&s=1&w=1200"
+},
+{
+"id": 127,
+"kind": "hotels",
+"slug": "delphin-diva",
+"file": "delphin-diva/33",
+"url": "https://1atravel.ba/UPLOADS-1ATRAVEL-BA/2025/01/Delphin-Diva-Resort-media.jpg",
+"page": "https://1atravel.ba/UPLOADS-1ATRAVEL-BA/2025/01/Delphin-Diva-Resort-media.jpg"
+},
+{
+"id": 128,
+"kind": "hotels",
+"slug": "delphin-palace",
+"file": "delphin-palace/32",
+"url": "https://img.fischer.cz/hotels/turecko/turecka-riviera/lara/hotel-delphin-palace-lara/35-Recepce.jpg",
+"page": "https://img.fischer.cz/hotels/turecko/turecka-riviera/lara/hotel-delphin-palace-lara/35-Recepce.jpg"
+},
+{
+"id": 129,
+"kind": "hotels",
+"slug": "delphin-palace",
+"file": "delphin-palace/33",
+"url": "https://imagessl.etstur.com/files/images/hotelImages/test/TR/50204/l/GENERAL-3.jpg",
+"page": "https://imagessl.etstur.com/files/images/hotelImages/test/TR/50204/l/GENERAL-3.jpg"
+},
+{
+"id": 130,
+"kind": "hotels",
+"slug": "leodikya-kirman-premium",
+"file": "leodikya-kirman-premium/40",
+"url": "https://www.kirmanpremium.com/image/icerik/_67a2151d9715a.jpg",
+"page": "https://www.kirmanpremium.com/leodikya-kirman-premium/tr/galeri-3"
+},
+{
+"id": 131,
+"kind": "hotels",
+"slug": "leodikya-kirman-premium",
+"file": "leodikya-kirman-premium/43",
+"url": "https://www.kirmanpremium.com/image/icerik/_67a21ee36548a.jpg",
+"page": "https://www.kirmanpremium.com/image/icerik/_67a21ee36548a.jpg"
+},
+{
+"id": 132,
+"kind": "hotels",
+"slug": "mardan-palace",
+"file": "mardan-palace/03",
+"url": "https://framerusercontent.com/images/Mw0xqYxOt0KrDeAmnV2UsZpYgM.png?width=1920&height=994",
+"page": "https://www.mardanpalace.com/"
+},
+{
+"id": 133,
+"kind": "hotels",
+"slug": "nickelodeon-hotels-resorts-antalya",
+"file": "nickelodeon-hotels-resorts-antalya/01",
+"url": "https://cdn.legendsdxp.com/cdn-cgi/image/width=2000,quality=75,format=auto,fit=scale-down/img/01a0cdec-c957-76bc-abf0-95a53bd22187/orig/source.webp",
+"page": "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya"
+},
+{
+"id": 134,
+"kind": "hotels",
+"slug": "nickelodeon-hotels-resorts-antalya",
+"file": "nickelodeon-hotels-resorts-antalya/02",
+"url": "https://cdn.legendsdxp.com/cdn-cgi/image/width=2000,quality=75,format=auto,fit=scale-down/img/01a0cdf2-c6bf-7639-9fd5-63657405f5d1/orig/source.webp",
+"page": "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya"
+},
+{
+"id": 135,
+"kind": "hotels",
+"slug": "nickelodeon-hotels-resorts-antalya",
+"file": "nickelodeon-hotels-resorts-antalya/03",
+"url": "https://cdn.legendsdxp.com/cdn-cgi/image/width=2000,quality=75,format=auto,fit=scale-down/img/01a0cdf2-d728-7587-baae-5124249d72fb/orig/source.webp",
+"page": "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya"
+},
+{
+"id": 136,
+"kind": "hotels",
+"slug": "nickelodeon-hotels-resorts-antalya",
+"file": "nickelodeon-hotels-resorts-antalya/04",
+"url": "https://cdn.legendsdxp.com/cdn-cgi/image/width=2000,quality=75,format=auto,fit=scale-down/img/01a0cdf2-ece1-7381-8777-60e013b7d9a1/orig/source.webp",
+"page": "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya"
+},
+{
+"id": 137,
+"kind": "hotels",
+"slug": "nickelodeon-hotels-resorts-antalya",
+"file": "nickelodeon-hotels-resorts-antalya/05",
+"url": "https://cdn.legendsdxp.com/cdn-cgi/image/width=2000,quality=75,format=auto,fit=scale-down/img/01a0cdf2-f3d3-70ba-8e9b-36b253d1e527/orig/source.webp",
+"page": "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya"
+},
+{
+"id": 138,
+"kind": "hotels",
+"slug": "nirvana-cosmopolitan",
+"file": "nirvana-cosmopolitan/40",
+"url": "https://media-cdn.holidaycheck.com/w_768%2Ch_432%2Cc_fill%2Cq_auto%2Cf_auto/ugc/images/d7ff4940-13c1-435d-b440-4eea40e44d8e",
+"page": "https://www.holidaycheck.de/hi/nirvana-cosmopolitan/3aed8c21-fd37-4e40-8545-9d4dc86bf063"
+},
+{
+"id": 139,
+"kind": "hotels",
+"slug": "nirvana-cosmopolitan",
+"file": "nirvana-cosmopolitan/42",
+"url": "https://cdn.tatildenince.com/media/oteller/Nirvana-Cosmopolitan/Nirvana-Cosmopolitan-Resim-78.jpg",
+"page": "https://cdn.tatildenince.com/media/oteller/Nirvana-Cosmopolitan/Nirvana-Cosmopolitan-Resim-78.jpg"
+},
+{
+"id": 140,
+"kind": "hotels",
+"slug": "nirvana-cosmopolitan",
+"file": "nirvana-cosmopolitan/43",
+"url": "https://tools.vakantiediscounter.nl/images/cache/1200/2e25f225536db6f7fd0a6f2f16e72b29e190cb7c5579847fd4c34f27e39aa059.jpg",
+"page": "https://tools.vakantiediscounter.nl/images/cache/1200/2e25f225536db6f7fd0a6f2f16e72b29e190cb7c5579847fd4c34f27e39aa059.jpg"
+},
+{
+"id": 141,
+"kind": "hotels",
+"slug": "paloma-finesse-side",
+"file": "paloma-finesse-side/40",
+"url": "https://eu-images.contentstack.com/v3/assets/blte218090c2a6fb1e2/blt6a1a84d016202137/68c72b184b42369ef3189c45/Tu%CC%88rkei-Side-Paloma-Finesse-900183-beach-c10-DJI_20250103154234_0504_D.jpg",
+"page": "https://www.dertour.de/hotel/paloma-finesse-11qNTk"
+},
+{
+"id": 142,
+"kind": "hotels",
+"slug": "paloma-finesse-side",
+"file": "paloma-finesse-side/41",
+"url": "https://cdn.tui.be/img/static/im1000/15400/15470/15470A.JPG",
+"page": "https://cdn.tui.be/img/static/im1000/15400/15470/15470A.JPG"
+},
+{
+"id": 143,
+"kind": "hotels",
+"slug": "paloma-finesse-side",
+"file": "paloma-finesse-side/42",
+"url": "https://eu-images.contentstack.com/v3/assets/blte218090c2a6fb1e2/blt27c698a3de1cdaf1/62fe4e5ed797034246cd93af/tuerkei-paloma-finesse-poollandschaft-der-atc_AYT14000B_S22_4.jpg?auto=webp&quality=45&width=1440",
+"page": "https://eu-images.contentstack.com/v3/assets/blte218090c2a6fb1e2/blt27c698a3de1cdaf1/62fe4e5ed797034246cd93af/tuerkei-paloma-finesse-poollandschaft-der-atc_AYT14000B_S22_4.jpg?auto=webp&quality=45&width=1440"
+},
+{
+"id": 144,
+"kind": "hotels",
+"slug": "paloma-finesse-side",
+"file": "paloma-finesse-side/43",
+"url": "https://n-104-1.cdn.redgalaxy.com/file/o2/TUI/hotels/AYT48022/S20/15084931.jpg",
+"page": "https://n-104-1.cdn.redgalaxy.com/file/o2/TUI/hotels/AYT48022/S20/15084931.jpg"
+},
+{
+"id": 145,
+"kind": "hotels",
+"slug": "papillon-belvil",
+"file": "papillon-belvil/01",
+"url": "https://papillon.com.tr/wp-content/uploads/2026/02/Papillon-Belvil-Oda-Comfort-Club-Room-3105-03-copy.jpg",
+"page": "https://papillon.com.tr/en/accommodation/"
+},
+{
+"id": 146,
+"kind": "hotels",
+"slug": "papillon-belvil",
+"file": "papillon-belvil/02",
+"url": "https://papillon.com.tr/wp-content/uploads/2026/02/Papillon-Belvil-Oda-Comfort-Club-Room-3105-02-copy.jpg",
+"page": "https://papillon.com.tr/en/accommodation/"
+},
+{
+"id": 147,
+"kind": "hotels",
+"slug": "papillon-belvil",
+"file": "papillon-belvil/03",
+"url": "https://papillon.com.tr/wp-content/uploads/2025/12/Papillon-Belvil-Oda-Superior-4205-01-1.jpg",
+"page": "https://papillon.com.tr/en/accommodation/"
+},
+{
+"id": 148,
+"kind": "hotels",
+"slug": "papillon-belvil",
+"file": "papillon-belvil/04",
+"url": "https://papillon.com.tr/wp-content/uploads/2025/12/Papillon-Belvil-Oda-Superior-4205-02-1.jpg",
+"page": "https://papillon.com.tr/en/accommodation/"
+},
+{
+"id": 149,
+"kind": "hotels",
+"slug": "papillon-belvil",
+"file": "papillon-belvil/05",
+"url": "https://papillon.com.tr/wp-content/uploads/2025/12/Papillon-Belvil-Oda-King-Suite-4346-02.jpg",
+"page": "https://papillon.com.tr/en/accommodation/"
+},
+{
+"id": 150,
+"kind": "hotels",
+"slug": "sidemarin-kirman-premium",
+"file": "sidemarin-kirman-premium/40",
+"url": "https://cdn.karpaten.ro/media/cache/big_image_slider/images/hotel/10093/s3-sidemarin-kirman-premium-969967.jpg",
+"page": "https://www.karpaten.ro/oferta-cazare-kirman-hotels-sidemarin-beach-spa-side-regiunea-antalya-1219/"
+},
+{
+"id": 151,
+"kind": "hotels",
+"slug": "sidemarin-kirman-premium",
+"file": "sidemarin-kirman-premium/41",
+"url": "https://bynder.onthebeach.co.uk/cdn-cgi/image/width%3D1400%2Cquality%3D80%2Cfit%3Dcover%2Cformat%3Dauto/asset/f442bf89-0c0a-49ce-9d98-4d3752e8d7ac/default/Sidera-Kirman-Premium.jpg",
+"page": "https://bynder.onthebeach.co.uk/cdn-cgi/image/width%3D1400%2Cquality%3D80%2Cfit%3Dcover%2Cformat%3Dauto/asset/f442bf89-0c0a-49ce-9d98-4d3752e8d7ac/default/Sidera-Kirman-Premium.jpg"
+},
+{
+"id": 152,
+"kind": "hotels",
+"slug": "sidemarin-kirman-premium",
+"file": "sidemarin-kirman-premium/42",
+"url": "https://www.kirmanpremium.com/image/icerik/_675d79b043353.jpg",
+"page": "https://www.kirmanpremium.com/image/icerik/_675d79b043353.jpg"
+},
+{
+"id": 153,
+"kind": "hotels",
+"slug": "sidemarin-kirman-premium",
+"file": "sidemarin-kirman-premium/43",
+"url": "https://resize.onlinetours.ru/pUMb4HDh3FcKSZMGtwcr00xM7YMG_tuQobptWBnydWU/rs%3Afit%3A8192%3A800%3A0%3A0/g%3Ace/aHR0cHM6Ly9zdGF0/aWM1Lm9sdC5zdS9z/eXN0ZW0vdXBsb2Fk/cy9ob3RlbF9waG90/by9pbWFnZS8yNi84/MC84OC8xMy81ZWVi/M2I4ZTE4MjA3Lmpw/ZWc_dGltZXN0YW1w/PTE3NDA0OTUwOTY.jpg",
+"page": "https://resize.onlinetours.ru/pUMb4HDh3FcKSZMGtwcr00xM7YMG_tuQobptWBnydWU/rs%3Afit%3A8192%3A800%3A0%3A0/g%3Ace/aHR0cHM6Ly9zdGF0/aWM1Lm9sdC5zdS9z/eXN0ZW0vdXBsb2Fk/cy9ob3RlbF9waG90/by9pbWFnZS8yNi84/MC84OC8xMy81ZWVi/M2I4ZTE4MjA3Lmpw/ZWc_dGltZXN0YW1w/PTE3NDA0OTUwOTY.jpg"
+},
+{
+"id": 154,
+"kind": "hotels",
+"slug": "sueno-hotels-beach-side",
+"file": "sueno-hotels-beach-side/01",
+"url": "https://beach.sueno.com.tr/wp-content/uploads/2024/02/sueno-hotels-beach-side-hotel-side-sokagi-1.webp",
+"page": "https://beach.sueno.com.tr/en/anasayfa-en/"
+},
+{
+"id": 155,
+"kind": "hotels",
+"slug": "sueno-hotels-beach-side",
+"file": "sueno-hotels-beach-side/02",
+"url": "https://beach.sueno.com.tr/wp-content/uploads/2024/02/sueno-hotels-beach-side-antalya-fish-alacarte-restaurant.webp",
+"page": "https://beach.sueno.com.tr/en/anasayfa-en/"
+},
+{
+"id": 156,
+"kind": "hotels",
+"slug": "sueno-hotels-beach-side",
+"file": "sueno-hotels-beach-side/03",
+"url": "https://beach.sueno.com.tr/wp-content/uploads/2024/02/sueno-hotels-beach-side-bars-ada-bar.webp",
+"page": "https://beach.sueno.com.tr/en/anasayfa-en/"
+},
+{
+"id": 157,
+"kind": "hotels",
+"slug": "sueno-hotels-beach-side",
+"file": "sueno-hotels-beach-side/04",
+"url": "https://beach.sueno.com.tr/wp-content/uploads/2024/02/sueno-hotels-beach-side-hotel-spa-1.webp",
+"page": "https://beach.sueno.com.tr/en/anasayfa-en/"
+},
+{
+"id": 158,
+"kind": "hotels",
+"slug": "sueno-hotels-beach-side",
+"file": "sueno-hotels-beach-side/05",
+"url": "https://beach.sueno.com.tr/wp-content/uploads/2024/02/sueno-hotels-beach-side-hotel-spa-exclusive-1.webp",
+"page": "https://beach.sueno.com.tr/en/anasayfa-en/"
+},
+{
+"id": 159,
+"kind": "hotels",
+"slug": "sueno-hotels-deluxe-belek",
+"file": "sueno-hotels-deluxe-belek/03",
+"url": "https://deluxe.sueno.com.tr/wp-content/uploads/2024/04/Sueno-hotels-deluxe-belek-italian-a-la-carte-restaurant.webp",
+"page": "https://deluxe.sueno.com.tr/en/anasayfa-en/"
+},
+{
+"id": 160,
+"kind": "hotels",
+"slug": "sueno-hotels-deluxe-belek",
+"file": "sueno-hotels-deluxe-belek/04",
+"url": "https://deluxe.sueno.com.tr/wp-content/uploads/2024/04/Sueno-hotels-deluxe-belek-lounge-bar-24-hour.webp",
+"page": "https://deluxe.sueno.com.tr/en/anasayfa-en/"
+},
+{
+"id": 161,
+"kind": "hotels",
+"slug": "sueno-hotels-deluxe-belek",
+"file": "sueno-hotels-deluxe-belek/05",
+"url": "https://deluxe.sueno.com.tr/wp-content/uploads/2024/04/Sueno-hotels-deluxe-belek-spa-center.webp",
+"page": "https://deluxe.sueno.com.tr/en/anasayfa-en/"
+},
+{
+"id": 162,
+"kind": "hotels",
+"slug": "sueno-hotels-golf-belek",
+"file": "sueno-hotels-golf-belek/02",
+"url": "https://golf.sueno.com.tr/wp-content/uploads/2025/11/SHDB-Meydan_002.webp",
+"page": "https://golf.sueno.com.tr/en/anasayfa-en/"
+},
+{
+"id": 163,
+"kind": "hotels",
+"slug": "sueno-hotels-golf-belek",
+"file": "sueno-hotels-golf-belek/03",
+"url": "https://golf.sueno.com.tr/wp-content/uploads/2025/11/SHDB-Italian_Alacarte_02.webp",
+"page": "https://golf.sueno.com.tr/en/anasayfa-en/"
+},
+{
+"id": 164,
+"kind": "hotels",
+"slug": "sueno-hotels-golf-belek",
+"file": "sueno-hotels-golf-belek/04",
+"url": "https://golf.sueno.com.tr/wp-content/uploads/2024/03/sueno-hotels-golf-belek-hotel-greens-bar-0.webp",
+"page": "https://golf.sueno.com.tr/en/anasayfa-en/"
+},
+{
+"id": 165,
+"kind": "hotels",
+"slug": "sueno-hotels-golf-belek",
+"file": "sueno-hotels-golf-belek/05",
+"url": "https://golf.sueno.com.tr/wp-content/uploads/2024/03/sueno-hotels-golf-belek-hotel-spa-4.webp",
+"page": "https://golf.sueno.com.tr/en/anasayfa-en/"
+},
+{
+"id": 166,
+"kind": "hotels",
+"slug": "sunprime-c-lounge",
+"file": "sunprime-c-lounge/03",
+"url": "https://irp.cdn-website.com//d5de3710/dms3rep/multi/opt/IMGL3202-1920w.JPG",
+"page": "https://www.c-loungehotel.com/sunprime_clounge_hotel_gallery"
+},
+{
+"id": 167,
+"kind": "hotels",
+"slug": "sunprime-c-lounge",
+"file": "sunprime-c-lounge/04",
+"url": "https://irp.cdn-website.com//d5de3710/dms3rep/multi/opt/GRI02864-2-1920w.jpg",
+"page": "https://www.c-loungehotel.com/sunprime_clounge_hotel_gallery"
+},
+{
+"id": 168,
+"kind": "hotels",
+"slug": "sunprime-c-lounge",
+"file": "sunprime-c-lounge/05",
+"url": "https://irp.cdn-website.com//d5de3710/dms3rep/multi/opt/GRI02352-1920w.JPG",
+"page": "https://www.c-loungehotel.com/sunprime_clounge_hotel_gallery"
+},
+{
+"id": 169,
+"kind": "restaurants",
+"slug": "bi-lokma-restaurant",
+"file": "bi-lokma-restaurant/01",
+"url": "https://cdn.yemek.com/uploads/2015/09/bi-lokma.jpg",
+"page": "https://cdn.yemek.com/uploads/2015/09/bi-lokma.jpg"
+},
+{
+"id": 170,
+"kind": "restaurants",
+"slug": "bi-lokma-restaurant",
+"file": "bi-lokma-restaurant/02",
+"url": "https://cdn-europe.dugunbuketi.com/media/141308/conversions/bi-lokma-restaurant-4ZgpyV4-lg.jpg",
+"page": "https://cdn-europe.dugunbuketi.com/media/141308/conversions/bi-lokma-restaurant-4ZgpyV4-lg.jpg"
+},
+{
+"id": 171,
+"kind": "restaurants",
+"slug": "bi-lokma-restaurant",
+"file": "bi-lokma-restaurant/03",
+"url": "https://www.kasgezirehberi.com/content/images/neredeyenilir/restoran/bilokma/02.jpg",
+"page": "https://www.kasgezirehberi.com/content/images/neredeyenilir/restoran/bilokma/02.jpg"
+},
+{
+"id": 172,
+"kind": "restaurants",
+"slug": "bi-lokma-restaurant",
+"file": "bi-lokma-restaurant/04",
+"url": "https://mekanlar.com/img/img159/6015b87e5c8e7fa3c65d37b21a3c1981c29f6404_plc_4b0b17589e56ee420ed4d080a67414e6.jpg",
+"page": "https://mekanlar.com/mekan/bi-lokma-bahce-antalya-kas"
+},
+{
+"id": 173,
+"kind": "restaurants",
+"slug": "captain-pirate-restaurant-bar",
+"file": "captain-pirate-restaurant-bar/01",
+"url": "https://captainpiraterestaurant.com/wp-content/uploads/2023/10/DSC01188-scaled.jpeg",
+"page": "https://captainpiraterestaurant.com/"
+},
+{
+"id": 174,
+"kind": "restaurants",
+"slug": "captain-pirate-restaurant-bar",
+"file": "captain-pirate-restaurant-bar/03",
+"url": "https://captainpiraterestaurant.com/wp-content/uploads/2023/10/DSC01231-scaled.jpeg",
+"page": "https://captainpiraterestaurant.com/"
+},
+{
+"id": 175,
+"kind": "restaurants",
+"slug": "fatma-sultan-turk-mutfagi",
+"file": "fatma-sultan-turk-mutfagi/30",
+"url": "https://static.wixstatic.com/media/a7e2f3_91982efe38c04a30afb33e360083a3ca~mv2.jpg/v1/fill/w_640%2Ch_424%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/a7e2f3_91982efe38c04a30afb33e360083a3ca~mv2.jpg",
+"page": "https://www.fatmasultanrestaurant.com/"
+},
+{
+"id": 176,
+"kind": "restaurants",
+"slug": "fatma-sultan-turk-mutfagi",
+"file": "fatma-sultan-turk-mutfagi/32",
+"url": "https://static.wixstatic.com/media/a7e2f3_7962fbc8aff0461bb305fa7108c36fe8~mv2.jpg/v1/fill/w_640%2Ch_480%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/a7e2f3_7962fbc8aff0461bb305fa7108c36fe8~mv2.jpg",
+"page": "https://static.wixstatic.com/media/a7e2f3_7962fbc8aff0461bb305fa7108c36fe8~mv2.jpg/v1/fill/w_640%2Ch_480%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/a7e2f3_7962fbc8aff0461bb305fa7108c36fe8~mv2.jpg"
+},
+{
+"id": 177,
+"kind": "restaurants",
+"slug": "fatma-sultan-turk-mutfagi",
+"file": "fatma-sultan-turk-mutfagi/33",
+"url": "https://images.happycow.net/venues/1024/24/27/hcmp242752_1328156.jpeg",
+"page": "https://images.happycow.net/venues/1024/24/27/hcmp242752_1328156.jpeg"
+},
+{
+"id": 178,
+"kind": "restaurants",
+"slug": "guverte-restaurant-alanya",
+"file": "guverte-restaurant-alanya/31",
+"url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/25/4c/e4/3a/caption.jpg?h=1200&s=1&w=1200",
+"page": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/25/4c/e4/3a/caption.jpg?h=1200&s=1&w=1200"
+},
+{
+"id": 179,
+"kind": "restaurants",
+"slug": "kalamar-balik-lara",
+"file": "kalamar-balik-lara/02",
+"url": "https://www.kalamarbalik.com.tr/images/kalamar/gunluk_tazelik.webp",
+"page": "https://www.kalamarbalik.com.tr/"
+},
+{
+"id": 180,
+"kind": "restaurants",
+"slug": "kalamar-balik-lara",
+"file": "kalamar-balik-lara/04",
+"url": "https://www.kalamarbalik.com.tr/images/kalamar/one_cikan_lezzetler.webp",
+"page": "https://www.kalamarbalik.com.tr/"
+},
+{
+"id": 181,
+"kind": "restaurants",
+"slug": "kaleici-deli-divane",
+"file": "kaleici-deli-divane/01",
+"url": "https://www.delidivanekaleici.com/images/hakkimizda.jpg",
+"page": "https://www.delidivanekaleici.com/"
+},
+{
+"id": 182,
+"kind": "restaurants",
+"slug": "karma-side",
+"file": "karma-side/01",
+"url": "https://www.gault-millau.com.tr/wp-content/uploads/2025/01/karma-1.png",
+"page": "https://www.gault-millau.com.tr/en/karma-restaurant/"
+},
+{
+"id": 183,
+"kind": "restaurants",
+"slug": "korsan-fish-terrace",
+"file": "korsan-fish-terrace/01",
+"url": "https://www.korsankalkan.com/wp-content/uploads/2020/12/1-Korsan-Kalkan-Korsan-Fish-Terrace-Restaurant-small.jpg",
+"page": "https://www.korsankalkan.com/en/korsan-fish-terrace/"
+},
+{
+"id": 184,
+"kind": "restaurants",
+"slug": "korsan-meze",
+"file": "korsan-meze/01",
+"url": "https://www.korsankalkan.com/wp-content/uploads/2020/12/2-Korsan-Kalkan-Korsan-Meze-2011-3-Copy.jpg",
+"page": "https://www.korsankalkan.com/en/korsan-meze/"
+},
+{
+"id": 185,
+"kind": "restaurants",
+"slug": "mermerli-restaurant",
+"file": "mermerli-restaurant/41",
+"url": "https://cdn-europe.dugunbuketi.com/media/139256/conversions/mermerli-restaurant-3yoLaik-display.webp",
+"page": "https://cdn-europe.dugunbuketi.com/media/139256/conversions/mermerli-restaurant-3yoLaik-display.webp"
+},
+{
+"id": 186,
+"kind": "restaurants",
+"slug": "mermerli-restaurant",
+"file": "mermerli-restaurant/43",
+"url": "https://kaleicioldtown.com/Uploads/16eecd8a467a4e7b9477a3b8e2211aad.jpg",
+"page": "https://kaleicioldtown.com/Uploads/16eecd8a467a4e7b9477a3b8e2211aad.jpg"
+},
+{
+"id": 187,
+"kind": "restaurants",
+"slug": "oburus-momus",
+"file": "oburus-momus/01",
+"url": "https://www.oburus.com/momus/wp-content/uploads/2024/06/cover.jpg",
+"page": "https://www.oburus.com/momus/"
+},
+{
+"id": 188,
+"kind": "restaurants",
+"slug": "oburus-momus",
+"file": "oburus-momus/03",
+"url": "https://www.oburus.com/momus/wp-content/uploads/2024/06/410121067_18326991070103925_4340279911626338923_n.jpg",
+"page": "https://www.oburus.com/momus/"
+},
+{
+"id": 189,
+"kind": "restaurants",
+"slug": "vahap-usta-et-restaurant",
+"file": "vahap-usta-et-restaurant/30",
+"url": "https://nelerimeshur.com/media/vahap-usta-et-restaurant/mekan-1.jpeg",
+"page": "https://nelerimeshur.com/antalya/gezi-rehberi/romantik-mekanlar"
+},
+{
+"id": 190,
+"kind": "restaurants",
+"slug": "vahap-usta-et-restaurant",
+"file": "vahap-usta-et-restaurant/31",
+"url": "https://avatars.mds.yandex.net/get-neurolib-art/16401355/picture-AfIFSG1ja5ZBcTNdkx1J/orig",
+"page": "https://avatars.mds.yandex.net/get-neurolib-art/16401355/picture-AfIFSG1ja5ZBcTNdkx1J/orig"
+},
+{
+"id": 191,
+"kind": "restaurants",
+"slug": "vahap-usta-et-restaurant",
+"file": "vahap-usta-et-restaurant/32",
+"url": "https://coinventmediastorage.blob.core.windows.net/restaurant/b60624c921d6707a49b5c3e3b2edccb9cf43d25752ad6f5320823ab8cd0962bb",
+"page": "https://coinventmediastorage.blob.core.windows.net/restaurant/b60624c921d6707a49b5c3e3b2edccb9cf43d25752ad6f5320823ab8cd0962bb"
+},
+{
+"id": 192,
+"kind": "restaurants",
+"slug": "villa-okan-cafe-restaurant",
+"file": "villa-okan-cafe-restaurant/03",
+"url": "https://www.villaokan.com/sayfa/files/images/bg-11.jpg",
+"page": "https://www.villaokan.com/en/"
+},
+{
+"id": 193,
+"kind": "restaurants",
+"slug": "villa-okan-cafe-restaurant",
+"file": "villa-okan-cafe-restaurant/04",
+"url": "https://www.villaokan.com/sayfa/files/images/bg-12.jpg",
+"page": "https://www.villaokan.com/en/"
+},
+{
+"id": 194,
+"kind": "restaurants",
+"slug": "villa-okan-cafe-restaurant",
+"file": "villa-okan-cafe-restaurant/05",
+"url": "https://www.villaokan.com/sayfa/files/images/bg-13.jpg",
+"page": "https://www.villaokan.com/en/"
+},
+{
+"id": 195,
+"kind": "hotels",
+"slug": "acanthus-cennet-barut-collection",
+"file": "acanthus-cennet-barut-collection/01",
+"url": "https://api.baruthotelsgroup.com/uploads/menu_items/29139796-3005-a730-2206-afa2294c5b59/d2d6121a88f687026615c99fccbe1335.jpg",
+"page": "https://bayouacanthus.com/"
+},
+{
+"id": 196,
+"kind": "hotels",
+"slug": "acanthus-cennet-barut-collection",
+"file": "acanthus-cennet-barut-collection/02",
+"url": "https://api.baruthotelsgroup.com/uploads/pages/12e0c34a-ae65-1835-d76f-b7e7e66fa130/ef35f94bb84d0cd92b72bca5b3f137ac.jpeg",
+"page": "https://bayouacanthus.com/"
+},
+{
+"id": 197,
+"kind": "hotels",
+"slug": "acanthus-cennet-barut-collection",
+"file": "acanthus-cennet-barut-collection/03",
+"url": "https://bayouacanthus.com/img/ig-1.jpg",
+"page": "https://bayouacanthus.com/"
+},
+{
+"id": 198,
+"kind": "hotels",
+"slug": "acanthus-cennet-barut-collection",
+"file": "acanthus-cennet-barut-collection/04",
+"url": "https://bayouacanthus.com/img/ig-2.jpg",
+"page": "https://bayouacanthus.com/"
+},
+{
+"id": 199,
+"kind": "hotels",
+"slug": "acanthus-cennet-barut-collection",
+"file": "acanthus-cennet-barut-collection/05",
+"url": "https://bayouacanthus.com/img/ig-3.jpg",
+"page": "https://bayouacanthus.com/"
+},
+{
+"id": 200,
+"kind": "hotels",
+"slug": "ali-bey-club-manavgat",
+"file": "ali-bey-club-manavgat/41",
+"url": "https://www.fitnessfirst.de/sites/g/files/tbchtk381/files/styles/mobile_resize_width_only_600xauto_webp/public/2024-04/alibeyclub-manavgat-1000x667px.png.webp?itok=rTa2oxfu",
+"page": "https://www.fitnessfirst.de/sites/g/files/tbchtk381/files/styles/mobile_resize_width_only_600xauto_webp/public/2024-04/alibeyclub-manavgat-1000x667px.png.webp?itok=rTa2oxfu"
+},
+{
+"id": 201,
+"kind": "hotels",
+"slug": "ali-bey-club-manavgat",
+"file": "ali-bey-club-manavgat/42",
+"url": "https://content.tui.co.uk/adamtui/2023_2/28_15/f1895b16-3ff7-40c4-bc45-afb70101bfc8/ACC_038787_TUR_35_F2B01_WEBWebOriginalCompressed.jpg?i10c=img.resize%28width%3A1080%29%3Bimg.crop%28width%3A1080%2Cheight%3A608%29",
+"page": "https://content.tui.co.uk/adamtui/2023_2/28_15/f1895b16-3ff7-40c4-bc45-afb70101bfc8/ACC_038787_TUR_35_F2B01_WEBWebOriginalCompressed.jpg?i10c=img.resize%28width%3A1080%29%3Bimg.crop%28width%3A1080%2Cheight%3A608%29"
+},
+{
+"id": 202,
+"kind": "hotels",
+"slug": "akka-antedon",
+"file": "akka-antedon/41",
+"url": "https://cdn.akkahotels.com/Uploads/Cms/oda_4.jpg",
+"page": "https://cdn.akkahotels.com/Uploads/Cms/oda_4.jpg"
+},
+{
+"id": 203,
+"kind": "hotels",
+"slug": "akka-antedon",
+"file": "akka-antedon/42",
+"url": "https://www.reisebuero-bamberg.de/wp-content/uploads/2021/10/tuerkei-kemer-akka-antedon-die-wasserrutschen.jpg",
+"page": "https://www.reisebuero-bamberg.de/wp-content/uploads/2021/10/tuerkei-kemer-akka-antedon-die-wasserrutschen.jpg"
+},
+{
+"id": 204,
+"kind": "hotels",
+"slug": "akka-antedon",
+"file": "akka-antedon/43",
+"url": "https://cdn.akkahotels.com/Uploads/Cms/5e1a8803-kopya_10.jpg",
+"page": "https://cdn.akkahotels.com/Uploads/Cms/5e1a8803-kopya_10.jpg"
+},
+{
+"id": 205,
+"kind": "hotels",
+"slug": "akra-v",
+"file": "akra-v/01",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/0yxnlwto/akra-v-menu-list-card.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-v/about-us/"
+},
+{
+"id": 206,
+"kind": "hotels",
+"slug": "akra-v",
+"file": "akra-v/02",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/y01j1eyg/akra-v-mainpage-card.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-v/about-us/"
+},
+{
+"id": 207,
+"kind": "hotels",
+"slug": "akra-v",
+"file": "akra-v/03",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/4thpb1by/akrav-general-d.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-v/about-us/"
+},
+{
+"id": 208,
+"kind": "hotels",
+"slug": "akra-v",
+"file": "akra-v/04",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/0yxnlwto/akra-v-menu-list-card.jpg?format=webp&quality=85",
+"page": "https://www.akrahotels.com/en/hotels/akra-v/about-us/"
+},
+{
+"id": 209,
+"kind": "hotels",
+"slug": "arum-barut-collection",
+"file": "arum-barut-collection/04",
+"url": "https://api.baruthotelsgroup.com/uploads/pages/67225f93-49b0-97fd-c9c9-c57bf6fc983c/837363c7f0de2c03519ce6bccba30300.jpg",
+"page": "https://barutarum.com/en"
+},
+{
+"id": 210,
+"kind": "hotels",
+"slug": "arum-barut-collection",
+"file": "arum-barut-collection/05",
+"url": "https://api.baruthotelsgroup.com/uploads/pages/67225f93-49b0-97fd-c9c9-c57bf6fc983c/834ad9c3446dfcbe665bf218ce8582d1.jpg",
+"page": "https://barutarum.com/en"
+},
+{
+"id": 211,
+"kind": "hotels",
+"slug": "casa-sur-antalya",
+"file": "casa-sur-antalya/01",
+"url": "https://casasurantalya.com/wp-content/uploads/2021/01/design-bathtub-720x540.jpg",
+"page": "https://casasurantalya.com/"
+},
+{
+"id": 212,
+"kind": "hotels",
+"slug": "ela-excellence-resort-belek",
+"file": "ela-excellence-resort-belek/01",
+"url": "https://www.elahotels.com/media/1f3asfzz/ela-excellence-presidential-suit-anasayfa-card.jpg",
+"page": "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/"
+},
+{
+"id": 213,
+"kind": "hotels",
+"slug": "ela-excellence-resort-belek",
+"file": "ela-excellence-resort-belek/02",
+"url": "https://www.elahotels.com/media/e5pjpl1l/ela-excellence-belek-king-suit-image.jpg",
+"page": "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/"
+},
+{
+"id": 214,
+"kind": "hotels",
+"slug": "ela-excellence-resort-belek",
+"file": "ela-excellence-resort-belek/03",
+"url": "https://www.elahotels.com/media/rtxhsmhs/ela-excellence-belek-ela-palace-image.jpg",
+"page": "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/"
+},
+{
+"id": 215,
+"kind": "hotels",
+"slug": "ela-excellence-resort-belek",
+"file": "ela-excellence-resort-belek/04",
+"url": "https://www.elahotels.com/media/ikfdznfz/ela-excellence-belek-sultam-palace-image.jpg",
+"page": "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/"
+},
+{
+"id": 216,
+"kind": "hotels",
+"slug": "ela-excellence-resort-belek",
+"file": "ela-excellence-resort-belek/05",
+"url": "https://www.elahotels.com/media/3aihkh1u/ela-excellence-family-corner-suit-ana-sayfa-card2.jpg",
+"page": "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/"
+},
+{
+"id": 217,
+"kind": "hotels",
+"slug": "hampton-by-hilton-antalya-airport",
+"file": "hampton-by-hilton-antalya-airport/01",
+"url": "https://www.hilton.com/im/en/AYTAAHX/20368678/hero-shot-night-1.jpg?impolicy=crop&cw=4500&ch=2519&gravity=NorthWest&xposition=0&yposition=240&rw=768&rh=430",
+"page": "https://www.hilton.com/en/hotels/aytaahx-hampton-antalya-airport/"
+},
+{
+"id": 218,
+"kind": "hotels",
+"slug": "hampton-by-hilton-antalya-airport",
+"file": "hampton-by-hilton-antalya-airport/02",
+"url": "https://www.hilton.com/im/en/AYTAAHX/20368941/super-king-room-2.jpg?impolicy=crop&cw=3827&ch=2143&gravity=NorthWest&xposition=586&yposition=0&rw=768&rh=430",
+"page": "https://www.hilton.com/en/hotels/aytaahx-hampton-antalya-airport/"
+},
+{
+"id": 219,
+"kind": "hotels",
+"slug": "hampton-by-hilton-antalya-airport",
+"file": "hampton-by-hilton-antalya-airport/03",
+"url": "https://www.hilton.com/im/en/AYTAAHX/20368429/king-studio-6.jpg?impolicy=crop&cw=4500&ch=2519&gravity=NorthWest&xposition=0&yposition=240&rw=768&rh=430",
+"page": "https://www.hilton.com/en/hotels/aytaahx-hampton-antalya-airport/"
+},
+{
+"id": 220,
+"kind": "hotels",
+"slug": "hampton-by-hilton-antalya-airport",
+"file": "hampton-by-hilton-antalya-airport/04",
+"url": "https://www.hilton.com/im/en/AYTAAHX/20368787/twin-room-1.jpg?impolicy=crop&cw=3827&ch=2143&gravity=NorthWest&xposition=586&yposition=0&rw=768&rh=430",
+"page": "https://www.hilton.com/en/hotels/aytaahx-hampton-antalya-airport/"
+},
+{
+"id": 221,
+"kind": "hotels",
+"slug": "hampton-by-hilton-antalya-airport",
+"file": "hampton-by-hilton-antalya-airport/05",
+"url": "https://www.hilton.com/im/en/AYTAAHX/20368647/buffet-4.jpg?impolicy=crop&cw=4498&ch=2518&gravity=NorthWest&xposition=0&yposition=240&rw=768&rh=430",
+"page": "https://www.hilton.com/en/hotels/aytaahx-hampton-antalya-airport/"
+},
+{
+"id": 222,
+"kind": "hotels",
+"slug": "hideaway-hotel",
+"file": "hideaway-hotel/01",
+"url": "https://www.hotelhideaway.com/wp-content/uploads/2025/12/DSC02883-HDR-4.jpg.webp",
+"page": "https://www.hotelhideaway.com/"
+},
+{
+"id": 223,
+"kind": "hotels",
+"slug": "hideaway-hotel",
+"file": "hideaway-hotel/02",
+"url": "https://www.hotelhideaway.com/wp-content/uploads/2025/12/DSC02883-HDR-4-770x513.jpg.webp",
+"page": "https://www.hotelhideaway.com/"
+},
+{
+"id": 224,
+"kind": "hotels",
+"slug": "hideaway-hotel",
+"file": "hideaway-hotel/03",
+"url": "https://www.hotelhideaway.com/wp-content/uploads/2025/12/DSC07398-770x513.jpg.webp",
+"page": "https://www.hotelhideaway.com/"
+},
+{
+"id": 225,
+"kind": "hotels",
+"slug": "hideaway-hotel",
+"file": "hideaway-hotel/04",
+"url": "https://www.hotelhideaway.com/wp-content/uploads/2025/12/DSC03041-770x513.jpg.webp",
+"page": "https://www.hotelhideaway.com/"
+},
+{
+"id": 226,
+"kind": "hotels",
+"slug": "hideaway-hotel",
+"file": "hideaway-hotel/05",
+"url": "https://www.hotelhideaway.com/wp-content/uploads/2025/12/DSC02642-HDR-6-770x513.jpg.webp",
+"page": "https://www.hotelhideaway.com/"
+},
+{
+"id": 227,
+"kind": "hotels",
+"slug": "kaya-belek",
+"file": "kaya-belek/01",
+"url": "https://kayahotels.com/cms/hotels/kaya-belek-2027/kapak.jpg",
+"page": "https://www.kayahotels.com/en/oteller/kaya-belek"
+},
+{
+"id": 228,
+"kind": "hotels",
+"slug": "kaya-belek",
+"file": "kaya-belek/03",
+"url": "https://www.kayahotels.com/cms/hotels/kaya-belek-2027/kapak.jpg",
+"page": "https://www.kayahotels.com/en/oteller/kaya-belek"
+},
+{
+"id": 229,
+"kind": "hotels",
+"slug": "kaya-side",
+"file": "kaya-side/01",
+"url": "https://kayahotels.com/wp-content/uploads/2025/10/kaya-side-general-view-1.gcvmo-2.webp",
+"page": "https://www.kayahotels.com/en/oteller/kaya-side"
+},
+{
+"id": 230,
+"kind": "hotels",
+"slug": "kaya-side",
+"file": "kaya-side/03",
+"url": "https://www.kayahotels.com/_next/image?url=https%3A%2F%2Fkayahotels.com%2Fwp-content%2Fuploads%2F2025%2F10%2Fkaya-side-general-view-1.gcvmo-2.webp&w=3840&q=75",
+"page": "https://www.kayahotels.com/en/oteller/kaya-side"
+},
+{
+"id": 231,
+"kind": "hotels",
+"slug": "kaya-side",
+"file": "kaya-side/04",
+"url": "https://www.kayahotels.com/_next/image?url=https%3A%2F%2Fkayahotels.com%2Fwp-content%2Fuploads%2F2025%2F10%2Fkaya-side-general-view-2.s7i08.webp&w=3840&q=75",
+"page": "https://www.kayahotels.com/en/oteller/kaya-side"
+},
+{
+"id": 232,
+"kind": "hotels",
+"slug": "kaya-side",
+"file": "kaya-side/05",
+"url": "https://www.kayahotels.com/_next/image?url=https%3A%2F%2Fkayahotels.com%2Fwp-content%2Fuploads%2F2025%2F10%2Fkaya-side-general-view-3.zvoqs_.webp&w=3840&q=75",
+"page": "https://www.kayahotels.com/en/oteller/kaya-side"
+},
+{
+"id": 233,
+"kind": "hotels",
+"slug": "limak-arcadia-sport-resort",
+"file": "limak-arcadia-sport-resort/02",
+"url": "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/2_GENELALAN-1920w.jpg",
+"page": "https://www.limakhotels.com/arcadia"
+},
+{
+"id": 234,
+"kind": "hotels",
+"slug": "limak-arcadia-sport-resort",
+"file": "limak-arcadia-sport-resort/03",
+"url": "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/KAPALIHAVUZ-1920w.jpg",
+"page": "https://www.limakhotels.com/arcadia"
+},
+{
+"id": 235,
+"kind": "hotels",
+"slug": "limak-arcadia-sport-resort",
+"file": "limak-arcadia-sport-resort/04",
+"url": "https://irp.cdn-website.com//11191c87/dms3rep/multi/opt/8_GENELALAN-1920w.jpg",
+"page": "https://www.limakhotels.com/arcadia"
+},
+{
+"id": 236,
+"kind": "hotels",
+"slug": "limak-arcadia-sport-resort",
+"file": "limak-arcadia-sport-resort/05",
+"url": "https://irp.cdn-website.com//11191c87/dms3rep/multi/opt/7_GENELALAN-1920w.jpg",
+"page": "https://www.limakhotels.com/arcadia"
+},
+{
+"id": 237,
+"kind": "hotels",
+"slug": "maxx-royal-belek-golf-resort",
+"file": "maxx-royal-belek-golf-resort/02",
+"url": "https://www.maxxroyal.com/media/0qlmertu/maxx-royal-contact.jpg?width=1024&height=768",
+"page": "https://www.maxxroyal.com/contact"
+},
+{
+"id": 238,
+"kind": "hotels",
+"slug": "miracle-resort-hotel",
+"file": "miracle-resort-hotel/01",
+"url": "https://miraclehotel.com/img/slider/miracle-resort-hotel-havuz-bina.jpg",
+"page": "https://miraclehotel.com/en/"
+},
+{
+"id": 239,
+"kind": "hotels",
+"slug": "miracle-resort-hotel",
+"file": "miracle-resort-hotel/02",
+"url": "https://miraclehotel.com/img/slider/miracle-resort-hotel-live-the-miracle.jpg",
+"page": "https://miraclehotel.com/en/"
+},
+{
+"id": 240,
+"kind": "hotels",
+"slug": "ng-phaselis-bay",
+"file": "ng-phaselis-bay/03",
+"url": "https://ngphaselisbay.com/media/crvp5qq2/ngp-aquapark-01.jpg",
+"page": "https://ngphaselisbay.com/en/gallery-album/"
+},
+{
+"id": 241,
+"kind": "hotels",
+"slug": "ng-phaselis-bay",
+"file": "ng-phaselis-bay/04",
+"url": "https://ngphaselisbay.com/media/ywrdo1ch/ngp-aquapark-02.jpg",
+"page": "https://ngphaselisbay.com/en/gallery-album/"
+},
+{
+"id": 242,
+"kind": "hotels",
+"slug": "ng-phaselis-bay",
+"file": "ng-phaselis-bay/05",
+"url": "https://ngphaselisbay.com/media/lsob4kgw/ngp-aquapark-03.jpg",
+"page": "https://ngphaselisbay.com/en/gallery-album/"
+},
+{
+"id": 243,
+"kind": "hotels",
+"slug": "paloma-orenda",
+"file": "paloma-orenda/01",
+"url": "https://www.palomahotels.com/Content/imgUpload/16-10-2026-15-07-45orenda-videokapak-1920x1080.jpg",
+"page": "https://www.palomahotels.com/en/paloma-orenda"
+},
+{
+"id": 244,
+"kind": "hotels",
+"slug": "paloma-orenda",
+"file": "paloma-orenda/03",
+"url": "https://www.palomahotels.com/Content/imgUpload/12-20-2020-5-50-27-PM10-6-2020-1-19-55-pmorenda-index1.jpg",
+"page": "https://www.palomahotels.com/en/paloma-orenda"
+},
+{
+"id": 245,
+"kind": "hotels",
+"slug": "paloma-orenda",
+"file": "paloma-orenda/05",
+"url": "https://www.palomahotels.com/Content/imgUpload/10-13-2020-6-19-27-PMorendalocations.jpg",
+"page": "https://www.palomahotels.com/en/contact"
+},
+{
+"id": 246,
+"kind": "hotels",
+"slug": "paloma-perissia",
+"file": "paloma-perissia/02",
+"url": "https://www.palomahotels.com/Content/imgUpload/12-20-2020-7-12-55-PM10-9-2020-10-51-06-amperissiaindexlobby.jpg",
+"page": "https://www.palomahotels.com/en/paloma-perissia"
+},
+{
+"id": 247,
+"kind": "hotels",
+"slug": "papillon-ayscha",
+"file": "papillon-ayscha/01",
+"url": "https://papillon.com.tr/wp-content/uploads/2025/06/Papillon-Ayscha-Inspire-Drone-2-scaled.jpg",
+"page": "https://papillon.com.tr/en/papillon-hotels-6/"
+},
+{
+"id": 248,
+"kind": "hotels",
+"slug": "papillon-ayscha",
+"file": "papillon-ayscha/02",
+"url": "https://papillon.com.tr/wp-content/uploads/2025/06/Papillon-Ayscha-Aktivite-Yoga-Pilates-02-scaled.jpg",
+"page": "https://papillon.com.tr/en/papillon-hotels-6/"
+},
+{
+"id": 249,
+"kind": "hotels",
+"slug": "papillon-ayscha",
+"file": "papillon-ayscha/04",
+"url": "https://papillon.com.tr/wp-content/uploads/2025/06/Papillon-Zeugma-Drone-04-1201x800.jpg",
+"page": "https://papillon.com.tr/en/papillon-hotels-6/"
+},
+{
+"id": 250,
+"kind": "hotels",
+"slug": "pine-beach-belek",
+"file": "pine-beach-belek/04",
+"url": "https://www.pinebeach.com.tr/media/images/pine-beach-kus-bakisi.jpg",
+"page": "https://www.pinebeach.com.tr/en"
+},
+{
+"id": 251,
+"kind": "hotels",
+"slug": "pine-beach-belek",
+"file": "pine-beach-belek/05",
+"url": "https://www.pinebeach.com.tr/media/images/honeymoon-vacation.jpg",
+"page": "https://www.pinebeach.com.tr/en"
+},
+{
+"id": 252,
+"kind": "hotels",
+"slug": "royal-wings-hotel",
+"file": "royal-wings-hotel/01",
+"url": "https://cdn.woxxtech.com/httpsroyalwingshotel_com/media/group-110-1785228058549.webp",
+"page": "https://www.royalwingshotel.com/en"
+},
+{
+"id": 253,
+"kind": "hotels",
+"slug": "sherwood-exclusive-kemer",
+"file": "sherwood-exclusive-kemer/01",
+"url": "https://www.sherwoodhotels.com.tr/media/iogbsuso/sherwood-exlusive-kemer-banner.jpg",
+"page": "https://www.sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-kemer/"
+},
+{
+"id": 254,
+"kind": "hotels",
+"slug": "sherwood-exclusive-kemer",
+"file": "sherwood-exclusive-kemer/02",
+"url": "https://www.sherwoodhotels.com.tr/media/o5yg2egk/sherwood-exclusive-kemer-standar-oda-list-card.jpg?width=900&format=webp&quality=75",
+"page": "https://www.sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-kemer/"
+},
+{
+"id": 255,
+"kind": "hotels",
+"slug": "sherwood-exclusive-kemer",
+"file": "sherwood-exclusive-kemer/03",
+"url": "https://www.sherwoodhotels.com.tr/media/ofldbacm/sherwood-exclusive-kemer-deluxe-oda-list-card.jpg?width=900&format=webp&quality=75",
+"page": "https://www.sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-kemer/"
+},
+{
+"id": 256,
+"kind": "hotels",
+"slug": "sherwood-exclusive-kemer",
+"file": "sherwood-exclusive-kemer/04",
+"url": "https://www.sherwoodhotels.com.tr/media/jtnlv5ub/sherwood-exclusive-kemer-lagoon-oda-list-card.jpg?width=900&format=webp&quality=75",
+"page": "https://www.sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-kemer/"
+},
+{
+"id": 257,
+"kind": "hotels",
+"slug": "sherwood-exclusive-kemer",
+"file": "sherwood-exclusive-kemer/05",
+"url": "https://www.sherwoodhotels.com.tr/media/3uilvcl5/sherwood-exclusive-kemer-engelli-oda-list-card.jpg?width=900&format=webp&quality=75",
+"page": "https://www.sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-kemer/"
+},
+{
+"id": 258,
+"kind": "hotels",
+"slug": "side-star-elegance",
+"file": "side-star-elegance/06",
+"url": "https://www.sidestarhotels.com/storage/rooms/January2026/vl4aMJxBeZgn3ZYwuSXV-medium.webp",
+"page": "https://travel-antalya.com/hotels/side-star-elegance/"
+},
+{
+"id": 259,
+"kind": "hotels",
+"slug": "the-land-of-legends-kingdom-hotel",
+"file": "the-land-of-legends-kingdom-hotel/01",
+"url": "https://cdn.legendsdxp.com/cdn-cgi/image/width=2000,quality=75,format=auto,fit=scale-down/img/01a0cdd8-3312-72e6-b149-6db51f10a4ab/orig/source.webp",
+"page": "https://www.thelandoflegends.com/en/hotels/kingdom-hotel"
+},
+{
+"id": 260,
+"kind": "hotels",
+"slug": "the-land-of-legends-kingdom-hotel",
+"file": "the-land-of-legends-kingdom-hotel/02",
+"url": "https://cdn.legendsdxp.com/cdn-cgi/image/width=2000,quality=75,format=auto,fit=scale-down/img/01a0cde7-f311-717a-a422-29cde7bef908/orig/source.webp",
+"page": "https://www.thelandoflegends.com/en/hotels/kingdom-hotel"
+},
+{
+"id": 261,
+"kind": "hotels",
+"slug": "the-land-of-legends-kingdom-hotel",
+"file": "the-land-of-legends-kingdom-hotel/03",
+"url": "https://cdn.legendsdxp.com/cdn-cgi/image/width=2000,quality=75,format=auto,fit=scale-down/img/01a0cde8-d5b1-7423-9fa5-c807f7e68649/orig/source.webp",
+"page": "https://www.thelandoflegends.com/en/hotels/kingdom-hotel"
+},
+{
+"id": 262,
+"kind": "hotels",
+"slug": "the-land-of-legends-kingdom-hotel",
+"file": "the-land-of-legends-kingdom-hotel/04",
+"url": "https://cdn.legendsdxp.com/cdn-cgi/image/width=2000,quality=75,format=auto,fit=scale-down/img/01a0cde8-bb78-70cb-8090-8342b19cae9d/orig/source.webp",
+"page": "https://www.thelandoflegends.com/en/hotels/kingdom-hotel"
+},
+{
+"id": 263,
+"kind": "hotels",
+"slug": "the-land-of-legends-kingdom-hotel",
+"file": "the-land-of-legends-kingdom-hotel/05",
+"url": "https://cdn.legendsdxp.com/cdn-cgi/image/width=2000,quality=75,format=auto,fit=scale-down/img/01a0cde8-f678-7458-aad4-d9bf57d6cc08/orig/source.webp",
+"page": "https://www.thelandoflegends.com/en/hotels/kingdom-hotel"
+},
+{
+"id": 264,
+"kind": "hotels",
+"slug": "the-marmara-antalya",
+"file": "the-marmara-antalya/01",
+"url": "https://www.themarmarahotels.com/media/0ddjxjdl/the-marmara-antalya-oteller-list-card2.jpg",
+"page": "https://www.themarmarahotels.com/en/hotels/the-marmara-antalya"
+},
+{
+"id": 265,
+"kind": "hotels",
+"slug": "the-marmara-antalya",
+"file": "the-marmara-antalya/02",
+"url": "https://www.themarmarahotels.com/media/avbpxusd/the-marmara-antalya-side-menu-1-1.jpg?format=webp&quality=75",
+"page": "https://www.themarmarahotels.com/en/hotels/the-marmara-antalya"
+},
+{
+"id": 266,
+"kind": "hotels",
+"slug": "the-marmara-antalya",
+"file": "the-marmara-antalya/03",
+"url": "https://www.themarmarahotels.com/media/2jjfbfe3/the-marmara-gha-pop-up-image.jpg",
+"page": "https://www.themarmarahotels.com/en/hotels/the-marmara-antalya"
+},
+{
+"id": 267,
+"kind": "hotels",
+"slug": "the-marmara-antalya",
+"file": "the-marmara-antalya/05",
+"url": "https://www.themarmarahotels.com/media/kouctyby/the-marmara-antalya-anasayfa-banner.jpg",
+"page": "https://www.themarmarahotels.com/en/hotels/the-marmara-antalya"
+},
+{
+"id": 268,
+"kind": "hotels",
+"slug": "titanic-deluxe-lara",
+"file": "titanic-deluxe-lara/05",
+"url": "https://image-tc.galaxy.tf/wijpeg-6fll4hsx9oc0ib7n39avn9hs2/titanic-deluxe-lara-standart-sea-2_standard.jpg?crop=107%2C0%2C1707%2C1280&height=600&width=728",
+"page": "https://www.titanic.com.tr/titanic-deluxe-lara"
+},
+{
+"id": 269,
+"kind": "hotels",
+"slug": "trendy-aspendos-beach",
+"file": "trendy-aspendos-beach/01",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/10/Trendy-Aspendos-Beach-Hava-26-Orta_Boyut-2.webp",
+"page": "https://trendy.com.tr/en/trendy-aspendos-beach/"
+},
+{
+"id": 270,
+"kind": "hotels",
+"slug": "trendy-palm-beach",
+"file": "trendy-palm-beach/02",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/10/Trendy-Palm-Beach-Hava-12_Orta-Boyut.webp",
+"page": "https://trendy.com.tr/en/galeri/"
+},
+{
+"id": 271,
+"kind": "hotels",
+"slug": "trendy-palm-beach",
+"file": "trendy-palm-beach/04",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/10/Trendy-Side-Beach-Hava-01_Orta-Boyut.webp",
+"page": "https://trendy.com.tr/en/trendy-palm-beach/"
+},
+{
+"id": 272,
+"kind": "hotels",
+"slug": "trendy-palm-beach",
+"file": "trendy-palm-beach/05",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/09/Trendy-Verbena-Beach-Cabana-05_Orta-Boyut.jpg",
+"page": "https://trendy.com.tr/en/galeri/"
+},
+{
+"id": 273,
+"kind": "hotels",
+"slug": "xanadu-resort-belek",
+"file": "xanadu-resort-belek/30",
+"url": "https://datacfstatic.merlinx.pl/WEZY/IMG/983/b958c5a61086eabe397e51237e3bb6288fcd06f8aaea425ab8854f9831a8d5e1.webp",
+"page": "https://fly.pl/wycieczka/turcja%2Cbelek%2Cc/xanadu-resort/"
+},
+{
+"id": 274,
+"kind": "hotels",
+"slug": "xanadu-resort-belek",
+"file": "xanadu-resort-belek/31",
+"url": "https://a.loveholidays.com/hotels/7889/835dc61e4b8ab364cac51537cef25911d0f5776f.jpg",
+"page": "https://a.loveholidays.com/hotels/7889/835dc61e4b8ab364cac51537cef25911d0f5776f.jpg"
+},
+{
+"id": 275,
+"kind": "hotels",
+"slug": "xanadu-resort-belek",
+"file": "xanadu-resort-belek/32",
+"url": "https://assets.sunshine.co.uk/m/5436758f9a6f5a12/Xanadu-Resort-General-view-10",
+"page": "https://assets.sunshine.co.uk/m/5436758f9a6f5a12/Xanadu-Resort-General-view-10"
+},
+{
+"id": 276,
+"kind": "hotels",
+"slug": "xanadu-resort-belek",
+"file": "xanadu-resort-belek/33",
+"url": "https://ejh-web-prod-images.s3-eu-west-1.amazonaws.com/TRAN0060_Xanadu_Resort_Hotel/Large/TRAN0060_11.jpg",
+"page": "https://ejh-web-prod-images.s3-eu-west-1.amazonaws.com/TRAN0060_Xanadu_Resort_Hotel/Large/TRAN0060_11.jpg"
+},
+{
+"id": 277,
+"kind": "restaurants",
+"slug": "alanya-kale-muhtarin-yeri",
+"file": "alanya-kale-muhtarin-yeri/02",
+"url": "https://www.alanyakalemuhtarinyeri.com/wp-content/uploads/2020/12/1-8763.png",
+"page": "https://www.alanyakalemuhtarinyeri.com/"
+},
+{
+"id": 278,
+"kind": "restaurants",
+"slug": "alanya-kale-muhtarin-yeri",
+"file": "alanya-kale-muhtarin-yeri/03",
+"url": "https://www.alanyakalemuhtarinyeri.com/wp-content/uploads/2023/02/GDH2Artbccoard-1-697x1024.png",
+"page": "https://www.alanyakalemuhtarinyeri.com/"
+},
+{
+"id": 279,
+"kind": "restaurants",
+"slug": "alanya-kale-muhtarin-yeri",
+"file": "alanya-kale-muhtarin-yeri/04",
+"url": "https://www.alanyakalemuhtarinyeri.com/wp-content/uploads/2023/02/xcv-697x1024.png",
+"page": "https://www.alanyakalemuhtarinyeri.com/"
+},
+{
+"id": 280,
+"kind": "restaurants",
+"slug": "balamir-cafe-beldibi",
+"file": "balamir-cafe-beldibi/01",
+"url": "https://www.balamircafe.com/public/uploads/home/about-story.jpg",
+"page": "https://www.balamircafe.com/"
+},
+{
+"id": 281,
+"kind": "restaurants",
+"slug": "balamir-cafe-beldibi",
+"file": "balamir-cafe-beldibi/02",
+"url": "https://www.balamircafe.com/public/uploads/home/gallery-1.jpg",
+"page": "https://www.balamircafe.com/"
+},
+{
+"id": 282,
+"kind": "restaurants",
+"slug": "balamir-cafe-beldibi",
+"file": "balamir-cafe-beldibi/03",
+"url": "https://www.balamircafe.com/public/uploads/home/gallery-2.jpg",
+"page": "https://www.balamircafe.com/"
+},
+{
+"id": 283,
+"kind": "restaurants",
+"slug": "balamir-cafe-beldibi",
+"file": "balamir-cafe-beldibi/04",
+"url": "https://www.balamircafe.com/public/uploads/home/gallery-3.jpg",
+"page": "https://www.balamircafe.com/"
+},
+{
+"id": 284,
+"kind": "restaurants",
+"slug": "etna-fish-house-kas",
+"file": "etna-fish-house-kas/01",
+"url": "https://etnafishhouse.com/images/etna-fish-house-kas-balik-restorani.webp",
+"page": "https://etnafishhouse.com/en/"
+},
+{
+"id": 285,
+"kind": "restaurants",
+"slug": "etna-fish-house-kas",
+"file": "etna-fish-house-kas/02",
+"url": "https://etnafishhouse.com/images/etna-fish-house-kas-karisik-deniz-urunleri-tepsisi.jpg",
+"page": "https://etnafishhouse.com/en/galeri/"
+},
+{
+"id": 286,
+"kind": "restaurants",
+"slug": "etna-fish-house-kas",
+"file": "etna-fish-house-kas/03",
+"url": "https://etnafishhouse.com/images/etna-fish-house-kas-izgara-ahtapot-tas-kapta.jpg",
+"page": "https://etnafishhouse.com/en/galeri/"
+},
+{
+"id": 287,
+"kind": "restaurants",
+"slug": "etna-fish-house-kas",
+"file": "etna-fish-house-kas/04",
+"url": "https://etnafishhouse.com/images/kas-ahtapot-guvec-etna-fish-house.webp",
+"page": "https://etnafishhouse.com/en/galeri/"
+},
+{
+"id": 288,
+"kind": "restaurants",
+"slug": "etna-fish-house-kas",
+"file": "etna-fish-house-kas/05",
+"url": "https://etnafishhouse.com/images/kas-ahtapot-salatasi-etna-fish-house.webp",
+"page": "https://etnafishhouse.com/en/galeri/"
+},
+{
+"id": 289,
+"kind": "restaurants",
+"slug": "hawaii-restaurant-bar-side",
+"file": "hawaii-restaurant-bar-side/01",
+"url": "https://hawaiirestaurantbar.com/static/img/hawaii-restoran.jpg",
+"page": "https://hawaiirestaurantbar.com/"
+},
+{
+"id": 290,
+"kind": "restaurants",
+"slug": "hawaii-restaurant-bar-side",
+"file": "hawaii-restaurant-bar-side/02",
+"url": "https://hawaiirestaurantbar.com/media/menu_items/halka_sogan.jpg",
+"page": "https://hawaiirestaurantbar.com/"
+},
+{
+"id": 291,
+"kind": "restaurants",
+"slug": "hawaii-restaurant-bar-side",
+"file": "hawaii-restaurant-bar-side/03",
+"url": "https://hawaiirestaurantbar.com/media/menu_items/20250719_144842.jpg",
+"page": "https://hawaiirestaurantbar.com/"
+},
+{
+"id": 292,
+"kind": "restaurants",
+"slug": "hawaii-restaurant-bar-side",
+"file": "hawaii-restaurant-bar-side/04",
+"url": "https://hawaiirestaurantbar.com/media/menu_items/IMG-20240907-WA0007.jpg",
+"page": "https://hawaiirestaurantbar.com/"
+},
+{
+"id": 293,
+"kind": "restaurants",
+"slug": "hawaii-restaurant-bar-side",
+"file": "hawaii-restaurant-bar-side/05",
+"url": "https://hawaiirestaurantbar.com/media/menu_items/dji_mimo_20250521_215448_0_1747854452124_photo_xtNBDr8.jpg",
+"page": "https://hawaiirestaurantbar.com/"
+},
+{
+"id": 294,
+"kind": "restaurants",
+"slug": "kozz-liman-ocakbasi-konyaalti",
+"file": "kozz-liman-ocakbasi-konyaalti/01",
+"url": "https://kozzliman.com/og/kozz-liman-paylasim.jpg",
+"page": "https://kozzliman.com/"
+},
+{
+"id": 295,
+"kind": "restaurants",
+"slug": "kozz-liman-ocakbasi-konyaalti",
+"file": "kozz-liman-ocakbasi-konyaalti/04",
+"url": "https://kozzliman.com/uploads/gallery/c8a8ef67-51de-459d-8fae-2bf27c845838.webp",
+"page": "https://kozzliman.com/"
+},
+{
+"id": 296,
+"kind": "restaurants",
+"slug": "kozz-liman-ocakbasi-konyaalti",
+"file": "kozz-liman-ocakbasi-konyaalti/05",
+"url": "https://kozzliman.com/uploads/gallery/bc1acebe-dc6a-4366-9d18-8d71fb661395.webp",
+"page": "https://kozzliman.com/"
+},
+{
+"id": 297,
+"kind": "restaurants",
+"slug": "lara-balik-isiklar",
+"file": "lara-balik-isiklar/40",
+"url": "https://avatars.mds.yandex.net/get-altay/13604236/2a00000191f0f5609f5eadc5467624d2e857/XXL_height",
+"page": "https://yandex.com.tr/maps/org/lara_balik/1228145546/"
+},
+{
+"id": 298,
+"kind": "restaurants",
+"slug": "lara-balik-isiklar",
+"file": "lara-balik-isiklar/41",
+"url": "https://imagedelivery.net/zoXpF7NA9PJGSgF8n4OxPQ/7870fe56-5714-48b8-9ef3-9d5ebbaa3200/public",
+"page": "https://imagedelivery.net/zoXpF7NA9PJGSgF8n4OxPQ/7870fe56-5714-48b8-9ef3-9d5ebbaa3200/public"
+},
+{
+"id": 299,
+"kind": "restaurants",
+"slug": "lara-balik-isiklar",
+"file": "lara-balik-isiklar/42",
+"url": "https://citioapp.com/_next/image?q=70&url=https%3A%2F%2Fimagedelivery.net%2FzoXpF7NA9PJGSgF8n4OxPQ%2F29c23518-cd06-40ca-0b45-b30ebf458600%2Fpublic&w=1920",
+"page": "https://citioapp.com/_next/image?q=70&url=https%3A%2F%2Fimagedelivery.net%2FzoXpF7NA9PJGSgF8n4OxPQ%2F29c23518-cd06-40ca-0b45-b30ebf458600%2Fpublic&w=1920"
+},
+{
+"id": 300,
+"kind": "restaurants",
+"slug": "lara-balik-isiklar",
+"file": "lara-balik-isiklar/43",
+"url": "https://cdn.odarama.com/wp-content/uploads/2024/10/Lara-Balik-Isiklar8.jpg",
+"page": "https://cdn.odarama.com/wp-content/uploads/2024/10/Lara-Balik-Isiklar8.jpg"
+},
+{
+"id": 301,
+"kind": "restaurants",
+"slug": "mykorini-the-land-of-legends",
+"file": "mykorini-the-land-of-legends/04",
+"url": "https://cdn.prod.website-files.com/687a32f187eb859bda6cfe03/6a709b296e84f41b9bc58c67_6957ad5c8b3ef802b03b9732_POP%2520UPS%2520WEB.png",
+"page": "https://www.mykorini.com/antalya/home"
+},
+{
+"id": 302,
+"kind": "restaurants",
+"slug": "mykorini-the-land-of-legends",
+"file": "mykorini-the-land-of-legends/05",
+"url": "https://cdn.prod.website-files.com/687a32f187eb859bda6cfe03/6a7086abc4df8435ad576e2d_6910d7de80000e674aa82bff_1.jpeg",
+"page": "https://www.mykorini.com/antalya/home"
+},
+{
+"id": 303,
+"kind": "restaurants",
+"slug": "piazzetta-italiana-belek",
+"file": "piazzetta-italiana-belek/01",
+"url": "https://piazzettaitaliana.com/images/coverBg.jpg",
+"page": "https://piazzettaitaliana.com/"
+},
+{
+"id": 304,
+"kind": "restaurants",
+"slug": "simge-kitchen-cirali",
+"file": "simge-kitchen-cirali/30",
+"url": "https://static.wixstatic.com/media/dd92ce_0a3f4a02d86f4b4f9649a41bf15d9ac0~mv2.png/v1/fill/w_600%2Ch_399%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/dd92ce_0a3f4a02d86f4b4f9649a41bf15d9ac0~mv2.png",
+"page": "https://www.simgekitchen.com/"
+},
+{
+"id": 305,
+"kind": "restaurants",
+"slug": "simge-kitchen-cirali",
+"file": "simge-kitchen-cirali/32",
+"url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/58/45/64/caption.jpg?h=1100&s=1&w=1100",
+"page": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/58/45/64/caption.jpg?h=1100&s=1&w=1100"
+},
+{
+"id": 306,
+"kind": "restaurants",
+"slug": "sira-meze-arasicak",
+"file": "sira-meze-arasicak/01",
+"url": "https://siramezearasicak.com/assets/img/gallery/konyaalti-sofra.jpg",
+"page": "https://siramezearasicak.com/index-en.html"
+},
+{
+"id": 307,
+"kind": "restaurants",
+"slug": "sira-meze-arasicak",
+"file": "sira-meze-arasicak/02",
+"url": "https://siramezearasicak.com/assets/img/gallery/lara-ic-mekan-1.jpg",
+"page": "https://siramezearasicak.com/index-en.html"
+},
+{
+"id": 308,
+"kind": "restaurants",
+"slug": "sira-meze-arasicak",
+"file": "sira-meze-arasicak/03",
+"url": "https://siramezearasicak.com/assets/img/gallery/lara-servis.jpg",
+"page": "https://siramezearasicak.com/index-en.html"
+},
+{
+"id": 309,
+"kind": "restaurants",
+"slug": "sira-meze-arasicak",
+"file": "sira-meze-arasicak/04",
+"url": "https://siramezearasicak.com/assets/img/gallery/lara-ic-mekan-2.jpg",
+"page": "https://siramezearasicak.com/index-en.html"
+},
+{
+"id": 310,
+"kind": "restaurants",
+"slug": "sira-meze-arasicak",
+"file": "sira-meze-arasicak/05",
+"url": "https://siramezearasicak.com/assets/img/gallery/lara-ates.jpg",
+"page": "https://siramezearasicak.com/index-en.html"
+},
+{
+"id": 311,
+"kind": "restaurants",
+"slug": "sirali-kebap-antalya",
+"file": "sirali-kebap-antalya/03",
+"url": "https://www.siralikebap.com/wp-content/uploads/2025/10/left-2-2-1024x683.jpg",
+"page": "https://www.siralikebap.com/"
+},
+{
+"id": 312,
+"kind": "restaurants",
+"slug": "sirali-kebap-antalya",
+"file": "sirali-kebap-antalya/04",
+"url": "https://www.siralikebap.com/wp-content/uploads/2022/10/slider_4-1500x550.jpg",
+"page": "https://www.siralikebap.com/"
+},
+{
+"id": 313,
+"kind": "restaurants",
+"slug": "sirali-kebap-antalya",
+"file": "sirali-kebap-antalya/05",
+"url": "https://www.siralikebap.com/wp-content/uploads/2022/10/slider_5-1500x550.jpg",
+"page": "https://www.siralikebap.com/"
+},
+{
+"id": 314,
+"kind": "restaurants",
+"slug": "taskapi-lara",
+"file": "taskapi-lara/01",
+"url": "https://static.wixstatic.com/media/08a3a8_5ea6e8d80e3d4861939001d58313d330~mv2.jpg",
+"page": "https://www.taskapilara.com/"
+},
+{
+"id": 315,
+"kind": "restaurants",
+"slug": "taskapi-lara",
+"file": "taskapi-lara/02",
+"url": "https://static.wixstatic.com/media/08a3a8_a6734471da914bb996687182f5a718e7~mv2.jpg",
+"page": "https://www.taskapilara.com/"
+},
+{
+"id": 316,
+"kind": "restaurants",
+"slug": "the-rabbit-hole-beycik",
+"file": "the-rabbit-hole-beycik/02",
+"url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/57/29/3b/suite-with-sea-view-balcony.jpg?h=-1&s=1&w=1200",
+"page": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/57/29/3b/suite-with-sea-view-balcony.jpg?h=-1&s=1&w=1200"
+},
+{
+"id": 317,
+"kind": "restaurants",
+"slug": "vanilla-lounge",
+"file": "vanilla-lounge/01",
+"url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1900&auto=format&fit=crop",
+"page": "https://vanillaantalya.com/"
+},
+{
+"id": 318,
+"kind": "restaurants",
+"slug": "vanilla-lounge",
+"file": "vanilla-lounge/02",
+"url": "https://vanillaantalya.com/uploads/0a6f745227bb5c5f.webp",
+"page": "https://vanillaantalya.com/"
+},
+{
+"id": 319,
+"kind": "restaurants",
+"slug": "vanilla-lounge",
+"file": "vanilla-lounge/03",
+"url": "https://vanillaantalya.com/uploads/d6915e4cbc1a6200.webp",
+"page": "https://vanillaantalya.com/"
+},
+{
+"id": 320,
+"kind": "restaurants",
+"slug": "vanilla-lounge",
+"file": "vanilla-lounge/04",
+"url": "https://vanillaantalya.com/uploads/d2960cdc2311eab8.webp",
+"page": "https://vanillaantalya.com/"
+},
+{
+"id": 321,
+"kind": "restaurants",
+"slug": "vanilla-lounge",
+"file": "vanilla-lounge/05",
+"url": "https://vanillaantalya.com/uploads/0972b1575ca945b4.webp",
+"page": "https://vanillaantalya.com/"
+},
+{
+"id": 322,
+"kind": "restaurants",
+"slug": "zula-side",
+"file": "zula-side/02",
+"url": "https://www.zulaside.com/admin/public/uploads/topics/17443693648924.jpg",
+"page": "https://www.zulaside.com/"
+},
+{
+"id": 323,
+"kind": "restaurants",
+"slug": "zula-side",
+"file": "zula-side/03",
+"url": "https://www.zulaside.com/images/about.jpg",
+"page": "https://www.zulaside.com/"
+},
+{
+"id": 324,
+"kind": "restaurants",
+"slug": "zula-side",
+"file": "zula-side/04",
+"url": "https://www.zulaside.com/images/our-ingredients-image.png",
+"page": "https://www.zulaside.com/"
+},
+{
+"id": 325,
+"kind": "golf",
+"slug": "antalya-golf-club",
+"file": "antalya-golf-club/30",
+"url": "https://www.tgf.org.tr/Images/sahalar/big/antalya-golf-club--10.jpg",
+"page": "https://www.tgf.org.tr/en/fields/antalya-golf-club-"
+},
+{
+"id": 326,
+"kind": "golf",
+"slug": "antalya-golf-club",
+"file": "antalya-golf-club/31",
+"url": "https://golfenturquie.fr/images/golf/4_antalya-golf-club_4.jpg",
+"page": "https://golfenturquie.fr/images/golf/4_antalya-golf-club_4.jpg"
+},
+{
+"id": 327,
+"kind": "golf",
+"slug": "carya-golf-club",
+"file": "carya-golf-club/01",
+"url": "https://www.caryagolf.com/media/td2ozrhm/regnumcarya_carya_golf_club-08-min-min-min.jpg",
+"page": "https://www.caryagolf.com/en/"
+},
+{
+"id": 328,
+"kind": "golf",
+"slug": "carya-golf-club",
+"file": "carya-golf-club/02",
+"url": "https://www.caryagolf.com/media/i22if3eb/regnumcarya_carya_golf_club-51-min-min-1-min.jpg",
+"page": "https://www.caryagolf.com/en/"
+},
+{
+"id": 329,
+"kind": "golf",
+"slug": "carya-golf-club",
+"file": "carya-golf-club/03",
+"url": "https://www.caryagolf.com/media/h5xhquzf/carya-golf-club-3-min-min-min.jpg",
+"page": "https://www.caryagolf.com/en/"
+},
+{
+"id": 330,
+"kind": "golf",
+"slug": "carya-golf-club",
+"file": "carya-golf-club/04",
+"url": "https://www.caryagolf.com/media/bg2k140w/carya-golf-club26-min-min-min.jpg",
+"page": "https://www.caryagolf.com/en/"
+},
+{
+"id": 331,
+"kind": "golf",
+"slug": "carya-golf-club",
+"file": "carya-golf-club/05",
+"url": "https://www.caryagolf.com/media/bysjrvup/carya-golf-course-1-tee-min-min-min.jpg",
+"page": "https://www.caryagolf.com/en/"
+},
+{
+"id": 332,
+"kind": "golf",
+"slug": "cornelia-golf-club",
+"file": "cornelia-golf-club/02",
+"url": "https://www.corneliaresort.com/uploads/640px/Hole-27-Lakes-about.jpg",
+"page": "https://www.corneliaresort.com/EN/Cornelia-Golf-Club/about-course"
+},
+{
+"id": 333,
+"kind": "hotels",
+"slug": "lara-barut-collection",
+"file": "lara-barut-collection/01",
+"url": "https://api.baruthotelsgroup.com/uploads/menu_items/bc01e1af-5b5c-b5d4-9726-634e5cdf6502/958b50a096ce14d6a319310de5621678.jpg",
+"page": "https://bayoulara.com/en"
+},
+{
+"id": 334,
+"kind": "hotels",
+"slug": "lara-barut-collection",
+"file": "lara-barut-collection/02",
+"url": "https://api.baruthotelsgroup.com/uploads/pages/dc47548a-093b-fd5f-8172-0ef5bd8db218/a467522d8202f59966a90ec8e98003a1.jpg",
+"page": "https://bayoulara.com/en"
+},
+{
+"id": 335,
+"kind": "hotels",
+"slug": "lara-barut-collection",
+"file": "lara-barut-collection/03",
+"url": "https://api.baruthotelsgroup.com/uploads/menu_items/83a68105-487b-edfa-53a6-75b89ca86cb5/d2d6121a88f687026615c99fccbe1335.jpg",
+"page": "https://bayoulara.com/en"
+},
+{
+"id": 336,
+"kind": "hotels",
+"slug": "lara-barut-collection",
+"file": "lara-barut-collection/04",
+"url": "https://api.baruthotelsgroup.com/uploads/menu_items/e226fabe-a1f4-e6a5-3fc0-27cadc97e361/4578213346f123a5f9ce3b64a04d0713.jpg",
+"page": "https://bayoulara.com/en"
+},
+{
+"id": 337,
+"kind": "hotels",
+"slug": "lara-barut-collection",
+"file": "lara-barut-collection/05",
+"url": "https://api.baruthotelsgroup.com/uploads/menu_items/b94259a2-23ea-cb2c-c75e-a00ad6849423/a7839bececdd23f40650bb3e98207ad0.jpg",
+"page": "https://bayoulara.com/en"
+},
+{
+"id": 338,
+"kind": "events",
+"slug": "antalya-piano-festival",
+"file": "antalya-piano-festival/01",
+"url": "https://apf.com.tr/wp-content/uploads/2026/11/piano_next.jpeg",
+"page": "https://apf.com.tr/progam/"
+},
+{
+"id": 339,
+"kind": "events",
+"slug": "antalya-piano-festival",
+"file": "antalya-piano-festival/03",
+"url": "https://apf.com.tr/wp-content/uploads/2026/11/anna_malikova.jpeg",
+"page": "https://apf.com.tr/progam/"
+},
+{
+"id": 340,
+"kind": "events",
+"slug": "antalya-piano-festival",
+"file": "antalya-piano-festival/04",
+"url": "https://apf.com.tr/wp-content/uploads/2026/11/duo_fidelis.jpeg",
+"page": "https://apf.com.tr/progam/"
+},
+{
+"id": 341,
+"kind": "events",
+"slug": "antalya-piano-festival",
+"file": "antalya-piano-festival/05",
+"url": "https://apf.com.tr/wp-content/uploads/2026/11/hugues_leclere.jpeg",
+"page": "https://apf.com.tr/progam/"
+},
+{
+"id": 342,
+"kind": "events",
+"slug": "pinar-fidan-stand-up-2026-12-05-konyaalti",
+"file": "pinar-fidan-stand-up-2026-12-05-konyaalti/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pinar-fidan-stand-up-20253617267070cd7b86b214139ac1a41c0d33f486e.jpg",
+"page": "https://biletinial.com/tr-tr/TIYATRO/pinar-fidan-stand-up-modasahne"
+},
+{
+"id": 343,
+"kind": "events",
+"slug": "ozgur-turhan-yepyenisi-2026-12-10-konyaalti",
+"file": "ozgur-turhan-yepyenisi-2026-12-10-konyaalti/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozgur-turhan-yepyenisi-2026130175056babb6b85a98147238ce997fcc8092e0f.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/ozgur-turhan-yepyenisi"
+},
+{
+"id": 344,
+"kind": "events",
+"slug": "bir-delinin-hatira-defteri-2026-12-14-konyaalti",
+"file": "bir-delinin-hatira-defteri-2026-12-14-konyaalti/01",
+"url": "https://cdn.bubilet.com.tr/cdn-cgi/image/format%3Dauto%2Cwidth%3D3840%2Cquality%3D80/https%3A/cdn.bubilet.com.tr/files/Etkinlik/bir-delinin-hatira-defteri-erdal-besikcioglu-32091.jpeg",
+"page": "https://www.bubilet.com.tr/ankara/etkinlik/bir-delinin-hatira-defteri-erdal-besikcioglu"
+},
+{
+"id": 345,
+"kind": "events",
+"slug": "bir-delinin-hatira-defteri-2026-12-14-konyaalti",
+"file": "bir-delinin-hatira-defteri-2026-12-14-konyaalti/02",
+"url": "https://www.biletimgo.com/images/bir-delinin-hatira-defteri-1800-seansi-5MUO0T.jpeg",
+"page": "https://www.biletimgo.com/images/bir-delinin-hatira-defteri-1800-seansi-5MUO0T.jpeg"
+},
+{
+"id": 346,
+"kind": "events",
+"slug": "bir-delinin-hatira-defteri-2026-12-14-konyaalti",
+"file": "bir-delinin-hatira-defteri-2026-12-14-konyaalti/03",
+"url": "https://tiyatronline.com/isDosyalar/2016/10/25/bir-delinin-hatira-defteri-dostl_00LSC5Jl1K.jpg",
+"page": "https://tiyatronline.com/isDosyalar/2016/10/25/bir-delinin-hatira-defteri-dostl_00LSC5Jl1K.jpg"
+},
+{
+"id": 347,
+"kind": "events",
+"slug": "bir-delinin-hatira-defteri-2026-12-14-konyaalti",
+"file": "bir-delinin-hatira-defteri-2026-12-14-konyaalti/04",
+"url": "https://cdn.bubilet.com.tr/cdn-cgi/image/format%3Dauto%2Cwidth%3D3840%2Cquality%3D80/https%3A/cdn.bubilet.com.tr/files/Etkinlik/-bir-delinin-hatira-defteri--57238.jpg",
+"page": "https://cdn.bubilet.com.tr/cdn-cgi/image/format%3Dauto%2Cwidth%3D3840%2Cquality%3D80/https%3A/cdn.bubilet.com.tr/files/Etkinlik/-bir-delinin-hatira-defteri--57238.jpg"
+},
+{
+"id": 348,
+"kind": "events",
+"slug": "morkomedyen-stand-up-2026-12-14-muratpasa",
+"file": "morkomedyen-stand-up-2026-12-14-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/morkomedyen-stand-up-2026515174733de703e5bfd064e94b182e81450b82a03.jpg",
+"page": "https://biletinial.com/en-tr/tiyatro/morkomedyen"
+},
+{
+"id": 349,
+"kind": "events",
+"slug": "musti-kusti-stand-up-2026-12-14-alanya",
+"file": "musti-kusti-stand-up-2026-12-14-alanya/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/musti-kusti-stand-up-yeni-gosteri-202641202735c5ba9d166ba14d25a04fc642d8128cc0.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/musti-kusti-stand-up-yeni-gosteri"
+},
+{
+"id": 350,
+"kind": "events",
+"slug": "shirley-valentine-2026-12-15-konyaalti",
+"file": "shirley-valentine-2026-12-15-konyaalti/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/shirley-valentine-sumru-yavrucuk-2025101513416bbf8212a192145a9a8b0a74b8089b01a.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/shirley-valetine-ozkyorg?cinemaBranchId=17215"
+},
+{
+"id": 351,
+"kind": "events",
+"slug": "shirley-valentine-2026-12-15-konyaalti",
+"file": "shirley-valentine-2026-12-15-konyaalti/02",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/79ff526812c8439d8e7e4ff3665414b8.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/shirley-valetine-ozkyorg?cinemaBranchId=17215"
+},
+{
+"id": 352,
+"kind": "events",
+"slug": "shirley-valentine-2026-12-15-konyaalti",
+"file": "shirley-valentine-2026-12-15-konyaalti/03",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/753756df65174f009cdcb1a08be51241.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/shirley-valetine-ozkyorg?cinemaBranchId=17215"
+},
+{
+"id": 353,
+"kind": "events",
+"slug": "lumera-trio-sezen-aksu-sarkilari-2026-12-16-muratpasa",
+"file": "lumera-trio-sezen-aksu-sarkilari-2026-12-16-muratpasa/02",
+"url": "https://www.biletix.com/static/images/live/event/eventimages/5W963-lumerabu26.png",
+"page": "https://www.biletix.com/etkinlik/59O21/TURKIYE/en/lumera-trio-sezen-aksu-sarkilari-16-12-2026-antalya"
+},
+{
+"id": 354,
+"kind": "events",
+"slug": "lumera-trio-sezen-aksu-sarkilari-2026-12-16-muratpasa",
+"file": "lumera-trio-sezen-aksu-sarkilari-2026-12-16-muratpasa/03",
+"url": "https://www.biletix.com/static/images/live/event/eventimages/wide/5W963-lumerabu26wde.avif",
+"page": "https://www.biletix.com/etkinlik/59O21/TURKIYE/en/lumera-trio-sezen-aksu-sarkilari-16-12-2026-antalya"
+},
+{
+"id": 355,
+"kind": "events",
+"slug": "furkan-halici-konseri-2026-12-17-muratpasa",
+"file": "furkan-halici-konseri-2026-12-17-muratpasa/01",
+"url": "https://cdn.bubilet.com.tr/cdn-cgi/image/format%3Dauto%2Cwidth%3D1200%2Cquality%3D95/https%3A/cdn.bubilet.com.tr/files/Etkinlik/furkan-halici-konseri--51935.JPEG",
+"page": "https://www.bubilet.com.tr/izmir/etkinlik/furkan-halici-konseri-"
+},
+{
+"id": 356,
+"kind": "events",
+"slug": "anlatanadam-stand-up-2026-12-18-konyaalti",
+"file": "anlatanadam-stand-up-2026-12-18-konyaalti/01",
+"url": "https://cdn.bubilet.com.tr/cdn-cgi/image/format%3Dauto%2Cwidth%3D1200%2Cquality%3D100/https%3A/cdn.bubilet.com.tr/files/Etkinlik/anlatanadam-stand-up-special-43278.jpg",
+"page": "https://www.bubilet.com.tr/istanbul/etkinlik/anlatanadam-stand-up-special?srsltid=AfmBOopx7rsOiZZRPlm1k3Xlu-kVkwLlQ8V9KclFze6v_E9i5wk3zAsK"
+},
+{
+"id": 357,
+"kind": "events",
+"slug": "anlatanadam-stand-up-2026-12-18-konyaalti",
+"file": "anlatanadam-stand-up-2026-12-18-konyaalti/04",
+"url": "https://antalyagundemcomtr.teimg.com/crop/1280x720/antalyagundem-com-tr/uploads/2025/09/anlatanadam-3.jpg",
+"page": "https://antalyagundemcomtr.teimg.com/crop/1280x720/antalyagundem-com-tr/uploads/2025/09/anlatanadam-3.jpg"
+},
+{
+"id": 358,
+"kind": "events",
+"slug": "brucknerin-gorkemli-dunyasi-2026-12-18-muratpasa",
+"file": "brucknerin-gorkemli-dunyasi-2026-12-18-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/brucknerin-gorkemli-dunyasi-antalya-devlet-senfoni-orkestrasi-20269251718424585e29d13464bd0b955eea7ec860c09.jpg",
+"page": "https://biletinial.com/tr-tr/muzik/brucknerin-gorkemli-dunyasi-antalya-devlet-senfoni-orkestrasi?cinemaBranchId=700"
+},
+{
+"id": 359,
+"kind": "events",
+"slug": "ogun-sanlisoy-konseri-2026-12-18-muratpasa",
+"file": "ogun-sanlisoy-konseri-2026-12-18-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/1e1aa35e4e8d459090c8f96a49fff692.jpg",
+"page": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/1e1aa35e4e8d459090c8f96a49fff692.jpg"
+},
+{
+"id": 360,
+"kind": "events",
+"slug": "ogun-sanlisoy-konseri-2026-12-18-muratpasa",
+"file": "ogun-sanlisoy-konseri-2026-12-18-muratpasa/02",
+"url": "https://cdn.bubilet.com.tr/cdn-cgi/image/format%3Dauto%2Cwidth%3D3840%2Cquality%3D80/https%3A/cdn.bubilet.com.tr/files/Etkinlik/ogun-sanlisoy--81188.jpeg",
+"page": "https://www.bubilet.com.tr/istanbul/etkinlik/ogun-sanlisoy-"
+},
+{
+"id": 361,
+"kind": "events",
+"slug": "ogun-sanlisoy-konseri-2026-12-18-muratpasa",
+"file": "ogun-sanlisoy-konseri-2026-12-18-muratpasa/03",
+"url": "https://ogunsanlisoy.com.tr/images/photos/g%C4%B1t_album/g%C4%B1t_4.webp",
+"page": "https://ogunsanlisoy.com.tr/images/photos/g%C4%B1t_album/g%C4%B1t_4.webp"
+},
+{
+"id": 362,
+"kind": "events",
+"slug": "ogun-sanlisoy-konseri-2026-12-18-muratpasa",
+"file": "ogun-sanlisoy-konseri-2026-12-18-muratpasa/04",
+"url": "https://staticws.biletix.com/static/images/live/event/eventimages/4OTK2_ogun_2025bu.jpg",
+"page": "https://staticws.biletix.com/static/images/live/event/eventimages/4OTK2_ogun_2025bu.jpg"
+},
+{
+"id": 363,
+"kind": "events",
+"slug": "dogru-kaynana-nasil-secilir-2026-12-25-muratpasa",
+"file": "dogru-kaynana-nasil-secilir-2026-12-25-muratpasa/01",
+"url": "https://cdn.bubilet.com.tr/cdn-cgi/image/width%3D1200%2Cquality%3D100/files/Etkinlik/dogru-kaynana-nasil-secilir-odullu-stand-up--86004.png",
+"page": "https://www.bubilet.com.tr/gaziantep/etkinlik/dogru-kaynana-nasil-secilir-odullu-stand-up-"
+},
+{
+"id": 364,
+"kind": "events",
+"slug": "buyuk-afrika-sirki-2026-12-27-konyaalti",
+"file": "buyuk-afrika-sirki-2026-12-27-konyaalti/01",
+"url": "https://grpstat.com/DealImages/G-xefnv153/gsteri4353_600-400.jpg",
+"page": "https://m.grupanya.com/istanbul/firsat/buyuk-afrika-sirki-istanbul-gosteri-bileti"
+},
+{
+"id": 365,
+"kind": "events",
+"slug": "megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti",
+"file": "megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti/01",
+"url": "https://irp.cdn-website.com/7d6c3314/dms3rep/multi/c67a1d96-1763-4ec7-a46d-5a81f7470c65_1080x1350---Erkan-Gu-leryu-z-y-lbas-----25-eylu-l-2026-megasaray-westbeach-2.v2.0000000.jpg",
+"page": "https://www.megasarayhotels.com/new-year-event-antalya"
+},
+{
+"id": 366,
+"kind": "events",
+"slug": "megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti",
+"file": "megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti/02",
+"url": "https://irp.cdn-website.com/7d6c3314/dms3rep/multi/opt/megasarayhotels_opengraph-1920w.jpg",
+"page": "https://www.megasarayhotels.com/new-year-event-antalya"
+},
+{
+"id": 367,
+"kind": "events",
+"slug": "ahududu-2027-01-04-muratpasa",
+"file": "ahududu-2027-01-04-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ahududu-20258281310466d4abe874cc47779b326b2dd909bd95.png",
+"page": "https://biletinial.com/tr-tr/tiyatro/ahududu-ss"
+},
+{
+"id": 368,
+"kind": "events",
+"slug": "ahududu-2027-01-04-muratpasa",
+"file": "ahududu-2027-01-04-muratpasa/02",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/0408d2f081e841ea862570b36b7c55ed.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/ahududu-ss"
+},
+{
+"id": 369,
+"kind": "events",
+"slug": "ahududu-2027-01-04-muratpasa",
+"file": "ahududu-2027-01-04-muratpasa/03",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/49ae0f3d6d924c1ba2ac8f8f36cad5ca.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/ahududu-ss"
+},
+{
+"id": 370,
+"kind": "events",
+"slug": "ahududu-2027-01-04-muratpasa",
+"file": "ahududu-2027-01-04-muratpasa/04",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/b189daa20f724c0ea93c0b2e53258bda.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/ahududu-ss"
+},
+{
+"id": 371,
+"kind": "events",
+"slug": "ahududu-2027-01-04-muratpasa",
+"file": "ahududu-2027-01-04-muratpasa/05",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/86715e49d4dd4113973dbea7d2810bb0.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/ahududu-ss"
+},
+{
+"id": 372,
+"kind": "events",
+"slug": "ben-fidel-2027-01-08-konyaalti",
+"file": "ben-fidel-2027-01-08-konyaalti/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-fidel-202652316315308c497048d0747e38d0f900291ca770b.jpeg",
+"page": "https://biletinial.com/tr-tr/tiyatro/ben-fidel"
+},
+{
+"id": 373,
+"kind": "events",
+"slug": "ben-fidel-2027-01-08-konyaalti",
+"file": "ben-fidel-2027-01-08-konyaalti/04",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/fdb79a54-3163-428b-9de1-f0bda3ca7c8d.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/ben-fidel"
+},
+{
+"id": 374,
+"kind": "events",
+"slug": "dogudan-batiya-senfonik-renkler-2027-01-08-muratpasa",
+"file": "dogudan-batiya-senfonik-renkler-2027-01-08-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogudan-batiya-senfonik-renkler-2026111714835a8e9714a19e47338567b6372a860575.jpg",
+"page": "https://biletinial.com/tr-tr/muzik/dogudan-batiya-senfonik-renkler"
+},
+{
+"id": 375,
+"kind": "events",
+"slug": "kuyucakli-yusuf-2027-01-14-konyaalti",
+"file": "kuyucakli-yusuf-2027-01-14-konyaalti/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kuyucakli-yusuf-entropi-sirius-2026121142310f54b78416beb4091b964921143eb8626.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius"
+},
+{
+"id": 376,
+"kind": "events",
+"slug": "iki-basyapit-unutulmaz-bir-gece-2027-01-15-muratpasa",
+"file": "iki-basyapit-unutulmaz-bir-gece-2027-01-15-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/iki-basyapit-unutulmaz-bir-gece-20261130152441e1e5d511d1b54e73b8d8b05419187fca.jpg",
+"page": "https://biletinial.com/tr-tr/muzik/iki-basyapit-unutulmaz-bir-gece-adso?cinemaBranchId=700"
+},
+{
+"id": 377,
+"kind": "events",
+"slug": "bengi-apak-buyulu-degil-2027-01-17-muratpasa",
+"file": "bengi-apak-buyulu-degil-2027-01-17-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bengi-apak-stand-up-20268249339fef2a8abe9b340bb9d7d5059ae904524.jpg",
+"page": "https://biletinial.com/tr-tr/theatre/bengi-apak-stand-up"
+},
+{
+"id": 378,
+"kind": "events",
+"slug": "bengi-apak-buyulu-degil-2027-01-17-muratpasa",
+"file": "bengi-apak-buyulu-degil-2027-01-17-muratpasa/02",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/44339/Kapak-49f0c2e463a24843869dcca6a22f3db6.jpg",
+"page": "https://biletinial.com/tr-tr/theatre/bengi-apak-stand-up"
+},
+{
+"id": 379,
+"kind": "events",
+"slug": "22-ocak-konseri-2027-01-22-muratpasa",
+"file": "22-ocak-konseri-2027-01-22-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/22-ocak-konseri-antalya-devlet-senfoni-orkestrasi-20261130152500065b5ba2e3742cb8f4e052334a1155c.jpg",
+"page": "https://biletinial.com/tr-tr/muzik/22-ocak-konseri-antalya-devlet-senfoni-orkestrasi"
+},
+{
+"id": 380,
+"kind": "events",
+"slug": "tut-elimden-rovni-2027-01-24-konyaalti",
+"file": "tut-elimden-rovni-2027-01-24-konyaalti/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/tut-elimden-rovni-f-prd-2026101913175444f4e376ef094322a408b56fac4bb074.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/tut-elimden-rovni-tiyatro?cinemaBranchId=17215"
+},
+{
+"id": 381,
+"kind": "events",
+"slug": "olunce-ara-2027-01-26-muratpasa",
+"file": "olunce-ara-2027-01-26-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olunce-ara-202612113285269ebd5429aef47bcb75967b8a693d3ac.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/olunce-ara"
+},
+{
+"id": 382,
+"kind": "events",
+"slug": "ali-congun-adliye-cayi-2027-01-27-muratpasa",
+"file": "ali-congun-adliye-cayi-2027-01-27-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ali-congun-adliye-cayi-stand-up-20261125165231a6af01ad87b64a7086a57fa88b573856.jpg",
+"page": "https://biletinial.com/en-tr/theatre/ali-congun-adliye-cayi-stand-up"
+},
+{
+"id": 383,
+"kind": "events",
+"slug": "29-ocak-konseri-2027-01-29-muratpasa",
+"file": "29-ocak-konseri-2027-01-29-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/29-ocak-konseri-antalya-devlet-senfoni-orkestrasi-202611301528222bb0cdc80b2440c6ac4865c070f8b485.jpg",
+"page": "https://biletinial.com/tr-tr/muzik/29-ocak-konseri-antalya-devlet-senfoni-orkestrasi?cinemaBranchId=700"
+},
+{
+"id": 384,
+"kind": "events",
+"slug": "mavi-gri-konseri-2027-01-29-muratpasa",
+"file": "mavi-gri-konseri-2027-01-29-muratpasa/02",
+"url": "https://i.scdn.co/image/ab6761610000e5eb1861ed0dc2cc3a26c47c32c8",
+"page": "https://i.scdn.co/image/ab6761610000e5eb1861ed0dc2cc3a26c47c32c8"
+},
+{
+"id": 385,
+"kind": "events",
+"slug": "mavi-gri-konseri-2027-01-29-muratpasa",
+"file": "mavi-gri-konseri-2027-01-29-muratpasa/03",
+"url": "https://www.baridahotels.com/isparta/images/barida_63ffa4046ef72.jpg",
+"page": "https://www.baridahotels.com/isparta/images/barida_63ffa4046ef72.jpg"
+},
+{
+"id": 386,
+"kind": "events",
+"slug": "mavi-gri-konseri-2027-01-29-muratpasa",
+"file": "mavi-gri-konseri-2027-01-29-muratpasa/04",
+"url": "https://cdn.iticket.com.tr/artist/poster/ggYKWgbSYjWkcDJhgBM5f8OMI2oTCwxSeueV23Po.jpg",
+"page": "https://cdn.iticket.com.tr/artist/poster/ggYKWgbSYjWkcDJhgBM5f8OMI2oTCwxSeueV23Po.jpg"
+},
+{
+"id": 387,
+"kind": "events",
+"slug": "sergen-deveci-ketenpere-olan-2027-01-29-konyaalti",
+"file": "sergen-deveci-ketenpere-olan-2027-01-29-konyaalti/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sergen-deveci-ketenpere-olan-stand-up-2026224135447e39c29d2175e4aa2bd49e02d79d9e25c.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/sergen-deveci-ketenpere-olan-stand-up"
+},
+{
+"id": 388,
+"kind": "events",
+"slug": "sergen-deveci-ketenpere-olan-2027-01-29-konyaalti",
+"file": "sergen-deveci-ketenpere-olan-2027-01-29-konyaalti/03",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/People/9e21e9a0f78c483e8e33f6130f2014a0.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/sergen-deveci-ketenpere-olan-stand-up"
+},
+{
+"id": 390,
+"kind": "events",
+"slug": "haybeden-gercekustu-ask-2027-01-31-konyaalti",
+"file": "haybeden-gercekustu-ask-2027-01-31-konyaalti/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/haybeden-gercekustu-ask-kyb-202512181429315cb18e77826340278a36865e75d6d492.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/haybeden-gercekustu-ask-kyb"
+},
+{
+"id": 391,
+"kind": "events",
+"slug": "yaramazlar-sirki-cocuk-tiyatrosu-2027-01-31-konyaalti",
+"file": "yaramazlar-sirki-cocuk-tiyatrosu-2027-01-31-konyaalti/01",
+"url": "https://grpstat.com/DealImages/G-kajufq5t/oyun5382_600-400.jpg",
+"page": "https://www.grupanya.com/istanbul/firsat/yaramazlar-sirki-tiyatro-oyunu-bilet"
+},
+{
+"id": 392,
+"kind": "events",
+"slug": "yaramazlar-sirki-cocuk-tiyatrosu-2027-01-31-konyaalti",
+"file": "yaramazlar-sirki-cocuk-tiyatrosu-2027-01-31-konyaalti/02",
+"url": "https://erzincannetcom.teimg.com/erzincannet-com/uploads/2023/12/tiyatro-3.jpg",
+"page": "https://erzincannetcom.teimg.com/erzincannet-com/uploads/2023/12/tiyatro-3.jpg"
+},
+{
+"id": 393,
+"kind": "events",
+"slug": "kocamin-karisi-2027-02-25-muratpasa",
+"file": "kocamin-karisi-2027-02-25-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kocamin-karisi-tiyatro-oyunu-20269815312a546d2b4da3e44c586a353a6fec4838a.jpg",
+"page": "https://biletinial.com/en-tr/tiyatro/kocamin-karisi-tiyatro-oyunu"
+},
+{
+"id": 394,
+"kind": "events",
+"slug": "kocamin-karisi-2027-02-25-muratpasa",
+"file": "kocamin-karisi-2027-02-25-muratpasa/02",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/ab45bf41dfba43af8d22dbe3ebc912f1.jpg",
+"page": "https://biletinial.com/en-tr/tiyatro/kocamin-karisi-tiyatro-oyunu"
+},
+{
+"id": 395,
+"kind": "events",
+"slug": "kocamin-karisi-2027-02-25-muratpasa",
+"file": "kocamin-karisi-2027-02-25-muratpasa/03",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/a3f30f492622497f85c50d5c9e722195.jpg",
+"page": "https://biletinial.com/en-tr/tiyatro/kocamin-karisi-tiyatro-oyunu"
+},
+{
+"id": 396,
+"kind": "events",
+"slug": "kocamin-karisi-2027-02-25-muratpasa",
+"file": "kocamin-karisi-2027-02-25-muratpasa/04",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/536bfb6c810d40b29f3fbd477f63d242.jpg",
+"page": "https://biletinial.com/en-tr/tiyatro/kocamin-karisi-tiyatro-oyunu"
+},
+{
+"id": 397,
+"kind": "events",
+"slug": "kocamin-karisi-2027-02-25-muratpasa",
+"file": "kocamin-karisi-2027-02-25-muratpasa/05",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/5151cb1185e4470cb32446e75f5c620c.jpg",
+"page": "https://biletinial.com/en-tr/tiyatro/kocamin-karisi-tiyatro-oyunu"
+},
+{
+"id": 398,
+"kind": "events",
+"slug": "olaganustu-bir-gece-2027-02-26-muratpasa",
+"file": "olaganustu-bir-gece-2027-02-26-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olaganustu-bir-gece-202651619482554a3b287ac9f4476abd2dae6becab8ee.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece"
+},
+{
+"id": 399,
+"kind": "events",
+"slug": "olaganustu-bir-gece-2027-02-26-muratpasa",
+"file": "olaganustu-bir-gece-2027-02-26-muratpasa/02",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/f2977acbbfa14f9a9e0b606af361269f.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece"
+},
+{
+"id": 400,
+"kind": "events",
+"slug": "olaganustu-bir-gece-2027-02-26-muratpasa",
+"file": "olaganustu-bir-gece-2027-02-26-muratpasa/03",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/f16088e645754c49bc354767d94a0e93.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece"
+},
+{
+"id": 401,
+"kind": "events",
+"slug": "olaganustu-bir-gece-2027-02-26-muratpasa",
+"file": "olaganustu-bir-gece-2027-02-26-muratpasa/04",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/c7134309d19e4019abd7b8953ff6225f.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece"
+},
+{
+"id": 402,
+"kind": "events",
+"slug": "olaganustu-bir-gece-2027-02-26-muratpasa",
+"file": "olaganustu-bir-gece-2027-02-26-muratpasa/05",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/8e3882f11e9245baad19395f923f115f.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece"
+},
+{
+"id": 403,
+"kind": "events",
+"slug": "fehim-pasa-konagi-2027-02-28-konyaalti",
+"file": "fehim-pasa-konagi-2027-02-28-konyaalti/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/fehim-pasa-konagi-baskent-202611411232233f52518e414a63822cb5abefd82d37.png",
+"page": "https://biletinial.com/tr-tr/tiyatro/fehim-pasa-konagi-baskent?cinemaBranchId=17215"
+},
+{
+"id": 404,
+"kind": "events",
+"slug": "cambazin-cenazesi-2027-03-18-muratpasa",
+"file": "cambazin-cenazesi-2027-03-18-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cambazin-cenazesi-bati-2026211926176bc9b07e3fc458ab45ebdbf5159fc5a.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/cambazin-cenazesi-bati"
+},
+{
+"id": 405,
+"kind": "events",
+"slug": "cambazin-cenazesi-2027-03-18-muratpasa",
+"file": "cambazin-cenazesi-2027-03-18-muratpasa/02",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/73e5bf509a514aa9b0cc9afad37f4be7.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/cambazin-cenazesi-bati"
+},
+{
+"id": 406,
+"kind": "events",
+"slug": "cambazin-cenazesi-2027-03-18-muratpasa",
+"file": "cambazin-cenazesi-2027-03-18-muratpasa/03",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/CinemaImages/cd5de1870d314e5f981c10f8d135c49d.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/cambazin-cenazesi-bati"
+},
+{
+"id": 407,
+"kind": "events",
+"slug": "bosanma-teklifi-2027-03-31-muratpasa",
+"file": "bosanma-teklifi-2027-03-31-muratpasa/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bosanma-teklifi-2025869443da8edd1a79d94559ae9a0ef042e4dea5.jpg",
+"page": "https://biletinial.com/tr-tr/tiyatro/bosanma-teklifi"
+},
+{
+"id": 408,
+"kind": "events",
+"slug": "lady-macbeth-2027-04-03-konyaalti",
+"file": "lady-macbeth-2027-04-03-konyaalti/01",
+"url": "https://www.biletix.com/static/images/live/event/eventimages/Ladymacbeth-30-9-26-su.png",
+"page": "https://www.biletix.com/etkinlik/6PST0/ANTALYA/tr/lady-macbeth-03-04-2027-antalya"
+},
+{
+"id": 409,
+"kind": "events",
+"slug": "lady-macbeth-2027-04-03-konyaalti",
+"file": "lady-macbeth-2027-04-03-konyaalti/02",
+"url": "https://www.biletix.com/static/images/live/event/eventimages/wide/Ladymacbeth-30-9-26-suwde.avif",
+"page": "https://www.biletix.com/etkinlik/6PST0/ANTALYA/tr/lady-macbeth-03-04-2027-antalya"
+},
+{
+"id": 410,
+"kind": "events",
+"slug": "emir-can-igrek-konseri-2027-04-10-konyaalti",
+"file": "emir-can-igrek-konseri-2027-04-10-konyaalti/01",
+"url": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/emir-can-igrek-jj-20259231637372272ffa8026b4b7f84029452789b5a38.jpg",
+"page": "https://biletinial.com/tr-tr/muzik/emir-can-igrek-jj"
+},
+{
+"id": 411,
+"kind": "events",
+"slug": "emir-can-igrek-konseri-2027-04-10-konyaalti",
+"file": "emir-can-igrek-konseri-2027-04-10-konyaalti/03",
+"url": "https://avrupagazetecouk.teimg.com/crop/1280x720/avrupagazete-co-uk/uploads/2025/02/agency/igf/emir-can-igrek-bostancida-tarih-yazdi.webp",
+"page": "https://avrupagazetecouk.teimg.com/crop/1280x720/avrupagazete-co-uk/uploads/2025/02/agency/igf/emir-can-igrek-bostancida-tarih-yazdi.webp"
+},
+{
+"id": 412,
+"kind": "events",
+"slug": "emir-can-igrek-konseri-2027-04-10-konyaalti",
+"file": "emir-can-igrek-konseri-2027-04-10-konyaalti/04",
+"url": "https://jjticketingstorage.blob.core.windows.net/content/646312d4-1caf-4f36-a488-829999b6562c.jpg",
+"page": "https://jjticketingstorage.blob.core.windows.net/content/646312d4-1caf-4f36-a488-829999b6562c.jpg"
+},
+{
+"id": 413,
+"kind": "golf",
+"slug": "kaya-palazzo-golf-club",
+"file": "kaya-palazzo-golf-club/01",
+"url": "https://www.kayapalazzohotels.com/golf-club/saha-bilgileri/1170x600-1.jpg",
+"page": "https://www.kayapalazzohotels.com/en/kaya-palazzo-golf-club-2/course-information/"
+},
+{
+"id": 414,
+"kind": "golf",
+"slug": "kaya-palazzo-golf-club",
+"file": "kaya-palazzo-golf-club/02",
+"url": "https://www.kayapalazzohotels.com/golf-club/saha-bilgileri/1170x600-2.jpg",
+"page": "https://www.kayapalazzohotels.com/en/kaya-palazzo-golf-club-2/course-information/"
+},
+{
+"id": 415,
+"kind": "golf",
+"slug": "kaya-palazzo-golf-club",
+"file": "kaya-palazzo-golf-club/03",
+"url": "https://www.kayapalazzohotels.com/golf-club/saha-bilgileri/1170x600-3.jpg",
+"page": "https://www.kayapalazzohotels.com/en/kaya-palazzo-golf-club-2/course-information/"
+},
+{
+"id": 416,
+"kind": "golf",
+"slug": "kaya-palazzo-golf-club",
+"file": "kaya-palazzo-golf-club/04",
+"url": "https://www.kayapalazzohotels.com/golf-club/saha-bilgileri/1170x600-4.jpg",
+"page": "https://www.kayapalazzohotels.com/en/kaya-palazzo-golf-club-2/course-information/"
+},
+{
+"id": 417,
+"kind": "golf",
+"slug": "kaya-palazzo-golf-club",
+"file": "kaya-palazzo-golf-club/05",
+"url": "https://www.kayapalazzohotels.com/golf-club/saha-bilgileri/1170x600-5.jpg",
+"page": "https://www.kayapalazzohotels.com/en/kaya-palazzo-golf-club-2/course-information/"
+},
+{
+"id": 418,
+"kind": "golf",
+"slug": "montgomerie-maxx-royal-golf-club",
+"file": "montgomerie-maxx-royal-golf-club/01",
+"url": "https://www.montgomeriemaxxroyal.com/media/yphpdunm/montgomerie_maxx_royal_floodlight_18hole_6.jpg",
+"page": "https://www.montgomeriemaxxroyal.com/championship"
+},
+{
+"id": 419,
+"kind": "golf",
+"slug": "montgomerie-maxx-royal-golf-club",
+"file": "montgomerie-maxx-royal-golf-club/02",
+"url": "https://www.montgomeriemaxxroyal.com/media/uqeoiqku/montgomerie_maxx_royal_floodlight_21.jpg?width=1024&height=768",
+"page": "https://www.montgomeriemaxxroyal.com/championship"
+},
+{
+"id": 420,
+"kind": "golf",
+"slug": "montgomerie-maxx-royal-golf-club",
+"file": "montgomerie-maxx-royal-golf-club/05",
+"url": "https://www.montgomeriemaxxroyal.com/media/bekjfgy2/montgomerie_maxx_royal_hole-18_12.jpg?width=1024&height=928",
+"page": "https://www.montgomeriemaxxroyal.com/championship"
+},
+{
+"id": 421,
+"kind": "golf",
+"slug": "national-golf-club",
+"file": "national-golf-club/01",
+"url": "https://nationalturkey.com/wp-content/uploads/2025/01/about-the-course-img.webp",
+"page": "https://nationalturkey.com/"
+},
+{
+"id": 422,
+"kind": "golf",
+"slug": "national-golf-club",
+"file": "national-golf-club/02",
+"url": "https://nationalturkey.com/wp-content/uploads/2025/03/RegnumCarya_National_Golf_Club-301-scaled.jpg",
+"page": "https://nationalturkey.com/"
+},
+{
+"id": 423,
+"kind": "golf",
+"slug": "national-golf-club",
+"file": "national-golf-club/03",
+"url": "https://nationalturkey.com/wp-content/uploads/2025/04/2B6A7909-scaled.jpg",
+"page": "https://nationalturkey.com/"
+},
+{
+"id": 424,
+"kind": "golf",
+"slug": "national-golf-club",
+"file": "national-golf-club/04",
+"url": "https://nationalturkey.com/wp-content/uploads/2025/02/163_NATIONAL-GOLF-CLUB-PHOTO-scaled.jpg",
+"page": "https://nationalturkey.com/"
+},
+{
+"id": 425,
+"kind": "hotels",
+"slug": "akra-hotel",
+"file": "akra-hotel/01",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/o2xp3ab2/akra-antalya-menu-list-card.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/contact/"
+},
+{
+"id": 426,
+"kind": "hotels",
+"slug": "akra-hotel",
+"file": "akra-hotel/02",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/ayblat5w/akra-antalya-anasayfa-list-card3.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/contact/"
+},
+{
+"id": 427,
+"kind": "hotels",
+"slug": "akra-hotel",
+"file": "akra-hotel/03",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/fppdqab3/akra-antalya-iletisim-banner.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/contact/"
+},
+{
+"id": 428,
+"kind": "hotels",
+"slug": "akra-hotel",
+"file": "akra-hotel/04",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/k2kf4elf/akra-antalya-iletisim-list-card.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/contact/"
+},
+{
+"id": 429,
+"kind": "hotels",
+"slug": "akra-kemer",
+"file": "akra-kemer/01",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/n23ghn5o/akra-kemer-menu-list-card.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-kemer/about-us/"
+},
+{
+"id": 430,
+"kind": "hotels",
+"slug": "akra-kemer",
+"file": "akra-kemer/02",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/xivpgjsn/akra-kemer-mainpage-card.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-kemer/about-us/"
+},
+{
+"id": 431,
+"kind": "hotels",
+"slug": "akra-kemer",
+"file": "akra-kemer/03",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/csslben2/akra-kemer-hakkimizda-banner.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-kemer/about-us/"
+},
+{
+"id": 432,
+"kind": "hotels",
+"slug": "alaiye-resort",
+"file": "alaiye-resort/02",
+"url": "https://www.alaiyeresorthotel.com/content/opt/genel-oda-05366129544bd2953.15696286.jpeg",
+"page": "https://www.alaiyeresorthotel.com/en"
+},
+{
+"id": 433,
+"kind": "hotels",
+"slug": "alaiye-resort",
+"file": "alaiye-resort/03",
+"url": "https://www.alaiyeresorthotel.com/content/opt/dji-0772-3-72066612a4ca5d8a59.62215484.jpg",
+"page": "https://www.alaiyeresorthotel.com/en"
+},
+{
+"id": 434,
+"kind": "hotels",
+"slug": "alaiye-resort",
+"file": "alaiye-resort/04",
+"url": "https://www.alaiyeresorthotel.com/content/opt/restoran-d-0515366130f73290c11.70313667.jpeg",
+"page": "https://www.alaiyeresorthotel.com/en"
+},
+{
+"id": 435,
+"kind": "hotels",
+"slug": "alaiye-resort",
+"file": "alaiye-resort/05",
+"url": "https://www.alaiyeresorthotel.com/content/files/eg-lence-1-386176a3285e0b8bdb3.61423927.jpg",
+"page": "https://www.alaiyeresorthotel.com/en"
+},
+{
+"id": 436,
+"kind": "hotels",
+"slug": "ali-bey-resort-sorgun",
+"file": "ali-bey-resort-sorgun/41",
+"url": "https://alibey-resort.side-hotels.com/data/Pics/OriginalPhoto/17468/1746853/1746853321/pic-ali-bey-resort-sorgun-side-40.JPEG",
+"page": "https://alibey-resort.side-hotels.com/data/Pics/OriginalPhoto/17468/1746853/1746853321/pic-ali-bey-resort-sorgun-side-40.JPEG"
+},
+{
+"id": 437,
+"kind": "hotels",
+"slug": "ali-bey-resort-sorgun",
+"file": "ali-bey-resort-sorgun/43",
+"url": "https://images.etstur.com/files/images/hotelImages/TR/51886/l/Ali-Bey-Resort-Genel-342720.jpg",
+"page": "https://images.etstur.com/files/images/hotelImages/TR/51886/l/Ali-Bey-Resort-Genel-342720.jpg"
+},
+{
+"id": 438,
+"kind": "hotels",
+"slug": "barut-hemera",
+"file": "barut-hemera/04",
+"url": "https://api.baruthotelsgroup.com/uploads/pages/d11a190e-6f1a-7d61-05c0-8cf5be0e3c90/136768070905499cdad81679d977159b.jpg",
+"page": "https://baruthemera.com/en"
+},
+{
+"id": 439,
+"kind": "hotels",
+"slug": "barut-hemera",
+"file": "barut-hemera/05",
+"url": "https://api.baruthotelsgroup.com/uploads/pages/d11a190e-6f1a-7d61-05c0-8cf5be0e3c90/0b58a4b01d5f67f7dca3c5026da1e52c.webp",
+"page": "https://baruthemera.com/en"
+},
+{
+"id": 440,
+"kind": "hotels",
+"slug": "belconti-resort-hotel",
+"file": "belconti-resort-hotel/01",
+"url": "https://www.belconti.com/_next/image?url=%2Fuploads%2Fbelconti%2F2026%2FGenel%2520Drone%2FDJI_20260604062219_0894_D-agaclandirilmis.jpg&w=1920&q=75",
+"page": "https://www.belconti.com/en/about-us"
+},
+{
+"id": 441,
+"kind": "hotels",
+"slug": "belconti-resort-hotel",
+"file": "belconti-resort-hotel/02",
+"url": "https://www.belconti.com/_next/image?url=%2Fbelconti%2Fimages%2F4-pool-3024-x-1701.jpg&w=1200&q=75",
+"page": "https://www.belconti.com/en/about-us"
+},
+{
+"id": 442,
+"kind": "hotels",
+"slug": "belconti-resort-hotel",
+"file": "belconti-resort-hotel/03",
+"url": "https://www.belconti.com/_next/image?url=%2Fuploads%2F1920px%2Fpool-beach-2-min.jpg&w=1200&q=75",
+"page": "https://www.belconti.com/en/about-us"
+},
+{
+"id": 443,
+"kind": "hotels",
+"slug": "belconti-resort-hotel",
+"file": "belconti-resort-hotel/05",
+"url": "https://www.belconti.com/uploads/belconti/2026/genel/genel-aerial.jpg",
+"page": "https://www.belconti.com/en/about-us"
+},
+{
+"id": 444,
+"kind": "hotels",
+"slug": "calista-luxury-resort",
+"file": "calista-luxury-resort/02",
+"url": "https://www.calista.com.tr/media/arabymka/calista-luxury-resort-villa-leo-anasayfa-list-card.jpg",
+"page": "https://www.calista.com.tr/en"
+},
+{
+"id": 445,
+"kind": "hotels",
+"slug": "calista-luxury-resort",
+"file": "calista-luxury-resort/03",
+"url": "https://www.calista.com.tr/media/jxzhk0ni/calista-luxury-resort-villa-leo-galeri.jpg",
+"page": "https://www.calista.com.tr/en"
+},
+{
+"id": 446,
+"kind": "hotels",
+"slug": "calista-luxury-resort",
+"file": "calista-luxury-resort/04",
+"url": "https://www.calista.com.tr/media/dl4da4vu/calista-luxury-resort-villa-leo-galeri2.jpg",
+"page": "https://www.calista.com.tr/en"
+},
+{
+"id": 447,
+"kind": "hotels",
+"slug": "calista-luxury-resort",
+"file": "calista-luxury-resort/05",
+"url": "https://www.calista.com.tr/media/usnlnl2v/calista-luxury-resort-villa-leo-galeri3.jpg",
+"page": "https://www.calista.com.tr/en"
+},
+{
+"id": 448,
+"kind": "hotels",
+"slug": "carruba-boutique-hotel-kas",
+"file": "carruba-boutique-hotel-kas/30",
+"url": "https://images.odamax.com/imgproxy/img/1024x768/odamax/image/upload/feorl2fgay0tkhjlvojs.jpg",
+"page": "https://www.etstur.com/Carruba-Boutique-Hotel"
+},
+{
+"id": 449,
+"kind": "hotels",
+"slug": "carruba-boutique-hotel-kas",
+"file": "carruba-boutique-hotel-kas/31",
+"url": "https://carrubahotel.com/app/files/2515_6225_7261-1bohemgenel.jpg",
+"page": "https://carrubahotel.com/app/files/2515_6225_7261-1bohemgenel.jpg"
+},
+{
+"id": 450,
+"kind": "hotels",
+"slug": "carruba-boutique-hotel-kas",
+"file": "carruba-boutique-hotel-kas/32",
+"url": "https://images.odamax.com/imgproxy/img/1024x768/odamax/image/upload/fbmquybii1iybrtbe0lm.jpg",
+"page": "https://images.odamax.com/imgproxy/img/1024x768/odamax/image/upload/fbmquybii1iybrtbe0lm.jpg"
+},
+{
+"id": 451,
+"kind": "hotels",
+"slug": "carruba-boutique-hotel-kas",
+"file": "carruba-boutique-hotel-kas/33",
+"url": "https://carrubahotel.com/app/files/9215_6225_7252-1beyazgenel.jpg",
+"page": "https://carrubahotel.com/app/files/9215_6225_7252-1beyazgenel.jpg"
+},
+{
+"id": 452,
+"kind": "hotels",
+"slug": "casa-bi-kas",
+"file": "casa-bi-kas/01",
+"url": "https://casabi.com.tr/dacegug/2024/12/casa_bi_kapak_34.jpg",
+"page": "https://casabi.com.tr/hakkimizda/"
+},
+{
+"id": 453,
+"kind": "hotels",
+"slug": "casa-bi-kas",
+"file": "casa-bi-kas/02",
+"url": "https://casabi.com.tr/dacegug/2023/06/casabi-otel.jpg",
+"page": "https://casabi.com.tr/hakkimizda/"
+},
+{
+"id": 454,
+"kind": "hotels",
+"slug": "concorde-de-luxe-resort",
+"file": "concorde-de-luxe-resort/30",
+"url": "https://cdn.tatilsepeti.com/Files/Images/Tesis/05694/1050X700/tsr05694638706515566788451.jpg",
+"page": "https://www.tatilsepeti.com/concorde-de-luxe-resort"
+},
+{
+"id": 455,
+"kind": "hotels",
+"slug": "concorde-de-luxe-resort",
+"file": "concorde-de-luxe-resort/31",
+"url": "https://img.poehalisnami.md/static/hotels/turciya/antaliya/h916/orig/booking916_1916_638884626035209218.jpg",
+"page": "https://img.poehalisnami.md/static/hotels/turciya/antaliya/h916/orig/booking916_1916_638884626035209218.jpg"
+},
+{
+"id": 456,
+"kind": "hotels",
+"slug": "concorde-de-luxe-resort",
+"file": "concorde-de-luxe-resort/32",
+"url": "https://media-cdn.holidaycheck.com/w_1280%2Ch_720%2Cc_fit%2Cq_auto%2Cf_auto/ugc/images/822ff5b5-d183-4a31-95af-2754630ec672",
+"page": "https://media-cdn.holidaycheck.com/w_1280%2Ch_720%2Cc_fit%2Cq_auto%2Cf_auto/ugc/images/822ff5b5-d183-4a31-95af-2754630ec672"
+},
+{
+"id": 457,
+"kind": "hotels",
+"slug": "concorde-de-luxe-resort",
+"file": "concorde-de-luxe-resort/33",
+"url": "https://www.vtours.com/vtours.de/daten/hotel/AYT1032/870/ayt1032_concorde_de_luxe_resort_1101234_1.jpg",
+"page": "https://www.vtours.com/vtours.de/daten/hotel/AYT1032/870/ayt1032_concorde_de_luxe_resort_1101234_1.jpg"
+},
+{
+"id": 458,
+"kind": "hotels",
+"slug": "cornelia-diamond-golf-resort-spa",
+"file": "cornelia-diamond-golf-resort-spa/01",
+"url": "https://www.corneliaresort.com/uploads/640px/CORNELIA-DIAMOND-MAIN-PAGE-SLIDE-5.jpg",
+"page": "https://www.corneliaresort.com/EN/Cornelia-Diamond-Luxury-Golf-Resort-Spa-Hotel-Belek-Antalya/contact"
+},
+{
+"id": 459,
+"kind": "hotels",
+"slug": "cornelia-diamond-golf-resort-spa",
+"file": "cornelia-diamond-golf-resort-spa/03",
+"url": "https://www.corneliaresort.com/uploads/640px/diamond-8.jpg",
+"page": "https://www.corneliaresort.com/EN/Cornelia-Diamond-Luxury-Golf-Resort-Spa-Hotel-Belek-Antalya/photos-and-videos"
+},
+{
+"id": 460,
+"kind": "hotels",
+"slug": "cornelia-diamond-golf-resort-spa",
+"file": "cornelia-diamond-golf-resort-spa/05",
+"url": "https://www.corneliaresort.com/uploads/640px/CORNELIA-DIAMOND-MAIN-VIEW-2.jpg",
+"page": "https://www.corneliaresort.com/EN/Cornelia-Diamond-Luxury-Golf-Resort-Spa-Hotel-Belek-Antalya/photos-and-videos"
+},
+{
+"id": 461,
+"kind": "hotels",
+"slug": "cullinan-belek",
+"file": "cullinan-belek/30",
+"url": "https://image-tc.galaxy.tf/wijpeg-86uu1euie0htmhuhi97243dy0/cullinan-belek-general-view-2.jpg",
+"page": "https://www.cullinanhotels.com/tr/multimedya"
+},
+{
+"id": 462,
+"kind": "hotels",
+"slug": "cullinan-belek",
+"file": "cullinan-belek/31",
+"url": "https://image-tc.galaxy.tf/wijpeg-d52psyauht4tcyu9974qjuhe3/010-cullinan-belek-exterior.jpg",
+"page": "https://image-tc.galaxy.tf/wijpeg-d52psyauht4tcyu9974qjuhe3/010-cullinan-belek-exterior.jpg"
+},
+{
+"id": 463,
+"kind": "hotels",
+"slug": "cullinan-belek",
+"file": "cullinan-belek/32",
+"url": "https://image-tc.galaxy.tf/wijpeg-9l42e6y352bljln551v3zpp39/292-cullinan-azure-pool-bar_wide.jpg?crop=0%2C100%2C1920%2C1080",
+"page": "https://image-tc.galaxy.tf/wijpeg-9l42e6y352bljln551v3zpp39/292-cullinan-azure-pool-bar_wide.jpg?crop=0%2C100%2C1920%2C1080"
+},
+{
+"id": 464,
+"kind": "hotels",
+"slug": "cullinan-belek",
+"file": "cullinan-belek/33",
+"url": "https://www.premiergolfholidays.com/uploads/hotels/hotel102364/hotel102364_9894_org.jpg",
+"page": "https://www.premiergolfholidays.com/uploads/hotels/hotel102364/hotel102364_9894_org.jpg"
+},
+{
+"id": 465,
+"kind": "hotels",
+"slug": "delphin-imperial",
+"file": "delphin-imperial/04",
+"url": "https://www.delphinhotel.com/uploads/41/414854f1de366504ff5d66e3a3f6dd6832ce961bcd66492f4ce5f624a0dfee3f/2995-960.jpg",
+"page": "https://www.delphinhotel.com/tr/delphin-imperial"
+},
+{
+"id": 466,
+"kind": "hotels",
+"slug": "delphin-imperial",
+"file": "delphin-imperial/05",
+"url": "https://www.delphinhotel.com/uploads/82/82a6c37f94fa0673aaf327f29f4fa1587fdb4c81f376090c871d0269627d7157/1861-960.jpg",
+"page": "https://www.delphinhotel.com/tr/delphin-imperial"
+},
+{
+"id": 467,
+"kind": "hotels",
+"slug": "eftalia-ocean-hotel",
+"file": "eftalia-ocean-hotel/01",
+"url": "https://goldors.eftaliahotels.com/images/1400x800/hotels/3/hotels_3_1590753084_ocean1080xxxkopya.jpg",
+"page": "https://reservation.eftaliahotels.com/en/hotels/"
+},
+{
+"id": 468,
+"kind": "hotels",
+"slug": "eftalia-ocean-hotel",
+"file": "eftalia-ocean-hotel/03",
+"url": "https://goldors.eftaliahotels.com/images/1400x800/hotels/3/hotels_3_1590135642_9f1b1670assmartobject-1copy.jpg",
+"page": "https://reservation.eftaliahotels.com/en/hotels/"
+},
+{
+"id": 469,
+"kind": "hotels",
+"slug": "eftalia-ocean-hotel",
+"file": "eftalia-ocean-hotel/04",
+"url": "https://goldors.eftaliahotels.com/images/1400x800/hotels/3/hotels_3_1590135654_9f1b9130assmartobject-1copy.jpg",
+"page": "https://reservation.eftaliahotels.com/en/hotels/"
+},
+{
+"id": 470,
+"kind": "hotels",
+"slug": "fidanka-hotel",
+"file": "fidanka-hotel/01",
+"url": "https://fidanka.com/dacegug/2025/06/5216_4337_3297-01.jpg",
+"page": "https://travel-antalya.com/hotels/fidanka-hotel/"
+},
+{
+"id": 471,
+"kind": "hotels",
+"slug": "gloria-serenity-resort",
+"file": "gloria-serenity-resort/06",
+"url": "https://www.gloria.com.tr/media/klinynue/gloria-serenity-resort-presidential-villa.jpg",
+"page": "https://travel-antalya.com/hotels/gloria-serenity-resort/"
+},
+{
+"id": 472,
+"kind": "hotels",
+"slug": "hotel-su-aqualand",
+"file": "hotel-su-aqualand/01",
+"url": "https://www.hotelsu.com.tr/wp-content/uploads/2025/01/TEK_2926-700x955.jpg",
+"page": "https://travel-antalya.com/hotels/hotel-su-aqualand/"
+},
+{
+"id": 473,
+"kind": "hotels",
+"slug": "ic-hotels-airport",
+"file": "ic-hotels-airport/04",
+"url": "https://www.ichotels.com.tr/media/32whhfyz/ic-airport-konaklama-deluxe-engelli-oda-card-d.jpg",
+"page": "https://travel-antalya.com/hotels/ic-hotels-airport/"
+},
+{
+"id": 474,
+"kind": "hotels",
+"slug": "ic-hotels-green-palace-villas",
+"file": "ic-hotels-green-palace-villas/30",
+"url": "https://d3m404n3ahyqc3.cloudfront.net/images/product/1/2/0/2/2/302645/ic_hotels_green_palace_302645.jpg",
+"page": "https://www.obilet.com/otel/antalya-kundu-ic-hotels-green-palace-villas"
+},
+{
+"id": 475,
+"kind": "hotels",
+"slug": "ic-hotels-green-palace-villas",
+"file": "ic-hotels-green-palace-villas/31",
+"url": "https://www.ichotels.com.tr/media/onsb1euz/ic-hotels-green-palace-big-pools-galeri-2.jpg",
+"page": "https://www.ichotels.com.tr/media/onsb1euz/ic-hotels-green-palace-big-pools-galeri-2.jpg"
+},
+{
+"id": 476,
+"kind": "hotels",
+"slug": "ic-hotels-green-palace-villas",
+"file": "ic-hotels-green-palace-villas/32",
+"url": "https://www.ichotels.com.tr/media/mdol3d4m/ic-hotels-green-palace-aquapark-galeri-7.jpg",
+"page": "https://www.ichotels.com.tr/media/mdol3d4m/ic-hotels-green-palace-aquapark-galeri-7.jpg"
+},
+{
+"id": 477,
+"kind": "hotels",
+"slug": "ic-hotels-santai-family-resort",
+"file": "ic-hotels-santai-family-resort/04",
+"url": "https://www.ichotels.com.tr/media/0zehtv5e/ic-hotels-santai-family-junior-suite-card.jpg",
+"page": "https://travel-antalya.com/hotels/ic-hotels-santai-family-resort/"
+},
+{
+"id": 478,
+"kind": "hotels",
+"slug": "kaya-palazzo-golf-resort-belek",
+"file": "kaya-palazzo-golf-resort-belek/01",
+"url": "https://www.kayapalazzohotels.com/_next/static/media/belek.6a2a45da.webp",
+"page": "https://www.kayapalazzohotels.com/kaya-palazzo-golf-resort/"
+},
+{
+"id": 479,
+"kind": "hotels",
+"slug": "kaya-palazzo-golf-resort-belek",
+"file": "kaya-palazzo-golf-resort-belek/02",
+"url": "https://www.kayapalazzohotels.com/kp-belek/KP-BELEK-BANNER.webp",
+"page": "https://www.kayapalazzohotels.com/kaya-palazzo-golf-resort/"
+},
+{
+"id": 480,
+"kind": "hotels",
+"slug": "kaya-palazzo-golf-resort-belek",
+"file": "kaya-palazzo-golf-resort-belek/03",
+"url": "https://www.kayapalazzohotels.com/kp-belek/KAYA-PALAZZO-BELEK-8.webp",
+"page": "https://www.kayapalazzohotels.com/kaya-palazzo-golf-resort/"
+},
+{
+"id": 481,
+"kind": "hotels",
+"slug": "kaya-palazzo-golf-resort-belek",
+"file": "kaya-palazzo-golf-resort-belek/04",
+"url": "https://www.kayapalazzohotels.com/kp-belek/KAYA-PALAZZO-BELEK-10.webp",
+"page": "https://www.kayapalazzohotels.com/kaya-palazzo-golf-resort/"
+},
+{
+"id": 482,
+"kind": "hotels",
+"slug": "kaya-palazzo-golf-resort-belek",
+"file": "kaya-palazzo-golf-resort-belek/05",
+"url": "https://www.kayapalazzohotels.com/kp-belek/KAYA-PALAZZO-BELEK-9.webp",
+"page": "https://www.kayapalazzohotels.com/kaya-palazzo-golf-resort/"
+},
+{
+"id": 483,
+"kind": "hotels",
+"slug": "kempinski-hotel-the-dome-belek",
+"file": "kempinski-hotel-the-dome-belek/01",
+"url": "https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,fit=scale-down,g=auto/ki-cms-prod/images/2/7/0/3/18403072-2-eng-GB/2bcc1b097d3c-84160199_4K.jpg",
+"page": "https://www.kempinski.com/en/hotel-the-dome/overview"
+},
+{
+"id": 484,
+"kind": "hotels",
+"slug": "kempinski-hotel-the-dome-belek",
+"file": "kempinski-hotel-the-dome-belek/02",
+"url": "https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,fit=scale-down,g=auto/ki-cms-prod/images/3/3/4/0/18270433-2-eng-GB/2bb853bc6eea-84160031_4K.jpg",
+"page": "https://www.kempinski.com/en/hotel-the-dome/overview"
+},
+{
+"id": 485,
+"kind": "hotels",
+"slug": "kempinski-hotel-the-dome-belek",
+"file": "kempinski-hotel-the-dome-belek/03",
+"url": "https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,fit=scale-down,g=auto/ki-cms-prod/images/2/3/0/3/18403032-2-eng-GB/455a584522ca-84160173_4K.jpg",
+"page": "https://www.kempinski.com/en/hotel-the-dome/overview"
+},
+{
+"id": 486,
+"kind": "hotels",
+"slug": "kempinski-hotel-the-dome-belek",
+"file": "kempinski-hotel-the-dome-belek/04",
+"url": "https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,fit=scale-down,g=auto/ki-cms-prod/images/4/7/2/6/19406274-1-eng-GB/8d026b8987f2-90427908_4K.jpg",
+"page": "https://www.kempinski.com/en/hotel-the-dome/overview"
+},
+{
+"id": 487,
+"kind": "hotels",
+"slug": "kempinski-hotel-the-dome-belek",
+"file": "kempinski-hotel-the-dome-belek/05",
+"url": "https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,fit=scale-down,g=auto/ki-cms-prod/images/3/2/2/9/19049223-1-eng-GB/dd82245dafc6-85339115_4K.jpg",
+"page": "https://www.kempinski.com/en/hotel-the-dome/overview"
+},
+{
+"id": 488,
+"kind": "hotels",
+"slug": "limak-atlantis-deluxe-hotel-resort",
+"file": "limak-atlantis-deluxe-hotel-resort/01",
+"url": "https://irp.cdn-website.com//11191c87/dms3rep/multi/opt/GENEL+ALANLAR8-1920w.jpg",
+"page": "https://www.limakhotels.com/atlantis"
+},
+{
+"id": 489,
+"kind": "hotels",
+"slug": "limak-atlantis-deluxe-hotel-resort",
+"file": "limak-atlantis-deluxe-hotel-resort/03",
+"url": "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/GENEL+ALANLAR3-1920w.jpg",
+"page": "https://www.limakhotels.com/atlantis"
+},
+{
+"id": 490,
+"kind": "hotels",
+"slug": "limak-atlantis-deluxe-hotel-resort",
+"file": "limak-atlantis-deluxe-hotel-resort/04",
+"url": "https://irp.cdn-website.com//11191c87/dms3rep/multi/opt/JAKUZI+SUITE3-1920w.jpg",
+"page": "https://www.limakhotels.com/atlantis"
+},
+{
+"id": 491,
+"kind": "hotels",
+"slug": "limak-atlantis-deluxe-hotel-resort",
+"file": "limak-atlantis-deluxe-hotel-resort/05",
+"url": "https://irp.cdn-website.com//11191c87/dms3rep/multi/opt/RESTAURANT3-68b2f760-1920w.jpg",
+"page": "https://www.limakhotels.com/atlantis"
+},
+{
+"id": 492,
+"kind": "hotels",
+"slug": "limak-lara-deluxe-hotel-resort",
+"file": "limak-lara-deluxe-hotel-resort/01",
+"url": "https://irp.cdn-website.com//11191c87/dms3rep/multi/opt/GENEL+ALAN+%282%29-1920w.jpg",
+"page": "https://www.limakhotels.com/lara"
+},
+{
+"id": 493,
+"kind": "hotels",
+"slug": "limak-lara-deluxe-hotel-resort",
+"file": "limak-lara-deluxe-hotel-resort/03",
+"url": "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/GENEL+ALAN+%285%29-1920w.jpg",
+"page": "https://www.limakhotels.com/lara"
+},
+{
+"id": 494,
+"kind": "hotels",
+"slug": "limak-lara-deluxe-hotel-resort",
+"file": "limak-lara-deluxe-hotel-resort/04",
+"url": "https://irp.cdn-website.com//11191c87/dms3rep/multi/opt/Restorant-1920w.jpg",
+"page": "https://www.limakhotels.com/lara"
+},
+{
+"id": 495,
+"kind": "hotels",
+"slug": "limak-lara-deluxe-hotel-resort",
+"file": "limak-lara-deluxe-hotel-resort/05",
+"url": "https://irp.cdn-website.com//11191c87/dms3rep/multi/opt/BAR1-1920w.jpg",
+"page": "https://www.limakhotels.com/lara"
+},
+{
+"id": 496,
+"kind": "hotels",
+"slug": "limak-limra-hotel-resort",
+"file": "limak-limra-hotel-resort/01",
+"url": "https://irp.cdn-website.com//11191c87/dms3rep/multi/opt/GENEL+ALAN1-1920w.jpg",
+"page": "https://www.limakhotels.com/limra"
+},
+{
+"id": 497,
+"kind": "hotels",
+"slug": "limak-limra-hotel-resort",
+"file": "limak-limra-hotel-resort/04",
+"url": "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/KAPALI+HAVUZ-1920w.jpg",
+"page": "https://www.limakhotels.com/limra"
+},
+{
+"id": 498,
+"kind": "hotels",
+"slug": "limak-limra-hotel-resort",
+"file": "limak-limra-hotel-resort/05",
+"url": "https://irp.cdn-website.com//11191c87/dms3rep/multi/opt/GENEL+ALAN6-1920w.jpg",
+"page": "https://www.limakhotels.com/limra"
+},
+{
+"id": 499,
+"kind": "hotels",
+"slug": "maxx-royal-kemer-resort",
+"file": "maxx-royal-kemer-resort/01",
+"url": "https://www.maxxroyal.com/media/tm1akjjx/maxxroyalkemerexperiences.jpg",
+"page": "https://www.maxxroyal.com/Maxx-Royal-Kemer"
+},
+{
+"id": 500,
+"kind": "hotels",
+"slug": "nirvana-dolce-vita",
+"file": "nirvana-dolce-vita/30",
+"url": "https://foto.piletid.eu/hotell-partnerilt-meie/1570_1/638415312369726229__30.jpg",
+"page": "https://www.reisiekspert.ee/et/hotell/1570-nirvana-dolce-vita"
+},
+{
+"id": 501,
+"kind": "hotels",
+"slug": "nirvana-dolce-vita",
+"file": "nirvana-dolce-vita/32",
+"url": "https://edge.travelatacdn.ru/thumbs/640x480/upload/2020_45/content_hotel_5fa3596b5f1574.86503083.jpg",
+"page": "https://edge.travelatacdn.ru/thumbs/640x480/upload/2020_45/content_hotel_5fa3596b5f1574.86503083.jpg"
+},
+{
+"id": 502,
+"kind": "hotels",
+"slug": "nirvana-dolce-vita",
+"file": "nirvana-dolce-vita/33",
+"url": "https://amara-dolce-vita-luxury-tekirova.flagman.travel/upload/resize_cache/iblock/f14/800_600_1a1fde8d5e7dcaa11be442336c9d37f5e/f14210a18bfccd0968c987d00df457b6.jpg",
+"page": "https://amara-dolce-vita-luxury-tekirova.flagman.travel/upload/resize_cache/iblock/f14/800_600_1a1fde8d5e7dcaa11be442336c9d37f5e/f14210a18bfccd0968c987d00df457b6.jpg"
+},
+{
+"id": 503,
+"kind": "hotels",
+"slug": "nirvana-mediterranean-excellence",
+"file": "nirvana-mediterranean-excellence/30",
+"url": "https://www.kayak.ie/rimg/himg/ab/a7/55/expedia_group-2016132-85703213-573498.jpg?crop=true&height=607&width=836",
+"page": "https://www.kayak.ie/Goeynuek-Antalya--Hotels-Nirvana-Lagoon-Villas-Suites-Spa.2016132.ksp"
+},
+{
+"id": 504,
+"kind": "hotels",
+"slug": "nirvana-mediterranean-excellence",
+"file": "nirvana-mediterranean-excellence/31",
+"url": "https://images.trvl-media.com/lodging/9000000/8310000/8309500/8309490/6df0be29.jpg?h=800&impolicy=fcrop&w=1200",
+"page": "https://images.trvl-media.com/lodging/9000000/8310000/8309500/8309490/6df0be29.jpg?h=800&impolicy=fcrop&w=1200"
+},
+{
+"id": 505,
+"kind": "hotels",
+"slug": "nirvana-mediterranean-excellence",
+"file": "nirvana-mediterranean-excellence/32",
+"url": "https://media.joinup.travel/storage/hotel/30946/photos/Hotel-Nirvana-Mediterranean-Excellence-%282%29.jpg",
+"page": "https://media.joinup.travel/storage/hotel/30946/photos/Hotel-Nirvana-Mediterranean-Excellence-%282%29.jpg"
+},
+{
+"id": 506,
+"kind": "hotels",
+"slug": "nirvana-mediterranean-excellence",
+"file": "nirvana-mediterranean-excellence/33",
+"url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/171585101.jpg?k=916a8f068a1ca914ad2d6a8e792cad519cdc8968ebb4a0f46a28835bf45e143a&o=",
+"page": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/171585101.jpg?k=916a8f068a1ca914ad2d6a8e792cad519cdc8968ebb4a0f46a28835bf45e143a&o="
+},
+{
+"id": 507,
+"kind": "hotels",
+"slug": "paloma-grida",
+"file": "paloma-grida/05",
+"url": "https://www.palomahotels.com/Content/imgUpload/10-13-2020-6-27-19-PMgridalocations.jpg",
+"page": "https://www.palomahotels.com/en/contact"
+},
+{
+"id": 508,
+"kind": "hotels",
+"slug": "paloma-sencia",
+"file": "paloma-sencia/01",
+"url": "https://www.palomahotels.com/Content/imgUpload/16-10-2026-15-01-14sencia-anaslider-1920x1080.jpg",
+"page": "https://www.palomahotels.com/en/paloma-sencia"
+},
+{
+"id": 509,
+"kind": "hotels",
+"slug": "paloma-sencia",
+"file": "paloma-sencia/02",
+"url": "https://www.palomahotels.com/Content/imgUpload/image-16-10-2026-16-06-32sencia.jpg",
+"page": "https://www.palomahotels.com/en/paloma-sencia"
+},
+{
+"id": 510,
+"kind": "hotels",
+"slug": "papillon-zeugma-relaxury",
+"file": "papillon-zeugma-relaxury/06",
+"url": "https://papillon.com.tr/wp-content/uploads/2025/12/Papillon-Zeugma-Restaurant-Farfelle-04-min-scaled.webp",
+"page": "https://travel-antalya.com/hotels/papillon-zeugma-relaxury/"
+},
+{
+"id": 511,
+"kind": "hotels",
+"slug": "regnum-carya",
+"file": "regnum-carya/01",
+"url": "https://www.regnumhotels.com/media/5idlahuv/regnumcarya_generaview-01-banner-v2.jpg",
+"page": "https://www.regnumhotels.com/en/hotels/regnum-carya/"
+},
+{
+"id": 512,
+"kind": "hotels",
+"slug": "regnum-carya",
+"file": "regnum-carya/02",
+"url": "https://www.regnumhotels.com/media/rgefe2nc/regnumcarya_mainpool-01-slider.jpg",
+"page": "https://www.regnumhotels.com/en/hotels/regnum-carya/"
+},
+{
+"id": 513,
+"kind": "hotels",
+"slug": "regnum-carya",
+"file": "regnum-carya/03",
+"url": "https://www.regnumhotels.com/media/4lfbgvy4/regnumcarya_jaderoom_seaview_bedroom-01-3-card.jpg",
+"page": "https://www.regnumhotels.com/en/hotels/regnum-carya/"
+},
+{
+"id": 514,
+"kind": "hotels",
+"slug": "regnum-carya",
+"file": "regnum-carya/04",
+"url": "https://www.regnumhotels.com/media/v55oobq4/regnumcarya_pearlpoolrooms_generalview-02-card.jpg",
+"page": "https://www.regnumhotels.com/en/hotels/regnum-carya/"
+},
+{
+"id": 515,
+"kind": "hotels",
+"slug": "regnum-carya",
+"file": "regnum-carya/05",
+"url": "https://www.regnumhotels.com/media/fvllki0a/general-2_crownvilla_regnum_carya-card.jpg",
+"page": "https://www.regnumhotels.com/en/hotels/regnum-carya/"
+},
+{
+"id": 516,
+"kind": "hotels",
+"slug": "rixos-downtown-antalya",
+"file": "rixos-downtown-antalya/01",
+"url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_6778468:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1K0/index.en.shtml"
+},
+{
+"id": 517,
+"kind": "hotels",
+"slug": "rixos-downtown-antalya",
+"file": "rixos-downtown-antalya/02",
+"url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_4148967:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1K0/index.en.shtml"
+},
+{
+"id": 518,
+"kind": "hotels",
+"slug": "rixos-downtown-antalya",
+"file": "rixos-downtown-antalya/03",
+"url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_9345207:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1K0/index.en.shtml"
+},
+{
+"id": 519,
+"kind": "hotels",
+"slug": "rixos-downtown-antalya",
+"file": "rixos-downtown-antalya/04",
+"url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_4544074:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1K0/index.en.shtml"
+},
+{
+"id": 520,
+"kind": "hotels",
+"slug": "rixos-downtown-antalya",
+"file": "rixos-downtown-antalya/06",
+"url": "https://www.ahstatic.com/photos/b1k0_ho_00_p_2048x1536.jpg",
+"page": "https://travel-antalya.com/hotels/rixos-downtown-antalya/"
+},
+{
+"id": 521,
+"kind": "hotels",
+"slug": "rixos-park-belek",
+"file": "rixos-park-belek/01",
+"url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_3712626:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/C1D1/index.en.shtml"
+},
+{
+"id": 522,
+"kind": "hotels",
+"slug": "rixos-park-belek",
+"file": "rixos-park-belek/02",
+"url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_6232378:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/C1D1/index.en.shtml"
+},
+{
+"id": 523,
+"kind": "hotels",
+"slug": "rixos-park-belek",
+"file": "rixos-park-belek/03",
+"url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_7841545:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/C1D1/index.en.shtml"
+},
+{
+"id": 524,
+"kind": "hotels",
+"slug": "rixos-park-belek",
+"file": "rixos-park-belek/04",
+"url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_6657186:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/C1D1/index.en.shtml"
+},
+{
+"id": 525,
+"kind": "hotels",
+"slug": "rixos-park-belek",
+"file": "rixos-park-belek/06",
+"url": "https://www.ahstatic.com/photos/c1d1_ho_00_p_2048x1536.jpg",
+"page": "https://travel-antalya.com/hotels/rixos-park-belek/"
+},
+{
+"id": 526,
+"kind": "hotels",
+"slug": "rixos-premium-belek",
+"file": "rixos-premium-belek/01",
+"url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_7397704:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1J5/index.en.shtml"
+},
+{
+"id": 527,
+"kind": "hotels",
+"slug": "rixos-premium-belek",
+"file": "rixos-premium-belek/02",
+"url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_8801493:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1J5/index.en.shtml"
+},
+{
+"id": 528,
+"kind": "hotels",
+"slug": "rixos-premium-belek",
+"file": "rixos-premium-belek/03",
+"url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_5936-66:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1J5/index.en.shtml"
+},
+{
+"id": 529,
+"kind": "hotels",
+"slug": "rixos-premium-belek",
+"file": "rixos-premium-belek/04",
+"url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_6329-78:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1J5/index.en.shtml"
+},
+{
+"id": 530,
+"kind": "hotels",
+"slug": "rixos-premium-belek",
+"file": "rixos-premium-belek/06",
+"url": "https://www.ahstatic.com/photos/b1j5_ho_00_p_2048x1536.jpg",
+"page": "https://travel-antalya.com/hotels/rixos-premium-belek/"
+},
+{
+"id": 531,
+"kind": "hotels",
+"slug": "rixos-premium-tekirova",
+"file": "rixos-premium-tekirova/01",
+"url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_1716736:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1J3/index.en.shtml"
+},
+{
+"id": 532,
+"kind": "hotels",
+"slug": "rixos-premium-tekirova",
+"file": "rixos-premium-tekirova/02",
+"url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_8081958:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1J3/index.en.shtml"
+},
+{
+"id": 533,
+"kind": "hotels",
+"slug": "rixos-premium-tekirova",
+"file": "rixos-premium-tekirova/03",
+"url": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_4767512:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1J3/index.en.shtml"
+},
+{
+"id": 534,
+"kind": "hotels",
+"slug": "rixos-premium-tekirova",
+"file": "rixos-premium-tekirova/04",
+"url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_6358-99:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1J3/index.en.shtml"
+},
+{
+"id": 535,
+"kind": "hotels",
+"slug": "rixos-premium-tekirova",
+"file": "rixos-premium-tekirova/06",
+"url": "https://www.ahstatic.com/photos/b1j3_ho_00_p_2048x1536.jpg",
+"page": "https://travel-antalya.com/hotels/rixos-premium-tekirova/"
+},
+{
+"id": 536,
+"kind": "hotels",
+"slug": "rixos-sungate",
+"file": "rixos-sungate/01",
+"url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_5947-03:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1K1/index.en.shtml"
+},
+{
+"id": 537,
+"kind": "hotels",
+"slug": "rixos-sungate",
+"file": "rixos-sungate/02",
+"url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_5947-05:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1K1/index.en.shtml"
+},
+{
+"id": 538,
+"kind": "hotels",
+"slug": "rixos-sungate",
+"file": "rixos-sungate/03",
+"url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_5947-01:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1K1/index.en.shtml"
+},
+{
+"id": 539,
+"kind": "hotels",
+"slug": "rixos-sungate",
+"file": "rixos-sungate/04",
+"url": "https://m.ahstatic.com/is/image/accorhotels/aja_p_5947-04:4by3?$1024_768$",
+"page": "https://all.accor.com/hotel/B1K1/index.en.shtml"
+},
+{
+"id": 540,
+"kind": "hotels",
+"slug": "rixos-sungate",
+"file": "rixos-sungate/06",
+"url": "https://www.ahstatic.com/photos/b1k1_ho_00_p_2048x1536.jpg",
+"page": "https://travel-antalya.com/hotels/rixos-sungate/"
+},
+{
+"id": 541,
+"kind": "hotels",
+"slug": "side-star-beach",
+"file": "side-star-beach/06",
+"url": "https://www.sidestarhotels.com/storage/rooms/July2026/kqnFZfugpL5AyYK0SjXs-medium.webp",
+"page": "https://travel-antalya.com/hotels/side-star-beach/"
+},
+{
+"id": 542,
+"kind": "hotels",
+"slug": "side-star-park",
+"file": "side-star-park/06",
+"url": "https://www.sidestarhotels.com/storage/dinings/January2026/492B7iESGK9dG0kGSUIk-medium.webp",
+"page": "https://travel-antalya.com/hotels/side-star-park/"
+},
+{
+"id": 543,
+"kind": "hotels",
+"slug": "side-star-resort",
+"file": "side-star-resort/06",
+"url": "https://www.sidestarhotels.com/storage/rooms/January2026/HvC0LpdwEnM50GKEsBab-medium.webp",
+"page": "https://travel-antalya.com/hotels/side-star-resort/"
+},
+{
+"id": 544,
+"kind": "hotels",
+"slug": "sidera-kirman-premium",
+"file": "sidera-kirman-premium/41",
+"url": "https://cdng.jollytur.com/files/cms/media/hotel/ecd5e384-2740-4e5e-8b11-a30350a16def-1024.jpg",
+"page": "https://cdng.jollytur.com/files/cms/media/hotel/ecd5e384-2740-4e5e-8b11-a30350a16def-1024.jpg"
+},
+{
+"id": 545,
+"kind": "hotels",
+"slug": "sidera-kirman-premium",
+"file": "sidera-kirman-premium/42",
+"url": "https://cdn.tatildenince.com/media/oteller/Kirman-Sidera-Luxury-Spa/Kirman-Sidera-Luxury-Spa-Resim-14.jpg",
+"page": "https://cdn.tatildenince.com/media/oteller/Kirman-Sidera-Luxury-Spa/Kirman-Sidera-Luxury-Spa-Resim-14.jpg"
+},
+{
+"id": 546,
+"kind": "hotels",
+"slug": "sidera-kirman-premium",
+"file": "sidera-kirman-premium/43",
+"url": "https://www.kirmanpremium.com/image/icerik/_67b5e55f21b68.jpg",
+"page": "https://www.kirmanpremium.com/image/icerik/_67b5e55f21b68.jpg"
+},
+{
+"id": 547,
+"kind": "hotels",
+"slug": "sunis-evren-beach-resort-hotel-spa",
+"file": "sunis-evren-beach-resort-hotel-spa/02",
+"url": "https://evrenbeachresort.com/wp-content/uploads/2019/08/GENEL-2-1-scaled.jpg",
+"page": "https://evrenbeachresort.com/"
+},
+{
+"id": 548,
+"kind": "hotels",
+"slug": "sunis-evren-beach-resort-hotel-spa",
+"file": "sunis-evren-beach-resort-hotel-spa/03",
+"url": "https://evrenbeachresort.com/wp-content/uploads/2019/08/DJI_0089-1-scaled.jpg",
+"page": "https://evrenbeachresort.com/"
+},
+{
+"id": 549,
+"kind": "hotels",
+"slug": "sunis-evren-beach-resort-hotel-spa",
+"file": "sunis-evren-beach-resort-hotel-spa/04",
+"url": "https://evrenbeachresort.com/wp-content/uploads/2019/08/juhAanwbdkEY.jpg",
+"page": "https://evrenbeachresort.com/"
+},
+{
+"id": 550,
+"kind": "hotels",
+"slug": "sunis-evren-beach-resort-hotel-spa",
+"file": "sunis-evren-beach-resort-hotel-spa/05",
+"url": "https://evrenbeachresort.com/wp-content/uploads/elementor/thumbs/4-LU-PARCACIK-BUTUNU-4-qz2kvtkiqknfadhdy1pv6w2in0f0enlceaclhgtads.png",
+"page": "https://evrenbeachresort.com/"
+},
+{
+"id": 551,
+"kind": "hotels",
+"slug": "sunis-kumkoy-beach-resort-hotel-spa",
+"file": "sunis-kumkoy-beach-resort-hotel-spa/02",
+"url": "https://www.kumkoybeachresort.com/wp-content/uploads/2019/08/DJI_0610-scaled.jpg",
+"page": "https://www.kumkoybeachresort.com/"
+},
+{
+"id": 552,
+"kind": "hotels",
+"slug": "sunis-kumkoy-beach-resort-hotel-spa",
+"file": "sunis-kumkoy-beach-resort-hotel-spa/03",
+"url": "https://www.kumkoybeachresort.com/wp-content/uploads/2019/08/DJI_0572-scaled.jpg",
+"page": "https://www.kumkoybeachresort.com/"
+},
+{
+"id": 553,
+"kind": "hotels",
+"slug": "sunis-kumkoy-beach-resort-hotel-spa",
+"file": "sunis-kumkoy-beach-resort-hotel-spa/04",
+"url": "https://www.kumkoybeachresort.com/wp-content/uploads/2019/08/DJI_0537-scaled.jpg",
+"page": "https://www.kumkoybeachresort.com/"
+},
+{
+"id": 554,
+"kind": "hotels",
+"slug": "sunis-kumkoy-beach-resort-hotel-spa",
+"file": "sunis-kumkoy-beach-resort-hotel-spa/05",
+"url": "https://www.kumkoybeachresort.com/wp-content/uploads/2024/09/anasayfada-kullanilan-buyuk-bir-tanitim-gorseli-odalarin-altinda.png",
+"page": "https://www.kumkoybeachresort.com/"
+},
+{
+"id": 555,
+"kind": "hotels",
+"slug": "titanic-luxury-collection-belek",
+"file": "titanic-luxury-collection-belek/01",
+"url": "https://image-tc.galaxy.tf/wijpeg-5j3c7kogtupwz3h15ofn7s4q3/290-titanic-deluxe-golf-belek-beach.jpg?width=668&height=400",
+"page": "https://www.titanic.com.tr/titanic-luxury-collection-belek"
+},
+{
+"id": 556,
+"kind": "hotels",
+"slug": "titanic-luxury-collection-belek",
+"file": "titanic-luxury-collection-belek/02",
+"url": "https://image-tc.galaxy.tf/wijpeg-1w4n5u8vg33n43foq2xkob79b/titanic-deluxe-golf-belek-bali-house-swim-up-1.jpg?width=668&height=400",
+"page": "https://www.titanic.com.tr/titanic-luxury-collection-belek"
+},
+{
+"id": 557,
+"kind": "hotels",
+"slug": "titanic-luxury-collection-belek",
+"file": "titanic-luxury-collection-belek/03",
+"url": "https://image-tc.galaxy.tf/wijpeg-1qo6whhkimcvtfxfj7uo724fk/241-titanic-deluxe-golf-belek-asian-restaurant.jpg?width=668&height=400",
+"page": "https://www.titanic.com.tr/titanic-luxury-collection-belek"
+},
+{
+"id": 558,
+"kind": "hotels",
+"slug": "titanic-luxury-collection-belek",
+"file": "titanic-luxury-collection-belek/04",
+"url": "https://image-tc.galaxy.tf/wijpeg-dsyuzo76wwuaasm6raizdth4v/008-titanic-deluxe-belek-aerial-views.jpg?width=668&height=400",
+"page": "https://www.titanic.com.tr/titanic-luxury-collection-belek"
+},
+{
+"id": 559,
+"kind": "hotels",
+"slug": "trendy-lara",
+"file": "trendy-lara/01",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/03/trendy-lara-standard-room-6.webp",
+"page": "https://trendy.com.tr/en/"
+},
+{
+"id": 560,
+"kind": "hotels",
+"slug": "trendy-lara",
+"file": "trendy-lara/02",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/04/trendy-lara-duplex-room-1.webp",
+"page": "https://trendy.com.tr/en/"
+},
+{
+"id": 561,
+"kind": "hotels",
+"slug": "trendy-lara",
+"file": "trendy-lara/03",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/04/trendy-lara-garden-suite-2.webp",
+"page": "https://trendy.com.tr/en/"
+},
+{
+"id": 562,
+"kind": "hotels",
+"slug": "trendy-lara",
+"file": "trendy-lara/04",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/04/trendy-lara-family-garden-suite-4.webp",
+"page": "https://trendy.com.tr/en/"
+},
+{
+"id": 563,
+"kind": "hotels",
+"slug": "trendy-lara",
+"file": "trendy-lara/05",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/04/trendy-lara-villa-exterior-1.webp",
+"page": "https://trendy.com.tr/en/"
+},
+{
+"id": 564,
+"kind": "hotels",
+"slug": "trendy-lara",
+"file": "trendy-lara/06",
+"url": "https://trendy.com.tr/wp-content/uploads/2026/06/Genel-Gorunum-05-Orta_Boyut-2048x1366.webp",
+"page": "https://travel-antalya.com/hotels/trendy-lara/"
+},
+{
+"id": 565,
+"kind": "hotels",
+"slug": "trendy-side-beach",
+"file": "trendy-side-beach/01",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/09/Trendy-Side-Beach-Hava-06_Buyuk-Boyut-1-1.jpg",
+"page": "https://trendy.com.tr/en/trendy-side-beach/"
+},
+{
+"id": 566,
+"kind": "hotels",
+"slug": "trendy-side-beach",
+"file": "trendy-side-beach/02",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/09/Trendy-Side-Beach-Ana-Restoran-Bufe-02-Buyuk_Boyut-1-1.jpg",
+"page": "https://trendy.com.tr/en/trendy-side-beach/"
+},
+{
+"id": 567,
+"kind": "hotels",
+"slug": "trendy-side-beach",
+"file": "trendy-side-beach/03",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/10/Trendy-Side-Beach-Hava-01_Orta-Boyut.webp",
+"page": "https://trendy.com.tr/en/trendy-side-beach/"
+},
+{
+"id": 568,
+"kind": "hotels",
+"slug": "trendy-side-beach",
+"file": "trendy-side-beach/04",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/09/Trendy-Side-Beach-Hava-02_Buyuk-Boyut-1-1.webp",
+"page": "https://trendy.com.tr/en/trendy-side-beach/"
+},
+{
+"id": 569,
+"kind": "hotels",
+"slug": "trendy-side-beach",
+"file": "trendy-side-beach/06",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/04/trendy-side-standard-room-main-1-1536x1024.webp",
+"page": "https://travel-antalya.com/hotels/trendy-side-beach/"
+},
+{
+"id": 570,
+"kind": "hotels",
+"slug": "trendy-verbena-beach",
+"file": "trendy-verbena-beach/01",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/09/Trendy-Verbena-Beach-Ala-Carte-MenA-12-Orta_Boyut.jpg",
+"page": "https://trendy.com.tr/en/trendy-verbena-beach/"
+},
+{
+"id": 571,
+"kind": "hotels",
+"slug": "trendy-verbena-beach",
+"file": "trendy-verbena-beach/02",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/11/Trendy-Verbena-Beach-Hava-22_Orta-Boyut-2.jpg",
+"page": "https://trendy.com.tr/en/trendy-verbena-beach/"
+},
+{
+"id": 572,
+"kind": "hotels",
+"slug": "trendy-verbena-beach",
+"file": "trendy-verbena-beach/04",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/09/Trendy-Verbena-Beach-Hava-18_Orta-Boyut.jpg",
+"page": "https://trendy.com.tr/en/trendy-verbena-beach/"
+},
+{
+"id": 573,
+"kind": "hotels",
+"slug": "trendy-verbena-beach",
+"file": "trendy-verbena-beach/05",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/09/Trendy-Verbena-Beach-Hava-18_Orta-Boyut-768x511.jpg",
+"page": "https://trendy.com.tr/en/trendy-verbena-beach/"
+},
+{
+"id": 574,
+"kind": "hotels",
+"slug": "trendy-verbena-beach",
+"file": "trendy-verbena-beach/06",
+"url": "https://trendy.com.tr/wp-content/uploads/2023/04/trendy-verbena-family-room-bunkbed-1-scaled-1-2048x878.webp",
+"page": "https://travel-antalya.com/hotels/trendy-verbena-beach/"
+},
+{
+"id": 575,
+"kind": "hotels",
+"slug": "tuvana-hotel",
+"file": "tuvana-hotel/02",
+"url": "https://tuvanahotel.com/wp-content/uploads/2012/07/Tuvana-Hotel-Concept-1-690x450.jpg",
+"page": "https://tuvanahotel.com/tuvana-hotel-gallery/"
+},
+{
+"id": 576,
+"kind": "hotels",
+"slug": "tuvana-hotel",
+"file": "tuvana-hotel/03",
+"url": "https://tuvanahotel.com/wp-content/uploads/2012/07/tuvanahotel2-1024x525.jpg",
+"page": "https://travel-antalya.com/hotels/tuvana-hotel/"
+},
+{
+"id": 577,
+"kind": "hotels",
+"slug": "villa-mahal",
+"file": "villa-mahal/01",
+"url": "https://villamahal.com/images/anasayfa1.jpg",
+"page": "https://villamahal.com/overview/"
+},
+{
+"id": 578,
+"kind": "hotels",
+"slug": "villa-mahal",
+"file": "villa-mahal/02",
+"url": "https://villamahal.com/images/overview1.webp?v=1795541613",
+"page": "https://villamahal.com/overview/"
+},
+{
+"id": 579,
+"kind": "hotels",
+"slug": "villa-mahal",
+"file": "villa-mahal/03",
+"url": "https://villamahal.com/images/overview2.webp?v=1786621574",
+"page": "https://villamahal.com/overview/"
+},
+{
+"id": 580,
+"kind": "hotels",
+"slug": "villa-mahal",
+"file": "villa-mahal/04",
+"url": "https://villamahal.com/images/overview3.webp?v=1786621308",
+"page": "https://villamahal.com/overview/"
+},
+{
+"id": 581,
+"kind": "hotels",
+"slug": "voyage-belek-golf-spa",
+"file": "voyage-belek-golf-spa/40",
+"url": "https://imagessl.etstur.com/files/images/hotelImages/TR/50292/l/Voyage-Belek-Golf-Spa-Genel-107464.jpg",
+"page": "https://www.etstur.com/Voyage-Belek-Golf-Spa"
+},
+{
+"id": 582,
+"kind": "hotels",
+"slug": "voyage-belek-golf-spa",
+"file": "voyage-belek-golf-spa/41",
+"url": "https://images.etstur.com/imgproxy/files/images/hotelImages/TR/50292/l/Voyage-Belek-Golf---Spa-Genel-366453.jpg",
+"page": "https://images.etstur.com/imgproxy/files/images/hotelImages/TR/50292/l/Voyage-Belek-Golf---Spa-Genel-366453.jpg"
+},
+{
+"id": 583,
+"kind": "hotels",
+"slug": "voyage-belek-golf-spa",
+"file": "voyage-belek-golf-spa/42",
+"url": "https://www.coraltravel.lv/_next/image?q=95&url=https%3A%2F%2Fcontent.coraltravel.lv%2Fresize%2F1600x900%2Fmedia%2Fimage%2F1%2F982%2F637612627751040585.jpg&w=3840",
+"page": "https://www.coraltravel.lv/_next/image?q=95&url=https%3A%2F%2Fcontent.coraltravel.lv%2Fresize%2F1600x900%2Fmedia%2Fimage%2F1%2F982%2F637612627751040585.jpg&w=3840"
+},
+{
+"id": 584,
+"kind": "hotels",
+"slug": "voyage-belek-golf-spa",
+"file": "voyage-belek-golf-spa/43",
+"url": "https://www.haystravel.co.uk/mediaLocal/gtah4rt2/image-7-min.jpg",
+"page": "https://www.haystravel.co.uk/mediaLocal/gtah4rt2/image-7-min.jpg"
+},
+{
+"id": 585,
+"kind": "hotels",
+"slug": "voyage-sorgun",
+"file": "voyage-sorgun/05",
+"url": "https://voyagecdn.blob.core.windows.net/mediafiles/voyage_sorgun/SPA_Fitness_Center/Voyage-Sorgun-Fitness-Center-3.jpg",
+"page": "https://www.voyagehotel.com/en/voyage-sorgun"
+},
+{
+"id": 586,
+"kind": "restaurants",
+"slug": "7-mehmet",
+"file": "7-mehmet/01",
+"url": "https://7mehmet.com/images/restaurant/1_7-mehmet-antalya_0.jpg",
+"page": "https://7mehmet.com/en/7-mehmet-antalya"
+},
+{
+"id": 587,
+"kind": "restaurants",
+"slug": "7-mehmet",
+"file": "7-mehmet/02",
+"url": "https://7mehmet.com/images/restaurant/2_7-mehmet-istanbul_0.jpg",
+"page": "https://7mehmet.com/en/7-mehmet-antalya"
+},
+{
+"id": 588,
+"kind": "restaurants",
+"slug": "7-mehmet",
+"file": "7-mehmet/03",
+"url": "https://7mehmet.com/images/restaurant/1_7-mehmet-antalya_2.jpg?v=2.02",
+"page": "https://7mehmet.com/en/7-mehmet-antalya"
+},
+{
+"id": 589,
+"kind": "restaurants",
+"slug": "7-mehmet",
+"file": "7-mehmet/04",
+"url": "https://7mehmet.com/images/restaurant/1_7-mehmet-antalya_3.jpg?v=2.02",
+"page": "https://7mehmet.com/en/7-mehmet-antalya"
+},
+{
+"id": 590,
+"kind": "restaurants",
+"slug": "7-mehmet",
+"file": "7-mehmet/05",
+"url": "https://7mehmet.com/images/galeri/40__0.jpg",
+"page": "https://7mehmet.com/en/7-mehmet-antalya"
+},
+{
+"id": 591,
+"kind": "restaurants",
+"slug": "asmani-restaurant",
+"file": "asmani-restaurant/01",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/gdydqeqd/akra-antalya-asmani-banner.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/asmani-restaurant/"
+},
+{
+"id": 592,
+"kind": "restaurants",
+"slug": "asmani-restaurant",
+"file": "asmani-restaurant/02",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/b1maug3i/akra-antalya-asmani-banner1.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/asmani-restaurant/"
+},
+{
+"id": 593,
+"kind": "restaurants",
+"slug": "asmani-restaurant",
+"file": "asmani-restaurant/03",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/zsej4s1q/akra-antalya-asmani-banner2.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/asmani-restaurant/"
+},
+{
+"id": 594,
+"kind": "restaurants",
+"slug": "asmani-restaurant",
+"file": "asmani-restaurant/04",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/gyrpmlpc/akra-antalya-asmani-banner3.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/asmani-restaurant/"
+},
+{
+"id": 595,
+"kind": "restaurants",
+"slug": "asmani-restaurant",
+"file": "asmani-restaurant/05",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/yeeb5fuo/akra-antalya-asmani-banner4.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/asmani-restaurant/"
+},
+{
+"id": 596,
+"kind": "restaurants",
+"slug": "ayar-meyhanesi",
+"file": "ayar-meyhanesi/31",
+"url": "https://ayarmeyhanesi.com/images/galeri/gallery_12.jpg",
+"page": "https://ayarmeyhanesi.com/images/galeri/gallery_12.jpg"
+},
+{
+"id": 597,
+"kind": "restaurants",
+"slug": "ayar-meyhanesi",
+"file": "ayar-meyhanesi/32",
+"url": "https://www.antalya-direkt.de/media/b7/ba/14/1734007790/Meyhanesi_007.jpg",
+"page": "https://www.antalya-direkt.de/media/b7/ba/14/1734007790/Meyhanesi_007.jpg"
+},
+{
+"id": 598,
+"kind": "restaurants",
+"slug": "ayar-meyhanesi",
+"file": "ayar-meyhanesi/33",
+"url": "https://cdn-europe.dugunbuketi.com/media/139577/conversions/ayar-meyhanesi-0u8ExQm-lg.jpg",
+"page": "https://cdn-europe.dugunbuketi.com/media/139577/conversions/ayar-meyhanesi-0u8ExQm-lg.jpg"
+},
+{
+"id": 599,
+"kind": "restaurants",
+"slug": "barinak-balik-evi-lara",
+"file": "barinak-balik-evi-lara/40",
+"url": "https://antalyacityzone.com/images/cityguideplaces/balikci-isa/balikci-isa15319164131532074410.jpg",
+"page": "https://antalyacityzone.com/sehir-rehberi/yiyecek-icecek/barinak-balik-evi/757"
+},
+{
+"id": 600,
+"kind": "restaurants",
+"slug": "barinak-balik-evi-lara",
+"file": "barinak-balik-evi-lara/42",
+"url": "https://antalyacityzone.com/images/cityguideplaces/barinak-balik-evi/barinak1532075068.jpg",
+"page": "https://antalyacityzone.com/images/cityguideplaces/barinak-balik-evi/barinak1532075068.jpg"
+},
+{
+"id": 601,
+"kind": "restaurants",
+"slug": "kale-panorama-restaurant",
+"file": "kale-panorama-restaurant/40",
+"url": "https://static.wixstatic.com/media/bd6add_81a835fc05584a5283d76beb897894a4~mv2.jpg/v1/fill/w_640%2Ch_640%2Cq_90%2Cenc_avif%2Cquality_auto/bd6add_81a835fc05584a5283d76beb897894a4~mv2.jpg",
+"page": "https://www.explorealanya.com/places/kale-panorama-restaurant"
+},
+{
+"id": 602,
+"kind": "restaurants",
+"slug": "kale-panorama-restaurant",
+"file": "kale-panorama-restaurant/41",
+"url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/73/de/f4/kale-panorama-restaurant.jpg?h=-1&s=1&w=900",
+"page": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/73/de/f4/kale-panorama-restaurant.jpg?h=-1&s=1&w=900"
+},
+{
+"id": 603,
+"kind": "restaurants",
+"slug": "kale-panorama-restaurant",
+"file": "kale-panorama-restaurant/42",
+"url": "https://alanyapanorama.com/upload/galeri/thump_1624466390.jpg",
+"page": "https://alanyapanorama.com/upload/galeri/thump_1624466390.jpg"
+},
+{
+"id": 604,
+"kind": "restaurants",
+"slug": "kale-panorama-restaurant",
+"file": "kale-panorama-restaurant/43",
+"url": "https://cdn-ynd-nav.technolab.com.ru/file/662257967a66048b49a07b84",
+"page": "https://cdn-ynd-nav.technolab.com.ru/file/662257967a66048b49a07b84"
+},
+{
+"id": 605,
+"kind": "restaurants",
+"slug": "naturel-restaurant-kas",
+"file": "naturel-restaurant-kas/01",
+"url": "https://www.naturelrestoran.com/wp-content/uploads/2020/09/nt-r-1.jpg.webp",
+"page": "https://www.naturelrestoran.com/en/"
+},
+{
+"id": 606,
+"kind": "restaurants",
+"slug": "naturel-restaurant-kas",
+"file": "naturel-restaurant-kas/02",
+"url": "https://www.naturelrestoran.com/wp-content/uploads/2020/09/nt-r-1-1-770x513.jpg.webp",
+"page": "https://www.naturelrestoran.com/en/"
+},
+{
+"id": 607,
+"kind": "restaurants",
+"slug": "naturel-restaurant-kas",
+"file": "naturel-restaurant-kas/03",
+"url": "https://www.naturelrestoran.com/wp-content/uploads/2020/09/nt-r2-1-770x513.jpg.webp",
+"page": "https://www.naturelrestoran.com/en/"
+},
+{
+"id": 608,
+"kind": "restaurants",
+"slug": "naturel-restaurant-kas",
+"file": "naturel-restaurant-kas/04",
+"url": "https://www.naturelrestoran.com/wp-content/uploads/2020/09/nt-y2-1-770x513.jpg.webp",
+"page": "https://www.naturelrestoran.com/en/"
+},
+{
+"id": 609,
+"kind": "restaurants",
+"slug": "nemo-restaurant-lounge",
+"file": "nemo-restaurant-lounge/02",
+"url": "https://cdn.prod.website-files.com/676813ee717640eb15aace28/69e8c8ec284c0c15d2aa167b_Nemo%20Slider%20Image%201%20-%20Magical%20Evening.webp",
+"page": "https://www.nemorestaurants.com/"
+},
+{
+"id": 610,
+"kind": "restaurants",
+"slug": "nemo-restaurant-lounge",
+"file": "nemo-restaurant-lounge/03",
+"url": "https://cdn.prod.website-files.com/676813ee717640eb15aace28/69e8c8f3e5585eb0cc0c14e4_Nemo%20Slider%20Image%202%20-%20Art%20Of%20Dining.webp",
+"page": "https://www.nemorestaurants.com/"
+},
+{
+"id": 611,
+"kind": "restaurants",
+"slug": "nemo-restaurant-lounge",
+"file": "nemo-restaurant-lounge/04",
+"url": "https://cdn.prod.website-files.com/676813ee717640eb15aace28/69e8c8f82e57dd86a5d441d7_Nemo%20Slider%20Image%203%20-%20Embrace%20Elegance.webp",
+"page": "https://www.nemorestaurants.com/"
+},
+{
+"id": 612,
+"kind": "restaurants",
+"slug": "nemo-restaurant-lounge",
+"file": "nemo-restaurant-lounge/05",
+"url": "https://cdn.prod.website-files.com/676813ee717640eb15aace28/69ea08b18934147ca6390b1d_68baabfd9e25ae12b879bcec_68834346fc3d71c8560f4155_Nemo1823%20(1).webp",
+"page": "https://www.nemorestaurants.com/"
+},
+{
+"id": 613,
+"kind": "restaurants",
+"slug": "pablito-bistro",
+"file": "pablito-bistro/01",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/akllr41a/akra-antalya-pablito-bistro-banner.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
+},
+{
+"id": 614,
+"kind": "restaurants",
+"slug": "pablito-bistro",
+"file": "pablito-bistro/02",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/ra4fm43e/akra-antalya-pablito-bistro-banner1.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
+},
+{
+"id": 615,
+"kind": "restaurants",
+"slug": "pablito-bistro",
+"file": "pablito-bistro/03",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/pkuopn5v/akra-antalya-pablito-bistro-banner2.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
+},
+{
+"id": 616,
+"kind": "restaurants",
+"slug": "pablito-bistro",
+"file": "pablito-bistro/04",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/jgeign43/akra-antalya-pablito-bistro-banner3.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
+},
+{
+"id": 617,
+"kind": "restaurants",
+"slug": "pablito-bistro",
+"file": "pablito-bistro/05",
+"url": "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/gw1njmjq/akra-antalya-pablito-bistro-banner4.jpg",
+"page": "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
+},
+{
+"id": 618,
+"kind": "restaurants",
+"slug": "parlak-restaurant",
+"file": "parlak-restaurant/02",
+"url": "https://www.parlakrestaurant.com/wp-content/uploads/2023/05/dana-pirzola.jpg",
+"page": "https://www.parlakrestaurant.com/"
+},
+{
+"id": 619,
+"kind": "restaurants",
+"slug": "parlak-restaurant",
+"file": "parlak-restaurant/06",
+"url": "https://www.parlakrestaurant.com/wp-content/uploads/2023/06/Yaprak-cigeri-tavuk-cigeri.jpg",
+"page": "https://travel-antalya.com/restaurants/parlak-restaurant/"
+},
+{
+"id": 620,
+"kind": "restaurants",
+"slug": "ravza-restaurant",
+"file": "ravza-restaurant/01",
+"url": "http://www.ravzarestaurant.com/wp-content/uploads/2022/09/ravz23.jpg",
+"page": "https://www.ravzarestaurant.com/"
+},
+{
+"id": 621,
+"kind": "restaurants",
+"slug": "ravza-restaurant",
+"file": "ravza-restaurant/03",
+"url": "https://www.ravzarestaurant.com/wp-content/uploads/2023/05/kiremit-bonfile_main.webp",
+"page": "https://www.ravzarestaurant.com/"
+},
+{
+"id": 622,
+"kind": "restaurants",
+"slug": "ravza-restaurant",
+"file": "ravza-restaurant/04",
+"url": "https://www.ravzarestaurant.com/wp-content/uploads/2021/05/huluklu-corba-950x634.jpg",
+"page": "https://www.ravzarestaurant.com/"
+},
+{
+"id": 623,
+"kind": "restaurants",
+"slug": "ravza-restaurant",
+"file": "ravza-restaurant/05",
+"url": "https://www.ravzarestaurant.com/wp-content/uploads/2021/05/alanya-sealight-950x633.webp",
+"page": "https://www.ravzarestaurant.com/"
+},
+{
+"id": 624,
+"kind": "restaurants",
+"slug": "seraser-fine-dining",
+"file": "seraser-fine-dining/01",
+"url": "https://framerusercontent.com/images/FHhAgQoPxoyWHojzkthVEC9lnw.webp?width=2084&height=1667",
+"page": "https://www.seraserrestaurant.com/en/"
+},
+{
+"id": 625,
+"kind": "restaurants",
+"slug": "seraser-fine-dining",
+"file": "seraser-fine-dining/02",
+"url": "https://framerusercontent.com/images/YazbNoM3tGGD4Uj8lCBhb1xN7Ow.webp?width=2084&height=1667",
+"page": "https://www.seraserrestaurant.com/en/"
+},
+{
+"id": 626,
+"kind": "restaurants",
+"slug": "seraser-fine-dining",
+"file": "seraser-fine-dining/04",
+"url": "https://framerusercontent.com/images/Kwi7XGQcc9o4zmERIqOHqfJWhY.webp?width=6086&height=4169",
+"page": "https://www.seraserrestaurant.com/en/"
+},
+{
+"id": 627,
+"kind": "restaurants",
+"slug": "seraser-fine-dining",
+"file": "seraser-fine-dining/05",
+"url": "https://framerusercontent.com/images/emvdNYNXbfClsId6omZdgvSKw.webp?width=4000&height=2709",
+"page": "https://www.seraserrestaurant.com/en/"
+},
+{
+"id": 628,
+"kind": "restaurants",
+"slug": "sisci-ibo",
+"file": "sisci-ibo/06",
+"url": "https://www.sisciibo.com.tr/inc/img/background/siskofte3.jpg",
+"page": "https://travel-antalya.com/restaurants/sisci-ibo/"
+},
+{
+"id": 629,
+"kind": "restaurants",
+"slug": "tirmis",
+"file": "tirmis/01",
+"url": "https://api.baruthotelsgroup.com/uploads/pages/35882a4c-f159-2411-31c3-ad7e95f77967/7dac9dd097ad3072a660cc47ab53a416.webp",
+"page": "https://bayoulara.com/en/gastronomy/tirmis"
+},
+{
+"id": 630,
+"kind": "restaurants",
+"slug": "tirmis",
+"file": "tirmis/02",
+"url": "https://api.baruthotelsgroup.com/uploads/pages/35882a4c-f159-2411-31c3-ad7e95f77967/89fc1374015f6ade3a70631e1c5b5937.webp",
+"page": "https://bayoulara.com/en/gastronomy/tirmis"
+},
+{
+"id": 631,
+"kind": "restaurants",
+"slug": "tirmis",
+"file": "tirmis/03",
+"url": "https://api.baruthotelsgroup.com/uploads/pages/35882a4c-f159-2411-31c3-ad7e95f77967/dcfc8ccfebdc80c9b5d0cec597f057d0.jpg",
+"page": "https://bayoulara.com/en/gastronomy/tirmis"
+},
+{
+"id": 632,
+"kind": "restaurants",
+"slug": "tirmis",
+"file": "tirmis/04",
+"url": "https://api.baruthotelsgroup.com/uploads/pages/35882a4c-f159-2411-31c3-ad7e95f77967/a4dd402ec008ddb7e9cb02f49a27d4cd.jpg",
+"page": "https://bayoulara.com/en/gastronomy/tirmis"
+}
+]
