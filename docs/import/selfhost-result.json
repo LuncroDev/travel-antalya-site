@@ -824,5 +824,52 @@
    "/images/uploads/venue-zizi-beach-club-alanya-4.jpg"
   ],
   "errors": []
+ },
+ "hotels/tui-blue-palm-garden": {
+  "page": "https://www.tui-blue.com/en/en/hotels/tui-blue-palm-garden/",
+  "saved": [
+   "/images/uploads/venue-tui-blue-palm-garden-1.jpg",
+   "/images/uploads/venue-tui-blue-palm-garden-2.jpg",
+   "/images/uploads/venue-tui-blue-palm-garden-3.jpg",
+   "/images/uploads/venue-tui-blue-palm-garden-4.jpg",
+   "/images/uploads/venue-tui-blue-palm-garden-5.jpg",
+   "/images/uploads/venue-tui-blue-palm-garden-6.jpg"
+  ],
+  "errors": []
+ },
+ "hotels/tui-blue-xanthe": {
+  "page": "https://www.tui-blue.com/en/en/hotels/tui-blue-xanthe/",
+  "saved": [
+   "/images/uploads/venue-tui-blue-xanthe-1.jpg",
+   "/images/uploads/venue-tui-blue-xanthe-2.jpg",
+   "/images/uploads/venue-tui-blue-xanthe-3.jpg",
+   "/images/uploads/venue-tui-blue-xanthe-4.jpg",
+   "/images/uploads/venue-tui-blue-xanthe-5.jpg",
+   "/images/uploads/venue-tui-blue-xanthe-6.jpg"
+  ],
+  "errors": []
+ },
+ "restaurants/nasreddin-et-ve-tandir-konyaalti": {
+  "page": "https://www.nasreddinrestoran.com/hakkimizda/",
+  "saved": [],
+  "errors": [
+   "https://www.nasreddinrestoran.com/wp-content/uploads/2026/01/Nasreddin-Restaurant2-1.webp: 403 text/html",
+   "https://www.nasreddinrestoran.com/wp-content/uploads/2026/02/Tas-Firinin-Sirri-1.webp: 403 text/html",
+   "https://www.nasreddinrestoran.com/wp-content/uploads/2026/01/Kuzu-Tandir-2.webp: 403 text/html",
+   "https://www.nasreddinrestoran.com/wp-content/uploads/2026/01/KABURGA-scaled-1.webp: 403 text/html",
+   "https://www.nasreddinrestoran.com/wp-content/uploads/2026/03/20191013_152453-1024x576.jpg: 403 text/html"
+  ]
+ },
+ "restaurants/lapero-kas": {
+  "page": "https://laperokas.com/en/",
+  "saved": [
+   "/images/uploads/venue-lapero-kas-1.webp",
+   "/images/uploads/venue-lapero-kas-2.webp",
+   "/images/uploads/venue-lapero-kas-3.webp",
+   "/images/uploads/venue-lapero-kas-4.webp",
+   "/images/uploads/venue-lapero-kas-5.webp",
+   "/images/uploads/venue-lapero-kas-6.webp"
+  ],
+  "errors": []
  }
 }
