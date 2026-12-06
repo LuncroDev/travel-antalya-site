@@ -1,0 +1,4375 @@
+{
+ "1": {
+  "ok": true,
+  "bytes": 762470,
+  "width": 2162,
+  "height": 1440,
+  "img": "img/delphin-deluxe/31.jpg"
+ },
+ "2": {
+  "ok": true,
+  "bytes": 185876,
+  "width": 1200,
+  "height": 803,
+  "img": "img/delphin-deluxe/32.jpg"
+ },
+ "3": {
+  "ok": true,
+  "bytes": 178644,
+  "width": 1080,
+  "height": 720,
+  "img": "img/delphin-deluxe/33.jpg"
+ },
+ "4": {
+  "ok": true,
+  "bytes": 1643111,
+  "width": 2560,
+  "height": 1707,
+  "img": "img/club-med-palmiye/01.jpg"
+ },
+ "5": {
+  "ok": true,
+  "bytes": 868845,
+  "width": 2160,
+  "height": 1350,
+  "img": "img/sherwood-exclusive-lara/01.jpg"
+ },
+ "6": {
+  "ok": true,
+  "bytes": 52436,
+  "width": 780,
+  "height": 510,
+  "img": "img/sherwood-exclusive-lara/02.jpg"
+ },
+ "7": {
+  "ok": true,
+  "bytes": 48060,
+  "width": 780,
+  "height": 510,
+  "img": "img/sherwood-exclusive-lara/03.jpg"
+ },
+ "8": {
+  "ok": true,
+  "bytes": 45110,
+  "width": 780,
+  "height": 510,
+  "img": "img/sherwood-exclusive-lara/04.jpg"
+ },
+ "9": {
+  "ok": true,
+  "bytes": 48816,
+  "width": 780,
+  "height": 510,
+  "img": "img/sherwood-exclusive-lara/05.jpg"
+ },
+ "10": {
+  "ok": true,
+  "bytes": 91954,
+  "width": 900,
+  "height": 642,
+  "img": "img/lukka-exclusive-hotel/01.jpg"
+ },
+ "11": {
+  "ok": true,
+  "bytes": 96102,
+  "width": 2000,
+  "height": 1600,
+  "img": "img/lukka-exclusive-hotel/02.jpg"
+ },
+ "13": {
+  "ok": true,
+  "bytes": 386182,
+  "width": 1000,
+  "height": 666,
+  "img": "img/kaleici-meyhanesi-alanya/05.jpg"
+ },
+ "14": {
+  "ok": true,
+  "bytes": 433596,
+  "width": 1920,
+  "height": 920,
+  "img": "img/gloria-golf-resort/01.jpg"
+ },
+ "15": {
+  "ok": true,
+  "bytes": 55256,
+  "width": 880,
+  "height": 640,
+  "img": "img/gloria-golf-resort/02.jpg"
+ },
+ "16": {
+  "ok": true,
+  "bytes": 55066,
+  "width": 880,
+  "height": 640,
+  "img": "img/gloria-golf-resort/03.jpg"
+ },
+ "17": {
+  "ok": true,
+  "bytes": 48046,
+  "width": 880,
+  "height": 640,
+  "img": "img/gloria-golf-resort/04.jpg"
+ },
+ "18": {
+  "ok": true,
+  "bytes": 58904,
+  "width": 880,
+  "height": 640,
+  "img": "img/gloria-golf-resort/05.jpg"
+ },
+ "19": {
+  "ok": true,
+  "bytes": 386468,
+  "width": 1920,
+  "height": 920,
+  "img": "img/gloria-verde-resort/01.jpg"
+ },
+ "20": {
+  "ok": true,
+  "bytes": 208628,
+  "width": 880,
+  "height": 640,
+  "img": "img/gloria-verde-resort/02.jpg"
+ },
+ "21": {
+  "ok": true,
+  "bytes": 115124,
+  "width": 880,
+  "height": 640,
+  "img": "img/gloria-verde-resort/03.jpg"
+ },
+ "22": {
+  "ok": true,
+  "bytes": 84792,
+  "width": 880,
+  "height": 640,
+  "img": "img/gloria-verde-resort/04.jpg"
+ },
+ "23": {
+  "ok": true,
+  "bytes": 48512,
+  "width": 880,
+  "height": 640,
+  "img": "img/gloria-verde-resort/05.jpg"
+ },
+ "24": {
+  "ok": true,
+  "bytes": 224224,
+  "width": 1200,
+  "height": 1200,
+  "img": "img/gloria-golf-club/01.jpg"
+ },
+ "25": {
+  "ok": true,
+  "bytes": 34804,
+  "width": 884,
+  "height": 1324,
+  "img": "img/gloria-golf-club/02.jpg"
+ },
+ "26": {
+  "ok": true,
+  "bytes": 82614,
+  "width": 884,
+  "height": 1324,
+  "img": "img/gloria-golf-club/03.jpg"
+ },
+ "27": {
+  "ok": true,
+  "bytes": 168430,
+  "width": 884,
+  "height": 1324,
+  "img": "img/gloria-golf-club/04.jpg"
+ },
+ "28": {
+  "ok": true,
+  "bytes": 615964,
+  "width": 2592,
+  "height": 1728,
+  "img": "img/antalya-street-markets-by-day/30.jpg"
+ },
+ "29": {
+  "ok": true,
+  "bytes": 128812,
+  "width": 860,
+  "height": 645,
+  "img": "img/antalya-street-markets-by-day/31.jpg"
+ },
+ "30": {
+  "ok": true,
+  "bytes": 99104,
+  "width": 860,
+  "height": 645,
+  "img": "img/antalya-street-markets-by-day/32.jpg"
+ },
+ "31": {
+  "ok": true,
+  "bytes": 128510,
+  "width": 860,
+  "height": 645,
+  "img": "img/antalya-street-markets-by-day/33.jpg"
+ },
+ "32": {
+  "ok": true,
+  "bytes": 141538,
+  "width": 800,
+  "height": 600,
+  "img": "img/saklikent-ski-day-trip-from-antalya/02.jpg"
+ },
+ "33": {
+  "ok": true,
+  "bytes": 159609,
+  "width": 800,
+  "height": 600,
+  "img": "img/saklikent-ski-day-trip-from-antalya/03.jpg"
+ },
+ "34": {
+  "ok": true,
+  "bytes": 131898,
+  "width": 800,
+  "height": 600,
+  "img": "img/saklikent-ski-day-trip-from-antalya/04.jpg"
+ },
+ "35": {
+  "ok": true,
+  "bytes": 138741,
+  "width": 800,
+  "height": 600,
+  "img": "img/saklikent-ski-day-trip-from-antalya/05.jpg"
+ },
+ "36": {
+  "ok": true,
+  "bytes": 316708,
+  "width": 1200,
+  "height": 1200,
+  "img": "img/4-kose-restaurant-konyaalti/01.jpg"
+ },
+ "37": {
+  "ok": true,
+  "bytes": 49150,
+  "width": 1023,
+  "height": 682,
+  "img": "img/4-kose-restaurant-konyaalti/02.jpg"
+ },
+ "38": {
+  "ok": true,
+  "bytes": 36420,
+  "width": 1023,
+  "height": 682,
+  "img": "img/4-kose-restaurant-konyaalti/03.jpg"
+ },
+ "39": {
+  "ok": true,
+  "bytes": 133423,
+  "width": 1050,
+  "height": 700,
+  "img": "img/4-kose-restaurant-konyaalti/04.jpg"
+ },
+ "41": {
+  "ok": true,
+  "bytes": 291905,
+  "width": 960,
+  "height": 720,
+  "img": "img/hasanaga-restaurant/40.jpg"
+ },
+ "42": {
+  "ok": true,
+  "bytes": 121624,
+  "width": 626,
+  "height": 426,
+  "img": "img/kanatci-ali-asker-sirinyali/30.jpg"
+ },
+ "43": {
+  "ok": true,
+  "bytes": 178598,
+  "width": 1000,
+  "height": 582,
+  "img": "img/kanatci-ali-asker-sirinyali/31.jpg"
+ },
+ "44": {
+  "ok": true,
+  "bytes": 95101,
+  "width": 600,
+  "height": 400,
+  "img": "img/kanatci-ali-asker-sirinyali/32.jpg"
+ },
+ "45": {
+  "ok": true,
+  "bytes": 228795,
+  "width": 1200,
+  "height": 675,
+  "img": "img/kumm-balik-lara/01.jpg"
+ },
+ "46": {
+  "ok": true,
+  "bytes": 440069,
+  "width": 1196,
+  "height": 636,
+  "img": "img/kumm-balik-lara/03.jpg"
+ },
+ "47": {
+  "ok": true,
+  "bytes": 128378,
+  "width": 900,
+  "height": 500,
+  "img": "img/panorama-lake-manavgat/01.jpg"
+ },
+ "48": {
+  "ok": true,
+  "bytes": 43162,
+  "width": 768,
+  "height": 432,
+  "img": "img/panorama-lake-manavgat/02.jpg"
+ },
+ "50": {
+  "ok": true,
+  "bytes": 116538,
+  "width": 1080,
+  "height": 1080,
+  "img": "img/aycin-asan-konseri-2026-12-16-muratpasa/01.jpg"
+ },
+ "51": {
+  "ok": true,
+  "bytes": 106276,
+  "width": 710,
+  "height": 710,
+  "img": "img/aycin-asan-konseri-2026-12-16-muratpasa/02.jpg"
+ },
+ "52": {
+  "ok": true,
+  "bytes": 190626,
+  "width": 1080,
+  "height": 1080,
+  "img": "img/aycin-asan-konseri-2026-12-16-muratpasa/03.jpg"
+ },
+ "53": {
+  "ok": true,
+  "bytes": 737179,
+  "width": 3413,
+  "height": 2277,
+  "img": "img/aycin-asan-konseri-2026-12-16-muratpasa/04.jpg"
+ },
+ "54": {
+  "ok": true,
+  "bytes": 127464,
+  "width": 600,
+  "height": 800,
+  "img": "img/bir-basyapit-dvorak-2026-12-05-muratpasa/01.jpg"
+ },
+ "55": {
+  "ok": true,
+  "bytes": 113906,
+  "width": 600,
+  "height": 800,
+  "img": "img/floransa-anilari-2027-01-21-muratpasa/01.jpg"
+ },
+ "56": {
+  "ok": true,
+  "bytes": 113729,
+  "width": 600,
+  "height": 800,
+  "img": "img/renkler-ve-yansimalar-2027-01-18-muratpasa/01.jpg"
+ },
+ "57": {
+  "ok": true,
+  "bytes": 108205,
+  "width": 600,
+  "height": 800,
+  "img": "img/romantizmin-iki-ustasi-2026-12-22-muratpasa/01.jpg"
+ },
+ "58": {
+  "ok": true,
+  "bytes": 91946,
+  "width": 750,
+  "height": 422,
+  "img": "img/antalya-ethnography-museum/30.jpg"
+ },
+ "59": {
+  "ok": true,
+  "bytes": 873690,
+  "width": 1280,
+  "height": 720,
+  "img": "img/antalya-ethnography-museum/31.jpg"
+ },
+ "60": {
+  "ok": true,
+  "bytes": 634052,
+  "width": 1280,
+  "height": 720,
+  "img": "img/antalya-ethnography-museum/32.jpg"
+ },
+ "61": {
+  "ok": true,
+  "bytes": 414400,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/antalya-ethnography-museum/33.jpg"
+ },
+ "62": {
+  "ok": true,
+  "bytes": 100254,
+  "width": 900,
+  "height": 648,
+  "img": "img/dim-cave/30.jpg"
+ },
+ "63": {
+  "ok": true,
+  "bytes": 542307,
+  "width": 2000,
+  "height": 1334,
+  "img": "img/dim-cave/31.jpg"
+ },
+ "64": {
+  "ok": false,
+  "error": "403"
+ },
+ "65": {
+  "ok": true,
+  "bytes": 7057963,
+  "width": 2832,
+  "height": 4256,
+  "img": "img/eurymedon-bridge/50.jpg"
+ },
+ "66": {
+  "ok": true,
+  "bytes": 119949,
+  "width": 750,
+  "height": 500,
+  "img": "img/oluk-bridge/30.jpg"
+ },
+ "67": {
+  "ok": true,
+  "bytes": 146952,
+  "width": 769,
+  "height": 480,
+  "img": "img/oluk-bridge/32.jpg"
+ },
+ "68": {
+  "ok": true,
+  "bytes": 742359,
+  "width": 800,
+  "height": 500,
+  "img": "img/oluk-bridge/33.jpg"
+ },
+ "69": {
+  "ok": true,
+  "bytes": 527056,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/side-museum/05.jpg"
+ },
+ "70": {
+  "ok": true,
+  "bytes": 523006,
+  "width": 864,
+  "height": 486,
+  "img": "img/sillyon-ancient-city/50.jpg"
+ },
+ "71": {
+  "ok": true,
+  "bytes": 103585,
+  "width": 900,
+  "height": 600,
+  "img": "img/accessible-beaches-in-antalya/30.jpg"
+ },
+ "72": {
+  "ok": true,
+  "bytes": 77021,
+  "width": 800,
+  "height": 533,
+  "img": "img/accessible-beaches-in-antalya/31.jpg"
+ },
+ "73": {
+  "ok": true,
+  "bytes": 117685,
+  "width": 900,
+  "height": 600,
+  "img": "img/accessible-beaches-in-antalya/32.jpg"
+ },
+ "74": {
+  "ok": true,
+  "bytes": 50552,
+  "width": 800,
+  "height": 534,
+  "img": "img/antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/30.jpg"
+ },
+ "75": {
+  "ok": true,
+  "bytes": 100658,
+  "width": 966,
+  "height": 609,
+  "img": "img/antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/31.jpg"
+ },
+ "76": {
+  "ok": true,
+  "bytes": 141758,
+  "width": 1200,
+  "height": 800,
+  "img": "img/antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/32.jpg"
+ },
+ "77": {
+  "ok": true,
+  "bytes": 144362,
+  "width": 1200,
+  "height": 889,
+  "img": "img/antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/33.jpg"
+ },
+ "78": {
+  "ok": true,
+  "bytes": 73880,
+  "width": 923,
+  "height": 480,
+  "img": "img/cop-town-kaleici-antalya-climate-talks-exhibitions-2026/01.jpg"
+ },
+ "79": {
+  "ok": true,
+  "bytes": 524425,
+  "width": 1600,
+  "height": 1200,
+  "img": "img/cop-town-kaleici-antalya-climate-talks-exhibitions-2026/03.jpg"
+ },
+ "80": {
+  "ok": true,
+  "bytes": 2712534,
+  "width": 1792,
+  "height": 2400,
+  "img": "img/cop-town-kaleici-antalya-climate-talks-exhibitions-2026/04.jpg"
+ },
+ "81": {
+  "ok": true,
+  "bytes": 3861226,
+  "width": 3024,
+  "height": 4032,
+  "img": "img/cop-town-kaleici-antalya-climate-talks-exhibitions-2026/05.jpg"
+ },
+ "84": {
+  "ok": true,
+  "bytes": 158608,
+  "width": 1000,
+  "height": 750,
+  "img": "img/diving-in-kas/01.jpg"
+ },
+ "85": {
+  "ok": true,
+  "bytes": 236714,
+  "width": 1200,
+  "height": 750,
+  "img": "img/diving-in-kas/02.jpg"
+ },
+ "86": {
+  "ok": true,
+  "bytes": 130261,
+  "width": 1125,
+  "height": 744,
+  "img": "img/diving-in-kas/04.jpg"
+ },
+ "87": {
+  "ok": true,
+  "bytes": 108304,
+  "width": 720,
+  "height": 480,
+  "img": "img/kekova-boat-trips/30.jpg"
+ },
+ "88": {
+  "ok": true,
+  "bytes": 222688,
+  "width": 1200,
+  "height": 675,
+  "img": "img/kekova-boat-trips/32.jpg"
+ },
+ "89": {
+  "ok": true,
+  "bytes": 495583,
+  "width": 1600,
+  "height": 868,
+  "img": "img/kekova-boat-trips/33.jpg"
+ },
+ "90": {
+  "ok": true,
+  "bytes": 495306,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/kundu-hotels-compared/01.jpg"
+ },
+ "91": {
+  "ok": true,
+  "bytes": 429308,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/kundu-hotels-compared/02.jpg"
+ },
+ "92": {
+  "ok": true,
+  "bytes": 372851,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/lara-public-beaches/30.jpg"
+ },
+ "93": {
+  "ok": true,
+  "bytes": 85464,
+  "width": 900,
+  "height": 648,
+  "img": "img/lara-public-beaches/31.jpg"
+ },
+ "94": {
+  "ok": true,
+  "bytes": 62588,
+  "width": 728,
+  "height": 485,
+  "img": "img/lara-public-beaches/32.jpg"
+ },
+ "95": {
+  "ok": true,
+  "bytes": 72803,
+  "width": 1024,
+  "height": 575,
+  "img": "img/lara-public-beaches/33.jpg"
+ },
+ "96": {
+  "ok": true,
+  "bytes": 139688,
+  "width": 892,
+  "height": 604,
+  "img": "img/where-to-eat-in-lara-antalya/60.jpg"
+ },
+ "97": {
+  "ok": true,
+  "bytes": 121712,
+  "width": 1152,
+  "height": 768,
+  "img": "img/where-to-eat-in-lara-antalya/61.jpg"
+ },
+ "98": {
+  "ok": true,
+  "bytes": 112508,
+  "width": 1650,
+  "height": 810,
+  "img": "img/lykia-links-antalya/05.jpg"
+ },
+ "99": {
+  "ok": true,
+  "bytes": 100307,
+  "width": 600,
+  "height": 600,
+  "img": "img/robinson-nobilis-golf-club/40.jpg"
+ },
+ "100": {
+  "ok": true,
+  "bytes": 625050,
+  "width": 2048,
+  "height": 1536,
+  "img": "img/robinson-nobilis-golf-club/41.jpg"
+ },
+ "101": {
+  "ok": true,
+  "bytes": 100517,
+  "width": 1200,
+  "height": 800,
+  "img": "img/robinson-nobilis-golf-club/42.jpg"
+ },
+ "102": {
+  "ok": true,
+  "bytes": 148308,
+  "width": 1100,
+  "height": 730,
+  "img": "img/robinson-nobilis-golf-club/43.jpg"
+ },
+ "103": {
+  "ok": true,
+  "bytes": 998784,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/sueno-golf-club/30.jpg"
+ },
+ "104": {
+  "ok": true,
+  "bytes": 285910,
+  "width": 1166,
+  "height": 768,
+  "img": "img/sueno-golf-club/31.jpg"
+ },
+ "105": {
+  "ok": true,
+  "bytes": 542166,
+  "width": 2500,
+  "height": 1674,
+  "img": "img/sueno-golf-club/32.jpg"
+ },
+ "106": {
+  "ok": true,
+  "bytes": 604411,
+  "width": 1200,
+  "height": 803,
+  "img": "img/sueno-golf-club/33.jpg"
+ },
+ "107": {
+  "ok": true,
+  "bytes": 64656,
+  "width": 795,
+  "height": 530,
+  "img": "img/alp-pasa-hotel/03.jpg"
+ },
+ "108": {
+  "ok": true,
+  "bytes": 528492,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/alp-pasa-hotel/05.jpg"
+ },
+ "109": {
+  "ok": true,
+  "bytes": 287338,
+  "width": 1400,
+  "height": 828,
+  "img": "img/arycanda-kirman-premium/40.jpg"
+ },
+ "110": {
+  "ok": true,
+  "bytes": 917851,
+  "width": 2161,
+  "height": 1440,
+  "img": "img/arycanda-kirman-premium/41.jpg"
+ },
+ "111": {
+  "ok": true,
+  "bytes": 105189,
+  "width": 1200,
+  "height": 628,
+  "img": "img/arycanda-kirman-premium/43.jpg"
+ },
+ "112": {
+  "ok": true,
+  "bytes": 171497,
+  "width": 960,
+  "height": 720,
+  "img": "img/calyptus-kirman-premium/40.jpg"
+ },
+ "113": {
+  "ok": true,
+  "bytes": 836201,
+  "width": 1024,
+  "height": 1024,
+  "img": "img/calyptus-kirman-premium/41.jpg"
+ },
+ "114": {
+  "ok": true,
+  "bytes": 1229946,
+  "width": 1536,
+  "height": 588,
+  "img": "img/calyptus-kirman-premium/42.jpg"
+ },
+ "115": {
+  "ok": true,
+  "bytes": 203250,
+  "width": 1600,
+  "height": 900,
+  "img": "img/calyptus-kirman-premium/43.jpg"
+ },
+ "116": {
+  "ok": true,
+  "bytes": 529050,
+  "width": 2000,
+  "height": 1332,
+  "img": "img/delphin-be-grand-resort/30.jpg"
+ },
+ "117": {
+  "ok": true,
+  "bytes": 101580,
+  "width": 1024,
+  "height": 682,
+  "img": "img/delphin-be-grand-resort/31.jpg"
+ },
+ "118": {
+  "ok": true,
+  "bytes": 559470,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/delphin-be-grand-resort/33.jpg"
+ },
+ "119": {
+  "ok": true,
+  "bytes": 307538,
+  "width": 1200,
+  "height": 900,
+  "img": "img/delphin-botanik-hotel-resort/30.jpg"
+ },
+ "120": {
+  "ok": true,
+  "bytes": 196683,
+  "width": 1280,
+  "height": 854,
+  "img": "img/delphin-botanik-hotel-resort/31.jpg"
+ },
+ "121": {
+  "ok": true,
+  "bytes": 147556,
+  "width": 720,
+  "height": 478,
+  "img": "img/delphin-botanik-hotel-resort/33.jpg"
+ },
+ "122": {
+  "ok": true,
+  "bytes": 157101,
+  "width": 1200,
+  "height": 650,
+  "img": "img/delphin-botanik-platinum/30.jpg"
+ },
+ "123": {
+  "ok": true,
+  "bytes": 866469,
+  "width": 2000,
+  "height": 1334,
+  "img": "img/delphin-botanik-platinum/31.jpg"
+ },
+ "124": {
+  "ok": true,
+  "bytes": 44720,
+  "width": 934,
+  "height": 700,
+  "img": "img/delphin-botanik-platinum/32.jpg"
+ },
+ "125": {
+  "ok": true,
+  "bytes": 495221,
+  "width": 2160,
+  "height": 1440,
+  "img": "img/delphin-botanik-platinum/33.jpg"
+ },
+ "126": {
+  "ok": true,
+  "bytes": 356389,
+  "width": 1200,
+  "height": 1200,
+  "img": "img/delphin-diva/32.jpg"
+ },
+ "127": {
+  "ok": true,
+  "bytes": 254657,
+  "width": 1100,
+  "height": 721,
+  "img": "img/delphin-diva/33.jpg"
+ },
+ "128": {
+  "ok": true,
+  "bytes": 447504,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/delphin-palace/32.jpg"
+ },
+ "129": {
+  "ok": true,
+  "bytes": 575082,
+  "width": 2157,
+  "height": 1440,
+  "img": "img/delphin-palace/33.jpg"
+ },
+ "130": {
+  "ok": true,
+  "bytes": 906543,
+  "width": 1024,
+  "height": 1024,
+  "img": "img/leodikya-kirman-premium/40.jpg"
+ },
+ "131": {
+  "ok": true,
+  "bytes": 821248,
+  "width": 1024,
+  "height": 1024,
+  "img": "img/leodikya-kirman-premium/43.jpg"
+ },
+ "132": {
+  "ok": true,
+  "bytes": 495862,
+  "width": 1920,
+  "height": 994,
+  "img": "img/mardan-palace/03.jpg"
+ },
+ "133": {
+  "ok": true,
+  "bytes": 183458,
+  "width": 2000,
+  "height": 857,
+  "img": "img/nickelodeon-hotels-resorts-antalya/01.jpg"
+ },
+ "134": {
+  "ok": true,
+  "bytes": 114658,
+  "width": 2000,
+  "height": 857,
+  "img": "img/nickelodeon-hotels-resorts-antalya/02.jpg"
+ },
+ "135": {
+  "ok": true,
+  "bytes": 194167,
+  "width": 2000,
+  "height": 857,
+  "img": "img/nickelodeon-hotels-resorts-antalya/03.jpg"
+ },
+ "136": {
+  "ok": true,
+  "bytes": 206829,
+  "width": 2000,
+  "height": 857,
+  "img": "img/nickelodeon-hotels-resorts-antalya/04.jpg"
+ },
+ "137": {
+  "ok": true,
+  "bytes": 199346,
+  "width": 2000,
+  "height": 857,
+  "img": "img/nickelodeon-hotels-resorts-antalya/05.jpg"
+ },
+ "138": {
+  "ok": true,
+  "bytes": 62482,
+  "width": 768,
+  "height": 432,
+  "img": "img/nirvana-cosmopolitan/40.jpg"
+ },
+ "139": {
+  "ok": true,
+  "bytes": 76816,
+  "width": 1024,
+  "height": 576,
+  "img": "img/nirvana-cosmopolitan/42.jpg"
+ },
+ "140": {
+  "ok": true,
+  "bytes": 108734,
+  "width": 1200,
+  "height": 628,
+  "img": "img/nirvana-cosmopolitan/43.jpg"
+ },
+ "141": {
+  "ok": true,
+  "bytes": 7097064,
+  "width": 8064,
+  "height": 6048,
+  "img": "img/paloma-finesse-side/40.jpg"
+ },
+ "142": {
+  "ok": true,
+  "bytes": 1416615,
+  "width": 1000,
+  "height": 667,
+  "img": "img/paloma-finesse-side/41.jpg"
+ },
+ "143": {
+  "ok": true,
+  "bytes": 50106,
+  "width": 1440,
+  "height": 959,
+  "img": "img/paloma-finesse-side/42.jpg"
+ },
+ "144": {
+  "ok": true,
+  "bytes": 575707,
+  "width": 1920,
+  "height": 1258,
+  "img": "img/paloma-finesse-side/43.jpg"
+ },
+ "145": {
+  "ok": true,
+  "bytes": 470556,
+  "width": 2000,
+  "height": 1334,
+  "img": "img/papillon-belvil/01.jpg"
+ },
+ "146": {
+  "ok": true,
+  "bytes": 329012,
+  "width": 2000,
+  "height": 1334,
+  "img": "img/papillon-belvil/02.jpg"
+ },
+ "147": {
+  "ok": true,
+  "bytes": 1441984,
+  "width": 2000,
+  "height": 1334,
+  "img": "img/papillon-belvil/03.jpg"
+ },
+ "148": {
+  "ok": true,
+  "bytes": 1344938,
+  "width": 2000,
+  "height": 1334,
+  "img": "img/papillon-belvil/04.jpg"
+ },
+ "149": {
+  "ok": true,
+  "bytes": 1073336,
+  "width": 2000,
+  "height": 1334,
+  "img": "img/papillon-belvil/05.jpg"
+ },
+ "150": {
+  "ok": true,
+  "bytes": 488592,
+  "width": 1024,
+  "height": 600,
+  "img": "img/sidemarin-kirman-premium/40.jpg"
+ },
+ "151": {
+  "ok": true,
+  "bytes": 97693,
+  "width": 1400,
+  "height": 933,
+  "img": "img/sidemarin-kirman-premium/41.jpg"
+ },
+ "152": {
+  "ok": true,
+  "bytes": 937996,
+  "width": 1536,
+  "height": 588,
+  "img": "img/sidemarin-kirman-premium/42.jpg"
+ },
+ "153": {
+  "ok": true,
+  "bytes": 215498,
+  "width": 1424,
+  "height": 800,
+  "img": "img/sidemarin-kirman-premium/43.jpg"
+ },
+ "154": {
+  "ok": true,
+  "bytes": 631162,
+  "width": 800,
+  "height": 600,
+  "img": "img/sueno-hotels-beach-side/01.jpg"
+ },
+ "155": {
+  "ok": true,
+  "bytes": 875972,
+  "width": 800,
+  "height": 1200,
+  "img": "img/sueno-hotels-beach-side/02.jpg"
+ },
+ "156": {
+  "ok": true,
+  "bytes": 530240,
+  "width": 800,
+  "height": 600,
+  "img": "img/sueno-hotels-beach-side/03.jpg"
+ },
+ "157": {
+  "ok": true,
+  "bytes": 850338,
+  "width": 800,
+  "height": 1200,
+  "img": "img/sueno-hotels-beach-side/04.jpg"
+ },
+ "158": {
+  "ok": true,
+  "bytes": 1105914,
+  "width": 800,
+  "height": 1200,
+  "img": "img/sueno-hotels-beach-side/05.jpg"
+ },
+ "159": {
+  "ok": true,
+  "bytes": 176768,
+  "width": 800,
+  "height": 1200,
+  "img": "img/sueno-hotels-deluxe-belek/03.jpg"
+ },
+ "160": {
+  "ok": true,
+  "bytes": 100422,
+  "width": 800,
+  "height": 600,
+  "img": "img/sueno-hotels-deluxe-belek/04.jpg"
+ },
+ "161": {
+  "ok": true,
+  "bytes": 158722,
+  "width": 800,
+  "height": 1200,
+  "img": "img/sueno-hotels-deluxe-belek/05.jpg"
+ },
+ "162": {
+  "ok": true,
+  "bytes": 74128,
+  "width": 800,
+  "height": 600,
+  "img": "img/sueno-hotels-golf-belek/02.jpg"
+ },
+ "163": {
+  "ok": true,
+  "bytes": 114294,
+  "width": 800,
+  "height": 1200,
+  "img": "img/sueno-hotels-golf-belek/03.jpg"
+ },
+ "164": {
+  "ok": true,
+  "bytes": 559976,
+  "width": 800,
+  "height": 600,
+  "img": "img/sueno-hotels-golf-belek/04.jpg"
+ },
+ "165": {
+  "ok": true,
+  "bytes": 1127364,
+  "width": 800,
+  "height": 1200,
+  "img": "img/sueno-hotels-golf-belek/05.jpg"
+ },
+ "166": {
+  "ok": true,
+  "bytes": 94694,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/sunprime-c-lounge/03.jpg"
+ },
+ "167": {
+  "ok": true,
+  "bytes": 300460,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/sunprime-c-lounge/04.jpg"
+ },
+ "168": {
+  "ok": true,
+  "bytes": 179998,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/sunprime-c-lounge/05.jpg"
+ },
+ "169": {
+  "ok": true,
+  "bytes": 69014,
+  "width": 610,
+  "height": 450,
+  "img": "img/bi-lokma-restaurant/01.jpg"
+ },
+ "170": {
+  "ok": true,
+  "bytes": 198154,
+  "width": 960,
+  "height": 554,
+  "img": "img/bi-lokma-restaurant/02.jpg"
+ },
+ "171": {
+  "ok": false,
+  "error": "fetch failed"
+ },
+ "172": {
+  "ok": true,
+  "bytes": 269832,
+  "width": 960,
+  "height": 720,
+  "img": "img/bi-lokma-restaurant/04.jpg"
+ },
+ "173": {
+  "ok": true,
+  "bytes": 1235493,
+  "width": 2048,
+  "height": 2560,
+  "img": "img/captain-pirate-restaurant-bar/01.jpg"
+ },
+ "174": {
+  "ok": true,
+  "bytes": 1034907,
+  "width": 2048,
+  "height": 2560,
+  "img": "img/captain-pirate-restaurant-bar/03.jpg"
+ },
+ "175": {
+  "ok": true,
+  "bytes": 70897,
+  "width": 640,
+  "height": 424,
+  "img": "img/fatma-sultan-turk-mutfagi/30.jpg"
+ },
+ "176": {
+  "ok": true,
+  "bytes": 124256,
+  "width": 640,
+  "height": 480,
+  "img": "img/fatma-sultan-turk-mutfagi/32.jpg"
+ },
+ "177": {
+  "ok": true,
+  "bytes": 238974,
+  "width": 1024,
+  "height": 1182,
+  "img": "img/fatma-sultan-turk-mutfagi/33.jpg"
+ },
+ "178": {
+  "ok": true,
+  "bytes": 326589,
+  "width": 1155,
+  "height": 1200,
+  "img": "img/guverte-restaurant-alanya/31.jpg"
+ },
+ "179": {
+  "ok": true,
+  "bytes": 98222,
+  "width": 1024,
+  "height": 443,
+  "img": "img/kalamar-balik-lara/02.jpg"
+ },
+ "180": {
+  "ok": true,
+  "bytes": 45688,
+  "width": 1014,
+  "height": 447,
+  "img": "img/kalamar-balik-lara/04.jpg"
+ },
+ "181": {
+  "ok": true,
+  "bytes": 167521,
+  "width": 1131,
+  "height": 530,
+  "img": "img/kaleici-deli-divane/01.jpg"
+ },
+ "182": {
+  "ok": false,
+  "error": "fetch failed"
+ },
+ "183": {
+  "ok": true,
+  "bytes": 305869,
+  "width": 800,
+  "height": 598,
+  "img": "img/korsan-fish-terrace/01.jpg"
+ },
+ "184": {
+  "ok": true,
+  "bytes": 318355,
+  "width": 800,
+  "height": 531,
+  "img": "img/korsan-meze/01.jpg"
+ },
+ "185": {
+  "ok": true,
+  "bytes": 38112,
+  "width": 768,
+  "height": 683,
+  "img": "img/mermerli-restaurant/41.jpg"
+ },
+ "186": {
+  "ok": true,
+  "bytes": 332204,
+  "width": 770,
+  "height": 425,
+  "img": "img/mermerli-restaurant/43.jpg"
+ },
+ "187": {
+  "ok": true,
+  "bytes": 456391,
+  "width": 1200,
+  "height": 600,
+  "img": "img/oburus-momus/01.jpg"
+ },
+ "188": {
+  "ok": true,
+  "bytes": 98160,
+  "width": 1385,
+  "height": 999,
+  "img": "img/oburus-momus/03.jpg"
+ },
+ "189": {
+  "ok": true,
+  "bytes": 406960,
+  "width": 1200,
+  "height": 1200,
+  "img": "img/vahap-usta-et-restaurant/30.jpg"
+ },
+ "190": {
+  "ok": true,
+  "bytes": 162062,
+  "width": 1408,
+  "height": 768,
+  "img": "img/vahap-usta-et-restaurant/31.jpg"
+ },
+ "191": {
+  "ok": true,
+  "bytes": 212640,
+  "width": 810,
+  "height": 1080,
+  "img": "img/vahap-usta-et-restaurant/32.jpg"
+ },
+ "192": {
+  "ok": true,
+  "bytes": 120515,
+  "width": 1920,
+  "height": 700,
+  "img": "img/villa-okan-cafe-restaurant/03.jpg"
+ },
+ "193": {
+  "ok": true,
+  "bytes": 369924,
+  "width": 1920,
+  "height": 850,
+  "img": "img/villa-okan-cafe-restaurant/04.jpg"
+ },
+ "194": {
+  "ok": true,
+  "bytes": 150939,
+  "width": 1920,
+  "height": 850,
+  "img": "img/villa-okan-cafe-restaurant/05.jpg"
+ },
+ "195": {
+  "ok": true,
+  "bytes": 783517,
+  "width": 1920,
+  "height": 3121,
+  "img": "img/acanthus-cennet-barut-collection/01.jpg"
+ },
+ "196": {
+  "ok": true,
+  "bytes": 1322963,
+  "width": 1920,
+  "height": 1200,
+  "img": "img/acanthus-cennet-barut-collection/02.jpg"
+ },
+ "197": {
+  "ok": true,
+  "bytes": 198213,
+  "width": 1004,
+  "height": 1606,
+  "img": "img/acanthus-cennet-barut-collection/03.jpg"
+ },
+ "198": {
+  "ok": true,
+  "bytes": 307187,
+  "width": 1600,
+  "height": 2266,
+  "img": "img/acanthus-cennet-barut-collection/04.jpg"
+ },
+ "199": {
+  "ok": true,
+  "bytes": 116321,
+  "width": 1286,
+  "height": 1610,
+  "img": "img/acanthus-cennet-barut-collection/05.jpg"
+ },
+ "200": {
+  "ok": true,
+  "bytes": 33124,
+  "width": 600,
+  "height": 400,
+  "img": "img/ali-bey-club-manavgat/41.jpg"
+ },
+ "201": {
+  "ok": true,
+  "bytes": 32706,
+  "width": 1080,
+  "height": 608,
+  "img": "img/ali-bey-club-manavgat/42.jpg"
+ },
+ "202": {
+  "ok": true,
+  "bytes": 387146,
+  "width": 1400,
+  "height": 1000,
+  "img": "img/akka-antedon/41.jpg"
+ },
+ "203": {
+  "ok": true,
+  "bytes": 164096,
+  "width": 800,
+  "height": 533,
+  "img": "img/akka-antedon/42.jpg"
+ },
+ "204": {
+  "ok": true,
+  "bytes": 353672,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/akka-antedon/43.jpg"
+ },
+ "205": {
+  "ok": true,
+  "bytes": 282089,
+  "width": 773,
+  "height": 669,
+  "img": "img/akra-v/01.jpg"
+ },
+ "206": {
+  "ok": true,
+  "bytes": 537644,
+  "width": 1080,
+  "height": 1200,
+  "img": "img/akra-v/02.jpg"
+ },
+ "207": {
+  "ok": true,
+  "bytes": 617686,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/akra-v/03.jpg"
+ },
+ "208": {
+  "ok": true,
+  "bytes": 282089,
+  "width": 773,
+  "height": 669,
+  "img": "img/akra-v/04.jpg"
+ },
+ "209": {
+  "ok": true,
+  "bytes": 312262,
+  "width": 1920,
+  "height": 1200,
+  "img": "img/arum-barut-collection/04.jpg"
+ },
+ "210": {
+  "ok": true,
+  "bytes": 693486,
+  "width": 1920,
+  "height": 1200,
+  "img": "img/arum-barut-collection/05.jpg"
+ },
+ "211": {
+  "ok": true,
+  "bytes": 58258,
+  "width": 720,
+  "height": 540,
+  "img": "img/casa-sur-antalya/01.jpg"
+ },
+ "212": {
+  "ok": true,
+  "bytes": 232253,
+  "width": 972,
+  "height": 1044,
+  "img": "img/ela-excellence-resort-belek/01.jpg"
+ },
+ "213": {
+  "ok": true,
+  "bytes": 303266,
+  "width": 972,
+  "height": 1044,
+  "img": "img/ela-excellence-resort-belek/02.jpg"
+ },
+ "214": {
+  "ok": true,
+  "bytes": 393104,
+  "width": 972,
+  "height": 1044,
+  "img": "img/ela-excellence-resort-belek/03.jpg"
+ },
+ "215": {
+  "ok": true,
+  "bytes": 277588,
+  "width": 972,
+  "height": 1044,
+  "img": "img/ela-excellence-resort-belek/04.jpg"
+ },
+ "216": {
+  "ok": true,
+  "bytes": 198023,
+  "width": 972,
+  "height": 1044,
+  "img": "img/ela-excellence-resort-belek/05.jpg"
+ },
+ "217": {
+  "ok": true,
+  "bytes": 14550,
+  "width": 768,
+  "height": 430,
+  "img": "img/hampton-by-hilton-antalya-airport/01.jpg"
+ },
+ "218": {
+  "ok": true,
+  "bytes": 11002,
+  "width": 768,
+  "height": 430,
+  "img": "img/hampton-by-hilton-antalya-airport/02.jpg"
+ },
+ "219": {
+  "ok": true,
+  "bytes": 7155,
+  "width": 768,
+  "height": 430,
+  "img": "img/hampton-by-hilton-antalya-airport/03.jpg"
+ },
+ "220": {
+  "ok": true,
+  "bytes": 8812,
+  "width": 768,
+  "height": 430,
+  "img": "img/hampton-by-hilton-antalya-airport/04.jpg"
+ },
+ "221": {
+  "ok": true,
+  "bytes": 18820,
+  "width": 768,
+  "height": 430,
+  "img": "img/hampton-by-hilton-antalya-airport/05.jpg"
+ },
+ "222": {
+  "ok": true,
+  "bytes": 193454,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/hideaway-hotel/01.jpg"
+ },
+ "223": {
+  "ok": true,
+  "bytes": 44344,
+  "width": 770,
+  "height": 513,
+  "img": "img/hideaway-hotel/02.jpg"
+ },
+ "224": {
+  "ok": true,
+  "bytes": 35332,
+  "width": 770,
+  "height": 513,
+  "img": "img/hideaway-hotel/03.jpg"
+ },
+ "225": {
+  "ok": true,
+  "bytes": 48840,
+  "width": 770,
+  "height": 513,
+  "img": "img/hideaway-hotel/04.jpg"
+ },
+ "226": {
+  "ok": true,
+  "bytes": 50996,
+  "width": 770,
+  "height": 513,
+  "img": "img/hideaway-hotel/05.jpg"
+ },
+ "227": {
+  "ok": true,
+  "bytes": 190875,
+  "width": 1024,
+  "height": 576,
+  "img": "img/kaya-belek/01.jpg"
+ },
+ "228": {
+  "ok": true,
+  "bytes": 190875,
+  "width": 1024,
+  "height": 576,
+  "img": "img/kaya-belek/03.jpg"
+ },
+ "229": {
+  "ok": true,
+  "bytes": 481864,
+  "width": 2000,
+  "height": 1736,
+  "img": "img/kaya-side/01.jpg"
+ },
+ "230": {
+  "ok": true,
+  "bytes": 475416,
+  "width": 2000,
+  "height": 1736,
+  "img": "img/kaya-side/03.jpg"
+ },
+ "231": {
+  "ok": true,
+  "bytes": 485714,
+  "width": 2000,
+  "height": 2666,
+  "img": "img/kaya-side/04.jpg"
+ },
+ "232": {
+  "ok": true,
+  "bytes": 590360,
+  "width": 2000,
+  "height": 2666,
+  "img": "img/kaya-side/05.jpg"
+ },
+ "233": {
+  "ok": true,
+  "bytes": 307056,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-arcadia-sport-resort/02.jpg"
+ },
+ "234": {
+  "ok": true,
+  "bytes": 191868,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-arcadia-sport-resort/03.jpg"
+ },
+ "235": {
+  "ok": true,
+  "bytes": 91046,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-arcadia-sport-resort/04.jpg"
+ },
+ "236": {
+  "ok": true,
+  "bytes": 350842,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-arcadia-sport-resort/05.jpg"
+ },
+ "237": {
+  "ok": true,
+  "bytes": 506155,
+  "width": 1024,
+  "height": 768,
+  "img": "img/maxx-royal-belek-golf-resort/02.jpg"
+ },
+ "238": {
+  "ok": true,
+  "bytes": 495306,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/miracle-resort-hotel/01.jpg"
+ },
+ "239": {
+  "ok": true,
+  "bytes": 429308,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/miracle-resort-hotel/02.jpg"
+ },
+ "240": {
+  "ok": true,
+  "bytes": 325582,
+  "width": 1200,
+  "height": 800,
+  "img": "img/ng-phaselis-bay/03.jpg"
+ },
+ "241": {
+  "ok": true,
+  "bytes": 324610,
+  "width": 1200,
+  "height": 800,
+  "img": "img/ng-phaselis-bay/04.jpg"
+ },
+ "242": {
+  "ok": true,
+  "bytes": 218370,
+  "width": 1200,
+  "height": 800,
+  "img": "img/ng-phaselis-bay/05.jpg"
+ },
+ "243": {
+  "ok": true,
+  "bytes": 464677,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/paloma-orenda/01.jpg"
+ },
+ "244": {
+  "ok": true,
+  "bytes": 111247,
+  "width": 1112,
+  "height": 648,
+  "img": "img/paloma-orenda/03.jpg"
+ },
+ "245": {
+  "ok": true,
+  "bytes": 1422521,
+  "width": 743,
+  "height": 490,
+  "img": "img/paloma-orenda/05.jpg"
+ },
+ "246": {
+  "ok": true,
+  "bytes": 111006,
+  "width": 1111,
+  "height": 643,
+  "img": "img/paloma-perissia/02.jpg"
+ },
+ "247": {
+  "ok": true,
+  "bytes": 1725481,
+  "width": 2560,
+  "height": 1705,
+  "img": "img/papillon-ayscha/01.jpg"
+ },
+ "248": {
+  "ok": true,
+  "bytes": 642253,
+  "width": 2560,
+  "height": 1708,
+  "img": "img/papillon-ayscha/02.jpg"
+ },
+ "249": {
+  "ok": true,
+  "bytes": 365890,
+  "width": 1201,
+  "height": 800,
+  "img": "img/papillon-ayscha/04.jpg"
+ },
+ "250": {
+  "ok": true,
+  "bytes": 422029,
+  "width": 1920,
+  "height": 679,
+  "img": "img/pine-beach-belek/04.jpg"
+ },
+ "251": {
+  "ok": true,
+  "bytes": 269994,
+  "width": 1620,
+  "height": 1080,
+  "img": "img/pine-beach-belek/05.jpg"
+ },
+ "252": {
+  "ok": true,
+  "bytes": 388612,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/royal-wings-hotel/01.jpg"
+ },
+ "253": {
+  "ok": true,
+  "bytes": 492222,
+  "width": 2160,
+  "height": 1350,
+  "img": "img/sherwood-exclusive-kemer/01.jpg"
+ },
+ "254": {
+  "ok": true,
+  "bytes": 43788,
+  "width": 900,
+  "height": 500,
+  "img": "img/sherwood-exclusive-kemer/02.jpg"
+ },
+ "255": {
+  "ok": true,
+  "bytes": 41976,
+  "width": 900,
+  "height": 500,
+  "img": "img/sherwood-exclusive-kemer/03.jpg"
+ },
+ "256": {
+  "ok": true,
+  "bytes": 41664,
+  "width": 900,
+  "height": 500,
+  "img": "img/sherwood-exclusive-kemer/04.jpg"
+ },
+ "257": {
+  "ok": true,
+  "bytes": 38464,
+  "width": 900,
+  "height": 500,
+  "img": "img/sherwood-exclusive-kemer/05.jpg"
+ },
+ "258": {
+  "ok": true,
+  "bytes": 232094,
+  "width": 1200,
+  "height": 667,
+  "img": "img/side-star-elegance/06.jpg"
+ },
+ "259": {
+  "ok": true,
+  "bytes": 191406,
+  "width": 2000,
+  "height": 857,
+  "img": "img/the-land-of-legends-kingdom-hotel/01.jpg"
+ },
+ "260": {
+  "ok": true,
+  "bytes": 79464,
+  "width": 2000,
+  "height": 857,
+  "img": "img/the-land-of-legends-kingdom-hotel/02.jpg"
+ },
+ "261": {
+  "ok": true,
+  "bytes": 262946,
+  "width": 2000,
+  "height": 857,
+  "img": "img/the-land-of-legends-kingdom-hotel/03.jpg"
+ },
+ "262": {
+  "ok": true,
+  "bytes": 109944,
+  "width": 2000,
+  "height": 857,
+  "img": "img/the-land-of-legends-kingdom-hotel/04.jpg"
+ },
+ "263": {
+  "ok": true,
+  "bytes": 127930,
+  "width": 2000,
+  "height": 857,
+  "img": "img/the-land-of-legends-kingdom-hotel/05.jpg"
+ },
+ "264": {
+  "ok": true,
+  "bytes": 59238,
+  "width": 770,
+  "height": 510,
+  "img": "img/the-marmara-antalya/01.jpg"
+ },
+ "265": {
+  "ok": true,
+  "bytes": 67262,
+  "width": 894,
+  "height": 1350,
+  "img": "img/the-marmara-antalya/02.jpg"
+ },
+ "266": {
+  "ok": true,
+  "bytes": 277417,
+  "width": 837,
+  "height": 885,
+  "img": "img/the-marmara-antalya/03.jpg"
+ },
+ "267": {
+  "ok": true,
+  "bytes": 1018788,
+  "width": 2160,
+  "height": 1350,
+  "img": "img/the-marmara-antalya/05.jpg"
+ },
+ "268": {
+  "ok": true,
+  "bytes": 56482,
+  "width": 728,
+  "height": 600,
+  "img": "img/titanic-deluxe-lara/05.jpg"
+ },
+ "269": {
+  "ok": true,
+  "bytes": 383412,
+  "width": 2540,
+  "height": 1458,
+  "img": "img/trendy-aspendos-beach/01.jpg"
+ },
+ "270": {
+  "ok": true,
+  "bytes": 351794,
+  "width": 2560,
+  "height": 1369,
+  "img": "img/trendy-palm-beach/02.jpg"
+ },
+ "271": {
+  "ok": true,
+  "bytes": 255548,
+  "width": 2560,
+  "height": 1705,
+  "img": "img/trendy-palm-beach/04.jpg"
+ },
+ "272": {
+  "ok": true,
+  "bytes": 121478,
+  "width": 2260,
+  "height": 1507,
+  "img": "img/trendy-palm-beach/05.jpg"
+ },
+ "273": {
+  "ok": true,
+  "bytes": 562514,
+  "width": 2200,
+  "height": 1467,
+  "img": "img/xanadu-resort-belek/30.jpg"
+ },
+ "274": {
+  "ok": true,
+  "bytes": 111430,
+  "width": 1000,
+  "height": 667,
+  "img": "img/xanadu-resort-belek/31.jpg"
+ },
+ "275": {
+  "ok": true,
+  "bytes": 1347947,
+  "width": 2200,
+  "height": 1467,
+  "img": "img/xanadu-resort-belek/32.jpg"
+ },
+ "276": {
+  "ok": true,
+  "bytes": 255702,
+  "width": 1024,
+  "height": 670,
+  "img": "img/xanadu-resort-belek/33.jpg"
+ },
+ "277": {
+  "ok": true,
+  "bytes": 239368,
+  "width": 1176,
+  "height": 764,
+  "img": "img/alanya-kale-muhtarin-yeri/02.jpg"
+ },
+ "278": {
+  "ok": true,
+  "bytes": 1133478,
+  "width": 697,
+  "height": 1024,
+  "img": "img/alanya-kale-muhtarin-yeri/03.jpg"
+ },
+ "279": {
+  "ok": true,
+  "bytes": 1285307,
+  "width": 697,
+  "height": 1024,
+  "img": "img/alanya-kale-muhtarin-yeri/04.jpg"
+ },
+ "280": {
+  "ok": true,
+  "bytes": 180664,
+  "width": 1600,
+  "height": 1067,
+  "img": "img/balamir-cafe-beldibi/01.jpg"
+ },
+ "281": {
+  "ok": true,
+  "bytes": 80920,
+  "width": 735,
+  "height": 936,
+  "img": "img/balamir-cafe-beldibi/02.jpg"
+ },
+ "282": {
+  "ok": true,
+  "bytes": 104474,
+  "width": 736,
+  "height": 981,
+  "img": "img/balamir-cafe-beldibi/03.jpg"
+ },
+ "283": {
+  "ok": true,
+  "bytes": 181150,
+  "width": 1600,
+  "height": 1067,
+  "img": "img/balamir-cafe-beldibi/04.jpg"
+ },
+ "284": {
+  "ok": true,
+  "bytes": 161926,
+  "width": 1170,
+  "height": 1555,
+  "img": "img/etna-fish-house-kas/01.jpg"
+ },
+ "285": {
+  "ok": true,
+  "bytes": 197253,
+  "width": 750,
+  "height": 1000,
+  "img": "img/etna-fish-house-kas/02.jpg"
+ },
+ "286": {
+  "ok": true,
+  "bytes": 93321,
+  "width": 727,
+  "height": 970,
+  "img": "img/etna-fish-house-kas/03.jpg"
+ },
+ "287": {
+  "ok": true,
+  "bytes": 115940,
+  "width": 900,
+  "height": 1205,
+  "img": "img/etna-fish-house-kas/04.jpg"
+ },
+ "288": {
+  "ok": true,
+  "bytes": 85226,
+  "width": 1200,
+  "height": 675,
+  "img": "img/etna-fish-house-kas/05.jpg"
+ },
+ "289": {
+  "ok": true,
+  "bytes": 287740,
+  "width": 1360,
+  "height": 905,
+  "img": "img/hawaii-restaurant-bar-side/01.jpg"
+ },
+ "290": {
+  "ok": true,
+  "bytes": 165249,
+  "width": 1600,
+  "height": 900,
+  "img": "img/hawaii-restaurant-bar-side/02.jpg"
+ },
+ "291": {
+  "ok": true,
+  "bytes": 220257,
+  "width": 1200,
+  "height": 1600,
+  "img": "img/hawaii-restaurant-bar-side/03.jpg"
+ },
+ "292": {
+  "ok": true,
+  "bytes": 285285,
+  "width": 1200,
+  "height": 1600,
+  "img": "img/hawaii-restaurant-bar-side/04.jpg"
+ },
+ "293": {
+  "ok": true,
+  "bytes": 277102,
+  "width": 1600,
+  "height": 900,
+  "img": "img/hawaii-restaurant-bar-side/05.jpg"
+ },
+ "294": {
+  "ok": true,
+  "bytes": 141242,
+  "width": 1200,
+  "height": 630,
+  "img": "img/kozz-liman-ocakbasi-konyaalti/01.jpg"
+ },
+ "295": {
+  "ok": true,
+  "bytes": 56616,
+  "width": 1086,
+  "height": 1192,
+  "img": "img/kozz-liman-ocakbasi-konyaalti/04.jpg"
+ },
+ "296": {
+  "ok": true,
+  "bytes": 66966,
+  "width": 900,
+  "height": 1200,
+  "img": "img/kozz-liman-ocakbasi-konyaalti/05.jpg"
+ },
+ "297": {
+  "ok": true,
+  "bytes": 139688,
+  "width": 892,
+  "height": 604,
+  "img": "img/lara-balik-isiklar/40.jpg"
+ },
+ "298": {
+  "ok": true,
+  "bytes": 121712,
+  "width": 1152,
+  "height": 768,
+  "img": "img/lara-balik-isiklar/41.jpg"
+ },
+ "299": {
+  "ok": true,
+  "bytes": 44200,
+  "width": 1151,
+  "height": 768,
+  "img": "img/lara-balik-isiklar/42.jpg"
+ },
+ "300": {
+  "ok": true,
+  "bytes": 197950,
+  "width": 1000,
+  "height": 1500,
+  "img": "img/lara-balik-isiklar/43.jpg"
+ },
+ "301": {
+  "ok": true,
+  "bytes": 1035006,
+  "width": 800,
+  "height": 800,
+  "img": "img/mykorini-the-land-of-legends/04.jpg"
+ },
+ "302": {
+  "ok": true,
+  "bytes": 194626,
+  "width": 1680,
+  "height": 945,
+  "img": "img/mykorini-the-land-of-legends/05.jpg"
+ },
+ "303": {
+  "ok": true,
+  "bytes": 2104751,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/piazzetta-italiana-belek/01.jpg"
+ },
+ "304": {
+  "ok": true,
+  "bytes": 56655,
+  "width": 600,
+  "height": 399,
+  "img": "img/simge-kitchen-cirali/30.jpg"
+ },
+ "305": {
+  "ok": true,
+  "bytes": 492378,
+  "width": 1100,
+  "height": 1100,
+  "img": "img/simge-kitchen-cirali/32.jpg"
+ },
+ "306": {
+  "ok": true,
+  "bytes": 282101,
+  "width": 1000,
+  "height": 1500,
+  "img": "img/sira-meze-arasicak/01.jpg"
+ },
+ "307": {
+  "ok": true,
+  "bytes": 292716,
+  "width": 1000,
+  "height": 1500,
+  "img": "img/sira-meze-arasicak/02.jpg"
+ },
+ "308": {
+  "ok": true,
+  "bytes": 179546,
+  "width": 1000,
+  "height": 1500,
+  "img": "img/sira-meze-arasicak/03.jpg"
+ },
+ "309": {
+  "ok": true,
+  "bytes": 302870,
+  "width": 1000,
+  "height": 1500,
+  "img": "img/sira-meze-arasicak/04.jpg"
+ },
+ "310": {
+  "ok": true,
+  "bytes": 190200,
+  "width": 1212,
+  "height": 1500,
+  "img": "img/sira-meze-arasicak/05.jpg"
+ },
+ "311": {
+  "ok": true,
+  "bytes": 104353,
+  "width": 1024,
+  "height": 683,
+  "img": "img/sirali-kebap-antalya/03.jpg"
+ },
+ "312": {
+  "ok": true,
+  "bytes": 57494,
+  "width": 1500,
+  "height": 550,
+  "img": "img/sirali-kebap-antalya/04.jpg"
+ },
+ "313": {
+  "ok": true,
+  "bytes": 184865,
+  "width": 1500,
+  "height": 550,
+  "img": "img/sirali-kebap-antalya/05.jpg"
+ },
+ "314": {
+  "ok": true,
+  "bytes": 51149,
+  "width": 640,
+  "height": 1136,
+  "img": "img/taskapi-lara/01.jpg"
+ },
+ "315": {
+  "ok": true,
+  "bytes": 194684,
+  "width": 1260,
+  "height": 2240,
+  "img": "img/taskapi-lara/02.jpg"
+ },
+ "316": {
+  "ok": true,
+  "bytes": 268449,
+  "width": 1200,
+  "height": 799,
+  "img": "img/the-rabbit-hole-beycik/02.jpg"
+ },
+ "317": {
+  "ok": true,
+  "bytes": 188033,
+  "width": 1900,
+  "height": 1267,
+  "img": "img/vanilla-lounge/01.jpg"
+ },
+ "318": {
+  "ok": true,
+  "bytes": 84606,
+  "width": 1024,
+  "height": 576,
+  "img": "img/vanilla-lounge/02.jpg"
+ },
+ "319": {
+  "ok": true,
+  "bytes": 334426,
+  "width": 1290,
+  "height": 1935,
+  "img": "img/vanilla-lounge/03.jpg"
+ },
+ "320": {
+  "ok": true,
+  "bytes": 316372,
+  "width": 1521,
+  "height": 1016,
+  "img": "img/vanilla-lounge/04.jpg"
+ },
+ "321": {
+  "ok": true,
+  "bytes": 354720,
+  "width": 2200,
+  "height": 1467,
+  "img": "img/vanilla-lounge/05.jpg"
+ },
+ "322": {
+  "ok": true,
+  "bytes": 2784484,
+  "width": 1080,
+  "height": 1350,
+  "img": "img/zula-side/02.jpg"
+ },
+ "323": {
+  "ok": true,
+  "bytes": 1750272,
+  "width": 1080,
+  "height": 1752,
+  "img": "img/zula-side/03.jpg"
+ },
+ "324": {
+  "ok": true,
+  "bytes": 296293,
+  "width": 604,
+  "height": 630,
+  "img": "img/zula-side/04.jpg"
+ },
+ "325": {
+  "ok": true,
+  "bytes": 122433,
+  "width": 1000,
+  "height": 750,
+  "img": "img/antalya-golf-club/30.jpg"
+ },
+ "326": {
+  "ok": true,
+  "bytes": 1741219,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/antalya-golf-club/31.jpg"
+ },
+ "327": {
+  "ok": true,
+  "bytes": 244445,
+  "width": 1600,
+  "height": 1024,
+  "img": "img/carya-golf-club/01.jpg"
+ },
+ "328": {
+  "ok": true,
+  "bytes": 247727,
+  "width": 1600,
+  "height": 1024,
+  "img": "img/carya-golf-club/02.jpg"
+ },
+ "329": {
+  "ok": true,
+  "bytes": 288062,
+  "width": 1600,
+  "height": 1024,
+  "img": "img/carya-golf-club/03.jpg"
+ },
+ "330": {
+  "ok": true,
+  "bytes": 280697,
+  "width": 1600,
+  "height": 1024,
+  "img": "img/carya-golf-club/04.jpg"
+ },
+ "331": {
+  "ok": true,
+  "bytes": 394834,
+  "width": 1600,
+  "height": 1024,
+  "img": "img/carya-golf-club/05.jpg"
+ },
+ "332": {
+  "ok": true,
+  "bytes": 64686,
+  "width": 640,
+  "height": 360,
+  "img": "img/cornelia-golf-club/02.jpg"
+ },
+ "333": {
+  "ok": true,
+  "bytes": 656466,
+  "width": 1920,
+  "height": 2880,
+  "img": "img/lara-barut-collection/01.jpg"
+ },
+ "334": {
+  "ok": true,
+  "bytes": 199205,
+  "width": 1920,
+  "height": 1281,
+  "img": "img/lara-barut-collection/02.jpg"
+ },
+ "335": {
+  "ok": true,
+  "bytes": 783517,
+  "width": 1920,
+  "height": 3121,
+  "img": "img/lara-barut-collection/03.jpg"
+ },
+ "336": {
+  "ok": true,
+  "bytes": 311403,
+  "width": 1920,
+  "height": 954,
+  "img": "img/lara-barut-collection/04.jpg"
+ },
+ "337": {
+  "ok": true,
+  "bytes": 216930,
+  "width": 1167,
+  "height": 1539,
+  "img": "img/lara-barut-collection/05.jpg"
+ },
+ "338": {
+  "ok": true,
+  "bytes": 63677,
+  "width": 1022,
+  "height": 1007,
+  "img": "img/antalya-piano-festival/01.jpg"
+ },
+ "339": {
+  "ok": true,
+  "bytes": 74372,
+  "width": 1022,
+  "height": 1007,
+  "img": "img/antalya-piano-festival/03.jpg"
+ },
+ "340": {
+  "ok": true,
+  "bytes": 60927,
+  "width": 1022,
+  "height": 1007,
+  "img": "img/antalya-piano-festival/04.jpg"
+ },
+ "341": {
+  "ok": true,
+  "bytes": 40874,
+  "width": 1022,
+  "height": 1007,
+  "img": "img/antalya-piano-festival/05.jpg"
+ },
+ "342": {
+  "ok": true,
+  "bytes": 134052,
+  "width": 600,
+  "height": 800,
+  "img": "img/pinar-fidan-stand-up-2026-12-05-konyaalti/01.jpg"
+ },
+ "343": {
+  "ok": true,
+  "bytes": 140743,
+  "width": 600,
+  "height": 800,
+  "img": "img/ozgur-turhan-yepyenisi-2026-12-10-konyaalti/01.jpg"
+ },
+ "344": {
+  "ok": true,
+  "bytes": 38208,
+  "width": 827,
+  "height": 517,
+  "img": "img/bir-delinin-hatira-defteri-2026-12-14-konyaalti/01.jpg"
+ },
+ "345": {
+  "ok": true,
+  "bytes": 427883,
+  "width": 1080,
+  "height": 1080,
+  "img": "img/bir-delinin-hatira-defteri-2026-12-14-konyaalti/02.jpg"
+ },
+ "346": {
+  "ok": true,
+  "bytes": 85913,
+  "width": 700,
+  "height": 467,
+  "img": "img/bir-delinin-hatira-defteri-2026-12-14-konyaalti/03.jpg"
+ },
+ "347": {
+  "ok": true,
+  "bytes": 190450,
+  "width": 3840,
+  "height": 2399,
+  "img": "img/bir-delinin-hatira-defteri-2026-12-14-konyaalti/04.jpg"
+ },
+ "348": {
+  "ok": true,
+  "bytes": 260530,
+  "width": 600,
+  "height": 800,
+  "img": "img/morkomedyen-stand-up-2026-12-14-muratpasa/01.jpg"
+ },
+ "349": {
+  "ok": true,
+  "bytes": 471812,
+  "width": 600,
+  "height": 800,
+  "img": "img/musti-kusti-stand-up-2026-12-14-alanya/01.jpg"
+ },
+ "350": {
+  "ok": true,
+  "bytes": 246154,
+  "width": 600,
+  "height": 800,
+  "img": "img/shirley-valentine-2026-12-15-konyaalti/01.jpg"
+ },
+ "351": {
+  "ok": true,
+  "bytes": 77333,
+  "width": 1024,
+  "height": 560,
+  "img": "img/shirley-valentine-2026-12-15-konyaalti/02.jpg"
+ },
+ "352": {
+  "ok": true,
+  "bytes": 86534,
+  "width": 1024,
+  "height": 560,
+  "img": "img/shirley-valentine-2026-12-15-konyaalti/03.jpg"
+ },
+ "353": {
+  "ok": true,
+  "bytes": 1645602,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/lumera-trio-sezen-aksu-sarkilari-2026-12-16-muratpasa/02.jpg"
+ },
+ "354": {
+  "ok": true,
+  "bytes": 68970,
+  "width": 2440,
+  "height": 688,
+  "img": "img/lumera-trio-sezen-aksu-sarkilari-2026-12-16-muratpasa/03.jpg"
+ },
+ "355": {
+  "ok": true,
+  "bytes": 162916,
+  "width": 1080,
+  "height": 675,
+  "img": "img/furkan-halici-konseri-2026-12-17-muratpasa/01.jpg"
+ },
+ "356": {
+  "ok": true,
+  "bytes": 52124,
+  "width": 800,
+  "height": 500,
+  "img": "img/anlatanadam-stand-up-2026-12-18-konyaalti/01.jpg"
+ },
+ "357": {
+  "ok": true,
+  "bytes": 38334,
+  "width": 1280,
+  "height": 720,
+  "img": "img/anlatanadam-stand-up-2026-12-18-konyaalti/04.jpg"
+ },
+ "358": {
+  "ok": true,
+  "bytes": 95830,
+  "width": 600,
+  "height": 800,
+  "img": "img/brucknerin-gorkemli-dunyasi-2026-12-18-muratpasa/01.jpg"
+ },
+ "359": {
+  "ok": true,
+  "bytes": 60695,
+  "width": 1200,
+  "height": 675,
+  "img": "img/ogun-sanlisoy-konseri-2026-12-18-muratpasa/01.jpg"
+ },
+ "360": {
+  "ok": true,
+  "bytes": 120312,
+  "width": 3332,
+  "height": 2083,
+  "img": "img/ogun-sanlisoy-konseri-2026-12-18-muratpasa/02.jpg"
+ },
+ "361": {
+  "ok": true,
+  "bytes": 182598,
+  "width": 1000,
+  "height": 1000,
+  "img": "img/ogun-sanlisoy-konseri-2026-12-18-muratpasa/03.jpg"
+ },
+ "362": {
+  "ok": true,
+  "bytes": 35305,
+  "width": 914,
+  "height": 504,
+  "img": "img/ogun-sanlisoy-konseri-2026-12-18-muratpasa/04.jpg"
+ },
+ "363": {
+  "ok": true,
+  "bytes": 422538,
+  "width": 800,
+  "height": 500,
+  "img": "img/dogru-kaynana-nasil-secilir-2026-12-25-muratpasa/01.jpg"
+ },
+ "364": {
+  "ok": true,
+  "bytes": 100388,
+  "width": 600,
+  "height": 400,
+  "img": "img/buyuk-afrika-sirki-2026-12-27-konyaalti/01.jpg"
+ },
+ "365": {
+  "ok": true,
+  "bytes": 158851,
+  "width": 1080,
+  "height": 1350,
+  "img": "img/megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti/01.jpg"
+ },
+ "366": {
+  "ok": true,
+  "bytes": 161872,
+  "width": 1200,
+  "height": 630,
+  "img": "img/megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti/02.jpg"
+ },
+ "367": {
+  "ok": true,
+  "bytes": 874691,
+  "width": 600,
+  "height": 800,
+  "img": "img/ahududu-2027-01-04-muratpasa/01.jpg"
+ },
+ "368": {
+  "ok": true,
+  "bytes": 115716,
+  "width": 1200,
+  "height": 675,
+  "img": "img/ahududu-2027-01-04-muratpasa/02.jpg"
+ },
+ "369": {
+  "ok": true,
+  "bytes": 177435,
+  "width": 1200,
+  "height": 675,
+  "img": "img/ahududu-2027-01-04-muratpasa/03.jpg"
+ },
+ "370": {
+  "ok": true,
+  "bytes": 128676,
+  "width": 1200,
+  "height": 675,
+  "img": "img/ahududu-2027-01-04-muratpasa/04.jpg"
+ },
+ "371": {
+  "ok": true,
+  "bytes": 185848,
+  "width": 1200,
+  "height": 675,
+  "img": "img/ahududu-2027-01-04-muratpasa/05.jpg"
+ },
+ "372": {
+  "ok": true,
+  "bytes": 280803,
+  "width": 600,
+  "height": 800,
+  "img": "img/ben-fidel-2027-01-08-konyaalti/01.jpg"
+ },
+ "373": {
+  "ok": true,
+  "bytes": 93990,
+  "width": 600,
+  "height": 800,
+  "img": "img/ben-fidel-2027-01-08-konyaalti/04.jpg"
+ },
+ "374": {
+  "ok": true,
+  "bytes": 108904,
+  "width": 600,
+  "height": 800,
+  "img": "img/dogudan-batiya-senfonik-renkler-2027-01-08-muratpasa/01.jpg"
+ },
+ "375": {
+  "ok": true,
+  "bytes": 634246,
+  "width": 600,
+  "height": 800,
+  "img": "img/kuyucakli-yusuf-2027-01-14-konyaalti/01.jpg"
+ },
+ "376": {
+  "ok": true,
+  "bytes": 106678,
+  "width": 600,
+  "height": 800,
+  "img": "img/iki-basyapit-unutulmaz-bir-gece-2027-01-15-muratpasa/01.jpg"
+ },
+ "377": {
+  "ok": true,
+  "bytes": 155851,
+  "width": 600,
+  "height": 800,
+  "img": "img/bengi-apak-buyulu-degil-2027-01-17-muratpasa/01.jpg"
+ },
+ "378": {
+  "ok": true,
+  "bytes": 136862,
+  "width": 1920,
+  "height": 700,
+  "img": "img/bengi-apak-buyulu-degil-2027-01-17-muratpasa/02.jpg"
+ },
+ "379": {
+  "ok": true,
+  "bytes": 111604,
+  "width": 600,
+  "height": 800,
+  "img": "img/22-ocak-konseri-2027-01-22-muratpasa/01.jpg"
+ },
+ "380": {
+  "ok": true,
+  "bytes": 110321,
+  "width": 600,
+  "height": 800,
+  "img": "img/tut-elimden-rovni-2027-01-24-konyaalti/01.jpg"
+ },
+ "381": {
+  "ok": true,
+  "bytes": 113931,
+  "width": 600,
+  "height": 800,
+  "img": "img/olunce-ara-2027-01-26-muratpasa/01.jpg"
+ },
+ "382": {
+  "ok": true,
+  "bytes": 54636,
+  "width": 600,
+  "height": 800,
+  "img": "img/ali-congun-adliye-cayi-2027-01-27-muratpasa/01.jpg"
+ },
+ "383": {
+  "ok": true,
+  "bytes": 121655,
+  "width": 600,
+  "height": 800,
+  "img": "img/29-ocak-konseri-2027-01-29-muratpasa/01.jpg"
+ },
+ "384": {
+  "ok": true,
+  "bytes": 91696,
+  "width": 640,
+  "height": 640,
+  "img": "img/mavi-gri-konseri-2027-01-29-muratpasa/02.jpg"
+ },
+ "385": {
+  "ok": true,
+  "bytes": 431046,
+  "width": 2000,
+  "height": 1333,
+  "img": "img/mavi-gri-konseri-2027-01-29-muratpasa/03.jpg"
+ },
+ "386": {
+  "ok": true,
+  "bytes": 64939,
+  "width": 600,
+  "height": 600,
+  "img": "img/mavi-gri-konseri-2027-01-29-muratpasa/04.jpg"
+ },
+ "387": {
+  "ok": true,
+  "bytes": 325014,
+  "width": 600,
+  "height": 800,
+  "img": "img/sergen-deveci-ketenpere-olan-2027-01-29-konyaalti/01.jpg"
+ },
+ "388": {
+  "ok": true,
+  "bytes": 503216,
+  "width": 800,
+  "height": 800,
+  "img": "img/sergen-deveci-ketenpere-olan-2027-01-29-konyaalti/03.jpg"
+ },
+ "390": {
+  "ok": true,
+  "bytes": 274792,
+  "width": 600,
+  "height": 800,
+  "img": "img/haybeden-gercekustu-ask-2027-01-31-konyaalti/01.jpg"
+ },
+ "391": {
+  "ok": true,
+  "bytes": 98436,
+  "width": 600,
+  "height": 400,
+  "img": "img/yaramazlar-sirki-cocuk-tiyatrosu-2027-01-31-konyaalti/01.jpg"
+ },
+ "392": {
+  "ok": true,
+  "bytes": 89822,
+  "width": 1049,
+  "height": 961,
+  "img": "img/yaramazlar-sirki-cocuk-tiyatrosu-2027-01-31-konyaalti/02.jpg"
+ },
+ "393": {
+  "ok": true,
+  "bytes": 172761,
+  "width": 600,
+  "height": 800,
+  "img": "img/kocamin-karisi-2027-02-25-muratpasa/01.jpg"
+ },
+ "394": {
+  "ok": true,
+  "bytes": 141851,
+  "width": 1200,
+  "height": 675,
+  "img": "img/kocamin-karisi-2027-02-25-muratpasa/02.jpg"
+ },
+ "395": {
+  "ok": true,
+  "bytes": 141168,
+  "width": 1200,
+  "height": 675,
+  "img": "img/kocamin-karisi-2027-02-25-muratpasa/03.jpg"
+ },
+ "396": {
+  "ok": true,
+  "bytes": 149909,
+  "width": 1200,
+  "height": 675,
+  "img": "img/kocamin-karisi-2027-02-25-muratpasa/04.jpg"
+ },
+ "397": {
+  "ok": true,
+  "bytes": 145010,
+  "width": 1200,
+  "height": 675,
+  "img": "img/kocamin-karisi-2027-02-25-muratpasa/05.jpg"
+ },
+ "398": {
+  "ok": true,
+  "bytes": 73464,
+  "width": 600,
+  "height": 800,
+  "img": "img/olaganustu-bir-gece-2027-02-26-muratpasa/01.jpg"
+ },
+ "399": {
+  "ok": true,
+  "bytes": 70698,
+  "width": 1200,
+  "height": 675,
+  "img": "img/olaganustu-bir-gece-2027-02-26-muratpasa/02.jpg"
+ },
+ "400": {
+  "ok": true,
+  "bytes": 66000,
+  "width": 1200,
+  "height": 675,
+  "img": "img/olaganustu-bir-gece-2027-02-26-muratpasa/03.jpg"
+ },
+ "401": {
+  "ok": true,
+  "bytes": 70240,
+  "width": 1200,
+  "height": 675,
+  "img": "img/olaganustu-bir-gece-2027-02-26-muratpasa/04.jpg"
+ },
+ "402": {
+  "ok": true,
+  "bytes": 71519,
+  "width": 1200,
+  "height": 675,
+  "img": "img/olaganustu-bir-gece-2027-02-26-muratpasa/05.jpg"
+ },
+ "403": {
+  "ok": true,
+  "bytes": 963319,
+  "width": 600,
+  "height": 800,
+  "img": "img/fehim-pasa-konagi-2027-02-28-konyaalti/01.jpg"
+ },
+ "404": {
+  "ok": true,
+  "bytes": 81274,
+  "width": 600,
+  "height": 800,
+  "img": "img/cambazin-cenazesi-2027-03-18-muratpasa/01.jpg"
+ },
+ "405": {
+  "ok": true,
+  "bytes": 70302,
+  "width": 1200,
+  "height": 675,
+  "img": "img/cambazin-cenazesi-2027-03-18-muratpasa/02.jpg"
+ },
+ "406": {
+  "ok": true,
+  "bytes": 78514,
+  "width": 1200,
+  "height": 675,
+  "img": "img/cambazin-cenazesi-2027-03-18-muratpasa/03.jpg"
+ },
+ "407": {
+  "ok": true,
+  "bytes": 392698,
+  "width": 600,
+  "height": 800,
+  "img": "img/bosanma-teklifi-2027-03-31-muratpasa/01.jpg"
+ },
+ "408": {
+  "ok": true,
+  "bytes": 724945,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/lady-macbeth-2027-04-03-konyaalti/01.jpg"
+ },
+ "409": {
+  "ok": true,
+  "bytes": 31569,
+  "width": 2440,
+  "height": 688,
+  "img": "img/lady-macbeth-2027-04-03-konyaalti/02.jpg"
+ },
+ "410": {
+  "ok": true,
+  "bytes": 520419,
+  "width": 600,
+  "height": 800,
+  "img": "img/emir-can-igrek-konseri-2027-04-10-konyaalti/01.jpg"
+ },
+ "411": {
+  "ok": true,
+  "bytes": 52698,
+  "width": 1280,
+  "height": 720,
+  "img": "img/emir-can-igrek-konseri-2027-04-10-konyaalti/03.jpg"
+ },
+ "412": {
+  "ok": true,
+  "bytes": 166328,
+  "width": 1124,
+  "height": 749,
+  "img": "img/emir-can-igrek-konseri-2027-04-10-konyaalti/04.jpg"
+ },
+ "413": {
+  "ok": true,
+  "bytes": 273290,
+  "width": 1170,
+  "height": 600,
+  "img": "img/kaya-palazzo-golf-club/01.jpg"
+ },
+ "414": {
+  "ok": true,
+  "bytes": 254326,
+  "width": 1170,
+  "height": 600,
+  "img": "img/kaya-palazzo-golf-club/02.jpg"
+ },
+ "415": {
+  "ok": true,
+  "bytes": 369014,
+  "width": 1170,
+  "height": 600,
+  "img": "img/kaya-palazzo-golf-club/03.jpg"
+ },
+ "416": {
+  "ok": true,
+  "bytes": 341013,
+  "width": 1170,
+  "height": 600,
+  "img": "img/kaya-palazzo-golf-club/04.jpg"
+ },
+ "417": {
+  "ok": true,
+  "bytes": 332398,
+  "width": 1170,
+  "height": 600,
+  "img": "img/kaya-palazzo-golf-club/05.jpg"
+ },
+ "418": {
+  "ok": true,
+  "bytes": 8196031,
+  "width": 5272,
+  "height": 2962,
+  "img": "img/montgomerie-maxx-royal-golf-club/01.jpg"
+ },
+ "419": {
+  "ok": true,
+  "bytes": 498454,
+  "width": 1024,
+  "height": 768,
+  "img": "img/montgomerie-maxx-royal-golf-club/02.jpg"
+ },
+ "420": {
+  "ok": true,
+  "bytes": 777704,
+  "width": 1024,
+  "height": 928,
+  "img": "img/montgomerie-maxx-royal-golf-club/05.jpg"
+ },
+ "421": {
+  "ok": true,
+  "bytes": 121416,
+  "width": 792,
+  "height": 472,
+  "img": "img/national-golf-club/01.jpg"
+ },
+ "422": {
+  "ok": true,
+  "bytes": 740538,
+  "width": 2560,
+  "height": 1438,
+  "img": "img/national-golf-club/02.jpg"
+ },
+ "423": {
+  "ok": true,
+  "bytes": 637408,
+  "width": 2560,
+  "height": 1440,
+  "img": "img/national-golf-club/03.jpg"
+ },
+ "424": {
+  "ok": true,
+  "bytes": 522284,
+  "width": 2560,
+  "height": 1708,
+  "img": "img/national-golf-club/04.jpg"
+ },
+ "425": {
+  "ok": true,
+  "bytes": 185938,
+  "width": 773,
+  "height": 669,
+  "img": "img/akra-hotel/01.jpg"
+ },
+ "426": {
+  "ok": true,
+  "bytes": 596195,
+  "width": 1080,
+  "height": 1200,
+  "img": "img/akra-hotel/02.jpg"
+ },
+ "427": {
+  "ok": true,
+  "bytes": 582119,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/akra-hotel/03.jpg"
+ },
+ "428": {
+  "ok": true,
+  "bytes": 190549,
+  "width": 819,
+  "height": 669,
+  "img": "img/akra-hotel/04.jpg"
+ },
+ "429": {
+  "ok": true,
+  "bytes": 300636,
+  "width": 773,
+  "height": 669,
+  "img": "img/akra-kemer/01.jpg"
+ },
+ "430": {
+  "ok": true,
+  "bytes": 608046,
+  "width": 1080,
+  "height": 1200,
+  "img": "img/akra-kemer/02.jpg"
+ },
+ "431": {
+  "ok": true,
+  "bytes": 602321,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/akra-kemer/03.jpg"
+ },
+ "432": {
+  "ok": true,
+  "bytes": 430932,
+  "width": 2880,
+  "height": 1920,
+  "img": "img/alaiye-resort/02.jpg"
+ },
+ "433": {
+  "ok": true,
+  "bytes": 721796,
+  "width": 2880,
+  "height": 1919,
+  "img": "img/alaiye-resort/03.jpg"
+ },
+ "434": {
+  "ok": true,
+  "bytes": 602482,
+  "width": 2880,
+  "height": 1920,
+  "img": "img/alaiye-resort/04.jpg"
+ },
+ "435": {
+  "ok": true,
+  "bytes": 272580,
+  "width": 2880,
+  "height": 1920,
+  "img": "img/alaiye-resort/05.jpg"
+ },
+ "436": {
+  "ok": true,
+  "bytes": 272139,
+  "width": 2000,
+  "height": 1325,
+  "img": "img/ali-bey-resort-sorgun/41.jpg"
+ },
+ "437": {
+  "ok": true,
+  "bytes": 568181,
+  "width": 2162,
+  "height": 1440,
+  "img": "img/ali-bey-resort-sorgun/43.jpg"
+ },
+ "438": {
+  "ok": true,
+  "bytes": 625276,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/barut-hemera/04.jpg"
+ },
+ "439": {
+  "ok": true,
+  "bytes": 512884,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/barut-hemera/05.jpg"
+ },
+ "440": {
+  "ok": true,
+  "bytes": 209518,
+  "width": 1920,
+  "height": 1071,
+  "img": "img/belconti-resort-hotel/01.jpg"
+ },
+ "441": {
+  "ok": true,
+  "bytes": 192442,
+  "width": 1200,
+  "height": 675,
+  "img": "img/belconti-resort-hotel/02.jpg"
+ },
+ "442": {
+  "ok": true,
+  "bytes": 34728,
+  "width": 1200,
+  "height": 800,
+  "img": "img/belconti-resort-hotel/03.jpg"
+ },
+ "443": {
+  "ok": true,
+  "bytes": 749985,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/belconti-resort-hotel/05.jpg"
+ },
+ "444": {
+  "ok": true,
+  "bytes": 409340,
+  "width": 960,
+  "height": 1024,
+  "img": "img/calista-luxury-resort/02.jpg"
+ },
+ "445": {
+  "ok": true,
+  "bytes": 311019,
+  "width": 1170,
+  "height": 700,
+  "img": "img/calista-luxury-resort/03.jpg"
+ },
+ "446": {
+  "ok": true,
+  "bytes": 306416,
+  "width": 1170,
+  "height": 700,
+  "img": "img/calista-luxury-resort/04.jpg"
+ },
+ "447": {
+  "ok": true,
+  "bytes": 265128,
+  "width": 1170,
+  "height": 700,
+  "img": "img/calista-luxury-resort/05.jpg"
+ },
+ "448": {
+  "ok": true,
+  "bytes": 117121,
+  "width": 779,
+  "height": 768,
+  "img": "img/carruba-boutique-hotel-kas/30.jpg"
+ },
+ "449": {
+  "ok": true,
+  "bytes": 297211,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/carruba-boutique-hotel-kas/31.jpg"
+ },
+ "450": {
+  "ok": true,
+  "bytes": 118501,
+  "width": 1024,
+  "height": 596,
+  "img": "img/carruba-boutique-hotel-kas/32.jpg"
+ },
+ "451": {
+  "ok": true,
+  "bytes": 196835,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/carruba-boutique-hotel-kas/33.jpg"
+ },
+ "452": {
+  "ok": true,
+  "bytes": 371164,
+  "width": 1967,
+  "height": 950,
+  "img": "img/casa-bi-kas/01.jpg"
+ },
+ "453": {
+  "ok": true,
+  "bytes": 179116,
+  "width": 1280,
+  "height": 853,
+  "img": "img/casa-bi-kas/02.jpg"
+ },
+ "454": {
+  "ok": true,
+  "bytes": 211833,
+  "width": 1050,
+  "height": 700,
+  "img": "img/concorde-de-luxe-resort/30.jpg"
+ },
+ "455": {
+  "ok": true,
+  "bytes": 160428,
+  "width": 1024,
+  "height": 683,
+  "img": "img/concorde-de-luxe-resort/31.jpg"
+ },
+ "456": {
+  "ok": true,
+  "bytes": 200790,
+  "width": 961,
+  "height": 720,
+  "img": "img/concorde-de-luxe-resort/32.jpg"
+ },
+ "457": {
+  "ok": true,
+  "bytes": 115531,
+  "width": 870,
+  "height": 580,
+  "img": "img/concorde-de-luxe-resort/33.jpg"
+ },
+ "458": {
+  "ok": true,
+  "bytes": 34020,
+  "width": 640,
+  "height": 427,
+  "img": "img/cornelia-diamond-golf-resort-spa/01.jpg"
+ },
+ "459": {
+  "ok": true,
+  "bytes": 50053,
+  "width": 640,
+  "height": 360,
+  "img": "img/cornelia-diamond-golf-resort-spa/03.jpg"
+ },
+ "460": {
+  "ok": true,
+  "bytes": 58069,
+  "width": 640,
+  "height": 427,
+  "img": "img/cornelia-diamond-golf-resort-spa/05.jpg"
+ },
+ "461": {
+  "ok": true,
+  "bytes": 432471,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/cullinan-belek/30.jpg"
+ },
+ "462": {
+  "ok": true,
+  "bytes": 386711,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/cullinan-belek/31.jpg"
+ },
+ "463": {
+  "ok": true,
+  "bytes": 324057,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/cullinan-belek/32.jpg"
+ },
+ "464": {
+  "ok": true,
+  "bytes": 3500912,
+  "width": 5260,
+  "height": 3504,
+  "img": "img/cullinan-belek/33.jpg"
+ },
+ "465": {
+  "ok": true,
+  "bytes": 120453,
+  "width": 960,
+  "height": 639,
+  "img": "img/delphin-imperial/04.jpg"
+ },
+ "466": {
+  "ok": true,
+  "bytes": 81606,
+  "width": 960,
+  "height": 720,
+  "img": "img/delphin-imperial/05.jpg"
+ },
+ "467": {
+  "ok": true,
+  "bytes": 897504,
+  "width": 1400,
+  "height": 800,
+  "img": "img/eftalia-ocean-hotel/01.jpg"
+ },
+ "468": {
+  "ok": true,
+  "bytes": 832434,
+  "width": 1400,
+  "height": 800,
+  "img": "img/eftalia-ocean-hotel/03.jpg"
+ },
+ "469": {
+  "ok": true,
+  "bytes": 820260,
+  "width": 1400,
+  "height": 800,
+  "img": "img/eftalia-ocean-hotel/04.jpg"
+ },
+ "470": {
+  "ok": true,
+  "bytes": 375408,
+  "width": 1619,
+  "height": 1080,
+  "img": "img/fidanka-hotel/01.jpg"
+ },
+ "471": {
+  "ok": true,
+  "bytes": 139520,
+  "width": 880,
+  "height": 640,
+  "img": "img/gloria-serenity-resort/06.jpg"
+ },
+ "472": {
+  "ok": true,
+  "bytes": 348882,
+  "width": 700,
+  "height": 955,
+  "img": "img/hotel-su-aqualand/01.jpg"
+ },
+ "473": {
+  "ok": true,
+  "bytes": 191111,
+  "width": 833,
+  "height": 555,
+  "img": "img/ic-hotels-airport/04.jpg"
+ },
+ "474": {
+  "ok": true,
+  "bytes": 617379,
+  "width": 1921,
+  "height": 1440,
+  "img": "img/ic-hotels-green-palace-villas/30.jpg"
+ },
+ "475": {
+  "ok": true,
+  "bytes": 776767,
+  "width": 2040,
+  "height": 1080,
+  "img": "img/ic-hotels-green-palace-villas/31.jpg"
+ },
+ "476": {
+  "ok": true,
+  "bytes": 465905,
+  "width": 2040,
+  "height": 1080,
+  "img": "img/ic-hotels-green-palace-villas/32.jpg"
+ },
+ "477": {
+  "ok": true,
+  "bytes": 417921,
+  "width": 833,
+  "height": 555,
+  "img": "img/ic-hotels-santai-family-resort/04.jpg"
+ },
+ "478": {
+  "ok": true,
+  "bytes": 216277,
+  "width": 1024,
+  "height": 525,
+  "img": "img/kaya-palazzo-golf-resort-belek/01.jpg"
+ },
+ "479": {
+  "ok": true,
+  "bytes": 202226,
+  "width": 1170,
+  "height": 600,
+  "img": "img/kaya-palazzo-golf-resort-belek/02.jpg"
+ },
+ "480": {
+  "ok": true,
+  "bytes": 156764,
+  "width": 1170,
+  "height": 600,
+  "img": "img/kaya-palazzo-golf-resort-belek/03.jpg"
+ },
+ "481": {
+  "ok": true,
+  "bytes": 253486,
+  "width": 1170,
+  "height": 600,
+  "img": "img/kaya-palazzo-golf-resort-belek/04.jpg"
+ },
+ "482": {
+  "ok": true,
+  "bytes": 219810,
+  "width": 1170,
+  "height": 600,
+  "img": "img/kaya-palazzo-golf-resort-belek/05.jpg"
+ },
+ "483": {
+  "ok": true,
+  "bytes": 285228,
+  "width": 1920,
+  "height": 1128,
+  "img": "img/kempinski-hotel-the-dome-belek/01.jpg"
+ },
+ "484": {
+  "ok": true,
+  "bytes": 396599,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/kempinski-hotel-the-dome-belek/02.jpg"
+ },
+ "485": {
+  "ok": true,
+  "bytes": 416605,
+  "width": 1920,
+  "height": 1270,
+  "img": "img/kempinski-hotel-the-dome-belek/03.jpg"
+ },
+ "486": {
+  "ok": true,
+  "bytes": 1502342,
+  "width": 1920,
+  "height": 3191,
+  "img": "img/kempinski-hotel-the-dome-belek/04.jpg"
+ },
+ "487": {
+  "ok": true,
+  "bytes": 628725,
+  "width": 1920,
+  "height": 1186,
+  "img": "img/kempinski-hotel-the-dome-belek/05.jpg"
+ },
+ "488": {
+  "ok": true,
+  "bytes": 187114,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-atlantis-deluxe-hotel-resort/01.jpg"
+ },
+ "489": {
+  "ok": true,
+  "bytes": 206804,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-atlantis-deluxe-hotel-resort/03.jpg"
+ },
+ "490": {
+  "ok": true,
+  "bytes": 139974,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-atlantis-deluxe-hotel-resort/04.jpg"
+ },
+ "491": {
+  "ok": true,
+  "bytes": 212186,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-atlantis-deluxe-hotel-resort/05.jpg"
+ },
+ "492": {
+  "ok": true,
+  "bytes": 369372,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-lara-deluxe-hotel-resort/01.jpg"
+ },
+ "493": {
+  "ok": true,
+  "bytes": 219344,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-lara-deluxe-hotel-resort/03.jpg"
+ },
+ "494": {
+  "ok": true,
+  "bytes": 183112,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-lara-deluxe-hotel-resort/04.jpg"
+ },
+ "495": {
+  "ok": true,
+  "bytes": 110450,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-lara-deluxe-hotel-resort/05.jpg"
+ },
+ "496": {
+  "ok": true,
+  "bytes": 188476,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-limra-hotel-resort/01.jpg"
+ },
+ "497": {
+  "ok": true,
+  "bytes": 171864,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-limra-hotel-resort/04.jpg"
+ },
+ "498": {
+  "ok": true,
+  "bytes": 135262,
+  "width": 1600,
+  "height": 1000,
+  "img": "img/limak-limra-hotel-resort/05.jpg"
+ },
+ "499": {
+  "ok": true,
+  "bytes": 685926,
+  "width": 1080,
+  "height": 1080,
+  "img": "img/maxx-royal-kemer-resort/01.jpg"
+ },
+ "500": {
+  "ok": true,
+  "bytes": 7958022,
+  "width": 5472,
+  "height": 3078,
+  "img": "img/nirvana-dolce-vita/30.jpg"
+ },
+ "501": {
+  "ok": true,
+  "bytes": 159703,
+  "width": 640,
+  "height": 480,
+  "img": "img/nirvana-dolce-vita/32.jpg"
+ },
+ "502": {
+  "ok": true,
+  "bytes": 108168,
+  "width": 800,
+  "height": 600,
+  "img": "img/nirvana-dolce-vita/33.jpg"
+ },
+ "503": {
+  "ok": true,
+  "bytes": 111928,
+  "width": 836,
+  "height": 607,
+  "img": "img/nirvana-mediterranean-excellence/30.jpg"
+ },
+ "504": {
+  "ok": true,
+  "bytes": 88491,
+  "width": 1200,
+  "height": 800,
+  "img": "img/nirvana-mediterranean-excellence/31.jpg"
+ },
+ "505": {
+  "ok": true,
+  "bytes": 223071,
+  "width": 1080,
+  "height": 720,
+  "img": "img/nirvana-mediterranean-excellence/32.jpg"
+ },
+ "506": {
+  "ok": true,
+  "bytes": 136936,
+  "width": 1024,
+  "height": 683,
+  "img": "img/nirvana-mediterranean-excellence/33.jpg"
+ },
+ "507": {
+  "ok": true,
+  "bytes": 1386268,
+  "width": 743,
+  "height": 490,
+  "img": "img/paloma-grida/05.jpg"
+ },
+ "508": {
+  "ok": true,
+  "bytes": 420033,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/paloma-sencia/01.jpg"
+ },
+ "509": {
+  "ok": true,
+  "bytes": 495839,
+  "width": 1112,
+  "height": 648,
+  "img": "img/paloma-sencia/02.jpg"
+ },
+ "510": {
+  "ok": true,
+  "bytes": 377356,
+  "width": 2560,
+  "height": 1708,
+  "img": "img/papillon-zeugma-relaxury/06.jpg"
+ },
+ "511": {
+  "ok": true,
+  "bytes": 732741,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/regnum-carya/01.jpg"
+ },
+ "512": {
+  "ok": true,
+  "bytes": 518696,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/regnum-carya/02.jpg"
+ },
+ "513": {
+  "ok": true,
+  "bytes": 193610,
+  "width": 640,
+  "height": 692,
+  "img": "img/regnum-carya/03.jpg"
+ },
+ "514": {
+  "ok": true,
+  "bytes": 233644,
+  "width": 640,
+  "height": 692,
+  "img": "img/regnum-carya/04.jpg"
+ },
+ "515": {
+  "ok": true,
+  "bytes": 100900,
+  "width": 750,
+  "height": 810,
+  "img": "img/regnum-carya/05.jpg"
+ },
+ "516": {
+  "ok": true,
+  "bytes": 250804,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-downtown-antalya/01.jpg"
+ },
+ "517": {
+  "ok": true,
+  "bytes": 72438,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-downtown-antalya/02.jpg"
+ },
+ "518": {
+  "ok": true,
+  "bytes": 112488,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-downtown-antalya/03.jpg"
+ },
+ "519": {
+  "ok": true,
+  "bytes": 137254,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-downtown-antalya/04.jpg"
+ },
+ "520": {
+  "ok": true,
+  "bytes": 367260,
+  "width": 2048,
+  "height": 1536,
+  "img": "img/rixos-downtown-antalya/06.jpg"
+ },
+ "521": {
+  "ok": true,
+  "bytes": 220524,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-park-belek/01.jpg"
+ },
+ "522": {
+  "ok": true,
+  "bytes": 131736,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-park-belek/02.jpg"
+ },
+ "523": {
+  "ok": true,
+  "bytes": 167926,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-park-belek/03.jpg"
+ },
+ "524": {
+  "ok": true,
+  "bytes": 91088,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-park-belek/04.jpg"
+ },
+ "525": {
+  "ok": true,
+  "bytes": 244110,
+  "width": 2048,
+  "height": 1536,
+  "img": "img/rixos-park-belek/06.jpg"
+ },
+ "526": {
+  "ok": true,
+  "bytes": 131544,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-premium-belek/01.jpg"
+ },
+ "527": {
+  "ok": true,
+  "bytes": 143346,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-premium-belek/02.jpg"
+ },
+ "528": {
+  "ok": true,
+  "bytes": 87074,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-premium-belek/03.jpg"
+ },
+ "529": {
+  "ok": true,
+  "bytes": 113698,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-premium-belek/04.jpg"
+ },
+ "530": {
+  "ok": true,
+  "bytes": 326563,
+  "width": 2048,
+  "height": 1536,
+  "img": "img/rixos-premium-belek/06.jpg"
+ },
+ "531": {
+  "ok": true,
+  "bytes": 134408,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-premium-tekirova/01.jpg"
+ },
+ "532": {
+  "ok": true,
+  "bytes": 123932,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-premium-tekirova/02.jpg"
+ },
+ "533": {
+  "ok": true,
+  "bytes": 126016,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-premium-tekirova/03.jpg"
+ },
+ "534": {
+  "ok": true,
+  "bytes": 124220,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-premium-tekirova/04.jpg"
+ },
+ "535": {
+  "ok": true,
+  "bytes": 398449,
+  "width": 2048,
+  "height": 1536,
+  "img": "img/rixos-premium-tekirova/06.jpg"
+ },
+ "536": {
+  "ok": true,
+  "bytes": 147884,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-sungate/01.jpg"
+ },
+ "537": {
+  "ok": true,
+  "bytes": 131862,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-sungate/02.jpg"
+ },
+ "538": {
+  "ok": true,
+  "bytes": 79710,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-sungate/03.jpg"
+ },
+ "539": {
+  "ok": true,
+  "bytes": 115940,
+  "width": 1024,
+  "height": 768,
+  "img": "img/rixos-sungate/04.jpg"
+ },
+ "540": {
+  "ok": true,
+  "bytes": 323822,
+  "width": 2048,
+  "height": 1536,
+  "img": "img/rixos-sungate/06.jpg"
+ },
+ "541": {
+  "ok": true,
+  "bytes": 160550,
+  "width": 1200,
+  "height": 796,
+  "img": "img/side-star-beach/06.jpg"
+ },
+ "542": {
+  "ok": true,
+  "bytes": 264988,
+  "width": 1200,
+  "height": 667,
+  "img": "img/side-star-park/06.jpg"
+ },
+ "543": {
+  "ok": true,
+  "bytes": 249504,
+  "width": 1200,
+  "height": 720,
+  "img": "img/side-star-resort/06.jpg"
+ },
+ "544": {
+  "ok": true,
+  "bytes": 73540,
+  "width": 1022,
+  "height": 682,
+  "img": "img/sidera-kirman-premium/41.jpg"
+ },
+ "545": {
+  "ok": true,
+  "bytes": 167372,
+  "width": 1022,
+  "height": 766,
+  "img": "img/sidera-kirman-premium/42.jpg"
+ },
+ "546": {
+  "ok": true,
+  "bytes": 610939,
+  "width": 1024,
+  "height": 1024,
+  "img": "img/sidera-kirman-premium/43.jpg"
+ },
+ "547": {
+  "ok": true,
+  "bytes": 1048215,
+  "width": 2560,
+  "height": 1919,
+  "img": "img/sunis-evren-beach-resort-hotel-spa/02.jpg"
+ },
+ "548": {
+  "ok": true,
+  "bytes": 1008722,
+  "width": 2560,
+  "height": 1440,
+  "img": "img/sunis-evren-beach-resort-hotel-spa/03.jpg"
+ },
+ "549": {
+  "ok": true,
+  "bytes": 794883,
+  "width": 1080,
+  "height": 720,
+  "img": "img/sunis-evren-beach-resort-hotel-spa/04.jpg"
+ },
+ "550": {
+  "ok": true,
+  "bytes": 568301,
+  "width": 630,
+  "height": 520,
+  "img": "img/sunis-evren-beach-resort-hotel-spa/05.jpg"
+ },
+ "551": {
+  "ok": true,
+  "bytes": 1702439,
+  "width": 2560,
+  "height": 1920,
+  "img": "img/sunis-kumkoy-beach-resort-hotel-spa/02.jpg"
+ },
+ "552": {
+  "ok": true,
+  "bytes": 1422076,
+  "width": 2560,
+  "height": 1920,
+  "img": "img/sunis-kumkoy-beach-resort-hotel-spa/03.jpg"
+ },
+ "553": {
+  "ok": true,
+  "bytes": 1475274,
+  "width": 2560,
+  "height": 1920,
+  "img": "img/sunis-kumkoy-beach-resort-hotel-spa/04.jpg"
+ },
+ "554": {
+  "ok": true,
+  "bytes": 968980,
+  "width": 1440,
+  "height": 1346,
+  "img": "img/sunis-kumkoy-beach-resort-hotel-spa/05.jpg"
+ },
+ "555": {
+  "ok": true,
+  "bytes": 51720,
+  "width": 668,
+  "height": 400,
+  "img": "img/titanic-luxury-collection-belek/01.jpg"
+ },
+ "556": {
+  "ok": true,
+  "bytes": 54862,
+  "width": 668,
+  "height": 400,
+  "img": "img/titanic-luxury-collection-belek/02.jpg"
+ },
+ "557": {
+  "ok": true,
+  "bytes": 55545,
+  "width": 668,
+  "height": 400,
+  "img": "img/titanic-luxury-collection-belek/03.jpg"
+ },
+ "558": {
+  "ok": true,
+  "bytes": 60302,
+  "width": 668,
+  "height": 400,
+  "img": "img/titanic-luxury-collection-belek/04.jpg"
+ },
+ "559": {
+  "ok": true,
+  "bytes": 76010,
+  "width": 1920,
+  "height": 960,
+  "img": "img/trendy-lara/01.jpg"
+ },
+ "560": {
+  "ok": true,
+  "bytes": 73996,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/trendy-lara/02.jpg"
+ },
+ "561": {
+  "ok": true,
+  "bytes": 75402,
+  "width": 1920,
+  "height": 960,
+  "img": "img/trendy-lara/03.jpg"
+ },
+ "562": {
+  "ok": true,
+  "bytes": 82156,
+  "width": 1920,
+  "height": 960,
+  "img": "img/trendy-lara/04.jpg"
+ },
+ "563": {
+  "ok": true,
+  "bytes": 155148,
+  "width": 1920,
+  "height": 953,
+  "img": "img/trendy-lara/05.jpg"
+ },
+ "564": {
+  "ok": true,
+  "bytes": 209182,
+  "width": 2048,
+  "height": 1366,
+  "img": "img/trendy-lara/06.jpg"
+ },
+ "565": {
+  "ok": true,
+  "bytes": 57147,
+  "width": 1024,
+  "height": 682,
+  "img": "img/trendy-side-beach/01.jpg"
+ },
+ "566": {
+  "ok": true,
+  "bytes": 42670,
+  "width": 1024,
+  "height": 683,
+  "img": "img/trendy-side-beach/02.jpg"
+ },
+ "567": {
+  "ok": true,
+  "bytes": 255548,
+  "width": 2560,
+  "height": 1705,
+  "img": "img/trendy-side-beach/03.jpg"
+ },
+ "568": {
+  "ok": true,
+  "bytes": 268074,
+  "width": 2260,
+  "height": 1506,
+  "img": "img/trendy-side-beach/04.jpg"
+ },
+ "569": {
+  "ok": true,
+  "bytes": 70478,
+  "width": 1536,
+  "height": 1024,
+  "img": "img/trendy-side-beach/06.jpg"
+ },
+ "570": {
+  "ok": true,
+  "bytes": 193311,
+  "width": 2260,
+  "height": 1507,
+  "img": "img/trendy-verbena-beach/01.jpg"
+ },
+ "571": {
+  "ok": true,
+  "bytes": 208376,
+  "width": 2260,
+  "height": 1505,
+  "img": "img/trendy-verbena-beach/02.jpg"
+ },
+ "572": {
+  "ok": true,
+  "bytes": 299648,
+  "width": 2260,
+  "height": 1505,
+  "img": "img/trendy-verbena-beach/04.jpg"
+ },
+ "573": {
+  "ok": true,
+  "bytes": 65713,
+  "width": 768,
+  "height": 511,
+  "img": "img/trendy-verbena-beach/05.jpg"
+ },
+ "574": {
+  "ok": true,
+  "bytes": 62858,
+  "width": 2048,
+  "height": 878,
+  "img": "img/trendy-verbena-beach/06.jpg"
+ },
+ "575": {
+  "ok": true,
+  "bytes": 87070,
+  "width": 690,
+  "height": 450,
+  "img": "img/tuvana-hotel/02.jpg"
+ },
+ "576": {
+  "ok": true,
+  "bytes": 103796,
+  "width": 1024,
+  "height": 525,
+  "img": "img/tuvana-hotel/03.jpg"
+ },
+ "577": {
+  "ok": true,
+  "bytes": 808821,
+  "width": 1920,
+  "height": 2098,
+  "img": "img/villa-mahal/01.jpg"
+ },
+ "578": {
+  "ok": true,
+  "bytes": 153304,
+  "width": 1920,
+  "height": 1281,
+  "img": "img/villa-mahal/02.jpg"
+ },
+ "579": {
+  "ok": true,
+  "bytes": 263840,
+  "width": 1531,
+  "height": 1027,
+  "img": "img/villa-mahal/03.jpg"
+ },
+ "580": {
+  "ok": true,
+  "bytes": 522298,
+  "width": 1920,
+  "height": 1279,
+  "img": "img/villa-mahal/04.jpg"
+ },
+ "581": {
+  "ok": true,
+  "bytes": 777676,
+  "width": 2560,
+  "height": 1438,
+  "img": "img/voyage-belek-golf-spa/40.jpg"
+ },
+ "582": {
+  "ok": true,
+  "bytes": 581196,
+  "width": 2000,
+  "height": 1124,
+  "img": "img/voyage-belek-golf-spa/41.jpg"
+ },
+ "583": {
+  "ok": true,
+  "bytes": 271036,
+  "width": 1600,
+  "height": 900,
+  "img": "img/voyage-belek-golf-spa/42.jpg"
+ },
+ "584": {
+  "ok": true,
+  "bytes": 123875,
+  "width": 800,
+  "height": 600,
+  "img": "img/voyage-belek-golf-spa/43.jpg"
+ },
+ "585": {
+  "ok": true,
+  "bytes": 779401,
+  "width": 1440,
+  "height": 960,
+  "img": "img/voyage-sorgun/05.jpg"
+ },
+ "586": {
+  "ok": true,
+  "bytes": 372075,
+  "width": 640,
+  "height": 400,
+  "img": "img/7-mehmet/01.jpg"
+ },
+ "587": {
+  "ok": true,
+  "bytes": 260452,
+  "width": 640,
+  "height": 400,
+  "img": "img/7-mehmet/02.jpg"
+ },
+ "588": {
+  "ok": true,
+  "bytes": 186341,
+  "width": 600,
+  "height": 750,
+  "img": "img/7-mehmet/03.jpg"
+ },
+ "589": {
+  "ok": true,
+  "bytes": 151986,
+  "width": 800,
+  "height": 533,
+  "img": "img/7-mehmet/04.jpg"
+ },
+ "590": {
+  "ok": true,
+  "bytes": 1905885,
+  "width": 1920,
+  "height": 2880,
+  "img": "img/7-mehmet/05.jpg"
+ },
+ "591": {
+  "ok": true,
+  "bytes": 336239,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/asmani-restaurant/01.jpg"
+ },
+ "592": {
+  "ok": true,
+  "bytes": 329218,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/asmani-restaurant/02.jpg"
+ },
+ "593": {
+  "ok": true,
+  "bytes": 279865,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/asmani-restaurant/03.jpg"
+ },
+ "594": {
+  "ok": true,
+  "bytes": 349650,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/asmani-restaurant/04.jpg"
+ },
+ "595": {
+  "ok": true,
+  "bytes": 285206,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/asmani-restaurant/05.jpg"
+ },
+ "596": {
+  "ok": true,
+  "bytes": 91597,
+  "width": 1024,
+  "height": 576,
+  "img": "img/ayar-meyhanesi/31.jpg"
+ },
+ "597": {
+  "ok": true,
+  "bytes": 178057,
+  "width": 1000,
+  "height": 750,
+  "img": "img/ayar-meyhanesi/32.jpg"
+ },
+ "598": {
+  "ok": true,
+  "bytes": 142692,
+  "width": 960,
+  "height": 555,
+  "img": "img/ayar-meyhanesi/33.jpg"
+ },
+ "599": {
+  "ok": true,
+  "bytes": 126201,
+  "width": 960,
+  "height": 626,
+  "img": "img/barinak-balik-evi-lara/40.jpg"
+ },
+ "600": {
+  "ok": true,
+  "bytes": 105414,
+  "width": 960,
+  "height": 720,
+  "img": "img/barinak-balik-evi-lara/42.jpg"
+ },
+ "601": {
+  "ok": true,
+  "bytes": 170593,
+  "width": 640,
+  "height": 640,
+  "img": "img/kale-panorama-restaurant/40.jpg"
+ },
+ "602": {
+  "ok": true,
+  "bytes": 99838,
+  "width": 900,
+  "height": 506,
+  "img": "img/kale-panorama-restaurant/41.jpg"
+ },
+ "603": {
+  "ok": true,
+  "bytes": 211273,
+  "width": 1200,
+  "height": 845,
+  "img": "img/kale-panorama-restaurant/42.jpg"
+ },
+ "604": {
+  "ok": true,
+  "bytes": 228703,
+  "width": 1360,
+  "height": 835,
+  "img": "img/kale-panorama-restaurant/43.jpg"
+ },
+ "605": {
+  "ok": true,
+  "bytes": 290890,
+  "width": 1920,
+  "height": 1080,
+  "img": "img/naturel-restaurant-kas/01.jpg"
+ },
+ "606": {
+  "ok": true,
+  "bytes": 70568,
+  "width": 770,
+  "height": 513,
+  "img": "img/naturel-restaurant-kas/02.jpg"
+ },
+ "607": {
+  "ok": true,
+  "bytes": 94142,
+  "width": 770,
+  "height": 513,
+  "img": "img/naturel-restaurant-kas/03.jpg"
+ },
+ "608": {
+  "ok": true,
+  "bytes": 66000,
+  "width": 770,
+  "height": 513,
+  "img": "img/naturel-restaurant-kas/04.jpg"
+ },
+ "609": {
+  "ok": true,
+  "bytes": 369322,
+  "width": 2000,
+  "height": 1000,
+  "img": "img/nemo-restaurant-lounge/02.jpg"
+ },
+ "610": {
+  "ok": true,
+  "bytes": 74202,
+  "width": 2000,
+  "height": 1000,
+  "img": "img/nemo-restaurant-lounge/03.jpg"
+ },
+ "611": {
+  "ok": true,
+  "bytes": 102938,
+  "width": 2000,
+  "height": 1000,
+  "img": "img/nemo-restaurant-lounge/04.jpg"
+ },
+ "612": {
+  "ok": true,
+  "bytes": 309918,
+  "width": 3504,
+  "height": 2336,
+  "img": "img/nemo-restaurant-lounge/05.jpg"
+ },
+ "613": {
+  "ok": true,
+  "bytes": 359967,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/pablito-bistro/01.jpg"
+ },
+ "614": {
+  "ok": true,
+  "bytes": 357476,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/pablito-bistro/02.jpg"
+ },
+ "615": {
+  "ok": true,
+  "bytes": 371959,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/pablito-bistro/03.jpg"
+ },
+ "616": {
+  "ok": true,
+  "bytes": 421457,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/pablito-bistro/04.jpg"
+ },
+ "617": {
+  "ok": true,
+  "bytes": 361436,
+  "width": 2160,
+  "height": 1200,
+  "img": "img/pablito-bistro/05.jpg"
+ },
+ "618": {
+  "ok": true,
+  "bytes": 115537,
+  "width": 1400,
+  "height": 934,
+  "img": "img/parlak-restaurant/02.jpg"
+ },
+ "619": {
+  "ok": true,
+  "bytes": 271245,
+  "width": 1600,
+  "height": 1600,
+  "img": "img/parlak-restaurant/06.jpg"
+ },
+ "620": {
+  "ok": true,
+  "bytes": 96385,
+  "width": 640,
+  "height": 640,
+  "img": "img/ravza-restaurant/01.jpg"
+ },
+ "621": {
+  "ok": true,
+  "bytes": 179832,
+  "width": 860,
+  "height": 860,
+  "img": "img/ravza-restaurant/03.jpg"
+ },
+ "622": {
+  "ok": true,
+  "bytes": 97374,
+  "width": 950,
+  "height": 634,
+  "img": "img/ravza-restaurant/04.jpg"
+ },
+ "623": {
+  "ok": true,
+  "bytes": 117576,
+  "width": 950,
+  "height": 633,
+  "img": "img/ravza-restaurant/05.jpg"
+ },
+ "624": {
+  "ok": true,
+  "bytes": 60982,
+  "width": 2084,
+  "height": 1667,
+  "img": "img/seraser-fine-dining/01.jpg"
+ },
+ "625": {
+  "ok": true,
+  "bytes": 146860,
+  "width": 2084,
+  "height": 1667,
+  "img": "img/seraser-fine-dining/02.jpg"
+ },
+ "626": {
+  "ok": true,
+  "bytes": 1262008,
+  "width": 6086,
+  "height": 4169,
+  "img": "img/seraser-fine-dining/04.jpg"
+ },
+ "627": {
+  "ok": true,
+  "bytes": 461250,
+  "width": 4000,
+  "height": 2709,
+  "img": "img/seraser-fine-dining/05.jpg"
+ },
+ "628": {
+  "ok": true,
+  "bytes": 509956,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/sisci-ibo/06.jpg"
+ },
+ "629": {
+  "ok": true,
+  "bytes": 315058,
+  "width": 1920,
+  "height": 1440,
+  "img": "img/tirmis/01.jpg"
+ },
+ "630": {
+  "ok": true,
+  "bytes": 388106,
+  "width": 1920,
+  "height": 1458,
+  "img": "img/tirmis/02.jpg"
+ },
+ "631": {
+  "ok": true,
+  "bytes": 485168,
+  "width": 1920,
+  "height": 1280,
+  "img": "img/tirmis/03.jpg"
+ },
+ "632": {
+  "ok": true,
+  "bytes": 379497,
+  "width": 1920,
+  "height": 1200,
+  "img": "img/tirmis/04.jpg"
+ }
+}
