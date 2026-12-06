@@ -75,7 +75,7 @@ Taxis are the simplest way back after a 20:30 start. If you use public transport
 Biletix's AKM page also lists, with the year shown:
 
 - **Lumera Trio, "Sezen Aksu Şarkıları"** — Wednesday 16 December 2026, 20:30, from ₺640 ([our listing](/events/lumera-trio-sezen-aksu-sarkilari-2026-12-16-muratpasa/)).
-- **Alevli Günler** — Saturday 30 January 2027, 20:30, from ₺1,260.
+- **Alevli Günler** — Saturday 30 January 2027, 20:30, from ₺1,260 ([our listing](/events/alevli-gunler-2027-01-29-muratpasa/), which also covers its Türkan Şoray night on 29 January).
 - **Kirill Richter, "Towards the Beloved"** — Sunday 14 March 2027, 20:00, from ₺1,650 ([our listing](/events/kirill-richter-2027-03-14-muratpasa/)).
 
 The Kayhan Kalhor and Erdal Erzincan concert on 12 December is marked **cancelled**. For a wider view of the month, read [Antalya in December 2026, week by week](/blog/antalya-december-2026-week-by-week/) and our guide to [live music in Antalya this winter](/blog/live-music-antalya-winter-venues/).

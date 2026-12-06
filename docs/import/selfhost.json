@@ -718,44 +718,28 @@
  "hotels/tui-blue-palm-garden": {
   "page": "https://www.tui-blue.com/en/en/hotels/tui-blue-palm-garden/",
   "images": [
-   "https://www.tui-blue.com/media/hotels/Palm_Garden/Uebersicht/overview_new_2025/tui-blue-Palm-Garden-Main-Pool-with-5-slides-03256.jpg",
    "https://www.tui-blue.com/media/hotels/Palm_Garden/Uebersicht/overview_new_2025/tui-blue-Palm-Garden-Beach-07163.jpg",
-   "https://www.tui-blue.com/media/hotels/Palm_Garden/Uebersicht/overview_new_2025/tui-blue-Palm-Garden-Hotel-Overview-01872.jpg",
-   "https://www.tui-blue.com/media/hotels/Palm_Garden/Zimmer/1920x1080/tui-blue-palm-garden-cosy-duo-3.jpg",
+   "https://www.tui-blue.com/media/hotels/Palm_Garden/Uebersicht/overview_new_2025/tui-blue-Palm-Garden-Garden-03184.jpg",
    "https://www.tui-blue.com/media/hotels/Palm_Garden/Kulinarik/NEU_2025/tui-blue-Palm-Garden-The-Restaurant-03402.jpg",
-   "https://www.tui-blue.com/media/hotels/Palm_Garden/Uebersicht/overview_new_2025/tui-blue-Palm-Garden-Garden-03184.jpg"
+   "https://www.tui-blue.com/media/hotels/Palm_Garden/Zimmer/1920x1080/tui-blue-palm-garden-cosy-duo-3.jpg"
   ]
  },
  "hotels/tui-blue-xanthe": {
   "page": "https://www.tui-blue.com/en/en/hotels/tui-blue-xanthe/",
   "images": [
    "https://www.tui-blue.com/media/hotels/Xanthe/Stage/tui-blue-xanthe-hotel-tuerkei.jpg",
-   "https://www.tui-blue.com/media/hotels/Xanthe/UEbersicht/tui-blue-xanthe-pool.jpg",
+   "https://www.tui-blue.com/media/hotels/Xanthe/UEbersicht/tui-blue-xanthe-overview.jpg",
    "https://www.tui-blue.com/media/hotels/Xanthe/UEbersicht/tui-blue-xanthe-aquapark-0.jpg",
-   "https://www.tui-blue.com/media/hotels/Xanthe/Zimmer/tui-blue-xanthe-double-room-3.jpg",
-   "https://www.tui-blue.com/media/hotels/Xanthe/Kulinarik/tui-blue-xanthe-main-restaurant.jpg",
-   "https://www.tui-blue.com/media/hotels/Xanthe/UEbersicht/tui-blue-xanthe-overview.jpg"
-  ]
- },
- "restaurants/nasreddin-et-ve-tandir-konyaalti": {
-  "page": "https://nasreddinrestoran.com/hakkimizda/",
-  "images": [
-   "https://nasreddinrestoran.com/wp-content/uploads/2026/01/Nasreddin-Restaurant2-1.webp",
-   "https://nasreddinrestoran.com/wp-content/uploads/2026/02/Tas-Firinin-Sirri-1.webp",
-   "https://nasreddinrestoran.com/wp-content/uploads/2026/01/Kuzu-Tandir-2.webp",
-   "https://nasreddinrestoran.com/wp-content/uploads/2026/01/KABURGA-scaled-1.webp",
-   "https://nasreddinrestoran.com/wp-content/uploads/2026/03/20191013_152453-1024x576.jpg"
+   "https://www.tui-blue.com/media/hotels/Xanthe/Zimmer/tui-blue-xanthe-double-room-3.jpg"
   ]
  },
  "restaurants/lapero-kas": {
   "page": "https://laperokas.com/en/",
   "images": [
-   "https://laperokas.com/images/atmosphere/lapero-life-style-yemek-masasi-001.webp",
-   "https://laperokas.com/images/atmosphere/lapero-life-style-raki-masasi-026.webp",
+   "https://laperokas.com/images/atmosphere/banner.webp",
    "https://laperokas.com/images/atmosphere/lapero-bar-ve-gokhan-06.webp",
    "https://laperokas.com/images/dishes/starters/domates-tart.webp",
-   "https://laperokas.com/images/dishes/starters/escargotz.webp",
-   "https://laperokas.com/images/atmosphere/banner.webp"
+   "https://laperokas.com/images/atmosphere/lapero-life-style-yemek-masasi-001.webp"
   ]
  }
 }
