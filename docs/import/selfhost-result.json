@@ -870,7 +870,7 @@
   "saved": [
    "/images/uploads/venue-akka-claros-1.webp",
    "/images/uploads/venue-akka-claros-2.webp",
-   "/images/uploads/venue-akka-claros-3.webp",
+   "/images/uploads/venue-akka-claros-3.jpg",
    "/images/uploads/venue-akka-claros-4.webp"
   ],
   "errors": []
@@ -884,16 +884,5 @@
    "/images/uploads/venue-side-house-bar-4.jpg"
   ],
   "errors": []
- },
- "restaurants/kemer-pide": {
-  "page": "https://kemerpide.com.tr/?lang=en",
-  "saved": [],
-  "errors": [
-   "https://www.kemerpide.com.tr/uploads/products/kiymali-pide.jpg: fetch failed",
-   "https://www.kemerpide.com.tr/uploads/products/lahmacun.jpg: fetch failed",
-   "https://www.kemerpide.com.tr/uploads/products/iskender.jpg: fetch failed",
-   "http://kemerpide.com.tr/uploads/products/karisik-pide.jpg: fetch failed",
-   "http://kemerpide.com.tr/uploads/products/beyti-sarma.jpg: fetch failed"
-  ]
  }
 }

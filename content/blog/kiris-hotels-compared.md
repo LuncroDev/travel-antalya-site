@@ -89,7 +89,7 @@ Limak Limra opened in August 1998, according to Limak's trade portal, at Sahil C
 
 ## Also in Kiriş
 
-Two more resorts give Kiriş addresses on their own sites but have no profile with us yet. **AKKA Claros** is at Sahil Caddesi 12. Sokak No. 1. **Le Jardin Resort**, formerly Queen's Park Le Jardin, is at Sahil Caddesi No. 7. The Blue Flag register's Kemer list also includes Le Jardin's beach.
+Two more resorts give Kiriş addresses on their own sites. **[AKKA Claros](/hotels/akka-claros/)**, a four-star family hotel 350 m from the beach, is at Sahil Caddesi 12. Sokak No. 1. **Le Jardin Resort**, which has no profile with us yet, formerly Queen's Park Le Jardin, is at Sahil Caddesi No. 7. The Blue Flag register's Kemer list also includes Le Jardin's beach.
 
 ## Getting there and around
 

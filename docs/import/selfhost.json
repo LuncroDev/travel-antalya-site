@@ -768,15 +768,5 @@
    "https://sidehousebar.com/galeri/DSCF9462.jpg",
    "https://sidehousebar.com/galeri/DSCF9536.jpg"
   ]
- },
- "restaurants/kemer-pide": {
-  "page": "https://kemerpide.com.tr/?lang=en",
-  "images": [
-   "https://www.kemerpide.com.tr/uploads/products/kiymali-pide.jpg",
-   "https://www.kemerpide.com.tr/uploads/products/lahmacun.jpg",
-   "https://www.kemerpide.com.tr/uploads/products/iskender.jpg",
-   "http://kemerpide.com.tr/uploads/products/karisik-pide.jpg",
-   "http://kemerpide.com.tr/uploads/products/beyti-sarma.jpg"
-  ]
  }
 }
