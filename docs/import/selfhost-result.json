@@ -854,5 +854,57 @@
    "/images/uploads/venue-lapero-kas-4.webp"
   ],
   "errors": []
+ },
+ "hotels/tui-blue-belek": {
+  "page": "https://www.tui-blue.com/en/en/hotels/tui-blue-belek/",
+  "saved": [
+   "/images/uploads/venue-tui-blue-belek-1.jpg",
+   "/images/uploads/venue-tui-blue-belek-2.jpg",
+   "/images/uploads/venue-tui-blue-belek-3.jpg",
+   "/images/uploads/venue-tui-blue-belek-4.jpg",
+   "/images/uploads/venue-tui-blue-belek-5.jpg",
+   "/images/uploads/venue-tui-blue-belek-6.jpg"
+  ],
+  "errors": []
+ },
+ "hotels/akka-claros": {
+  "page": "https://www.akkahotels.com/claros/en",
+  "saved": [
+   "/images/uploads/venue-akka-claros-1.webp",
+   "/images/uploads/venue-akka-claros-2.webp",
+   "/images/uploads/venue-akka-claros-3.webp",
+   "/images/uploads/venue-akka-claros-4.webp",
+   "/images/uploads/venue-akka-claros-5.jpg",
+   "/images/uploads/venue-akka-claros-6.webp"
+  ],
+  "errors": []
+ },
+ "restaurants/side-house-bar": {
+  "page": "https://sidehousebar.com/galeri.php?lang=en",
+  "saved": [
+   "/images/uploads/venue-side-house-bar-1.jpg",
+   "/images/uploads/venue-side-house-bar-2.jpg",
+   "/images/uploads/venue-side-house-bar-3.jpg",
+   "/images/uploads/venue-side-house-bar-5.jpg",
+   "/images/uploads/venue-side-house-bar-6.jpg",
+   "/images/uploads/venue-side-house-bar-7.jpg",
+   "/images/uploads/venue-side-house-bar-8.jpg"
+  ],
+  "errors": [
+   "https://sidehousebar.com/galeri/DSCF5816.jpg: unexpected size 22198280"
+  ]
+ },
+ "restaurants/kemer-pide": {
+  "page": "https://kemerpide.com.tr/?lang=en",
+  "saved": [
+   "/images/uploads/venue-kemer-pide-6.jpg"
+  ],
+  "errors": [
+   "https://kemerpide.com.tr/uploads/products/kiymali-pide.jpg: fetch failed",
+   "https://kemerpide.com.tr/uploads/products/lahmacun.jpg: fetch failed",
+   "https://kemerpide.com.tr/uploads/products/iskender.jpg: fetch failed",
+   "https://kemerpide.com.tr/uploads/products/beyti-sarma.jpg: fetch failed",
+   "https://kemerpide.com.tr/uploads/products/karisik-pide.jpg: fetch failed"
+  ]
  }
 }
