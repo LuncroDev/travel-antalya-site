@@ -748,17 +748,13 @@
    "https://www.tui-blue.com/media/hotels/Belek/NEW_2026/overview/TUI_BLUE_Belek_General.1.jpg",
    "https://www.tui-blue.com/media/hotels/Belek/NEW_2026/overview/TUI_BLUE_Belek_Beach.2.jpg",
    "https://www.tui-blue.com/media/hotels/Belek/NEW_2026/overview/TUI_BLUE_Belek_OutdoorPool.2.jpg",
-   "https://www.tui-blue.com/media/hotels/Belek/NEW_2026/overview/TUI_BLUE_Belek_IndoorPool.1.jpg",
-   "https://www.tui-blue.com/media/hotels/Belek/NEW_2026/rooms/TUI_BLUE_Belek_SwimUp.1.jpg",
-   "https://www.tui-blue.com/media/hotels/Belek/NEW_2026/rooms/TUI_BLUE_Belek_StandardRoom.1.jpg"
+   "https://www.tui-blue.com/media/hotels/Belek/NEW_2026/overview/TUI_BLUE_Belek_IndoorPool.1.jpg"
   ]
  },
  "hotels/akka-claros": {
   "page": "https://www.akkahotels.com/claros/en",
   "images": [
    "https://www.akkahotels.com/cdn/Uploads/Cms/claros-otel-dis-ekim_8.webp",
-   "https://www.akkahotels.com/cdn/Uploads/Cms/claros-otel-plaj-ve-havuz-1.jpg",
-   "https://www.akkahotels.com/cdn/Uploads/Cms/claros-otel-plaj-ve-havuz-39.jpg",
    "https://www.akkahotels.com/cdn/Uploads/Cms/akka-hotels-claros-standart-oda1_36.jpg",
    "https://www.akkahotels.com/cdn/Uploads/Cms/akka-hotels-claros-dubleks-oda-4_8.jpg",
    "https://www.akkahotels.com/cdn/Uploads/Cms/akka-hotel-claros-havuz-pool_12.webp"
@@ -767,25 +763,20 @@
  "restaurants/side-house-bar": {
   "page": "https://sidehousebar.com/galeri.php?lang=en",
   "images": [
+   "https://sidehousebar.com/galeri/DSCF9589.jpg",
    "https://sidehousebar.com/assets/images/home-restaurant/hero/arkaplan.jpg",
-   "https://sidehousebar.com/galeri/DSCF5232.jpg",
-   "https://sidehousebar.com/galeri/DSCF5682.jpg",
-   "https://sidehousebar.com/galeri/DSCF5816.jpg",
-   "https://sidehousebar.com/galeri/DSCF9373.jpg",
    "https://sidehousebar.com/galeri/DSCF9462.jpg",
-   "https://sidehousebar.com/galeri/DSCF9536.jpg",
-   "https://sidehousebar.com/galeri/DSCF9589.jpg"
+   "https://sidehousebar.com/galeri/DSCF9536.jpg"
   ]
  },
  "restaurants/kemer-pide": {
   "page": "https://kemerpide.com.tr/?lang=en",
   "images": [
-   "https://kemerpide.com.tr/uploads/products/kiymali-pide.jpg",
-   "https://kemerpide.com.tr/uploads/products/lahmacun.jpg",
-   "https://kemerpide.com.tr/uploads/products/iskender.jpg",
-   "https://kemerpide.com.tr/uploads/products/beyti-sarma.jpg",
-   "https://kemerpide.com.tr/uploads/products/karisik-pide.jpg",
-   "https://cdn.website.dish.co/media/5d/5a/825462.jpg"
+   "https://www.kemerpide.com.tr/uploads/products/kiymali-pide.jpg",
+   "https://www.kemerpide.com.tr/uploads/products/lahmacun.jpg",
+   "https://www.kemerpide.com.tr/uploads/products/iskender.jpg",
+   "http://kemerpide.com.tr/uploads/products/karisik-pide.jpg",
+   "http://kemerpide.com.tr/uploads/products/beyti-sarma.jpg"
   ]
  }
 }
