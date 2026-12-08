@@ -884,5 +884,69 @@
    "/images/uploads/venue-side-house-bar-4.jpg"
   ],
   "errors": []
+ },
+ "hotels/numa-bay-exclusive": {
+  "page": "https://numabay.com/swimming-pools-beach/",
+  "saved": [
+   "/images/uploads/venue-numa-bay-exclusive-1.jpg",
+   "/images/uploads/venue-numa-bay-exclusive-2.jpg",
+   "/images/uploads/venue-numa-bay-exclusive-3.jpg",
+   "/images/uploads/venue-numa-bay-exclusive-4.jpg",
+   "/images/uploads/venue-numa-bay-exclusive-5.jpg",
+   "/images/uploads/venue-numa-bay-exclusive-6.jpg",
+   "/images/uploads/venue-numa-bay-exclusive-7.jpg",
+   "/images/uploads/venue-numa-bay-exclusive-8.jpg"
+  ],
+  "errors": []
+ },
+ "hotels/barut-b-suites": {
+  "page": "https://barutbsuites.com/en/pools-beach",
+  "saved": [
+   "/images/uploads/venue-barut-b-suites-1.webp",
+   "/images/uploads/venue-barut-b-suites-2.webp",
+   "/images/uploads/venue-barut-b-suites-3.webp",
+   "/images/uploads/venue-barut-b-suites-4.webp",
+   "/images/uploads/venue-barut-b-suites-5.webp",
+   "/images/uploads/venue-barut-b-suites-6.webp"
+  ],
+  "errors": []
+ },
+ "restaurants/castle-bistro-kaleici": {
+  "page": "https://castlecafebistro.com/",
+  "saved": [
+   "/images/uploads/venue-castle-bistro-kaleici-1.jpg",
+   "/images/uploads/venue-castle-bistro-kaleici-2.jpg",
+   "/images/uploads/venue-castle-bistro-kaleici-3.jpg",
+   "/images/uploads/venue-castle-bistro-kaleici-4.jpg",
+   "/images/uploads/venue-castle-bistro-kaleici-5.jpg",
+   "/images/uploads/venue-castle-bistro-kaleici-6.jpg",
+   "/images/uploads/venue-castle-bistro-kaleici-7.jpg"
+  ],
+  "errors": []
+ },
+ "restaurants/ala-restaurant-kalkan": {
+  "page": "https://www.alakalkan.com/",
+  "saved": [
+   "/images/uploads/venue-ala-restaurant-kalkan-1.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-2.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-3.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-4.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-5.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-6.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-7.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-8.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-9.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-10.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-11.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-12.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-13.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-14.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-15.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-16.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-17.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-18.jpg",
+   "/images/uploads/venue-ala-restaurant-kalkan-19.jpg"
+  ],
+  "errors": []
  }
 }
