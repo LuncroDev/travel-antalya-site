@@ -772,61 +772,39 @@
  "hotels/numa-bay-exclusive": {
   "page": "https://numabay.com/swimming-pools-beach/",
   "images": [
-   "https://numabay.com/wp-content/uploads/2024/12/BEACH-5.jpg",
    "https://numabay.com/wp-content/uploads/2024/12/hotel-building.jpg",
-   "https://numabay.com/wp-content/uploads/2026/07/main-pool.jpg",
    "https://numabay.com/wp-content/uploads/2026/07/beach-sandy.jpg",
    "https://numabay.com/wp-content/uploads/2024/12/indoor.jpg",
-   "https://numabay.com/wp-content/uploads/2024/12/relax-pool.jpg",
-   "https://numabay.com/wp-content/uploads/2024/12/Numa-Bay-Exclusive-Standard-Room-2-scaled-1115x571.jpg",
-   "https://numabay.com/wp-content/uploads/2024/12/Numa-Bay-Exclusive-Duplex-Swim-up-Room-9-scaled-1115x571.jpg"
+   "https://numabay.com/wp-content/uploads/2024/12/Numa-Bay-Exclusive-Standard-Room-2-scaled-1115x571.jpg"
   ]
  },
  "hotels/barut-b-suites": {
   "page": "https://barutbsuites.com/en/pools-beach",
   "images": [
    "https://api.baruthotelsgroup.com/uploads/pages/ddb24198-15b6-4079-a03e-74edcb3515f3/a75c5f16e26c828eefd09a6f176ce6ee.webp",
-   "https://api.baruthotelsgroup.com/uploads/pages/530f1402-9970-46cd-b597-abde0c6415aa/165d1ef64382a8e999f5acdbcc4385d2.webp",
-   "https://api.baruthotelsgroup.com/uploads/pages/41155ba8-f75a-4910-8550-e0764f43989d/8e08855746369140a13da40e6a45cbd4.webp",
-   "https://api.baruthotelsgroup.com/uploads/pages/70bfa282-92e9-49b1-95fe-9355a709c372/a5cd3b91ff9dfcedf91764df86911f8a.webp",
    "https://api.baruthotelsgroup.com/uploads/rooms/0fbaa322-7d34-8cf1-3283-980dbd6de636/6a1a2fa5af641c72aabde3c8071d9c40.webp",
-   "https://api.baruthotelsgroup.com/uploads/rooms/fdcc7375-f308-fbd7-e5f9-f8a98686c419/763b323511b1fdd9a5f3742e1cdf3853.webp"
+   "https://api.baruthotelsgroup.com/uploads/rooms/fdcc7375-f308-fbd7-e5f9-f8a98686c419/763b323511b1fdd9a5f3742e1cdf3853.webp",
+   "https://api.baruthotelsgroup.com/uploads/pages/0096933d-813d-7521-ce61-bd75bc5971b1/2625a83cf77c6f06f39c54ff7f35de4e.webp",
+   "https://api.baruthotelsgroup.com/uploads/pages/0096933d-813d-7521-ce61-bd75bc5971b1/316295e9af38c1ae29f96d1b5ee3d5a4.webp",
+   "https://api.baruthotelsgroup.com/uploads/pages/0096933d-813d-7521-ce61-bd75bc5971b1/7afeaeeda3817f5a7d96944d429cab07.webp"
   ]
  },
  "restaurants/castle-bistro-kaleici": {
   "page": "https://castlecafebistro.com/",
   "images": [
-   "https://castlecafebistro.com/wp-content/uploads/2026/08/Garden-day-2.jpg",
-   "https://castlecafebistro.com/wp-content/uploads/2026/08/Garden-Night-2.jpg",
-   "https://castlecafebistro.com/wp-content/uploads/2026/08/Castle-Roof-1.jpg",
-   "https://castlecafebistro.com/wp-content/uploads/2026/08/Castle-Roof-2.jpg",
-   "https://castlecafebistro.com/wp-content/uploads/2026/08/x-aksamustu.jpg",
-   "https://castlecafebistro.com/wp-content/uploads/2026/08/x-gece.jpg",
-   "https://castlecafebistro.com/wp-content/uploads/2026/08/x-gunduz.jpg"
+   "https://castlecafebistro.com/wp-content/uploads/2025/02/garden-2.jpg",
+   "https://castlecafebistro.com/wp-content/uploads/2025/02/Garden-1.jpg",
+   "https://castlecafebistro.com/wp-content/uploads/2025/02/Roof-1.jpg",
+   "https://castlecafebistro.com/wp-content/uploads/2025/02/Roof-2.jpg"
   ]
  },
  "restaurants/ala-restaurant-kalkan": {
   "page": "https://www.alakalkan.com/",
   "images": [
+   "https://www.alakalkan.com/images/gallery/gallery-4.jpg",
    "https://www.alakalkan.com/images/hero/hero-2.jpg",
    "https://www.alakalkan.com/images/about/about.jpg",
-   "https://www.alakalkan.com/images/gallery/gallery-2.jpg",
-   "https://www.alakalkan.com/images/gallery/gallery-4.jpg",
-   "https://www.alakalkan.com/images/gallery/gallery-5.jpg",
-   "https://www.alakalkan.com/images/gallery/gallery-7.jpg",
-   "https://www.alakalkan.com/images/gallery/gallery-8.jpg",
-   "https://www.alakalkan.com/images/gallery/gallery-10.jpg",
-   "https://www.alakalkan.com/images/gallery/gallery-12.jpg",
-   "https://www.alakalkan.com/images/menu/tr/menu-1.jpg",
-   "https://www.alakalkan.com/images/menu/tr/menu-2.jpg",
-   "https://www.alakalkan.com/images/menu/tr/menu-3.jpg",
-   "https://www.alakalkan.com/images/menu/tr/menu-4.jpg",
-   "https://www.alakalkan.com/images/menu/tr/menu-5.jpg",
-   "https://www.alakalkan.com/images/menu/tr/menu-6.jpg",
-   "https://www.alakalkan.com/images/menu/tr/menu-7.jpg",
-   "https://www.alakalkan.com/images/menu/tr/menu-8.jpg",
-   "https://www.alakalkan.com/images/menu/tr/menu-9.jpg",
-   "https://www.alakalkan.com/images/menu/tr/menu-10.jpg"
+   "https://www.alakalkan.com/images/gallery/gallery-5.jpg"
   ]
  }
 }
