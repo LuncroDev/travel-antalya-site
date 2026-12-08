@@ -781,21 +781,10 @@
  "hotels/barut-b-suites": {
   "page": "https://barutbsuites.com/en/pools-beach",
   "images": [
+   "https://api.baruthotelsgroup.com/uploads/pages/0096933d-813d-7521-ce61-bd75bc5971b1/316295e9af38c1ae29f96d1b5ee3d5a4.webp",
    "https://api.baruthotelsgroup.com/uploads/pages/ddb24198-15b6-4079-a03e-74edcb3515f3/a75c5f16e26c828eefd09a6f176ce6ee.webp",
    "https://api.baruthotelsgroup.com/uploads/rooms/0fbaa322-7d34-8cf1-3283-980dbd6de636/6a1a2fa5af641c72aabde3c8071d9c40.webp",
-   "https://api.baruthotelsgroup.com/uploads/rooms/fdcc7375-f308-fbd7-e5f9-f8a98686c419/763b323511b1fdd9a5f3742e1cdf3853.webp",
-   "https://api.baruthotelsgroup.com/uploads/pages/0096933d-813d-7521-ce61-bd75bc5971b1/2625a83cf77c6f06f39c54ff7f35de4e.webp",
-   "https://api.baruthotelsgroup.com/uploads/pages/0096933d-813d-7521-ce61-bd75bc5971b1/316295e9af38c1ae29f96d1b5ee3d5a4.webp",
-   "https://api.baruthotelsgroup.com/uploads/pages/0096933d-813d-7521-ce61-bd75bc5971b1/7afeaeeda3817f5a7d96944d429cab07.webp"
-  ]
- },
- "restaurants/castle-bistro-kaleici": {
-  "page": "https://castlecafebistro.com/",
-  "images": [
-   "https://castlecafebistro.com/wp-content/uploads/2025/02/garden-2.jpg",
-   "https://castlecafebistro.com/wp-content/uploads/2025/02/Garden-1.jpg",
-   "https://castlecafebistro.com/wp-content/uploads/2025/02/Roof-1.jpg",
-   "https://castlecafebistro.com/wp-content/uploads/2025/02/Roof-2.jpg"
+   "https://api.baruthotelsgroup.com/uploads/rooms/fdcc7375-f308-fbd7-e5f9-f8a98686c419/763b323511b1fdd9a5f3742e1cdf3853.webp"
   ]
  },
  "restaurants/ala-restaurant-kalkan": {

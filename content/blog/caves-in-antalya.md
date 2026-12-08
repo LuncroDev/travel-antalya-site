@@ -88,7 +88,7 @@ The whole cave is far bigger than the boat route. The directorate gives a length
 - **Distance:** İbradı is 172 km from Antalya on the highways directorate's table. The ministry's national park page puts the cave 7 km from İbradı (Aydınkent) and 5 km south-east of Ürünlü.
 - **The walk:** both ministry pages describe about an hour on foot from Ürünlü. Neither says whether the 2026 works changed the approach, so ask when you call.
 - **Which district?** The directorate files the cave under Akseki; the ministry's national park page and İbradı Municipality place it in İbradı.
-- **Staying over:** the ministry mentions accommodation in Aydınkent and Ürünlü. Our [İbradı guide](/destinations/ibradi/) covers the area.
+- **Staying over:** the ministry mentions accommodation in Aydınkent and Ürünlü. Our [İbradı guide](/destinations/ibradi/) covers the area, and the button houses of [Ormana village](/things-to-do/ormana-village/) are nearby.
 
 ## Zeytintaşı Cave: check before you go
 

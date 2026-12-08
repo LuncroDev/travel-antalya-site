@@ -60,7 +60,8 @@ The Antalya State Symphony Orchestra plays about 25 concerts this season at the 
 2. **Bring ID.** Several pages say age-restricted or discounted tickets need ID at the door.
 3. **Plan the ride home.** Many shows end late. Taxis from the old town are easy; from Kepez or Konyaaltı you may want to pre-arrange a pick-up.
 4. **Dress for the season.** December evenings can be wet and cool; our [December weather guide](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/) helps.
-5. **Browse the full list.** Our [concerts calendar](/events/category/concerts/) is updated as new dates are confirmed.
+5. **Make a night of it.** Our [Antalya nightlife guide](/blog/antalya-nightlife/) covers bars, meyhanes and late dinners.
+6. **Browse the full list.** Our [concerts calendar](/events/category/concerts/) is updated as new dates are confirmed.
 
 ## FAQ
 
