@@ -25,6 +25,7 @@ For the weather side of the question, read [is January a bad time to visit Antal
 | 8 January | [Doğudan Batıya Senfonik Renkler](/events/dogudan-batiya-senfonik-renkler-2027-01-08-muratpasa/) (Antalya State Symphony Orchestra) | AKM, Muratpaşa |
 | 9 January | [Hastalık Hastası](/events/hastalik-hastasi-2027-01-09-konyaalti/) (theatre, Turkish) | Nazım Hikmet centre, Konyaaltı |
 | 9–10 January | U.S. Kids Golf local tour | National, Belek |
+| 10 January | [Dil Tengi and Alican Özveren](/events/dil-tengi-alican-ozveren-2027-01-10-konyaalti/) (folk songs, 18:00) | Nazım Hikmet centre, Konyaaltı |
 | 12–15 January | [ANFAŞ Food Product](/events/anfas-food-product-2027/) and [ANFAŞ Hotel Equipment](/events/anfas-hotel-equipment-2027/) trade fairs | ANFAŞ Expo Center, Aksu |
 | 15 January | [İki Başyapıt, Unutulmaz Bir Gece](/events/iki-basyapit-unutulmaz-bir-gece-2027-01-15-muratpasa/) (Dvořák and Mussorgsky, Antalya State Symphony Orchestra) | AKM, Muratpaşa |
 | 16–19 January | [Staysure Legends Tour Qualifying School](/events/legends-tour-qualifying-school-2027-01-16-serik/) | Gloria Golf Resort, Belek |

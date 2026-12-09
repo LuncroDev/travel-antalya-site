@@ -53,7 +53,7 @@ Pegasus's price table lists golf equipment at **€50 on international flights**
 
 SunExpress charges golf equipment as special baggage **from €39.99 on international flights**, one way, or from 299.99 TL domestic. The flat rate covers 23 kg; excess on special baggage costs €10 per kg and route at check-in. Booking ahead through "My bookings" or the service centre saves up to 50% of the service fee, and SunExpress asks to hear about special baggage up to 48 hours before departure.
 
-The **Golf Package** bundles a golf bag of up to 23 kg with a seat of your choice and can be added to the SunEco fare up to 36 hours before departure; its price wasn't on the page we opened. The SunExpress Golf Club lists free golf-bag carriage among member perks but publishes no fee or terms. Organising a group? The 2025–26 golf group offer (€30 per person and route) ended on 28 March 2026, and we found no 2026–27 version.
+The **Golf Package** bundles a golf bag of up to 23 kg with a seat of your choice and can be added to the SunEco fare up to 36 hours before departure; its price wasn't on the page we opened. The SunExpress Golf Club lists free golf-bag carriage among member perks but publishes no fee or terms. Organising a group? The 2026–27 golf group offer covers 8 to 50 people on international flights from 2 November 2026 to 28 March 2027, at €30 per person and route for a bag of up to 23 kg (read on 9 December 2026). Our [golf groups guide](/blog/belek-golf-groups-and-societies/) has the terms.
 
 ### Corendon Airlines: two prices
 

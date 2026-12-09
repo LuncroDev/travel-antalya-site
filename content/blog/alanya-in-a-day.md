@@ -9,7 +9,7 @@ photo_id: "alanya-harbour"
 featured: false
 last_checked: "2026-11-15"
 source_url: "https://www.turkishmuseums.com/museum/detail/1960-antalya-alanya-kalesi-ickale/1960/1"
-source_urls: ["https://www.turkishmuseums.com/museum/detail/1960-antalya-alanya-kalesi-ickale/1960/1","https://muze.gov.tr/s3/MysFileLibrary/Antalya%20Alanya%20Kalesi-f5b84594-09ec-4a3f-b429-30665da94f7c.pdf","https://www.turkishmuseums.com/museum/detail/1950-antalya-alanya-museum/1950/4","https://muze.gov.tr/s3/MysFileLibrary/Antalya%20Alanya%20Arkeoloji%20Müzesi-10c09598-4d36-4411-80b5-19f489339dd8.pdf","https://www.alanya.bel.tr/Haber/19741/ALANYA-NIN-37-YILLIK-RUYASI-GERCEKLESTI","https://www.alanya.bel.tr/S/567/Damlatas-Magarasi","https://isletmeler.alanya.bel.tr/alanya-oren-yerleri/","https://www.uab.gov.tr/uploads/cities/antalya/07-antalya.pdf"]
+source_urls: ["https://alanyateleferik.com.tr/","https://www.turkishmuseums.com/museum/detail/1960-antalya-alanya-kalesi-ickale/1960/1","https://muze.gov.tr/s3/MysFileLibrary/Antalya%20Alanya%20Kalesi-f5b84594-09ec-4a3f-b429-30665da94f7c.pdf","https://www.turkishmuseums.com/museum/detail/1950-antalya-alanya-museum/1950/4","https://muze.gov.tr/s3/MysFileLibrary/Antalya%20Alanya%20Arkeoloji%20Müzesi-10c09598-4d36-4411-80b5-19f489339dd8.pdf","https://www.alanya.bel.tr/Haber/19741/ALANYA-NIN-37-YILLIK-RUYASI-GERCEKLESTI","https://www.alanya.bel.tr/S/567/Damlatas-Magarasi","https://isletmeler.alanya.bel.tr/alanya-oren-yerleri/","https://www.uab.gov.tr/uploads/cities/antalya/07-antalya.pdf"]
 ---
 Alanya in a day is very doable if you base the day on the castle peninsula. Everything worth seeing sits around one rocky headland: the castle on top, the museum and Damlataş Cave at its western foot, Cleopatra Beach beyond, and the harbour with the Red Tower on the eastern side. This plan strings them together in a loop, with timings that work in winter as well as summer. Facts come from the Ministry of Culture and Tourism, its Turkish Museums portal, Alanya Municipality and the Ministry of Transport, all checked on 15 November 2026.
 
@@ -17,10 +17,10 @@ Alanya in a day is very doable if you base the day on the castle peninsula. Ever
 
 - **Alanya Castle:** €12 for foreign adults. Winter hours vary by source (see below), so be at the gate by 16:00.
 - **Alanya Museum:** €4. In winter, 08:30–17:30.
-- **Cable car to the castle:** runs from the Damlataş area. No current official timetable or fare is published.
+- **Cable car to the castle:** runs from the Damlataş area, 09:30–19:00 daily. A 2026 return ticket is 620 TL for foreign visitors (operator's site, 9 December 2026).
 - **Damlataş Cave:** at the Cleopatra Beach end of town. No official hours or fee are published.
 - **Red Tower and shipyard:** at the harbour. No separate official hours found.
-- **Time needed:** the plan below runs from 09:00 to about 17:30, lunch included.
+- **Time needed:** the plan below runs from 09:30 to about 17:30, lunch included.
 - **Getting there:** the Ministry of Transport puts Gazipaşa–Alanya Airport 40 km from Alanya. From Antalya, see our [airport transfer guide](/blog/antalya-airport-transfers-belek-side-kemer-kas/).
 
 ## Before you start
@@ -29,11 +29,11 @@ Alanya is a long way from Antalya for a day trip. If you are staying in Antalya 
 
 Wear proper shoes. The castle paths are steep, and the ministry's own leaflet warns that walking the full 6.5 km of walls can be tiring.
 
-## 09:00 – Up to the castle by cable car
+## 09:30 – Up to the castle by cable car
 
-Start at the bottom station in the Damlataş area. Alanya Municipality opened the cable car on 11 October 2017: a 900 m line from the Damlataş social facilities to the castle's Ehmedek Gate, with 17 cabins carrying up to 1,130 people an hour. At the opening it announced half price for students, over-65s and groups of more than 20, but it has published no current fare or timetable. If it isn't running, a road climbs the hill; take a taxi up and walk down.
+Start at the bottom station in the Damlataş area. Alanya Municipality opened the cable car on 11 October 2017: a 900 m line from the Damlataş social facilities to the castle's Ehmedek Gate, with 17 cabins carrying up to 1,130 people an hour. At the opening it announced half price for students, over-65s and groups of more than 20, and the operator's site now lists 620 TL return for foreign visitors, 250 TL for local adults and 09:30–19:00 every day. It closes in strong wind. If it isn't running, a road climbs the hill; take a taxi up and walk down.
 
-## 09:30 – Alanya Castle
+## 10:00 – Alanya Castle
 
 From Ehmedek, walk up to the inner citadel (İç Kale). Our [Alanya Castle](/things-to-do/alanya-castle/) page covers the history in detail. The highlights for a short visit:
 
@@ -94,7 +94,7 @@ Turkish Museums lists €12 for foreign visitors aged 8 and over and 200 TL for 
 
 ### Is there a cable car up to Alanya Castle?
 
-Yes. It runs 900 m from the Damlataş area to the castle's Ehmedek Gate and opened in 2017. Alanya Municipality publishes no current fare or timetable.
+Yes. It runs 900 m from the Damlataş area to the castle's Ehmedek Gate and opened in 2017. The operator lists 09:30–19:00 daily and 620 TL return for foreign visitors in 2026.
 
 ### Is the Alanya Museum worth visiting?
 

@@ -114,7 +114,7 @@ The old town is closed to ordinary traffic, so you park outside and walk in. Min
 2. **Day two:** waterfall and river boat, with Manavgat market if it's a Monday.
 3. **Day three:** Aspendos and Köprülü Canyon by car or tour, or a lazy day in Sorgun.
 
-For a bed, browse [Side hotels](/hotels/?area=Side). For the wider district, see our [Manavgat guide](/destinations/manavgat/). Staying further west? We have the same kind of guide for [Belek](/blog/things-to-do-in-belek/) and [Kemer](/blog/things-to-do-in-kemer/).
+For a bed, browse [Side hotels](/hotels/?area=Side). For the wider district, see our [Manavgat guide](/destinations/manavgat/). Staying further west? We have the same kind of guide for [Belek](/blog/things-to-do-in-belek/) and [Kemer](/blog/things-to-do-in-kemer/), and for [Alanya](/blog/things-to-do-in-alanya/) to the east.
 
 ## FAQ
 

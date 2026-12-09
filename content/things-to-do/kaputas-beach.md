@@ -41,7 +41,7 @@ GoTürkiye recommends the warm summer months. Expect crowds then: in an Anadolu 
 
 ## Access, fees and facilities
 
-- **Entry:** free, according to the municipality's tourism portal.
+- **Entry:** sources disagree. The metropolitan municipality's tourism portal said free, but Turkish Airlines' [Kaş beach guide](https://blog.turkishairlines.com/en/most-beautiful-beaches-in-kas/) of 15 September 2026 says Kaş Municipality has charged since the 2025 season. Bring cash and a card.
 - **Sunbeds, food and toilets:** no official page lists current facilities, sunbed prices, opening hours or lifeguard cover. GoTürkiye mentions cafés, restaurants and bars near the beach, and Wikipedia lists toilets, showers, a café-bar and changing cabins without citing a source. Bring water and shade just in case.
 - **Smoking:** DHA reported that Antalya's governor launched a smoke-free beach rule at Kaputaş on 4 June 2026. A province-wide circular, reported by DHA on 24 July, sets a 7,250 TL fine for individuals. We couldn't open the circular itself, so follow the signs.
 - **Sea turtles:** Kaputaş isn't among the 21 nesting beaches closed at night in summer (list reported by Sözcü, 29 May 2026), but nearby Patara is. Our [sea turtle guide](/blog/sea-turtle-beaches-in-antalya/) explains the rules.

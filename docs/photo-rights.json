@@ -7327,6 +7327,83 @@
       "src": "/images/uploads/venue-ala-restaurant-kalkan-4.jpg",
       "source_page": "https://www.alakalkan.com/",
       "accepted_on": "2026-12-08"
+    },
+    {
+      "venue_slug": "barut-goia",
+      "venue_title": "Barut Goia",
+      "src": "/images/uploads/venue-barut-goia-1.webp",
+      "source_page": "https://barutgoia.com/en/stay",
+      "accepted_on": "2026-12-09"
+    },
+    {
+      "venue_slug": "barut-goia",
+      "venue_title": "Barut Goia",
+      "src": "/images/uploads/venue-barut-goia-2.webp",
+      "source_page": "https://barutgoia.com/en/stay",
+      "accepted_on": "2026-12-09"
+    },
+    {
+      "venue_slug": "barut-goia",
+      "venue_title": "Barut Goia",
+      "src": "/images/uploads/venue-barut-goia-3.webp",
+      "source_page": "https://barutgoia.com/en/stay",
+      "accepted_on": "2026-12-09"
+    },
+    {
+      "venue_slug": "numa-konaktepe",
+      "venue_title": "Numa Konaktepe",
+      "src": "/images/uploads/venue-numa-konaktepe-1.jpg",
+      "source_page": "https://www.numakonaktepe.com/swimming-pools-and-beach/",
+      "accepted_on": "2026-12-09"
+    },
+    {
+      "venue_slug": "numa-konaktepe",
+      "venue_title": "Numa Konaktepe",
+      "src": "/images/uploads/venue-numa-konaktepe-2.jpg",
+      "source_page": "https://www.numakonaktepe.com/swimming-pools-and-beach/",
+      "accepted_on": "2026-12-09"
+    },
+    {
+      "venue_slug": "numa-konaktepe",
+      "venue_title": "Numa Konaktepe",
+      "src": "/images/uploads/venue-numa-konaktepe-3.jpg",
+      "source_page": "https://www.numakonaktepe.com/swimming-pools-and-beach/",
+      "accepted_on": "2026-12-09"
+    },
+    {
+      "venue_slug": "numa-konaktepe",
+      "venue_title": "Numa Konaktepe",
+      "src": "/images/uploads/venue-numa-konaktepe-4.jpg",
+      "source_page": "https://www.numakonaktepe.com/swimming-pools-and-beach/",
+      "accepted_on": "2026-12-09"
+    },
+    {
+      "venue_slug": "la-spezia-side",
+      "venue_title": "La Spezia Side",
+      "src": "/images/uploads/venue-la-spezia-side-1.jpg",
+      "source_page": "https://laspeziaside.vercel.app/",
+      "accepted_on": "2026-12-09"
+    },
+    {
+      "venue_slug": "la-spezia-side",
+      "venue_title": "La Spezia Side",
+      "src": "/images/uploads/venue-la-spezia-side-2.jpg",
+      "source_page": "https://laspeziaside.vercel.app/",
+      "accepted_on": "2026-12-09"
+    },
+    {
+      "venue_slug": "la-spezia-side",
+      "venue_title": "La Spezia Side",
+      "src": "/images/uploads/venue-la-spezia-side-3.jpg",
+      "source_page": "https://laspeziaside.vercel.app/",
+      "accepted_on": "2026-12-09"
+    },
+    {
+      "venue_slug": "quzu-konyaalti",
+      "venue_title": "QUZU Restaurant & Lounge",
+      "src": "/images/uploads/venue-quzu-konyaalti-1.jpg",
+      "source_page": "https://quzurestaurantlounge.eatbu.com/?lang=en",
+      "accepted_on": "2026-12-09"
     }
   ]
 }

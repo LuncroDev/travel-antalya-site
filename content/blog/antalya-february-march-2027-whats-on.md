@@ -18,8 +18,8 @@ Antalya in February and March 2027 is a quieter, cheaper city than in summer, bu
 | Date | Event | Where | Type |
 |---|---|---|---|
 | Tue 2 Feb | [Rock Sympho Show](/events/rock-sympho-show-2027-02-02-kepez/) | Mimar Sinan Kongre Merkezi | Concert |
-| 2–3 Feb | Seçmen Lazım | Antalya (venue not given on the city list) | Theatre |
-| Wed 3 Feb | Rammstein Symphonic Experience | Türkan Şoray Kültür Merkezi | Concert |
+| Wed 3 Feb | [Rammstein Symphonic Experience](/events/rammstein-symphonic-experience-2027-02-03-muratpasa/) | Türkan Şoray Kültür Merkezi | Concert |
+| Wed 3 and Thu 4 Feb | [Seçmen Lazım](/events/secmen-lazim-2027-02-04-muratpasa/) | Alanya Kültür Merkezi (3rd), Türkan Şoray (4th) | Comedy |
 | Sat 13 Feb | Bir Evlilik Müzikali | Nazım Hikmet, Konyaaltı | Musical |
 | Sat 13 Feb | Grand Prix Antalya | Antalya | Cycling |
 | 20–21 Feb | Grand Prix Alaiye and Grand Prix Alanya | Alanya | Cycling |
