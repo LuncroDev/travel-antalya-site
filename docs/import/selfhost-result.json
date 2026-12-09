@@ -914,5 +914,55 @@
    "/images/uploads/venue-ala-restaurant-kalkan-4.jpg"
   ],
   "errors": []
+ },
+ "hotels/barut-goia": {
+  "page": "https://barutgoia.com/en/stay",
+  "saved": [
+   "/images/uploads/venue-barut-goia-4.webp",
+   "/images/uploads/venue-barut-goia-5.webp",
+   "/images/uploads/venue-barut-goia-6.webp",
+   "/images/uploads/venue-barut-goia-7.webp",
+   "/images/uploads/venue-barut-goia-8.webp"
+  ],
+  "errors": [
+   "https://cdn.barutgoia.com/uploads/11-2024/barut-goia-barut-goia-pools-and-beach-featured-cover-h-1703592698_1732695866.jpg: 404 application/json",
+   "https://cdn.barutgoia.com/uploads/11-2024/barut-goia-barut-goia-pool3_1732630506.jpg: 404 application/json",
+   "https://cdn.barutgoia.com/uploads/02-2025/barut-goia-barut-goia-pool-10_1740663595.JPG: 404 application/json"
+  ]
+ },
+ "hotels/numa-konaktepe": {
+  "page": "https://www.numakonaktepe.com/swimming-pools-and-beach/",
+  "saved": [
+   "/images/uploads/venue-numa-konaktepe-1.jpg",
+   "/images/uploads/venue-numa-konaktepe-2.jpg",
+   "/images/uploads/venue-numa-konaktepe-3.jpg",
+   "/images/uploads/venue-numa-konaktepe-4.jpg",
+   "/images/uploads/venue-numa-konaktepe-5.jpg",
+   "/images/uploads/venue-numa-konaktepe-6.jpg",
+   "/images/uploads/venue-numa-konaktepe-7.jpg",
+   "/images/uploads/venue-numa-konaktepe-8.jpg"
+  ],
+  "errors": []
+ },
+ "restaurants/la-spezia-side": {
+  "page": "https://laspeziaside.vercel.app/",
+  "saved": [
+   "/images/uploads/venue-la-spezia-side-1.jpg",
+   "/images/uploads/venue-la-spezia-side-2.jpg",
+   "/images/uploads/venue-la-spezia-side-3.jpg",
+   "/images/uploads/venue-la-spezia-side-4.jpg",
+   "/images/uploads/venue-la-spezia-side-5.jpg",
+   "/images/uploads/venue-la-spezia-side-6.jpg",
+   "/images/uploads/venue-la-spezia-side-7.jpg",
+   "/images/uploads/venue-la-spezia-side-8.jpg"
+  ],
+  "errors": []
+ },
+ "restaurants/quzu-konyaalti": {
+  "page": "https://quzurestaurantlounge.eatbu.com/?lang=en",
+  "saved": [
+   "/images/uploads/venue-quzu-konyaalti-1.jpg"
+  ],
+  "errors": []
  }
 }
