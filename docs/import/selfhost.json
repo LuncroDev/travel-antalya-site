@@ -795,5 +795,50 @@
    "https://www.alakalkan.com/images/about/about.jpg",
    "https://www.alakalkan.com/images/gallery/gallery-5.jpg"
   ]
+ },
+ "hotels/barut-goia": {
+  "page": "https://barutgoia.com/en/stay",
+  "images": [
+   "https://cdn.barutgoia.com/uploads/11-2024/barut-goia-barut-goia-pools-and-beach-featured-cover-h-1703592698_1732695866.jpg",
+   "https://cdn.barutgoia.com/uploads/11-2024/barut-goia-barut-goia-pool3_1732630506.jpg",
+   "https://cdn.barutgoia.com/uploads/02-2025/barut-goia-barut-goia-pool-10_1740663595.JPG",
+   "https://api.baruthotelsgroup.com/uploads/rooms/092a6c13-2801-4720-96f6-2d57c921c86c/1b1657d79eef91ed918dc83de6cb5b3e.webp",
+   "https://api.baruthotelsgroup.com/uploads/rooms/4f68516e-77da-2c8d-c2ee-21dd7d5b0429/ecc27867154324bff6e6a0d57b56e88c.webp",
+   "https://api.baruthotelsgroup.com/uploads/pages/0607927c-afa2-4269-9c63-51535c8fb94c/a2997b3c1f9c5e9f4b7d37f9ca711c90.webp",
+   "https://api.baruthotelsgroup.com/uploads/pages/0607927c-afa2-4269-9c63-51535c8fb94c/730265590886554c08668cef1a3031cc_1.webp",
+   "https://api.baruthotelsgroup.com/uploads/pages/a4499208-7a50-a1aa-430c-f97f4e8bebcf/05fca05f8996da9ab285c73f7b55fc04.webp"
+  ]
+ },
+ "hotels/numa-konaktepe": {
+  "page": "https://www.numakonaktepe.com/swimming-pools-and-beach/",
+  "images": [
+   "https://www.numakonaktepe.com/wp-content/uploads/2025/01/numa-konaktepe-photos-gallery_-37.jpg",
+   "https://www.numakonaktepe.com/wp-content/uploads/2025/01/numa-konaktepe-photos-gallery_-80.jpg",
+   "https://www.numakonaktepe.com/wp-content/uploads/2025/01/numa-konaktepe-photos-gallery_-43.jpg",
+   "https://www.numakonaktepe.com/wp-content/uploads/2025/01/numa-konaktepe-photos-gallery_-76.jpg",
+   "https://www.numakonaktepe.com/wp-content/uploads/2025/01/numa-konaktepe-photos-gallery_-66.jpg",
+   "https://www.numakonaktepe.com/wp-content/uploads/2025/01/numa-konaktepe-photos-gallery_-50.jpg",
+   "https://www.numakonaktepe.com/wp-content/uploads/2025/01/numa-konaktepe-photos-standard-room_-6-1115x571.jpg",
+   "https://www.numakonaktepe.com/wp-content/uploads/2024/12/numa-konaktepe-photos-family-room_-10-1115x571.jpg"
+  ]
+ },
+ "restaurants/la-spezia-side": {
+  "page": "https://laspeziaside.vercel.app/",
+  "images": [
+   "https://laspeziaside.vercel.app/assets/image1.jpg",
+   "https://laspeziaside.vercel.app/assets/image2.jpg",
+   "https://laspeziaside.vercel.app/assets/image3.jpg",
+   "https://laspeziaside.vercel.app/assets/image4.jpg",
+   "https://laspeziaside.vercel.app/assets/image5.jpg",
+   "https://laspeziaside.vercel.app/assets/image6.jpg",
+   "https://laspeziaside.vercel.app/assets/image8.jpg",
+   "https://laspeziaside.vercel.app/assets/image9.jpg"
+  ]
+ },
+ "restaurants/quzu-konyaalti": {
+  "page": "https://quzurestaurantlounge.eatbu.com/?lang=en",
+  "images": [
+   "https://cdn.website.dish.co/media/f0/5a/4894190/QUZU-Restaurant-Lounge-2-jpg.jpg"
+  ]
  }
 }
