@@ -84,6 +84,7 @@ addEventListener('load',function(){setTimeout(go,3000);});})();</script>{% endif
         {% endfor %}
         <li class="nav-item nav-item-mobile-only"><a class="nav-link" href="/blog/">Blog</a></li>
         <li class="nav-item nav-item-mobile-only"><a class="nav-link" href="/plan-your-trip/">Plan your trip</a></li>{% endif %}
+        {% if alts %}<li class="nav-item nav-lang"><nav class="lang-switch" aria-label="{{ L.langLabel if L else 'Language' }}">{% for code in ['en', 'de', 'ru'] %}{% if alts[code] %}<a href="{{ alts[code] }}" hreflang="{{ code }}" lang="{{ code }}"{% if code == (locale or 'en') %} aria-current="true"{% endif %}>{{ i18n[code].name }}</a>{% endif %}{% endfor %}</nav></li>{% endif %}
       </ul>
     </nav>
     <div class="header-actions">
