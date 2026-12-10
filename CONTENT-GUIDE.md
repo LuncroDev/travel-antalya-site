@@ -143,3 +143,12 @@ photo_id: "editorial-photo-id"
 ## Venue photos
 
 The site owner has decided that venue listings use photos from the venue's **own official website**, credited and linked (see `docs/photo-rights-policy.md` → Owner decision). Add up to 4 such image URLs to `photos_official` plus `photo_source`, and record each in `docs/photo-rights.json` → `owner_accepted`. Never use a sister property's photos, stock images, AI images, or photos from booking/review sites. Excluded assets stay excluded. Do not remove existing venue photos unless the owner asks.
+
+## German and Russian versions
+
+German and Russian pages live in `content/i18n/de/` and `content/i18n/ru/` and are published under `/de/` and `/ru/` with hreflang links to the English page.
+
+- Each translated file has `lang` and `translationOf` (the English URL, e.g. `/things-to-do/kaleici-old-town/`) and copies the photo, map and source fields of the English file. No `slug` or `permalink`.
+- Translate only pages whose English text is complete (over 550 words). Translate faithfully: no new facts, same numbers and dates.
+- When you change facts on an English page that has a translation, change the German and Russian files the same day.
+- Link to the German or Russian version of a page when one exists; otherwise link to the English page.

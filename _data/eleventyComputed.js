@@ -21,7 +21,13 @@ function listingTitle(data) {
   return t;
 }
 
+const LOCAL_SECTION = { de: ['Sehenswürdigkeiten', '/de/things-to-do/'], ru: ['Достопримечательности', '/ru/things-to-do/'] };
+const localeOf = data => data.thing?.data.lang || data.lang || 'en';
+
 module.exports = {
+  // Language of the page ('en', 'de' or 'ru') and the English URL it translates.
+  locale: localeOf,
+  altKey: data => data.thing?.data.translationOf || data.translationOf || publicUrl(data.page.url),
   pageTitle: data => entity(data)?.data.seo_title || listingTitle(data) || entity(data)?.data.title || data.cat?.name && `${data.cat.name} events in Antalya` || data.destination?.name && `${data.destination.name} travel guide` || data.pageTitle || 'Travel Antalya',
   pageDescription: data => entity(data)?.data.seo_description || entity(data)?.data.excerpt || data.cat?.name && `Explore sourced ${data.cat.name.toLowerCase()} listings, upcoming dates and past editions in Antalya.` || data.destination?.description || data.pageDescription || 'An independent guide to Antalya and its coast.',
   pageUrl: data => publicUrl(data.page.url),
@@ -33,6 +39,7 @@ module.exports = {
   noindex: data => {
     if (data.noindex) return true;
     const item = entity(data)?.data; if (!item) return false;
+    if (item.lang) return false; // translated pages are only made from expanded English pages
     const kind = kindOf(data);
     if (kind === 'events') return eventStatus(item) === 'archive' && /\d{4}-\d{2}-\d{2}/.test(String(item.slug || ''));
     const slug = item.slug || slugify(item.title);
@@ -59,8 +66,10 @@ module.exports = {
       schema.publisher = { '@type': 'Organization', name: 'Travel Antalya', logo: { '@type': 'ImageObject', url: 'https://travel-antalya.com/images/logo-520.webp' } };
       schema.mainEntityOfPage = url;
     }
-    const [sectionName, sectionUrl] = SECTION[kindOf(data)] || [];
-    const crumbs = { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Travel Antalya', item: 'https://travel-antalya.com/' }] };
+    const lang = localeOf(data);
+    schema.inLanguage = lang;
+    const [sectionName, sectionUrl] = (lang !== 'en' && data.thing ? LOCAL_SECTION[lang] : SECTION[kindOf(data)]) || [];
+    const crumbs = { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Travel Antalya', item: lang === 'en' ? 'https://travel-antalya.com/' : `https://travel-antalya.com/${lang}/` }] };
     if (sectionName) crumbs.itemListElement.push({ '@type': 'ListItem', position: 2, name: sectionName, item: absoluteUrl(sectionUrl) });
     crumbs.itemListElement.push({ '@type': 'ListItem', position: crumbs.itemListElement.length + 1, name: item.title, item: url });
     return { '@context': 'https://schema.org', '@graph': [schema, crumbs] };

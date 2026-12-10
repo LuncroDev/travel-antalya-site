@@ -143,6 +143,12 @@ ul, ol { padding-left: 1.2em; }
 .icon-btn { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 999px; border: 0; background: transparent; color: var(--blue); cursor: pointer; text-decoration: none; }
 .icon-btn:hover { background: var(--sky); color: var(--blue-deep); }
 .icon-btn .i { width: 26px; height: 26px; }
+/* Language switcher (pages with a German or Russian version) */
+.lang-switch { display: flex; align-items: center; gap: 2px; margin-right: 4px; }
+.lang-switch a { display: inline-grid; place-items: center; min-width: 40px; height: 40px; padding: 0 8px; border-radius: 999px; font-size: .85rem; font-weight: 600; letter-spacing: .04em; color: var(--blue); text-decoration: none; }
+.lang-switch a:hover { background: var(--sky); color: var(--blue-deep); }
+.lang-switch a[aria-current="true"] { background: var(--sky); color: var(--blue-deep); }
+.lang-switch a:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 .mobile-menu-toggle { display: none; }
 .mobile-menu-toggle .i-close { display: none; }
 .mobile-menu-toggle[aria-expanded="true"] .i-close { display: block; }

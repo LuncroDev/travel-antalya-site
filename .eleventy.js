@@ -52,6 +52,12 @@ module.exports = function (eleventyConfig) {
     });
   });
 
+  // German and Russian versions of attraction pages (content/i18n/<lang>/things-to-do).
+  const byTitle = (a, b) => (a.data.title || "").localeCompare(b.data.title || "");
+  eleventyConfig.addCollection("thingsDe", api => api.getFilteredByGlob("content/i18n/de/things-to-do/*.md").sort(byTitle));
+  eleventyConfig.addCollection("thingsRu", api => api.getFilteredByGlob("content/i18n/ru/things-to-do/*.md").sort(byTitle));
+  eleventyConfig.addCollection("translatedThings", api => api.getFilteredByGlob("content/i18n/*/things-to-do/*.md"));
+
   eleventyConfig.addCollection("events", function (collectionApi) {
     const matched = collectionApi.getFilteredByGlob("content/events/*.md");
     return matched.sort((a, b) => {

@@ -1,5 +1,5 @@
-{% from 'ui.njk' import icon, wave %}<!DOCTYPE html>
-<html lang="en"{% if lastModified %} data-lastmod="{{ lastModified }}"{% endif %}>
+{% from 'ui.njk' import icon, wave %}{% set L = i18n[locale] if locale != 'en' else null %}{% set alts = translations[altKey] %}<!DOCTYPE html>
+<html lang="{{ locale or 'en' }}"{% if lastModified %} data-lastmod="{{ lastModified }}"{% endif %}>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,6 +11,9 @@
 <meta property="og:description" content="{{ pageDescription | escape }}">
 <meta property="og:image" content="{{ ogImage | absoluteUrl | escape }}">
 <meta property="og:url" content="https://travel-antalya.com{{ page.url | replace('index.html', '') }}">
+{% if L %}<meta property="og:locale" content="{{ L.ogLocale }}">{% else %}<meta property="og:locale" content="en_GB">{% endif %}
+{% if alts %}{% for code in ['en', 'de', 'ru'] %}{% if alts[code] %}<link rel="alternate" hreflang="{{ code }}" href="https://travel-antalya.com{{ alts[code] }}">
+{% endif %}{% endfor %}<link rel="alternate" hreflang="x-default" href="https://travel-antalya.com{{ alts.en }}">{% endif %}
 {% if noindex %}<meta name="robots" content="noindex,follow">{% endif %}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0077B8">
@@ -31,20 +34,23 @@
 addEventListener('load',function(){setTimeout(go,3000);});})();</script>{% endif %}
 </head>
 <body class="{% if homepageDesign %}home-page{% endif %}{% if bodyClass %} {{ bodyClass }}{% endif %}">
-<a class="skip-link" href="#main-content">Skip to content</a>
+<a class="skip-link" href="#main-content">{{ L.skip if L else 'Skip to content' }}</a>
 
 <div class="topbar">
   <div class="container topbar-row">
-    <p>Your independent guide to Antalya &amp; the Turquoise Coast</p>
-    <nav aria-label="Secondary">{% for l in nav.utility %}<a href="{{ l.href }}">{{ l.label }}</a>{% endfor %}</nav>
+    <p>{{ L.tagline if L else 'Your independent guide to Antalya &amp; the Turquoise Coast' }}</p>
+    <nav aria-label="Secondary">{% for l in (L.utility if L else nav.utility) %}<a href="{{ l.href }}">{{ l.label }}</a>{% endfor %}</nav>
   </div>
 </div>
 
 <header class="site-header">
   <div class="container header-row">
-    <a class="logo" href="/" aria-label="Travel Antalya home"><img src="/images/logo-520.webp" alt="Travel Antalya" width="520" height="152"></a>
+    <a class="logo" href="{{ L.home if L else '/' }}" aria-label="{{ L.homeAria if L else 'Travel Antalya home' }}"><img src="/images/logo-520.webp" alt="Travel Antalya" width="520" height="152"></a>
     <nav class="main-nav" aria-label="Main navigation">
       <ul class="nav-list" id="mainNavLinks">
+        {% if L %}{% for item in L.main %}
+        <li class="nav-item"><div class="nav-top"><a class="nav-link" href="{{ item.href }}">{{ item.label }}</a></div></li>
+        {% endfor %}{% else %}
         {% for item in nav.main %}
         <li class="nav-item">
           <div class="nav-top">
@@ -77,12 +83,13 @@ addEventListener('load',function(){setTimeout(go,3000);});})();</script>{% endif
         </li>
         {% endfor %}
         <li class="nav-item nav-item-mobile-only"><a class="nav-link" href="/blog/">Blog</a></li>
-        <li class="nav-item nav-item-mobile-only"><a class="nav-link" href="/plan-your-trip/">Plan your trip</a></li>
+        <li class="nav-item nav-item-mobile-only"><a class="nav-link" href="/plan-your-trip/">Plan your trip</a></li>{% endif %}
       </ul>
     </nav>
     <div class="header-actions">
-      <a class="icon-btn" href="/search/" aria-label="Search the guide">{{ icon('search') }}</a>
-      <button type="button" class="icon-btn mobile-menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mainNavLinks">{{ icon('menu', 'i-open') }}{{ icon('close', 'i-close') }}</button>
+      {% if alts %}<nav class="lang-switch" aria-label="{{ L.langLabel if L else 'Language' }}">{% for code in ['en', 'de', 'ru'] %}{% if alts[code] %}<a href="{{ alts[code] }}" hreflang="{{ code }}" lang="{{ code }}"{% if code == (locale or 'en') %} aria-current="true"{% endif %}>{{ code | upper }}</a>{% endif %}{% endfor %}</nav>{% endif %}
+      <a class="icon-btn" href="/search/" aria-label="{{ L.searchAria if L else 'Search the guide' }}">{{ icon('search') }}</a>
+      <button type="button" class="icon-btn mobile-menu-toggle" aria-label="{{ L.menu if L else 'Menu' }}" aria-expanded="false" aria-controls="mainNavLinks">{{ icon('menu', 'i-open') }}{{ icon('close', 'i-close') }}</button>
     </div>
   </div>
 </header>
@@ -91,7 +98,34 @@ addEventListener('load',function(){setTimeout(go,3000);});})();</script>{% endif
 {{ content | safe }}
 </main>
 
-<footer class="site-footer">
+{% if L %}<footer class="site-footer">
+  {{ wave('var(--navy)', 'wave-footer') }}
+  <div class="footer-body">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="{{ L.home }}" aria-label="{{ L.homeAria }}"><img src="/images/logo-white-520.webp" alt="Travel Antalya" width="520" height="152" loading="lazy"></a>
+        <p>{{ L.footerText }}</p>
+        <p class="small">{{ L.englishNote }}</p>
+        <div class="footer-ctas">
+          <a class="btn btn-light" href="/plan-your-trip/">{{ L.planTrip }}</a>
+          <a class="btn btn-ghost-light" href="/contact/">{{ L.contact }}</a>
+        </div>
+      </div>
+      <div class="footer-cols">
+        {% for col in L.footer %}
+        <div>
+          <p class="footer-head">{{ col.head }}</p>
+          <ul>{% for l in col.links %}<li><a href="{{ l.href }}">{{ l.label }}</a></li>{% endfor %}</ul>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© {{ buildYear }} Travel Antalya · Antalya, Türkiye</span>
+      <nav aria-label="Legal">{% for l in L.legal %}<a href="{{ l.href }}">{{ l.label }}</a>{% endfor %}</nav>
+    </div>
+  </div>
+</footer>{% else %}<footer class="site-footer">
   {{ wave('var(--navy)', 'wave-footer') }}
   <div class="footer-body">
     <div class="container footer-top">
@@ -143,7 +177,7 @@ addEventListener('load',function(){setTimeout(go,3000);});})();</script>{% endif
       <nav aria-label="Legal"><a href="/privacy-policy/">Privacy</a><a href="/cookie-policy/">Cookies</a><a href="/terms/">Terms</a><a href="/affiliate-disclosure/">Affiliate disclosure</a></nav>
     </div>
   </div>
-</footer>
+</footer>{% endif %}
 
 
 </body>

@@ -1,0 +1,53 @@
+---
+layout: base.njk
+lang: ru
+translationOf: "/things-to-do/"
+permalink: /ru/things-to-do/index.html
+pageTitle: "Достопримечательности Антальи: что посмотреть"
+pageDescription: "Главные достопримечательности Антальи: Калеичи, водопады Дюден и Манавгат, каньон Кёпрюлю, Аспендос, Перге, Сиде, Олимпос и не только."
+ogImage: "/images/editorial/aspendos-theatre.jpg"
+eleventyExcludeFromCollections: true
+schema:
+  "@context": "https://schema.org"
+  "@type": "CollectionPage"
+  name: "Достопримечательности Антальи"
+  url: "https://travel-antalya.com/ru/things-to-do/"
+  inLanguage: "ru"
+---
+{% from 'ui.njk' import icon, pic, credit, card, wave, sectionHead %}
+{% set L = i18n.ru %}
+{% set ph = editorialPhotos | photoById('aspendos-theatre') %}
+<section class="page-hero">
+  <div class="page-hero-media">
+    {% if ph %}{{ pic(ph.src, ph.alt, '100vw', true, ph.width, ph.height) }}{{ credit(ph) }}{% endif %}
+    {{ wave('var(--bg)') }}
+  </div>
+  <div class="container page-hero-copy">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ L.home }}">{{ L.homeLabel }}</a> <span aria-hidden="true">/</span> <span aria-current="page">{{ L.thingsToDo }}</span></nav>
+    <p class="eyebrow">Что посмотреть</p>
+    <h1>Достопримечательности Антальи</h1>
+    <p class="subhead">Руины, водопады и бирюзовые бухты</p>
+  </div>
+</section>
+
+<section class="intro-band" aria-label="О достопримечательностях Антальи">
+  <div class="container">
+    <div class="intro-card">
+      <div class="intro-text">
+        <p>В Анталье римские театры, водопады и пляжи часто находятся в недолгой поездке друг от друга. Здесь собраны наши подробные русские страницы о самых посещаемых местах: история, как добраться и практические советы.</p>
+        <p>Другие достопримечательности есть в <a href="/things-to-do/">английском разделе</a>. Часы работы и цены на билеты меняются по сезону, поэтому перед поездкой проверьте официальный источник.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="ru-todo-all">
+  <div class="container">
+    {{ sectionHead('Что посмотреть', 'Все страницы на русском', '', '', 'ru-todo-all') }}
+    <div class="card-grid cols-3">
+      {% for item in collections.thingsRu %}{% set p = item.data | cardPhoto(editorialPhotos) %}
+      {{ card('/ru' + item.data.translationOf, p, item.data.title, item.data.excerpt | shorten(120), item.data.category, (L.topPick if item.data.featured else ''), '', '(max-width: 700px) 92vw, 32vw') }}
+      {% endfor %}
+    </div>
+  </div>
+</section>

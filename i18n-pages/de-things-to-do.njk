@@ -1,0 +1,53 @@
+---
+layout: base.njk
+lang: de
+translationOf: "/things-to-do/"
+permalink: /de/things-to-do/index.html
+pageTitle: "Sehenswürdigkeiten in Antalya: die Top-Ziele"
+pageDescription: "Die besten Sehenswürdigkeiten in Antalya: Kaleiçi, Düden- und Manavgat-Wasserfälle, Köprülü-Schlucht, Aspendos, Perge, Side, Olympos und mehr."
+ogImage: "/images/editorial/aspendos-theatre.jpg"
+eleventyExcludeFromCollections: true
+schema:
+  "@context": "https://schema.org"
+  "@type": "CollectionPage"
+  name: "Sehenswürdigkeiten in Antalya"
+  url: "https://travel-antalya.com/de/things-to-do/"
+  inLanguage: "de"
+---
+{% from 'ui.njk' import icon, pic, credit, card, wave, sectionHead %}
+{% set L = i18n.de %}
+{% set ph = editorialPhotos | photoById('aspendos-theatre') %}
+<section class="page-hero">
+  <div class="page-hero-media">
+    {% if ph %}{{ pic(ph.src, ph.alt, '100vw', true, ph.width, ph.height) }}{{ credit(ph) }}{% endif %}
+    {{ wave('var(--bg)') }}
+  </div>
+  <div class="container page-hero-copy">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ L.home }}">{{ L.homeLabel }}</a> <span aria-hidden="true">/</span> <span aria-current="page">{{ L.thingsToDo }}</span></nav>
+    <p class="eyebrow">Entdecken</p>
+    <h1>Sehenswürdigkeiten in Antalya</h1>
+    <p class="subhead">Ruinen, Wasserfälle und türkisblaue Buchten</p>
+  </div>
+</section>
+
+<section class="intro-band" aria-label="Über Sehenswürdigkeiten in Antalya">
+  <div class="container">
+    <div class="intro-card">
+      <div class="intro-text">
+        <p>In Antalya liegen römische Theater, Wasserfälle und Strände oft nur eine kurze Fahrt voneinander entfernt. Hier finden Sie unsere ausführlichen deutschen Seiten zu den meistbesuchten Zielen, jeweils mit Geschichte, Anfahrt und praktischen Hinweisen.</p>
+        <p>Weitere Sehenswürdigkeiten finden Sie in der <a href="/things-to-do/">englischen Übersicht</a>. Öffnungszeiten und Eintrittspreise ändern sich je nach Saison, prüfen Sie daher vor dem Besuch die offizielle Quelle.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="de-todo-all">
+  <div class="container">
+    {{ sectionHead('Entdecken', 'Alle deutschen Seiten', '', '', 'de-todo-all') }}
+    <div class="card-grid cols-3">
+      {% for item in collections.thingsDe %}{% set p = item.data | cardPhoto(editorialPhotos) %}
+      {{ card('/de' + item.data.translationOf, p, item.data.title, item.data.excerpt | shorten(120), item.data.category, (L.topPick if item.data.featured else ''), '', '(max-width: 700px) 92vw, 32vw') }}
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,65 @@
+---
+layout: base.njk
+lang: de
+translationOf: "/"
+permalink: /de/index.html
+pageTitle: "Antalya Reiseführer: Sehenswürdigkeiten, Strände & Tipps"
+pageDescription: "Antalya-Reiseführer auf Deutsch: Altstadt Kaleiçi, Düden-Wasserfälle, Aspendos, Side, Perge, Strände und Ausflüge, geprüft an offiziellen Quellen."
+ogImage: /images/editorial/kaleici-marina.jpg
+eleventyExcludeFromCollections: true
+schema:
+  "@context": "https://schema.org"
+  "@type": "WebSite"
+  name: "Travel Antalya"
+  url: "https://travel-antalya.com/de/"
+  inLanguage: "de"
+---
+{% from 'ui.njk' import icon, pic, credit, card, wave, sectionHead %}
+{% set L = i18n.de %}
+{% set ph = editorialPhotos | photoById('kaleici-marina') %}
+<section class="page-hero">
+  <div class="page-hero-media">
+    {% if ph %}{{ pic(ph.src, ph.alt, '100vw', true, ph.width, ph.height) }}{{ credit(ph) }}{% endif %}
+    {{ wave('var(--bg)') }}
+  </div>
+  <div class="container page-hero-copy">
+    <p class="eyebrow">Travel Antalya auf Deutsch</p>
+    <h1>Antalya Reiseführer</h1>
+    <p class="subhead">Antike Städte, Wasserfälle, türkisblaue Buchten und eine ummauerte Altstadt an der Türkischen Riviera</p>
+  </div>
+</section>
+
+<section class="intro-band" aria-label="Über diesen Reiseführer">
+  <div class="container">
+    <div class="intro-card">
+      <div class="intro-text">
+        <p>Antalya liegt an der türkischen Mittelmeerküste, zwischen den Bergen des Taurus und dem Meer. Wer hierher reist, findet weit mehr als Strandurlaub: die <a href="/de/things-to-do/kaleici-old-town/">Altstadt Kaleiçi</a> mit dem <a href="/de/things-to-do/gate-of-hadrian/">Hadrianstor</a>, die <a href="/de/things-to-do/duden-waterfalls/">Düden-Wasserfälle</a>, die ins Meer stürzen, und antike Städte wie <a href="/de/things-to-do/perge-ancient-city/">Perge</a>, <a href="/de/things-to-do/aspendos-theatre/">Aspendos</a> und <a href="/de/things-to-do/side-ancient-city/">Side</a>.</p>
+        <p>Unsere deutschen Seiten beginnen mit den meistgesuchten Sehenswürdigkeiten. Jede Seite nennt ihre Quellen und das Datum, an dem wir sie zuletzt geprüft haben. Öffnungszeiten und Preise ändern sich je nach Saison, deshalb lohnt vor dem Besuch ein Blick auf die offizielle Website.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="de-top">
+  <div class="container">
+    {{ sectionHead('Entdecken', 'Die wichtigsten Sehenswürdigkeiten', '/de/things-to-do/', 'Alle ansehen', 'de-top') }}
+    <div class="card-grid cols-3">
+      {% for item in collections.thingsDe %}{% set p = item.data | cardPhoto(editorialPhotos) %}
+      {{ card('/de' + item.data.translationOf, p, item.data.title, item.data.excerpt | shorten(120), item.data.category, '', '', '(max-width: 700px) 92vw, 32vw') }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-sand" aria-labelledby="de-more">
+  <div class="container">
+    {{ sectionHead('Weitere Bereiche', 'Hotels, Restaurants, Golf und Veranstaltungen', '', '', 'de-more', 'Diese Bereiche gibt es bisher nur auf Englisch.') }}
+    <div class="side-links">
+      <a href="/hotels/">Hotels in Antalya und an der Küste {{ icon('arrow-right') }}</a>
+      <a href="/restaurants/">Restaurants {{ icon('arrow-right') }}</a>
+      <a href="/golf/">Golfplätze in Belek {{ icon('arrow-right') }}</a>
+      <a href="/events/">Veranstaltungen {{ icon('arrow-right') }}</a>
+      <a href="/destinations/">Reiseziele und Bezirke {{ icon('arrow-right') }}</a>
+    </div>
+  </div>
+</section>

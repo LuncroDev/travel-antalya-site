@@ -1,0 +1,65 @@
+---
+layout: base.njk
+lang: ru
+translationOf: "/"
+permalink: /ru/index.html
+pageTitle: "Путеводитель по Анталье: достопримечательности, пляжи, советы"
+pageDescription: "Путеводитель по Анталье на русском: старый город Калеичи, водопады Дюден, Аспендос, Сиде, Перге, пляжи и поездки, проверено по официальным источникам."
+ogImage: /images/editorial/kaleici-marina.jpg
+eleventyExcludeFromCollections: true
+schema:
+  "@context": "https://schema.org"
+  "@type": "WebSite"
+  name: "Travel Antalya"
+  url: "https://travel-antalya.com/ru/"
+  inLanguage: "ru"
+---
+{% from 'ui.njk' import icon, pic, credit, card, wave, sectionHead %}
+{% set L = i18n.ru %}
+{% set ph = editorialPhotos | photoById('kaleici-marina') %}
+<section class="page-hero">
+  <div class="page-hero-media">
+    {% if ph %}{{ pic(ph.src, ph.alt, '100vw', true, ph.width, ph.height) }}{{ credit(ph) }}{% endif %}
+    {{ wave('var(--bg)') }}
+  </div>
+  <div class="container page-hero-copy">
+    <p class="eyebrow">Travel Antalya на русском</p>
+    <h1>Путеводитель по Анталье</h1>
+    <p class="subhead">Античные города, водопады, бирюзовые бухты и старый город в крепостных стенах на Турецкой Ривьере</p>
+  </div>
+</section>
+
+<section class="intro-band" aria-label="Об этом путеводителе">
+  <div class="container">
+    <div class="intro-card">
+      <div class="intro-text">
+        <p>Анталья лежит на средиземноморском побережье Турции, между горами Тавр и морем. Здесь можно не только отдыхать на пляже: <a href="/ru/things-to-do/kaleici-old-town/">старый город Калеичи</a> с <a href="/ru/things-to-do/gate-of-hadrian/">воротами Адриана</a>, <a href="/ru/things-to-do/duden-waterfalls/">водопады Дюден</a>, которые обрываются прямо в море, и античные города <a href="/ru/things-to-do/perge-ancient-city/">Перге</a>, <a href="/ru/things-to-do/aspendos-theatre/">Аспендос</a> и <a href="/ru/things-to-do/side-ancient-city/">Сиде</a>.</p>
+        <p>Русская версия начинается с самых популярных достопримечательностей. На каждой странице указаны источники и дата последней проверки. Часы работы и цены меняются в зависимости от сезона, поэтому перед поездкой стоит заглянуть на официальный сайт.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="ru-top">
+  <div class="container">
+    {{ sectionHead('Что посмотреть', 'Главные достопримечательности', '/ru/things-to-do/', 'Смотреть все', 'ru-top') }}
+    <div class="card-grid cols-3">
+      {% for item in collections.thingsRu %}{% set p = item.data | cardPhoto(editorialPhotos) %}
+      {{ card('/ru' + item.data.translationOf, p, item.data.title, item.data.excerpt | shorten(120), item.data.category, '', '', '(max-width: 700px) 92vw, 32vw') }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-sand" aria-labelledby="ru-more">
+  <div class="container">
+    {{ sectionHead('Другие разделы', 'Отели, рестораны, гольф и события', '', '', 'ru-more', 'Эти разделы пока доступны только на английском.') }}
+    <div class="side-links">
+      <a href="/hotels/">Отели Антальи и побережья {{ icon('arrow-right') }}</a>
+      <a href="/restaurants/">Рестораны {{ icon('arrow-right') }}</a>
+      <a href="/golf/">Гольф-поля Белека {{ icon('arrow-right') }}</a>
+      <a href="/events/">События {{ icon('arrow-right') }}</a>
+      <a href="/destinations/">Направления и районы {{ icon('arrow-right') }}</a>
+    </div>
+  </div>
+</section>
