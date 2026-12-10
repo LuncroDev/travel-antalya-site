@@ -2,8 +2,8 @@
   "name": "travel-antalya",
   "version": "1.0.0",
   "scripts": {
-    "build": "node scripts/clean.js && eleventy",
-    "serve": "eleventy --serve",
+    "build": "node scripts/clean.js && node scripts/thin-pages.js && eleventy",
+    "serve": "node scripts/thin-pages.js && eleventy --serve",
     "test": "node --test tests/content.test.js tests/events.test.js tests/discovery.test.js tests/photo-rights.test.js",
     "validate": "npm test && npm run build && node scripts/validate-build.js && npm run test:dom",
     "test:e2e": "playwright test",

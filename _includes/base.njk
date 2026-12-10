@@ -1,5 +1,5 @@
 {% from 'ui.njk' import icon, wave %}<!DOCTYPE html>
-<html lang="en">
+<html lang="en"{% if lastModified %} data-lastmod="{{ lastModified }}"{% endif %}>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -25,10 +25,10 @@
 <script type="application/ld+json">{{ resolvedSchema | jsonForHtml | safe }}</script>
 {% endif %}
 <meta name="google-adsense-account" content="ca-pub-6719207833738427">
-<script>/* AdSense loads after the page is usable: first scroll/tap/key, or 3 s after load. */
+{% if not noindex %}<script>/* AdSense loads after the page is usable: first scroll/tap/key, or 3 s after load. */
 (function(){var d=false;function go(){if(d)return;d=true;var s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6719207833738427';document.head.appendChild(s);}
 ['scroll','pointerdown','keydown','touchstart'].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});
-addEventListener('load',function(){setTimeout(go,3000);});})();</script>
+addEventListener('load',function(){setTimeout(go,3000);});})();</script>{% endif %}
 </head>
 <body class="{% if homepageDesign %}home-page{% endif %}{% if bodyClass %} {{ bodyClass }}{% endif %}">
 <a class="skip-link" href="#main-content">Skip to content</a>

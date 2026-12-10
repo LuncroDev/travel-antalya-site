@@ -3,3 +3,5 @@ _site
 
 playwright-report
 test-results
+
+_data/thinPages.json

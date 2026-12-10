@@ -4,19 +4,33 @@ This file is the brief for the automated daily run and for anyone adding content
 ("research X and add it"). Read `DESIGN.md` for how pages look; this file says **what to write and how**.
 The site is English-language. Today's date and Antalya time (Europe/Istanbul) apply to every date check.
 
-## 1. Daily quota — 10 new items
+## 1. Daily plan: fewer new pages, deeper pages (since 2026-12-10)
 
-| # | Type | Folder | Notes |
-|---|---|---|---|
-| 2 | Hotels | `content/hotels/` | Properties not yet in the folder (check by name and slug). |
-| 2 | Restaurants | `content/restaurants/` | Real, currently operating venues with an official page or listing. |
-| 2 | Events | `content/events/` | Only upcoming events with a date confirmed on the organiser/ticket page. |
-| 1 | Things to do / trips | `content/things-to-do/` | Attractions, beaches, ruins, canyons, boat trips, day trips. |
-| 1 | Golf | `content/golf/` or a golf blog post | When all clubs are covered, write a golf guide post instead. |
-| 2 | Blog guides | `content/blog/` | Long-form SEO guides (see §4). Pick from `docs/content-queue.md`. |
+Google and AdSense judge the site on its weakest pages. In November 2026 the run published about
+100 blog posts while 100 hotel pages stayed at about 80 words, so the daily run now spends most of
+its effort making existing pages good. Quality over count: never pad.
 
-If a category has nothing genuinely new and verifiable today, write an extra blog guide instead.
-**Never pad the count with invented or thin entries.**
+| # | Type | What |
+|---|---|---|
+| 4 | **Thin page upgrades** | Pick from `_data/thinPages.json` (run `node scripts/thin-pages.js` first): hotels first, then golf, restaurants, things to do. Rewrite each to 350+ words, see §1a. |
+| 2 | Events | Only upcoming events with a date confirmed on the organiser/ticket page. |
+| 1 | New page **or** blog guide | One new hotel, restaurant, attraction or a long-form guide from `docs/content-queue.md` (see §4). Skip it on a day nothing is genuinely new and verifiable. |
+
+When `_data/thinPages.json` is empty, switch the 4 upgrades to refreshing the oldest `last_checked` pages
+(prices, opening dates, seasons) and to improving blog posts that get no search traffic.
+
+### 1a. How to upgrade a thin page
+
+- Research the place again from its official site and other sources you open today. Add every URL to `source_urls`, set `last_checked` to today.
+- Write at least 350 words in your own words, warm and friendly, for a visitor deciding whether to go.
+  Hotels: location and beach, who it suits, rooms, board/meal concept, pools and spa, kids' club, season dates, getting there from the airport, what to check before booking.
+  Golf: courses and holes, designer, practice facilities, nearest hotels, season, how to book a tee time.
+  Restaurants: dishes and style, setting, price level if published, hours, booking, nearby sights.
+- Use different section headings per page; do not copy one template paragraph across pages.
+- Delete the old generic paragraph "The profile summarizes the linked official property…" when you rewrite a hotel.
+- Add `seo_title` (under 60 characters, with the place and area) and `seo_description` (under 155 characters).
+- Link 2 to 4 related pages on the site (the destination page, nearby things to do, a relevant blog guide).
+- A page leaves `thinPages.json` by itself once it passes 300 words; it then returns to Google and gets ads again.
 
 ## 2. Hard rules (AdSense + honesty)
 
@@ -118,12 +132,12 @@ photo_id: "editorial-photo-id"
 ## 5. Daily procedure
 
 1. `git pull`, `npm ci`.
-2. Read `docs/content-queue.md`; list existing slugs in each folder to avoid duplicates.
+2. Run `node scripts/thin-pages.js` and read `_data/thinPages.json`; read `docs/content-queue.md`; list existing slugs in each folder to avoid duplicates.
 3. Research each item (official sites, municipality, ticketing pages, GoTürkiye). Write files.
 4. Photos: §2.6. Then `python3 scripts/optimize-images.py`.
 5. Move used topics in `docs/content-queue.md` to *Done* with the date; add 5+ new ideas.
 6. `npm run validate` — must pass. Fix, never skip.
-7. One commit: `content: YYYY-MM-DD — N items (hotels: …, events: …)`; push to `main` (one deploy).
+7. One commit: `content: YYYY-MM-DD — N upgraded, M new (hotels: …, events: …)`; push to `main` (one deploy).
 8. Report what was added, with links, and anything skipped and why.
 
 ## Venue photos

@@ -132,7 +132,7 @@ module.exports = {
         ] }
       ],
       features: [
-        { photo: 'aspendos-entrance', title: 'Opera under the stars', href: '/things-to-do/aspendos-theatre/' },
+        { photo: 'aspendos-entrance', title: 'Opera under the stars', href: '/events/aspendos-international-opera-and-ballet-festival/' },
         { photo: 'side-theatre', title: 'Culture by the sea', href: '/events/category/cultural/' }
       ]
     },
