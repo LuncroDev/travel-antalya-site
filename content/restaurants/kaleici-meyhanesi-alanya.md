@@ -8,10 +8,10 @@ district_slug: "alanya"
 official_url: "https://menu.kaleicimeyhanesi.com/en"
 source_url: "https://menu.kaleicimeyhanesi.com/en"
 source_label: "Official venue digital menu"
-source_urls: ["https://menu.kaleicimeyhanesi.com/en"]
+source_urls: ["https://menu.kaleicimeyhanesi.com/en","https://numaport.com/guest-guide","https://numaport.com/dine-around/"]
 last_checked: "2026-11-17"
-excerpt: "Meyhane on Alanya's harbour street: 33 mezes from 125 TL, sea bass or bream 800 TL, lamb chops 1,300 TL and 30 rakı options. No hours published."
-booking_note: "No opening hours are published anywhere official, so call +90 546 639 42 63 before you go, and ask whether the prices on the digital menu are current."
+excerpt: "Meyhane on Alanya's harbour street: 33 mezes from 125 TL, sea bass or bream 800 TL, lamb chops 1,300 TL and 30 rakı options. Open 16:00–24:00."
+booking_note: "The menu site gives no hours; the guest guide of Numa Port, the group's hotel on the same street, lists 16:00–24:00 (checked 10 December 2026). Call +90 546 639 42 63 in winter, and ask whether the menu prices are current."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:
   - src: "/images/uploads/venue-kaleici-meyhanesi-alanya-r01.jpg"
@@ -44,4 +44,4 @@ Make it the end of a day on the castle hill and [Cleopatra Beach](/things-to-do/
 
 ## Booking
 
-Phone +90 546 639 42 63 or email info@kaleicimeyhanesi.com. No opening hours are published on the menu or anywhere else official. For more of the town, see our [Alanya district guide](/destinations/alanya/).
+Phone +90 546 639 42 63 or email info@kaleicimeyhanesi.com. The menu site publishes no hours, but the guest guide of [Numa Port](/hotels/numa-port/), the group's hotel on İskele Caddesi, lists "Kaleici Restaurant" for Turkish meze and seafood from **16:00 to 24:00** (read on 10 December 2026). For sushi on the same street, try [Sade Lounge](/restaurants/sade-lounge-alanya/). For more of the town, see our [Alanya district guide](/destinations/alanya/).

@@ -7404,6 +7404,76 @@
       "src": "/images/uploads/venue-quzu-konyaalti-1.jpg",
       "source_page": "https://quzurestaurantlounge.eatbu.com/?lang=en",
       "accepted_on": "2026-12-09"
+    },
+    {
+      "venue_slug": "numa-port",
+      "venue_title": "Numa Port",
+      "src": "/images/uploads/venue-numa-port-1.jpg",
+      "source_page": "https://numaport.com/photo-gallery/",
+      "accepted_on": "2026-12-10"
+    },
+    {
+      "venue_slug": "numa-port",
+      "venue_title": "Numa Port",
+      "src": "/images/uploads/venue-numa-port-2.jpg",
+      "source_page": "https://numaport.com/noa-rooftop-restaurant-bar/",
+      "accepted_on": "2026-12-10"
+    },
+    {
+      "venue_slug": "numa-port",
+      "venue_title": "Numa Port",
+      "src": "/images/uploads/venue-numa-port-3.jpg",
+      "source_page": "https://numaport.com/photo-gallery/",
+      "accepted_on": "2026-12-10"
+    },
+    {
+      "venue_slug": "numa-port",
+      "venue_title": "Numa Port",
+      "src": "/images/uploads/venue-numa-port-4.jpg",
+      "source_page": "https://numaport.com/photo-gallery/",
+      "accepted_on": "2026-12-10"
+    },
+    {
+      "venue_slug": "numa-club-side",
+      "venue_title": "Numa Club Side",
+      "src": "/images/uploads/venue-numa-club-side-1.jpg",
+      "source_page": "https://numaclubside.com/swimming-pools-and-beach/",
+      "accepted_on": "2026-12-10"
+    },
+    {
+      "venue_slug": "numa-club-side",
+      "venue_title": "Numa Club Side",
+      "src": "/images/uploads/venue-numa-club-side-2.jpg",
+      "source_page": "https://numaclubside.com/swimming-pools-and-beach/",
+      "accepted_on": "2026-12-10"
+    },
+    {
+      "venue_slug": "numa-club-side",
+      "venue_title": "Numa Club Side",
+      "src": "/images/uploads/venue-numa-club-side-3.jpg",
+      "source_page": "https://numaclubside.com/swimming-pools-and-beach/",
+      "accepted_on": "2026-12-10"
+    },
+    {
+      "venue_slug": "numa-club-side",
+      "venue_title": "Numa Club Side",
+      "src": "/images/uploads/venue-numa-club-side-4.jpg",
+      "source_page": "https://numaclubside.com/swimming-pools-and-beach/",
+      "accepted_on": "2026-12-10"
+    },
+    {
+      "venue_slug": "sade-lounge-alanya",
+      "venue_title": "Sade Lounge",
+      "src": "/images/uploads/venue-sade-lounge-alanya-1.jpg",
+      "source_page": "https://numaport.com/dine-around/",
+      "accepted_on": "2026-12-10"
+    },
+    {
+      "venue_slug": "sade-lounge-alanya",
+      "venue_title": "Sade Lounge",
+      "src": "/images/uploads/venue-sade-lounge-alanya-2.jpg",
+      "source_page": "https://numaport.com/dine-around/",
+      "accepted_on": "2026-12-10"
     }
   ]
 }

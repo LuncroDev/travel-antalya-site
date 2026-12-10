@@ -7,7 +7,7 @@ category: "Practical"
 excerpt: "Christmas in Antalya 2026: shows with confirmed dates, Xanadu's festive week, St Nicholas Church in Demre, and why 1 January is a holiday but 25 December isn't."
 photo_id: "kaleici-marina"
 featured: false
-last_checked: "2026-11-26"
+last_checked: "2026-12-10"
 source_url: "https://www.biletix.com/mekan/070B6/TURKIYE/en"
 source_urls: ["https://www.biletix.com/mekan/070B6/TURKIYE/en","https://www.megasarayhotels.com/new-year-event-antalya","https://www.kempinski.com/en/hotel-the-dome/overview/offers/new-year-package-27","https://iticket.com.tr/en/venues/konyaalti-belediyesi-nazim-hikmet-fuar-ve-kongre-merkezi","https://biletinial.com/en-tr/venue/antalya-konyaalti-nazim-hikmet-kultur-merkezi","https://www.xanaduhotels.com.tr/nl/news","https://www.turkishmuseums.com/museum/detail/1956-antalya-aziz-st-nikolaos-anit-muzesi/1956/1","https://www.demre.bel.tr/","https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc064/kanunmgkc064/kanunmgkc06402429.pdf"]
 ---
@@ -69,9 +69,9 @@ The news item gives no prices and doesn't say whether non-residents can book the
 **Update, 26 November 2026:** two more hotels have published New Year's Eve details on their own sites.
 
 - **Megasaray Westbeach, Konyaaltı:** a gala on 31 December 2026 with Erkan Güleryüz & Orchestra, a mezdeke show and a DJ, open to outside guests at 10,000–15,000 TL a person for the gala only. See our [event listing](/events/megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti/).
-- **Kempinski Hotel The Dome, Belek:** a stay package "valid for stays between 31 December 2026 and 3 January 2027", with a minimum of four nights, two gala-dinner invitations in the Karatay Ballroom (premium drinks and live music included) and a New Year's Day brunch. Full prepayment is required, with free cancellation up to 21 days before arrival. No price is published, and four nights don't fit inside those dates, so ask the hotel. See our [Kempinski The Dome page](/hotels/kempinski-hotel-the-dome-belek/).
+- **Kempinski Hotel The Dome, Belek:** a stay package for stays between 24 December 2026 and 3 January 2027 (updated 10 December; it first said four nights from 31 December), with a minimum of three nights, two gala-dinner invitations in the Karatay Ballroom (premium drinks and live music included) and a New Year's Day brunch. Full prepayment is required, with free cancellation up to 21 days before arrival. No price is published. See our [Kempinski The Dome page](/hotels/kempinski-hotel-the-dome-belek/).
 
-Rixos's Antalya New Year pages either would not open or still showed last year's programme on 26 November, so we have left them out. Other [Belek resorts](/hotels/?area=Belek) advertise New Year packages too. We'll add them here once we've read the dates on each hotel's own site. Before you book any New Year stay, ask:
+**Update, 10 December 2026:** Rixos Downtown Antalya and Rixos Beldibi have now published 2027 programmes, and Titanic's Lara and Belek hotels have announced their New Year acts. All of them are in our new [New Year's Eve in Antalya guide](/blog/new-years-eve-in-antalya-2026/). Other [Belek resorts](/hotels/?area=Belek) advertise New Year packages too. We'll add them here once we've read the dates on each hotel's own site. Before you book any New Year stay, ask:
 
 - whether the gala dinner is in your rate or charged extra;
 - whether there's a separate children's programme on the night;

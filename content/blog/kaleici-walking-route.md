@@ -64,7 +64,7 @@ If you have time, loop through [Karaalioğlu Park](/things-to-do/karaalioglu-par
 
 ## Stop 6: The Clock Tower and Kalekapısı
 
-Cross the old town north to the Clock Tower (Saat Kulesi), which marks the old main land gate. The municipality says Kale Kapısı was Kaleiçi's principal gate, recorded in the sieges of 1207 and 1216, and was demolished by the First World War. The tower was built in 1921 by Antalya Municipality, at the urging of migrants from İzmir, on the bastion of the old gate. It was repaired in 1930 and 1967, and its clocks are now electronic.
+Cross the old town north to the [Clock Tower](/things-to-do/antalya-clock-tower/) (Saat Kulesi), which marks the old main land gate. The municipality says Kale Kapısı was Kaleiçi's principal gate, recorded in the sieges of 1207 and 1216, and was demolished by the First World War. The tower was built in 1921 by Antalya Municipality, at the urging of migrants from İzmir, on the bastion of the old gate. It was repaired in 1930 and 1967, and its clocks are now electronic.
 
 ## Stop 7: The Yivli Minare complex
 
