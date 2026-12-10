@@ -826,5 +826,37 @@
   "images": [
    "https://cdn.website.dish.co/media/f0/5a/4894190/QUZU-Restaurant-Lounge-2-jpg.jpg"
   ]
+ },
+ "hotels/numa-port": {
+  "page": "https://numaport.com/photo-gallery/",
+  "images": [
+   "https://numaport.com/wp-content/uploads/2025/01/numa-port-home-1080px.jpg",
+   "https://numaport.com/wp-content/uploads/2025/01/numa-port-1080px.jpg",
+   "https://numaport.com/wp-content/uploads/2026/05/noa-new-1.jpg",
+   "https://numaport.com/wp-content/uploads/2026/05/noa-5.jpg",
+   "https://numaport.com/wp-content/uploads/2025/06/Noa-Rooftop-by-Numa-Port-Alanya_-27.jpg",
+   "https://numaport.com/wp-content/uploads/2025/01/standard-sea-view-1.jpg",
+   "https://numaport.com/wp-content/uploads/2024/12/deluxe-suit-room-7.jpg",
+   "https://numaport.com/wp-content/uploads/2025/01/general-14.jpg"
+  ]
+ },
+ "hotels/numa-club-side": {
+  "page": "https://numaclubside.com/swimming-pools-and-beach/",
+  "images": [
+   "https://numaclubside.com/wp-content/uploads/2026/09/main-pool-1.jpg",
+   "https://numaclubside.com/wp-content/uploads/2026/09/beach.jpg",
+   "https://numaclubside.com/wp-content/uploads/2026/09/kids-aquapark.jpg",
+   "https://numaclubside.com/wp-content/uploads/2026/09/adults-aquapark.jpg",
+   "https://numaclubside.com/wp-content/uploads/2026/09/relax-pool-1.jpg",
+   "https://numaclubside.com/wp-content/uploads/2025/01/numa-club-side-photos-129.jpg",
+   "https://numaclubside.com/wp-content/uploads/2024/12/numa-club-side-standard-room-new-2-1115x571.jpg"
+  ]
+ },
+ "restaurants/sade-lounge-alanya": {
+  "page": "https://numaport.com/dine-around/",
+  "images": [
+   "https://numaport.com/wp-content/uploads/2024/12/sade2-1.jpg",
+   "https://numaport.com/wp-content/uploads/2024/12/sade1-1.jpg"
+  ]
  }
 }
