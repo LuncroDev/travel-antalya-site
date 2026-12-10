@@ -949,5 +949,40 @@
    "/images/uploads/venue-quzu-konyaalti-1.jpg"
   ],
   "errors": []
+ },
+ "hotels/numa-port": {
+  "page": "https://numaport.com/photo-gallery/",
+  "saved": [
+   "/images/uploads/venue-numa-port-1.jpg",
+   "/images/uploads/venue-numa-port-2.jpg",
+   "/images/uploads/venue-numa-port-3.jpg",
+   "/images/uploads/venue-numa-port-4.jpg",
+   "/images/uploads/venue-numa-port-5.jpg",
+   "/images/uploads/venue-numa-port-6.jpg",
+   "/images/uploads/venue-numa-port-7.jpg",
+   "/images/uploads/venue-numa-port-8.jpg"
+  ],
+  "errors": []
+ },
+ "hotels/numa-club-side": {
+  "page": "https://numaclubside.com/swimming-pools-and-beach/",
+  "saved": [
+   "/images/uploads/venue-numa-club-side-1.jpg",
+   "/images/uploads/venue-numa-club-side-2.jpg",
+   "/images/uploads/venue-numa-club-side-3.jpg",
+   "/images/uploads/venue-numa-club-side-4.jpg",
+   "/images/uploads/venue-numa-club-side-5.jpg",
+   "/images/uploads/venue-numa-club-side-6.jpg",
+   "/images/uploads/venue-numa-club-side-7.jpg"
+  ],
+  "errors": []
+ },
+ "restaurants/sade-lounge-alanya": {
+  "page": "https://numaport.com/dine-around/",
+  "saved": [
+   "/images/uploads/venue-sade-lounge-alanya-1.jpg",
+   "/images/uploads/venue-sade-lounge-alanya-2.jpg"
+  ],
+  "errors": []
  }
 }
