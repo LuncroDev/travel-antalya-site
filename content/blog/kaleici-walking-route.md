@@ -86,7 +86,7 @@ From here, head down to the old harbour (Yat Limanı). The municipality describe
 - **The nostalgic tram is not running.** Antalya Ulaşım said on 21 July 2026 that the Nostalji tram was paused after technical faults and accidents, and that buses run the same Zerdalilik–Müze route.
 - **Start early in summer.** The route is almost entirely outdoors, so walk it before the midday heat and finish at the harbour.
 - **Wear comfortable shoes.** The route includes stairs down to the harbour.
-- **Plan a meal.** Kaleiçi has plenty of choice, from [Hasanağa](/restaurants/hasanaga-restaurant/) to [Seraser](/restaurants/seraser-fine-dining/) and [Ayar Meyhanesi](/restaurants/ayar-meyhanesi/). Browse all [Antalya restaurants](/restaurants/).
+- **Plan a meal.** Kaleiçi has plenty of choice, from [Hasanağa](/restaurants/hasanaga-restaurant/) to [Seraser](/restaurants/seraser-fine-dining/) and [Ayar Meyhanesi](/restaurants/ayar-meyhanesi/). Our guide to [where to eat in Kaleiçi](/blog/where-to-eat-in-kaleici/) compares ten old-town restaurants, or browse all [Antalya restaurants](/restaurants/).
 
 ## Where to stay for a Kaleiçi walk
 

@@ -4963,9 +4963,10 @@
  {
   "id": "commons-kaleici-old-town-antalya-turkey-26-feb-2022",
   "src": "/images/editorial/commons-kaleici-old-town-antalya-turkey-26-feb-2022.jpg",
-  "alt": "Mekan Müdavim",
-  "caption": "Mekan Müdavim",
-  "region": null,
+  "alt": "A cobbled lane in Kaleiçi between old stone houses, with a hanging sign reading Mekan Müdavim and a woman at a high table outside a bar door",
+  "caption": "A cobbled lane in Kaleiçi, Antalya's old town, February 2022",
+  "region": "muratpasa",
+  "district_slug": "muratpasa",
   "kind": "destination",
   "author": "Sharon Hahn Darlin",
   "license": "CC BY 2.0",
