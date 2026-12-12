@@ -5192,8 +5192,8 @@
  {
   "id": "commons-antalya-lara",
   "src": "/images/editorial/commons-antalya-lara.jpg",
-  "alt": "Lara falezlerden Beydağları da güneşin batışı",
-  "caption": "Lara falezlerden Beydağları da güneşin batışı",
+  "alt": "Sunset over the Bey Mountains, seen from the cliffs at Lara, Antalya",
+  "caption": "Sunset over the Bey Mountains from the Lara cliffs",
   "region": null,
   "kind": "destination",
   "author": "Haciaksoy",
@@ -5206,7 +5206,8 @@
   "height": 1200,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "district_slug": "muratpasa"
  },
  {
   "id": "commons-07580-kemerkoy-kas-antalya-turkey-panoramio",

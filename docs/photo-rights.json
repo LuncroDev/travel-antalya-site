@@ -7474,6 +7474,27 @@
       "src": "/images/uploads/venue-sade-lounge-alanya-2.jpg",
       "source_page": "https://numaport.com/dine-around/",
       "accepted_on": "2026-12-10"
+    },
+    {
+      "venue_slug": "carya-golf-club",
+      "venue_title": "Carya Golf Club",
+      "src": "/images/uploads/venue-carya-golf-club-1.jpg",
+      "source_page": "https://www.caryagolf.com/en/",
+      "accepted_on": "2026-12-12"
+    },
+    {
+      "venue_slug": "carya-golf-club",
+      "venue_title": "Carya Golf Club",
+      "src": "/images/uploads/venue-carya-golf-club-2.jpg",
+      "source_page": "https://www.caryagolf.com/en/contact/gallery/",
+      "accepted_on": "2026-12-12"
+    },
+    {
+      "venue_slug": "carya-golf-club",
+      "venue_title": "Carya Golf Club",
+      "src": "/images/uploads/venue-carya-golf-club-3.jpg",
+      "source_page": "https://www.caryagolf.com/en/contact/gallery/",
+      "accepted_on": "2026-12-12"
     }
   ]
 }

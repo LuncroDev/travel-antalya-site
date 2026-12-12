@@ -7,14 +7,17 @@ source_url: https://www.korsankalkan.com/en/korsan-meze/
 source_urls:
 - https://www.korsankalkan.com/en/korsan-meze/
 - https://www.korsankalkan.com/en/menus/
-last_checked: '2026-11-09'
-excerpt: A longstanding Kalkan restaurant overlooking the beach, with meze, lamb and seafood.
-booking_note: Book the Meze restaurant specifically, not the Fish Terrace. Check seasonal opening and the current menu; the official site also advertises takeaway and home delivery.
+- https://www.korsankalkan.com/wp-content/uploads/2026/08/Korsan-Meze-Dinner-2026-8.pdf
+last_checked: '2026-12-12'
+excerpt: "Korsan Meze, Kalkan: a beach-view meze restaurant since 1979. 2026 dinner prices (starters from ₺600, mains ₺950–1,900), no service charge."
+booking_note: "Book online or on +90 242 844 3622 and ask for Korsan Meze, not the Fish Terrace. No opening hours or winter season are published, so check it's open on your dates."
 slug: korsan-meze
 category: Turkish meze and Mediterranean
-tagline: A longstanding Kalkan restaurant overlooking the beach, with meze, lamb and seafood.
+tagline: "One of Kalkan's first restaurants, overlooking the town beach, with a daily meze tray, small plates for sharing, lamb and grills."
 source_label: Official venue information
 michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+seo_title: "Korsan Meze Kalkan: 2026 Menu Prices and Booking"
+seo_description: "Korsan Meze in Kalkan: beach-view meze and grills since 1979. Dishes and prices from the 2026 dinner menu, no service charge, booking and what to check."
 photos_official:
   - src: "/images/uploads/venue-korsan-meze-p01.webp"
   - src: "/images/uploads/venue-korsan-meze-g01.webp"
@@ -34,21 +37,36 @@ photos_official:
     alt: "Korsan Meze"
 photo_source: "https://www.korsankalkan.com/en/korsan-meze/"
 ---
-Korsan Meze was established in 1979 and occupies a beach-view position in Kalkan. Its menu spans traditional Turkish meze, lamb, kebabs, chicken, fish and vegetarian dishes.
+Korsan Meze is a Kalkan veteran. The family-run Korsan company says it opened the restaurant in **1979**, making it one of the town's first, and it still has the view that won it the spot: it looks over Kalkan's town beach. The menu is built for sharing, with a tray of the day's meze, a long list of small hot plates, and grills, lamb and fish to follow. We read Korsan's pages and its 2026 dinner menu on 12 December 2026.
 
-## Food and setting
+## The food
 
-The restaurant is part of the Korsan Kalkan group, but it is distinct from the Fish Terrace upstairs. Its broad menu and relaxed format make it a useful choice for a shared Turkish meal.
+Korsan describes its cooking as traditional Turkish meze, lamb dishes, fresh seafood and vegetarian choices, with kebabs, chicken and beef fillet too. The menu asks you to order meze and small plates for the table. The cold meze aren't printed: they come from a **daily list**, so ask what's on.
 
-## Plan your visit
+From the 2026 dinner menu (prices in Turkish lira):
 
-Book the Meze restaurant specifically, not the Fish Terrace. Check seasonal opening and the current menu; the official site also advertises takeaway and home delivery.
+- **Small hot plates:** courgette fritters (mücver) ₺600, rose-shaped börek ₺600, mini lahmacun ₺600, fried aubergine ₺630, oven-baked sucuk ₺640, fish köfte ₺690, garlic prawns ₺790, pastırma baked in paper ₺790, fried calamari ₺770, Albanian-style liver ₺830, stuffed baby squid ₺890.
+- **Lamb and grills:** lamb chops ₺1,500, Black Sea-style lamb pide ₺1,450, yoğurtlu kebab ₺1,350, grilled köfte ₺1,250, mixed grill ₺1,900.
+- **Chicken and beef:** Korsan chicken ₺1,300, chicken with prawns ₺1,390, two fillet steaks at ₺1,700.
+- **Fish:** sea bass with saffron and rakı sauce ₺1,320, sea bream with lemon ₺1,290, seafood pilaf ₺1,230, grilled jumbo prawns ₺1,690. Flathead lobster is at market price.
+- **Vegetarian:** a vegetable kebab ₺950 and a spinach pide ₺1,050, plus salads from ₺550.
 
-## Published address
+The menu says there is **no service charge** in 2026, and asks you to tell your waiter about allergies. Sides are listed without clear prices, so check before you add them. Separate menus cover breakfast, lunch, desserts and coffee, wine and cocktails.
 
-Kalkan, Atatürk Cd. No:17/A, Kaş, Antalya
+## The setting
 
-## Sources
+The restaurant sits above the town beach, and the view over the water is the point of a table here. Korsan's seafood restaurant, the [Korsan Fish Terrace](/restaurants/korsan-fish-terrace/), is a separate place with its own menu, so be clear which one you're booking.
 
-- [Source 1](https://www.korsankalkan.com/en/korsan-meze/)
-- [Source 2](https://www.korsankalkan.com/en/menus/)
+## When to go
+
+Korsan publishes no opening hours and no winter dates. Kalkan is a seasonal town and many restaurants close or shorten hours in the off season, so call before you walk down in winter. In summer, book for sunset.
+
+## Booking
+
+- **Phone:** +90 242 844 3622.
+- **Online:** the "Book a restaurant" link on Korsan's site goes to its booking page.
+- **Take-away and delivery:** Korsan also offers takeaway and home delivery, handy for villa stays.
+
+## Nearby
+
+Our [where to eat in Kalkan](/blog/where-to-eat-in-kalkan/) guide compares Korsan Meze with [Pruva Meyhane](/restaurants/pruva-meyhane-kalkan/) on the harbour and the Fish Terrace. For a day out first, see [things to do in Kalkan](/blog/things-to-do-in-kalkan/): [Kaputaş Beach](/things-to-do/kaputas-beach/) and [Patara](/things-to-do/patara-ancient-city/) are both close. To stay, browse [Kalkan hotels](/hotels/?area=Kalkan).
