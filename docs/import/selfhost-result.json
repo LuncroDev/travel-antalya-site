@@ -977,5 +977,15 @@
    "/images/uploads/venue-sade-lounge-alanya-2.jpg"
   ],
   "errors": []
+ },
+ "golf/carya-golf-club": {
+  "page": "https://www.caryagolf.com/en/contact/gallery/",
+  "saved": [
+   "/images/uploads/venue-carya-golf-club-1.jpg",
+   "/images/uploads/venue-carya-golf-club-2.jpg",
+   "/images/uploads/venue-carya-golf-club-3.jpg",
+   "/images/uploads/venue-carya-golf-club-4.jpg"
+  ],
+  "errors": []
  }
 }
