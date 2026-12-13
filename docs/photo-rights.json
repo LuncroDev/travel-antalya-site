@@ -7495,6 +7495,27 @@
       "src": "/images/uploads/venue-carya-golf-club-3.jpg",
       "source_page": "https://www.caryagolf.com/en/contact/gallery/",
       "accepted_on": "2026-12-12"
+    },
+    {
+      "venue_slug": "suc-ve-ceza-2027-01-06-konyaalti",
+      "venue_title": "Suç ve Ceza (Nazım Hikmet Kongre Merkezi)",
+      "src": "/images/uploads/event-nazim-hikmet-kongre-merkezi.webp",
+      "source_page": "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966",
+      "accepted_on": "2026-12-13"
+    },
+    {
+      "venue_slug": "carmina-burana-2026-12-24-muratpasa",
+      "venue_title": "Carmina Burana – Antalya State Opera and Ballet (December 2026)",
+      "src": "/images/uploads/venue-carmina-burana-antalya-g01.webp",
+      "source_page": "https://www.turkiyetoday.com/culture/carmina-burana-staged-in-antalya-festival-under-22-year-old-conductor-3228499",
+      "accepted_on": "2026-12-13"
+    },
+    {
+      "venue_slug": "carmina-burana-2026-12-24-muratpasa",
+      "venue_title": "Carmina Burana – Antalya State Opera and Ballet (December 2026)",
+      "src": "/images/uploads/venue-carmina-burana-antalya-g02.webp",
+      "source_page": "https://www.sanatcepte.gov.tr/etkinlik/etkinlik-detay/carmina-burana-antalya-dob",
+      "accepted_on": "2026-12-13"
     }
   ]
 }

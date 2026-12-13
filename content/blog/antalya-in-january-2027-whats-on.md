@@ -22,6 +22,7 @@ For the weather side of the question, read [is January a bad time to visit Antal
 
 | Date | What | Where |
 |---|---|---|
+| 6 January | [Suç ve Ceza](/events/suc-ve-ceza-2027-01-06-konyaalti/) (Crime and Punishment, theatre, Turkish, 20:00) | Nazım Hikmet centre, Konyaaltı |
 | 8 January | [Doğudan Batıya Senfonik Renkler](/events/dogudan-batiya-senfonik-renkler-2027-01-08-muratpasa/) (Antalya State Symphony Orchestra) | AKM, Muratpaşa |
 | 9 January | [Hastalık Hastası](/events/hastalik-hastasi-2027-01-09-konyaalti/) (theatre, Turkish) | Nazım Hikmet centre, Konyaaltı |
 | 9 January | [Doğu Demirkol](/events/dogu-demirkol-2027-01-09-muratpasa/) (stand-up, Turkish, 8+, 20:30) | AKM Aspendos Hall, Muratpaşa |

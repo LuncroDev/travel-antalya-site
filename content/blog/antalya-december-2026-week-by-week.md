@@ -51,7 +51,7 @@ Golf: the Turkish Amateur Open (10–12 December, Kaya Palazzo) and the Golf Mad
 - **21 Dec:** the start of winter, and the date GoTürkiye gives for the *nar kırma* pomegranate tradition; see [Antalya's winter citrus](/blog/finike-oranges-antalya-winter-citrus/).
 - **22 Dec:** [Özel Bir Rica](/events/ozel-bir-rica-2026-12-22-muratpasa/), theatre. Biletix lists 20:30 and iTicket 20:00, so check.
 - **23 Dec:** [Aşk Listesi](/events/ask-listesi-2026-12-23-konyaalti/), theatre, Konyaaltı, 20:00.
-- **24 Dec:** [Hamlet](/events/hamlet-2026-12-24-konyaalti/), theatre, Konyaaltı, 20:00.
+- **24 Dec:** [Hamlet](/events/hamlet-2026-12-24-konyaalti/), theatre, Konyaaltı, 20:00. [Carmina Burana](/events/carmina-burana-2026-12-24-muratpasa/), Antalya State Opera and Ballet, Haşim İşcan opera stage, 20:00 (ballet, no Turkish needed).
 - **25 Dec:** [Paptırcem](/events/paptircem-konseri-2026-12-25-muratpasa/) at Holly Stone, 21:00, and the orchestra's New Year's Special Concert.
 - **31 Dec:** New Year's Eve. Resort galas dominate; see [Christmas in Antalya](/blog/christmas-in-antalya/) for how they work. We have not confirmed a public street celebration for 2026.
 
