@@ -7516,6 +7516,20 @@
       "src": "/images/uploads/venue-carmina-burana-antalya-g02.webp",
       "source_page": "https://www.sanatcepte.gov.tr/etkinlik/etkinlik-detay/carmina-burana-antalya-dob",
       "accepted_on": "2026-12-13"
+    },
+    {
+      "venue_slug": "kurk-mantolu-madonna-2027-01-10-konyaalti",
+      "venue_title": "Kürk Mantolu Madonna (Nazım Hikmet Kongre Merkezi)",
+      "src": "/images/uploads/event-nazim-hikmet-kongre-merkezi.webp",
+      "source_page": "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966",
+      "accepted_on": "2026-12-14"
+    },
+    {
+      "venue_slug": "ozge-arslan-solo-konser-2027-01-19-muratpasa",
+      "venue_title": "Özge Arslan Solo Konser (Antalya Atatürk Kültür Merkezi)",
+      "src": "/images/uploads/event-antalya-ataturk-kultur-merkezi.webp",
+      "source_page": "https://www.petarpejcic.com/concerts/antalya",
+      "accepted_on": "2026-12-14"
     }
   ]
 }
