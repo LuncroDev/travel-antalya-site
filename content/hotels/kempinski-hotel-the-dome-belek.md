@@ -66,4 +66,4 @@ The hotel does not publish a transfer time. SunExpress's golf page puts Belek ab
 
 ## What to check for this stay
 
-Ask exactly what your rate covers: room only, luxury all-inclusive or a golf package. Confirm green fees, buggy hire and tee times in writing. The club's own pages publish different handicap limits for the Sultan and Pasha courses, so check the limit for the course you want before you travel. If you want to eat at Sofra By The Lake, check that it is open for your dates, because it opens only in summer.
+Ask exactly what your rate covers: room only, luxury all-inclusive or a golf package. Confirm green fees, buggy hire and tee times in writing. Kempinski's golf page lists different handicap limits for the Sultan and Pasha courses (the club's own site publishes none), so check the limit for the course you want before you travel. If you want to eat at Sofra By The Lake, check that it is open for your dates, because it opens only in summer.

@@ -7530,6 +7530,20 @@
       "src": "/images/uploads/event-antalya-ataturk-kultur-merkezi.webp",
       "source_page": "https://www.petarpejcic.com/concerts/antalya",
       "accepted_on": "2026-12-14"
+    },
+    {
+      "venue_slug": "attila-2026-12-22-muratpasa",
+      "venue_title": "Attila – Antalya State Opera and Ballet",
+      "src": "/images/uploads/venue-attila-2026-12-22-muratpasa-1.jpg",
+      "source_page": "https://biletinial.com/tr-tr/opera-bale/attila-antalya-dob",
+      "accepted_on": "2026-12-15"
+    },
+    {
+      "venue_slug": "romeo-juliet-2027-01-19-konyaalti",
+      "venue_title": "Romeo & Juliet (Nazım Hikmet Kongre Merkezi)",
+      "src": "/images/uploads/event-nazim-hikmet-kongre-merkezi.webp",
+      "source_page": "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966",
+      "accepted_on": "2026-12-15"
     }
   ]
 }

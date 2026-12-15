@@ -7,9 +7,9 @@ category: "Golf"
 excerpt: "Belek golf handicap limits and dress codes, club by club: certificates, maximum handicaps, soft spikes, pace of play and junior rules, checked November 2026."
 photo_id: "nobilis-golf"
 featured: false
-last_checked: "2026-11-16"
+last_checked: "2026-12-15"
 source_url: "https://nationalturkey.com/the-course/"
-source_urls: ["https://nationalturkey.com/","https://nationalturkey.com/the-course/","https://nationalturkey.com/course","https://nationalturkey.com/about/","https://nationalturkey.com/golf-academy/","https://www.caryagolf.com/en/golf/green-fees/","https://www.caryagolf.com/en/course/course-nformation/","https://www.kempinski.com/en/hotel-the-dome/golfresort/the-dome-golf-resort-belek","https://www.gloria.com.tr/en/experiences/golf/","https://www.gloria.com.tr/en/experiences/golf/courses/gloria-new-course/","https://www.gloria.com.tr/en/experiences/golf/courses/gloria-verde-course/","https://www.gloria.com.tr/en/golf-training-academy/","https://www.corneliaresort.com/EN/Cornelia-Golf-Club/prices","https://www.corneliaresort.com/EN/Cornelia-Golf-Club/about-course","https://www.cullinanlinksgolfclub.com/courses/general-information","https://www.cullinanlinksgolfclub.com/greenfee","https://www.kayahotels.com/en/oteller/kaya-palazzo-golf-club/saha-bilgileri","https://www.kayapalazzohotels.com/?p=3302"]
+source_urls: ["https://nationalturkey.com/","https://nationalturkey.com/the-course/","https://nationalturkey.com/course","https://nationalturkey.com/about/","https://nationalturkey.com/golf-academy/","https://www.caryagolf.com/en/golf/green-fees/","https://www.caryagolf.com/en/course/course-nformation/","https://www.kempinski.com/en/hotel-the-dome/golfresort/the-dome-golf-resort-belek","https://agc.com.tr/uygun-hal-ve-davranislar/?lang=en","https://www.1golf.eu/en/club/antalya-golf-club","https://www.gloria.com.tr/en/experiences/golf/","https://www.gloria.com.tr/en/experiences/golf/courses/gloria-new-course/","https://www.gloria.com.tr/en/experiences/golf/courses/gloria-verde-course/","https://www.gloria.com.tr/en/golf-training-academy/","https://www.corneliaresort.com/EN/Cornelia-Golf-Club/prices","https://www.corneliaresort.com/EN/Cornelia-Golf-Club/about-course","https://www.cullinanlinksgolfclub.com/courses/general-information","https://www.cullinanlinksgolfclub.com/greenfee","https://www.kayahotels.com/en/oteller/kaya-palazzo-golf-club/saha-bilgileri","https://www.kayapalazzohotels.com/?p=3302"]
 ---
 Belek golf handicap limits are the first thing to check before you pack your clubs. Most of the region's courses ask visitors to prove their handicap, and the maximum allowed varies from 24 to 44 depending on the club, the course and whether you're a man or a woman. Dress rules are simpler but stricter than at many home clubs: proper golf clothing, no denim and soft spikes only. We opened each club's own pages on 16 November 2026 and set out what they say, club by club, with the gaps and contradictions flagged.
 
@@ -21,14 +21,14 @@ These are the maximum handicaps each club publishes, men first, then women:
 |---|---|---|
 | National | 36 / 36 (one older page says 28 / 36) | Yes |
 | Carya | 36 / 36 | Yes |
-| Antalya Golf Club – PGA Sultan | 24 / 24 | Not stated on the page we could open |
-| Antalya Golf Club – Pasha | 28 / 36 | Not stated on the page we could open |
+| Antalya Golf Club – PGA Sultan | 24 / 24 (Kempinski; 1golf.eu says 24 / 28) | Not stated |
+| Antalya Golf Club – Pasha | 28 / 36 (Kempinski) | Not stated |
 | Gloria (Old, New and Verde) | 36 / 40 | Not stated |
 | Cornelia | 28 / 36 | Yes |
 | Cullinan Links | 36 / 44 | Yes |
 | Kaya Palazzo | 28 / 36 | Not stated |
 
-Antalya Golf Club's own website wouldn't load for us, so its two rows come from the golf page of Kempinski The Dome, the hotel next door. We couldn't recheck Montgomerie Maxx Royal, ROBINSON Nobilis, Sueno or Lykia Links today either; see the last section for what their profiles on this site recorded earlier in November.
+Antalya Golf Club's own website publishes no handicap limits (we rechecked it on 15 December 2026), so its two rows come from the golf page of Kempinski The Dome, the hotel next door. We couldn't recheck Montgomerie Maxx Royal, ROBINSON Nobilis, Sueno or Lykia Links today either; see the last section for what their profiles on this site recorded earlier in November.
 
 ## What counts as proof
 
@@ -67,7 +67,7 @@ Carya's green-fee page says a handicap certificate is required, maximum 36 for m
 
 ### Antalya Golf Club (Pasha and PGA Sultan)
 
-Kempinski's golf page gives a limit of 24 for men and women on the PGA Sultan course, and 28 for men and 36 for women on the Pasha. That makes the Sultan the strictest course in this list. The same page has a garbled line saying players with a "low" handicap can't play, which almost certainly means high. It publishes no dress code. Confirm with the club when you book. Profile: [Antalya Golf Club](/golf/antalya-golf-club/).
+Kempinski's golf page gives a limit of 24 for men and women on the PGA Sultan course, and 28 for men and 36 for women on the Pasha. That makes the Sultan the strictest course in this list. The same page has a garbled line saying players with a "low" handicap can't play, which almost certainly means high. The club's own etiquette page, which we read on 15 December 2026, sets a strict dress code: proper golf clothing with shirts tucked in, no collarless shirts, jeans or swimwear, tailored shorts only with knee-length socks or mostly white ankle socks (never short trainer socks), and soft spikes, with no trainers or tennis shoes. The club itself publishes no handicap limit, and the 1golf.eu directory gives 28 for women on the Sultan, so confirm with the club when you book. Profile: [Antalya Golf Club](/golf/antalya-golf-club/).
 
 ### Gloria Golf Club
 
