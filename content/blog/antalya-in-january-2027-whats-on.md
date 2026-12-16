@@ -36,6 +36,7 @@ For the weather side of the question, read [is January a bad time to visit Antal
 | 19 January | [Özge Arslan Solo Konser](/events/ozge-arslan-solo-konser-2027-01-19-muratpasa/) (songs, 20:00) | AKM Aspendos Hall, Muratpaşa |
 | 19 January | [Romeo & Juliet](/events/romeo-juliet-2027-01-19-konyaalti/) (Shakespeare, theatre, Turkish, 70 minutes, 20:00) | Nazım Hikmet centre, Konyaaltı |
 | 20 January | [Gökhan Türkmen](/events/gokhan-turkmen-2027-01-20-muratpasa/) concert | The Bar Kaleiçi |
+| 21 January | [Cem İşçiler: Açık Konuşuyorum](/events/cem-isciler-acik-konusuyorum-2027-01-21-muratpasa/) (stand-up, Turkish, 15+, 20:30) | Simurg Cafe, Kaleiçi |
 | 22 January | [22 Ocak Konseri](/events/22-ocak-konseri-2027-01-22-muratpasa/) (Brahms and Debussy, Antalya State Symphony Orchestra) | AKM, Muratpaşa |
 | 22 January | [Özgür Turhan: Yepyenisi](/events/ozgur-turhan-yepyenisi-2027-01-22-muratpasa/) (stand-up, 20:00) | Türkan Şoray Kültür Merkezi, Muratpaşa |
 | 23–24 January | U.S. Kids Golf local tour | Carya, Belek |

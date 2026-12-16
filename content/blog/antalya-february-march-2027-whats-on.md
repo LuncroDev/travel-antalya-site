@@ -18,6 +18,7 @@ Antalya in February and March 2027 is a quieter, cheaper city than in summer, bu
 | Date | Event | Where | Type |
 |---|---|---|---|
 | Tue 2 Feb | [Rock Sympho Show](/events/rock-sympho-show-2027-02-02-kepez/) | Mimar Sinan Kongre Merkezi | Concert |
+| Tue 2 Feb | [Sefiller](/events/sefiller-2027-02-02-konyaalti/) (Les Misérables, 20:00) | Nazım Hikmet, Konyaaltı | Theatre |
 | Wed 3 Feb | [Rammstein Symphonic Experience](/events/rammstein-symphonic-experience-2027-02-03-muratpasa/) | Türkan Şoray Kültür Merkezi | Concert |
 | Wed 3 and Thu 4 Feb | [Seçmen Lazım](/events/secmen-lazim-2027-02-04-muratpasa/) | Alanya Kültür Merkezi (3rd), Türkan Şoray (4th) | Comedy |
 | Sat 13 Feb | Bir Evlilik Müzikali | Nazım Hikmet, Konyaaltı | Musical |
@@ -56,6 +57,7 @@ Prices on the two sites differ, sometimes by several hundred lira, because each 
 
 The **Nazım Hikmet** congress and culture centre in Konyaaltı shows the year only on its 2027 dates, which makes them easy to trust. Biletinial's venue page lists:
 
+- [**Sefiller**](/events/sefiller-2027-02-02-konyaalti/) (Les Misérables), Tuesday 2 February at 20:00 — a 70-minute two-hander, from 560 ₺ on the event page.
 - **Bir Evlilik Müzikali**, Saturday 13 February (the venue page gives the date but no details yet).
 - **Fehim Paşa Konağı**, Sunday 28 February, from ₺660.
 - **Süper Patiler**, Saturday 27 March, from ₺400 — a children's show, handy for a family trip.
