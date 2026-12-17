@@ -1000,5 +1000,23 @@
    "/images/uploads/venue-cem-isciler-acik-konusuyorum-2027-01-21-muratpasa-1.jpg"
   ],
   "errors": []
+ },
+ "blog/sagalassos-day-trip-from-antalya": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sagalassos_Hadrianic_Nymphaeum_in_2012_2763.jpg",
+  "saved": [
+   "/images/uploads/venue-sagalassos-day-trip-from-antalya-1.jpg",
+   "/images/uploads/venue-sagalassos-day-trip-from-antalya-2.jpg"
+  ],
+  "errors": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Sagalassos_-_Theatre.jpg/1920px-Sagalassos_-_Theatre.jpg: 429 text/html"
+  ]
+ },
+ "things-to-do/antalya-ataturk-house-museum": {
+  "page": "https://commons.wikimedia.org/wiki/File:Antalya_Atat%C3%BCrk_M%C3%BCzesi.jpg",
+  "saved": [],
+  "errors": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Antalya_Atat%C3%BCrk_M%C3%BCzesi.jpg/1920px-Antalya_Atat%C3%BCrk_M%C3%BCzesi.jpg: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/3/3f/Antalya_Atat%C3%BCrk_M%C3%BCzesi.jpg: 429 text/html"
+  ]
  }
 }
