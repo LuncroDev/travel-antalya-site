@@ -1011,10 +1011,10 @@
  },
  "things-to-do/antalya-ataturk-house-museum": {
   "page": "https://commons.wikimedia.org/wiki/File:Antalya_Atat%C3%BCrk_M%C3%BCzesi.jpg",
-  "saved": [],
-  "errors": [
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Antalya_Atat%C3%BCrk_M%C3%BCzesi.jpg/1920px-Antalya_Atat%C3%BCrk_M%C3%BCzesi.jpg: 429 text/html",
-   "https://upload.wikimedia.org/wikipedia/commons/3/3f/Antalya_Atat%C3%BCrk_M%C3%BCzesi.jpg: 429 text/html"
-  ]
+  "saved": [
+   "/images/uploads/venue-antalya-ataturk-house-museum-1.jpg",
+   "/images/uploads/venue-antalya-ataturk-house-museum-2.jpg"
+  ],
+  "errors": []
  }
 }
