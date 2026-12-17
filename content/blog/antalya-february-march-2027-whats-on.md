@@ -21,7 +21,8 @@ Antalya in February and March 2027 is a quieter, cheaper city than in summer, bu
 | Tue 2 Feb | [Sefiller](/events/sefiller-2027-02-02-konyaalti/) (Les Misérables, 20:00) | Nazım Hikmet, Konyaaltı | Theatre |
 | Wed 3 Feb | [Rammstein Symphonic Experience](/events/rammstein-symphonic-experience-2027-02-03-muratpasa/) | Türkan Şoray Kültür Merkezi | Concert |
 | Wed 3 and Thu 4 Feb | [Seçmen Lazım](/events/secmen-lazim-2027-02-04-muratpasa/) | Alanya Kültür Merkezi (3rd), Türkan Şoray (4th) | Comedy |
-| Sat 13 Feb | Bir Evlilik Müzikali | Nazım Hikmet, Konyaaltı | Musical |
+| Tue 9 Feb | [Boeing Boeing](/events/boeing-boeing-2027-02-09-konyaalti/) (20:30) | Nazım Hikmet, Konyaaltı | Theatre |
+| Sat 13 Feb | [Bir Evlilik Müzikali](/events/bir-evlilik-muzikali-2027-02-13-konyaalti/) (20:00) | Nazım Hikmet, Konyaaltı | Musical |
 | Sat 13 Feb | [Çok Güzel Hareketler 2](/events/cok-guzel-hareketler-2-2027-02-13-muratpasa/) (15:30 and 20:30) | AKM, Muratpaşa | Comedy |
 | Sat 13 Feb | Grand Prix Antalya | Antalya | Cycling |
 | Fri 19 Feb | [Emrah Kaman: Yüksek Gelirim 2](/events/emrah-kaman-yuksek-gelirim-2-2027-02-19-muratpasa/) (21:00) | Türkan Şoray Kültür Merkezi | Comedy |
@@ -58,7 +59,8 @@ Prices on the two sites differ, sometimes by several hundred lira, because each 
 The **Nazım Hikmet** congress and culture centre in Konyaaltı shows the year only on its 2027 dates, which makes them easy to trust. Biletinial's venue page lists:
 
 - [**Sefiller**](/events/sefiller-2027-02-02-konyaalti/) (Les Misérables), Tuesday 2 February at 20:00 — a 70-minute two-hander, from 560 ₺ on the event page.
-- **Bir Evlilik Müzikali**, Saturday 13 February (the venue page gives the date but no details yet).
+- [**Boeing Boeing**](/events/boeing-boeing-2027-02-09-konyaalti/), Tuesday 9 February at 20:30 — Camoletti's airline farce in Turkish, 120 minutes, 13+, from 1,370 ₺ on the event page (checked 17 December).
+- [**Bir Evlilik Müzikali**](/events/bir-evlilik-muzikali-2027-02-13-konyaalti/), Saturday 13 February at 20:00 — Öner Ateş's 70-minute musical comedy, 12+, from 767 ₺ on the event page (checked 17 December).
 - **Fehim Paşa Konağı**, Sunday 28 February, from ₺660.
 - **Süper Patiler**, Saturday 27 March, from ₺400 — a children's show, handy for a family trip.
 

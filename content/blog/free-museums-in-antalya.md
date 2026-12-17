@@ -49,6 +49,8 @@ The ministry's own "five museums to see in Antalya" blog includes it in its shor
 
 ## The Atatürk House Museum (Işıklar Caddesi)
 
+Our [Atatürk House Museum page](/things-to-do/antalya-ataturk-house-museum/) has the full history and the ministry's conflicting hours.
+
 **What it is:** the house the people of Antalya gave to Mustafa Kemal Atatürk. Turkish Museums tells its long story: it served as a governor's office, then from 1939 as a girls' art school and institute building, passed to the Ministry of Agriculture in 1952 and to the Ministry of Culture and Tourism in 1984. It was pulled down in a zoning scheme and rebuilt by the Kepez Elektrik company, and has been the Atatürk House and Museum since **1986**.
 
 **What you see:** period newspapers, photographs and a documentary on the first floor; Atatürk's personal belongings and a coin collection from the founding of the Republic to the present on the second.
@@ -69,7 +71,7 @@ The three city museums are close together around the edge of the old town, so yo
 
 1. **Start at the Mevlevi Lodge** beside the Yivli Minaret, on Cumhuriyet Caddesi above the old harbour.
 2. **Walk down into Kaleiçi** to the Ethnography Museum in Kılınçarslan, through the lanes of our [Kaleiçi walking route](/blog/kaleici-walking-route/).
-3. **Leave the old town by [Hadrian's Gate](/things-to-do/gate-of-hadrian/)** and head east to the Atatürk House on Işıklar Caddesi.
+3. **Leave the old town by [Hadrian's Gate](/things-to-do/gate-of-hadrian/)** and walk roughly 1 km south to the [Atatürk House](/things-to-do/antalya-ataturk-house-museum/) on Işıklar Caddesi.
 
 Allow 30–45 minutes in each museum. Finish with lunch in Kaleiçi; our [Turkish breakfast guide](/blog/turkish-breakfast-in-antalya/) and [what Antalya food is known for](/blog/what-food-is-antalya-known-for-local-dishes-to-try/) suggest what to order.
 
