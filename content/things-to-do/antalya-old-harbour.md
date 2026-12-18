@@ -29,7 +29,7 @@ The harbour's own page says the inner harbour and Kaleiçi became a protected si
 
 The ministry's marina list includes **Kaleiçi Yacht Port** as a tourism-certified "docking place for yachts" with a capacity of 90. The harbour page lists, for visitors, **five meat and fish restaurants, three cafeterias**, two shops, two ATMs, paid toilets, a paid car park, park areas and an amphitheatre, plus a beach area next to [Mermerli Restaurant](/restaurants/mermerli-restaurant/). It names none of the restaurants, so neither do we.
 
-Two museums are on the harbour: the **Marine Biology Museum**, with about 500 species from Turkish seas, and the **Toy Museum**, opened in 2011 with around 3,000 toys made between 1870 and 1980. Neither page we read gives opening hours.
+Two museums are on the harbour: the **Marine Biology Museum**, with about 500 species from Turkish seas, and the [Toy Museum](/things-to-do/antalya-toy-museum/), opened in 2011 with around 3,000 toys made between the 1860s and the 1980s. The Toy Museum's own site gives 09:00–18:00, closed Mondays (checked 18 December 2026); we found no hours for the Marine Biology Museum.
 
 ## Boat trips from the old harbour
 
