@@ -1000,5 +1000,23 @@
    "/images/uploads/venue-cem-isciler-acik-konusuyorum-2027-01-21-muratpasa-1.jpg"
   ],
   "errors": []
+ },
+ "things-to-do/antalya-toy-museum": {
+  "page": "https://commons.wikimedia.org/wiki/File:Antalya_Toy_Museum_feb_2015_5552.jpg",
+  "saved": [
+   "/images/uploads/venue-antalya-toy-museum-1.jpg",
+   "/images/uploads/venue-antalya-toy-museum-2.jpg"
+  ],
+  "errors": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Antalya_Toy_Museum_5622.jpg/1920px-Antalya_Toy_Museum_5622.jpg: 429 text/html"
+  ]
+ },
+ "blog/turkish-bath-in-antalya": {
+  "page": "https://commons.wikimedia.org/wiki/File:Patara_Bath_of_Nero-Vespasian_in_2013_4719.jpg",
+  "saved": [],
+  "errors": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Patara_Bath_of_Nero-Vespasian_in_2013_4719.jpg/1920px-Patara_Bath_of_Nero-Vespasian_in_2013_4719.jpg: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Patara_Bath_of_Nero-Vespasian_in_2013_4720.jpg/1920px-Patara_Bath_of_Nero-Vespasian_in_2013_4720.jpg: 429 text/html"
+  ]
  }
 }
