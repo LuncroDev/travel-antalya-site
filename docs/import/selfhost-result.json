@@ -1007,16 +1007,14 @@
    "/images/uploads/venue-antalya-toy-museum-1.jpg",
    "/images/uploads/venue-antalya-toy-museum-2.jpg"
   ],
-  "errors": [
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Antalya_Toy_Museum_5622.jpg/1920px-Antalya_Toy_Museum_5622.jpg: 429 text/html"
-  ]
+  "errors": []
  },
  "blog/turkish-bath-in-antalya": {
   "page": "https://commons.wikimedia.org/wiki/File:Patara_Bath_of_Nero-Vespasian_in_2013_4719.jpg",
-  "saved": [],
-  "errors": [
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Patara_Bath_of_Nero-Vespasian_in_2013_4719.jpg/1920px-Patara_Bath_of_Nero-Vespasian_in_2013_4719.jpg: 429 text/html",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Patara_Bath_of_Nero-Vespasian_in_2013_4720.jpg/1920px-Patara_Bath_of_Nero-Vespasian_in_2013_4720.jpg: 429 text/html"
-  ]
+  "saved": [
+   "/images/uploads/venue-turkish-bath-in-antalya-1.jpg",
+   "/images/uploads/venue-turkish-bath-in-antalya-2.jpg"
+  ],
+  "errors": []
  }
 }
