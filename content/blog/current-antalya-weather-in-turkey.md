@@ -1,5 +1,7 @@
 ---
 title: "Current Antalya Weather, in Turkey"
+seo_title: "Antalya Weather Today: Live Air and Sea Temperature"
+seo_description: "Antalya weather right now: live air temperature, sea temperature and wind, updated automatically, with links to monthly averages."
 slug: "current-antalya-weather-in-turkey"
 date: 2026-01-06T18:10:25+03:00
 date_display: "January 6, 2026"
@@ -524,3 +526,5 @@ photo_id: "lower-duden-coast"
 <p>Antalya is a city for all seasons, but January is for the poets, the hikers, and the brave swimmers. It is a time of renewal and quiet beauty.</p>
 
 <p></p>
+
+<p>Planning ahead rather than checking today? Our <a href="/blog/antalya-weather-by-months-what-to-expect-before-you-visit/">Antalya weather by month</a> guide gives average temperatures, rain and sea temperature for every month.</p>

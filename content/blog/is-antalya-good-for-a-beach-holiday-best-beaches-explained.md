@@ -20,9 +20,11 @@ source_doc: >-
 {% raw %}
 Antalya is one of Turkey’s most famous and visited destinations, especially for travelers who love sun, sea, and sand. Often called the crown jewel of the Turkish Riviera, Antalya combines warm Mediterranean weather, crystal-clear turquoise waters, soft golden beaches, and a wide variety of coastal spots suitable for families, couples, and solo travelers. Its beaches range from lively and activity-filled areas to quiet, peaceful stretches where visitors can relax and enjoy nature. If you are planning a beach holiday and wondering whether Antalya is the right choice, this guide will give you a complete overview of what makes its beaches so special. It covers everything first-time visitors need to know, including the best locations, unique features, popular activities like swimming, sunbathing, and water sports, safety tips, accessibility, and practical advice for a comfortable and enjoyable visit. By the end of this guide, you will understand why Antalya is considered one of the world’s top beach destinations and how to make the most of its stunning coastline and unforgettable seaside experiences.
 
+For a district-by-district comparison of the main beaches, with sand or pebble, sea temperatures and how to get there, see our [Antalya beaches guide](/blog/best-beaches-in-antalya/).
+
 ## Why Antalya Is Perfect for a Beach Holiday
 
-Antalya’s location along Turkey’s southwestern coast gives it a Mediterranean climate that is perfect for a beach holiday. Summers are long, hot, and sunny, while winters are mild and comfortable. The region is famous for having more than 300 days of sunshine each year, which means even spring and autumn can be ideal for visiting the beaches. One of the biggest advantages of Antalya for a beach holiday is its variety of beaches. From long stretches of soft sand to pebble beaches with mountain views, Antalya has something for everyone. Whether you want luxury resorts, family-friendly beaches, or quiet and secluded spots, [**Antalya beaches**](https://travel-antalya.com/) offer a wide range of options. In addition to natural beauty, Antalya provides excellent infrastructure for tourists. Most beaches are easy to access, with nearby parking, restaurants, cafes, and facilities like showers and sunbeds. This convenience makes Antalya an ideal destination for those who want to enjoy a comfortable and stress-free beach holiday.
+Antalya’s location along Turkey’s southwestern coast gives it a Mediterranean climate that is perfect for a beach holiday. Summers are long, hot, and sunny, while winters are mild and comfortable. The region is famous for having more than 300 days of sunshine each year, which means even spring and autumn can be ideal for visiting the beaches. One of the biggest advantages of Antalya for a beach holiday is its variety of beaches. From long stretches of soft sand to pebble beaches with mountain views, Antalya has something for everyone. Whether you want luxury resorts, family-friendly beaches, or quiet and secluded spots, [**Antalya beaches**](/blog/best-beaches-in-antalya/) offer a wide range of options. In addition to natural beauty, Antalya provides excellent infrastructure for tourists. Most beaches are easy to access, with nearby parking, restaurants, cafes, and facilities like showers and sunbeds. This convenience makes Antalya an ideal destination for those who want to enjoy a comfortable and stress-free beach holiday.
 
 ## Lara Beach – Luxury and Comfort by the Sea
 
@@ -66,7 +68,7 @@ Antalya beaches are not just for swimming and sunbathing; they offer a wide vari
 
 **Boat Tours:** Explore hidden coves, nearby islands, and scenic waterfalls on organized boat trips. These tours often include opportunities for swimming, sunbathing, and enjoying local snacks.
 
-With these activities, [**Antalya beaches**](https://travel-antalya.com/) cater to a wide range of travelers. Whether you want adrenaline-packed adventures or family-friendly fun, the beaches provide memorable experiences beyond just relaxing in the sun.
+With these activities, [**Antalya beaches**](/blog/best-beaches-in-antalya/) cater to a wide range of travelers. Whether you want adrenaline-packed adventures or family-friendly fun, the beaches provide memorable experiences beyond just relaxing in the sun.
 
 ## Safety and Comfort at Antalya Beaches
 

@@ -16,5 +16,10 @@ module.exports = function () {
       if (m) add(m[1], lang);
     }
   }
+  // Pages whose translations live at their own local-language URLs.
+  const custom = {
+    '/blog/antalya-weather-by-months-what-to-expect-before-you-visit/': { de: '/de/wetter-antalya/', ru: '/ru/pogoda-v-antalii/' }
+  };
+  for (const [en, langs] of Object.entries(custom)) map[en] = { ...(map[en] || { en }), ...langs };
   return map;
 };

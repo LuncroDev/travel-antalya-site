@@ -1,15 +1,47 @@
 ---
 layout: base.njk
-pageTitle: "Things to Do in Antalya"
-pageDescription: "Ancient theatres, waterfalls, turquoise beaches and a walled Roman-era old town — the best things to do in Antalya, Turkey."
+pageTitle: "Things to Do in Antalya: Best Sights, Ruins and Beaches"
+pageDescription: "The best things to do in Antalya: Kaleiçi, Düden Waterfalls, Aspendos, Perge, beaches, canyons, kids' days and day trips, checked December 2026."
 pageUrl: "/things-to-do/"
 ogImage: "/images/editorial/aspendos-theatre.jpg"
 permalink: "/things-to-do/index.html"
 schema:
   "@context": "https://schema.org"
-  "@type": "CollectionPage"
-  name: "Things to Do in Antalya"
-  url: "https://travel-antalya.com/things-to-do/"
+  "@graph":
+    - "@type": "CollectionPage"
+      "@id": "https://travel-antalya.com/things-to-do/#page"
+      name: "Things to Do in Antalya"
+      description: "A guide to the best things to do in Antalya: the old town, Roman and Lycian ruins, waterfalls, canyons, beaches, family days, free sights, rainy days and day trips."
+      url: "https://travel-antalya.com/things-to-do/"
+      inLanguage: "en"
+    - "@type": "FAQPage"
+      "@id": "https://travel-antalya.com/things-to-do/#faq"
+      mainEntity:
+        - "@type": "Question"
+          name: "What is the best thing to do in Antalya?"
+          acceptedAnswer:
+            "@type": "Answer"
+            text: "Start with Kaleiçi, the walled old town. Walk in through Hadrian's Gate, follow the lanes down to the old harbour and finish at sunset in Karaalioğlu Park. For a day out, Aspendos has the best-preserved Roman theatre in Anatolia, in the Ministry of Culture and Tourism's words, and it is open."
+        - "@type": "Question"
+          name: "How many days do you need in Antalya?"
+          acceptedAnswer:
+            "@type": "Answer"
+            text: "Three days cover the old town, the Düden Waterfalls, a beach and one day among the ruins of Perge and Aspendos. With a week you can add Side, the Köprülü Canyon or Alanya, and a longer trip down the Lycian coast to Olympos, Demre or Kaş."
+        - "@type": "Question"
+          name: "Is Antalya Museum open?"
+          acceptedAnswer:
+            "@type": "Answer"
+            text: "No. The Ministry of Culture and Tourism lists Antalya Museum as closed since 16 July 2025 for a new building and the move of its collection, with no reopening date when we checked in December 2026. The Ethnography Museum and the Atatürk House Museum in the city centre are open and free."
+        - "@type": "Question"
+          name: "What can you do in Antalya in winter?"
+          acceptedAnswer:
+            "@type": "Answer"
+            text: "Winter suits walking: Kaleiçi is open streets, and Perge, Aspendos, Termessos and Phaselis all listed daily opening hours when we checked in November and December 2026. Indoors there is Antalya Aquarium, the small museums of Kaleiçi and the Damlataş and Dim caves near Alanya. The Land of Legends theme park stays open but its water park closes for the season, and the Tahtalı cable car keeps shorter winter hours."
+        - "@type": "Question"
+          name: "What are the best free things to do in Antalya?"
+          acceptedAnswer:
+            "@type": "Answer"
+            text: "Walking Kaleiçi, Hadrian's Gate and the Clock Tower, sunset in Karaalioğlu Park, the park above the Lower Düden Waterfalls, the public beaches at Lara and Konyaaltı, and the Ethnography and Atatürk House museums, which the ministry lists as free."
 eleventyExcludeFromCollections: true
 ---
 {% from 'ui.njk' import icon, pic, credit, card, pageHero, sectionHead %}
@@ -20,9 +52,9 @@ eleventyExcludeFromCollections: true
   <div class="container">
     <div class="intro-card" data-readmore>
       <div class="intro-text" id="todo-intro">
-        <p>In Antalya the possibilities go far beyond the beach. Walk a 2,000-year-old colonnaded street in <a href="/things-to-do/perge-ancient-city/">Perge</a>, hear the acoustics of <a href="/things-to-do/aspendos-theatre/">Aspendos</a>, then cool off under the <a href="/things-to-do/duden-waterfalls/">Düden Waterfalls</a> as they drop straight into the sea.</p>
-        <p>Wander the lanes of <a href="/things-to-do/kaleici-old-town/">Kaleiçi</a>, raft through <a href="/things-to-do/koprulu-canyon/">Köprülü Canyon</a>, ride the <a href="/things-to-do/tahtali-olympos-cable-car/">Tahtalı cable car</a> above the clouds or watch the eternal flames of the <a href="/things-to-do/olympos-and-the-chimaera-flames/">Chimaera</a> after dark.</p>
-        <p>Opening hours, tickets and seasonal access change — check the official source for each site before you set off.</p>
+        <p>There are more things to do in Antalya than one holiday can hold. In a single day you can walk through a Roman gate into the lanes of <a href="/things-to-do/kaleici-old-town/">Kaleiçi</a>, watch the <a href="/things-to-do/duden-waterfalls/">Düden Waterfalls</a> pour off the cliffs into the sea and swim at <a href="/things-to-do/konyaalti-beach/">Konyaaltı</a>. A short drive east stand the colonnaded street of <a href="/things-to-do/perge-ancient-city/">Perge</a> and the great theatre of <a href="/things-to-do/aspendos-theatre/">Aspendos</a>.</p>
+        <p>Further out, raft through <a href="/things-to-do/koprulu-canyon/">Köprülü Canyon</a>, ride the <a href="/things-to-do/tahtali-olympos-cable-car/">Tahtalı cable car</a> above the clouds or watch the flames of the <a href="/things-to-do/olympos-and-the-chimaera-flames/">Chimaera</a> after dark.</p>
+        <p>Browse every place below, then read <a href="#guide">our full guide</a>: the city's top 10, ancient cities, nature, beaches, kids, free days, rainy days, areas and day trips. Opening hours, tickets and seasonal access change, so check the official source for each site before you set off.</p>
       </div>
       <button type="button" class="readmore-btn" aria-expanded="false" aria-controls="todo-intro" hidden>Read more</button>
     </div>
@@ -39,6 +71,179 @@ eleventyExcludeFromCollections: true
       {{ card('/things-to-do/' + (item.data.title | slugify) + '/', ph, item.data.title, item.data.excerpt | shorten(120), item.data.category, ('Top pick' if item.data.featured else ''), '', '(max-width: 700px) 92vw, 32vw') }}
       {% endfor %}
     </div>
+  </div>
+</section>
+
+<section class="section section-sand" id="guide" aria-labelledby="guide-title">
+  <div class="container">
+    {{ sectionHead('The full guide', 'The best things to do in Antalya', '', '', 'guide-title', 'City, ruins, nature, beaches and day trips') }}
+  </div>
+  <div class="container article-layout" style="padding-bottom:0">
+    <article class="article-body prose">
+      <p>This guide starts with the best things to do in Antalya city, then moves out to the ruins, nature, beaches and day trips. Every place links to its own page, built from official sources and dated, with hours, tickets and directions. Where something is closed, we say so.</p>
+
+      <h2 id="top-10-city">Top 10 things to do in Antalya city</h2>
+      <p>You can do all ten without a car. Most are in or next to Kaleiçi, the walled old town, and the rest are a short tram, bus or taxi ride away. Our <a href="/blog/antalyakart-guide/">AntalyaKart guide</a> explains how to pay for buses and trams.</p>
+
+      <h3>In and around the old town</h3>
+      <ol>
+        <li><strong><a href="/things-to-do/kaleici-old-town/">Walk the lanes of Kaleiçi.</a></strong> The old town curls inside its horseshoe of walls and runs down the cliffs to a small harbour. The ministry counts about 3,000 tile-roofed houses inside. Follow our <a href="/blog/kaleici-walking-route/">Kaleiçi walking route</a> for one easy morning, and stop at the <a href="/things-to-do/kesik-minare/">Kesik Minare</a>, a ruin for over a century that is a working mosque again.</li>
+        <li><strong><a href="/things-to-do/gate-of-hadrian/">Pass through Hadrian's Gate.</a></strong> The municipality says this Roman triple arch went up for Emperor Hadrian's visit around AD 130. Under the main arch, look down through the clear floor at ruts worn by carts. There is no ticket office: it stands on a public street.</li>
+        <li><strong><a href="/things-to-do/antalya-clock-tower/">See the Clock Tower</a> and the <a href="/things-to-do/yivli-minaret-mosque/">Yivli Minaret</a>.</strong> The Clock Tower sits on a five-sided bastion of the old walls at Kalekapısı, where the modern city meets the old town. A few steps away, the fluted brick minaret rises about 38 metres. You see both from the street. The mosque is a place of worship, so dress modestly and avoid prayer times.</li>
+        <li><strong><a href="/things-to-do/antalya-old-harbour/">Take a boat from the old harbour.</a></strong> The city began at this semicircular harbour. A municipal regulation sets one-, two- and six-hour tours along the cliffs, and only the two- and six-hour trips include the Düden Waterfall. Buy at the official sales point and read the posted price board.</li>
+        <li><strong><a href="/things-to-do/hidirlik-tower/">Watch the sunset from Hıdırlık Tower</a> and <a href="/things-to-do/karaalioglu-park/">Karaalioğlu Park</a>.</strong> The squat tower on the cliffs began life as a Roman tomb, and a new cliff-top terrace around it opened in July 2026, according to news reports. Next door, the 1940s park's avenues end at terraces above the sea. No ticket is needed.</li>
+      </ol>
+
+      <h3>Waterfalls, beaches and the aquarium</h3>
+      <ol start="6">
+        <li><strong><a href="/things-to-do/duden-waterfalls/">See both Düden Waterfalls.</a></strong> Upper Düden is a shady park in Kepez with a ticket booth. Lower Düden drops about 40 metres off the Lara cliffs into the sea, and the park above it charges no entry.</li>
+        <li><strong><a href="/things-to-do/konyaalti-beach/">Swim at Konyaaltı Beach.</a></strong> The long pebble city beach runs west from the centre under the Beydağları mountains. The municipality describes about 7 km of shore, with free stretches and more than 30 paid beach sections. The Blue Flag bathing season runs from 15 May to 30 September.</li>
+        <li><strong><a href="/things-to-do/lara-beach/">Spend a sand day at Lara Beach.</a></strong> East of the centre, Lara has sand instead of pebbles. The public beach at its western end is free to enter and has flown the Blue Flag every year from 2019 to 2026. <a href="/things-to-do/sandland-antalya/">Sandland</a>, the sand-sculpture show beside it, opens every day of the year.</li>
+        <li><strong><a href="/things-to-do/antalya-aquarium/">Walk under the sea at Antalya Aquarium.</a></strong> Its tunnel is 131 metres long, and the Snow World hall is kept at about −5°C, with warm clothes handed out at the door. It is about 70 metres from Konyaaltı Beach. Its own pages give different hours, so check first.</li>
+      </ol>
+
+      <h3>Museums: what's open</h3>
+      <ol start="10">
+        <li><strong>Step into Kaleiçi's small museums.</strong> The <a href="/things-to-do/antalya-ethnography-museum/">Antalya Ethnography Museum</a> fills two 19th-century mansions and is free. The <a href="/things-to-do/antalya-toy-museum/">Toy Museum</a> on the harbour holds about 3,000 toys made between the 1860s and the 1980s. Add the <a href="/things-to-do/suna-inan-kirac-kaleici-museum/">Suna &amp; İnan Kıraç Kaleiçi Museum</a> and, just outside the walls, the free <a href="/things-to-do/antalya-ataturk-house-museum/">Atatürk House Museum</a>.</li>
+      </ol>
+      <p>The big <a href="/things-to-do/antalya-museum/">Antalya Museum</a> is closed. The ministry lists it as shut since 16 July 2025 for a new building and the move of its collection, and gave no reopening date when we checked in December 2026. Our guide <a href="/blog/is-antalya-museum-open/">is Antalya Museum open?</a> explains what to see instead.</p>
+
+      <h2 id="ancient-cities">Ancient cities near Antalya</h2>
+      <p>The province is thick with ruins, from the Pamphylian cities on the plain east of Antalya to Lycian tombs on the western coast. Two famous theatres are shut: the ministry says Perge's has been closed for restoration since 10 July 2024 and Side's since November 2024. Aspendos is open. If you plan several ticketed sites, read our <a href="/blog/museumpass-the-mediterranean-antalya/">MuseumPass guide</a> first, and our <a href="/blog/a-brief-history-of-antalya-from-ancient-times-to-today/">short history of Antalya</a> for the background.</p>
+
+      <h3>East of the city: Perge, Sillyon and Aspendos</h3>
+      <p><a href="/things-to-do/perge-ancient-city/">Perge</a> is 17 km east of the centre. You walk through a Hellenistic gate and down a long street with a water channel in the middle, out to one of the largest stadiums in Anatolia. Allow about two hours, and go early in summer: there is little shade.</p>
+      <p><a href="/things-to-do/aspendos-theatre/">Aspendos</a>, about 48 km east in Serik, has the theatre the ministry calls the best-preserved Roman theatre in Anatolia. The stage wall stands to its full height, and the theatre still hosts an opera and ballet festival, with its own tickets. When we checked in December 2026, Perge and Aspendos both opened 08:00–17:00, with the ticket office closing at 16:30.</p>
+      <p>Between them, <a href="/things-to-do/sillyon-ancient-city/">Sillyon</a> sits on a flat-topped hill with no ticket office or visitor centre. Below Aspendos, the <a href="/things-to-do/eurymedon-bridge/">Eurymedon Bridge</a> zigzags across the river on Roman piers. Our <a href="/blog/perge-sillyon-aspendos-day-trip/">Perge, Sillyon and Aspendos day trip</a> puts them in order.</p>
+
+      <h3>Side, a Roman port with a town on top</h3>
+      <p><a href="/things-to-do/side-ancient-city/">Side</a>, about 75 km east, is a ruined port with a living town built over it. Walk in through the ancient gate and follow the colonnaded street to two temple ruins on the edge of the sea. The <a href="/things-to-do/side-museum/">Side Museum</a> fills a Roman bath and reopened with new displays in November 2024. Our <a href="/blog/aspendos-and-side-in-one-day/">Aspendos and Side in one day</a> plan visits Aspendos first, because its ticket office shuts earlier.</p>
+
+      <h3>In the hills: Termessos, Karain and Selge</h3>
+      <p><a href="/things-to-do/termessos/">Termessos</a> sits high in Güllük Dağı National Park, around 30 km from the city. Ancient sources say its position put Alexander the Great off a siege. Fallen columns lie where they dropped and trees grow through the theatre. When we checked in November 2026 the ticket office closed at 15:30, well before the site, so start early. <a href="/things-to-do/karain-cave/">Karain Cave</a> nearby is one of the oldest places people are known to have lived in Anatolia; see our <a href="/blog/termessos-and-karain-cave-half-day-trip/">Termessos and Karain half-day trip</a>.</p>
+      <p>Inland from Side, <a href="/things-to-do/selge-ancient-city/">Selge</a> lies inside Köprülü Canyon National Park, its theatre the best-preserved building. North of the city, you can walk a stretch of Roman paving on the <a href="/things-to-do/via-sebaste-at-the-doseme-pass/">Via Sebaste at the Döşeme Pass</a>, with no gate and no café.</p>
+
+      <h3>Down the Lycian coast</h3>
+      <p>South of Kemer, <a href="/things-to-do/phaselis-ancient-city/">Phaselis</a> lies under pine trees between the bays that were once its harbours, so you can swim after the ruins. Further on, <a href="/things-to-do/olympos-and-the-chimaera-flames/">Olympos</a> fills a wooded stream valley that ends on a pebble beach, and the Chimaera flames burn on the hillside above Çıralı after dark.</p>
+      <p>At Demre, <a href="/things-to-do/myra-ancient-city/">Myra</a> has a theatre with a cliff of carved tombs behind it, and <a href="/things-to-do/st-nicholas-church-demre/">St Nicholas Church</a> was built over the bishop's tomb. It is still a church, so dress modestly. At Myra's old harbour, official pages disagree on whether the museum at <a href="/things-to-do/andriake-and-the-lycian-civilisations-museum/">Andriake</a> is open, so call ahead.</p>
+      <p>Further west, <a href="/things-to-do/patara-ancient-city/">Patara</a> was the capital of the Lycian League, and the ministry says St Nicholas was born there. <a href="/things-to-do/xanthos-ancient-city/">Xanthos</a> is on the UNESCO World Heritage List with nearby Letoon. Around Finike, the ministry lists <a href="/things-to-do/arykanda-ancient-city/">Arykanda</a> as free, and <a href="/things-to-do/limyra-ancient-city/">Limyra</a> has more than 400 rock tombs. Also look for <a href="/things-to-do/rhodiapolis-ancient-city/">Rhodiapolis</a> near Kumluca, the <a href="/things-to-do/antiphellos-ancient-theatre/">Antiphellos theatre</a> in Kaş and <a href="/things-to-do/simena-castle-in-kalekoy/">Simena Castle</a> above Kaleköy. Our <a href="/blog/lycian-rock-tombs/">Lycian rock tombs guide</a> explains what you are looking at.</p>
+
+      <h3>Alanya's castle hill</h3>
+      <p><a href="/things-to-do/alanya-castle/">Alanya Castle</a> covers the whole headland, its walls running for 6.5 km. A cable car climbs from the Damlataş area. Down by the water are the octagonal <a href="/things-to-do/alanya-red-tower-kizilkule/">Red Tower</a>, built in 1226, and the Seljuk <a href="/things-to-do/alanya-shipyard-tersane/">shipyard</a> cut into the rock. The <a href="/things-to-do/alanya-museum/">Alanya Museum</a> and the hillside ruins of <a href="/things-to-do/syedra-ancient-city/">Syedra</a> round out a stay.</p>
+
+      <h2 id="nature">Waterfalls, canyons and caves</h2>
+      <p>Behind the coast, the Taurus Mountains hold gorges, rivers and caves. For more ideas away from the sand, read <a href="/blog/what-to-do-in-antalya-besides-beaches-hidden-experiences/">what to do in Antalya besides beaches</a>.</p>
+
+      <h3>Waterfalls</h3>
+      <p>Start with the <a href="/things-to-do/duden-waterfalls/">Düden Waterfalls</a> in the city. In Aksu, <a href="/things-to-do/kursunlu-waterfall-nature-park/">Kurşunlu Waterfall Nature Park</a> has an 18-metre main fall and seven small pools in a wooded canyon, according to the ministry; it is a walk, not a swim. <a href="/things-to-do/manavgat-waterfall/">Manavgat Waterfall</a> is low but wide, the whole river sliding over a ledge about 4 metres high, a few kilometres from Manavgat town. For a long drive into the mountains, <a href="/things-to-do/ucansu-waterfall/">Uçansu Waterfall</a> in Gündoğmuş drops about 50 metres out of a cave in the rock.</p>
+
+      <h3>Canyons and rafting</h3>
+      <p><a href="/things-to-do/koprulu-canyon/">Köprülü Canyon</a> is the classic rafting day. The Antalya culture and tourism directorate says rafting is possible for about eight months a year, and beginners' trips usually start at the Roman <a href="/things-to-do/oluk-bridge/">Oluk Bridge</a>. Read our <a href="/blog/koprulu-canyon-rafting/">Köprülü Canyon rafting guide</a> before you book.</p>
+      <p>Higher up the same river, <a href="/things-to-do/tazi-canyon/">Tazı Canyon</a> is a viewpoint: sheer walls drop from the rim to a thin line of green water. Near Kemer, <a href="/things-to-do/goynuk-canyon/">Göynük Canyon</a> has cold pools and small waterfalls for a morning walk and swim.</p>
+
+      <h3>Caves and mountain villages</h3>
+      <p><a href="/things-to-do/damlatas-cave/">Damlataş Cave</a> sits at the foot of Alanya's castle hill, where Cleopatra Beach begins. <a href="/things-to-do/dim-cave/">Dim Cave</a>, in the hills east of Alanya, has a lit route to a small lake; when we checked in December 2026, its operator listed 09:00–17:00 from November to February. Our <a href="/blog/caves-in-antalya/">caves in Antalya guide</a> covers the rest. High in the Taurus, <a href="/things-to-do/ormana-village/">Ormana</a> is known for its stone-and-cedar button houses, and UN Tourism named it a Best Tourism Village in 2024.</p>
+
+      <h2 id="beaches">Beaches near Antalya</h2>
+      <p>In the city, choose <a href="/things-to-do/konyaalti-beach/">Konyaaltı</a> for pebbles and mountain views or <a href="/things-to-do/lara-beach/">Lara</a> for sand; our <a href="/blog/lara-public-beaches/">Lara public beaches guide</a> adds the cliff decks. Down the western coast, <a href="/things-to-do/cirali-beach/">Çıralı</a> is a long bay beside Olympos where sea turtles nest, and boats leave <a href="/things-to-do/adrasan-beach/">Adrasan</a> for the island of Suluada. <a href="/things-to-do/kaputas-beach/">Kaputaş</a> is the turquoise cove between Kaş and Kalkan; sources disagree on whether you pay to enter, so carry cash and a card.</p>
+      <p>East of the city, <a href="/things-to-do/cleopatra-beach/">Cleopatra Beach</a> in Alanya has two Blue Flag sections in 2026 and is free to enter. <a href="/things-to-do/koru-beach/">Koru Beach</a> in Gazipaşa has three shallow natural pools among the rocks, easy for children and nervous swimmers. Compare them all in our <a href="/blog/best-beaches-in-antalya/">best beaches in Antalya</a> guide, and read the <a href="/blog/sea-turtle-beaches-in-antalya/">sea turtle beaches guide</a> before an evening on the sand in summer.</p>
+
+      <h2 id="kids">Things to do in Antalya with kids</h2>
+      <ul>
+        <li><a href="/things-to-do/antalya-aquarium/">Antalya Aquarium</a>: sharks overhead in the tunnel, then real snow in Snow World.</li>
+        <li><a href="/things-to-do/the-land-of-legends-theme-park/">The Land of Legends</a> in Kadriye, near Belek: coasters, Nickelodeon Land and a dolphin show. Its water park is summer-only and was closed for the season when we checked on 16 December 2026. Under-12s must be with someone aged 18 or over.</li>
+        <li><a href="/things-to-do/sandland-antalya/">Sandland</a>: the museum says one ticket lets you see the sculptures twice on the same day, in daylight and again under the evening lights.</li>
+        <li>The <a href="/things-to-do/antalya-toy-museum/">Toy Museum</a> and a short boat trip from the <a href="/things-to-do/antalya-old-harbour/">old harbour</a>.</li>
+        <li>Shallow water at <a href="/things-to-do/koru-beach/">Koru Beach</a> and space to run in <a href="/things-to-do/karaalioglu-park/">Karaalioğlu Park</a>.</li>
+      </ul>
+      <p>More ideas: <a href="/blog/is-antalya-good-for-families-things-to-do-in-antalya-with-kids/">is Antalya good for families?</a>, <a href="/blog/antalya-with-kids-in-winter-2026-27/">Antalya with kids in winter</a> and <a href="/blog/childrens-shows-antalya-winter-2026-27/">children's shows this winter</a>.</p>
+
+      <h2 id="free">Free things to do in Antalya</h2>
+      <p>Some of the best days here cost nothing but bus fares:</p>
+      <ul>
+        <li>The lanes of <a href="/things-to-do/kaleici-old-town/">Kaleiçi</a>, <a href="/things-to-do/gate-of-hadrian/">Hadrian's Gate</a> and the <a href="/things-to-do/antalya-clock-tower/">Clock Tower</a>, all on public streets.</li>
+        <li>Sunset in <a href="/things-to-do/karaalioglu-park/">Karaalioğlu Park</a> by <a href="/things-to-do/hidirlik-tower/">Hıdırlık Tower</a>; we found no published fee for either.</li>
+        <li>The park above the Lower <a href="/things-to-do/duden-waterfalls/">Düden Waterfalls</a>.</li>
+        <li>The public beach at <a href="/things-to-do/lara-beach/">Lara</a> and the free stretches of <a href="/things-to-do/konyaalti-beach/">Konyaaltı</a>.</li>
+        <li>The <a href="/things-to-do/antalya-ethnography-museum/">Ethnography Museum</a> and the <a href="/things-to-do/antalya-ataturk-house-museum/">Atatürk House Museum</a>, both listed as free by the ministry.</li>
+        <li>Further out: <a href="/things-to-do/arykanda-ancient-city/">Arykanda</a>, free under the ministry's entry rules; <a href="/things-to-do/sillyon-ancient-city/">Sillyon</a> and the <a href="/things-to-do/via-sebaste-at-the-doseme-pass/">Via Sebaste</a>, which have no ticket office; and the <a href="/things-to-do/antiphellos-ancient-theatre/">Antiphellos theatre</a> in Kaş, free to wander.</li>
+      </ul>
+      <p>See also <a href="/blog/free-museums-in-antalya/">free museums in Antalya</a> and <a href="/blog/antalya-on-a-budget/">Antalya on a budget</a>.</p>
+
+      <h2 id="winter">Rainy days and winter in Antalya</h2>
+      <p>Winter is a good time for the ruins: the open-air sites have little shade, and our Perge page notes that winter mornings are cool and comfortable for walking. Our <a href="/blog/antalya-weather-by-months-what-to-expect-before-you-visit/">Antalya weather by month</a> guide shows what to expect. On a wet day, head indoors: the <a href="/things-to-do/antalya-aquarium/">aquarium</a>, the museums of Kaleiçi, the <a href="/things-to-do/side-museum/">Side Museum</a>, the <a href="/things-to-do/alanya-museum/">Alanya Museum</a> with its bronze Heracles, or the <a href="/things-to-do/damlatas-cave/">Damlataş</a> and <a href="/things-to-do/dim-cave/">Dim</a> caves.</p>
+      <p>When we checked in December 2026, the <a href="/things-to-do/tahtali-olympos-cable-car/">Tahtalı cable car</a> operator listed 09:00–15:00 from 1 November to 31 March, though other sources gave different hours, and wind can stop the line. The Land of Legends water park is closed, but the theme park stays open and runs a winter festival. <a href="/things-to-do/sandland-antalya/">Sandland</a> opens every day, though heavy rain can close it.</p>
+      <p>For more, read <a href="/blog/antalya-museums-rainy-day/">Antalya museums for a rainy day</a>, <a href="/blog/antalya-in-winter/">Antalya in winter</a>, <a href="/blog/winter-day-trips-from-antalya/">winter day trips</a> and <a href="/blog/christmas-in-antalya/">Christmas in Antalya</a>.</p>
+
+      <h2 id="by-area">Things to do by area</h2>
+      <p>If you are staying outside the city, start with the guide for your base:</p>
+      <ul>
+        <li><strong>Lara and Kundu:</strong> <a href="/blog/things-to-do-in-lara/">things to do in Lara</a> and <a href="/blog/things-to-do-in-kundu/">things to do in Kundu</a>, close to Sandland and Lower Düden.</li>
+        <li><strong>Konyaaltı:</strong> <a href="/blog/things-to-do-in-konyaalti/">things to do in Konyaaltı</a>, with the beach promenade and aquarium.</li>
+        <li><strong>Belek:</strong> <a href="/blog/things-to-do-in-belek/">things to do in Belek</a>, near The Land of Legends and Aspendos.</li>
+        <li><strong>Side and Manavgat:</strong> <a href="/blog/things-to-do-in-side/">things to do in Side</a>, <a href="/blog/things-to-do-in-manavgat/">things to do in Manavgat</a> and the <a href="/blog/manavgat-river-boat-trip/">Manavgat river boat trip</a>.</li>
+        <li><strong>Alanya:</strong> <a href="/blog/things-to-do-in-alanya/">things to do in Alanya</a> and <a href="/blog/alanya-in-a-day/">Alanya in a day</a>.</li>
+        <li><strong>Kemer:</strong> <a href="/blog/things-to-do-in-kemer/">things to do in Kemer</a> and the <a href="/blog/kemer-to-olympos-coast-road/">Kemer to Olympos coast road</a>.</li>
+        <li><strong>Kaş and Kalkan:</strong> <a href="/blog/things-to-do-in-kas/">things to do in Kaş</a>, <a href="/blog/things-to-do-in-kalkan/">things to do in Kalkan</a>, <a href="/blog/kekova-boat-trips/">Kekova boat trips</a> and <a href="/blog/diving-in-kas/">diving in Kaş</a>.</li>
+      </ul>
+
+      <h2 id="day-trips">Day trips from Antalya</h2>
+      <p>Each of these has its own route, timings and tips:</p>
+      <ul>
+        <li><a href="/blog/perge-sillyon-aspendos-day-trip/">Perge, Sillyon and Aspendos</a> and <a href="/blog/aspendos-and-side-in-one-day/">Aspendos and Side in one day</a></li>
+        <li><a href="/blog/side-day-trip-from-antalya/">Side day trip</a> and <a href="/blog/koprulu-canyon-rafting/">Köprülü Canyon rafting</a></li>
+        <li><a href="/blog/termessos-and-karain-cave-half-day-trip/">Termessos and Karain Cave</a> and <a href="/blog/sagalassos-day-trip-from-antalya/">Sagalassos</a></li>
+        <li><a href="/blog/kemer-to-olympos-coast-road/">Kemer to Olympos</a> and <a href="/blog/finike-limyra-arykanda-one-day/">Finike, Limyra and Arykanda</a></li>
+        <li><a href="/blog/myra-and-st-nicholas-church-demre/">Myra and St Nicholas Church</a>, <a href="/blog/antalya-to-kas-day-trip/">Antalya to Kaş</a> and <a href="/blog/letoon-and-xanthos-day-trip/">Letoon and Xanthos</a></li>
+        <li><a href="/blog/antalya-to-pamukkale-day-trip/">Pamukkale</a> and the <a href="/blog/elmali-and-bey-mountains-day-trip/">Elmalı and Bey Mountains</a></li>
+      </ul>
+
+      <h2 id="plan">How to plan your days</h2>
+      <p>With three days, give one to the city, one to Perge and Aspendos, and one to the coast or a canyon; our <a href="/blog/3-days-in-antalya-itinerary/">3 days in Antalya itinerary</a> sets it out. With a week, add Side, Alanya or the Lycian coast using our <a href="/blog/7-day-antalya-itinerary/">7-day Antalya itinerary</a>.</p>
+      <p>A few habits help everywhere. Go to open-air sites at opening time in summer, because most have little shade. Check the ticket office time as well as the closing time: at Perge and Aspendos it shuts 30 minutes earlier, and at Termessos earlier still. For getting in from the airport, see our <a href="/blog/antalya-airport-transfers-belek-side-kemer-kas/">airport transfers guide</a>, and for where to stay, browse <a href="/hotels/">hotels across Antalya</a>.</p>
+
+      <h2 id="faq">Things to do in Antalya: FAQ</h2>
+      <div class="faq-list">
+        <details>
+          <summary>What is the best thing to do in Antalya?</summary>
+          <p>Start with <a href="/things-to-do/kaleici-old-town/">Kaleiçi</a>, the walled old town. Walk in through Hadrian's Gate, follow the lanes down to the old harbour and finish at sunset in Karaalioğlu Park. For a day out, <a href="/things-to-do/aspendos-theatre/">Aspendos</a> has the best-preserved Roman theatre in Anatolia, in the Ministry of Culture and Tourism's words, and it is open.</p>
+        </details>
+        <details>
+          <summary>How many days do you need in Antalya?</summary>
+          <p>Three days cover the old town, the Düden Waterfalls, a beach and one day among the ruins of Perge and Aspendos. With a week you can add Side, the Köprülü Canyon or Alanya, and a longer trip down the Lycian coast to Olympos, Demre or Kaş.</p>
+        </details>
+        <details>
+          <summary>Is Antalya Museum open?</summary>
+          <p>No. The Ministry of Culture and Tourism lists <a href="/things-to-do/antalya-museum/">Antalya Museum</a> as closed since 16 July 2025 for a new building and the move of its collection, with no reopening date when we checked in December 2026. The Ethnography Museum and the Atatürk House Museum in the city centre are open and free.</p>
+        </details>
+        <details>
+          <summary>What can you do in Antalya in winter?</summary>
+          <p>Winter suits walking: Kaleiçi is open streets, and Perge, Aspendos, Termessos and Phaselis all listed daily opening hours when we checked in November and December 2026. Indoors there is Antalya Aquarium, the small museums of Kaleiçi and the Damlataş and Dim caves near Alanya. The Land of Legends theme park stays open but its water park closes for the season, and the Tahtalı cable car keeps shorter winter hours.</p>
+        </details>
+        <details>
+          <summary>What are the best free things to do in Antalya?</summary>
+          <p>Walking Kaleiçi, Hadrian's Gate and the Clock Tower, sunset in Karaalioğlu Park, the park above the Lower Düden Waterfalls, the public beaches at Lara and Konyaaltı, and the Ethnography and Atatürk House museums, which the ministry lists as free.</p>
+        </details>
+      </div>
+    </article>
+    <aside class="article-aside" aria-label="On this page">
+      <nav class="side-card toc" style="position:static" aria-label="Guide contents">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#top-10-city">Top 10 in Antalya city</a></li>
+          <li><a href="#ancient-cities">Ancient cities</a></li>
+          <li><a href="#nature">Waterfalls, canyons and caves</a></li>
+          <li><a href="#beaches">Beaches</a></li>
+          <li><a href="#kids">With kids</a></li>
+          <li><a href="#free">Free things to do</a></li>
+          <li><a href="#winter">Rainy days and winter</a></li>
+          <li><a href="#by-area">By area</a></li>
+          <li><a href="#day-trips">Day trips</a></li>
+          <li><a href="#plan">How to plan your days</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ol>
+      </nav>
+    </aside>
   </div>
 </section>
 

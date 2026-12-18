@@ -36,6 +36,15 @@ ogType: "article"
     {% if sections.length > 2 %}
     <nav class="side-card toc" style="position:static" aria-label="Contents"><h2>On this page</h2><ol>{% for s in sections %}<li><a href="#{{ s.id }}">{{ s.text }}</a></li>{% endfor %}</ol></nav>
     {% endif %}
+    {% if post.data.category == 'Weather' %}
+    <nav class="side-card" style="position:static" aria-label="Antalya weather by month">
+      <h2>Weather by month</h2>
+      <div class="side-links">
+        {% if post.data.slug != 'antalya-weather-by-months-what-to-expect-before-you-visit' %}<a href="{{ weatherCluster.hub.href }}"><strong>{{ weatherCluster.hub.label }}</strong> {{ icon('arrow-right') }}</a>{% endif %}
+        {% for m in weatherCluster.months %}{% if m.slug != post.data.slug %}<a href="{{ m.href }}">Antalya in {{ m.label }} {{ icon('arrow-right') }}</a>{% endif %}{% endfor %}
+      </div>
+    </nav>
+    {% endif %}
     <div class="side-card" style="position:static">
       <h2>Plan your trip</h2>
       <div class="side-links">

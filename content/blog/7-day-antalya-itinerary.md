@@ -12,7 +12,7 @@ source_urls: ["https://muze.gov.tr/muze-detay?SectionId=ASP01&DistId=ASP","https
 ---
 This 7-day Antalya itinerary covers the three things most people come for: the old city, the Roman ruins and the coast. It starts with four nights in Antalya city and day trips east and north, then moves west along the coast to Çıralı and Kaş for the last three nights. You can drive it in a hire car or piece it together from tours and buses. Every day links to our detailed pages, and we flag the sites that are closed or partly closed as of 10 November 2026.
 
-Before you go, read [how to get to Antalya](/blog/how-to-get-to-antalya-flights-airport-transport-options/) and check the [best time to visit](/blog/what-is-the-best-time-to-visit-antalya-for-ideal-weather/). Spring and autumn suit this plan best, because it involves a lot of walking on open ruins.
+Before you go, read [how to get to Antalya](/blog/how-to-get-to-antalya-flights-airport-transport-options/) and check the [best time to visit](/blog/what-is-the-best-time-to-visit-antalya-for-ideal-weather/). Spring and autumn suit this plan best, because it involves a lot of walking on open ruins. Short on time? Our [3-day Antalya itinerary](/blog/3-days-in-antalya-itinerary/) fits the highlights into a long weekend.
 
 ## The week at a glance
 

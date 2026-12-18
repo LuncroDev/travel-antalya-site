@@ -6,87 +6,134 @@ category: "Weather"
 cover: "/images/photos/coastal-extra-1.jpg"
 featured: true
 photo_id: "konyaalti-coast"
-title: "Antalya Weather by Month: What to Expect Before You Visit"
-excerpt: "Antalya weather by month, including January: typical temperatures, rain, sea warmth and sunshine to help you choose when to visit."
+title: "Antalya Weather by Month: Temperatures, Rain and Sea"
+seo_title: "Antalya Weather by Month: Temperature, Rain and Sea"
+seo_description: "Antalya weather month by month: average highs and lows, rainy days, sunshine and sea temperature from Turkey's weather service, plus the best month for each trip."
+excerpt: "Antalya weather by month: average temperatures, rain, sunshine and sea temperature from official data, and what each month is good for."
+last_checked: "2026-12-18"
+source_urls: ["https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA","https://mgm.gov.tr/FILES/resmi-istatistikler/denizSuyu/2025-Akdeniz.pdf","https://www.olymposteleferik.com/"]
 ---
-<p>Antalya is one of Turkey’s most popular and beautiful travel destinations. Located on the southern coast of the country along the Mediterranean Sea, Antalya attracts millions of visitors every year. Travelers come here for its long beaches, ancient ruins, luxury resorts, nature parks, and relaxed lifestyle. However, one of the most important things people want to know before planning their trip is the <a href="https://travel-antalya.com/"><strong>weather in Antalya</strong></a> throughout the year. Understanding Antalya weather by month helps travelers choose the right time to visit based on their plans. Some visitors want hot sunny days for swimming and beach holidays. Others prefer cooler temperatures for sightseeing, walking through old cities, hiking, or exploring historical places. Antalya offers all of this, but the experience changes depending on the season.</p>
+Antalya weather follows a simple Mediterranean pattern: long, hot, almost rainless summers and mild, wet winters. The city gets over 11 hours of sunshine a day in July and still around 5 in January. What changes most through the year is rain, sea temperature and heat, and those decide whether a month suits a beach holiday, a ruins-and-old-town trip or a quiet winter break.
 
-<p>This guide explains the weather in Antalya month by month in very simple and easy language. It is written to help real travelers understand how the climate feels, what activities suit each month, and how to plan a comfortable and enjoyable trip.</p>
+This guide gives Antalya's weather month by month, using the official climate statistics of the Turkish State Meteorological Service (MGM) for the Antalya station, plus MGM's average sea temperatures for Turkey's Mediterranean coast. Each month links to our longer guide for that month. If you want today's temperature instead, see [Antalya weather today](/blog/current-antalya-weather-in-turkey/).
 
-<h2 class="wp-block-heading"><strong>Understanding Antalya’s Climate</strong></h2>
+## Antalya weather at a glance
 
-<p>Antalya has a Mediterranean climate, which is known for hot, dry summers and mild, wet winters, which is typical of cities along the Mediterranean coast. This climate makes Antalya suitable for travel almost all year, as the city enjoys a high number of sunny days annually. Summers are long, bright, and mostly rain-free, perfect for beach activities and outdoor sightseeing, while winters are short and mild, with occasional rainfall but very little chance of extreme cold. Snowfall is extremely rare in coastal Antalya, although the nearby Taurus Mountains to the north often receive snow during winter. This creates a unique and beautiful contrast, allowing visitors to enjoy pleasant weather in the city while seeing snow-capped mountains in the distance. Because of this balanced and comfortable climate, Antalya is considered a year-round travel destination. However, each month brings its atmosphere and opportunities, which is why understanding the monthly weather patterns is key to planning your trip and making the most of your visit.</p>
+Average daytime high, night-time low, rainy days, total rain, sunshine and sea temperature, month by month.
 
-<h2 class="wp-block-heading"><strong>Antalya Weather in January</strong></h2>
+| Month | High °C | Low °C | Rainy days | Rain (mm) | Sun (h/day) | Sea °C | Month guide |
+|---|---|---|---|---|---|---|---|
+| January | 15.0 | 6.1 | 12 | 226 | 4.9 | 16.7 | [January](/blog/is-january-a-bad-time-to-visit-antalya-weather-explained-honestly/) |
+| February | 15.6 | 6.4 | 10 | 148 | 5.7 | 16.0 | [February](/blog/what-is-antalya-weather-really-like-in-february/) |
+| March | 18.0 | 8.1 | 9 | 91 | 6.7 | 16.6 | [March](/blog/antalya-weather-in-march-can-you-enjoy-the-city-yet/) |
+| April | 21.4 | 11.3 | 6 | 49 | 7.9 | 18.1 | [April](/blog/is-antalya-weather-good-in-april-for-a-holiday-or-too-risky/) |
+| May | 25.7 | 15.3 | 5 | 33 | 9.7 | 20.8 | [May](/blog/is-may-one-of-the-best-months-for-antalya-weather/) |
+| June | 30.8 | 19.7 | 3 | 11 | 11.1 | 23.9 | [June](/blog/antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/) |
+| July | 34.2 | 22.9 | 0.5 | 5 | 11.7 | 26.7 | [July](/blog/how-extreme-is-antalya-weather-in-july-for-tourists/) |
+| August | 34.1 | 22.9 | 0.5 | 4 | 11.1 | 28.1 | [August](/blog/antalya-weather-in-august-can-you-still-enjoy-outdoor-activities/) |
+| September | 31.2 | 19.6 | 2 | 17 | 9.7 | 27.0 | [September](/blog/is-september-the-sweet-spot-for-antalya-weather/) |
+| October | 26.6 | 15.4 | 5 | 71 | 7.8 | 24.6 | [October](/blog/antalya-weather-in-october-summer-feel-or-start-of-autumn/) |
+| November | 21.4 | 10.9 | 7 | 128 | 6.3 | 21.4 | [November](/blog/is-antalya-weather-pleasant-in-november-or-already-winter/) |
+| December | 16.7 | 7.7 | 12 | 251 | 4.8 | 18.5 | [December](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/) |
 
-<p>January is the coldest month in Antalya, but the weather is still comfortable compared to many European destinations. Average daytime temperatures usually range between 14°C and 16°C, while nighttime temperatures can fall to 6°C or 8°C. Rainfall is more common in January than in other months. Rain usually comes in short periods rather than lasting all day. Many days still have sunshine, especially in the afternoons. The sea temperature is low, so swimming is not popular. However, January is a great month for sightseeing. Popular attractions like ancient cities, museums, old town areas, and natural parks are quiet and peaceful. Hotel prices are lower, and the city feels relaxed.</p>
+Air temperatures, rainy days, rain and sunshine are MGM's long-term figures for the Antalya station (1930–2025). Sea temperatures are MGM's monthly averages for Turkey's Mediterranean coast (1970–2025), so the water at a given beach can be a degree or two off. These are averages. A single week can be warmer, colder or wetter.
 
-<p>January is ideal for travelers who prefer calm trips, cultural exploration, and cooler weather without crowds.</p>
+## Antalya's climate in short
 
-<h2 class="wp-block-heading"><strong>Antalya Weather in February</strong></h2>
+- **Summer (June to August):** hot and dry. Average highs pass 34°C in July and August, and it hardly rains at all. MGM's record for the city is 45.0°C, set in July.
+- **Autumn (September to November):** the sea stays warm long after the air cools. September is still summer, October brings the first rain, and November turns wet.
+- **Winter (December to February):** mild by European standards, with highs around 15–17°C, but this is the rainy season. December and January each average about 12 rainy days and over 220 mm of rain.
+- **Spring (March to May):** rain fades, days lengthen and the sea warms slowly. May is the first month most people would call beach weather.
 
-<p>February weather in Antalya is very similar to January but slightly warmer. Daytime temperatures usually range between 15°C and 17°C, making outdoor walks more comfortable. Rainfall is still possible, but sunny days are frequent. The city starts to feel brighter as daylight hours slowly increase. Nature also begins to show early signs of spring, especially toward the end of the month. February is perfect for city walks, visiting historical sites, and enjoying local Turkish food without busy tourist areas. Crowds remain low, and accommodation prices are still affordable. If you want mild weather, Antalya conditions, and a peaceful travel experience, February is a good option.</p>
+Frost and snow are rare in the city itself, though MGM has recorded a low of −4.6°C in February. The Taurus Mountains behind the coast are a different world in winter: the ski slopes at Saklıkent sit above the city, and our [Saklıkent ski day trip](/blog/saklikent-ski-day-trip-from-antalya/) explains how to get there.
 
-<h2 class="wp-block-heading"><strong>Antalya Weather in March</strong></h2>
+## Winter: December, January and February
 
-<p>March marks the beginning of spring in Antalya. The weather becomes warmer, and the city starts to look greener and fresher. Average daytime temperatures range between 18°C and 20°C, while evenings remain cool. Rainfall decreases compared to winter months, and sunny days become more frequent. Flowers start to bloom, and parks become more colorful. The sea remains cool, but beach walks become enjoyable. Some visitors also start light outdoor activities like cycling, hiking, and sightseeing tours.</p>
+### Antalya weather in December
 
-<p>March is ideal for travelers who enjoy fresh air, mild temperatures, and natural beauty without summer heat.</p>
+December is the wettest month of the year in Antalya, with about 251 mm of rain over 12 days on average. Days are still mild, with an average high of 16.7°C and a low of 7.7°C, and the sea is warmer than the air at about 18.5°C. Rain tends to come in heavy bursts with clear days in between. It is a good month for the old town, museums and ruins without crowds, as long as you plan an indoor option. Read more in [Antalya weather in December](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/) and our guide to [Antalya in winter](/blog/antalya-in-winter/).
 
-<h2 class="wp-block-heading"><strong>Antalya Weather in April</strong></h2>
+### Antalya weather in January
 
-<p>April is one of the most comfortable months in Antalya. Daytime temperatures usually range between 20°C and 23°C, creating very pleasant conditions for most travelers. Rain is minimal, and sunshine becomes more consistent. Landscapes look green and lively, making April a beautiful month for photography and outdoor exploration. The sea is still slightly cool at the beginning of April, but many visitors begin swimming by the end of the month. Outdoor cafes, beach walks, and cultural events become more active.</p>
+January is Antalya's coldest month. The average temperature is 10.1°C, with highs of about 15°C and lows of about 6°C, and the sea is around 16.7°C. Expect rain on about 12 days and about 5 hours of sunshine a day. A bright January afternoon is very pleasant for walking around [Kaleiçi](/things-to-do/kaleici-old-town/) or climbing the ruins of [Termessos](/things-to-do/termessos/), but you will want a warm layer at night. More in [Antalya weather in January](/blog/is-january-a-bad-time-to-visit-antalya-weather-explained-honestly/).
 
-<p>April is perfect for sightseeing, outdoor adventures, and relaxed holidays without high temperatures.</p>
+### Antalya weather in February
 
-<h2 class="wp-block-heading"><strong>Antalya Weather in May</strong></h2>
+February is a little warmer and drier than January, with highs around 15.6°C, lows around 6.4°C and about 10 rainy days. The sea is at its coolest, around 16°C, so swimming is only for the brave. Winter rain feeds the waterfalls, which makes this a good time to see [Düden](/things-to-do/duden-waterfalls/) and [Kurşunlu](/things-to-do/kursunlu-waterfall-nature-park/) in full flow. More in [Antalya weather in February](/blog/what-is-antalya-weather-really-like-in-february/).
 
-<p>May is often considered one of the best months to visit Antalya. The weather becomes warmer, with daytime temperatures ranging between 24°C and 27°C. The sea becomes comfortable for swimming, and beaches start to feel lively. Rainfall is very low, and sunshine is strong but not uncomfortable. Evenings are warm and pleasant, making outdoor dining enjoyable. Tourist crowds are moderate compared to summer months, and prices are often better than peak season. Whether you want beach time, historical tours, or nature trips, May offers excellent <a href="https://travel-antalya.com/"><strong>weather in Antalya</strong></a> conditions.</p>
+## Spring: March, April and May
 
-<h2 class="wp-block-heading"><strong>Antalya Weather in June</strong></h2>
+### Antalya weather in March
 
-<p>June marks the beginning of summer in Antalya. Daytime temperatures rise to around 30°C, and humidity begins to increase slightly. Rainfall is almost nonexistent, and sunshine dominates most days. The sea becomes warm and inviting, making swimming and water sports very popular. June is a great month for beach lovers who want summer weather without the extreme heat of July and August. Outdoor activities are best planned in the morning or late afternoon.</p>
+March is the turning point. Highs climb to about 18°C, rain drops to about 91 mm over 9 days, and sunshine rises to almost 7 hours a day. The sea is still cool at about 16.6°C. It is a lovely month for walking and sightseeing, and for the Roman cities of [Perge](/things-to-do/perge-ancient-city/) and [Aspendos](/things-to-do/aspendos-theatre/) before the heat arrives. More in [Antalya weather in March](/blog/antalya-weather-in-march-can-you-enjoy-the-city-yet/).
 
-<h2 class="wp-block-heading"><strong>Antalya Weather in July</strong></h2>
+### Antalya weather in April
 
-<p>July is one of the hottest months in Antalya. Daytime temperatures often reach 34°C to 36°C, and nights remain warm. The sea is warm, making it ideal for swimming, boat tours, and water activities. However, the midday sun can be strong, and sightseeing during peak hours may feel uncomfortable. Many travelers choose resort stays in July, enjoying pools, beaches, and indoor facilities during the hottest parts of the day.</p>
+April brings real spring weather: highs of about 21°C, lows of about 11°C, around 6 rainy days and 8 hours of sun. The sea warms to about 18°C, which most people still find cold. April suits hiking, sightseeing and long days out, such as the coast road to [Phaselis](/things-to-do/phaselis-ancient-city/) and [Olympos](/things-to-do/olympos-and-the-chimaera-flames/). More in [Antalya weather in April](/blog/is-antalya-weather-good-in-april-for-a-holiday-or-too-risky/).
 
-<p>July is best for visitors who enjoy true summer weather and beach-focused holidays.</p>
+### Antalya weather in May
 
-<h2 class="wp-block-heading"><strong>Antalya Weather in August</strong></h2>
+May is one of the best months to visit. Highs reach about 25.7°C, rain falls on only about 5 days, and the sea warms to about 21°C, so the beach season begins. Sunshine averages almost 10 hours a day. It is warm enough for [Konyaaltı Beach](/things-to-do/konyaalti-beach/) and still comfortable for ruins. More in [Antalya weather in May](/blog/is-may-one-of-the-best-months-for-antalya-weather/).
 
-<p>August is usually the hottest month in Antalya. Temperatures can exceed 36°C, especially during heatwaves. Humidity levels are higher, and the sun is strong. The sea remains warm, and beaches are busy with both local and international tourists. Outdoor activities are best planned early in the morning or in the evening. August is perfect for travelers who want a full summer vacation experience, but it may not be suitable for people who are sensitive to heat.</p>
+## Summer: June, July and August
 
-<h2 class="wp-block-heading"><strong>Antalya Weather in September</strong></h2>
+### Antalya weather in June
 
-<p>September is one of the most pleasant months in Antalya. Daytime temperatures slowly drop to around 30°C to 32°C, while evenings become cooler and more comfortable. The sea remains warm, but humidity decreases, making the weather feel better overall. Tourist crowds begin to reduce, and prices often become more reasonable. September offers excellent weather in Antalya conditions for both beach relaxation and sightseeing.</p>
+June is full summer. The average high is about 30.8°C, rain is rare (about 11 mm in the month), and the sea reaches about 24°C. Days are long, with 11 hours of sunshine. Plan sightseeing for the morning and evening and keep the middle of the day for the beach or the pool. More in [Antalya weather in June](/blog/antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/).
 
-<h2 class="wp-block-heading"><strong>Antalya Weather in October</strong></h2>
+### Antalya weather in July
 
-<p>October brings mild and comfortable weather to Antalya. Daytime temperatures usually range between 25°C and 28°C, and evenings feel fresh. The sea stays warm enough for swimming, especially in early October. Rainfall remains low, and sunny days are common.</p>
+July is the hottest month, with an average high of 34.2°C and nights that stay around 23°C. It rains on average on less than one day. The sea is about 26.7°C. Heat is the main thing to plan around: start early, wear a hat, drink plenty of water, and save open ruins for early morning. Cooler options include rafting in [Köprülü Canyon](/things-to-do/koprulu-canyon/) and the summit of the [Tahtalı cable car](/things-to-do/tahtali-olympos-cable-car/). More in [Antalya weather in July](/blog/how-extreme-is-antalya-weather-in-july-for-tourists/).
 
-<p>October is ideal for outdoor activities, cultural tours, hiking, and relaxed vacations without summer heat.</p>
+### Antalya weather in August
 
-<h2 class="wp-block-heading"><strong>Antalya Weather in November</strong></h2>
+August is as hot as July, with highs around 34.1°C, and the sea is at its warmest of the year at about 28°C. It is the peak month for beach holidays and the busiest on the coast. More in [Antalya weather in August](/blog/antalya-weather-in-august-can-you-still-enjoy-outdoor-activities/) and our [Antalya beaches guide](/blog/best-beaches-in-antalya/).
 
-<p>November in Antalya marks the transition from autumn to winter, bringing slightly cooler temperatures and a calmer atmosphere. Daytime temperatures usually range from 20°C to 23°C, while nights become noticeably cooler, so packing a light jacket or sweater is a good idea. Rainfall starts to increase compared to the previous months, but many days are still bright and sunny, making it comfortable for outdoor activities. While swimming becomes less popular, sightseeing, exploring historical sites, and nature walks remain very enjoyable. November is an ideal choice for travelers who prefer quiet trips, mild weather, and fewer tourists, offering a peaceful experience without the summer crowds and with plenty of opportunities to enjoy Antalya’s natural beauty and cultural attractions.</p>
+## Autumn: September, October and November
 
-<h2 class="wp-block-heading"><strong>Antalya Weather in December</strong></h2>
+### Antalya weather in September
 
-<p>December in Antalya is mild compared to many other winter destinations, making it a comfortable time to visit for those who prefer cooler but not freezing weather. Daytime temperatures usually range between 15°C and 17°C, while evenings can feel a bit cooler, so bringing a light jacket or sweater is recommended. Rain is more frequent during this month, but cold weather is rare, and snowfall in the city center is extremely unlikely. December is an excellent time for cultural exploration, visiting museums, enjoying quiet strolls through the old town, and relaxing holidays without the crowds. It is also a budget-friendly travel period, as accommodation and flights are often less expensive than in the busy summer months, making it ideal for travelers seeking a peaceful and economical winter getaway.</p>
+September is many people's favourite month. Highs ease to about 31°C, rain is still rare, and the sea is at about 27°C, almost as warm as in August. Evenings become comfortable for eating out in the old town. More in [Antalya weather in September](/blog/is-september-the-sweet-spot-for-antalya-weather/).
 
-<h2 class="wp-block-heading"><strong>Best Time to Visit Antalya Based on Weather</strong></h2>
+### Antalya weather in October
 
-<p>The best time to visit Antalya depends on the type of experience you are looking for. If you love sunny days, swimming, and relaxing by the sea, the summer months from June to September are the most popular. During this period, Antalya enjoys hot weather, clear skies, and a lively holiday atmosphere, although July and August can be very hot and crowded. Travelers who prefer more comfortable temperatures often choose spring and autumn, especially April, May, October, and November. These months offer pleasant weather, fewer tourists, and are perfect for sightseeing, boat trips, exploring the old town, or enjoying outdoor activities without the summer crowds. The winter months, from December to February, are cooler and quieter, making them ideal for cultural visits, museums, relaxing strolls, and a calm, budget-friendly vacation. No matter when you visit, Antalya has something to offer for every type of traveler, from beach lovers to history enthusiasts.</p>
+October still feels like summer for much of the month. Highs average about 26.6°C, and the sea stays warm at about 24.6°C, so swimming is easy. The first autumn storms arrive, with about 71 mm of rain over 5 days. It is a good month to combine the beach with day trips. More in [Antalya weather in October](/blog/antalya-weather-in-october-summer-feel-or-start-of-autumn/).
 
-<h2 class="wp-block-heading"><strong>How Weather Conditions in Antalya Affect Travel Planning</strong></h2>
+### Antalya weather in November
 
-<p>Weather conditions in Antalya have a strong effect on <a href="https://travel-antalya.com/#"><strong>travel planning</strong></a> and can shape the entire holiday experience. Knowing what the weather is like during different months helps travelers make better decisions before booking their trip. For example, people planning a beach holiday need warm temperatures and calm sea conditions, while those interested in sightseeing or outdoor tours may prefer cooler and more comfortable weather. Weather also affects hotel choices, as many travelers look for resorts with pools and air-conditioning in summer, while cozy hotels closer to the city center are preferred in cooler months. Monthly weather information helps travelers plan daily activities such as boat trips, hiking, shopping, and visiting historical places without facing extreme heat or unexpected rain. Understanding the climate also makes packing easier, as visitors can bring suitable clothes, sunscreen, light jackets, or comfortable walking shoes based on the season. In addition, weather awareness helps travelers choose the best travel dates to avoid peak crowds, heat waves, or travel discomfort. Just like accurate data is important for planning in business and other industries, reliable weather information helps travelers plan smartly, save time and money, and enjoy a safer, more comfortable, and well-organized trip to Antalya.</p>
+November is the bridge into winter. Highs fall to about 21°C and lows to about 11°C, rain rises to about 128 mm over 7 days, and sunshine drops to about 6 hours a day. The sea, at about 21°C, is still warmer than in May. Some hardy swimmers keep going. More in [Antalya weather in November](/blog/is-antalya-weather-pleasant-in-november-or-already-winter/).
 
-<h2 class="wp-block-heading"><strong>What to Pack Based on Antalya Weather</strong></h2>
+## The best month for your trip
 
-<p>Packing for Antalya, Turkey, depends on the season, as the weather changes throughout the year. In summer (June–August), it is hot and sunny, so bring light and breathable clothes, shorts, T-shirts, sundresses, and swimwear, along with sunglasses, sunscreen, a hat, and sandals. In spring (March–May) and autumn (September–November), days are warm, but evenings can be cool, so pack light jackets or sweaters, along with comfortable walking shoes and a small umbrella or raincoat for occasional showers. During winter (December–February), the weather is mild but rainy, with temperatures around 10–18 °C, so bring warm layers, a waterproof jacket, and comfortable shoes. No matter the season, it’s also wise to pack travel essentials like chargers, a reusable water bottle, and modest clothing if visiting religious sites.</p>
+- **For a beach holiday:** June to September, when the sea is 24–28°C. Late May and October are warm enough for most swimmers. See [Antalya beach weather](/blog/antalya-beach-weather-which-months-are-best-for-sea-sun/).
+- **For sightseeing and ruins:** April, May, late September and October, when it is warm but not hot.
+- **For hiking:** March to May and October to November.
+- **For a quiet, mild break:** November to March, with rain gear. Swimming is possible for some; read [Can you swim in Antalya in winter?](/blog/can-you-swim-in-antalya-in-winter-weather-sea-temperature-guide/)
 
-<h2 class="wp-block-heading"><strong>Conclusion: Is Antalya Worth Visiting All Year?</strong></h2>
+Our full guide to the [best time to visit Antalya](/blog/what-is-the-best-time-to-visit-antalya-for-ideal-weather/) weighs weather against crowds and events. For packing, see [what to wear in Antalya by month](/blog/what-to-wear-in-antalya-in-different-months-weather-based-guide/), and for day length, [sunrise and sunset times by month](/blog/sunrise-sunset-daylight-hours-antalya/).
 
-<p>Antalya is a wonderful destination that can be enjoyed almost any time of the year. Its Mediterranean climate offers hot, sunny summers, mild and pleasant winters, and plenty of beautiful days for sightseeing, beach visits, or outdoor activities. Understanding <a href="https://travel-antalya.com/"><strong>Antalya’s weather</strong></a> month by month helps travelers plan their trip more effectively, pack the right clothing, and make the most of every day without worry or last-minute surprises. Whether you are looking for long, sunny beach days, comfortable weather for exploring historical sites, or a peaceful off-season visit with fewer crowds, Antalya has something for everyone. By knowing what to expect from the weather, you can choose the perfect time to visit, enjoy all the natural beauty, cultural experiences, and vibrant city life, and experience one of Turkey’s most stunning destinations with confidence, comfort, and ease.</p>
+## Weather in the mountains
+
+The figures above are for the coast. Up in the Taurus Mountains it is much colder. The Tahtalı cable car climbs to 2,365 m, and its operator runs shorter winter hours, 09:00–15:00 from 1 November to 31 March when we checked in December 2026. Pack a jacket for the summit in any month, and check the [Tahtalı cable car page](/things-to-do/tahtali-olympos-cable-car/) before you go.
+
+## Planning with the weather
+
+Whatever the month, Antalya has plenty to do. Our guide to [things to do in Antalya](/things-to-do/) sorts sights by type, including rainy-day options, and the [3-day](/blog/3-days-in-antalya-itinerary/) and [7-day](/blog/7-day-antalya-itinerary/) itineraries show how to fit them into a trip.
+
+## Frequently asked questions
+
+### What is the hottest month in Antalya?
+
+July, closely followed by August. MGM's long-term average high is 34.2°C in July and 34.1°C in August, and the record is 45.0°C.
+
+### What is the coldest month in Antalya?
+
+January, with an average temperature of 10.1°C, average highs around 15°C and lows around 6°C.
+
+### Which month has the most rain in Antalya?
+
+December, with about 251 mm on average, followed by January with about 226 mm. July and August average about 5 mm each.
+
+### When is the sea warm enough to swim in Antalya?
+
+For most people, from late May to early November, when MGM's average Mediterranean sea temperature is above 21°C. It peaks at about 28°C in August.

@@ -34,6 +34,7 @@ module.exports = {
     footer: [
       { head: 'Entdecken', links: [
         { label: 'Sehenswürdigkeiten', href: '/de/things-to-do/' },
+        { label: 'Wetter in Antalya', href: '/de/wetter-antalya/' },
         { label: 'Karte', href: '/map/' },
         { label: 'Reiseziele', href: '/destinations/' },
         { label: 'Veranstaltungen', href: '/events/' },
@@ -106,6 +107,7 @@ module.exports = {
     footer: [
       { head: 'Что посмотреть', links: [
         { label: 'Достопримечательности', href: '/ru/things-to-do/' },
+        { label: 'Погода в Анталии', href: '/ru/pogoda-v-antalii/' },
         { label: 'Карта', href: '/map/' },
         { label: 'Направления', href: '/destinations/' },
         { label: 'События', href: '/events/' },

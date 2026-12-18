@@ -1,0 +1,178 @@
+---
+layout: base.njk
+lang: de
+translationOf: "/blog/antalya-weather-by-months-what-to-expect-before-you-visit/"
+permalink: /de/wetter-antalya/index.html
+pageTitle: "Wetter Antalya: Klima, Temperaturen und Meer nach Monaten"
+pageDescription: "Wetter in Antalya Monat für Monat: Temperaturen, Regentage, Sonnenstunden und Meerestemperatur nach Daten des MGM, plus der beste Monat für Ihre Reise."
+ogImage: "/images/photos/coastal-extra-1.jpg"
+eleventyExcludeFromCollections: true
+schema:
+  "@context": "https://schema.org"
+  "@type": "Article"
+  headline: "Wetter in Antalya: das Klima Monat für Monat"
+  description: "Durchschnittliche Temperaturen, Regentage, Sonnenstunden und Meerestemperatur in Antalya für jeden Monat, nach Daten des Türkischen Staatlichen Wetterdienstes (MGM)."
+  inLanguage: "de"
+  url: "https://travel-antalya.com/de/wetter-antalya/"
+  image: "https://travel-antalya.com/images/photos/coastal-extra-1.jpg"
+  datePublished: "2026-12-18"
+  dateModified: "2026-12-18"
+  author:
+    "@type": "Organization"
+    name: "Travel Antalya"
+    url: "https://travel-antalya.com/"
+  publisher:
+    "@type": "Organization"
+    name: "Travel Antalya"
+    url: "https://travel-antalya.com/"
+---
+{% from 'ui.njk' import icon, pic, credit, wave %}
+{% set L = i18n.de %}
+{% set ph = editorialPhotos | photoById('konyaalti-coast') %}
+{% set monate = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'] %}
+<section class="page-hero">
+  <div class="page-hero-media">
+    {% if ph %}{{ pic(ph.src, ph.alt, '100vw', true, ph.width, ph.height) }}{{ credit(ph) }}{% endif %}
+    {{ wave('var(--bg)') }}
+  </div>
+  <div class="container page-hero-copy">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ L.home }}">{{ L.homeLabel }}</a> <span aria-hidden="true">/</span> <span aria-current="page">Wetter in Antalya</span></nav>
+    <p class="eyebrow">Reiseplanung</p>
+    <h1>Wetter in Antalya: das Klima Monat für Monat</h1>
+    <p class="subhead">Temperaturen, Regen, Sonne und Meer nach Zahlen des türkischen Wetterdienstes</p>
+  </div>
+</section>
+
+<section class="intro-band" aria-label="Über das Wetter in Antalya">
+  <div class="container">
+    <div class="intro-card">
+      <div class="intro-text">
+        <p>Das Wetter in Antalya folgt einem einfachen Mittelmeermuster: lange, heiße, fast regenlose Sommer und milde, nasse Winter. Im Juli scheint die Sonne in der Stadt mehr als 11 Stunden am Tag, im Januar immer noch rund 5. Am stärksten ändern sich im Lauf des Jahres Regen, Meerestemperatur und Hitze – und davon hängt ab, ob ein Monat zu einem Badeurlaub, einer Reise zu Ruinen und Altstadt oder einer ruhigen Winterpause passt.</p>
+        <p>Dieser Ratgeber zeigt das Wetter in Antalya Monat für Monat. Grundlage sind die offiziellen Klimastatistiken des Türkischen Staatlichen Wetterdienstes (MGM) für die Station Antalya sowie die durchschnittlichen Meerestemperaturen des MGM für die türkische Mittelmeerküste. Ausführlichere Artikel zu jedem einzelnen Monat finden Sie über die <a href="/blog/antalya-weather-by-months-what-to-expect-before-you-visit/">englische Fassung dieses Ratgebers</a> (auf Englisch). Wenn Sie stattdessen die aktuelle Temperatur suchen, lesen Sie <a href="/blog/current-antalya-weather-in-turkey/">Antalya weather today</a> (auf Englisch).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="prose">
+      <h2 id="auf-einen-blick">Wetter in Antalya auf einen Blick</h2>
+      <p>Durchschnittlicher Tageshöchstwert, Nachttiefstwert, Regentage, Niederschlagsmenge, Sonnenscheindauer und Meerestemperatur, Monat für Monat.</p>
+      <div style="overflow-x: auto;">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Monat</th>
+              <th scope="col">Max. °C</th>
+              <th scope="col">Min. °C</th>
+              <th scope="col">Regentage</th>
+              <th scope="col">Regen (mm)</th>
+              <th scope="col">Sonne (h/Tag)</th>
+              <th scope="col">Meer °C</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for m in weatherClimate %}
+            <tr>
+              <th scope="row">{{ monate[m.month - 1] }}</th>
+              <td>{{ m.high.toFixed(1) | replace('.', ',') }}</td>
+              <td>{{ m.low.toFixed(1) | replace('.', ',') }}</td>
+              <td>{{ m.rainDays | string | replace('.', ',') }}</td>
+              <td>{{ m.rain | string | replace('.', ',') }}</td>
+              <td>{{ m.sun.toFixed(1) | replace('.', ',') }}</td>
+              <td>{{ m.sea.toFixed(1) | replace('.', ',') }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      <p>Lufttemperaturen, Regentage, Niederschlag und Sonnenscheindauer sind die langjährigen Werte des MGM für die Station Antalya (1930–2025). Die Meerestemperaturen sind die Monatsmittel des MGM für die türkische Mittelmeerküste (1970–2025); an einem bestimmten Strand kann das Wasser daher ein bis zwei Grad abweichen. Es handelt sich um Durchschnittswerte. Eine einzelne Woche kann wärmer, kälter oder nasser ausfallen.</p>
+
+      <h2 id="klima">Das Klima in Antalya im Überblick</h2>
+      <ul>
+        <li><strong>Sommer (Juni bis August):</strong> heiß und trocken. Die durchschnittlichen Höchstwerte liegen im Juli und August über 34 °C, und es regnet so gut wie gar nicht. Der Rekordwert des MGM für die Stadt liegt bei 45,0 °C, gemessen im Juli.</li>
+        <li><strong>Herbst (September bis November):</strong> Das Meer bleibt noch lange warm, nachdem die Luft abgekühlt ist. Der September ist noch Sommer, im Oktober kommt der erste Regen, und im November wird es nass.</li>
+        <li><strong>Winter (Dezember bis Februar):</strong> nach europäischen Maßstäben mild, mit Höchstwerten um 15–17 °C, aber es ist die Regenzeit. Dezember und Januar bringen im Schnitt jeweils etwa 12 Regentage und über 220 mm Niederschlag.</li>
+        <li><strong>Frühling (März bis Mai):</strong> Der Regen lässt nach, die Tage werden länger, und das Meer erwärmt sich langsam. Der Mai ist der erste Monat, den die meisten Menschen als Badewetter bezeichnen würden.</li>
+      </ul>
+      <p>Frost und Schnee sind in der Stadt selbst selten, auch wenn das MGM im Februar schon einen Tiefstwert von −4,6 °C gemessen hat. Das Taurusgebirge hinter der Küste ist im Winter eine andere Welt: Die Skipisten von Saklıkent liegen oberhalb der Stadt, und unser Artikel über einen <a href="/blog/saklikent-ski-day-trip-from-antalya/">Skitagesausflug nach Saklıkent</a> (auf Englisch) erklärt die Anreise.</p>
+
+      <h2 id="winter">Winter: Dezember, Januar und Februar</h2>
+
+      <h3 id="dezember">Wetter in Antalya im Dezember</h3>
+      <p>Der Dezember ist der regenreichste Monat des Jahres in Antalya, mit durchschnittlich etwa 251 mm Regen an 12 Tagen. Die Tage sind trotzdem mild, mit einem durchschnittlichen Höchstwert von 16,7 °C und einem Tiefstwert von 7,7 °C, und das Meer ist mit etwa 18,5 °C wärmer als die Luft. Der Regen kommt meist in kräftigen Schüben, dazwischen gibt es klare Tage. Es ist ein guter Monat für die Altstadt, Museen und Ruinen ohne Gedränge, solange Sie eine Alternative für drinnen einplanen. Mehr dazu in unserem Ratgeber zu <a href="/blog/antalya-in-winter/">Antalya im Winter</a> (auf Englisch).</p>
+
+      <h3 id="januar">Wetter in Antalya im Januar</h3>
+      <p>Der Januar ist Antalyas kältester Monat. Die Durchschnittstemperatur liegt bei 10,1 °C, mit Höchstwerten von etwa 15 °C und Tiefstwerten von etwa 6 °C, und das Meer hat rund 16,7 °C. Rechnen Sie mit Regen an etwa 12 Tagen und mit etwa 5 Sonnenstunden am Tag. Ein heller Januarnachmittag eignet sich wunderbar für einen Spaziergang durch <a href="/de/things-to-do/kaleici-old-town/">Kaleiçi</a> oder für einen Aufstieg zu den Ruinen von <a href="/things-to-do/termessos/">Termessos</a> (auf Englisch), aber abends brauchen Sie eine warme Schicht.</p>
+
+      <h3 id="februar">Wetter in Antalya im Februar</h3>
+      <p>Der Februar ist etwas wärmer und trockener als der Januar, mit Höchstwerten um 15,6 °C, Tiefstwerten um 6,4 °C und etwa 10 Regentagen. Das Meer ist mit rund 16 °C am kühlsten, Baden ist also nur etwas für Mutige. Der Winterregen speist die Wasserfälle, deshalb ist dies eine gute Zeit, um die <a href="/de/things-to-do/duden-waterfalls/">Düden-Wasserfälle</a> und den <a href="/things-to-do/kursunlu-waterfall-nature-park/">Kurşunlu-Wasserfall</a> (auf Englisch) mit voller Wassermenge zu erleben.</p>
+
+      <h2 id="fruehling">Frühling: März, April und Mai</h2>
+
+      <h3 id="maerz">Wetter in Antalya im März</h3>
+      <p>Der März ist der Wendepunkt. Die Höchstwerte steigen auf etwa 18 °C, der Regen geht auf etwa 91 mm an 9 Tagen zurück, und die Sonne scheint fast 7 Stunden am Tag. Das Meer ist mit etwa 16,6 °C noch kühl. Es ist ein schöner Monat für Spaziergänge und Besichtigungen und für die römischen Städte <a href="/de/things-to-do/perge-ancient-city/">Perge</a> und <a href="/de/things-to-do/aspendos-theatre/">Aspendos</a>, bevor die Hitze kommt.</p>
+
+      <h3 id="april">Wetter in Antalya im April</h3>
+      <p>Im April kommt echtes Frühlingswetter: Höchstwerte um 21 °C, Tiefstwerte um 11 °C, rund 6 Regentage und 8 Sonnenstunden. Das Meer erwärmt sich auf etwa 18 °C, was die meisten Menschen noch als kalt empfinden. Der April eignet sich für Wanderungen, Besichtigungen und lange Tagesausflüge, etwa über die Küstenstraße nach <a href="/things-to-do/phaselis-ancient-city/">Phaselis</a> (auf Englisch) und <a href="/de/things-to-do/olympos-and-the-chimaera-flames/">Olympos</a>.</p>
+
+      <h3 id="mai">Wetter in Antalya im Mai</h3>
+      <p>Der Mai ist einer der besten Monate für eine Reise. Die Höchstwerte erreichen etwa 25,7 °C, Regen fällt nur an etwa 5 Tagen, und das Meer erwärmt sich auf etwa 21 °C – die Badesaison beginnt. Die Sonne scheint im Schnitt fast 10 Stunden am Tag. Es ist warm genug für den <a href="/de/things-to-do/konyaalti-beach/">Konyaaltı-Strand</a> und noch angenehm für Ruinen.</p>
+
+      <h2 id="sommer">Sommer: Juni, Juli und August</h2>
+
+      <h3 id="juni">Wetter in Antalya im Juni</h3>
+      <p>Der Juni ist Hochsommer. Der durchschnittliche Höchstwert liegt bei etwa 30,8 °C, Regen ist selten (etwa 11 mm im ganzen Monat), und das Meer erreicht etwa 24 °C. Die Tage sind lang, mit 11 Sonnenstunden. Planen Sie Besichtigungen für den Morgen und den Abend, und verbringen Sie die Mittagszeit am Strand oder am Pool.</p>
+
+      <h3 id="juli">Wetter in Antalya im Juli</h3>
+      <p>Der Juli ist der heißeste Monat, mit einem durchschnittlichen Höchstwert von 34,2 °C und Nächten, in denen es bei etwa 23 °C bleibt. Im Schnitt regnet es an weniger als einem Tag. Das Meer hat etwa 26,7 °C. Auf die Hitze sollten Sie sich vor allem einstellen: Brechen Sie früh auf, tragen Sie einen Hut, trinken Sie viel Wasser, und besuchen Sie schattenlose Ruinenstätten am frühen Morgen. Kühlere Möglichkeiten sind Rafting in der <a href="/de/things-to-do/koprulu-canyon/">Köprülü-Schlucht</a> und der Gipfel der <a href="/de/things-to-do/tahtali-olympos-cable-car/">Tahtalı-Seilbahn</a>.</p>
+
+      <h3 id="august">Wetter in Antalya im August</h3>
+      <p>Der August ist so heiß wie der Juli, mit Höchstwerten um 34,1 °C, und das Meer ist mit etwa 28 °C so warm wie im ganzen Jahr nicht. Es ist der Hauptmonat für Badeurlaube und der belebteste an der Küste. Mehr dazu in unserem <a href="/blog/best-beaches-in-antalya/">Strandführer für Antalya</a> (auf Englisch).</p>
+
+      <h2 id="herbst">Herbst: September, Oktober und November</h2>
+
+      <h3 id="september">Wetter in Antalya im September</h3>
+      <p>Der September ist für viele der Lieblingsmonat. Die Höchstwerte gehen auf etwa 31 °C zurück, Regen ist immer noch selten, und das Meer hat etwa 27 °C, fast so warm wie im August. Die Abende werden angenehm, um in der Altstadt essen zu gehen.</p>
+
+      <h3 id="oktober">Wetter in Antalya im Oktober</h3>
+      <p>Der Oktober fühlt sich einen Großteil des Monats noch wie Sommer an. Die Höchstwerte liegen im Schnitt bei etwa 26,6 °C, und das Meer bleibt mit etwa 24,6 °C warm, Baden ist also problemlos möglich. Die ersten Herbststürme ziehen auf, mit etwa 71 mm Regen an 5 Tagen. Ein guter Monat, um Strandtage mit Tagesausflügen zu verbinden.</p>
+
+      <h3 id="november">Wetter in Antalya im November</h3>
+      <p>Der November ist der Übergang in den Winter. Die Höchstwerte fallen auf etwa 21 °C und die Tiefstwerte auf etwa 11 °C, der Regen steigt auf etwa 128 mm an 7 Tagen, und die Sonnenscheindauer sinkt auf etwa 6 Stunden am Tag. Das Meer ist mit etwa 21 °C immer noch wärmer als im Mai. Manche abgehärtete Schwimmer gehen weiterhin ins Wasser.</p>
+
+      <h2 id="beste-reisezeit">Der beste Monat für Ihre Reise</h2>
+      <ul>
+        <li><strong>Für einen Badeurlaub:</strong> Juni bis September, wenn das Meer 24–28 °C hat. Ende Mai und im Oktober ist es für die meisten Schwimmer warm genug.</li>
+        <li><strong>Für Besichtigungen und Ruinen:</strong> April, Mai, Ende September und Oktober, wenn es warm, aber nicht heiß ist.</li>
+        <li><strong>Zum Wandern:</strong> März bis Mai sowie Oktober bis November.</li>
+        <li><strong>Für eine ruhige, milde Auszeit:</strong> November bis März, mit Regenkleidung. Für manche ist Baden möglich; lesen Sie dazu <a href="/blog/can-you-swim-in-antalya-in-winter-weather-sea-temperature-guide/">Can you swim in Antalya in winter?</a> (auf Englisch).</li>
+      </ul>
+      <p>Unser ausführlicher Ratgeber zur <a href="/blog/what-is-the-best-time-to-visit-antalya-for-ideal-weather/">besten Reisezeit für Antalya</a> (auf Englisch) wägt das Wetter gegen Besucherandrang und Veranstaltungen ab. Tipps zum Packen finden Sie in unserem Artikel <a href="/blog/what-to-wear-in-antalya-in-different-months-weather-based-guide/">was man in Antalya je nach Monat trägt</a> (auf Englisch), Angaben zur Tageslänge in den <a href="/blog/sunrise-sunset-daylight-hours-antalya/">Zeiten für Sonnenauf- und -untergang nach Monaten</a> (auf Englisch).</p>
+
+      <h2 id="berge">Wetter in den Bergen</h2>
+      <p>Die Werte oben gelten für die Küste. Oben im Taurusgebirge ist es deutlich kälter. Die Tahtalı-Seilbahn fährt auf 2.365 m hinauf, und der Betreiber hat im Winter kürzere Betriebszeiten: von 09:00 bis 15:00 Uhr vom 1. November bis zum 31. März, als wir im Dezember 2026 nachgesehen haben. Nehmen Sie für den Gipfel in jedem Monat eine Jacke mit, und lesen Sie vor dem Besuch unsere Seite zur <a href="/de/things-to-do/tahtali-olympos-cable-car/">Tahtalı-Seilbahn</a>.</p>
+
+      <h2 id="planen">Planen mit dem Wetter</h2>
+      <p>In jedem Monat gibt es in Antalya viel zu unternehmen. Unsere deutschen Seiten zu den <a href="/de/things-to-do/">Sehenswürdigkeiten in Antalya</a> stellen die meistbesuchten Ziele vor, und die <a href="/things-to-do/">vollständige Übersicht</a> (auf Englisch) ordnet die Sehenswürdigkeiten nach Art, einschließlich Möglichkeiten für Regentage. Die Reiserouten für <a href="/blog/3-days-in-antalya-itinerary/">3 Tage</a> und <a href="/blog/7-day-antalya-itinerary/">7 Tage</a> (auf Englisch) zeigen, wie Sie alles in eine Reise einbauen.</p>
+
+      <h2 id="faq">Häufige Fragen</h2>
+
+      <h3>Welcher ist der heißeste Monat in Antalya?</h3>
+      <p>Der Juli, dicht gefolgt vom August. Der langjährige durchschnittliche Höchstwert des MGM liegt im Juli bei 34,2 °C und im August bei 34,1 °C, der Rekord bei 45,0 °C.</p>
+
+      <h3>Welcher ist der kälteste Monat in Antalya?</h3>
+      <p>Der Januar, mit einer Durchschnittstemperatur von 10,1 °C, durchschnittlichen Höchstwerten um 15 °C und Tiefstwerten um 6 °C.</p>
+
+      <h3>In welchem Monat regnet es in Antalya am meisten?</h3>
+      <p>Im Dezember, mit durchschnittlich etwa 251 mm, gefolgt vom Januar mit etwa 226 mm. Im Juli und August fallen im Schnitt jeweils etwa 5 mm.</p>
+
+      <h3>Ab wann ist das Meer in Antalya warm genug zum Baden?</h3>
+      <p>Für die meisten Menschen von Ende Mai bis Anfang November, wenn die durchschnittliche Meerestemperatur des MGM für das Mittelmeer über 21 °C liegt. Ihren Höchstwert erreicht sie im August mit etwa 28 °C.</p>
+
+      <h2 id="quellen">Quellen</h2>
+      <p>Alle Klimawerte stammen vom Türkischen Staatlichen Wetterdienst (MGM): die <a href="https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA" rel="noopener">Klimastatistik für Antalya</a> (Station Antalya, 1930–2025) und die <a href="https://mgm.gov.tr/FILES/resmi-istatistikler/denizSuyu/2025-Akdeniz.pdf" rel="noopener">monatlichen Meerestemperaturen für das Mittelmeer</a> (PDF, 1970–2025). Stand: Dezember 2026.</p>
+    </article>
+  </div>
+</section>

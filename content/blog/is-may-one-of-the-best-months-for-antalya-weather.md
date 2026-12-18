@@ -17,7 +17,9 @@ source_doc: >-
   https://docs.google.com/document/d/1BTGT0M1T4Y0zBdaRwSzmOkInHwPZWPqzH2OV_-7_crE/edit
 ---
 {% raw %}
-Antalya, Turkey, is one of the most beautiful and popular destinations along the Mediterranean coast. Famous for its turquoise waters, golden sandy beaches, stunning natural scenery, and rich historical sites, the city attracts travelers from all over the world. While the summer months are considered the busiest tourist season, many people wonder whether May is one of the best times to visit. Is the weather suitable for sightseeing, enjoying the beaches, or taking part in outdoor activities? Understanding [**Antalya’s weather in May**](https://travel-antalya.com/) is important for planning your trip effectively, as it helps you know what to expect in terms of temperatures, sunshine, rainfall, and overall conditions, ensuring a comfortable and enjoyable visit.
+Antalya, Turkey, is one of the most beautiful and popular destinations along the Mediterranean coast. Famous for its turquoise waters, golden sandy beaches, stunning natural scenery, and rich historical sites, the city attracts travelers from all over the world. While the summer months are considered the busiest tourist season, many people wonder whether May is one of the best times to visit. Is the weather suitable for sightseeing, enjoying the beaches, or taking part in outdoor activities? Understanding [**Antalya’s weather in May**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) is important for planning your trip effectively, as it helps you know what to expect in terms of temperatures, sunshine, rainfall, and overall conditions, ensuring a comfortable and enjoyable visit.
+
+This is our detailed guide to Antalya in May. For average temperatures, rain and sea temperature in every month, see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/); the months either side are [April](/blog/is-antalya-weather-good-in-april-for-a-holiday-or-too-risky/) and [June](/blog/antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/).
 
 In this guide, we will explore Antalya’s May weather in detail. We will cover temperature ranges, rainfall, sea conditions, sunshine, outdoor activities, cultural experiences, tourist crowds, prices, packing tips, and the pros and cons of visiting Antalya in May. By the end, you will know why May could be one of the best months to enjoy this stunning city.
 
@@ -78,7 +80,7 @@ The combination of mild weather, calm sea, and fewer tourists makes May one of t
 
 ## Outdoor Activities in May
 
-[**Antalya weather in May**](https://travel-antalya.com/) is perfect for outdoor adventures. The mild warmth allows visitors to enjoy various activities comfortably:
+[**Antalya weather in May**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) is perfect for outdoor adventures. The mild warmth allows visitors to enjoy various activities comfortably:
 
 * **Sightseeing and city tours:** Explore Antalya’s historical and cultural landmarks without the summer crowds.
 
@@ -198,5 +200,5 @@ Among all seasons, May offers the ideal combination of comfortable weather, beau
 
 ## Conclusion
 
-Daytime temperatures in Antalya during May, ranging from 22°C to 28°C, make sightseeing, outdoor adventures, and beach activities very comfortable without the extreme heat of summer. Evenings are mild, rainfall is minimal, and the sea is warm enough for swimming, creating ideal conditions for various activities. May also brings fewer crowds than the peak summer months, along with lower prices for hotels and flights, making it a more relaxed and affordable time to visit. The city’s natural beauty is at its best, with lush parks, blooming gardens, and clear skies providing perfect scenery for exploring or photography. Visitors can enjoy cultural experiences, historical sites, coastal walks, and peaceful beaches without feeling rushed or uncomfortable. Overall, [**Antalya’s weather in May**](https://travel-antalya.com/) offers the perfect balance of comfort, sunshine, and tranquility, making it one of the best months for a relaxed, scenic, and enjoyable holiday while experiencing the city’s Mediterranean charm and rich history.
+Daytime temperatures in Antalya during May, ranging from 22°C to 28°C, make sightseeing, outdoor adventures, and beach activities very comfortable without the extreme heat of summer. Evenings are mild, rainfall is minimal, and the sea is warm enough for swimming, creating ideal conditions for various activities. May also brings fewer crowds than the peak summer months, along with lower prices for hotels and flights, making it a more relaxed and affordable time to visit. The city’s natural beauty is at its best, with lush parks, blooming gardens, and clear skies providing perfect scenery for exploring or photography. Visitors can enjoy cultural experiences, historical sites, coastal walks, and peaceful beaches without feeling rushed or uncomfortable. Overall, [**Antalya’s weather in May**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) offers the perfect balance of comfort, sunshine, and tranquility, making it one of the best months for a relaxed, scenic, and enjoyable holiday while experiencing the city’s Mediterranean charm and rich history.
 {% endraw %}

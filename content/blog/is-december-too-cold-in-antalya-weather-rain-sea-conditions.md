@@ -15,8 +15,10 @@ source_doc: >-
   https://docs.google.com/document/d/15enKU-LpTO4zuPTAOKeNvNxSFo76RW4_T5jhaoJA9uk/edit
 ---
 {% raw %}
-Antalya, located on Turkey’s southwestern coast, is famous for its turquoise seas, sandy beaches, ancient landmarks, and warm Mediterranean climate. While most travelers visit during the summer months, some consider Antalya in winter, particularly December. December marks the beginning of winter in the city. Although Antalya rarely experiences freezing temperatures, visitors often wonder whether it is warm enough for outdoor sightseeing, walking along the beaches, or even swimming. Understanding [**Antalya’s weather in December**](https://travel-antalya.com/) is essential for planning your trip effectively, packing the right clothing, and enjoying the city comfortably and without unexpected weather surprises.  
+Antalya, located on Turkey’s southwestern coast, is famous for its turquoise seas, sandy beaches, ancient landmarks, and warm Mediterranean climate. While most travelers visit during the summer months, some consider Antalya in winter, particularly December. December marks the beginning of winter in the city. Although Antalya rarely experiences freezing temperatures, visitors often wonder whether it is warm enough for outdoor sightseeing, walking along the beaches, or even swimming. Understanding [**Antalya’s weather in December**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) is essential for planning your trip effectively, packing the right clothing, and enjoying the city comfortably and without unexpected weather surprises.  
 In this guide, we will explore Antalya’s December weather in detail. We will cover temperatures, rainfall, sea conditions, sunshine hours, tourist crowds, activities, festivals, and packing tips. By the end, you will know exactly what to expect when visiting Antalya in December.
+
+This is our detailed guide to Antalya in December. For average temperatures, rain and sea temperature in every month, see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/); the months either side are [November](/blog/is-antalya-weather-pleasant-in-november-or-already-winter/) and [January](/blog/is-january-a-bad-time-to-visit-antalya-weather-explained-honestly/).
 
 ## Understanding Antalya’s Climate
 
@@ -145,7 +147,7 @@ While December in Antalya has many advantages, there are a few things to keep in
 
 * Rainfall may increase compared to autumn months, though showers are usually short and rarely disruptive.
 
-Despite these minor considerations, [**Antalya’s weather in December**](https://travel-antalya.com/) is generally favorable for most travelers. The mild temperatures, quieter attractions, and beautiful landscapes make it an excellent time for sightseeing, cultural tours, and peaceful winter getaways.
+Despite these minor considerations, [**Antalya’s weather in December**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) is generally favorable for most travelers. The mild temperatures, quieter attractions, and beautiful landscapes make it an excellent time for sightseeing, cultural tours, and peaceful winter getaways.
 
 ## Comparing December to Other Months
 
@@ -167,5 +169,5 @@ For most travelers, December is not too cold in Antalya. Nighttime temperatures 
 
 ## Conclusion
 
-December in Antalya offers mild temperatures, manageable rainfall, a calm sea, and quieter tourist attractions. Daytime temperatures around 15°C–17°C make it comfortable for sightseeing, walking, and cultural tours, while evenings are cooler but still pleasant with a light jacket or sweater. Rainfall is occasional and rarely disruptive, and the sea is suitable for short dips or swimming in heated pools. Visitors can enjoy historical sites, natural landscapes, coastal walks, and local culture without the stress of summer crowds. December also brings lower hotel prices and more affordable travel options, making it ideal for budget-conscious travelers. In short, [**Antalya’s weather in December**](https://travel-antalya.com/) is mild, enjoyable, and safe. While the sea is cooler than in summer, the city still offers plenty of outdoor, cultural, and nature-based activities, making a December holiday relaxing, memorable, and scenic. Antalya in December is perfect for travelers seeking a calm, peaceful, and comfortable getaway.
+December in Antalya offers mild temperatures, manageable rainfall, a calm sea, and quieter tourist attractions. Daytime temperatures around 15°C–17°C make it comfortable for sightseeing, walking, and cultural tours, while evenings are cooler but still pleasant with a light jacket or sweater. Rainfall is occasional and rarely disruptive, and the sea is suitable for short dips or swimming in heated pools. Visitors can enjoy historical sites, natural landscapes, coastal walks, and local culture without the stress of summer crowds. December also brings lower hotel prices and more affordable travel options, making it ideal for budget-conscious travelers. In short, [**Antalya’s weather in December**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) is mild, enjoyable, and safe. While the sea is cooler than in summer, the city still offers plenty of outdoor, cultural, and nature-based activities, making a December holiday relaxing, memorable, and scenic. Antalya in December is perfect for travelers seeking a calm, peaceful, and comfortable getaway.
 {% endraw %}

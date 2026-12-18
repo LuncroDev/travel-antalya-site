@@ -9,7 +9,8 @@ excerpt: >-
   Antalya is one of Turkey’s most famous and visited travel destinations,
   attracting millions of tourists every year with its turquoise-blue seas,
   golden…
-focus_keyword: things to do in antalya
+focus_keyword: antalya for first time visitors
+seo_title: 'Antalya for First-Time Visitors: What to Do First'
 photo_id: commons-aspendos-amphitheatre
 inline_photos:
   - commons-aqueduct-of-aspendos-03
@@ -18,7 +19,9 @@ source_doc: >-
   https://docs.google.com/document/d/1yKaKnndydck94AVD3JcBHC9IMj0DVM3Ce07Lx6DOtPU/edit
 ---
 {% raw %}
-Antalya is one of Turkey’s most famous and visited travel destinations, attracting millions of tourists every year with its turquoise-blue seas, golden sandy beaches, ancient ruins, and vibrant Mediterranean culture. First-time visitors may feel overwhelmed by the wide variety of [**things to do in Antalya**](https://travel-antalya.com/), from relaxing on popular beaches like Konyaaltı and Lara to exploring historical sites, wandering through charming old towns, and discovering natural wonders such as waterfalls, mountains, and hidden coves. The city also offers an incredible culinary experience with delicious Turkish cuisine, bustling local markets, and cozy cafés. For adventure seekers, there are plenty of options, including hiking, boat tours, paragliding, and water sports along the coast. Whether traveling alone, with friends, or with family, Antalya provides a perfect mix of history, nature, relaxation, and modern comforts, promising a memorable and unforgettable Mediterranean experience filled with endless things to do in Antalya.
+Antalya is one of Turkey’s most famous and visited travel destinations, attracting millions of tourists every year with its turquoise-blue seas, golden sandy beaches, ancient ruins, and vibrant Mediterranean culture. First-time visitors may feel overwhelmed by the wide variety of [**things to do in Antalya**](/things-to-do/), from relaxing on popular beaches like Konyaaltı and Lara to exploring historical sites, wandering through charming old towns, and discovering natural wonders such as waterfalls, mountains, and hidden coves. The city also offers an incredible culinary experience with delicious Turkish cuisine, bustling local markets, and cozy cafés. For adventure seekers, there are plenty of options, including hiking, boat tours, paragliding, and water sports along the coast. Whether traveling alone, with friends, or with family, Antalya provides a perfect mix of history, nature, relaxation, and modern comforts, promising a memorable and unforgettable Mediterranean experience filled with endless things to do in Antalya.
+
+For every option in one place, sorted by city sights, ruins, nature, beaches and day trips, see our full guide to [things to do in Antalya](/things-to-do/).
 
 ## Where Is Antalya Located?
 
@@ -45,7 +48,7 @@ With its mix of vibrant beaches and serene coastal areas, Antalya truly has some
 
 ## Historical and Cultural Sites in Antalya
 
-Antalya has a rich history that dates back thousands of years. Exploring these historical sites is one of the most rewarding [**things to do in Antalya**](https://travel-antalya.com/) for first-time visitors.
+Antalya has a rich history that dates back thousands of years. Exploring these historical sites is one of the most rewarding [**things to do in Antalya**](/things-to-do/) for first-time visitors.
 
 **Kaleiçi (Old Town)**  
 Kaleiçi, the historic old town, is a maze of narrow cobbled streets, Ottoman-style houses, boutique hotels, and charming cafes. Walking through this area gives visitors a real sense of Antalya’s cultural and architectural heritage. Notable landmarks include Hadrian’s Gate, the Clock Tower, and the old city walls. The combination of history and modern life makes it a fascinating area to explore.
@@ -162,5 +165,5 @@ Evening activities in Antalya are generally safe, especially in main tourist are
 
 ## Conclusion
 
-Antalya is a destination that beautifully combines natural beauty, rich history, vibrant culture, and exciting adventure all in one place. First-time visitors have countless things to do in Antalya, from relaxing on golden beaches and exploring ancient ruins to discovering waterfalls, mountains, local cuisine, bustling markets, and thrilling adventure activities. You can stroll through the narrow streets of Kaleiçi Old Town, unwind on the sandy shores of Lara or Konyaaltı Beach, visit the magnificent Aspendos Theatre, hike through the forests and ruins of Olympos, or take a cable car up Mount Tahtalı for breathtaking views. Planning your trip around these experiences ensures a safe, comfortable, and truly memorable visit. With its friendly locals, affordable travel options, Mediterranean climate, and diverse attractions, Antalya remains one of the most popular tourist destinations in Turkey and worldwide. Whether you are seeking relaxation, adventure, cultural immersion, or family-friendly fun, the city offers a perfect balance for every traveler. By following this guide, first-time visitors can enjoy the best sights, explore unique [**things to do in Antalya**](https://travel-antalya.com/)**,** experience authentic Turkish culture, and create memories that will last a lifetime.
+Antalya is a destination that beautifully combines natural beauty, rich history, vibrant culture, and exciting adventure all in one place. First-time visitors have countless things to do in Antalya, from relaxing on golden beaches and exploring ancient ruins to discovering waterfalls, mountains, local cuisine, bustling markets, and thrilling adventure activities. You can stroll through the narrow streets of Kaleiçi Old Town, unwind on the sandy shores of Lara or Konyaaltı Beach, visit the magnificent Aspendos Theatre, hike through the forests and ruins of Olympos, or take a cable car up Mount Tahtalı for breathtaking views. Planning your trip around these experiences ensures a safe, comfortable, and truly memorable visit. With its friendly locals, affordable travel options, Mediterranean climate, and diverse attractions, Antalya remains one of the most popular tourist destinations in Turkey and worldwide. Whether you are seeking relaxation, adventure, cultural immersion, or family-friendly fun, the city offers a perfect balance for every traveler. By following this guide, first-time visitors can enjoy the best sights, explore unique [**things to do in Antalya**](/things-to-do/)**,** experience authentic Turkish culture, and create memories that will last a lifetime.
 {% endraw %}
