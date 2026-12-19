@@ -32,6 +32,7 @@ For the weather side of the question, read [is January a bad time to visit Antal
 | 12–15 January | [ANFAŞ Food Product](/events/anfas-food-product-2027/) and [ANFAŞ Hotel Equipment](/events/anfas-hotel-equipment-2027/) trade fairs | ANFAŞ Expo Center, Aksu |
 | 15 January | [İki Başyapıt, Unutulmaz Bir Gece](/events/iki-basyapit-unutulmaz-bir-gece-2027-01-15-muratpasa/) (Dvořák and Mussorgsky, Antalya State Symphony Orchestra) | AKM, Muratpaşa |
 | 16–19 January | [Staysure Legends Tour Qualifying School](/events/legends-tour-qualifying-school-2027-01-16-serik/) | Gloria Golf Resort, Belek |
+| 16 January | [Hayrettin ile Kaos Night](/events/hayrettin-ile-kaos-night-2027-01-16-muratpasa/) (comedy, 20:30) | AKM, Muratpaşa |
 | 17 January | [Bengi Apak: Büyülü Değil](/events/bengi-apak-buyulu-degil-2027-01-17-muratpasa/) (stand-up, 16+) | Türkan Şoray Kültür Merkezi, Muratpaşa |
 | 19 January | [Özge Arslan Solo Konser](/events/ozge-arslan-solo-konser-2027-01-19-muratpasa/) (songs, 20:00) | AKM Aspendos Hall, Muratpaşa |
 | 19 January | [Romeo & Juliet](/events/romeo-juliet-2027-01-19-konyaalti/) (Shakespeare, theatre, Turkish, 70 minutes, 20:00) | Nazım Hikmet centre, Konyaaltı |

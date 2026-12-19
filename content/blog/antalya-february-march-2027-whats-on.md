@@ -31,6 +31,7 @@ Antalya in February and March 2027 is a quieter, cheaper city than in summer, bu
 | Fri 26 Feb | [Olağanüstü Bir Gece](/events/olaganustu-bir-gece-2027-02-26-muratpasa/) | Türkan Şoray Kültür Merkezi | Theatre |
 | Sat 27 Feb | Grand Prix Pedalia | Antalya | Cycling |
 | Sun 28 Feb | Fehim Paşa Konağı | Nazım Hikmet, Konyaaltı | Theatre |
+| Sun 28 Feb | [Baturay Özdemir: MASKARA](/events/baturay-ozdemir-maskara-2027-02-28-muratpasa/) (stand-up, 18+, 21:00) | AKM, Aspendos hall | Comedy |
 | 4–7 Mar | Tour of Antalya | Antalya province | Cycling |
 | Sun 14 Mar | [Kirill Richter](/events/kirill-richter-2027-03-14-muratpasa/) | AKM, Aspendos hall | Concert |
 | Thu 18 Mar | [Cambazın Cenazesi](/events/cambazin-cenazesi-2027-03-18-muratpasa/) | Türkan Şoray Kültür Merkezi | Theatre |

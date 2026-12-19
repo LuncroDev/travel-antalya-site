@@ -26,7 +26,7 @@ The Antalya Elmalı Museum was created from the former Government House in the t
 
 The local tourism site lists finds from Karataş Semahöyük, the Hacımusalar Tumulus and other excavations, and says the Kızılbel and Karaburun chamber paintings are reconstructed at original size in halls 4 and 8 on the first floor. A Turkish newspaper feature calls the Elmalı Treasure among the richest hoards of Lydian-era coins in the world.
 
-**Hours:** sources conflict. A Wikivoyage extract lists daily 08:30–20:00, while a museums portal lists ticket-office closing at 17:30. The museum's phone is +90 242 618 4442 (as listed). Phone before you drive.
+**Hours:** sources conflict. A Wikivoyage extract lists daily 08:30–20:00, while a museums portal lists ticket-office closing at 17:30. The museum's phone is +90 242 618 4442 (as listed). Phone before you drive. Our [Elmalı Museum page](/things-to-do/elmali-museum/) sets out the ministry's three different hour tables, checked on 19 December 2026; entry is free.
 
 ## Muhammed Hamdi Yazır City Museum
 
