@@ -871,5 +871,34 @@
   "images": [
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cem-isciler-acik-konusuyorum-yeni-sezon-202682111304101bbb01b403e4f2493e2dce5f622fa8e.jpg"
   ]
+ },
+ "hotels/sueno-hotels-golf-belek": {
+  "page": "https://golf.sueno.com.tr/en/konaklama-en/",
+  "images": [
+   "https://golf.sueno.com.tr/wp-content/uploads/2024/04/0008_SHGB_Senior_Room-1-1024x576.webp",
+   "https://golf.sueno.com.tr/wp-content/uploads/2024/04/0008_SHGB_Jakuzi_Suit_01-1-1024x576.webp",
+   "https://golf.sueno.com.tr/wp-content/uploads/2024/03/sueno-hotels-golf-belek-hotel-pool-1024x800-1.webp"
+  ]
+ },
+ "hotels/casa-sur-antalya": {
+  "page": "https://casasurantalya.com/",
+  "images": [
+   "https://casasurantalya.com/wp-content/uploads/2021/01/botanical-garden-768x1152.jpg",
+   "https://casasurantalya.com/wp-content/uploads/2021/01/terrace-bar-768x1035.jpg",
+   "https://casasurantalya.com/wp-content/uploads/2024/03/EN6A4657-1024x683.jpg",
+   "https://casasurantalya.com/wp-content/uploads/2021/01/natura-2-bed-1024x683.jpg"
+  ]
+ },
+ "events/hayrettin-ile-kaos-night-2027-01-16-muratpasa": {
+  "page": "https://www.biletix.com/etkinlik/6HAY9/TURKIYE/en/hayrettin-ile-kaos-night-16-01-2027-antalya",
+  "images": [
+   "https://www.biletix.com/static/images/live/event/eventimages/hayrettinjojo-15-9-26-su.png"
+  ]
+ },
+ "events/baturay-ozdemir-maskara-2027-02-28-muratpasa": {
+  "page": "https://www.biletix.com/etkinlik/6BO08/TURKIYE/tr/baturay-ozdemir-maskara-28-02-2027-antalya",
+  "images": [
+   "https://www.biletix.com/static/images/live/event/eventimages/6BO01-BOmaskara-1920.png"
+  ]
  }
 }
