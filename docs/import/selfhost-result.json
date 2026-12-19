@@ -1000,5 +1000,38 @@
    "/images/uploads/venue-cem-isciler-acik-konusuyorum-2027-01-21-muratpasa-1.jpg"
   ],
   "errors": []
+ },
+ "hotels/sueno-hotels-golf-belek": {
+  "page": "https://golf.sueno.com.tr/en/konaklama-en/",
+  "saved": [
+   "/images/uploads/venue-sueno-hotels-golf-belek-1.webp",
+   "/images/uploads/venue-sueno-hotels-golf-belek-2.webp",
+   "/images/uploads/venue-sueno-hotels-golf-belek-3.webp"
+  ],
+  "errors": []
+ },
+ "hotels/casa-sur-antalya": {
+  "page": "https://casasurantalya.com/",
+  "saved": [
+   "/images/uploads/venue-casa-sur-antalya-1.jpg",
+   "/images/uploads/venue-casa-sur-antalya-2.jpg",
+   "/images/uploads/venue-casa-sur-antalya-3.jpg",
+   "/images/uploads/venue-casa-sur-antalya-4.jpg"
+  ],
+  "errors": []
+ },
+ "events/hayrettin-ile-kaos-night-2027-01-16-muratpasa": {
+  "page": "https://www.biletix.com/etkinlik/6HAY9/TURKIYE/en/hayrettin-ile-kaos-night-16-01-2027-antalya",
+  "saved": [
+   "/images/uploads/venue-hayrettin-ile-kaos-night-2027-01-16-muratpasa-1.png"
+  ],
+  "errors": []
+ },
+ "events/baturay-ozdemir-maskara-2027-02-28-muratpasa": {
+  "page": "https://www.biletix.com/etkinlik/6BO08/TURKIYE/tr/baturay-ozdemir-maskara-28-02-2027-antalya",
+  "saved": [
+   "/images/uploads/venue-baturay-ozdemir-maskara-2027-02-28-muratpasa-1.png"
+  ],
+  "errors": []
  }
 }
