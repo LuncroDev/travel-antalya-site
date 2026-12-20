@@ -1019,5 +1019,19 @@
    "/images/uploads/venue-casa-sur-antalya-4.jpg"
   ],
   "errors": []
+ },
+ "things-to-do/altinbesik-cave": {
+  "page": "https://commons.wikimedia.org/wiki/File:Alt%C4%B1nbesik.jpg",
+  "saved": [
+   "/images/uploads/venue-altinbesik-cave-1.jpg",
+   "/images/uploads/venue-altinbesik-cave-2.jpg"
+  ],
+  "errors": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Alt%C4%B1nbe%C5%9Fik_Ma%C4%9Faras%C4%B12.jpg/1920px-Alt%C4%B1nbe%C5%9Fik_Ma%C4%9Faras%C4%B12.jpg: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/1/1d/Alt%C4%B1nbe%C5%9Fik_ma%C4%9Faras%C4%B1_giri%C5%9Fi_-_panoramio.jpg: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/b/bc/Alt%C4%B1nbe%C5%9Fik_ma%C4%9Faras%C4%B1_giri%C5%9F_-_panoramio.jpg: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Alt%C4%B1nbesik.jpg/1280px-Alt%C4%B1nbesik.jpg: 429 text/html",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Alt%C4%B1nbe%C5%9FikMa%C4%9Faras%C4%B12.jpg/1280px-Alt%C4%B1nbe%C5%9FikMa%C4%9Faras%C4%B12.jpg: 429 text/html"
+  ]
  }
 }
