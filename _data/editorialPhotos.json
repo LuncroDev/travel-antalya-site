@@ -7068,5 +7068,32 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Patara_Bath_of_Nero-Vespasian_in_2013_4720.jpg",
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Patara_Bath_of_Nero-Vespasian_in_2013_4720.jpg/1920px-Patara_Bath_of_Nero-Vespasian_in_2013_4720.jpg",
   "usage_note": "Commons file pages returned url_not_found on 2026-12-18. Author and licence read from the Wiki Loves Monuments Turkey page 'Patara Nero Hamamı' (vikianitlariseviyor.toolforge.org/monuments/Q131738913), which lists this file with the credit 'Dosseman CC BY-SA 4.0'; year from the file name. Original size not read. Downloaded by the selfhost Action on the second try (Wikimedia answered 429 first) and checked by eye: the standing walls of the bath at Patara. The companion file 4719 (the site's information sign) was rejected."
+ },
+ {
+  "id": "commons-altinbesik-cave-lake",
+  "src": "/images/editorial/commons-altinbesik-cave-lake.jpg",
+  "alt": "A small rowing boat with visitors on the turquoise lake at the mouth of Altınbeşik Cave, under a high overhang of pale limestone streaked with green plants",
+  "caption": "A boat on the underground lake at the mouth of Altınbeşik Cave, İbradı",
+  "region": "ibradi",
+  "kind": "destination",
+  "author": "Masisusenmez",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alt%C4%B1nbesik.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Alt%C4%B1nbesik.jpg",
+  "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Alt%C4%B1nbesik.jpg/1920px-Alt%C4%B1nbesik.jpg",
+  "attribution": "A boat on the underground lake at the mouth of Altınbeşik Cave, İbradı. Photo: Masisusenmez / Wikimedia Commons / CC BY-SA 4.0.",
+  "width": 1920,
+  "height": 1280,
+  "changes": "Downloaded as the 1920-pixel Commons thumbnail; no compositional alteration.",
+  "verifiedOn": "2026-12-20",
+  "notPropertyPhotography": true,
+  "area": "ibradi",
+  "district_slug": "ibradi",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Alt%C4%B1nbesik.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Alt%C4%B1nbesik.jpg",
+  "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Alt%C4%B1nbesik.jpg/1920px-Alt%C4%B1nbesik.jpg",
+  "usage_note": "Commons file and category pages returned url_not_found on 2026-12-20 (the file name was confirmed by a Commons search result). Author and licence read from Mapcarta's Commons attributions on its Altınbeşik Cave National Park and Düdensuyu Cave pages (mapcarta.com/28491652, mapcarta.com/28491650): 'Masisusenmez, CC BY-SA 4.0'. Date taken not readable. Downloaded by the selfhost Action and checked by eye: a rowing boat on the turquoise lake at the cave mouth under a limestone overhang."
  }
 ]

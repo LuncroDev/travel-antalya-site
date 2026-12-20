@@ -116,7 +116,7 @@ Their own pages wouldn't open on 16 November 2026, so confirm these directly. Ou
 - **Montgomerie Maxx Royal:** 28 for men, 36 for women; soft spikes only. [Profile](/golf/montgomerie-maxx-royal-golf-club/).
 - **ROBINSON Nobilis:** 28 for men, 36 for women. [Profile](/golf/robinson-nobilis-golf-club/).
 - **Sueno:** 36 for men and women. [Profile](/golf/sueno-golf-club/).
-- **Lykia Links:** no rules on file, and a golf-tour operator reports a renovation closure from 1 December 2026. [Profile](/golf/lykia-links-antalya/).
+- **Lykia Links:** no rules on the club's own pages; 1golf.eu, using 2016–17 data, gives 28 for men and 36 for women, no denim and soft spikes. A tour operator reports the resort's hotel closed until 31 January 2027, with the course open. [Profile](/golf/lykia-links-antalya/).
 
 For prices, read [Belek green fees for winter 2026–27](/blog/belek-green-fees-winter-2026-27/).
 

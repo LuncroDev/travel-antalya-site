@@ -31,7 +31,7 @@ April and May are when Antalya wakes up. The resorts reopen, the ruins switch to
 | Sat 10 Apr | [Emir Can İğrek](/events/emir-can-igrek-konseri-2027-04-10-konyaalti/) in concert | Nazım Hikmet centre |
 | Fri 23 Apr | National Sovereignty and Children's Day, a public holiday | Nationwide |
 | 29 Apr – 2 May | Turkish Airlines Open, DP World Tour golf | National Golf Club, Belek |
-| Fri 30 Apr | Two plays: *Bremen Mızıkacıları* and *Ayı* | Nazım Hikmet centre |
+| Fri 30 Apr | Two plays: *Bremen Mızıkacıları* and [*Ayı*](/events/ayi-2027-04-30-konyaalti/) | Nazım Hikmet centre |
 | Sat 1 May | Labour Day, a public holiday | Nationwide |
 | Tue 11 May | [Bir İdam Mahkumunun Son Günü](/events/bir-idam-mahkumunun-son-gunu-2027-03-18-alanya/), Victor Hugo as a one-man show | Nazım Hikmet centre |
 | 15–19 May | Kurban Bayramı (Feast of the Sacrifice): eve on the 15th, holiday 16–19 May | Nationwide |
@@ -42,7 +42,7 @@ Most of Antalya's spring stage programme isn't on sale yet. The Konyaaltı Munic
 
 - **3 April:** *Lady Macbeth*, Özge Durmuşcan's one-woman retelling of Shakespeare, and *Ağustos Böceği ile Karınca* (*The Grasshopper and the Ant*), from 500 TL.
 - **10 April:** singer **Emir Can İğrek** at 21:00. See the [event page](/events/emir-can-igrek-konseri-2027-04-10-konyaalti/).
-- **30 April:** *Bremen Mızıkacıları* (*The Town Musicians of Bremen*) from 450 TL, and *Ayı* from 750 TL.
+- **30 April:** *Bremen Mızıkacıları* (*The Town Musicians of Bremen*) from 450 TL, and [*Ayı*](/events/ayi-2027-04-30-konyaalti/) (Chekhov's *The Bear*, 20:00) from 750 TL on the venue list, 840 TL on the event page.
 - **11 May:** Oğuz Öztaş in *Bir İdam Mahkumunun Son Günü*, 20:00, 16+, 1,344 TL on the event page.
 - **5 June:** a **Turan Şengül** concert, from 1,000 TL, if you're staying into early summer.
 

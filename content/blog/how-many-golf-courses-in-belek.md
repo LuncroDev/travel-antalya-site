@@ -45,7 +45,7 @@ Two official tourism sites agree on **15**. Go Belek, the resort's own portal, c
 
 The **16** comes from inside the golf business. In January 2024 Cahit Şahin, general manager of a five-star hotel's golf club, told Hürriyet Daily News there were 16 courses in the Belek region. He didn't list them. The obvious sixteenth is **[Lykia Links](/golf/lykia-links-antalya/)**, an 18-hole seaside course at Denizyaka. It's further east, in Manavgat district, so it belongs to the same golf coast but not to Belek. That's our reading, not his.
 
-If you're planning to play there, check first. Our Lykia Links page carries an unconfirmed report of a renovation closure from 1 December 2026.
+If you're planning to play there, check first. A tour operator reports that the resort's hotel is closed from 6 December 2026 to 31 January 2027 while the course stays open; our [Lykia Links page](/golf/lykia-links-antalya/) has the detail.
 
 ## Where does "297 holes" come from?
 
