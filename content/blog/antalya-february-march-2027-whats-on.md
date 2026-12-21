@@ -25,6 +25,7 @@ Antalya in February and March 2027 is a quieter, cheaper city than in summer, bu
 | Sat 13 Feb | [Bir Evlilik Müzikali](/events/bir-evlilik-muzikali-2027-02-13-konyaalti/) (20:00) | Nazım Hikmet, Konyaaltı | Musical |
 | Sat 13 Feb | [Çok Güzel Hareketler 2](/events/cok-guzel-hareketler-2-2027-02-13-muratpasa/) (15:30 and 20:30) | AKM, Muratpaşa | Comedy |
 | Sat 13 Feb | Grand Prix Antalya | Antalya | Cycling |
+| Wed 17 Feb | [Dantel](/events/dantel-2027-02-17-konyaalti/) (20:30) | Nazım Hikmet, Konyaaltı | Theatre |
 | Fri 19 Feb | [Emrah Kaman: Yüksek Gelirim 2](/events/emrah-kaman-yuksek-gelirim-2-2027-02-19-muratpasa/) (21:00) | Türkan Şoray Kültür Merkezi | Comedy |
 | 20–21 Feb | Grand Prix Alaiye and Grand Prix Alanya | Alanya | Cycling |
 | Thu 25 Feb | [Kocamın Karısı](/events/kocamin-karisi-2027-02-25-muratpasa/) | Türkan Şoray Kültür Merkezi | Theatre |

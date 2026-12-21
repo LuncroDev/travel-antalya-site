@@ -43,6 +43,7 @@ For the weather side of the question, read [is January a bad time to visit Antal
 | 22 January | [Özgür Turhan: Yepyenisi](/events/ozgur-turhan-yepyenisi-2027-01-22-muratpasa/) (stand-up, 20:00) | Türkan Şoray Kültür Merkezi, Muratpaşa |
 | 23–24 January | U.S. Kids Golf local tour | Carya, Belek |
 | 24 January | [Çizmeli Kedi Müzikali](/events/cizmeli-kedi-muzikali-2027-01-24-konyaalti/) (children's musical) | Nazım Hikmet centre, Konyaaltı |
+| 27 January | [Kız Neşesi Komedi Gecesi](/events/kiz-nesesi-komedi-gecesi-2027-01-27-konyaalti/) (all-women comedy night, Turkish, 18+, 20:00) | Nazım Hikmet centre, Konyaaltı |
 | 29 January | [29 Ocak Konseri](/events/29-ocak-konseri-2027-01-29-muratpasa/) (Handel to Tchaikovsky, Antalya State Symphony Orchestra) | AKM, Muratpaşa |
 | 30–31 January | [U.S. Kids Golf Antalya Turkish Open](/events/us-kids-golf-antalya-turkish-open-2027-01-30-serik/) | Carya, Belek |
 | 31 January | [Haybeden Gerçeküstü Aşk](/events/haybeden-gercekustu-ask-2027-01-31-konyaalti/) (theatre, Turkish) | Nazım Hikmet centre, Konyaaltı |

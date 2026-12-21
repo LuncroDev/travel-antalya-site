@@ -1025,15 +1025,7 @@
   "saved": [
    "/images/uploads/venue-kushimoto-regnum-carya-1.jpg",
    "/images/uploads/venue-kushimoto-regnum-carya-2.jpg",
-   "/images/uploads/venue-kushimoto-regnum-carya-3.jpg",
-   "/images/uploads/venue-kushimoto-regnum-carya-4.jpg"
-  ],
-  "errors": []
- },
- "restaurants/the-kitchen-by-korsan-kalkan": {
-  "page": "https://www.korsankalkan.com/en/the-kitchen-by-korsan/",
-  "saved": [
-   "/images/uploads/venue-the-kitchen-by-korsan-kalkan-1.jpg"
+   "/images/uploads/venue-kushimoto-regnum-carya-3.jpg"
   ],
   "errors": []
  },
@@ -1042,8 +1034,7 @@
   "saved": [
    "/images/uploads/venue-sherwood-exclusive-lara-1.jpg",
    "/images/uploads/venue-sherwood-exclusive-lara-2.jpg",
-   "/images/uploads/venue-sherwood-exclusive-lara-3.jpg",
-   "/images/uploads/venue-sherwood-exclusive-lara-4.jpg"
+   "/images/uploads/venue-sherwood-exclusive-lara-3.jpg"
   ],
   "errors": []
  },
@@ -1051,9 +1042,7 @@
   "page": "https://www.robinson.com/en/en/resort-holiday/turkey/nobilis/club-details/",
   "saved": [
    "/images/uploads/venue-robinson-nobilis-golf-club-1.jpg",
-   "/images/uploads/venue-robinson-nobilis-golf-club-2.jpg",
-   "/images/uploads/venue-robinson-nobilis-golf-club-3.jpg",
-   "/images/uploads/venue-robinson-nobilis-golf-club-4.jpg"
+   "/images/uploads/venue-robinson-nobilis-golf-club-2.jpg"
   ],
   "errors": []
  }
