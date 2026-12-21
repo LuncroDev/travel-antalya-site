@@ -4,6 +4,8 @@ slug: "accessible-beaches-in-antalya"
 date: 2026-12-04T09:00:00+03:00
 date_display: "December 4, 2026"
 category: "Beaches"
+seo_title: "Accessible Beaches in Antalya: Ramps, WCs, Sea Entry"
+seo_description: "Accessible beaches in Antalya: Blue Flag ticks for ramps, accessible WCs and floating sunbeds at 29 beaches, and three Kemer beaches with ramped sea entry."
 excerpt: "Accessible beaches in Antalya: which Blue Flag beaches list ramps, accessible WCs, floating sunbeds or ramped sea entry, and what is not published."
 photo_id: "konyaalti-coast"
 photo_exact: false

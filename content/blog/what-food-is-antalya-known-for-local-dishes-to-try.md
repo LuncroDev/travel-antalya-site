@@ -5,6 +5,8 @@ date: '2026-11-03T09:00:00+03:00'
 date_display: 'November 3, 2026'
 category: Food
 featured: false
+seo_title: "What Food Is Antalya Known For? Piyaz, Fish, Sweets"
+seo_description: "Fresh Mediterranean fish, tahini-dressed piyaz and charcoal şiş kebab, plus olive-oil dishes, börek, gözleme, baklava and künefe, and where to eat them."
 excerpt: >-
   Antalya, located on Turkey’s breathtaking Mediterranean coast, is famous not
   only for its crystal-clear turquoise waters, sun-soaked beaches, and historic…

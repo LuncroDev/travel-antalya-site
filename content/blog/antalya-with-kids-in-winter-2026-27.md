@@ -4,6 +4,8 @@ slug: "antalya-with-kids-in-winter-2026-27"
 date: 2026-11-20T09:00:00+03:00
 date_display: "November 20, 2026"
 category: "Practical"
+seo_title: "Antalya with Kids in Winter 2026–27: Shows, Rainy Days"
+seo_description: "Antalya with kids in winter 2026–27: children's shows in Konyaaltı from November to January, the Nutcracker, the aquarium, Saklıkent snow and heated pools."
 excerpt: "Antalya with children this winter: family shows from November to January, the Nutcracker ballet, an aquarium day, Saklıkent snow and heated-pool hotels."
 photo_id: "konyaalti-beach"
 inline_photos:

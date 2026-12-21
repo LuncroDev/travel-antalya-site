@@ -4,6 +4,8 @@ slug: "antalya-hotels-with-heated-pools-winter"
 date: 2026-11-19T09:00:00+03:00
 date_display: "November 19, 2026"
 category: "Hotels"
+seo_title: "Antalya Hotels With Heated Pools: Winter 2026–27"
+seo_description: "Antalya hotels with heated pools this winter: 13 hotels in Belek, Lara, Kemer and the city, which pools are heated, dates, hours and who publishes 28°C."
 excerpt: "Antalya hotels with heated pools this winter: indoor and heated outdoor pools in Belek, Lara, Kemer and the city, with dates, hours and what to check."
 photo_id: "regnum-carya-82d9cd0c01"
 featured: false

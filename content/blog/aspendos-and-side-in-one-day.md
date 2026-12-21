@@ -4,6 +4,8 @@ slug: "aspendos-and-side-in-one-day"
 date: 2026-11-16T09:00:00+03:00
 date_display: "November 16, 2026"
 category: "Itineraries"
+seo_title: "Aspendos and Side in One Day: Hours, Route, Parking"
+seo_description: "Aspendos and Side in one day by car from Antalya: why Aspendos goes first in winter, opening hours, the aqueduct and bridge, Side parking and sunset."
 excerpt: "Aspendos and Side in one day by car from Antalya: why Aspendos goes first in winter, opening hours, €15 and €5 tickets, the bridge, parking and sunset at Side."
 photo_id: "aspendos-theatre"
 featured: false

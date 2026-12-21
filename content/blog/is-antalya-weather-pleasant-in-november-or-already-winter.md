@@ -4,6 +4,8 @@ slug: is-antalya-weather-pleasant-in-november-or-already-winter
 date: 2026-02-09T15:17:26.000Z
 date_display: 'February 9, 2026'
 category: Weather
+seo_title: "Antalya Weather in November: Temps, Sea and Rain"
+seo_description: "Antalya in November is still mild: days of 18–23°C, evenings of 10–14°C and a 21–23°C sea that is fine for swimming. Rain, crowds, prices and packing."
 excerpt: >-
   Antalya is one of Turkey’s most loved travel destinations, famous for its
   sunny coastline, turquoise sea, ancient ruins, and relaxed Mediterranean…

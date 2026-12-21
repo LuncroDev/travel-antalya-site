@@ -4,6 +4,8 @@ slug: "antalya-airport-transfers-belek-side-kemer-kas"
 date: 2026-11-11T11:00:00+03:00
 date_display: "November 11, 2026"
 category: "Practical"
+seo_title: "Antalya Airport Transfers: Belek, Side, Kemer, Kaş"
+seo_description: "Antalya Airport transfers to Belek, Side, Kemer and Kaş: which terminal, taxis, hotel transfers, car hire, the AntRay tram, buses and official distances."
 excerpt: "Antalya Airport transfers to Belek, Side, Kemer and Kaş: terminals, taxis, hotel transfers, the AntRay tram, buses and minibuses, with official distances."
 photo_id: "commons-antalya-varyant"
 featured: false

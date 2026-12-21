@@ -4,6 +4,8 @@ slug: "antalya-airport-to-belek-golf-courses"
 date: 2026-11-21T09:00:00+03:00
 date_display: "November 21, 2026"
 category: "Golf"
+seo_title: "Antalya Airport to Belek Golf Courses: Times, Shuttles"
+seo_description: "Antalya Airport to Belek golf courses: clubs put themselves 25 to 45 minutes away. Each club's published distance, free hotel shuttles and bag storage."
 excerpt: "Antalya Airport to Belek golf courses: each club's published distance or drive time, hotel shuttles between courses, and where to store your golf bag."
 photo_id: "commons-antalya-airport-ayt-turkey-2022"
 featured: false

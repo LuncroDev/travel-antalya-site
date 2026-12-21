@@ -4,6 +4,8 @@ slug: "things-to-do-in-belek"
 date: 2026-12-07T10:00:00+03:00
 date_display: "December 7, 2026"
 category: "Itineraries"
+seo_title: "Things to Do in Belek: Beaches, Aspendos, Land of Legends"
+seo_description: "Things to do in Belek, 30 km east of Antalya: two free public beaches, The Land of Legends, Aspendos and Perge, golf, birdwatching and winter day trips."
 excerpt: "Things to do in Belek, Antalya: public beaches, The Land of Legends, Aspendos, Perge, golf, birds and turtles, with winter 2026–27 hours and prices."
 photo_id: "aspendos-theatre"
 featured: false

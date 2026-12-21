@@ -4,6 +4,8 @@ slug: "cirali-and-olympos-where-to-stay-eat-walk"
 date: 2026-11-21T09:00:00+03:00
 date_display: "November 21, 2026"
 category: "Itineraries"
+seo_title: "Çıralı and Olympos: Where to Stay, Ruins, Chimaera"
+seo_description: "Çıralı and Olympos south of Kemer: a turtle-nesting beach, Lycian ruins in a forest valley (€10 in winter), the Chimaera flames, Olympos Lodge and walks."
 excerpt: "Çıralı and Olympos on the Lycian coast: a turtle beach, ruins in a forest valley, the Chimaera flames, Olympos Lodge, winter fees and the Lycian Way."
 photo_id: "cirali-beach"
 inline_photos:

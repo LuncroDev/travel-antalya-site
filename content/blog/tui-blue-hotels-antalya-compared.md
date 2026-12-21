@@ -4,6 +4,8 @@ slug: "tui-blue-hotels-antalya-compared"
 date: 2026-12-07T11:00:00+03:00
 date_display: "December 7, 2026"
 category: "Hotels"
+seo_title: "TUI BLUE Hotels in Antalya: Adults-Only vs Family"
+seo_description: "TUI BLUE hotels in Antalya compared: three adults-only and three family resorts in Belek and Side, with rooms, beaches, heated pools and kids' clubs."
 excerpt: "TUI BLUE hotels in Antalya compared: three adults-only and three family resorts in Belek and Side, with beaches, heated pools, kids' clubs and seasons."
 photo_id: "commons-side-turkey-beach-122502321"
 featured: false

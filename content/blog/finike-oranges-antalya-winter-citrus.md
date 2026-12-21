@@ -4,6 +4,8 @@ slug: "finike-oranges-antalya-winter-citrus"
 date: 2026-11-20T09:00:00+03:00
 date_display: "November 20, 2026"
 category: "Food"
+seo_title: "Finike Oranges: Antalya's Winter Citrus Season"
+seo_description: "Finike oranges, a seedless Washington Navel with GI status, are best from December to February. Why they matter, where to taste them and a Finike day trip."
 excerpt: "Finike oranges and Antalya's winter citrus: when the season peaks, what makes the Finike orange special, where to taste it and a Limyra and Arykanda day trip."
 photo_id: "area-finike-1"
 inline_photos:

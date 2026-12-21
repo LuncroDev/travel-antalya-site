@@ -4,6 +4,8 @@ slug: "kalkan-day-trips-tlos-pinara-saklikent"
 date: 2026-11-28T09:00:00+03:00
 date_display: "November 28, 2026"
 category: "Itineraries"
+seo_title: "Day Trips From Kalkan: Tlos, Pınara and Saklıkent Gorge"
+seo_description: "Day trips from Kalkan to Tlos, free-entry Pınara and Saklıkent Gorge in Muğla: hours, fees, what to bring and which sites to pair in one day."
 excerpt: "Day trips from Kalkan over the Muğla border: Tlos and its acropolis tombs, free-entry Pınara and Saklıkent Gorge, with hours, fees and what's unconfirmed."
 photo_id: "kalkan-harbour"
 featured: false

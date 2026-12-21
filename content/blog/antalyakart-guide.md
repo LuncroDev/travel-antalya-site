@@ -4,6 +4,8 @@ slug: "antalyakart-guide"
 date: 2026-11-14T09:00:00+03:00
 date_display: "November 14, 2026"
 category: "Practical"
+seo_title: "AntalyaKart: Fares, Top-Ups and the Official Website"
+seo_description: "AntalyaKart guide: 42 TL rides or 50 TL by bank card, where to buy and top up, free transfers and links to the official antalyakart.com.tr pages."
 excerpt: "AntalyaKart guide: 42 TL rides, where to buy and top up, free transfers, bank-card fares and who rides free on Antalya's buses and trams."
 photo_id: "commons-antalya-turkey-feb-2022-tram"
 featured: false

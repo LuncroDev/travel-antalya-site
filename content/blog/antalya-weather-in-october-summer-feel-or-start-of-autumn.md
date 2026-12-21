@@ -4,6 +4,8 @@ slug: antalya-weather-in-october-summer-feel-or-start-of-autumn
 date: 2026-02-03T14:17:39.000Z
 date_display: 'February 3, 2026'
 category: Weather
+seo_title: "Antalya Weather in October: Still Beach Weather?"
+seo_description: "Yes, mostly: highs of 25–28°C, nights of 15–18°C, a sea around 24°C and little rain until late in the month. Beaches, sightseeing, crowds and packing."
 excerpt: >-
   Antalya is one of Turkey’s most loved holiday destinations, well known for its
   long coastline, beautiful beaches, ancient ruins, luxury resorts, and warm…

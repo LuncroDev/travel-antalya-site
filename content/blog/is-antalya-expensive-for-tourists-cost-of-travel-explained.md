@@ -5,6 +5,8 @@ date: '2026-11-04T09:00:00+03:00'
 date_display: 'November 4, 2026'
 category: Practical
 featured: false
+seo_title: "Is Antalya Expensive? Hotel, Food and Daily Costs"
+seo_description: "Antalya can be cheap or luxurious. Hotel, food, transport and attraction costs explained, a daily budget breakdown, cheaper months and money-saving tips."
 excerpt: >-
   Antalya is one of the most popular travel destinations in Turkey, loved for
   its beautiful beaches, rich history, warm Mediterranean climate, and famous…

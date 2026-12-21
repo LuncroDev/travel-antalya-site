@@ -5,6 +5,8 @@ date: 2026-01-22T10:03:58+03:00
 date_display: "January 22, 2026"
 category: "Weather"
 cover: "/images/photos/things-to-do-cover.jpg"
+seo_title: "Is Antalya Weather Good in April? Temps, Rain and Sea"
+seo_description: "Good for sightseeing: April highs of 20–23°C, nights of 12–14°C, 30–40 mm of rain and a cool 18–19°C sea. Crowds, activities and what to pack."
 excerpt: "Antalya is one of Turkey’s most popular holiday destinations, attracting millions of tourists each year with its stunning beaches, rich historical landmarks, warm…"
 featured: false
 photo_id: "kursunlu-waterfall"

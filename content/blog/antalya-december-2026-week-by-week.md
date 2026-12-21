@@ -4,6 +4,8 @@ slug: "antalya-december-2026-week-by-week"
 date: 2026-11-20T09:00:00+03:00
 date_display: "November 20, 2026"
 category: "Practical"
+seo_title: "Antalya in December 2026: Week-by-Week Events"
+seo_description: "What's on in Antalya in December 2026, week by week: the Women's EHF EURO on 3, 5 and 7 December, concerts, theatre, Belek golf events and New Year's Eve."
 excerpt: "Antalya in December 2026, week by week: women's handball, concerts, theatre, Belek golf events, orchestra holiday concerts and what to know around Christmas."
 photo_id: "hadrians-gate"
 inline_photos:

@@ -4,6 +4,8 @@ slug: "antalya-club-resorts-open-in-winter"
 date: 2026-11-22T09:00:00+03:00
 date_display: "November 22, 2026"
 category: "Hotels"
+seo_title: "Antalya Club Resorts Open in Winter: 2026–27 Dates"
+seo_description: "Antalya club resorts open in winter 2026–27: TUI MAGIC LIFE Jacaranda from 8 November, ROBINSON Nobilis all year, Masmavi's two windows and heated pools."
 excerpt: "Which club resorts in Antalya are open in winter 2026–27? ROBINSON and TUI MAGIC LIFE season dates, heated pools and airport distances, checked today."
 photo_id: "nobilis-golf"
 featured: false

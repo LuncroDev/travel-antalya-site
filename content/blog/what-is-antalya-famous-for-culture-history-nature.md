@@ -5,6 +5,8 @@ date: '2026-10-31T09:00:00+03:00'
 date_display: 'October 31, 2026'
 category: Culture
 featured: false
+seo_title: "What Is Antalya Famous For? Beaches, Ruins, Food"
+seo_description: "Antalya is famous for its Mediterranean beaches, Kaleiçi old town, ancient cities like Perge and Aspendos, waterfalls, mountains and local food."
 excerpt: >-
   Antalya is one of Turkey’s most popular and loved travel destinations,
   welcoming visitors from all over the world every year. Many travelers ask the

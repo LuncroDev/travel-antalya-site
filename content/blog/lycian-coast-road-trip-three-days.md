@@ -4,6 +4,8 @@ slug: "lycian-coast-road-trip-three-days"
 date: 2026-11-23T09:00:00+03:00
 date_display: "November 23, 2026"
 category: "Itineraries"
+seo_title: "Lycian Coast Road Trip: 3 Days From Phaselis to Patara"
+seo_description: "A three-day Lycian coast drive from Antalya: Phaselis, Olympos, Myra, St Nicholas, Xanthos and Patara, with nights in Çıralı and Kaş and winter hours."
 excerpt: "A three-day Lycian coast road trip from Antalya: Phaselis, Olympos, Myra, Xanthos and Patara, with winter hours, fees and closures checked today."
 photo_id: "myra-rock-tombs"
 inline_photos:

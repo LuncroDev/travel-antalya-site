@@ -4,6 +4,8 @@ slug: "belek-kids-clubs-compared"
 date: 2026-11-30T09:00:00+03:00
 date_display: "November 30, 2026"
 category: "Hotels"
+seo_title: "Belek Kids' Clubs Compared: Ages, Hours, Winter Opening"
+seo_description: "Belek kids' clubs at 12 resorts compared: age groups from baby clubs to teens, opening hours, paid babysitting and which clubs say they run in winter."
 excerpt: "Belek kids' clubs compared: age groups, hours, baby clubs, paid babysitting and winter opening at 12 resorts, from the hotels' own pages."
 photo_id: "gloria-pool-pavilion-2005"
 featured: false

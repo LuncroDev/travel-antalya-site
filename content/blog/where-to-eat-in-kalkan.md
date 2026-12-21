@@ -4,6 +4,8 @@ slug: "where-to-eat-in-kalkan"
 date: 2026-11-28T09:00:00+03:00
 date_display: "November 28, 2026"
 category: "Food"
+seo_title: "Where to Eat in Kalkan: Harbour Meze, Rooftop Fish"
+seo_description: "Where to eat in Kalkan: Pruva's harbour meyhane with live fasıl, Korsan Meze, open since 1979, and the Korsan Fish Terrace rooftop, with 2026 menus."
 excerpt: "Where to eat in Kalkan: Pruva's harbour meyhane, Korsan Meze and the Korsan Fish Terrace rooftop, with 2026 menu prices, booking numbers and winter tips."
 cover: "/images/uploads/venue-pruva-meyhane-kalkan-1.webp"
 cover_alt: "Pruva's dining room seen through its glass front: wooden tables, hanging lamps and the Pruva logo, with Kalkan harbour visible through the far windows"

@@ -4,6 +4,8 @@ slug: "konyaalti-beach-hotels-compared-winter"
 date: 2026-11-21T09:00:00+03:00
 date_display: "November 21, 2026"
 category: "Hotels"
+seo_title: "Konyaaltı Beach Hotels in Winter: Indoor Pools and Spas"
+seo_description: "Four Konyaaltı seafront hotels compared for winter: Porto Bello, SeaLife, Crowne Plaza and Hotel SU, with heated indoor pools, spas and getting around."
 excerpt: "Konyaaltı seafront hotels compared for winter: Porto Bello, SeaLife, Crowne Plaza and Hotel SU, with indoor pools, spas and what each site leaves out."
 photo_id: "commons-tr-al-antalya-konyaalt-beach-88"
 inline_photos:

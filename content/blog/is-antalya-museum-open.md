@@ -4,6 +4,8 @@ slug: "is-antalya-museum-open"
 date: 2026-11-29T09:00:00+03:00
 date_display: "November 29, 2026"
 category: "Practical"
+seo_title: "Is Antalya Museum Open? Closure, New Museum, Alternatives"
+seo_description: "No: Antalya Museum closed on 16 July 2025 while a new museum is built, with no reopening date. Where the collection is and which museums to see instead."
 excerpt: "Is Antalya Museum open? No. Why it closed in 2025, what is being built, where the collection is, and the museums near Antalya you can visit now."
 photo_id: "commons-dancing-woman-antalya-museum-p9281518"
 featured: false

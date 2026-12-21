@@ -4,6 +4,8 @@ slug: "antalya-in-january-2027-whats-on"
 date: 2026-11-20T09:00:00+03:00
 date_display: "November 20, 2026"
 category: "Practical"
+seo_title: "Antalya in January 2027: Events, Golf, Things to Do"
+seo_description: "What's on in Antalya in January 2027: dated plays, orchestra concerts and family shows, ANFAŞ trade fairs (12–15 January) and junior and senior golf."
 excerpt: "What's on in Antalya in January 2027: confirmed theatre, family shows, ANFAŞ trade fairs, Legends Tour Q-School and U.S. Kids Golf in Belek, plus planning tips."
 photo_id: "hadrians-gate"
 inline_photos:

@@ -5,6 +5,8 @@ date: '2026-10-27T09:00:00+03:00'
 date_display: 'October 27, 2026'
 category: Things to do
 featured: false
+seo_title: "Top Attractions in Antalya: Kaleiçi, Beaches, Ruins"
+seo_description: "Top attractions in Antalya: Kaleiçi and Hadrian's Gate, Lara and Konyaaltı beaches, Düden and Manavgat waterfalls, Aspendos, Perge, Termessos and Tahtalı."
 excerpt: >-
   Antalya is one of the most beautiful and popular travel destinations in
   Turkey, known for its stunning beaches, rich history, natural scenery, and

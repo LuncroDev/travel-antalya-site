@@ -4,6 +4,8 @@ slug: "antalya-to-kas-day-trip"
 date: 2026-11-09T09:30:00+03:00
 date_display: "November 9, 2026"
 category: "Itineraries"
+seo_title: "Antalya to Kaş Day Trip: Route, Stops and Timings"
+seo_description: "Antalya to Kaş day trip: 187 km of coast road via Kemer, Finike and Demre, stops at Myra, St Nicholas, Kaputaş and Kaş town, and a realistic timetable."
 excerpt: "Plan an Antalya to Kaş day trip: the 187 km coast road, the best stops at Myra, St Nicholas, Kekova and Kaputaş, and a realistic timetable."
 photo_id: "kas-harbour"
 featured: false

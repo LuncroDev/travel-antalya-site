@@ -4,6 +4,8 @@ slug: "pet-friendly-hotels-antalya"
 date: 2026-12-02T09:00:00+03:00
 date_display: "December 2, 2026"
 category: "Hotels"
+seo_title: "Pet-Friendly Hotels in Antalya: Rules and Weight Limits"
+seo_description: "Pet-friendly hotels in Antalya: nine hotels in Kemer, Lara, the city, Kaş and Kalkan that take pets, their weight limits and fees, plus entry rules."
 excerpt: "Pet-friendly hotels in Antalya, Kemer to Kalkan: weight limits, fees and no-go areas at nine hotels, plus Türkiye's entry rules for dogs and cats."
 photo_id: "commons-karaalioglu-park-antalya-turkey-feb-2022-landscape-and-dog"
 featured: false

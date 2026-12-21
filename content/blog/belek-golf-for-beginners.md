@@ -4,6 +4,8 @@ slug: "belek-golf-for-beginners"
 date: 2026-11-10T09:00:00+03:00
 date_display: "November 10, 2026"
 category: "Golf"
+seo_title: "Belek Golf for Beginners: Lessons, 9 Holes, Handicaps"
+seo_description: "Belek golf for beginners: Gloria's four-day starter package, academies at Sueno, Cullinan and Antalya Golf Club, the 9-hole Verde course and handicaps."
 excerpt: "Belek golf for beginners: which academies run starter courses, the 9-hole Verde course, handicap limits for new players and what to check before you book."
 photo_id: "gloria-golf"
 featured: false

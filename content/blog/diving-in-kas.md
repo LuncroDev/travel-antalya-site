@@ -4,6 +4,8 @@ slug: "diving-in-kas"
 date: 2026-11-20T09:00:00+03:00
 date_display: "November 20, 2026"
 category: "Practical"
+seo_title: "Diving in Kaş: Dive Sites, Wrecks, Season and Rules"
+seo_description: "Diving in Kaş: 28 official dive sites, an April to January season, the Dakota wreck at 20 m, Kekova no-dive zones, the 30 m limit and dive centre checks."
 excerpt: "Diving in Kaş: 28 official dive sites, an April–January season, a sunken Dakota, the Kekova no-dive zones and how to check a dive centre."
 photo_id: "kas-harbour"
 photo_exact: false

@@ -4,6 +4,8 @@ slug: "gault-millau-antalya-restaurants-2026"
 date: 2026-11-24T09:00:00+03:00
 date_display: "November 24, 2026"
 category: "Food"
+seo_title: "Gault&Millau Antalya 2026: All 17 Toque Restaurants"
+seo_description: "Gault&Millau Antalya 2026: all 17 restaurants with toques, from three-toque 7 Mehmet to Lara's fish houses, with scores, areas and how to book."
 excerpt: "Gault&Millau Antalya 2026: all 17 restaurants with toques, from three-toque 7 Mehmet to Lara's fish houses, plus how scoring works and how to book."
 photo_id: "commons-gulf-of-antalya"
 featured: false

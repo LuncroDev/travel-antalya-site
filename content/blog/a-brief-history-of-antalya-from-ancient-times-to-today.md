@@ -5,6 +5,8 @@ date: '2026-11-01T09:00:00+03:00'
 date_display: 'November 1, 2026'
 category: History
 featured: false
+seo_title: "History of Antalya: Attalus II to the Ottomans and Today"
+seo_description: "Antalya history in brief: founded around 150 BC by King Attalus II of Pergamon, then Roman, Byzantine, Seljuk and Ottoman rule, and the sites that show it."
 excerpt: >-
   Antalya is one of Turkey’s most famous cities. It is known around the world
   for its beautiful coastlines, sunny weather, and rich cultural life. But…

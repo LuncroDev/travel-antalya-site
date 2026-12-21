@@ -4,6 +4,8 @@ slug: "kekova-boat-trips"
 date: 2026-11-18T09:00:00+03:00
 date_display: "November 18, 2026"
 category: "Itineraries"
+seo_title: "Kekova Boat Trip: Sunken City, Simena and Departures"
+seo_description: "Kekova boat trips from Üçağız and Kaş: the sunken city, Simena castle (€4, open all winter), the no-diving rule over the ruins and what to ask first."
 excerpt: "Kekova boat trips from Üçağız and Kaş: the sunken city, Simena castle, the no-diving rule and winter hours, plus what no official source tells you."
 photo_id: "kas-harbour"
 photo_exact: false

@@ -4,6 +4,8 @@ slug: "kas-in-winter"
 date: 2026-12-03T09:00:00+03:00
 date_display: "December 3, 2026"
 category: "Weather"
+seo_title: "Kaş in Winter: Weather, Open Hotels and Things to Do"
+seo_description: "Kaş in winter: a 21°C sea in early December, two hotels open all year, winter hours at Myra and Patara, restaurants, boats, diving and walking."
 excerpt: "Kaş in winter: official weather normals, which hotels say they open all year, restaurant hours, winter times at Myra and Patara, boats, diving and walking."
 photo_id: "commons-2023-11-06-sunset-in-kas-seen-from-eski-antalya-caddesi"
 featured: false

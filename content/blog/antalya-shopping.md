@@ -4,6 +4,8 @@ slug: "antalya-shopping"
 date: "2026-11-18"
 date_display: "November 18, 2026"
 category: "Practical"
+seo_title: "Antalya Shopping: Old Bazaar, Markets and Malls"
+seo_description: "Antalya shopping: Kaleiçi's old bazaar streets, 30 weekly pazar markets by day, TerraCity and Migros malls, and registered products like Döşemealtı rugs."
 excerpt: "Antalya shopping guide: the old bazaar streets of Kaleiçi, weekly pazar markets by day, two big malls, and registered local products to bring home."
 photo_id: "commons-unemployed-mannequin-torsos-old-bazaar-antalya-turkey"
 featured: false

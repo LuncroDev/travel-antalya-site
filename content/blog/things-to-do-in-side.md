@@ -4,6 +4,8 @@ slug: "things-to-do-in-side"
 date: 2026-12-08T10:00:00+03:00
 date_display: "December 8, 2026"
 category: "Itineraries"
+seo_title: "Things to Do in Side: Temple, Museum, Beaches, Boats"
+seo_description: "Things to do in Side, Türkiye: sunset at the Temple of Apollo, the museum in a Roman bath, sandy beaches, Manavgat river boats, markets and day trips."
 excerpt: "Things to do in Side, Türkiye: the Temple of Apollo, museum, sandy beaches, markets, Manavgat boats and day trips, with winter 2026–27 hours and prices."
 photo_id: "commons-2023-01-16-side-turkey-15"
 inline_photos:

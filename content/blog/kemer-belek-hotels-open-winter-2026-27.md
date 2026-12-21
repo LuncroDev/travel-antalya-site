@@ -4,6 +4,8 @@ slug: "kemer-belek-hotels-open-winter-2026-27"
 date: 2026-11-21T09:00:00+03:00
 date_display: "November 21, 2026"
 category: "Hotels"
+seo_title: "Kemer and Belek Winter Hotels 2026–27: Pools, Spas, Dates"
+seo_description: "Three Kemer and Belek resorts open in winter 2026–27: Fame Residence Kemer (1 Nov–31 Mar), Ela Excellence and Bellis, with heated pools, spas and caveats."
 excerpt: "Three Kemer and Belek resorts that publish winter operations for 2026–27: Fame Residence Kemer, Ela Excellence and Bellis, with heated pools, spas and caveats."
 photo_id: "commons-kemer-beach-antalya"
 inline_photos:

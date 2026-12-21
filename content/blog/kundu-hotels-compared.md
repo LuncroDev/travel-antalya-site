@@ -4,6 +4,8 @@ slug: "kundu-hotels-compared"
 date: 2026-12-03T09:00:00+03:00
 date_display: "December 3, 2026"
 category: "Hotels"
+seo_title: "Kundu Hotels Compared: Beaches, Aquaparks and Winter"
+seo_description: "Nine Kundu hotels east of Lara compared: beaches and piers, up to 15 slides, kids' clubs, airport distances from about 10 km and winter details."
 excerpt: "Kundu hotels compared: nine resorts east of Lara, with beaches, piers, slides, kids' clubs, airport distances and winter details from their own sites."
 photo_id: "commons-miracle-entrance-view-2023"
 photo_exact: false

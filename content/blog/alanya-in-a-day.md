@@ -4,6 +4,8 @@ slug: "alanya-in-a-day"
 date: 2026-11-15T09:00:00+03:00
 date_display: "November 15, 2026"
 category: "Itineraries"
+seo_title: "Alanya in a Day: Castle, Cable Car, Beach and Harbour"
+seo_description: "Alanya in a day: the cable car up to the castle, the Alanya Museum, Damlataş Cave and Cleopatra Beach, then the Red Tower and harbour, with winter hours."
 excerpt: "Alanya in a day: the castle by cable car, the Alanya Museum, Cleopatra Beach and Damlataş Cave, then the Red Tower and harbour. Hours, fees and timings."
 photo_id: "alanya-harbour"
 featured: false

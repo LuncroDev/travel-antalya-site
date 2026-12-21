@@ -4,6 +4,8 @@ slug: "night-golf-in-belek"
 date: 2026-11-10T11:00:00+03:00
 date_display: "November 10, 2026"
 category: "Golf"
+seo_title: "Night Golf in Belek: Floodlit Courses, Times, Booking"
+seo_description: "Night golf in Belek: Carya lights all 18 holes, Montgomerie Maxx Royal holes 10–18, plus National and Cullinan Links, with start times and how to book."
 excerpt: "Night golf in Belek: which courses have floodlights (Carya, Montgomerie Maxx Royal, National, Cullinan Links), what each club sells and how to book."
 photo_id: "regnum-carya-golf-2022"
 featured: false

@@ -4,6 +4,8 @@ slug: "turkish-breakfast-in-antalya"
 date: 2026-11-13T09:00:00+03:00
 date_display: "November 13, 2026"
 category: "Food"
+seo_title: "Turkish Breakfast in Antalya: What to Order, Where"
+seo_description: "Turkish breakfast in Antalya: how a serpme kahvaltı works, the cheeses, eggs and breads to order, local bitter orange and bergamot jams, and where to go."
 excerpt: "Turkish breakfast in Antalya made simple: what to order at a serpme kahvaltı, local jams and cheeses to look for, etiquette and where to go."
 photo_id: "commons-menemen-varuna-gezgin-cafe-kaleici-old-town-antalya-turkey"
 featured: false

@@ -9,6 +9,8 @@ photo_id: commons-tr-al-antalya-cumhuriyet-meydani-kapali-otapark-near-republic-
 source_doc: >-
   https://docs.google.com/document/d/1Rt9UuZW5AxHN8tYrZPMg-Rzr_2zrwrGHyGLA1mHJSDs/edit
 title: "Where Is Antalya, Turkey? The Country and Why It's Popular"
+seo_title: "What Country Is Antalya In? Turkey, and Why It's Popular"
+seo_description: "Antalya is in Turkey, on the Mediterranean coast. A quick look at the country, then why Antalya is so popular: beaches, weather, ruins, resorts and food."
 excerpt: "Where is Antalya, Turkey? A city and province on the Mediterranean coast: the country, its location and why visitors love it."
 ---
 {% raw %}

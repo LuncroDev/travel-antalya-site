@@ -4,6 +4,8 @@ slug: "gloria-old-course-hole-by-hole"
 date: 2026-11-25T09:00:00+03:00
 date_display: "November 25, 2026"
 category: "Golf"
+seo_title: "Gloria Old Course Hole by Hole: Par and Metres"
+seo_description: "Gloria Old Course in Belek hole by hole: the 1997 layout, par 72 and 6,529 m from white, metres from all four tees, the scorecard mix-up and booking notes."
 excerpt: "Gloria Old Course hole by hole: par and metre lengths from all four tees for the 1997 Belek layout, the scorecard mix-up to know about, and booking notes."
 photo_id: "gloria-golf"
 featured: false

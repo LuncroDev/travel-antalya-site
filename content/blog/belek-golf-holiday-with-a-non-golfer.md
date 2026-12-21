@@ -4,6 +4,8 @@ slug: "belek-golf-holiday-with-a-non-golfer"
 date: 2026-11-11T09:00:00+03:00
 date_display: "November 11, 2026"
 category: "Golf"
+seo_title: "Belek Golf Holiday With a Non-Golfer: Resorts Compared"
+seo_description: "Belek golf holiday with a non-golfer: spas, beaches and kids' clubs at seven golf resorts, which club lets partners ride along and days out nearby."
 excerpt: "Planning a Belek golf holiday with a non-golfer? Spas, beaches and kids' clubs at seven golf resorts, buggy rules for partners, and days out nearby."
 photo_id: "gloria-golf"
 featured: false

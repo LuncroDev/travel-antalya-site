@@ -4,6 +4,8 @@ slug: "elmali-and-bey-mountains-day-trip"
 date: 2026-11-21T09:00:00+03:00
 date_display: "November 21, 2026"
 category: "Itineraries"
+seo_title: "Elmalı Day Trip from Antalya: Museum and Old Town"
+seo_description: "Elmalı day trip from Antalya: about 111 km to a highland town at 1,100 m with painted Lycian tomb replicas, Elmalı Treasure copies and an old centre."
 excerpt: "Elmalı day trip from Antalya: a highland town at about 1,100 m with a Lycian tomb museum, an old centre and cold winters. What to see and what to check."
 photo_id: "area-elmali-1"
 inline_photos:

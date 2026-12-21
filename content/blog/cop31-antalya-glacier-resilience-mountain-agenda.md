@@ -4,6 +4,8 @@ slug: "cop31-antalya-glacier-resilience-mountain-agenda"
 date: "2026-11-18T15:00:00+03:00"
 date_display: "November 18, 2026"
 category: "Culture"
+seo_title: "COP31 Antalya: Glacier Resilience and Mountain Agenda"
+seo_description: "COP31 Mountain Agenda session in Antalya, 12 November 2026: ADB's Masato Kanda on glaciers, water security, flood warnings and a $3.5 billion target."
 excerpt: "An Asian Development Bank session in Antalya linked glacier change to downstream water security, farming and flood warnings."
 photo_id: "cop31-mountain-agenda-session-2026"
 featured: false

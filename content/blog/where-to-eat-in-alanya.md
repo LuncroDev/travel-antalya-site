@@ -4,6 +4,8 @@ slug: "where-to-eat-in-alanya"
 date: 2026-12-05T09:00:00+03:00
 date_display: "December 5, 2026"
 category: "Food"
+seo_title: "Where to Eat in Alanya: Castle Road, Harbour, Beach"
+seo_description: "Where to eat in Alanya: eight restaurants on the castle road, the harbour's İskele Caddesi and Cleopatra Beach, with menus, hours and how to book."
 excerpt: "Where to eat in Alanya: castle-road terraces, harbour meze on İskele Caddesi and a Cleopatra Beach club, with prices and hours read on 5 December 2026."
 cover: "/images/uploads/venue-guverte-restaurant-alanya-1.webp"
 cover_alt: "A table set with wine and starters at Güverte, with boats in Alanya harbour behind"

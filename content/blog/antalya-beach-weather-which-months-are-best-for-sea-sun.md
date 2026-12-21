@@ -5,6 +5,8 @@ date: '2026-10-17T09:00:00+03:00'
 date_display: 'October 17, 2026'
 category: Weather
 featured: false
+seo_title: "Antalya Beach Weather: Best Months for Sea and Sun"
+seo_description: "Antalya beach weather: swim from late May to October, with the sea at 24–28°C in summer and 21–27°C in autumn. Month by month sea, sun and crowds."
 excerpt: >-
   Antalya, located on Turkey’s breathtaking southern coast, is one of the
   country’s most popular travel destinations, famous for its golden sandy

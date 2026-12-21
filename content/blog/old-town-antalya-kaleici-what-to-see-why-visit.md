@@ -5,6 +5,8 @@ date: '2026-11-02T09:00:00+03:00'
 date_display: 'November 2, 2026'
 category: Culture
 featured: false
+seo_title: "Antalya Old Town (Kaleiçi): Hadrian's Gate, Harbor, Food"
+seo_description: "Antalya Old Town (Kaleiçi): Hadrian's Gate, the Old Harbor, restored Ottoman houses, museums, shops and courtyard cafés, and the best seasons to walk it."
 excerpt: >-
   Antalya is one of the most beautiful cities in Turkey, and right at its heart
   is a truly special place called Antalya Old Town, known locally as Kaleiçi.…

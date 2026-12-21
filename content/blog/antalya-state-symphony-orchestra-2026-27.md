@@ -4,6 +4,8 @@ slug: "antalya-state-symphony-orchestra-2026-27"
 date: 2026-11-20T09:00:00+03:00
 date_display: "November 20, 2026"
 category: "Practical"
+seo_title: "Antalya State Symphony Orchestra: 2026–27 Dates"
+seo_description: "The Antalya State Symphony Orchestra's 2026–27 season: about 25 concerts at AKM, usually Fridays at 20:30, winter dates and the Aspendos finale on 28 May."
 excerpt: "The Antalya State Symphony Orchestra's 2026–27 season: Friday concerts at AKM, the 18 and 25 December concerts and the Aspendos finale on 28 May 2027."
 photo_id: "aspendos-theatre"
 inline_photos:

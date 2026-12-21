@@ -4,6 +4,8 @@ slug: what-is-antalya-weather-really-like-in-february
 date: 2026-02-03T14:33:31.000Z
 date_display: 'February 3, 2026'
 category: Weather
+seo_title: "Antalya Weather in February: Temps, Rain and Sea"
+seo_description: "Antalya in February is mild: highs of 13–16°C, nights of 6–9°C, a sea around 16–17°C, short showers and 5–6 hours of sun, plus what to pack and do."
 excerpt: >-
   Antalya is one of Turkey’s most popular travel destinations, known for its
   beautiful beaches, ancient history, green mountains, and warm Mediterranean…

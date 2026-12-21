@@ -4,6 +4,8 @@ slug: "stand-up-comedy-in-antalya-winter-2026-27"
 date: 2026-11-30T09:00:00+03:00
 date_display: "November 30, 2026"
 category: "Practical"
+seo_title: "Stand-Up Comedy in Antalya: Winter 2026–27 Dates, Tickets"
+seo_description: "Stand-up comedy in Antalya, winter 2026–27: dated Turkish shows in December and January at three halls, Biletix and Biletinial tickets, age limits and ID."
 excerpt: "Stand-up comedy in Antalya this winter: 16 dated nights in December and January, where to buy, age limits, ID checks and door rules."
 photo_id: "sight-karaalioglu-park-1"
 inline_photos:

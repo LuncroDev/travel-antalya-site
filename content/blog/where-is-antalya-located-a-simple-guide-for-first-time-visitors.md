@@ -5,6 +5,8 @@ date: '2026-10-22T09:00:00+03:00'
 date_display: 'October 22, 2026'
 category: Travel guide
 featured: false
+seo_title: "Where Is Antalya? Map, Location and How to Get There"
+seo_description: "Antalya is on Turkey's southwest Mediterranean coast, about 700 km south of Istanbul. Where it is on the map, the province and how to get there."
 excerpt: >-
   Antalya is one of Turkey’s most famous and visited travel destinations,
   attracting millions of tourists every year with its stunning beaches, rich…

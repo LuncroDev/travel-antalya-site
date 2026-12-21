@@ -7,6 +7,8 @@ cover: "/images/photos/kaputas-beach.jpg"
 featured: true
 photo_id: "kaputas-beach"
 title: "Kaputas Beach Kaş, Turkey: Guide to the Hidden Beach"
+seo_title: "Kaputaş Beach, Kaş: Getting There, Steps and Tips"
+seo_description: "Kaputaş Beach between Kaş and Kalkan: 7 km from Kalkan and 20 km from Kaş, the steps down from the coast road, when to go and what to bring."
 excerpt: "Kaputas Beach (Kaputaş Plajı) in Kaş, Turkey: how to get there, the steps down to the sand, when to go and what to bring."
 ---
 <h3 class="wp-block-heading"><strong>Antalya Travellers Must Visit Kaputaş Beach</strong></h3>

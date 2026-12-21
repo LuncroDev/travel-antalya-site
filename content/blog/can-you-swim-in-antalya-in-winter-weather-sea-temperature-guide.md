@@ -5,6 +5,8 @@ date: '2026-10-14T09:00:00+03:00'
 date_display: 'October 14, 2026'
 category: Weather
 featured: false
+seo_title: "Can You Swim in Antalya in Winter? Sea Temps and Tips"
+seo_description: "Yes, for short dips: the sea is about 18.8°C in December, 17.7°C in January and 16.8°C in February. Wetsuit and safety tips, heated pools and beaches."
 excerpt: >-
   Antalya, located on Turkey’s sunny southern coast along the Mediterranean, is
   one of the country’s top destinations for travelers seeking a mix of…

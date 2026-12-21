@@ -5,6 +5,8 @@ date: '2026-10-30T09:00:00+03:00'
 date_display: 'October 30, 2026'
 category: Families
 featured: false
+seo_title: "Is Antalya Good for Families? Kids' Activities and Beaches"
+seo_description: "Yes: calm beaches at Lara and Konyaaltı, Aqua Land and The Land of Legends, Düden Waterfalls, the Tahtalı cable car, Kaleiçi and family resort tips."
 excerpt: >-
   Antalya is one of Turkey’s most popular holiday destinations, and it is
   especially well-suited for family vacations. The city is famous for its

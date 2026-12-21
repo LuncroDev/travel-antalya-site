@@ -4,6 +4,8 @@ slug: "antalya-february-march-2027-whats-on"
 date: 2026-11-28T09:00:00+03:00
 date_display: "November 28, 2026"
 category: "Practical"
+seo_title: "Antalya in February and March 2027: Events, Cycling"
+seo_description: "What's on in Antalya in February and March 2027: dated plays and concerts, Grand Prix bike races, the Tour of Antalya (4–7 March) and peak golf weeks."
 excerpt: "What's on in Antalya in February and March 2027: theatre and concerts with confirmed dates, the Tour of Antalya and Grand Prix bike races, and golf."
 photo_id: "kaleici-marina"
 featured: false

@@ -5,6 +5,8 @@ date: '2026-10-19T09:00:00+03:00'
 date_display: 'October 19, 2026'
 category: Weather
 featured: false
+seo_title: "What to Wear in Antalya: Month-by-Month Packing List"
+seo_description: "What to wear in Antalya each month: light summer clothes, layers for spring and autumn, a rain jacket in winter, and what to cover for mosques."
 excerpt: >-
   Antalya is one of the most visited destinations in Turkey, famous for its
   beautiful beaches, rich history, luxury resorts, and sunny Mediterranean…

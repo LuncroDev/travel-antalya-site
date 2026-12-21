@@ -4,6 +4,8 @@ slug: "live-music-antalya-winter-venues"
 date: 2026-11-20T09:00:00+03:00
 date_display: "November 20, 2026"
 category: "Practical"
+seo_title: "Live Music in Antalya This Winter: Venues and Tickets"
+seo_description: "Live music in Antalya this winter: The Bar Kaleiçi, Holly Stone, The Sponge, jazz at The 251 Soul and municipal halls, with start times and ticket sites."
 excerpt: "Live music in Antalya this winter: The Bar in Kaleiçi, Holly Stone, The Sponge, jazz at The 251 Soul and municipal halls, with confirmed December dates."
 photo_id: "kaleici-marina"
 inline_photos:

@@ -4,6 +4,8 @@ slug: "7-day-antalya-itinerary"
 date: 2026-11-10T13:00:00+03:00
 date_display: "November 10, 2026"
 category: "Itineraries"
+seo_title: "7-Day Antalya Itinerary: Kaleiçi, Ruins and Coast"
+seo_description: "A 7-day Antalya itinerary: four nights in the city, then Çıralı and Kaş, with Perge, Aspendos, Side, Termessos, Myra, Patara, closures and ticket tips."
 excerpt: "A 7-day Antalya itinerary: Kaleiçi, Perge and Aspendos, Side, Termessos, the Kemer coast, Myra and Kaş, with current closures and ticket tips."
 photo_id: "konyaalti-cliffs"
 featured: false

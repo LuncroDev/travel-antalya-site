@@ -4,6 +4,8 @@ slug: "belek-golf-groups-and-societies"
 date: 2026-12-09T09:00:00+03:00
 date_display: "December 9, 2026"
 category: "Golf"
+seo_title: "Belek Golf for Groups: Flights, Free Places, Costs"
+seo_description: "Belek golf for groups: the SunExpress golf fare for 8 to 50 players, 7+1 and 11+1 free places, night golf for eight or more and what three rounds cost."
 excerpt: "Belek golf for groups in 2026–27: the SunExpress golf fare, 7+1 and 11+1 free places, night golf for eight or more, and what three rounds cost each."
 cover: "/images/uploads/venue-sueno-golf-club-p01.webp"
 cover_alt: "Aerial view of Sueno Golf Club in Belek, with fairways, bunkers and cart paths winding between pine woods and a dark green lake"

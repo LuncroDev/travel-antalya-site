@@ -4,6 +4,8 @@ slug: "museumpass-the-mediterranean-antalya"
 date: 2026-11-10T12:00:00+03:00
 date_display: "November 10, 2026"
 category: "Practical"
+seo_title: "MuseumPass Antalya: Is the Mediterranean Pass Worth It?"
+seo_description: "MuseumPass The Mediterranean costs €90 for 7 days and covers 20+ Antalya sites. Which ones, what's closed, single ticket prices and when the pass pays."
 excerpt: "MuseumPass The Mediterranean costs €90 for 7 days. Which Antalya sites it covers, what is closed, ticket prices compared, and when the pass pays."
 photo_id: "aspendos-entrance"
 featured: false

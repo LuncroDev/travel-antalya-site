@@ -7,6 +7,8 @@ cover: "/images/photos/antalya-coastline.jpg"
 featured: false
 photo_id: "commons-the-winter-sea-in-antalia-panoramio"
 title: "Antalya Winter Guide: Weather, Sea and Things to Do"
+seo_title: "Antalya in Winter: Weather, Sea and What Stays Open"
+seo_description: "Antalya in winter, December to February: mild days, sea temperature, which sights and hotels stay open and the best things to do in the off-season."
 excerpt: "Antalya winter guide: mild weather, sea temperature, what stays open and the best things to do from December to February."
 ---
 <h2 class="wp-block-heading">Why Winter in Antalya Is a Hidden Gem</h2>

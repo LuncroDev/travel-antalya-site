@@ -5,6 +5,8 @@ date: '2026-10-28T09:00:00+03:00'
 date_display: 'October 28, 2026'
 category: Beaches
 featured: false
+seo_title: "Is Antalya Good for a Beach Holiday? Beaches, Best Months"
+seo_description: "Yes: Antalya has more than 300 sunny days a year. Lara vs Konyaaltı, quieter Olympos, Adrasan, Phaselis and Çıralı, water sports and the best months."
 excerpt: >-
   Antalya is one of Turkey’s most famous and visited destinations, especially
   for travelers who love sun, sea, and sand. Often called the crown jewel of

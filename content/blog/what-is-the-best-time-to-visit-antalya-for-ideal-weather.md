@@ -5,6 +5,8 @@ date: '2026-10-16T09:00:00+03:00'
 date_display: 'October 16, 2026'
 category: Weather
 featured: false
+seo_title: "Best Time to Visit Antalya: Weather, Sea and Seasons"
+seo_description: "Best time to visit Antalya: late May to September for swimming, April, May or October for sightseeing, winter for low prices, with temperatures by month."
 excerpt: >-
   Antalya, located on Turkey’s breathtaking southern coast, is one of the
   country’s most popular travel destinations, famous for its golden sandy

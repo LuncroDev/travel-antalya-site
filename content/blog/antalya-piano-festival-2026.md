@@ -4,6 +4,8 @@ slug: "antalya-piano-festival-2026"
 date: 2026-11-26T09:00:00+03:00
 date_display: "November 26, 2026"
 category: "Culture"
+seo_title: "Antalya Piano Festival 2026: Programme and Tickets"
+seo_description: "Antalya Piano Festival 2026, 27 November to 13 December: eleven concerts at 20:30 in AKM's Aspendos Hall, the full programme, Biletix tickets and picks."
 excerpt: "Antalya Piano Festival 2026: 11 evening concerts at AKM's Aspendos Hall from 27 November to 13 December, tickets on Biletix from ₺100. Full programme."
 photo_id: "kaleici-marina"
 featured: false

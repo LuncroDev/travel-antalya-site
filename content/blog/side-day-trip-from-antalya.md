@@ -4,6 +4,8 @@ slug: "side-day-trip-from-antalya"
 date: 2026-11-12T10:00:00+03:00
 date_display: "November 12, 2026"
 category: "Itineraries"
+seo_title: "Side Day Trip from Antalya: Buses, Museum, Temple"
+seo_description: "A Side day trip from Antalya, 75 km east: a timed walk to the museum, harbour and Temple of Apollo, minibus and car tips, and the theatre that is closed."
 excerpt: "A Side day trip from Antalya: a timed walk from the gate to the museum, harbour and Temple of Apollo, plus buses, November hours and the closed theatre."
 photo_id: "side-temple"
 featured: false

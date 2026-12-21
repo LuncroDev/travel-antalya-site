@@ -4,6 +4,8 @@ slug: "gloria-verde-course-hole-by-hole"
 date: 2026-12-02T09:00:00+03:00
 date_display: "December 2, 2026"
 category: "Golf"
+seo_title: "Gloria Verde Course Hole by Hole: 9 Holes, Par 35"
+seo_description: "Gloria Verde in Belek hole by hole: the nine-hole par 35, 2,923 m from white, metres from four tees, stroke index, Verde Select cards and booking notes."
 excerpt: "Gloria Verde course hole by hole: par and metres from four tees on Belek's nine-hole course, three printed lengths, Verde Select cards and booking notes."
 photo_id: "gloria-golf"
 featured: false

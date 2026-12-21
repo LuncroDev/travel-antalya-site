@@ -4,6 +4,8 @@ slug: "cop-town-kaleici-antalya-climate-talks-exhibitions-2026"
 date: "2026-11-18T15:00:00+03:00"
 date_display: "November 18, 2026"
 category: "Culture"
+seo_title: "COP TOWN Kaleiçi 2026: Climate Talks and Exhibitions"
+seo_description: "COP TOWN in Kaleiçi, Antalya: Muratpaşa's climate talks at Hıdırlık Terrace and Hadrian's Gate on 18–20 November, plus three old-town exhibitions."
 excerpt: "A guide to Muratpaşa’s COP TOWN talks at Hıdırlık Terrace and Hadrian’s Gate and the old-town exhibitions through 20 November."
 photo_id: "hidirlik-tower-cop-town-2022"
 featured: false

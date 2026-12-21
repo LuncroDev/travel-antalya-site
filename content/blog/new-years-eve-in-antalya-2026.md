@@ -4,6 +4,8 @@ slug: "new-years-eve-in-antalya-2026"
 date: 2026-12-10T10:00:00+03:00
 date_display: "December 10, 2026"
 category: "Hotels"
+seo_title: "New Year's Eve in Antalya 2026: Hotel Galas, Tickets"
+seo_description: "New Year's Eve in Antalya 2026: gala nights at Megasaray, Kempinski The Dome, Rixos and Titanic, gala-only tickets and what to ask before booking."
 excerpt: "New Year's Eve in Antalya 2026: gala nights at Megasaray, Kempinski The Dome, Rixos and Titanic, what's open to outside guests, published prices and tips."
 cover: "/images/uploads/venue-megasaray-westbeach-antalya-1.webp"
 cover_alt: "Aerial view of Megasaray Westbeach Antalya behind the seafront road and Konyaaltı Beach"

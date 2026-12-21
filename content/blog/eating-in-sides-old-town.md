@@ -4,6 +4,8 @@ slug: "eating-in-sides-old-town"
 date: 2026-11-21T09:00:00+03:00
 date_display: "November 21, 2026"
 category: "Food"
+seo_title: "Where to Eat in Side Old Town: Zula, Orfoz, Karma"
+seo_description: "Where to eat in Side's old town: Zula's sea-view breakfast-to-dinner menu, Side Orfoz seafood by the harbour and Karma on the waterfront, plus winter tips."
 excerpt: "Where to eat in Side's old town: Zula's sea-view menu, Side Orfoz by the harbour and Karma on the waterfront, with what each publishes and what to ask."
 photo_id: "side-apollo"
 inline_photos:

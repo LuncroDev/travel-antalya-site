@@ -4,6 +4,8 @@ slug: "seljuk-monuments-antalya"
 date: 2026-12-05T09:00:00+03:00
 date_display: "December 5, 2026"
 category: "History"
+seo_title: "Seljuk Monuments in Antalya: Yivli Minaret, Red Tower"
+seo_description: "Seljuk monuments in Antalya and Alanya: the Yivli Minaret, Mevlevi Lodge, Red Tower, shipyard, Eurymedon Bridge and four caravanserais, and which to visit."
 excerpt: "Seljuk monuments in Antalya: the Yivli Minaret, Alanya's Red Tower and shipyard, the Aspendos bridge and four caravanserais, and which you can visit."
 photo_id: "alanya-tower"
 featured: false

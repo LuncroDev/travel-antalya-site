@@ -4,6 +4,8 @@ slug: "belek-golf-season-when-to-play"
 date: 2026-11-09T10:00:00+03:00
 date_display: "November 9, 2026"
 category: "Golf"
+seo_title: "Belek Golf Season: Best Months, Closures, Tournaments"
+seo_description: "Belek golf season runs September to May: the best months, green fees by period, 2027 maintenance closures at National and Carya, and tournament dates."
 excerpt: "When is Belek golf season? Peak and quiet months, course maintenance closures, handicap rules and tournament dates to check before you book a golf trip."
 photo_id: "gloria-golf"
 featured: false

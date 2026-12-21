@@ -4,6 +4,8 @@ slug: "golf-lessons-in-belek-prices"
 date: 2026-11-17T09:00:00+03:00
 date_display: "November 17, 2026"
 category: "Golf"
+seo_title: "Golf Lessons in Belek: Prices, Packs and Beginner Courses"
+seo_description: "Golf lessons in Belek compared at seven clubs: private lessons at €70 to €100, lesson packs, beginner courses from €199 to €700 and playing lessons."
 excerpt: "Golf lessons in Belek compared: private lessons, lesson packs, beginner schools and playing lessons at seven clubs, as listed on 17 November 2026."
 photo_id: "gloria-golf"
 featured: false

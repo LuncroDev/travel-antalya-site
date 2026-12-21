@@ -4,6 +4,8 @@ slug: "kas-meze-and-meyhane-guide"
 date: 2026-11-26T09:00:00+03:00
 date_display: "November 26, 2026"
 category: "Food"
+seo_title: "Kaş Meyhane and Meze Guide: 7 Restaurants and Prices"
+seo_description: "Seven Kaş meze restaurants and meyhanes compared: meze, fish and rakı prices in lira, opening hours, fasıl nights and a sample dinner for two."
 excerpt: "Kaş meze and meyhane guide: seven restaurants compared, with menu prices for meze, fish and rakı, opening hours, fasıl nights and booking tips."
 photo_id: "commons-kas-ta-gece-kas-at-night"
 featured: false

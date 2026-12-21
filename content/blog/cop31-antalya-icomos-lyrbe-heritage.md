@@ -4,6 +4,8 @@ slug: "cop31-antalya-icomos-lyrbe-heritage"
 date: "2026-11-18T15:00:00+03:00"
 date_display: "November 18, 2026"
 category: "Culture"
+seo_title: "COP31 Antalya: ICOMOS on Lyrbe, Side and Termessos"
+seo_description: "ICOMOS Türkiye and Antalya Bilim University present Lyrbe, Side and Termessos heritage fieldwork in the COP31 Green Zone, 20 November 2026, 16:00–16:30."
 excerpt: "ICOMOS and Antalya Bilim University bring their archaeological field programme to COP31’s Green Zone screen on 20 November."
 photo_id: "lyrbe-agora-icomos-2016"
 featured: false

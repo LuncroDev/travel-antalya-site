@@ -4,6 +4,8 @@ slug: "antalya-street-markets-by-day"
 date: 2026-11-22T09:00:00+03:00
 date_display: "November 22, 2026"
 category: "Food"
+seo_title: "Antalya Street Markets by Day: 30 Weekly Pazars"
+seo_description: "Antalya street markets by day: all 30 weekly pazars on Muratpaşa's official list, which are covered, the streets they fill, markets near Lara and tips."
 excerpt: "Antalya street markets by day: all 30 weekly pazars on Muratpaşa Municipality's list, open-air and covered, with streets and tips for visitors."
 photo_id: "antalya-street-market-illustration"
 featured: false

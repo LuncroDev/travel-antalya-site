@@ -4,6 +4,8 @@ slug: "antalya-nightlife"
 date: 2026-12-08T11:00:00+03:00
 date_display: "December 8, 2026"
 category: "Practical"
+seo_title: "Antalya Nightlife: Kaleiçi Bars, Live Music, Meyhanes"
+seo_description: "Antalya nightlife by area: Kaleiçi terraces, pubs and meyhane nights with live music, concert clubs and hotel jazz, plus closing times, costs and safety."
 excerpt: "Antalya nightlife by area: Kaleiçi terraces and pubs, meyhane nights with live music, concert clubs and hotel jazz, with hours, prices and safety tips."
 photo_id: "commons-kaleici-old-town-antalya-turkey-26-feb-2022"
 inline_photos:

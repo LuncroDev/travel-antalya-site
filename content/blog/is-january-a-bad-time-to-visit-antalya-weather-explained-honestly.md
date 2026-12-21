@@ -5,9 +5,9 @@ date: '2026-10-13T09:00:00+03:00'
 date_display: 'October 13, 2026'
 category: Weather
 featured: false
-excerpt: >-
-  Antalya weather in September is warm, sunny, and very comfortable, making it
-  one of the best months to visit. Daytime temperatures generally range from…
+seo_title: "Antalya Weather in January: Temps, Rain, Sea and Snow"
+seo_description: "Antalya in January is mild but wet: highs of about 15°C, lows near 6°C, rain on about 12 days and a 17°C sea. Snow is very rare. What to do and pack."
+excerpt: "Antalya in January is mild but wet: highs of about 15°C, lows near 6°C, rain on about 12 days, a 17°C sea and very rare snow in the city."
 focus_keyword: antalya weather january
 photo_id: commons-antalya-saat-kulesi
 inline_photos:
@@ -17,7 +17,7 @@ source_doc: >-
   https://docs.google.com/document/d/1FYxuCqrurW5y7sfKpAKbCBS3Yb1XfUzK0fYE135qvtM/edit
 ---
 {% raw %}
-Antalya weather in September is warm, sunny, and very comfortable, making it one of the best months to visit. Daytime temperatures generally range from 28°C to 32°C, perfect for swimming, sunbathing, and enjoying beach activities. Sightseeing is also more enjoyable than in the peak summer months, as the heat is milder and more manageable. Nights are cooler, usually between 18°C and 22°C, which makes evening walks, outdoor dining, and relaxing by the beach very pleasant. Rainfall is minimal, the sea remains warm and inviting, and tourist crowds begin to decrease, providing a more peaceful and relaxed atmosphere. For travelers seeking a balanced summer experience without the intensity of July and August, September offers ideal conditions. You can explore beaches, historical landmarks, natural scenery, and cultural events all in a comfortable climate. In short, September is the sweet spot for Antalya weather a month where visitors can enjoy everything the city has to offer fully and comfortably.
+January is Antalya's coldest and one of its wettest months, but it is mild by European standards. Turkey's weather service puts the average high at about 15°C and the low at about 6°C, with rain on about 12 days, around 5 hours of sunshine a day and a sea near 17°C. Snow in the city itself is very rare.
 
 This is our detailed guide to Antalya in January. For average temperatures, rain and sea temperature in every month, see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/); the months either side are [December](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/) and [February](/blog/what-is-antalya-weather-really-like-in-february/).
 

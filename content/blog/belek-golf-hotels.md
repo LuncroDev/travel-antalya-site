@@ -4,6 +4,8 @@ slug: "belek-golf-hotels"
 date: 2026-12-03T09:00:00+03:00
 date_display: "December 3, 2026"
 category: "Golf"
+seo_title: "Belek Golf Hotels: 15 Resorts, Tee Distance, Guest Rates"
+seo_description: "Belek golf hotels compared: 15 resorts on or beside a course, metres or shuttle to the first tee, guest green-fee rates, free range use and bag storage."
 excerpt: "Belek golf hotels compared: which resorts sit on or beside a course, how you reach the first tee, and what guests get in green fees, range use and bag storage."
 photo_id: "regnum-carya-golf-2022"
 featured: false

@@ -4,6 +4,8 @@ slug: "belek-golf-packages-winter-2026-27"
 date: 2026-12-05T09:00:00+03:00
 date_display: "December 5, 2026"
 category: "Golf"
+seo_title: "Belek Golf Packages, Winter 2026–27: Prices and Rounds"
+seo_description: "Belek golf packages for winter 2026–27: Cornelia from €1,163 a week with three rounds, Gloria's free round a day, Regnum's free golf and ROBINSON deals."
 excerpt: "Belek golf packages for winter 2026–27: Cornelia, Gloria, Regnum and ROBINSON stay-and-play deals compared, with published prices, rounds and dates."
 cover: "/images/uploads/venue-cornelia-golf-club-p01.webp"
 cover_alt: "Aerial view of Cornelia Golf Club's practice area: a low range building at the head of an open fairway, with flagged practice greens and bunkers framed by pine woods and a pond"

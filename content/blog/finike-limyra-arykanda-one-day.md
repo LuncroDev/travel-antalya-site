@@ -4,6 +4,8 @@ slug: "finike-limyra-arykanda-one-day"
 date: 2026-11-17T21:10:00+03:00
 date_display: "November 17, 2026"
 category: "Itineraries"
+seo_title: "Limyra and Arykanda in One Day from Finike"
+seo_description: "Limyra and Arykanda in one day from Finike by car: Lycian rock tombs, hillside terraces, winter hours of 08:00–17:00, free Arykanda and €3 entry to Limyra."
 excerpt: "An easy-to-follow day plan from Finike for Lycian tombs at Limyra, hillside terraces at Arykanda and a harbour walk, with winter hours and fees."
 photo_id: "limyra-tebursseli-tomb"
 inline_photos:

@@ -4,6 +4,8 @@ slug: "the-land-of-legends-restaurants"
 date: 2026-11-26T09:00:00+03:00
 date_display: "November 26, 2026"
 category: "Food"
+seo_title: "The Land of Legends Restaurants: Hours, Menus, Shows"
+seo_description: "The Land of Legends restaurants in Kadriye, Belek: Asil, NEMO, MykOrini and Piazzetta Italiana, with hours, set menus, booking and the free evening shows."
 excerpt: "The Land of Legends restaurants compared: Asil, NEMO, MykOrini and Piazzetta Italiana on the Shopping Avenue — hours, set menus, booking and free shows."
 cover: "/images/uploads/venue-asil-restaurant-kadriye-2.webp"
 cover_alt: "Asil's covered terrace at dusk, with red sofas and lanterns, looking across to the lit-up castle of The Land of Legends"

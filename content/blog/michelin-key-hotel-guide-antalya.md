@@ -5,6 +5,8 @@ date: 2025-12-21T17:44:57+03:00
 date_display: "Updated November 9, 2026"
 category: "Hotels"
 cover: "/images/editorial/kaleici-marina.jpg"
+seo_title: "Michelin Guide Antalya: Hotel Keys vs Restaurant Stars"
+seo_description: "Michelin in Antalya: a hotel selection, a Michelin Key and a restaurant star are different things. How to check a hotel's current distinction."
 excerpt: "A hotel selection, a Michelin Key and a restaurant star are different things. Here is how to check the distinction before choosing an Antalya stay."
 featured: false
 photo_id: "kaleici-marina"

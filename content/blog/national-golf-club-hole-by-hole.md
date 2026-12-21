@@ -4,6 +4,8 @@ slug: "national-golf-club-hole-by-hole"
 date: 2026-12-04T09:00:00+03:00
 date_display: "December 4, 2026"
 category: "Golf"
+seo_title: "National Golf Club Hole by Hole: Par, Tees, Rules"
+seo_description: "National Golf Club in Belek hole by hole: par 73 and 6,633 m from the black tees, lengths from four tees, stroke index for all 18 holes and local rules."
 excerpt: "National Golf Club hole by hole: par, metres from four tees and stroke index for all 18 holes in Belek, from the club's 2026 scorecard."
 cover: "/images/uploads/venue-national-golf-club-p01.webp"
 cover_alt: "A green guarded by a stone-walled lake with a fountain and a bunker, with National Golf Club's white clubhouse among pine trees behind"

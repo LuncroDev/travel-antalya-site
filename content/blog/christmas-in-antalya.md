@@ -4,6 +4,8 @@ slug: "christmas-in-antalya"
 date: 2026-11-17T09:00:00+03:00
 date_display: "November 17, 2026"
 category: "Practical"
+seo_title: "Christmas in Antalya 2026: Events, Hotels and Holidays"
+seo_description: "Christmas in Antalya: 25 December is a working day and 1 January a holiday. Shows with dates, hotel New Year programmes and St Nicholas Church in Demre."
 excerpt: "Christmas in Antalya 2026: shows with confirmed dates, Xanadu's festive week, St Nicholas Church in Demre, and why 1 January is a holiday but 25 December isn't."
 photo_id: "kaleici-marina"
 featured: false

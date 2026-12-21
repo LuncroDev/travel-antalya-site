@@ -4,6 +4,8 @@ slug: "termessos-and-karain-cave-half-day-trip"
 date: 2026-11-15T09:00:00+03:00
 date_display: "November 15, 2026"
 category: "Itineraries"
+seo_title: "Termessos and Karain Cave Trip: Hours, Fees, Route"
+seo_description: "Termessos and Karain Cave in a half day from Antalya: winter hours, ticket desks that close at 15:30 and 16:30, which first and two Seljuk caravanserais."
 excerpt: "Termessos and Karain Cave in one half-day from Antalya: winter hours, entry fees, the right order to visit, and two Seljuk caravanserais on the Burdur road."
 photo_id: "sight-termessos-1"
 featured: false

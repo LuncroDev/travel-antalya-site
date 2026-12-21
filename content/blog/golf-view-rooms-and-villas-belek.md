@@ -4,6 +4,8 @@ slug: "golf-view-rooms-and-villas-belek"
 date: 2026-12-06T09:00:00+03:00
 date_display: "December 6, 2026"
 category: "Golf"
+seo_title: "Golf-View Rooms in Belek: Villas, Sizes and Private Pools"
+seo_description: "Golf-view rooms and villas in Belek at Cullinan, Maxx Royal, Kempinski and Regnum Carya: sizes from 50 m², pool types, guest limits and golf perks."
 excerpt: "Golf-view rooms and villas in Belek compared: Cullinan, Maxx Royal, Kempinski and Regnum Carya, with sizes, pools and golf perks from each hotel's own pages."
 photo_id: "regnum-carya-golf-2022"
 featured: false

@@ -5,6 +5,8 @@ date: 2026-03-01T20:48:49+03:00
 date_display: "March 1, 2026"
 category: "Blog"
 cover: "/images/photos/antalya-beach-drone.jpg"
+seo_title: "Is Antalya Nice? Beaches, History, Costs, Best Time"
+seo_description: "Yes for most visitors: Konyaaltı and Lara beaches, Kaleiçi, Perge and Aspendos, mild winters. Pros and cons, typical costs and the best months to go."
 excerpt: "Antalya, a gem on Turkey's southwestern coast, is capturing the hearts of travelers worldwide. Known for its stunning beaches and rich history, it's no wonder people are…"
 featured: true
 photo_id: "kaleici-marina"

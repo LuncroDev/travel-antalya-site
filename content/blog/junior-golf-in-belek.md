@@ -4,6 +4,8 @@ slug: "junior-golf-in-belek"
 date: 2026-11-13T09:00:00+03:00
 date_display: "November 13, 2026"
 category: "Golf"
+seo_title: "Junior Golf in Belek: Kids' Lessons, Green Fees, Ages"
+seo_description: "Junior golf in Belek: under-16s pay half the green fee at National, Carya and Cullinan, plus kids' lesson prices, academies and buggy age rules by club."
 excerpt: "Junior golf in Belek: half-price green fees for under-16s, junior lesson prices, children's academies and buggy age rules, club by club."
 photo_id: "regnum-carya-golf-2022"
 featured: false

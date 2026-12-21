@@ -5,6 +5,8 @@ date: '2026-11-08T09:00:00+03:00'
 date_display: 'November 8, 2026'
 category: Travel guide
 featured: false
+seo_title: "Is Antalya Worth Visiting? Honest Pros and Cons"
+seo_description: "Yes for most visitors: beaches, ancient ruins, food and hotels for every budget. The honest cons too, from summer crowds and heat to commercial resorts."
 excerpt: >-
   Antalya is one of the most talked-about and popular travel destinations in
   Turkey, and many travelers ask the same question before booking their trip:

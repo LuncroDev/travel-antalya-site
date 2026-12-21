@@ -4,6 +4,8 @@ slug: "lycian-rock-tombs"
 date: 2026-11-17T09:00:00+03:00
 date_display: "November 17, 2026"
 category: "History"
+seo_title: "Lycian Rock Tombs Near Antalya: Myra, Limyra, Xanthos"
+seo_description: "Lycian rock tombs near Antalya: house tombs, pillar tombs and sarcophagi explained, and where to see them at Myra, Limyra and Xanthos, with hours and fees."
 excerpt: "Lycian rock tombs near Antalya: house-type tombs, pillar tombs and sarcophagi explained, and where to see them at Myra, Limyra and Xanthos, with winter hours."
 photo_id: "limyra-tebursseli-tomb"
 featured: false

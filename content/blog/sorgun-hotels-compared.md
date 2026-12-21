@@ -4,6 +4,8 @@ slug: "sorgun-hotels-compared"
 date: 2026-12-05T09:00:00+03:00
 date_display: "December 5, 2026"
 category: "Hotels"
+seo_title: "Sorgun Hotels in Side Compared: Beaches, Pools, Kids"
+seo_description: "Sorgun hotels compared: seven resorts in the pines east of Side, from Akra Sorgun to Voyage and Paloma, with beaches, pools, 16+ areas and kids' clubs."
 excerpt: "Sorgun hotels compared: seven resorts in the pines east of Side, with beaches, pools, 16+ areas, kids' clubs and winter clues from their own sites."
 cover: "/images/uploads/venue-tui-blue-sensatori-akra-sorgun-2.jpg"
 cover_alt: "Aerial view of a wide sandy beach with rows of white sunbeds and furled parasols, a children's play area on a lawn and the hotel blocks behind the trees"

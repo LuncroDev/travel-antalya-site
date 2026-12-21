@@ -4,6 +4,8 @@ slug: "things-to-do-in-kas"
 date: 2026-12-09T10:00:00+03:00
 date_display: "December 9, 2026"
 category: "Itineraries"
+seo_title: "Things to Do in Kaş: Beaches, Kekova, Diving, Meis"
+seo_description: "Things to do in Kaş, 187 km west of Antalya: pebble beaches and Kaputaş, Kekova boat trips, diving, the Lion Tomb, a ferry to Meis and where to eat."
 excerpt: "Things to do in Kaş, Türkiye: pebble beaches, Kaputaş, Kekova boat trips, diving, Lycian tombs, the Greek island of Meis and where to eat at night."
 photo_id: "kas-harbour"
 inline_photos:

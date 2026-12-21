@@ -4,6 +4,8 @@ slug: "belek-golf-practice-facilities"
 date: 2026-11-30T09:00:00+03:00
 date_display: "November 30, 2026"
 category: "Golf"
+seo_title: "Belek Driving Ranges: Sizes, Covered Bays, Ball Prices"
+seo_description: "Belek golf practice facilities at 11 clubs: Carya's 340 m two-way range, Gloria's 48 covered TrackMan bays, putting and bunker greens and ball prices."
 excerpt: "Belek golf practice facilities compared: range sizes, covered bays, putting greens, bunker areas and range-ball prices from the clubs' own pages."
 photo_id: "gloria-golf"
 featured: false

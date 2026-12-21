@@ -4,6 +4,8 @@ slug: "belek-green-fees-winter-2026-27"
 date: 2026-11-12T09:00:00+03:00
 date_display: "November 12, 2026"
 category: "Golf"
+seo_title: "Belek Green Fees, Winter 2026–27: Club Rates Compared"
+seo_description: "Belek green fees for winter 2026–27: 18 holes from €95 at National to €140 at Cullinan with buggy, what each fee includes and which clubs don't publish."
 excerpt: "Belek green fees for winter 2026–27: published rack rates at Carya, Cullinan, National and Cornelia, what each includes, and which clubs keep prices private."
 photo_id: "nobilis-golf"
 featured: false

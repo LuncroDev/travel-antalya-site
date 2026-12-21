@@ -4,6 +4,8 @@ slug: "cop31-antalya-shuttles-trams-green-zone"
 date: 2026-11-17T21:10:00+03:00
 date_display: "November 17, 2026"
 category: "Practical"
+seo_title: "COP31 Antalya Transport: Shuttles, Trams, Green Zone"
+seo_description: "COP31 Antalya transport, 9–20 November 2026: the free E110 shuttle and T1B tram to Expo in Aksu, Green Zone gates and QR entry, and road restrictions."
 excerpt: "Find official shuttle stops, tram links and walking directions for COP31 Antalya, plus the temporary Expo Boulevard vehicle restriction."
 photo_id: "commons-antalya-turkey-feb-2022-tram"
 photo_exact: false

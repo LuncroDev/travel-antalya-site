@@ -4,6 +4,8 @@ slug: "belek-aquapark-hotels-compared"
 date: 2026-12-01T09:00:00+03:00
 date_display: "December 1, 2026"
 category: "Hotels"
+seo_title: "Belek Aquapark Hotels Compared: Slides, Heated Pools"
+seo_description: "Belek aquapark hotels compared from their own pages: slide counts at 12 resorts, from Sueno Deluxe's 23 to Limak's four, kids' pools, heating and rules."
 excerpt: "Belek aquapark hotels compared: slide counts, kids' splash pools, heated pools, height rules and Land of Legends perks at 12 resorts, from official pages."
 photo_id: "limak-arcadia-2-2015"
 featured: false

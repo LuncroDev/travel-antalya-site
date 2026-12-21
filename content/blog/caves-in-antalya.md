@@ -4,6 +4,8 @@ slug: "caves-in-antalya"
 date: 2026-12-01T09:00:00+03:00
 date_display: "December 1, 2026"
 category: "Itineraries"
+seo_title: "Caves in Antalya: Karain, Dim, Damlataş, Altınbeşik"
+seo_description: "Caves in Antalya you can visit: Karain, Dim, Damlataş and Altınbeşik, with winter hours, fees such as Dim's 300 TL, distances and the caves still closed."
 excerpt: "Caves in Antalya you can visit: Karain, Damlataş, Dim and Altınbeşik, with hours and fees where published, distances and the caves still closed."
 photo_id: "damlatas-cave"
 featured: false

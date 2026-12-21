@@ -4,6 +4,8 @@ slug: "montgomerie-maxx-royal-hole-by-hole"
 date: 2026-11-22T09:00:00+03:00
 date_display: "November 22, 2026"
 category: "Golf"
+seo_title: "Montgomerie Maxx Royal Course Guide: All 18 Holes"
+seo_description: "Montgomerie Maxx Royal in Belek hole by hole: 6,522 m and par 72, lengths from four tees, slope ratings, the floodlit back nine and handicap limits."
 excerpt: "Montgomerie Maxx Royal golf course hole by hole: par, lengths from all four tees, slope ratings, the floodlit back nine and the club's own tips."
 cover: "/images/uploads/venue-montgomerie-maxx-royal-golf-club-p01.webp"
 cover_alt: "Montgomerie Maxx Royal Golf Club, Belek"

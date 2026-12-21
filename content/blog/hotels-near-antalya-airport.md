@@ -4,6 +4,8 @@ slug: "hotels-near-antalya-airport"
 date: 2026-11-25T09:00:00+03:00
 date_display: "November 25, 2026"
 category: "Practical"
+seo_title: "Hotels Near Antalya Airport: Distances and Shuttles"
+seo_description: "Hotels near Antalya Airport: 11 hotels in Aksu, Lara and the city, from IC Hotels Airport at 800 m, with shuttles, check-out times and early-flight tips."
 excerpt: "Hotels near Antalya Airport for early flights and late arrivals: 11 hotels' own published distances, shuttles and check-out times, plus terminal tips."
 photo_id: "commons-antalya-airport-ayt-turkey-2022"
 featured: false

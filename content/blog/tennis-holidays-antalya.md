@@ -4,6 +4,8 @@ slug: "tennis-holidays-antalya"
 date: 2026-11-25T09:00:00+03:00
 date_display: "November 25, 2026"
 category: "Hotels"
+seo_title: "Tennis Holidays in Antalya: Courts, Padel, Winter Play"
+seo_description: "Tennis holidays in Antalya: courts, surfaces, padel and lessons at Belek, Kemer and Side resorts, from Megasaray's 64 courts to Nobilis's winter hall."
 excerpt: "Tennis holidays in Antalya: court counts, surfaces, padel, lesson prices and winter dates at Belek, Kemer and Side resorts, from their own pages."
 cover: "/images/uploads/venue-megasaray-club-belek-1.webp"
 cover_alt: "Megasaray Club Belek from the air, the resort with Antalya's biggest published tennis set-up"

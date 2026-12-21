@@ -4,6 +4,8 @@ slug: "free-museums-in-antalya"
 date: 2026-11-27T09:30:00+03:00
 date_display: "November 27, 2026"
 category: "History"
+seo_title: "Free Museums in Antalya: Hours, Addresses, Route"
+seo_description: "Free museums in Antalya: the Ethnography Museum in Kaleiçi, the Mevlevi Lodge and the Atatürk House, open 08:30–17:30 in winter, plus a walking route."
 excerpt: "Free museums in Antalya: the Ethnography Museum, the Mevlevi Lodge and the Atatürk House, with winter hours, addresses and a walking route."
 photo_id: "commons-yivli-minare-mosque-01"
 featured: false

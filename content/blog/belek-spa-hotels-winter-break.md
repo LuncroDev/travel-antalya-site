@@ -4,6 +4,8 @@ slug: "belek-spa-hotels-winter-break"
 date: 2026-11-29T09:00:00+03:00
 date_display: "November 29, 2026"
 category: "Hotels"
+seo_title: "Belek Spa Hotels for Winter: Sizes, Heated Pools, Ages"
+seo_description: "Belek spa hotels for a winter break: eight resort spas of 3,600 to 8,000 m² compared on treatment rooms, heated indoor pools, free areas and age rules."
 excerpt: "Belek spa hotels for a winter break: eight resort spas compared on size, treatment rooms, heated pools, free areas, age rules and winter opening."
 photo_id: "susesi-terrace-pool-2015"
 featured: false

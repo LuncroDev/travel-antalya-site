@@ -4,6 +4,8 @@ slug: "lara-public-beaches"
 date: 2026-11-18T09:00:00+03:00
 date_display: "November 18, 2026"
 category: "Beaches"
+seo_title: "Lara Public Beaches: Cliff Platforms, Sand and Blue Flags"
+seo_description: "Lara public beaches: five cliff platforms 5–7 km from the centre, the sandy Blue Flag sections and Aksu's new Kundu beaches, with access and winter notes."
 excerpt: "Lara public beaches: Muratpaşa's cliff platforms, the sandy Blue Flag sections and Aksu's new Kundu beaches, with hours, access and winter notes."
 photo_id: "commons-antalya-lara"
 photo_exact: false

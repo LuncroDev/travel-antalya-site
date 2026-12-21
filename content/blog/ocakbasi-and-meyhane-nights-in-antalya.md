@@ -4,6 +4,8 @@ slug: "ocakbasi-and-meyhane-nights-in-antalya"
 date: 2026-11-21T09:00:00+03:00
 date_display: "November 21, 2026"
 category: "Food"
+seo_title: "Ocakbaşı and Meyhane in Antalya: What to Order, Where"
+seo_description: "How ocakbaşı grill houses and meyhane meze nights work in Antalya: the difference, what to order course by course, rakı etiquette and five places to start."
 excerpt: "How a charcoal-grill and meze evening works in Antalya: ocakbaşı vs meyhane, what to order, prices checked in November 2026 and five restaurants to start with."
 photo_id: "commons-menemen-varuna-gezgin-cafe-kaleici-old-town-antalya-turkey"
 inline_photos:

@@ -4,6 +4,8 @@ slug: "sueno-golf-club-hole-by-hole"
 date: 2026-11-26T09:00:00+03:00
 date_display: "November 26, 2026"
 category: "Golf"
+seo_title: "Sueno Golf Club Hole by Hole: Pines and Dunes Scorecards"
+seo_description: "Sueno Golf Club in Belek hole by hole: par, metres and stroke index for all 36 holes of the par-72 Pines and par-69 Dunes, plus ratings and handicap rules."
 excerpt: "Sueno Golf Club hole by hole: par, metres and stroke index for all 36 holes of the Pines and Dunes courses in Belek, from the club's own scorecards."
 cover: "/images/uploads/venue-sueno-golf-club-p02.webp"
 cover_alt: "An island green ringed by water and reached by a wooden footbridge, with pine woods behind, at Sueno Golf Club in Belek"

@@ -4,6 +4,8 @@ slug: "sunrise-sunset-daylight-hours-antalya"
 date: 2026-11-21T09:00:00+03:00
 date_display: "November 21, 2026"
 category: "Practical"
+seo_title: "Antalya Sunrise and Sunset Times: Daylight by Month"
+seo_description: "Antalya sunrise and sunset times twice a month to December 2027: about 9 h 40 m of daylight in mid-December, 14 h 40 m in June, and how to plan your days."
 excerpt: "Antalya sunrise and sunset times for every month from November 2026 to December 2027, daylight hours, why winter days are short and when to plan sightseeing."
 photo_id: "commons-sunset-at-omi-beach-antalya"
 inline_photos:

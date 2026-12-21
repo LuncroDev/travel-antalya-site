@@ -4,6 +4,8 @@ slug: "belek-golf-courses-compared"
 date: 2026-11-18T09:00:00+03:00
 date_display: "November 18, 2026"
 category: "Golf"
+seo_title: "Belek Golf Courses Compared: Length, Par, Designer"
+seo_description: "Belek golf courses compared from each club's own pages: holes, par, length from the back tees, designer and opening year for every course, and Lykia Links."
 excerpt: "Belek golf courses compared: holes, par, length, designer and opening year for every course, plus Lykia Links, from each club's own pages."
 photo_id: "gloria-golf"
 featured: false

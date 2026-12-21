@@ -5,6 +5,8 @@ date: '2026-10-10T09:00:00+03:00'
 date_display: 'October 10, 2026'
 category: Weather
 featured: false
+seo_title: "Antalya Weather in July: Heat, Sea and What to Pack"
+seo_description: "Antalya in July is very hot: highs of 33–36°C, nights of 23–25°C and almost no rain. When to sightsee, beach time, heat safety and what to pack."
 excerpt: >-
   Antalya, located on the southwestern coast of Turkey, is one of the country’s
   most popular tourist destinations. Known for its turquoise seas, sunny…

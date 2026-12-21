@@ -4,6 +4,8 @@ slug: "things-to-do-in-alanya"
 date: 2026-12-09T11:00:00+03:00
 date_display: "December 9, 2026"
 category: "Itineraries"
+seo_title: "Things to Do in Alanya: Castle, Cable Car, Caves"
+seo_description: "Things to do in Alanya: the cable car to the castle, the Red Tower and shipyard, Cleopatra Beach, Dim and Damlataş caves, Sapadere Canyon and Syedra."
 excerpt: "Things to do in Alanya, Türkiye: the castle, the cable car with 2026 fares, Cleopatra Beach, Dim and Damlataş caves, Sapadere Canyon and Syedra."
 photo_id: "commons-turkey-alanya-cleopatra-beach-from-cable-car-december-2023"
 inline_photos:

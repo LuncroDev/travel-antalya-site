@@ -4,6 +4,8 @@ slug: "antalya-on-a-budget"
 date: 2026-11-13T09:00:00+03:00
 date_display: "November 13, 2026"
 category: "Practical"
+seo_title: "Antalya on a Budget: Free Museums, Ruins and Fares"
+seo_description: "Antalya on a budget: Kaleiçi walks, two free museums and Karaalioğlu Park, published fees for nearby ruins, AntalyaKart fares and a cheap day plan."
 excerpt: "Antalya on a budget: free museums, parks and old-town walks, ancient sites from €5 to €15, and AntalyaKart fares. Fees checked 13 November 2026."
 photo_id: "commons-karaalioglu-park-antalya-turkey-feb-2022-vista"
 featured: false

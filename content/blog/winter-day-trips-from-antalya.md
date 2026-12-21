@@ -4,6 +4,8 @@ slug: "winter-day-trips-from-antalya"
 date: 2026-11-20T09:00:00+03:00
 date_display: "November 20, 2026"
 category: "Itineraries"
+seo_title: "Winter Day Trips from Antalya: Ruins, Coast and Snow"
+seo_description: "Six winter day trips from Antalya: Aspendos and Side, Termessos and Karain, Finike and Limyra, Kemer to Olympos, Alanya and the Saklıkent ski slopes."
 excerpt: "Six winter day trips from Antalya: Aspendos and Side, Termessos, Finike and Limyra, Kemer to Olympos, Alanya and Saklıkent snow, with links to full plans."
 photo_id: "commons-cable-car-antalya"
 inline_photos:

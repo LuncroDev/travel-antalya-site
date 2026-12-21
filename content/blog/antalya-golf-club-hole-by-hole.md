@@ -4,6 +4,8 @@ slug: "antalya-golf-club-hole-by-hole"
 date: 2026-11-28T09:00:00+03:00
 date_display: "November 28, 2026"
 category: "Golf"
+seo_title: "Antalya Golf Club Hole by Hole: PGA Sultan and Pasha"
+seo_description: "Antalya Golf Club in Belek, hole by hole: par, longest and shortest tees and the club's playing tips for all 36 holes of the PGA Sultan and Pasha courses."
 excerpt: "Antalya Golf Club hole by hole: pars, lengths and the club's own tips for all 36 holes of the Pasha and PGA Sultan courses in Belek."
 cover: "/images/uploads/venue-antalya-golf-club-p01.webp"
 cover_alt: "Aerial view at dusk of a green guarded by a lake and bunkers, with Antalya Golf Club's white clubhouse among pine trees behind"

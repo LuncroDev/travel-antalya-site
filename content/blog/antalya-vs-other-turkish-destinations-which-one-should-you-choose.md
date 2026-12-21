@@ -5,6 +5,8 @@ date: '2026-11-07T09:00:00+03:00'
 date_display: 'November 7, 2026'
 category: Travel guide
 featured: false
+seo_title: "Antalya vs Other Turkish Cities: Which Should You Choose?"
+seo_description: "Antalya suits beach, family and resort holidays; Istanbul history and culture, Cappadocia balloons and valleys, Bodrum nightlife and Izmir local city life."
 excerpt: >-
   Turkey is a country full of incredible experiences, offering everything from
   stunning beaches and ancient ruins to bustling cities and peaceful towns.…

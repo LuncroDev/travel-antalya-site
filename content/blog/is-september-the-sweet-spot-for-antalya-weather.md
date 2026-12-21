@@ -5,6 +5,8 @@ date: '2026-10-12T09:00:00+03:00'
 date_display: 'October 12, 2026'
 category: Weather
 featured: false
+seo_title: "Antalya Weather in September: Temps, Sea and Crowds"
+seo_description: "September in Antalya: highs of 28–32°C, nights of 18–22°C, a 26–28°C sea and 20–40 mm of rain. Crowds, festivals, costs and what to pack."
 excerpt: >-
   Antalya is one of Turkey’s most popular travel destinations, attracting
   millions of tourists each year. Known for its golden beaches, crystal-clear…

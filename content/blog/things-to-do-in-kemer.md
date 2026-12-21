@@ -4,6 +4,8 @@ slug: "things-to-do-in-kemer"
 date: 2026-12-06T09:00:00+03:00
 date_display: "December 6, 2026"
 category: "Itineraries"
+seo_title: "Things to Do in Kemer: Beaches, Phaselis, Tahtalı"
+seo_description: "Things to do in Kemer, 43 km from Antalya: Moonlight Beach, Phaselis, the Tahtalı cable car to 2,365 m, Göynük Canyon, the Paris 2 wreck and winter hours."
 excerpt: "Things to do in Kemer, Antalya: Moonlight Beach, Phaselis, the Tahtalı cable car, Göynük Canyon, bays, wrecks and old town sights, with winter hours."
 photo_id: "kemer-marina"
 featured: false

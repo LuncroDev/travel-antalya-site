@@ -4,6 +4,8 @@ slug: "where-to-eat-in-lara-antalya"
 date: 2026-12-02T09:00:00+03:00
 date_display: "December 2, 2026"
 category: "Food"
+seo_title: "Where to Eat in Lara, Antalya: Fish, Kebabs, Late Nights"
+seo_description: "Where to eat in Lara, Antalya: cliff-top fish houses on Lara Caddesi, kebab and ocakbaşı grills in Şirinyalı and Çağlayan, and which tables stay open late."
 excerpt: "Where to eat in Lara, Antalya: cliff-top fish houses, kebab and ocakbaşı grills and late-night tables, with menu prices read on 2 December 2026."
 photo_id: "commons-yesilbahce-lara-cd-65-a-07160-muratpasa-antalya-turkey-panoramio"
 photo_exact: false

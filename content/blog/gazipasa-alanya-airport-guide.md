@@ -4,6 +4,8 @@ slug: "gazipasa-alanya-airport-guide"
 date: 2026-11-21T09:00:00+03:00
 date_display: "November 21, 2026"
 category: "Practical"
+seo_title: "Gazipaşa Airport (GZP): Distances, Flights, Transfers"
+seo_description: "Gazipaşa–Alanya Airport (GZP): 40 km to Alanya and 30 km to Mahmutlar, the 12 airlines that fly there, Havaş, taxis, car hire and when it beats Antalya."
 excerpt: "Gazipaşa Airport guide: distances to Alanya and Mahmutlar, who flies there, Havaş, taxis and car hire, terminal services, and when it beats Antalya."
 photo_id: "area-gazipasa-1"
 featured: false

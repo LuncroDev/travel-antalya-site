@@ -4,6 +4,8 @@ slug: "adults-only-hotels-antalya"
 date: 2026-11-21T09:00:00+03:00
 date_display: "November 21, 2026"
 category: "Hotels"
+seo_title: "Adults-Only Hotels in Antalya: 16+ or 18+ Compared"
+seo_description: "Adults-only hotels in Antalya from their own sites: Robinson Çamyuva (18+), TUI BLUE Side, Trendy, Sunprime and Lures (16+), and resorts with adult areas."
 excerpt: "Adults-only hotels in Antalya compared: who sets 16+ or 18+, from Kemer and Side to Alanya and Kalkan, plus resorts that only have adults-only areas."
 photo_id: "commons-side-turkey-beach-122502321"
 featured: false

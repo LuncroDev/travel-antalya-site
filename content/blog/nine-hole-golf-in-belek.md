@@ -4,6 +4,8 @@ slug: "nine-hole-golf-in-belek"
 date: 2026-12-07T09:00:00+03:00
 date_display: "December 7, 2026"
 category: "Golf"
+seo_title: "9-Hole Golf in Belek: Green Fees, Gloria Verde, Floodlit"
+seo_description: "9-hole golf in Belek: Gloria's par-35 Verde course, nine-hole green fees at Carya, Cullinan, Cornelia and National for winter 2026–27, and floodlit nines."
 excerpt: "9-hole golf in Belek: Gloria's nine-hole Verde course, and nine-hole green fees at Carya, Cullinan, Cornelia and National for winter and spring 2027."
 photo_id: "gloria-golf"
 featured: false

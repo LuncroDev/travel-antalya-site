@@ -4,6 +4,8 @@ slug: "gloria-new-course-hole-by-hole"
 date: 2026-12-01T09:00:00+03:00
 date_display: "December 1, 2026"
 category: "Golf"
+seo_title: "Gloria New Course Hole by Hole: Par and Lengths"
+seo_description: "Gloria New Course in Belek hole by hole: par 72, 6,523 m from white, metres from all four tees, the 17th-hole scorecard clash and booking notes."
 excerpt: "Gloria New Course hole by hole: par and metres from all four tees, the 17th-hole scorecard clash, the Select card and Belek booking notes."
 photo_id: "gloria-golf"
 featured: false

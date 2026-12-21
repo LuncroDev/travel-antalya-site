@@ -4,6 +4,8 @@ slug: "koprulu-canyon-rafting"
 date: 2026-11-19T09:00:00+03:00
 date_display: "November 19, 2026"
 category: "Practical"
+seo_title: "Köprülü Canyon Rafting: Season, Safety and Getting There"
+seo_description: "Köprülü Canyon rafting: class 2–3 water for beginners, a season of about eight months, licensed operators, child ages, getting there and adding Selge."
 excerpt: "Köprülü Canyon rafting explained: the river section, class 2–3 water, the season, safety rules, how to get there and how to add Selge to the day."
 photo_id: "sight-koprulu-canyon-1"
 featured: false

@@ -4,6 +4,8 @@ slug: "perge-sillyon-aspendos-day-trip"
 date: 2026-11-27T09:00:00+03:00
 date_display: "November 27, 2026"
 category: "Itineraries"
+seo_title: "Perge and Aspendos Day Trip: Hours, Fees, Sillyon Stop"
+seo_description: "Perge, Sillyon and Aspendos in one day from Antalya: winter hours of 08:00–17:00, entry fees, the route, a sample timetable and time needed at each site."
 excerpt: "A Perge and Aspendos day trip with Sillyon in between: winter hours, 2026 entry fees, the route east of Antalya and how long to spend at each site."
 photo_id: "perge-colonnade"
 featured: false

@@ -4,6 +4,8 @@ slug: "kaleici-walking-route"
 date: 2026-11-11T10:00:00+03:00
 date_display: "November 11, 2026"
 category: "Itineraries"
+seo_title: "Kaleiçi Walking Route: 8 Stops From Hadrian's Gate"
+seo_description: "A self-guided Kaleiçi walk in 8 stops: Hadrian's Gate, Hıdırlık Tower, Kesik Minare, the Clock Tower, Yivli Minare and the old harbour, with museum hours."
 excerpt: "A self-guided Kaleiçi walking route from Hadrian's Gate to the old harbour: Hıdırlık Tower, Kesik Minare, the Yivli Minare, two museums, hours and tips."
 photo_id: "hadrians-gate"
 featured: false

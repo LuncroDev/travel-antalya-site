@@ -4,6 +4,8 @@ slug: "saklikent-ski-day-trip-from-antalya"
 date: 2026-11-20T09:00:00+03:00
 date_display: "November 20, 2026"
 category: "Itineraries"
+seo_title: "Saklıkent Ski Center from Antalya: Season, Road, Snow"
+seo_description: "Saklıkent Ski Center, 50 km from Antalya at about 2,000 m: the mid-December to early-April season, road and bus, four pistes and why snow isn't guaranteed."
 excerpt: "Skiing near Antalya: Saklıkent's season, how to get there, what the slopes offer, why snow isn't guaranteed and how to pair a snowy morning with the coast."
 photo_id: "saklikent-ski-slope-illustration"
 inline_photos:

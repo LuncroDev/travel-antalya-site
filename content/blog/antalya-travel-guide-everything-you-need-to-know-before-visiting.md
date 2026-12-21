@@ -5,6 +5,8 @@ date: '2026-10-21T09:00:00+03:00'
 date_display: 'October 21, 2026'
 category: Travel guide
 featured: false
+seo_title: "Antalya Travel Guide: Weather, Sights, Food, Transport"
+seo_description: "Antalya travel guide for first-timers: weather by season, the best months to go, Kaleiçi, beaches and ruins, getting around, where to stay, food and costs."
 excerpt: >-
   Antalya is one of the most popular travel destinations in Turkey and attracts
   millions of visitors every year. This beautiful coastal city is famous for…

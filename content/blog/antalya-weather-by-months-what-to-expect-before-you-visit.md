@@ -7,8 +7,8 @@ cover: "/images/photos/coastal-extra-1.jpg"
 featured: true
 photo_id: "konyaalti-coast"
 title: "Antalya Weather by Month: Temperatures, Rain and Sea"
-seo_title: "Antalya Weather by Month: Temperature, Rain and Sea"
-seo_description: "Antalya weather month by month: average highs and lows, rainy days, sunshine and sea temperature from Turkey's weather service, plus the best month for each trip."
+seo_title: "Antalya Weather by Month: Temperature, Rain, Sea Chart"
+seo_description: "Antalya weather by month from Turkey's weather service: January highs of 15°C and 12 rainy days, July highs of 34°C, sea temperatures and the best months."
 excerpt: "Antalya weather by month: average temperatures, rain, sunshine and sea temperature from official data, and what each month is good for."
 last_checked: "2026-12-18"
 source_urls: ["https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA","https://mgm.gov.tr/FILES/resmi-istatistikler/denizSuyu/2025-Akdeniz.pdf","https://www.olymposteleferik.com/"]

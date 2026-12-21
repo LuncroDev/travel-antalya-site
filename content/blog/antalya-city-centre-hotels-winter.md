@@ -4,6 +4,8 @@ slug: "antalya-city-centre-hotels-winter"
 date: 2026-11-23T09:00:00+03:00
 date_display: "November 23, 2026"
 category: "Hotels"
+seo_title: "Antalya City Centre Hotels in Winter: Pools, Parking"
+seo_description: "Antalya city centre hotels for a winter break: indoor pools, parking and distance to Kaleiçi at DoubleTree, Rixos Downtown, Akra and three old-town hotels."
 excerpt: "Antalya city centre hotels for a winter break: indoor pools, parking and distance to Kaleiçi at DoubleTree, Rixos Downtown, Akra and three old-town stays."
 photo_id: "commons-antalya-harbour-east-side-n-2015-44"
 inline_photos:

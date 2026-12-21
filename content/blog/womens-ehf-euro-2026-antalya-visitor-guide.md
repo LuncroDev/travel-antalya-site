@@ -4,6 +4,8 @@ slug: "womens-ehf-euro-2026-antalya-visitor-guide"
 date: 2026-11-20T09:00:00+03:00
 date_display: "November 20, 2026"
 category: "Practical"
+seo_title: "Women's EHF EURO 2026 Antalya: Dates, Tickets, Venue"
+seo_description: "Women's EHF EURO 2026 in Antalya: Türkiye, Denmark, Spain and Greece play Group C on 3, 5 and 7 December at the 10,000-seat Antalya Sports Hall."
 excerpt: "Women's EHF EURO 2026 handball in Antalya: three match days, 3, 5 and 7 December, Group C teams, ticket prices, the 10,000-seat hall and how to plan a stay."
 photo_id: "kaleici-marina"
 inline_photos:

@@ -4,6 +4,8 @@ slug: "carya-golf-club-hole-by-hole"
 date: 2026-11-23T09:00:00+03:00
 date_display: "November 23, 2026"
 category: "Golf"
+seo_title: "Carya Golf Club Hole by Hole: Par, Lengths, Tips"
+seo_description: "Carya Golf Club in Belek hole by hole: par 72, 6,605 from the black tees, all 18 holes floodlit, stroke index, slope ratings and the club's tips per hole."
 excerpt: "Carya Golf Club hole by hole: par, lengths from all four tees, stroke index, slope ratings and the club's own tips for each heathland hole in Belek."
 cover: "/images/uploads/venue-carya-golf-club-p01.webp"
 cover_alt: "Carya Golf Club, Belek"

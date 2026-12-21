@@ -4,6 +4,8 @@ slug: "belek-golf-course-maintenance-2027"
 date: 2026-11-19T09:00:00+03:00
 date_display: "November 19, 2026"
 category: "Golf"
+seo_title: "Belek Golf Course Maintenance 2027: Overseeding Dates"
+seo_description: "Belek golf course maintenance in 2027: National closes 10–24 September and Carya 15–30 September for overseeding. Aeration, buggy bans and dates by club."
 excerpt: "Belek golf course maintenance in 2027: aeration, overseeding and buggy-ban dates club by club, so you can book a golf week around the closures."
 photo_id: "regnum-carya-golf-2022"
 featured: false

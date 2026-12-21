@@ -4,6 +4,8 @@ slug: "golf-buggy-hire-in-belek"
 date: 2026-11-14T09:00:00+03:00
 date_display: "November 14, 2026"
 category: "Golf"
+seo_title: "Golf Buggy Hire in Belek: Car, Trolley and Club Prices"
+seo_description: "Golf buggy hire in Belek: golf car prices from €45 to €70 a round at five clubs, plus trolley, hire-club and range-ball prices and the buggy rules."
 excerpt: "Golf buggy hire in Belek compared: published golf car, trolley, hire-club and range-ball prices at 11 clubs, the rules, and where club pages disagree."
 photo_id: "regnum-carya-982a8737ac"
 featured: false

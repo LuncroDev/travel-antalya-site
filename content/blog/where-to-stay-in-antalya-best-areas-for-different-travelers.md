@@ -12,6 +12,8 @@ inline_photos:
 source_doc: >-
   https://docs.google.com/document/d/1ZClgR_VlKchssQj0UdzcbNLT4_WuTsqjoem239pfYeY/edit
 title: "Best Places to Stay in Antalya, Turkey: Areas Compared"
+seo_title: "Where to Stay in Antalya: Best Areas by Traveller Type"
+seo_description: "Where to stay in Antalya: Kaleiçi for history, Lara and Belek for resorts and golf, Konyaaltı for beach and city life, plus Side, Kemer and the centre."
 excerpt: "Best places to stay in Antalya, Turkey: Kaleiçi, Lara, Konyaaltı, Belek, Side and Kemer compared by the kind of traveller you are."
 ---
 {% raw %}

@@ -4,6 +4,8 @@ slug: "belek-golf-tournaments-winter-2026-27"
 date: 2026-11-15T09:00:00+03:00
 date_display: "November 15, 2026"
 category: "Golf"
+seo_title: "Belek Golf Tournaments, Winter 2026–27: Dates by Course"
+seo_description: "Belek golf tournaments, Nov 2026 to May 2027: Carya pro-ams, the Turkish Amateur Open at Kaya Palazzo, junior events and the Turkish Airlines Open."
 excerpt: "Belek golf tournaments from late November 2026 to May 2027: pro-ams, the Turkish Amateur Open, junior events and the Turkish Airlines Open, by course."
 photo_id: "regnum-carya-golf-2022"
 featured: false

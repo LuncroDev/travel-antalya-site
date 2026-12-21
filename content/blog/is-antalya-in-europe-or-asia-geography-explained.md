@@ -5,6 +5,8 @@ date: '2026-10-23T09:00:00+03:00'
 date_display: 'October 23, 2026'
 category: Travel guide
 featured: false
+seo_title: "Is Antalya in Europe or Asia? Geography Explained"
+seo_description: "Antalya is in Asia: it lies in Anatolia, on Turkey's Mediterranean coast. How Turkey splits between Europe and Asia and where Antalya sits on the map."
 excerpt: >-
   Many travelers planning a trip to Turkey often ask one simple but important
   question: Is Antalya in Europe or Asia? This confusion is common, especially…

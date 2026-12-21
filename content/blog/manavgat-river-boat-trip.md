@@ -4,6 +4,8 @@ slug: "manavgat-river-boat-trip"
 date: 2026-11-14T09:00:00+03:00
 date_display: "November 14, 2026"
 category: "Itineraries"
+seo_title: "Manavgat Boat Trip: Waterfall, River Mouth and Titreyengöl"
+seo_description: "A Manavgat river boat trip as a half day: the waterfall, about 8.5 km by boat from town to the Boğaz river mouth, Titreyengöl lake and what to ask."
 excerpt: "A Manavgat river boat trip as a half-day plan: the waterfall, a boat from town to the Boğaz river mouth, Titreyengöl lake, and what to ask before you board."
 photo_id: "manavgat-waterfall"
 featured: false

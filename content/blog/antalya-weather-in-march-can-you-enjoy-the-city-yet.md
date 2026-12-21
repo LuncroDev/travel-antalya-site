@@ -4,6 +4,8 @@ slug: antalya-weather-in-march-can-you-enjoy-the-city-yet
 date: 2026-02-03T14:37:48.000Z
 date_display: 'February 3, 2026'
 category: Weather
+seo_title: "Antalya Weather in March: Temps, Rain and Sea"
+seo_description: "Antalya weather in March is mild: highs of 16–20°C, nights of 8–12°C, 70–90 mm of rain and a 17–18°C sea. What to do, crowds, costs and what to pack."
 excerpt: >-
   Antalya, located on Turkey’s stunning southwestern coast, is one of the
   country’s most popular travel destinations. Famous for its turquoise waters,

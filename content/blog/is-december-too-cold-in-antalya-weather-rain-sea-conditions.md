@@ -5,6 +5,8 @@ date: 2026-02-03T14:25:53.000Z
 date_display: 'February 3, 2026'
 category: Weather
 cover: /images/photos/generic-cover.webp
+seo_title: "Is December Too Cold in Antalya? Temps, Rain and Sea"
+seo_description: "No: December highs are 15–17°C and nights 7–10°C, but it brings 90–100 mm of rain. The sea is 18–19°C, plus sunshine hours, crowds and packing tips."
 excerpt: >-
   Antalya, located on Turkey’s southwestern coast, is famous for its turquoise
   seas, sandy beaches, ancient landmarks, and warm Mediterranean climate. While…

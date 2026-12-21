@@ -4,6 +4,8 @@ slug: "kiris-hotels-compared"
 date: 2026-12-06T09:00:00+03:00
 date_display: "December 6, 2026"
 category: "Hotels"
+seo_title: "Kiriş Hotels in Kemer: Beaches, Heated Pools, Kids' Clubs"
+seo_description: "Five Kiriş resorts south of Kemer compared: Dobedan, Swandor, AKKA Alinda, Maxx Royal and Limak Limra, with beaches, pools, kids' clubs and winter dates."
 excerpt: "Kiriş hotels compared: five resorts on Kemer's orange-grove coast, with beaches, heated pools, kids' clubs and winter dates from each hotel's own site."
 cover: "/images/uploads/venue-dobedan-world-palace-1.jpg"
 cover_alt: "Aerial view of a long beach lined with rows of white cabanas and sunbeds, a pier running out to a platform in the sea, and wooded mountains along the coast behind"

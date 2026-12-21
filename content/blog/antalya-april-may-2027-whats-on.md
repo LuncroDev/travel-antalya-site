@@ -4,6 +4,8 @@ slug: "antalya-april-may-2027-whats-on"
 date: 2026-12-10T12:00:00+03:00
 date_display: "December 10, 2026"
 category: "Itineraries"
+seo_title: "Antalya in April and May 2027: Events and Holidays"
+seo_description: "Antalya in April and May 2027: the Turkish Airlines Open in Belek (29 Apr–2 May), dated plays and concerts, Kurban Bayramı (16–19 May) and resort openings."
 excerpt: "Antalya in April and May 2027: dated concerts and plays, the Turkish Airlines Open, public holidays, museum summer hours, resort openings and spring trip ideas."
 photo_id: "konyaalti-coast"
 featured: false

@@ -4,6 +4,8 @@ slug: "antalya-museums-rainy-day"
 date: 2026-11-10T10:00:00+03:00
 date_display: "November 10, 2026"
 category: "Practical"
+seo_title: "Antalya Museums: Which Are Open on a Rainy Day"
+seo_description: "Antalya Museum is closed for rebuilding, but the Kaleiçi Museum, Atatürk House, Side, Alanya and St Nicholas museums are open. Hours and a rainy-day plan."
 excerpt: "Which Antalya museums are open in late 2026 and worth a rainy day: Kaleiçi, Atatürk House, Side, Alanya and Demre, plus the big museums still closed."
 photo_id: "kaleici-museum"
 featured: false

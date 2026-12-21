@@ -4,6 +4,8 @@ slug: "aspendos-beyond-the-theatre"
 date: 2026-11-17T14:00:00+03:00
 date_display: "November 17, 2026"
 category: "History"
+seo_title: "Aspendos Aqueduct and Upper City: Beyond the Theatre"
+seo_description: "Aspendos beyond the theatre: the acropolis with its nymphaeum, basilica and odeion, the aqueduct's inverted siphons, and how to plan a slower visit safely."
 excerpt: "Give Aspendos more than a theatre stop: understand its aqueducts and upper city, and plan a slower visit without assuming every path is open."
 photo_id: "commons-aqueduct-of-aspendos-03"
 photo_exact: true

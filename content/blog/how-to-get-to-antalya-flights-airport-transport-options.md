@@ -5,6 +5,8 @@ date: '2026-11-05T09:00:00+03:00'
 date_display: 'November 5, 2026'
 category: Practical
 featured: false
+seo_title: "How to Get to Antalya: Flights, Airport Transfers, Buses"
+seo_description: "Antalya Airport is about 13 km from the centre and 1 hour 15 minutes by air from Istanbul. Airport buses, taxis and shuttles, plus coach and driving times."
 excerpt: >-
   Antalya is one of Turkey’s most popular travel destinations, attracting
   millions of visitors each year with its turquoise beaches, historic landmarks,

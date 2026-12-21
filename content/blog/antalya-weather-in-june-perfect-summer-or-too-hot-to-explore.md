@@ -4,6 +4,8 @@ slug: antalya-weather-in-june-perfect-summer-or-too-hot-to-explore
 date: 2026-02-09T15:27:14.000Z
 date_display: 'February 9, 2026'
 category: Weather
+seo_title: "Antalya Weather in June: Temps, Sea and Crowds"
+seo_description: "Antalya in June is hot but not yet at its peak: highs of 28–34°C, nights of 18–22°C, a 23–25°C sea and almost no rain. Beaches, sightseeing and crowds."
 excerpt: >-
   Antalya is one of the most popular travel destinations in Turkey, especially
   for people who love sunshine, beaches, and beautiful sea views. Every year,…

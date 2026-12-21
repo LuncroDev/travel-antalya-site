@@ -4,6 +4,8 @@ slug: "kemer-to-olympos-coast-road"
 date: 2026-11-20T09:00:00+03:00
 date_display: "November 20, 2026"
 category: "Itineraries"
+seo_title: "Kemer to Olympos Drive: Tahtalı, Phaselis and Chimaera"
+seo_description: "Kemer to Olympos in a day by car: the Tahtalı cable car, Phaselis and Olympos ruins (€10 each) and the Chimaera flames at dusk, with winter hours."
 excerpt: "Kemer to Olympos by car in one day: Tahtalı cable car, Phaselis, the Olympos ruins at Çıralı and the Chimaera at dusk, with winter hours and fees."
 photo_id: "phaselis-coast"
 inline_photos:

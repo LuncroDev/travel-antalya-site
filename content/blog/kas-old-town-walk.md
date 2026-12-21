@@ -4,6 +4,8 @@ slug: "kas-old-town-walk"
 date: 2026-11-28T09:00:00+03:00
 date_display: "November 28, 2026"
 category: "Itineraries"
+seo_title: "Kaş Old Town Walk: Lion Tomb, Theatre and Rock Tombs"
+seo_description: "A self-guided Kaş old town walk: the 4th-century BC Lion Tomb on Uzun Çarşı, the sea-facing Antiphellos theatre, the dancing-girls rock tomb and the walls."
 excerpt: "A Kaş old town walk without a boat: the Lion Tomb on Uzun Çarşı, the sea-facing Antiphellos theatre, the dancing-girls rock tomb and the Lycian walls."
 photo_id: "antiphellos-theatre"
 featured: false

@@ -4,6 +4,8 @@ slug: "antalya-piyaz-tahini-bean-dish"
 date: 2026-11-17T21:00:00+03:00
 date_display: "November 17, 2026"
 category: "Food"
+seo_title: "Antalya Piyaz: The Tahini Bean Dish and How to Order"
+seo_description: "Antalya piyaz is a bean dish in tahini sauce: what the registered version contains, optional egg and onion, a menu example and Turkish phrases to order it."
 excerpt: "Antalya piyaz explained: its distinctive tahini sauce, optional egg and onion, a verified menu example and useful Turkish ordering phrases."
 photo_id: "antalya-piyaz-basak"
 featured: false

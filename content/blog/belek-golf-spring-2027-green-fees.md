@@ -4,6 +4,8 @@ slug: "belek-golf-spring-2027-green-fees"
 date: 2026-12-10T09:00:00+03:00
 date_display: "December 10, 2026"
 category: "Golf"
+seo_title: "Belek Golf in Spring 2027: Green Fees and Packages"
+seo_description: "Belek golf in spring 2027: fees rise in mid-February to €190–220 at Carya, Cullinan and Cornelia. Round packs, stay-and-play deals and the June drop."
 excerpt: "Belek golf in spring 2027: when green fees rise in February, published rates at Carya, Cullinan and Cornelia, round packs, stay-and-play deals and June savings."
 photo_id: "regnum-carya-golf-2022"
 featured: false

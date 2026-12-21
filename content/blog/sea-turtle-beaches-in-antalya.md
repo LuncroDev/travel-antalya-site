@@ -4,6 +4,8 @@ slug: "sea-turtle-beaches-in-antalya"
 date: 2026-11-16T09:30:00+03:00
 date_display: "November 16, 2026"
 category: "Beaches"
+seo_title: "Sea Turtle Beaches in Antalya: Night Ban, Season, Rules"
+seo_description: "Sea turtle beaches in Antalya: the nine official nesting beaches, the 20:00–08:00 night ban from May to September, hatching dates, fines and nest rules."
 excerpt: "Sea turtle beaches in Antalya: the nine official nesting beaches, the 20:00–08:00 night closure, nesting season dates, fines and how to behave near nests."
 photo_id: "cirali-beach"
 featured: false

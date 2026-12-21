@@ -5,6 +5,8 @@ date: '2026-10-18T09:00:00+03:00'
 date_display: 'October 18, 2026'
 category: Weather
 featured: false
+seo_title: "Is Antalya Too Hot in Summer? Temps vs Istanbul and Izmir"
+seo_description: "Hot: July and August highs of 30–36°C with warm nights, against 28–30°C in Istanbul. Sea temperatures, humidity, heat tips and the cooler months to go."
 excerpt: >-
   Antalya is one of Turkey’s most famous tourist destinations, renowned for its
   golden beaches, vibrant city life, and warm Mediterranean climate. Every…

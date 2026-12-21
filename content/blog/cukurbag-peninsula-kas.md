@@ -4,6 +4,8 @@ slug: "cukurbag-peninsula-kas"
 date: 2026-12-04T09:00:00+03:00
 date_display: "December 4, 2026"
 category: "Hotels"
+seo_title: "Çukurbağ Peninsula, Kaş: Hotels, Swimming, Sunsets"
+seo_description: "Çukurbağ Peninsula in Kaş, about 4 km from town: six hotels with rock platforms, pools and age rules, sunset dinners, the Antiphellos theatre and taxis."
 excerpt: "Çukurbağ Peninsula, Kaş: the six hotels that say they're on it, their sea platforms and pools, sunset dinners, Antiphellos and getting into town."
 photo_id: "antiphellos-theatre"
 featured: false

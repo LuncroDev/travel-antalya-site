@@ -5,6 +5,8 @@ date: '2026-10-15T09:00:00+03:00'
 date_display: 'October 15, 2026'
 category: Weather
 featured: false
+seo_title: "Does It Rain a Lot in Antalya? Rainfall by Month"
+seo_description: "No for most of the year: rain falls mainly from December to February, January is the wettest month and June to September are almost dry. Month by month."
 excerpt: >-
   Antalya is one of Turkey’s most loved travel destinations, famous for its
   stunning beaches, sunny Mediterranean climate, and deep historical roots.

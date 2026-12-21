@@ -4,6 +4,8 @@ slug: "antalya-theatre-comedy-non-turkish-speakers"
 date: 2026-11-20T09:00:00+03:00
 date_display: "November 20, 2026"
 category: "Practical"
+seo_title: "Antalya Theatre Without Turkish: Ballet, Jazz, Concerts"
+seo_description: "Most Antalya theatre and stand-up is in Turkish. What works without the language this winter: ballet, jazz, orchestra nights and Russian plays."
 excerpt: "Most Antalya theatre is in Turkish. What works without the language this winter: ballet, jazz, orchestral concerts and Russian plays with Turkish subtitles."
 photo_id: "aspendos-theatre"
 inline_photos:

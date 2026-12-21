@@ -4,6 +4,8 @@ slug: "belek-golf-clubhouse-restaurants"
 date: 2026-11-29T09:00:00+03:00
 date_display: "November 29, 2026"
 category: "Golf"
+seo_title: "Belek Golf Clubhouse Restaurants: Hours and Access"
+seo_description: "Belek golf clubhouse restaurants at 11 clubs: hours, terraces, the Carya and Maxx Royal steakhouses and what each club says about non-golfers and charges."
 excerpt: "Belek golf clubhouse restaurants: hours, terraces, two steakhouses and what 11 clubs say about non-golfers, from their own pages, November 2026."
 photo_id: "nobilis-golf"
 featured: false

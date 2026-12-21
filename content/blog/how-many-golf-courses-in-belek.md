@@ -4,6 +4,8 @@ slug: "how-many-golf-courses-in-belek"
 date: 2026-12-08T09:00:00+03:00
 date_display: "December 8, 2026"
 category: "Golf"
+seo_title: "How Many Golf Courses in Belek? 15 Courses, 10 Clubs"
+seo_description: "Belek has 10 golf clubs with 15 courses and 270 holes. The club-by-club count, why some say 16 courses or 297 holes, opening dates and playing in a week."
 excerpt: "How many golf courses are there in Belek? Ten clubs, 15 courses and 270 holes by our count, plus why you'll also read 16 courses and 297 holes."
 photo_id: "nobilis-golf"
 featured: false

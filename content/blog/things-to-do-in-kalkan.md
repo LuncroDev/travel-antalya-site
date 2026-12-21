@@ -4,6 +4,8 @@ slug: "things-to-do-in-kalkan"
 date: 2026-12-10T11:00:00+03:00
 date_display: "December 10, 2026"
 category: "Itineraries"
+seo_title: "Things to Do in Kalkan: Beaches, Ruins and Boat Trips"
+seo_description: "Things to do in Kalkan on the Lycian coast: the old town and harbour, Kaputaş 7 km away, Patara, Xanthos and Letoon, a boat to Fırnaz Bay and dinner."
 excerpt: "Things to do in Kalkan, Türkiye: the old town and harbour, Kaputaş and Patara beaches, Xanthos and Letoon, a mud-bath bay by boat, diving and dinner."
 photo_id: "kalkan-harbour"
 inline_photos:

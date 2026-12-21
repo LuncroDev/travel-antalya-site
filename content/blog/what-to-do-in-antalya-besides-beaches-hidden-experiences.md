@@ -5,6 +5,8 @@ date: '2026-10-29T09:00:00+03:00'
 date_display: 'October 29, 2026'
 category: Things to do
 featured: false
+seo_title: "Things to Do in Antalya Besides Beaches: Ruins, Nature"
+seo_description: "Things to do in Antalya besides beaches: Kaleiçi, Perge and Aspendos, Düden and Kurşunlu waterfalls, village life, markets, a hammam and Lycian Way walks."
 excerpt: >-
   Antalya is world-famous for its stunning beaches, warm Mediterranean climate,
   and luxury resorts, which is why many travelers visit mainly for the sea and…

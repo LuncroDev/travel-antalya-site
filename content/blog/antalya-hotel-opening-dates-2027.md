@@ -4,6 +4,8 @@ slug: "antalya-hotel-opening-dates-2027"
 date: 2026-12-02T09:00:00+03:00
 date_display: "December 2, 2026"
 category: "Hotels"
+seo_title: "Antalya Hotel Opening Dates 2027: When Resorts Reopen"
+seo_description: "Antalya hotel opening dates for 2027 from the hotels' own pages: most reopen on 1 April or in late April and close between 31 October and 14 November."
 excerpt: "Antalya hotel opening dates 2027 from the hotels' own pages: when Belek, Side, Kemer, Lara and Alanya resorts reopen and close, and who hasn't said yet."
 photo_id: "commons-side-turkey-beach-122502315"
 featured: false

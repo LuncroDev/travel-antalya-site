@@ -5,6 +5,8 @@ date: '2026-10-11T09:00:00+03:00'
 date_display: 'October 11, 2026'
 category: Weather
 featured: false
+seo_title: "Antalya Weather in August: Heat, Sea and What to Do"
+seo_description: "Antalya weather in August is hot: highs of 34–38°C, nights of 24–27°C, almost no rain and a 27–29°C sea. When to sightsee, beach time and what to pack."
 excerpt: >-
   Antalya is one of Turkey’s most popular travel destinations, loved for its
   beautiful beaches, clear blue sea, rich ancient history, and warm

@@ -4,6 +4,8 @@ slug: "cornelia-golf-club-hole-by-hole"
 date: 2026-11-27T09:00:00+03:00
 date_display: "November 27, 2026"
 category: "Golf"
+seo_title: "Cornelia Golf Club Hole by Hole: Faldo's 27 Holes"
+seo_description: "Cornelia Golf Club in Belek hole by hole: Nick Faldo's tips for all 27 holes, the King, Queen and Prince loops (par 72, 6,324–6,411 m) and 2026–27 fees."
 excerpt: "Cornelia Golf Club hole by hole: Sir Nick Faldo's notes on all 27 holes in Belek, the King, Queen and Prince loops, and 2026–27 fees."
 cover: "/images/uploads/venue-cornelia-golf-club-p04.webp"
 cover_alt: "Aerial view of Cornelia Golf Club's round-roofed clubhouse among pine woods, with turquoise lakes and fairways behind"

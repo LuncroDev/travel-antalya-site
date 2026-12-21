@@ -4,6 +4,8 @@ slug: "cullinan-links-hole-by-hole"
 date: 2026-11-24T09:00:00+03:00
 date_display: "November 24, 2026"
 category: "Golf"
+seo_title: "Cullinan Links Hole by Hole: Aspendos and Olympos"
+seo_description: "Cullinan Links in Belek hole by hole: par and lengths for all 36 holes on Aspendos (par 72) and Olympos (par 71), slope ratings and the floodlit Termessos."
 excerpt: "Cullinan Links Golf Club hole by hole: par and lengths for all 36 holes on Aspendos and Olympos, tee ratings, the floodlit Termessos loop and booking notes."
 cover: "/images/uploads/venue-cullinan-links-golf-club-p01.webp"
 cover_alt: "Cullinan Links Golf Club, Belek"

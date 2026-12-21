@@ -5,6 +5,8 @@ date: '2026-10-20T09:00:00+03:00'
 date_display: 'October 20, 2026'
 category: Weather
 featured: false
+seo_title: "Is Antalya Weather Better Than Istanbul? Season by Season"
+seo_description: "For sun and beaches, yes: Antalya winters run 12–16°C against 7–12°C in Istanbul, and summer seas reach 24–28°C. Temps and rain for each season compared."
 excerpt: >-
   Turkey is a country full of diverse landscapes, rich culture, and varying
   climates. Two of its most popular cities, Antalya and Istanbul, attract

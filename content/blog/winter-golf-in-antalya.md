@@ -4,6 +4,8 @@ slug: "winter-golf-in-antalya"
 date: 2026-11-21T09:00:00+03:00
 date_display: "November 21, 2026"
 category: "Golf"
+seo_title: "Winter Golf in Antalya: Season, Weather, Packing"
+seo_description: "Winter golf in Antalya: Belek's September-to-May season, lower December to February rates, short days and rain, tournament weeks and what to pack."
 excerpt: "Playing golf in Antalya from December to February: Belek's season, lower rates, tournament weeks, what the weather is like and what to pack."
 photo_id: "nobilis-golf"
 inline_photos:

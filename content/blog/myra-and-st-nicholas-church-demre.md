@@ -4,6 +4,8 @@ slug: "myra-and-st-nicholas-church-demre"
 date: 2026-11-10T09:30:00+03:00
 date_display: "November 10, 2026"
 category: "History"
+seo_title: "Myra and St Nicholas Church, Demre: Hours and Tickets"
+seo_description: "Myra and St Nicholas Church in Demre, 140 km from Antalya: Lycian rock tombs, the Roman theatre, the saint's church, hours, tickets and a half-day plan."
 excerpt: "Plan a half day at Myra and St Nicholas Church in Demre: rock tombs, the Roman theatre, the saint's church, opening hours, and what is closed in 2026."
 photo_id: "myra-rock-tombs"
 photo_exact: true

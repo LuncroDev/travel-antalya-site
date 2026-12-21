@@ -4,6 +4,8 @@ slug: is-may-one-of-the-best-months-for-antalya-weather
 date: 2026-02-09T15:24:09.000Z
 date_display: 'February 9, 2026'
 category: Weather
+seo_title: "Antalya Weather in May: Temps, Sea and Rain"
+seo_description: "One of the best months: May highs of 22–28°C, nights of 14–18°C, only 20–30 mm of rain and a 21–23°C sea. Crowds, prices and what to pack."
 excerpt: >-
   Antalya, Turkey, is one of the most beautiful and popular destinations along
   the Mediterranean coast. Famous for its turquoise waters, golden sandy…

@@ -4,6 +4,8 @@ slug: "letoon-and-xanthos-day-trip"
 date: 2026-11-24T09:00:00+03:00
 date_display: "November 24, 2026"
 category: "History"
+seo_title: "Letoon and Xanthos Day Trip: Hours, Tickets and Patara"
+seo_description: "A Letoon and Xanthos day trip from Kalkan or Kaş: the Leto temples, the flooded fountain house, €3 tickets, winter hours and an afternoon at Patara."
 excerpt: "A Letoon and Xanthos day trip from Kalkan or Kaş: the Leto sanctuary, its flooded fountain house, Xanthos and Patara, with winter hours and fees."
 photo_id: "letoon-temple-area"
 inline_photos:

@@ -5,6 +5,8 @@ date: '2026-10-25T09:00:00+03:00'
 date_display: 'October 25, 2026'
 category: Practical
 featured: false
+seo_title: "Is Antalya Safe? Tourist Areas, Solo Travel and Tips"
+seo_description: "Yes, Antalya is generally safe for tourists; petty theft in crowded places is the main risk. Safety by area, for solo travellers and families, and tips."
 excerpt: >-
   When planning a holiday in Turkey, one of the most common and important
   questions travelers ask is whether Antalya is safe for tourists. Safety is

@@ -4,6 +4,8 @@ slug: "belek-golf-handicap-limits-and-dress-codes"
 date: 2026-11-16T09:00:00+03:00
 date_display: "November 16, 2026"
 category: "Golf"
+seo_title: "Belek Golf Handicap Limits and Dress Codes by Club"
+seo_description: "Belek golf handicap limits club by club, from 24 to 44, plus which clubs ask for a certificate, soft-spike and dress rules, pace of play and junior rules."
 excerpt: "Belek golf handicap limits and dress codes, club by club: certificates, maximum handicaps, soft spikes, pace of play and junior rules, checked November 2026."
 photo_id: "nobilis-golf"
 featured: false

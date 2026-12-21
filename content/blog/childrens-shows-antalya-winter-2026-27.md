@@ -4,6 +4,8 @@ slug: "childrens-shows-antalya-winter-2026-27"
 date: 2026-11-29T09:00:00+03:00
 date_display: "November 29, 2026"
 category: "Practical"
+seo_title: "Children's Shows in Antalya: Winter Dates, Ages, Prices"
+seo_description: "Children's shows in Antalya, December 2026 to April 2027: puppet plays, musicals, a circus and magic, mostly in Konyaaltı, with times, ages and prices."
 excerpt: "Children's shows in Antalya from December 2026 to April 2027: puppet plays, musicals, circus and magic, with dates, times, ages and prices."
 photo_id: "konyaalti-coast"
 featured: false

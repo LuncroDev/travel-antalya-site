@@ -4,6 +4,8 @@ slug: "patara-beach-and-ancient-city"
 date: 2026-11-10T10:30:00+03:00
 date_display: "November 10, 2026"
 category: "Beaches"
+seo_title: "Patara Beach and Ruins: Opening Hours, Turtles, Stay"
+seo_description: "Patara Beach in Kaş: 18 km of sand closed 20:00–08:00 from May to September for nesting turtles, the Lycian capital's ruins, hours and where to stay."
 excerpt: "Patara Beach and the ancient capital behind it: opening hours, the turtle-nesting night ban, what to see in the ruins and where to stay nearby."
 photo_id: "patara-beach"
 featured: false

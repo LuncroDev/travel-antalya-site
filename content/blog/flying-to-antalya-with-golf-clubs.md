@@ -4,6 +4,8 @@ slug: "flying-to-antalya-with-golf-clubs"
 date: 2026-11-20T09:00:00+03:00
 date_display: "November 20, 2026"
 category: "Golf"
+seo_title: "Flying to Antalya With Golf Clubs: Fees by Airline"
+seo_description: "Flying to Antalya with golf clubs: bag fees, weight limits and booking rules at ten airlines, from Turkish Airlines' free set to €50 at Pegasus."
 excerpt: "Flying to Antalya with golf clubs? Golf bag fees, weight limits and booking rules at ten airlines, checked 20 November 2026, plus a pre-flight checklist."
 photo_id: "nobilis-golf"
 featured: false

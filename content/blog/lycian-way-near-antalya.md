@@ -4,6 +4,8 @@ slug: "lycian-way-near-antalya"
 date: 2026-11-12T11:00:00+03:00
 date_display: "November 12, 2026"
 category: "Itineraries"
+seo_title: "Lycian Way Near Antalya: Stages, Waymarks and Seasons"
+seo_description: "The Lycian Way near Antalya: stages 20 to 29 from Karaöz and Olympos to Geyikbayırı, red-and-white waymarks, best months, water, beds and buses."
 excerpt: "The Lycian Way near Antalya: stages from Adrasan and Olympos via Çıralı, Tekirova and Göynük to Geyikbayırı, with waymarks, seasons, water and buses."
 photo_id: "commons-tahtali-cirali-strand"
 featured: false
