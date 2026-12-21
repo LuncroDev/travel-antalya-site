@@ -4,6 +4,8 @@ category: "Ancient Ruins"
 tagline: "Seljuk walls 6.5 km long on a rock above the sea, with the Red Tower and shipyard at the bottom and a cable car up from Damlataş"
 map_lat: 36.5370
 map_lng: 31.9905
+seo_title: "Alanya Castle: Hours, Tickets, Cable Car"
+seo_description: "Alanya Castle: Seljuk walls 6.5 km long, the Red Tower, the shipyard and the inner citadel, with the cable car up from Damlataş and opening hours."
 excerpt: "Alanya Castle: Seljuk walls, the Red Tower, the old shipyard and the cable car up from Damlataş. Opening hours, tickets and how to plan a visit."
 district_slug: "alanya"
 photo_id: "alanya-castle"

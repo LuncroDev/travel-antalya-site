@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://siramezearasicak.com/index-en.html","https://siramezearasicak.com/index.html","https://www.qretti.com/sira-mezearasicak-konyaalti-203ez0y/menu"]
 last_checked: "2026-11-23"
 excerpt: "Modern meze and hot starters at two Antalya branches, in Gürsu (Konyaaltı) and Çağlayan (Lara). No hours or prices published, so call first."
+seo_title: "Sıra Meze Arasıcak: Konyaaltı and Lara"
+seo_description: "Sıra Meze Arasıcak has branches in Gürsu, Konyaaltı and Çağlayan, Lara: modern cold meze and hot starters for sharing, such as stuffed courgette flowers."
 booking_note: "The site publishes no opening hours or prices. Call the Konyaaltı branch on 0532 675 25 77 or the Lara branch on 0552 650 96 60 (also WhatsApp) before you go."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

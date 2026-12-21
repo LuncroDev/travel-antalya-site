@@ -16,6 +16,8 @@ source_urls:
   - "https://www.corendonhotels.com.tr/corendon-playa-kemer/en/gallery"
 last_checked: "2026-12-01"
 excerpt: "A 360-room Beldibi beach resort near Kemer with a pier, a 750 m² pool and three slides. Its 2026 season ran 15 March to 30 November."
+seo_title: "Corendon Playa Kemer: Beach, Pier and Pools"
+seo_description: "Corendon Playa Kemer in Beldibi: 360 rooms, Ultra All Inclusive, a sand-and-pebble beach with a wooden pier, a 750 m² pool and a three-slide pool."
 booking_note: "The 2026 factsheet charges for both à la carte restaurants, but the FAQ says Ultra All Inclusive covers them; get the rule in writing, and note no 2027 season dates are out yet."
 photos_official:
   - src: "/images/uploads/venue-corendon-playa-kemer-1.jpg"

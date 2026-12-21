@@ -18,6 +18,8 @@ source_urls:
   - "https://www.marriott.com/en-us/hotels/aytcf-four-points-flex-antalya-lara/"
 last_checked: "2026-11-26"
 excerpt: "Four Points Flex by Sheraton Antalya Lara: 52 rooms in Çağlayan near the airport, 24-hour gym, one restaurant, 18+ check-in, no pool or parking."
+seo_title: "Four Points Flex Antalya Lara: Airport Hotel"
+seo_description: "Four Points Flex by Sheraton Antalya Lara, 7 km from Antalya Airport: 52 rooms, a 24-hour gym and one restaurant; 18+ check-in, no pool and no parking."
 booking_note: "Marriott says breakfast is not free, there is no on-site parking and no airport shuttle (a taxi is €20 one way on request). Check what your rate includes before you book."
 photos_official:
   - src: "/images/uploads/venue-four-points-flex-by-sheraton-antalya-lara-1.jpg"

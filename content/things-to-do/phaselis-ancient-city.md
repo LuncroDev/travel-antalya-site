@@ -4,6 +4,8 @@ category: "Ancient Ruins"
 tagline: "A Lycian port city with three harbours, a Roman aqueduct and pine-shaded coves near Tekirova"
 map_lat: 36.5240
 map_lng: 30.5530
+seo_title: "Phaselis Ancient City: Harbours, Hours, Swim"
+seo_description: "Phaselis near Tekirova, 12 km from Kemer: a Lycian port with three harbours, a Roman aqueduct, baths and a theatre among pines, with coves for a swim."
 excerpt: "Ruins of an ancient port near Kemer, with three harbours, a Roman aqueduct and coves for a swim. Opening hours, getting there and tips."
 district_slug: "kemer"
 photo_id: "phaselis-harbour"

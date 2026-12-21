@@ -13,6 +13,8 @@ source_urls:
   - "https://laspeziaside.vercel.app/menu/"
 last_checked: "2026-12-09"
 excerpt: "La Spezia, Side: pizza, pasta, sushi, steaks and Turkish grills, with live a cappella on Fridays. Daily 11:30–01:00; book by WhatsApp."
+seo_title: "La Spezia Side: Pizza, Sushi and Live Music"
+seo_description: "La Spezia on Fatih Sultan Mehmet Bulvarı, Side: pizza, pasta, sushi, steaks and Turkish grills, with live a cappella on Fridays. Open daily 11:30–01:00."
 booking_note: "We couldn't read any prices: the 36-page menu is a scanned PDF. Message Murat on WhatsApp, +90 537 495 60 85, and confirm winter opening before you go."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

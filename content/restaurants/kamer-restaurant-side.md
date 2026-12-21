@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://www.kamerrestoran.com/en/index.php","https://www.kamerrestoran.com/en/hakkimizda.php","https://www.kamerrestoran.com/en/menu.pdf","https://www.kamerrestoran.com/en/galeri.php","https://www.kamerrestoran.com/en/iletisim.php"]
 last_checked: "2026-11-21"
 excerpt: "Kamer in Side's old town: a terrace on the rocks over the sea, grilled sea bass, octopus, Adana kebab and wood-fired pizza. Its menu prints no prices."
+seo_title: "Kamer Side: Sea Terrace, Grilled Fish, Pizza"
+seo_description: "Kamer in Side's old town: a terrace on the rocks above the sea, grilled sea bass and octopus, Adana kebab and wood-fired pizza, plus breakfast until 1 pm."
 booking_note: "Call +90 533 918 76 01 to book. The site gives two sets of opening hours and no prices, so confirm both when you call."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

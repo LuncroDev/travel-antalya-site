@@ -29,6 +29,8 @@ source_urls:
   - "https://www.onthebeach.co.uk/hotels/turkey/antalya/side/dobedan-beach-resort-comfort"
 last_checked: "2026-12-05"
 excerpt: "The former Alva Donna Beach Resort Comfort in Çolaklı, near Side: a 100 m sandy beach with a pier, two heated main pools and three à la carte restaurants."
+seo_title: "Dobedan Beach Resort Comfort Side: Pools"
+seo_description: "Dobedan Beach Resort Comfort, ex Alva Donna, in Çolaklı near Side: a 100 m sandy beach with a pier, two heated main pools and three à la carte restaurants."
 booking_note: "The group calls it a resort with a water park, but its pools page lists one slide pool with a single slide. No season dates or kids' club ages are published; ask before booking."
 photos_official:
   - src: "/images/uploads/venue-dobedan-beach-resort-comfort-1.jpg"

@@ -8,6 +8,8 @@ source_url: "https://guverterestoran.com/menu"
 source_urls: ["https://guverterestoran.com/","https://guverterestoran.com/menu","https://guverterestoran.com/iletisim","https://www.hotelkaptan.com/tr/otelimiz"]
 last_checked: "2026-11-12"
 excerpt: "A harbour-street restaurant in Alanya since 2009, facing the castle and Red Tower: samphire, octopus, lamb shank, sea bass in paper. Hours not published."
+seo_title: "Güverte Alanya: Harbour Seafood, Meze, Views"
+seo_description: "Güverte on İskele Caddesi, Alanya's harbour street, faces the castle and Red Tower: samphire, octopus, sea bass in paper, lamb shank and a kids' list."
 booking_note: "The website publishes no opening hours or prices. Call +90 242 782 40 21 to book and to check when the kitchen is open, especially out of season."
 category: "Mediterranean, seafood and grills"
 tagline: "Meze, seafood and grills on Alanya's harbour street, looking up at the castle and the Red Tower."

@@ -18,6 +18,8 @@ source_urls:
   - "https://salonika1881.com/blog/en/vegetarian-and-vegan-dining-kalkan"
 last_checked: "2026-11-30"
 excerpt: "Salonika 1881 in Kalkan old town: 20-plus meze, grilled fish, moussaka and lamb shank, open 12:00–24:00 in season. The online menu shows no prices."
+seo_title: "Salonika 1881 Kalkan: Meze, Seafood, Grills"
+seo_description: "Salonika 1881 in Kalkan old town: more than 20 meze, charcoal-grilled fish, moussaka, lamb shank and a long rakı list. Open 12:00 to midnight in season."
 booking_note: "No season dates or winter hours are published, and the site shows two phone numbers (+90 242 844 24 22 and +90 555 380 26 24). Call before an off-season visit and ask for the priced menu."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

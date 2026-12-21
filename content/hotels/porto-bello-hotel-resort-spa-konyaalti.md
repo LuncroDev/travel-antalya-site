@@ -29,6 +29,8 @@ source_urls:
   - "https://www.portobello.com.tr/en/contact"
 last_checked: "2026-11-14"
 excerpt: "A 346-room hotel on Konyaaltı beach: a 150 m private Blue Flag beach, a 1,000 m² pool, a heated indoor pool, a hammam and a 450-seat buffet."
+seo_title: "Porto Bello Konyaaltı: Beach, Pools and Spa"
+seo_description: "Porto Bello Hotel Resort & Spa on Konyaaltı beach: 346 rooms, a 150 m Blue Flag private beach, a 1,000 m² pool, a heated indoor pool and a hammam."
 booking_note: "The site never names the board basis or gives any distances. Ask what your rate's concept includes and what the airport transfer costs before you book."
 photos_official:
   - src: "/images/uploads/venue-porto-bello-hotel-resort-spa-konyaalti-1.jpg"

@@ -2,6 +2,8 @@
 title: "Suna & İnan Kıraç Kaleiçi Museum"
 category: "Museums"
 tagline: "An Antalya house, a former church and a closer look at old-town life"
+seo_title: "Kaleiçi Museum: Ottoman House and Old Church"
+seo_description: "Suna & İnan Kıraç Kaleiçi Museum in Antalya's old town: a restored house with Ottoman domestic scenes and the former Aya Yorgi church with ceramics."
 excerpt: "Visit Kaleiçi Museum for recreated Ottoman domestic scenes and Çanakkale ceramics in a restored house-and-church complex."
 district_slug: "muratpasa"
 photo_id: "kaleici-museum"

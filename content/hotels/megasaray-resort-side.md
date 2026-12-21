@@ -28,6 +28,8 @@ source_urls:
   - "https://www.megasarayhotels.com/campaigns/free-airport-transfer"
 last_checked: "2026-11-25"
 excerpt: "Megasaray Resort Side: 347 rooms renovated in 2024, ultra all-inclusive, a sandy beach 250 m away, an indoor pool and adult and kids' aquaparks."
+seo_title: "Megasaray Resort Side: Aquaparks and Beach"
+seo_description: "Megasaray Resort Side by Titreyengöl: 347 rooms, ultra all-inclusive, a sandy beach 250 m away, an indoor pool, adult and kids' aquaparks and a kids' club."
 booking_note: "Every restaurant and bar on the hotel's dining page is marked 'Winter: Closed' and no 2027 opening date is published, so confirm the season before you book, and ask what the à la carte cover charges are."
 photos_official:
   - src: "/images/uploads/venue-megasaray-resort-side-1.webp"

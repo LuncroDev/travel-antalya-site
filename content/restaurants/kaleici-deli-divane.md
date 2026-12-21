@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://www.delidivanekaleici.com/"]
 last_checked: "2026-11-17"
 excerpt: "Kaleiçi meyhane with live fasıl nightly: 23 mezes from 275 TL, grills from 750 TL, music 20:00 to midnight. Open daily 16:00–01:00, book by WhatsApp."
+seo_title: "Kaleiçi Deli Divane: Meyhane with Live Fasıl"
+seo_description: "Kaleiçi Deli Divane, a meyhane on Uzun Çarşı Sokak in Antalya's old town: 23 cold mezes, grills and a live fasıl band every night. Open daily 16:00–01:00."
 booking_note: "Book by phone or WhatsApp on +90 532 507 56 30. The website shows no rakı or drinks prices, and its set menu was for August and September only — ask what applies on your night."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

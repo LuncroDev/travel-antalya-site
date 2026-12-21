@@ -12,6 +12,8 @@ source_urls:
   - "https://www.tui-blue.com/en/en/hotels/tui-blue-barut-andiz/"
 last_checked: "2026-12-03"
 excerpt: "Adults-only (16+) TUI BLUE hotel in Kumköy near Side: 139 rooms, swim-up rooms, two outdoor pools and a sandy beach 200 m away."
+seo_title: "TUI BLUE Barut Andiz: Adults-Only, Swim-Up"
+seo_description: "TUI BLUE Barut Andiz in Kumköy near Side: an adults-only (16+) all-inclusive hotel with 139 rooms, swim-up rooms and a sandy beach 200 m away."
 booking_note: "TUI lists every service from 'beginning of April' to 'mid-November' with no year, and check-in only to the end of October; confirm the hotel takes arrivals on your 2027 dates."
 photos_official:
   - src: "/images/uploads/venue-tui-blue-barut-andiz-1.jpg"

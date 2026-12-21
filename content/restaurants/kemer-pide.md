@@ -14,6 +14,8 @@ source_urls:
   - "https://kemer-pide.eatbu.com/?lang=en"
 last_checked: "2026-12-07"
 excerpt: "Kemer Pide, open since 1990 in central Kemer: stone-oven pide from 400 TL, lahmacun at 250 TL, kebabs and daily stews. Open every day."
+seo_title: "Kemer Pide: Stone-Oven Pide, Kebabs, Hours"
+seo_description: "Kemer Pide, family-run on Atatürk Caddesi in central Kemer: stone-oven pide, lahmacun, kebabs and home-style stews, with outdoor seating. Open every day."
 booking_note: "Its two websites give different hours: 08:00–22:00 and 07:00–23:00. Call +90 242 814 42 95 if you plan to come early or late."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 ---

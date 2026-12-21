@@ -20,6 +20,8 @@ source_urls:
   - "https://numahotels.com/numa-hotels/"
 last_checked: "2026-12-08"
 excerpt: "Numa Bay Exclusive, Türkler (Alanya): ultra all-inclusive on a sandy bay, swim-up and duplex rooms, heated pools, an 18+ pool and three aquaparks."
+seo_title: "Numa Bay Exclusive Alanya: Aquaparks, Pools"
+seo_description: "Numa Bay Exclusive in Türkler, west of Alanya: ultra all-inclusive on a sandy Blue Flag bay, swim-up rooms, heated pools, an 18+ pool and three aquaparks."
 booking_note: "The site gives no room count, airport distance or 2027 season dates. Ask whether the hotel is open on your dates, and what Joe's Grill costs: the guest guide says it's extra."
 photos_official:
   - src: "/images/uploads/venue-numa-bay-exclusive-1.jpg"

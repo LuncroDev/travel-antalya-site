@@ -11,6 +11,8 @@ source_label: "Official venue information"
 source_urls: ["https://piazzettaitaliana.com/","https://piazzettaitaliana.com/downloads/piazzetta-turkish-menu.pdf?v=1.0.1","https://piazzettaitaliana.com/downloads/piazzetta_beverages_list.pdf","https://piazzettaitaliana.com/downloads/piazzetta_desert_menu.pdf"]
 last_checked: "2026-11-15"
 excerpt: "An Italian restaurant in Kadriye, Belek: nine pizzas, pasta, risotto and ossobuco, cocktails at 850 TL, menus dated October 2026. Open daily from 12:30."
+seo_title: "Piazzetta Italiana Belek: Pizza and Pasta"
+seo_description: "Piazzetta Italiana in Kadriye, Belek: nine pizzas, pasta, risotto, ossobuco, seafood and Italian cocktails, plus a kids' menu. Open daily 12:30–23:00."
 booking_note: "Open daily 12:30–23:00 per the site. Book by phone or WhatsApp on +90 507 634 08 34, or through the online booking link on the home page."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

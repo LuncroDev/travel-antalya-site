@@ -12,6 +12,8 @@ source_urls:
   - "https://www.robinson.com/en/en/resort-holiday/turkey/camyuva/club-details/"
 last_checked: "2026-11-18"
 excerpt: "Adults-only ROBINSON club at Çamyuva, Kemer: 332 rooms, pebble beach, 12 tennis courts, padel and catamarans. Open 16 April–7 November 2027."
+seo_title: "Robinson Çamyuva Kemer: Adults-Only, Tennis"
+seo_description: "Robinson Çamyuva near Kemer: an adults-only (18+) club with 332 rooms, a pebble beach, 12 tennis courts and padel, open 16 April–7 November 2027."
 booking_note: "The club is closed until 16 April 2027, and ROBINSON lists one outdoor pool with no heating mentioned, so check pool conditions for April or late-season dates."
 photos_official:
   - src: "/images/uploads/venue-robinson-camyuva-1.jpg"

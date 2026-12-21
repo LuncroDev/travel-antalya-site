@@ -4,6 +4,8 @@ category: "Ancient Ruins"
 tagline: "The capital of the Lycian League behind Patara Beach: a restored assembly hall, a theatre, Nero's lighthouse and one of Anatolia's widest ancient streets"
 map_lat: 36.269
 map_lng: 29.318186
+seo_title: "Patara Ancient City: Ruins, Beach, Hours"
+seo_description: "Patara near Kaş, capital of the Lycian League: the restored assembly hall, a 5,000-seat theatre, Nero's lighthouse and the harbour street by the beach."
 excerpt: "Patara, Lycia's capital, near Kaş: the restored assembly hall, theatre, Nero's lighthouse and harbour street. Winter hours 08:30–17:30; €15 for foreigners."
 district_slug: "kas"
 photo_id: "patara-bouleuterion-exterior"

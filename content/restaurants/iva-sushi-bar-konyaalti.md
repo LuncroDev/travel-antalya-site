@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://www.ivasushiantalya.com/en/","https://www.ivasushiantalya.com/en/menu","https://www.ivasushiantalya.com/en/menu/spesyal-roll","https://www.ivasushiantalya.com/en/menu/sushi-set","https://www.ivasushiantalya.com/en/menu/nigiri","https://www.ivasushiantalya.com/en/menu/starter","https://www.ivasushiantalya.com/en/menu/noodle","https://www.ivasushiantalya.com/en/menu/kirmizi-et","https://www.ivasushiantalya.com/en/menu/tatlilar","https://www.ivasushiantalya.com/en/menu/bira","https://www.ivasushiantalya.com/en/hakkimizda","https://www.ivasushiantalya.com/en/iletisim","https://www.ivasushiantalya.com/en/kaleici","https://www.ivasushiantalya.com/en/galeri"]
 last_checked: "2026-11-20"
 excerpt: "Konyaaltı sushi bar since 2014: Philadelphia roll 690 TL, a 70-piece set 5,150 TL, plus noodles and fajitas. Open daily 13:00 to midnight."
+seo_title: "Iva Sushi Konyaaltı: Rolls, Sets, Delivery"
+seo_description: "Iva Sushi Bar in Gürsu, Konyaaltı, near the beach: 23 special rolls, sets up to 70 pieces, noodles and steak, delivery within 15 km. Open 13:00–24:00."
 booking_note: "Call or WhatsApp +90 531 782 60 70. The site shows Gürsu Mahallesi 355. Sokak, N Blok No. 15/NG, but some pages say Boğaçay Caddesi No. 65/A, so check the map pin when you book."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

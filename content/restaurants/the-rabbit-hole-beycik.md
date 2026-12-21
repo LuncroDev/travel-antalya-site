@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://www.olymposmountainlodge.com/en/the-rabbit-hole-restaurant/","https://www.olymposmountainlodge.com/en/menus/","https://www.olymposmountainlodge.com/en/","https://www.olymposmountainlodge.com/en/iletisim/","https://www.olymposmountainlodge.com/en/hos-geldiniz/","https://www.olymposmountainlodge.com/en/the-lodge/","https://www.olymposmountainlodge.com/en/paketlerimiz/","https://www.gault-millau.com.tr/the-rabbit-hole-restaurant-at-olympos-mountain-lodge/","https://www.gault-millau.com.tr/gaultmillau-turkiye-2026-gastronomi-rehberi-odulleri-sahiplerini-buldu-2/","https://www.gault-millau.com.tr/en/the-rabbit-hole-restaurant/","https://guide.michelin.com/en/hotels-stays/Kemer/olympos-mountain-lodge-16529"]
 last_checked: "2026-11-25"
 excerpt: "The Rabbit Hole, Beycik: a tasting menu that changes nightly, 4,500 TL a head, 19:00–21:00. Two Gault&Millau toques; non-residents book a day ahead."
+seo_title: "The Rabbit Hole Beycik: Tasting Menu, Booking"
+seo_description: "The Rabbit Hole at Olympos Mountain Lodge, 900 m up in Beycik above Kemer: a tasting menu that changes nightly, dinner 19:00–21:00, book a day ahead."
 booking_note: "There is no à la carte at dinner and non-residents must book at least a day ahead. WhatsApp or call +90 533 042 20 62; the last sitting is 20:30."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

@@ -4,6 +4,8 @@ category: "Old Town"
 tagline: "A 14-metre Roman tomb on the cliffs at Kaleiçi's south-west corner, later part of the city walls, now ringed by a cliff-top terrace over freshly dug ruins"
 map_lat: 36.881172
 map_lng: 30.703977
+seo_title: "Hıdırlık Tower: Roman Tomb and Sunset Terrace"
+seo_description: "Hıdırlık Tower in Kaleiçi: a 14 m Roman tomb later tied into the city walls, now ringed by a cliff-top terrace over excavated ruins, a sunset spot."
 excerpt: "Hıdırlık Tower, a Roman tomb turned defence tower on the Kaleiçi cliffs. No fee or hours are published; see it from Karaalioğlu Park at sunset."
 district_slug: "muratpasa"
 photo_id: "hidirlik-tower"

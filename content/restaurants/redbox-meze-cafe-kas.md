@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://www.redboxkas.com/en","https://www.redboxkas.com/iletisim","https://www.redboxkas.com/menuler","https://www.redboxkas.com/en/hakkimizda","https://www.redboxkas.com/galeri"]
 last_checked: "2026-11-26"
 excerpt: "Redbox Meze & Cafe in Kaş: meze from ₺250, shrimp saganaki ₺700, sea bass in paper ₺850. Opened 2022; open daily 16:00–22:00 per its home page."
+seo_title: "Redbox Meze & Cafe Kaş: Meze, Fish, Hours"
+seo_description: "Redbox Meze & Cafe in Andifli, Kaş: cold meze, shrimp saganaki, sea bass in paper and fish of the day in a vine-shaded courtyard. Open 16:00–22:00."
 booking_note: "Hours appear only on the home page and no season is given, so call or WhatsApp +90 552 508 26 95 before you walk over, especially in winter."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

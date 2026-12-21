@@ -14,6 +14,8 @@ source_urls:
   - "https://www.libertyhotels.com/en/hotels/liberty-lara/rooms/"
 last_checked: "2026-11-17"
 excerpt: "All-inclusive Liberty Lara on the Kundu coast: 2,000 m² main pool, slides, a 16+ pool, heated indoor pool 1 Nov–1 Apr, kids' club and four à la cartes."
+seo_title: "Liberty Hotels Lara: Pools, Slides, Kids' Club"
+seo_description: "Liberty Hotels Lara on the Kundu coast: all-inclusive, a 2,000 m² main pool with slides, a 16+ pool, a heated indoor pool in winter and a kids' club."
 booking_note: "Liberty's pages give no room sizes, room count, distances or beach details, so ask for the factsheet and confirm which pools are open on your dates."
 photos_official:
   - src: "/images/uploads/venue-liberty-lara-1.webp"

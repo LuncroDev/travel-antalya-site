@@ -19,6 +19,8 @@ source_urls:
   - "https://www.xanaduhotels.com.tr/panel/uploads/panel/files/contents/xanadu_resort_katalog_2025_en.pdf"
 last_checked: "2026-11-16"
 excerpt: "An all-inclusive Belek resort with 421 rooms, a 415 m Blue Flag beach, heated pools, the Fancyland kids' club and a festive programme to 1 January 2027."
+seo_title: "Xanadu Resort Belek: Beach, Pools, Kids' Club"
+seo_description: "Xanadu Resort in Belek: all-inclusive, with 421 rooms, a 415 m Blue Flag beach, heated pools, the 5,500 m² Fancyland kids' club and seven restaurants."
 booking_note: "Fancyland runs seasonally and is replaced by a smaller Mini Club (ages 4–12) when closed, so families booking winter dates should ask which kids' club and pools will be open."
 photos_official:
   - src: "/images/uploads/venue-xanadu-resort-belek-1.jpg"

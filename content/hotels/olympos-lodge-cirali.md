@@ -21,6 +21,8 @@ source_urls:
   - "https://www.olymposlodge.com.tr/en/contact/"
 last_checked: "2026-11-10"
 excerpt: "A small beachfront lodge in Çıralı with a private garden running down to the sea, a sauna and rooms of 35–105 m², most with a fireplace."
+seo_title: "Olympos Lodge Çıralı: Rooms, Garden and Beach"
+seo_description: "Olympos Lodge on Çıralı beach, near the Olympos ruins: a small hotel with a garden to the sea, a sauna and rooms of 35–105 m², most with a fireplace."
 booking_note: "The site gives two room counts (14 and 17) and no child policy, check-in time or season dates. Ask about all of these, and whether your rate includes breakfast."
 photos_official:
   - src: "/images/uploads/venue-olympos-lodge-cirali-g01.webp"

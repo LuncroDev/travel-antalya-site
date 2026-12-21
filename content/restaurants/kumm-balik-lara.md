@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://kummbalik.com/","https://kummbalik.com/en/contact/","https://kummbalik.com/yemek-menusu/","https://kummbalik.com/yemek-menusu/fix-menu/","https://kummbalik.com/yemek-menusu/meze/","https://kummbalik.com/yemek-menusu/ana-yemek/","https://kummbalik.com/yemek-menusu/dondurma/","https://kummbalik.com/icecek-menusu/","https://kummbalik.com/icecek-menusu/raki/","https://kummbalik.com/icecek-menusu/bira/","https://kummbalik.com/icecek-menusu/sarap/","https://kummbalik.com/antalya-lara-cocuk-oyun-alani-olan-balik-restorani/"]
 last_checked: "2026-11-21"
 excerpt: "Sea-view fish restaurant on Lara Caddesi: set menus from 2,400 TL with meze, salad and grilled sea bass, plus a supervised kids' play area."
+seo_title: "Kumm Balık Lara: Set Menus, Fish, Kids' Area"
+seo_description: "Kumm Balık on Lara Caddesi, Çağlayan: a sea-view fish restaurant with three set menus of meze, sea bass and dessert, and a supervised kids' play area."
 booking_note: "Book by phone or WhatsApp on 0546 242 17 17. The site publishes no opening hours and prices most fish only at the table, so ask both when you book."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

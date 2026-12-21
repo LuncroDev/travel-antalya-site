@@ -14,6 +14,8 @@ source_urls:
   - "https://hotelkayahan.com/tr/"
 last_checked: "2026-11-24"
 excerpt: "A family-run B&B in central Kaş since 1988: compact 13–14 m² rooms, a rooftop breakfast terrace facing Meis and a courtyard pool open May to October."
+seo_title: "Kayahan Hotel Kaş: Rooms, Rooftop and Pool"
+seo_description: "Kayahan Hotel in central Kaş: a family-run B&B open all year, with 13–14 m² rooms, a rooftop breakfast terrace facing Meis and a pool open May to October."
 booking_note: "Every room is only about 13–14 m², and agency bookings come with a fixed room type. Book direct if you want a particular sea-view room, and note the pool is open May to October only."
 photos_official:
   - src: "/images/uploads/venue-kayahan-hotel-kas-1.webp"

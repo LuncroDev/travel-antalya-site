@@ -2,6 +2,8 @@
 title: "Syedra Ancient City"
 category: "Ancient Ruins"
 tagline: "A hillside city above Alanya’s eastern coast, with a colonnaded street, cisterns and a new visitor centre"
+seo_title: "Syedra Ancient City, Alanya: Hours and Entry"
+seo_description: "Syedra on the hills east of Alanya: a colonnaded street, temple, acropolis church and spring cave, with winter hours, parking, a café and entry rules."
 excerpt: "Plan a visit to Syedra near Alanya: the hillside ruins, winter opening hours and the updated €7 admission notice."
 district_slug: "alanya"
 photo_id: "syedra-acropolis-2023"

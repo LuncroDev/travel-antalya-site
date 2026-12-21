@@ -21,6 +21,8 @@ source_urls:
   - "https://www.swandorhotels.com/swandor-topkapi-palace/spa-and-wellness"
 last_checked: "2026-12-02"
 excerpt: "An Ottoman-themed Ultra All Inclusive resort in Kundu with a pier beach club, an aquapark and private-pool suites. No room count or season dates are published."
+seo_title: "Swandor Topkapı Palace: Aquapark, Pier, Rooms"
+seo_description: "Swandor Topkapı Palace in Kundu: an Ottoman-themed Ultra All Inclusive resort with a pier beach club, aquapark and private-pool suites, plus what to ask."
 booking_note: "The site gives no room count, airport distance, check-in times or season dates, and one family-room link opens a different room's page; get your room type, size and dates confirmed in writing."
 photos_official:
   - src: "/images/uploads/venue-swandor-topkapi-palace-1.jpg"

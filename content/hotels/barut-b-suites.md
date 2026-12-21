@@ -18,6 +18,8 @@ source_urls:
   - "https://barutbsuites.com/en/how-to-get-there"
 last_checked: "2026-12-08"
 excerpt: "Barut B Suites, Side: all-inclusive suites of 40–53 m² with kitchens in Evrenseki, five pools including an indoor one, and a beach 250 m away."
+seo_title: "Barut B Suites Side: Suites, Pools and Kids"
+seo_description: "Barut B Suites in Evrenseki, 5 km from Side: all-inclusive suites of 40–53 m² with kitchens, five pools including an indoor one, and a beach 250 m away."
 booking_note: "The beach is 250 m away, although one page says the hotel is on the beachfront. No 2027 season dates are published, so confirm your dates with reservations."
 photos_official:
   - src: "/images/uploads/venue-barut-b-suites-1.webp"

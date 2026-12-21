@@ -17,6 +17,8 @@ source_urls:
   - "https://www.adalyahotels.com/en/our-hotels/adalya-elite-lara/mare-kids-club/"
 last_checked: "2026-11-28"
 excerpt: "Adalya Elite Lara: a 606-room ultra all-inclusive Kundu resort near the airport, with a Blue Flag beach, heated winter pools and a year-round kids' club."
+seo_title: "Adalya Elite Lara: Beach, Pools, Kids' Club"
+seo_description: "Adalya Elite Lara in Kundu, 10 km from Antalya Airport: 606 rooms, Ultra All Inclusive, a Blue Flag beach with a pier, a wave pool and winter-heated pools."
 booking_note: "The site has summer and winter timetables but no season dates. Before a winter stay, ask which pools are heated on your dates; Halikarnas and the Pier Bar only open 1 June–15 October."
 photos_official:
   - src: "/images/uploads/venue-adalya-elite-lara-1.jpg"

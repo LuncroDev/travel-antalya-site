@@ -4,6 +4,8 @@ category: "Museums"
 tagline: "The Byzantine church over the tomb of St Nicholas, the bishop of Myra behind Santa Claus, now a museum with frescoes, opus sectile floors and a Roman sarcophagus"
 map_lat: 36.244912
 map_lng: 29.985436
+seo_title: "St Nicholas Church Demre: Hours and Tickets"
+seo_description: "St Nicholas Church in Demre, built over the saint's tomb: 12th-century frescoes, opus sectile floors and a Roman sarcophagus, with winter and summer hours."
 excerpt: "St Nicholas Church in Demre: frescoes, the saint's tomb chamber and Byzantine floors. Winter hours 08:30–17:30, €17 for foreign visitors aged 8+."
 district_slug: "demre"
 photo_id: "st-nicholas-church-council-fresco"

@@ -4,6 +4,8 @@ category: "Ancient Ruins"
 tagline: "A Palaeolithic cave high on Mount Katran above the Yağca plain, lived in over hundreds of thousands of years, with a small museum beside it"
 map_lat: 37.077658
 map_lng: 30.570782
+seo_title: "Karain Cave: Hours, Entry and Getting There"
+seo_description: "Karain Cave in Döşemealtı, about 30 km from Antalya: a Palaeolithic cave with 11 m of deposits, Greek inscriptions at the entrance and a small site museum."
 excerpt: "Karain Cave in Döşemealtı: a Palaeolithic cave with 11 m of deposits, Greek inscriptions and a small site museum. €5 entry, hours and how to get there."
 district_slug: "dosemealti"
 photo_id: "area-dosemealti-1"

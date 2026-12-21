@@ -8,6 +8,8 @@ source_url: "https://www.sisciibo.com.tr/hakkimizda"
 source_urls: ["https://www.sisciibo.com.tr/","https://www.sisciibo.com.tr/hakkimizda","https://www.sisciibo.com.tr/lara"]
 last_checked: "2026-11-09"
 excerpt: "A family grill house serving Antalya-style şiş köfte with tahini piyaz since 1974, with branches in Lara and Konyaaltı."
+seo_title: "Şişçi İbo Antalya: Şiş Köfte and Tahini Piyaz"
+seo_description: "Şişçi İbo, a third-generation family grill house in Lara and Konyaaltı: goat şiş köfte with Antalya tahini piyaz, hibeş, grills and dry-aged steak."
 booking_note: "The official site lists phone numbers but no opening hours or reservation system. Call the branch before a late or group visit."
 category: "Şiş köfte and grills"
 tagline: "Third-generation şiş köfte and tahini piyaz in Lara and Konyaaltı."

@@ -24,6 +24,8 @@ source_urls:
   - "https://clubhotelsera.com.tr/en/entertainment/mini-club/"
 last_checked: "2026-12-01"
 excerpt: "A Lara beach hotel in Güzeloba with three buildings, a seawater pool and a heated indoor pool from November to March. Its service dates run all year."
+seo_title: "Club Hotel Sera Lara: Beach, Pools and Suites"
+seo_description: "Club Hotel Sera in Güzeloba, Lara: Ultra All Inclusive in three buildings, a seawater pool, a heated indoor pool from November to March and a kids' club."
 booking_note: "The site lists year-round and winter-only venues but never says 'open all year' or gives a room count; confirm what is open on your dates and which building you are in."
 photos_official:
   - src: "/images/uploads/venue-club-hotel-sera-1.webp"

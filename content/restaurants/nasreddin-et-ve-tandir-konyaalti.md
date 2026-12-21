@@ -19,6 +19,8 @@ source_urls:
   - "https://www.nasreddinrestoran.com/iletisim/"
 last_checked: "2026-12-06"
 excerpt: "Stone-oven lamb tandır, kaburga and grills on Konyaaltı's Atatürk Bulvarı, with a garden. Open from noon daily; book by phone or WhatsApp."
+seo_title: "Nasreddin Konyaaltı: Lamb Tandır and Grills"
+seo_description: "Nasreddin Et ve Tandır in Konyaaltı: whole lamb roasted five hours in a stone oven, stuffed ribs ordered a day ahead, grills and a garden. Open from noon."
 booking_note: "The website publishes no prices, so ask when you book. Kaburga dolma (stuffed ribs) must be ordered at least a day ahead: call or WhatsApp +90 242 229 06 06."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 ---

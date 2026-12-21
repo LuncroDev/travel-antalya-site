@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://www.asilrestaurant.com/","https://www.asilrestaurant.com/en/turkey/menu","https://www.asilrestaurant.com/en/turkey/contact","https://www.asilrestaurant.com/en/turkey/about","https://www.asilrestaurant.com/en/turkey/events","https://www.asilrestaurant.com/turkey-events/lunch-the-asil-way","https://www.asilrestaurant.com/turkey-events/raki-night","https://www.asilrestaurant.com/turkey-events/happier-hours-at-asil","https://www.thelandoflegends.com/en/theme-park/restaurants/asil-restaurant","https://www.thelandoflegends.com/en/shopping-avenue/alacarte"]
 last_checked: "2026-11-18"
 excerpt: "Lebanese, Turkish and Moroccan mezes and grills in Kadriye near Belek: a €35 five-course lunch, a €45 rakı-night set, open daily 14:00 to midnight."
+seo_title: "Asil Restaurant Kadriye: Menu and Set Lunch"
+seo_description: "Asil Restaurant at The Land of Legends in Kadriye: Lebanese, Turkish and Moroccan mezes and grills, a five-course set lunch, open daily 14:00–00:00."
 booking_note: "Book through the online booking link on the site, or by phone or WhatsApp on +90 507 634 08 34. À la carte prices are only in PDF menus, and the €35 lunch and €45 rakı-night sets are for two or more people."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

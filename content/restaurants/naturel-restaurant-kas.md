@@ -8,6 +8,8 @@ source_url: "https://www.naturelrestoran.com/en/"
 source_urls: ["https://www.naturelrestoran.com/en/"]
 last_checked: "2026-11-09"
 excerpt: "Open-air Mediterranean and international dishes among the old stone houses of Uzun Çarşı in Kaş, open daily from noon."
+seo_title: "Naturel Restaurant Kaş: Pasta, Fish, Steaks"
+seo_description: "Naturel on Uzun Çarşı, Kaş's old market street: open-air tables, meze, fresh pasta, grilled sea bass, lamb shank and steaks. Open daily 12:00–22:00."
 booking_note: "The restaurant recommends booking dinner in advance in the summer high season, by phone or WhatsApp."
 category: "Mediterranean and international"
 tagline: "Fresh pasta, grilled fish and steaks at outdoor tables on Kaş's old market street."

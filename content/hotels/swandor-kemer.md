@@ -28,6 +28,8 @@ source_urls:
   - "https://www.kemer.bel.tr/tr/mahallelerimiz/kiris-mahallesi.html"
 last_checked: "2026-12-04"
 excerpt: "An Ultra All Inclusive resort in Kiriş, Kemer, with swim-up rooms, private-pool suites and an aquapark. No room count or season dates are published."
+seo_title: "Swandor Kemer: Swim-Up Rooms and Aquapark"
+seo_description: "Swandor Kemer in Kiriş: an Ultra All Inclusive resort with swim-up rooms, private-pool suites, an aquapark and a heated outdoor pool, plus what to ask."
 booking_note: "Ask which à la carte restaurants are at Kemer and what they cost: the home page names Sapphire, El Turqo and Gecce, but the dining page adds Safir, Hanedan and Hürrem, the names Swandor Topkapı Palace uses."
 photos_official:
   - src: "/images/uploads/venue-swandor-kemer-1.jpg"

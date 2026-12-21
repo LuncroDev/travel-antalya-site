@@ -17,6 +17,8 @@ source_urls:
   - "https://www.hilton.com/en/hotels/aytccdi-doubletree-antalya-city-centre/gallery/"
 last_checked: "2026-11-18"
 excerpt: "DoubleTree in central Antalya: indoor and rooftop pools, spa, 24-hour lobby bar and free parking, under 2 km from the old town and 15 km from the airport."
+seo_title: "DoubleTree Antalya City Centre: Pools and Spa"
+seo_description: "DoubleTree by Hilton Antalya City Centre in Muratpaşa: indoor and rooftop pools, a spa, a 24-hour lobby bar and free parking, under 2 km from Kaleiçi."
 booking_note: "Hilton publishes no room count, sizes or views, and breakfast costs extra, so check your room type and whether your rate includes breakfast."
 photos_official:
   - src: "/images/uploads/venue-doubletree-by-hilton-antalya-city-centre-1.jpg"

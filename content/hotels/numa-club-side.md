@@ -17,6 +17,8 @@ source_urls:
   - "https://numaclubside.com/numa-hotels/"
 last_checked: "2026-12-10"
 excerpt: "Numa Club Side, Çolaklı: a five-star all-inclusive near Side with two aquaparks, an 18+ pool heated in spring and autumn, and a sandy Blue Flag beach."
+seo_title: "Numa Club Side: Aquaparks, Beach and Rooms"
+seo_description: "Numa Club Side in Çolaklı, 11 km from Side: all-inclusive with two aquaparks, an 18+ pool heated in spring and autumn, and a sandy Blue Flag beach."
 booking_note: "The site gives no season dates, beach distance or kids' club ages. Ask how far the beach is and whether the shuttle runs all day."
 photos_official:
   - src: "/images/uploads/venue-numa-club-side-1.jpg"

@@ -17,6 +17,8 @@ source_urls:
   - "https://laperokas.com/tr/events/"
 last_checked: "2026-12-06"
 excerpt: "French and Mediterranean classics with cocktails and wine in Kaş town, since 2016: escargots, tomato tart, live jazz nights. Open daily 16:00–24:00."
+seo_title: "L'apéro Kaş: French Bistro and Cocktail Bar"
+seo_description: "L'apéro in central Kaş: French and Mediterranean classics such as escargots and tomato tart, cocktails, wine and jazz nights. Open daily 16:00 to midnight."
 booking_note: "No prices or full menu are published online. Book by phone or WhatsApp on +90 537 789 20 85 and ask about the evening's music."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

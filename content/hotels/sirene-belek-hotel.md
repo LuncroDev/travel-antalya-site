@@ -22,6 +22,8 @@ source_urls:
   - "https://www.sirene.com.tr/haberler/sirene-belek-2025-renovasyon/"
 last_checked: "2026-11-29"
 excerpt: "Sirene Belek Hotel: a 498-room Kadriye beach resort beside Antalya Golf Club, with a 300 m beach, a big pier and an indoor pool heated all year."
+seo_title: "Sirene Belek Hotel: Pools, Aquapark, Golf"
+seo_description: "Sirene Belek Hotel in Kadriye: 498 rooms, a 300 m beach and pier, an indoor pool heated all year, a 50 m Olympic pool and golf next door."
 booking_note: "The website gives no airport distance, check-in times or season dates, so ask whether the hotel is open on your dates and which concept applies; à la carte restaurants are paid and need a reservation."
 photos_official:
   - src: "/images/uploads/venue-sirene-belek-hotel-1.jpg"

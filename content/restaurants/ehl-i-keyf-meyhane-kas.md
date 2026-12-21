@@ -8,6 +8,8 @@ source_url: "https://ehlikeyfkas.com/tr/contact"
 source_urls: ["https://ehlikeyfkas.com/tr","https://ehlikeyfkas.com/tr/contact","https://ehlikeyfkas.com/tr/booking","https://ehlikeyfkas.com/en/booking","https://ehlikeyfkas.com/tr/our-story","https://ehlikeyfkas.com/tr/menu","https://ehlikeyfkas.com/tr/menu/meze-menusu","https://ehlikeyfkas.com/en/menu/meze-menu","https://ehlikeyfkas.com/tr/menu/yemek-menusu","https://ehlikeyfkas.com/en/menu/food-menu","https://ehlikeyfkas.com/tr/menu/icecek-menusu"]
 last_checked: "2026-11-11"
 excerpt: "A meyhane in central Kaş with 40 cold meze, grilled octopus, swordfish skewers and a long rakı list. Open daily 11:00–02:00; same-day phone bookings."
+seo_title: "Ehl-i Keyf Meyhane Kaş: Meze, Rakı, Booking"
+seo_description: "Ehl-i Keyf, a meyhane in central Kaş: about 40 cold meze, grilled octopus, swordfish skewers and a rakı list. Open daily 11:00–02:00, same-day booking."
 booking_note: "Bookings are same-day only, by phone between 10:00 and 17:00, and tables are held for 15 minutes. Groups of more than 30 should call ahead."
 category: "Meze and seafood (meyhane)"
 tagline: "Long tables, cold meze and rakı under the olive trees in the centre of Kaş."

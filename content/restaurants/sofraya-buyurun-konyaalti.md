@@ -18,6 +18,8 @@ source_urls:
   - "https://sofrayabuyurun.com/contact"
 last_checked: "2026-12-04"
 excerpt: "Home-style Turkish cooking near Konyaaltı Beach: soup ₺95, olive-oil dishes ₺175, kavurma on pilaf ₺395, stone-oven pide. Open daily 11:30–21:30."
+seo_title: "Sofraya Buyurun Konyaaltı: Menu and Hours"
+seo_description: "Sofraya Buyurun on Atatürk Bulvarı, Konyaaltı: home-style soups, olive-oil dishes, güveç and stone-oven pide near the beach, open daily 11:30–21:30."
 booking_note: "There is no online booking. Call +90 242 229 29 00, especially for groups. The site gives 21:30 as closing time in most places but 22:00 in its meta description, so arrive well before 21:30."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

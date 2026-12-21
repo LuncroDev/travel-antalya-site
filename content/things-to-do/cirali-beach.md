@@ -4,6 +4,8 @@ category: "Beaches"
 tagline: "A long, quiet bay next to the Olympos ruins, below the Chimaera flames, where loggerhead turtles nest"
 map_lat: 36.40851
 map_lng: 30.48013
+seo_title: "Çıralı Beach: Olympos Ruins and Chimaera"
+seo_description: "Çıralı Beach: a long turtle-nesting bay next to the Olympos ruins, below the Chimaera flames, with Olympos ticket hours, night rules and tips."
 excerpt: "Çıralı Beach: a protected turtle-nesting bay next to the Olympos ruins and the Chimaera flames. Ruins €10 in winter, 08:00–17:00. How to plan a visit."
 district_slug: "kumluca"
 photo_id: "cirali-beach"

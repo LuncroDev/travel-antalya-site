@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://www.alanyakalemuhtarinyeri.com/","https://www.alanyakalemuhtarinyeri.com/menu/","https://www.alanyakalemuhtarinyeri.com/hakkimizda/","https://www.alanyakalemuhtarinyeri.com/iletisim/","https://www.alanyakalemuhtarinyeri.com/galeri/","https://www.alanyakalemuhtarinyeri.com/franchise/"]
 last_checked: "2026-11-16"
 excerpt: "Serpme breakfast from 08:30, then grills, steaks and gözleme until midnight, on the castle road in Alanya's Hisariçi quarter. Open daily."
+seo_title: "Muhtarın Yeri Alanya Castle: Breakfast, Grill"
+seo_description: "Alanya Kale Muhtarın Yeri on the road up Alanya Castle: serpme breakfast from 08:30, then grills, steaks and gözleme until midnight, open daily."
 booking_note: "The website shows no prices (every dish reads \"….₺\"), so ask for the menu before you order. Book on +90 242 513 51 88 or through the site's contact form."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

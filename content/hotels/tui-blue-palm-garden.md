@@ -12,6 +12,8 @@ source_urls:
   - "https://www.tui-blue.com/en/en/hotels/tui-blue-palm-garden/"
 last_checked: "2026-12-06"
 excerpt: "All-inclusive TUI BLUE resort at Kızılağaç near Manavgat: 363 rooms, a Blue Flag sand-and-gravel beach with a pier, a slide pool and clubs for ages 3–17."
+seo_title: "TUI BLUE Palm Garden: Slides, Beach, Kids"
+seo_description: "TUI BLUE Palm Garden at Kızılağaç near Manavgat: all-inclusive, 363 rooms, a Blue Flag beach with a pier, a slide pool and clubs for ages 3–17."
 booking_note: "The page lists no indoor or heated pool and gives a season from the beginning of April to the end of October; the earliest 2027 offer we saw started in April. Bring water shoes: the hotel recommends them for the beach."
 photos_official:
   - src: "/images/uploads/venue-tui-blue-palm-garden-1.jpg"

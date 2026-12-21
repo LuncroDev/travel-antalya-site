@@ -9,6 +9,8 @@ photos:
   - "/images/photos/antiochia-ruins-3.jpg"
 map_lat: 36.9831
 map_lng: 30.4659
+seo_title: "Termessos Ancient City: Hours and the Climb"
+seo_description: "Termessos in Güllük Dağı National Park, about 30 km from Antalya: a Pisidian mountain city with a theatre, rock-cut tombs, steep paths and hours."
 excerpt: "A dramatic ancient city high in the Taurus mountains, reached by a steep walk through Güllük Dağı National Park."
 featured: true
 photo_id: "sight-termessos-2"

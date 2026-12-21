@@ -15,6 +15,8 @@ source_urls:
   - "https://ramadaplazaantalya.com/En"
 last_checked: "2026-11-29"
 excerpt: "Ramada Plaza by Wyndham Antalya: a 315-room clifftop city hotel 500 m from the old town, with a sea deck, indoor and outdoor pools, open all year."
+seo_title: "Ramada Plaza Antalya: Sea Deck and Pools"
+seo_description: "Ramada Plaza by Wyndham Antalya: a 315-room clifftop city hotel 500 m from the old town, open all year, with a sea deck and indoor and outdoor pools."
 booking_note: "There is no sand beach: sea access is a wooden platform on the rocks. Ask which pools are heated on your dates, and whether your board (BB, HB or ultra all-inclusive) covers the Verona restaurant."
 photos_official:
   - src: "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-1.avif"

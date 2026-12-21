@@ -20,6 +20,8 @@ source_urls:
   - "https://lureshotel.com/en/blog/kalkanin-tarihi"
 last_checked: "2026-11-14"
 excerpt: "An adults-only (16+) B&B hotel on Kalamar Bay in Kalkan: six room types from 60 m², private-pool suites, an infinity pool, a private beach and a spa."
+seo_title: "Lures Hotel Kalkan: Adults-Only Pool Suites"
+seo_description: "Lures Hotel on Kalamar Bay, Kalkan: adults-only (16+) B&B with six room types from 60 m², private-pool suites, an infinity pool, a private beach and a spa."
 booking_note: "Guests must be 16 or over, the hotel says it isn't accessible for guests with disabilities, and no season dates are published. Confirm it's open on your dates."
 photos_official:
   - src: "/images/uploads/venue-lures-hotel-kalkan-1.webp"

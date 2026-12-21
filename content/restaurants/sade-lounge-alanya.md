@@ -15,6 +15,8 @@ source_urls:
   - "https://numaport.com/guest-guide"
 last_checked: "2026-12-10"
 excerpt: "Sade Lounge, Alanya: sushi rolls from 470 TL, sets for two to four, grills and cocktails opposite the Red Tower. Open 12:00–24:00 per its sister hotel."
+seo_title: "Sade Lounge Alanya: Sushi, Cocktails, Harbour"
+seo_description: "Sade Lounge on Alanya's harbour street, opposite the Red Tower: sushi rolls, sashimi, sushi sets, grills and cocktails, with a terrace over the harbour."
 booking_note: "Its own site gives no opening hours; the 12:00–24:00 comes from the guest guide of Numa Port, the group's hotel. Book by WhatsApp on +90 530 596 24 14, and order the Mi-Su set ahead."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

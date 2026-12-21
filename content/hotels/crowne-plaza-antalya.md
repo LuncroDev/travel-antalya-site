@@ -17,6 +17,8 @@ source_urls:
   - "https://www.ihg.com/antalya-turkey/pool-hotels"
 last_checked: "2026-11-16"
 excerpt: "A 194-room Crowne Plaza on Konyaaltı's seafront: heated indoor pool to midnight, spa, 10th-floor restaurant and free parking. 21–23 km from the airport."
+seo_title: "Crowne Plaza Antalya: Rooms, Pools and Spa"
+seo_description: "Crowne Plaza Antalya on the Konyaaltı seafront: 194 rooms, a heated indoor pool open to midnight, a spa, free parking and the beach across the road."
 booking_note: "IHG lists no private beach, sunbeds or airport shuttle, so plan your own beach kit and transfer. Minimum check-in age is 18."
 photos_official:
   - src: "/images/uploads/venue-crowne-plaza-antalya-1.avif"

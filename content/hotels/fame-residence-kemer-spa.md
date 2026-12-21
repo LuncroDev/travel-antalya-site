@@ -23,6 +23,8 @@ source_urls:
   - "https://famehotels.com/fame-residence-kemer-spa/odalarimiz/de-luxe-suite-oda"
 last_checked: "2026-11-12"
 excerpt: "A 246-room beach hotel in central Kemer, open this winter: all-inclusive from 1 Nov 2026 to 31 Mar 2027, with an indoor pool, hammam and a 4–12 Mini Club."
+seo_title: "Fame Residence Kemer: Beach, Indoor Pool"
+seo_description: "Fame Residence Kemer & Spa in central Kemer: 246 rooms on a private beach, all-inclusive in winter too, with an indoor pool, a hammam and a 4–12 Mini Club."
 booking_note: "The winter concept lists the à la carte restaurant as included but also as a €20-per-person supplement, and outdoor pools close in winter. Confirm both for your dates."
 photos_official:
   - src: "/images/uploads/venue-fame-residence-kemer-spa-2.webp"

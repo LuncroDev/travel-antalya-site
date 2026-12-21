@@ -16,6 +16,8 @@ source_urls:
   - "https://www.zizibeach.com/impressum.html"
 last_checked: "2026-12-05"
 excerpt: "Beach club restaurant on Alanya's Cleopatra Beach: breakfast from ₺350, sushi rolls from ₺630, fish mains from ₺1,100. Open daily 09:00–01:00."
+seo_title: "ZIZI Beach Club Alanya: Menu, Loungers, Hours"
+seo_description: "ZIZI Beach Club on Alanya's Cleopatra Beach: loungers and cabanas by day, breakfast, sushi, pizza and grilled fish, open 09:00–01:00, and how to book."
 booking_note: "Reserve a table or lounger by WhatsApp or phone on +90 532 227 31 43. The site gives no season or winter hours, so check it is open before a December visit."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

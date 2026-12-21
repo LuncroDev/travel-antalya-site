@@ -4,6 +4,8 @@ category: "Ancient Ruins"
 tagline: "A flat-topped acropolis between Perge and Aspendos that Alexander's army could not take, now half-lost to landslides and under excavation"
 map_lat: 36.992901
 map_lng: 30.989635
+seo_title: "Sillyon Ancient City: Ruins Walk and Route"
+seo_description: "Sillyon near Belek, a hilltop Pamphylian city in Serik: Hellenistic walls, a stadium, Roman baths and a Seljuk masjid, with the walking route to take."
 excerpt: "Sillyon: a hilltop Pamphylian city near Belek with Hellenistic walls, a stadium and a Seljuk masjid. Open site, no published fee or hours; go on foot."
 district_slug: "serik"
 photo_id: "perge-colonnade"

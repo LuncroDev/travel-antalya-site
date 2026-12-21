@@ -15,6 +15,8 @@ source_urls:
   - "https://www.corendonhotels.com/?p=27271"
 last_checked: "2026-11-13"
 excerpt: "A 379-room club resort 900 m from Kemer centre, reopened in May 2026: a 270 m pebble beach, five pools, kids' and teen clubs, and small pets allowed."
+seo_title: "Corendon Hydros Club Kemer: Beach, Kids"
+seo_description: "Corendon Hydros Club, 900 m from Kemer centre, reopened in May 2026: 379 rooms, a 270 m pebble beach, five pools, kids' and teen clubs and small pets."
 booking_note: "The factsheet covers May to November 2026 with no closing date, and its room sizes and restaurants differ from the website's. Confirm your dates and room size."
 photos_official:
   - src: "/images/uploads/venue-corendon-hydros-club-kemer-g01.webp"

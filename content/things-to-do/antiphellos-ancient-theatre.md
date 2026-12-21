@@ -4,6 +4,8 @@ category: "Ancient Ruins"
 tagline: "Kaş's Hellenistic theatre: 26 rows of stone seats facing the sea and the Greek island of Meis, a short walk from the harbour and the Lion Tomb"
 map_lat: 36.199981
 map_lng: 29.634984
+seo_title: "Antiphellos Theatre, Kaş: Sea View and Tombs"
+seo_description: "Antiphellos Theatre in Kaş: a Hellenistic theatre with 26 rows facing the sea and Meis, a short walk from the harbour and the Lion Tomb, with sunset tips."
 excerpt: "Antiphellos theatre in Kaş: a Hellenistic theatre for about 4,000 that faces the sea and Meis, plus the Lion Tomb and Doric rock tomb nearby."
 district_slug: "kas"
 photo_id: "antiphellos-theatre"

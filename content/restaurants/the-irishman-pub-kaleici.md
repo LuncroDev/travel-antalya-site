@@ -16,6 +16,8 @@ source_urls:
   - "https://www.theirishmanpub.com.tr/restaurant-reservations/"
 last_checked: "2026-12-03"
 excerpt: "Kaleiçi Irish pub with live football and darts: English breakfast ₺750, fish and chips ₺680, steaks from ₺1,600, Guinness ₺440. Open 10:00 to 01:00."
+seo_title: "The Irishman Pub Kaleiçi: Menu, Sport, Darts"
+seo_description: "The Irishman Pub on Hesapçı Sokak, Kaleiçi: live football and F1 on screens, darts, draught Guinness and a menu from English breakfast to steaks."
 booking_note: "Book with the site's form, by phone on +90 553 981 13 93 or by email. The form only offers times from 11:00 to 23:30, and the contact page's map gives a different door number, so check both."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

@@ -11,6 +11,8 @@ source_label: "Official Club Med resort pages"
 source_urls: ["https://www.clubmed.us/r/palmiye/y","https://www.clubmed.us/r/palmiye-hotel/y","https://www.clubmed.com.tr/r/palmiye/y","https://www.clubmed.co.uk/d/europe/turkey","https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Root/Uzakliklar/ililcemesafe-ing.pdf"]
 last_checked: "2026-11-10"
 excerpt: "Club Med's all-inclusive Kemer resort: Villagio bungalows or Hotel rooms, six pools, 29 included activities and kids' clubs up to 17."
+seo_title: "Club Med Palmiye Kemer: Kids' Clubs, Sports"
+seo_description: "Club Med Palmiye in Kemer: all-inclusive Villagio bungalows and Hotel rooms, six pools, 29 included activities and kids' clubs from 4 months to 17 years."
 booking_note: "Club Med publishes no opening season for Palmiye. Check your dates are bookable, and whether your room is in the Villagio or the Hotel area."
 photos_official:
   - src: "/images/uploads/venue-club-med-palmiye-p01.webp"

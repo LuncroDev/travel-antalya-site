@@ -8,6 +8,8 @@ source_url: "https://www.ertanusta.com/menu"
 source_urls: ["https://www.ertanusta.com/","https://www.ertanusta.com/menu","https://www.ertanusta.com/hikayemiz","https://www.ertanusta.com/iletisim"]
 last_checked: "2026-11-10"
 excerpt: "A no-frills Kepez grill for charcoal köfte and Antalya-style tahini piyaz, served as set plates with ayran, salad and dessert. Closed on Fridays."
+seo_title: "Ertan Usta Kepez: Köfte, Piyaz and Hours"
+seo_description: "Ertan Usta in Kepez, Antalya: charcoal köfte and tahini bean piyaz as set plates with ayran, salad and dessert. Open 11:00–23:00, closed on Fridays."
 booking_note: "No booking system: for a large group or a takeaway order, the restaurant asks you to call or WhatsApp ahead. Remember it is closed every Friday."
 category: "Köfte and Antalya piyaz"
 tagline: "Charcoal-grilled köfte and tahini bean piyaz, the Antalya lunch, in a local Kepez street."

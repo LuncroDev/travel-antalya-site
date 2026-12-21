@@ -24,6 +24,8 @@ source_urls:
   - "https://www.megasarayhotels.com/early-booking"
 last_checked: "2026-11-23"
 excerpt: "Megasaray's Belek resort in Kadriye: 591 rooms, a 300 m sandy beach and pier, 26 tennis, padel and pickleball courts, and indoor pools heated in winter."
+seo_title: "Megasaray Club Belek: Tennis, Beach and Pools"
+seo_description: "Megasaray Club Belek in Kadriye: 591 rooms, a 300 m sandy beach and pier, 26 tennis, padel and pickleball courts, and indoor pools heated in winter."
 booking_note: "The à la carte restaurants cost extra, and in winter only La Prima and El Porto open. Both aquaparks, the Turkuaz and Activity pools and the pier are summer-only, so check what runs on your dates."
 photos_official:
   - src: "/images/uploads/venue-megasaray-club-belek-1.webp"

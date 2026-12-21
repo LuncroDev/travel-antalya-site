@@ -11,6 +11,8 @@ source_label: "Official venue information"
 source_urls: ["https://gozbalik.com/","https://gozbalik.com/menu"]
 last_checked: "2026-11-14"
 excerpt: "Seafood on Lara Caddesi, Şirinyalı: lakerda, shrimp mantı, sea bass simit, fish by the kilo and a long rakı list. Opening hours are not published."
+seo_title: "Göz Balık Lara: Seafood Meze and Rakı"
+seo_description: "Göz Balık on Lara Caddesi, Şirinyalı: nearly 40 cold meze, around 30 hot starters, fish by the kilo and a long rakı list. No hours published; call first."
 booking_note: "No opening hours on the site; call or WhatsApp +90 543 529 99 86. Most whole fish is priced by the kilo, so ask the price before it goes on the grill."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

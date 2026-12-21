@@ -2,6 +2,8 @@
 title: "Selge Ancient City"
 category: "Ancient Ruins"
 tagline: "A remarkably intact theatre in the mountain landscape of Köprülü Canyon National Park"
+seo_title: "Selge Ancient City: Theatre and Route"
+seo_description: "Selge at Altınkaya in Köprülü Canyon National Park: a well-preserved theatre, walls, stadium and agora, 55 km by paved road from the Taşağıl junction."
 excerpt: "Selge’s theatre and ancient ruins at Altınkaya: what to see, the official approach route and how to plan a mountain excursion."
 district_slug: "manavgat"
 photo_id: "selge-theatre-2013"

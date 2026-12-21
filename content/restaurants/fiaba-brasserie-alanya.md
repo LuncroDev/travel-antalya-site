@@ -24,6 +24,8 @@ source_urls:
   - "https://fiababrasserie.com.tr/foto/fiaba.html"
 last_checked: "2026-12-03"
 excerpt: "Italian brasserie below Alanya Castle: breakfast from ₺650, Black Pearl spaghetti ₺900, tenderloin ₺1,890. Daily from 09:00, until 01:00 on Fri and Sat."
+seo_title: "Fiaba Brasserie Alanya: Breakfast and Dinner"
+seo_description: "Fiaba Brasserie below Alanya Castle: breakfast until 13:00, then risotto, pasta, pizza, steak and fish. Open daily from 09:00, to 01:00 at weekends."
 booking_note: "Book with the site's form, by phone or by WhatsApp on +90 539 382 88 58; a request only stands once the team replies. Main-course prices in the PDF menu are hard to match to dishes, so ask."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

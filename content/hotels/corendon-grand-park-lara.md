@@ -25,6 +25,8 @@ source_urls:
   - "https://www.corendonhotels.com/grand-park-lara/wp-content/uploads/sites/51/2026/01/EN_Grand-Park-Lara-Fact-Sheet_Winter_2025-2026.pdf"
 last_checked: "2026-12-03"
 excerpt: "An 896-room Ultra All Inclusive family resort in Kemerağzı, 14 km from Antalya Airport, with a private beach 200 m away and small pets allowed."
+seo_title: "Corendon Grand Park Lara: Beach, Pools, Pets"
+seo_description: "Corendon Grand Park Lara in Kemerağzı, 14 km from the airport: 896 rooms, Ultra All Inclusive, a private beach 200 m away, a slide pool and pets to 8 kg."
 booking_note: "Ask whether the Peppermint à la carte dinner is included: the 2025–26 winter factsheet says it is served within the cover fee, but the group's international site says it costs extra."
 photos_official:
   - src: "/images/uploads/venue-corendon-grand-park-lara-1.webp"

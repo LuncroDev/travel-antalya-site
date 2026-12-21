@@ -8,6 +8,8 @@ source_url: "https://avlukalkan.com/tr/"
 source_urls: ["https://avlukalkan.com/en/","https://avlukalkan.com/tr/","https://avlukalkan.com/tr/iletisim","https://www.kucukoteller.com.tr/haberler/2026-kalkan-gezi-rehberi-yeni-acilan-mekanlariyla"]
 last_checked: "2026-11-12"
 excerpt: "A Turkish spread breakfast in Bezirgan, near Kalkan: pişi, paçanga, sigara böreği, menemen and tea by the thermos. Open daily 09:30–15:00."
+seo_title: "Avlu Kalkan: Turkish Breakfast in Bezirgan"
+seo_description: "Avlu Kalkan in Bezirgan, 15–20 minutes from Kalkan: a Turkish spread breakfast with pişi, paçanga, sigara böreği and menemen, daily 09:30–15:00."
 booking_note: "Breakfast only, 09:30–15:00 daily according to the site; season dates are not published. Call or WhatsApp +90 552 029 89 96 before you drive up."
 category: "Turkish breakfast (serpme kahvaltı)"
 tagline: "A long Turkish spread breakfast in the village of Bezirgan, near Kalkan."

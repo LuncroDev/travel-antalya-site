@@ -20,6 +20,8 @@ source_urls:
   - "https://www.mirageparkresort.com.tr/en/holiday-assistant"
 last_checked: "2026-11-30"
 excerpt: "A 609-room Göynük beach resort near Kemer with a 450 m beach and pier, eight pools and ten slides. Its 2026 season ran May to October."
+seo_title: "Mirage Park Resort Kemer: Beach and Aquapark"
+seo_description: "Mirage Park Resort in Göynük, 7 km from Kemer: 609 rooms, Premium All Inclusive, a 450 m beach and pier, eight pools, a ten-slide aquapark and swim-ups."
 booking_note: "The 2026 concept and season ran 1 May to 31 October and no 2027 dates are published yet; ask what is open on your dates and whether the six à la carte restaurants cost extra."
 photos_official:
   - src: "/images/uploads/venue-mirage-park-resort-1.webp"

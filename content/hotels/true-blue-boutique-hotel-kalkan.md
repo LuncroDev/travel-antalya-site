@@ -18,6 +18,8 @@ source_urls:
   - "https://www.truebluehotel.com.tr/contact/"
 last_checked: "2026-11-15"
 excerpt: "A boutique hotel above Kalamar Bay in Kalkan: suites, studios and stone houses, a pool open April–November, free entry to two partner beach clubs."
+seo_title: "True Blue Hotel Kalkan: Suites, Pool, Beach"
+seo_description: "True Blue Boutique Hotel in Kalkan: suites, studios and stone houses above Kalamar Bay, a pool open April–November and free entry to two beach clubs."
 booking_note: "The pool runs April to November and the site gives no hotel opening dates, so confirm it's open. Free cancellation ends 5 days before arrival."
 photos_official:
   - src: "/images/uploads/venue-true-blue-boutique-hotel-kalkan-1.webp"

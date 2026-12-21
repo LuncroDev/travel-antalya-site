@@ -4,6 +4,8 @@ category: "Beaches"
 tagline: "Antalya's nearest sandy beach, east of the city past the Lower Düden falls, with free Blue Flag public sections"
 map_lat: 36.8511
 map_lng: 30.8453
+seo_title: "Lara Beach: Free Public Beach, Blue Flag"
+seo_description: "Lara Beach, 12–15 km east of central Antalya: a free sandy public beach with Blue Flag sections, showers and cafés, plus Sandland and Düden nearby."
 excerpt: "Lara Beach: Antalya's sandy public beach 12–15 km east of the centre. Free entry, Blue Flag sections, showers and cafés, plus Sandland and Düden nearby."
 district_slug: "muratpasa"
 photo_id: "lower-duden-coast"

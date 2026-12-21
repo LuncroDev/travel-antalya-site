@@ -22,6 +22,8 @@ source_urls:
   - "https://www.sunasunhotel.com/en/contact/"
 last_checked: "2026-11-10"
 excerpt: "A 14+ boutique hotel on the Çukurbağ Peninsula, Kaş: 27–30 m² deluxe rooms, some with a jacuzzi, a private swimming platform and breakfast included."
+seo_title: "Suna Sun Hotel Kaş: 14+ Rooms, Sea Platform"
+seo_description: "Suna Sun Hotel on Kaş's Çukurbağ Peninsula: a 14+ hotel with 27–30 m² deluxe rooms, some with a jacuzzi, a swimming platform and breakfast included."
 booking_note: "The site gives no season dates or room count, and the check-out time is printed as \"12:00 AM\". Confirm both, and note the hotel says it is not suitable for disabled access."
 photos_official:
   - src: "/images/uploads/venue-suna-sun-hotel-kas-g01.webp"

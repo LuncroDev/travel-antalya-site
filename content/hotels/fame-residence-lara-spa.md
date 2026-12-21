@@ -24,6 +24,8 @@ source_urls:
   - "https://famehotels.com/fame-residence-lara-spa/odalarimiz/kral-dairesi"
 last_checked: "2026-11-13"
 excerpt: "A 559-room beach resort in Lara, 14 km from the airport: a 125 m Blue Flag beach, a five-slide pool, an indoor pool and hammam, and a 4–12 Mini Club."
+seo_title: "Fame Residence Lara: Beach, Slides, Kids"
+seo_description: "Fame Residence Lara & Spa, 14 km from Antalya Airport: 559 rooms, a 125 m Blue Flag beach, a five-slide pool, an indoor pool and a Mini Club for ages 4–12."
 booking_note: "Summer 2026 ran 1 April to 31 October, and we found no 2026–27 winter concept. Confirm the hotel is open on your dates and what the à la carte supplement is."
 photos_official:
   - src: "/images/uploads/venue-fame-residence-lara-spa-1.webp"

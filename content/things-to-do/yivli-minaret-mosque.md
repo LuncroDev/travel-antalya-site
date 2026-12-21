@@ -2,6 +2,8 @@
 title: "Yivli Minaret Mosque"
 category: "Old Town"
 tagline: "Antalya's fluted minaret and a six-domed mosque at the northern edge of Kaleiçi"
+seo_title: "Yivli Minaret Mosque: History and Visiting"
+seo_description: "Yivli Minaret Mosque at Kalekapısı, Kaleiçi: a 38 m fluted minaret with turquoise tiles and a six-domed prayer hall, plus dress code and visiting tips."
 excerpt: "Look beyond Antalya's skyline landmark: the fluted Yivli Minaret, six-domed mosque and a respectful way to include them in a Kaleiçi walk."
 district_slug: "muratpasa"
 photo_id: "commons-yivli-minaret-mosque-antalya"

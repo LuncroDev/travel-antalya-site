@@ -4,6 +4,8 @@ category: "Museums"
 tagline: "A tunnel aquarium a short walk from Konyaaltı Beach, with a sunken bomber, 40 themed tanks and an indoor snow room"
 map_lat: 36.87921
 map_lng: 30.65809
+seo_title: "Antalya Aquarium: Tunnel, Snow World, Tickets"
+seo_description: "Antalya Aquarium in Konyaaltı, 70 m from the beach: a 131 m walk-through tunnel, 40 themed tanks, Snow World at −5°C, feeding times, hours and ticket tips."
 excerpt: "Antalya Aquarium in Konyaaltı: a 131 m tunnel, 40 themed tanks and Snow World, open daily from 10:00. What to see, how to get there and ticket tips."
 district_slug: "konyaalti"
 photo_id: "commons-2014-antalya-aquarium-059"

@@ -17,6 +17,8 @@ source_urls:
   - "https://www.adalyahotels.com/en/our-hotels/adalya-art-side/mare-kids-club/"
 last_checked: "2026-11-28"
 excerpt: "Adalya Art Side: a 417-room all-inclusive family resort in Evrenseki, 300 m from a Blue Flag sand beach, with slides and a 4–12 kids' club."
+seo_title: "Adalya Art Side: Pools, Slides and Kids' Club"
+seo_description: "Adalya Art Side in Evrenseki, east of Side: 417 land-view rooms, all-inclusive, a Blue Flag sand beach 300 m away, slides and a kids' club for ages 4–12."
 booking_note: "The hotel is 300 m from its beach and every room type is land view. The site gives no season dates, so ask whether it is open, and which pools are heated, before booking an off-season stay."
 photos_official:
   - src: "/images/uploads/venue-adalya-art-side-1.jpg"

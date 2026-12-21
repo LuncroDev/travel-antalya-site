@@ -16,6 +16,8 @@ source_urls:
   - "https://antalyaalibabapidekebap.com.tr/iletisim/"
 last_checked: "2026-11-30"
 excerpt: "A Kepez pide and kebab salon open 10:45–04:00 daily: lahmacun from ₺150, pide from ₺260, Adana kebab ₺390, plus its own delivery line."
+seo_title: "Ali Baba Pide Kebap Kepez: Menu and Hours"
+seo_description: "Ali Baba Pide Kebap Salonu in Kepez: a neighbourhood pide, lahmacun and kebab salon open 10:45–04:00 daily, with a priced menu and a delivery line."
 booking_note: "No online booking. Phone 0242 503 16 36 rather than using the site's WhatsApp link, which is one digit short of the delivery number (0545 939 10 30)."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 ---

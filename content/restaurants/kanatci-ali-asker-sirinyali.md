@@ -22,6 +22,8 @@ source_urls:
   - "https://www.kanatcialiasker.com/menu-tr/icecekler"
 last_checked: "2026-12-01"
 excerpt: "Şirinyalı grill house since 2002: charcoal chicken wings ₺780, Adana ₺890, ali nazik ₺1,050, pide and künefe. Open daily 10:00 to midnight."
+seo_title: "Kanatçı Ali Asker Şirinyalı: Wings and Kebabs"
+seo_description: "Kanatçı Ali Asker on Eski Lara Caddesi, Şirinyalı: oak-charcoal chicken wings, liver, Adana, ali nazik, pide and künefe. Open daily 10:00 to midnight."
 booking_note: "Book through the site's form or call 0242 323 62 67 or 0532 200 41 21; no WhatsApp number is listed. The menu pages show 2026 photos but no menu date, so check prices as you order."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

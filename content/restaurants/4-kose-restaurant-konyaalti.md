@@ -8,6 +8,8 @@ source_url: "https://4koserestaurant.com/en/konyaalti-dinner-a-guide-to-4-restau
 source_urls: ["https://4koserestaurant.com/","https://4koserestaurant.com/en/konyaalti-dinner-a-guide-to-4-restaurants/","https://4koserestaurant.com/konyaalti-restoranlari-4-kose-restaurant/","https://4koserestaurant.com/rezervasyon/","https://4koserestaurant.com/yemek-menusu/","https://4koserestaurant.com/ana-yemek/","https://4koserestaurant.com/lunch-menusu/","https://4koserestaurant.com/en/food-menu/"]
 last_checked: "2026-11-10"
 excerpt: "Modern Mediterranean plates, meze and rakı set menus at long tables inside the Four Hills Hotel in Konyaaltı. Ages 12 and over."
+seo_title: "4 Köşe Konyaaltı: Menu, Hours and Booking"
+seo_description: "4 Köşe Restaurant in Konyaaltı's Four Hills Hotel: modern Mediterranean plates, meze and rakı set menus at long tables, open daily from 16:00, ages 12+."
 booking_note: "Book by WhatsApp or phone. The site gives two different closing times (00:00 and 01:00), so confirm before a late table."
 category: "Modern Mediterranean and meze"
 tagline: "Long tables, rakı set menus and sunset over the Bey Mountains in Konyaaltı."

@@ -14,6 +14,8 @@ source_urls:
   - "https://www.visitkalkan.online/rest/panorama_rest"
 last_checked: "2026-12-04"
 excerpt: "Panorama, a Kaş restaurant now in Kalkan old town: meze, Ottoman kebabs, lamb shank, ten steak dishes and seafood. No prices or hours online."
+seo_title: "Panorama Kalkan: Meze, Kebabs and Steaks"
+seo_description: "Panorama in Kalkan's old town, moved from Kaş: a view terrace, meze, Ottoman kebabs, lamb shank, ten steak dishes and seafood. Bookings by WhatsApp only."
 booking_note: "The official site gives no street address, hours or prices, and takes bookings only by WhatsApp (+90 533 466 81 05). Message before a winter visit and ask for the priced menu."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

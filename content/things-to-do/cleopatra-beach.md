@@ -4,6 +4,8 @@ category: "Beaches"
 tagline: "Alanya's town beach west of the castle peninsula, with Blue Flag sand, clear water, Damlataş Cave at one end and the cable car overhead"
 map_lat: 36.55123
 map_lng: 31.97628
+seo_title: "Cleopatra Beach Alanya: Blue Flag, Cave, Tips"
+seo_description: "Cleopatra Beach in Alanya, about 1 km from the centre: two Blue Flag sections, free entry, sunbed hire, Damlataş Cave and the castle cable car."
 excerpt: "Cleopatra Beach, Alanya: Blue Flag sand below the castle, Damlataş Cave, the cable car, the legend, facilities and when to swim."
 district_slug: "alanya"
 photo_id: "alanya-kleopatra"

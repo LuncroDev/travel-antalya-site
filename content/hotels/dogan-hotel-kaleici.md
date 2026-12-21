@@ -23,6 +23,8 @@ source_urls:
   - "https://doganhotel.com/en-gb/contacts/"
 last_checked: "2026-11-11"
 excerpt: "A garden hotel on Mermerli Sokak in Kaleiçi: four room types, a seasonal pool, the Begonia restaurant, and room-only, B&B or half-board rates."
+seo_title: "Doğan Hotel Kaleiçi: Rooms, Pool and Garden"
+seo_description: "Doğan Hotel on Mermerli Sokak in Kaleiçi: a garden hotel with four room types, a seasonal pool, the Begonia restaurant and room-only, B&B or half-board."
 booking_note: "The site publishes no room sizes, room count, child policy or parking details, and its English and Turkish pool dates differ. Ask about all of these before you book."
 photos_official:
   - src: "/images/uploads/venue-dogan-hotel-kaleici-g01.webp"

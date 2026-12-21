@@ -20,6 +20,8 @@ source_urls:
   - "https://www.akrahotels.com/en/hotels/akra-sorgun/contact/"
 last_checked: "2026-12-04"
 excerpt: "All-inclusive TUI BLUE Sensatori resort in Sorgun near Side: 336 rooms in adult (16+), mixed and family sections, and a 260 m sandy beach."
+seo_title: "TUI BLUE Sensatori Akra Sorgun: Beach & Kids"
+seo_description: "TUI BLUE Sensatori Akra Sorgun near Side: all-inclusive, 336 rooms in adult (16+), mixed and family sections, a 260 m sandy beach and kids' clubs."
 booking_note: "Book the right section: adult rooms are 16+. TUI lists the included à la carte dinners only from April to November, with no year, so confirm what runs on your dates."
 photos_official:
   - src: "/images/uploads/venue-tui-blue-sensatori-akra-sorgun-1.jpg"

@@ -13,6 +13,8 @@ source_urls:
   - "https://www.magiclife.com/en/en/resort-holiday/turkey/"
 last_checked: "2026-11-22"
 excerpt: "Beachfront TUI MAGIC LIFE club near Kadriye: 7 pools, 10 water slides, a 16+ relax pool and 6 restaurants. Next season 17 April–14 November 2027."
+seo_title: "TUI MAGIC LIFE Belek: Pools, Slides, Season"
+seo_description: "TUI MAGIC LIFE Belek near Kadriye: a beachfront all-inclusive club with 7 pools, 10 water slides and 6 restaurants, open 17 April–14 November 2027."
 booking_note: "TUI lists no winter season, so the club is shut until 17 April 2027, and every pool is unheated — check the weather for April and late-season dates."
 photos_official:
   - src: "/images/uploads/venue-tui-magic-life-belek-1.jpg"

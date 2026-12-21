@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://www.mykorini.com/antalya/home","https://www.mykorini.com/antalya/menu","https://www.mykorini.com/antalya/contact","https://www.mykorini.com/antalya/events","https://www.mykorini.com/antalya/our-story","https://www.mykorini.com/terms-of-services"]
 last_checked: "2026-11-25"
 excerpt: "MykOrini at The Land of Legends, Kadriye: Greek meze and seafood, sirtaki nights, open daily 16:00–00:00. No prices online; elegant dress code."
+seo_title: "MykOrini Land of Legends: Greek Taverna"
+seo_description: "MykOrini at The Land of Legends, Kadriye: Greek meze and seafood, sirtaki and plate smashing at night. Open daily 16:00–00:00; elegant dress code."
 booking_note: "Book through the online form or WhatsApp +90 507 634 08 34. The dress code is 'elegant', and New Year's Eve, Valentine's Day and public holidays need pre-payment."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

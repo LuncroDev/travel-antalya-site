@@ -13,6 +13,8 @@ source_urls:
   - "https://www.wyndhamhotels.com/en-ca/wyndham-garden/antalya-turkiye/wyndham-garden-lara/overview"
 last_checked: "2026-11-26"
 excerpt: "Wyndham Garden Lara: an all-inclusive resort in Kemerağzı near Lara Beach, with a water park, Mexican and Asian dinners, a spa and free parking."
+seo_title: "Wyndham Garden Lara: Water Park, Dining"
+seo_description: "Wyndham Garden Lara in Kemerağzı: an all-inclusive resort 12 km from the airport, with a water park, Mexican and Asian dinners and free parking."
 booking_note: "Wyndham publishes no room count, room sizes, check-in times or season dates, and premium alcoholic drinks cost extra. Ask what is open on your dates and whether the beach is the hotel's own."
 photos_official:
   - src: "/images/uploads/venue-wyndham-garden-lara-1.webp"

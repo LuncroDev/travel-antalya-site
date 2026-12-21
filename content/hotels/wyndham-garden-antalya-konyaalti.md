@@ -12,6 +12,8 @@ source_urls:
   - "https://www.wyndhamhotels.com/wyndham-garden/antalya-turkiye/wyndham-garden-antalya-konyaalti/overview"
 last_checked: "2026-11-27"
 excerpt: "Wyndham Garden Antalya Konyaaltı: a Sarısu hotel 17 km from the airport, with kitchenette suites, an outdoor pool, a spa and free parking."
+seo_title: "Wyndham Garden Konyaaltı: Suites and Pool"
+seo_description: "Wyndham Garden Antalya Konyaaltı in Sarısu: 17 km from the airport, with kitchenette suites, an outdoor pool, a Turkish bath and free parking."
 booking_note: "Wyndham states no room count, room sizes, board basis or check-in times, and gives no distance to the beach. Ask whether breakfast is included and how you get to the sea."
 photos_official:
   - src: "/images/uploads/venue-wyndham-garden-antalya-konyaalti-1.webp"

@@ -18,6 +18,8 @@ source_urls:
   - "https://www.radissonhotels.com/en-us/corporate/media/press-releases/Radisson-Hotel-Group-opens-its-first-hotel-in-the-Antalya-region-with-the-opening-of-Radisson-Blu-Hotel"
 last_checked: "2026-11-23"
 excerpt: "Radisson's 50-room adults-only hotel on the Çukurbağ Peninsula, Kaş: private-pool suites, outdoor pool, beach shuttle. Dalaman 148 km, Antalya 205 km."
+seo_title: "Radisson Blu Kaş: Adults-Only, Pool Suites"
+seo_description: "Radisson Blu Hotel, Kaş on the Çukurbağ Peninsula: 50 adults-only rooms and suites, some with private pools, and a free shuttle to a nearby beach."
 booking_note: "Radisson gives the minimum age as both 12 and over 13, and publishes no season dates. Confirm both, and the beach shuttle times, before you book."
 photos_official:
   - src: "/images/uploads/venue-radisson-blu-hotel-kas-1.avif"

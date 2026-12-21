@@ -13,6 +13,8 @@ source_urls:
   - "https://www.wyndhamhotels.com/en-uk/ramada/antalya-turkiye/ramada-resort-lara/overview"
 last_checked: "2026-11-27"
 excerpt: "Ramada Resort by Wyndham Lara: an all-inclusive Kemerağzı resort with a beachfront water park, a 24-hour lobby bar and a late-night buffet."
+seo_title: "Ramada Resort Lara: Water Park, All-Inclusive"
+seo_description: "Ramada Resort by Wyndham Lara in Kemerağzı: all-inclusive, with a beachfront water park, a 24-hour lobby bar and a late-night buffet, 17 km from downtown."
 booking_note: "Wyndham's page gives no room count, room sizes, check-in times, parking or season dates, and does not say whether the beach and pier in its photos belong to the hotel. Ask before you book, especially for a winter stay."
 photos_official:
   - src: "/images/uploads/venue-ramada-resort-by-wyndham-lara-1.webp"

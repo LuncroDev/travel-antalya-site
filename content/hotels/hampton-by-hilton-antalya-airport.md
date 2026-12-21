@@ -17,6 +17,8 @@ source_urls:
   - "https://www.hilton.com/en/locations/turkiye/antalya/ayt-antalya-airport"
 last_checked: "2026-11-19"
 excerpt: "Hilton's 150-room Hampton in Altınova near Antalya Airport: free hot breakfast and parking, pets allowed, but no pool and no airport shuttle."
+seo_title: "Hampton Antalya Airport: Breakfast, Parking"
+seo_description: "Hampton by Hilton Antalya Airport in Altınova: 150 rooms, free hot breakfast and parking, pets up to 30 kg allowed, but no pool and no airport shuttle."
 booking_note: "Hilton lists no airport shuttle, so budget for a taxi, and its pages give the airport as both 0 km and 5 km away — check the drive time for an early flight."
 photos_official:
   - src: "/images/uploads/venue-hampton-by-hilton-antalya-airport-1.jpg"

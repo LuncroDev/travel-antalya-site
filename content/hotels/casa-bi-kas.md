@@ -14,6 +14,8 @@ source_urls:
 - https://casabi.com.tr/odalarimiz/
 last_checked: '2026-11-09'
 excerpt: Sixteen sea-view rooms on the Çukurbağ Peninsula in Kaş, some with private pools. No guests aged 12 and under.
+seo_title: "Casa Bi Kaş: Sea-View Rooms and Private Pools"
+seo_description: "Casa Bi on the Çukurbağ Peninsula in Kaş: 16 sea-view rooms of 37 m² for two, some with a shared or private pool. No guests aged 12 and under."
 booking_note: The official site does not list a meal plan, sea access or opening season. Ask about all three before you book.
 photos_official:
   - src: "/images/uploads/venue-casa-bi-kas-p01.webp"

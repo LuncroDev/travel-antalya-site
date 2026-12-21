@@ -4,6 +4,8 @@ category: "Beaches"
 tagline: "The turquoise cove between Kaş and Kalkan, at the mouth of a gorge and down a long staircase from the coast road"
 map_lat: 36.22917
 map_lng: 29.44917
+seo_title: "Kaputaş Beach: Steps, Parking, Getting There"
+seo_description: "Kaputaş Beach between Kaş and Kalkan: a turquoise cove 187 steps below the coast road, 20 km from Kaş and 7 km from Kalkan, with buses and parking."
 excerpt: "Kaputaş Beach: the turquoise cove between Kaş and Kalkan, 187 steps below the coast road. Free entry, buses, parking and the best time to go."
 district_slug: "kas"
 photo_id: "kaputas-beach"

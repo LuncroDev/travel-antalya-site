@@ -26,6 +26,8 @@ source_urls:
   - "https://www.megasarayhotels.com/campaigns/free-airport-transfer"
 last_checked: "2026-11-24"
 excerpt: "Megasaray Westbeach Antalya: 334 rooms on Konyaaltı Beach, a 68 m private beach, indoor pools heated in winter and an ultra-all-inclusive concept."
+seo_title: "Megasaray Westbeach Antalya: Beach and Pools"
+seo_description: "Megasaray Westbeach on Konyaaltı's seafront: 334 rooms, ultra all-inclusive, a 68 m private beach, two indoor pools heated in winter and rooms from 34 m²."
 booking_note: "Both à la carte restaurants cost extra, and in winter Lagos Seafood, the Pool Bar, the Food Court and the beach bistro close. Check what runs on your dates."
 photos_official:
   - src: "/images/uploads/venue-megasaray-westbeach-antalya-1.webp"

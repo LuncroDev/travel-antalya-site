@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://www.bistro2000.net/","https://bistro2000.net/en/menu","https://bistro2000.net/en/contact","https://bistro2000.net/en/about-us","https://bistro2000.net/en/best-steak-restaurant-in-side","https://www.bistro2000.net/fr/bar-sportif","https://www.bistro2000.net/en/image-gallery"]
 last_checked: "2026-11-20"
 excerpt: "Kumköy steakhouse and sports bar: full English breakfast €15, rib-eye €35, Adana kebab €18. Breakfast from 8:00, dinner until 22:00, bar to 2:00."
+seo_title: "Bistro 2000 Side: Steaks and Live Sports"
+seo_description: "Bistro 2000 in Kumköy near Side: a steakhouse and sports bar open since 1999, with English breakfasts, steaks and kebabs and live football on big screens."
 booking_note: "Book on WhatsApp, +90 532 265 99 67; the site prints no other phone number. It gives no winter schedule, so check that it's open between November and March."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

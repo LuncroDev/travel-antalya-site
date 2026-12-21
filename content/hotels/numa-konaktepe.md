@@ -18,6 +18,8 @@ source_urls:
   - "https://www.numakonaktepe.com/about-us/"
 last_checked: "2026-12-09"
 excerpt: "Numa Konaktepe, Konaklı: a four-star all-inclusive near Alanya with an aquapark, an indoor pool, beach pools and a tunnel to the sand. Hours and rooms."
+seo_title: "Numa Konaktepe Alanya: Pools, Beach, Rooms"
+seo_description: "Numa Konaktepe in Konaklı, west of Alanya: four-star all-inclusive with an aquapark, an indoor pool, beach pools and a tunnel under the road to the sand."
 booking_note: "The hotel sells summer packages but publishes no 2027 dates. There's no à la carte restaurant, and the distance to the beach isn't given, so ask if walking is hard."
 photos_official:
   - src: "/images/uploads/venue-numa-konaktepe-1.jpg"

@@ -11,6 +11,8 @@ source_label: "Official venue information"
 source_urls: ["https://www.zulaside.com/","https://www.zulaside.com/menu","https://zulaside.com/hakkimizda","https://www.zulaside.com/iletisim","https://www.zulaside.com/galeri"]
 last_checked: "2026-11-14"
 excerpt: "A sea-view restaurant in Side: a long serpme breakfast, octopus and sea bass, çökertme and testi kebabı, vegan bowls. No prices or hours online."
+seo_title: "Zula Side: Sea-View Breakfast and Menu"
+seo_description: "Zula in central Side: a sea-view restaurant with a long serpme breakfast, octopus and sea bass, çökertme, testi kebabı, vegan bowls and a kids' menu."
 booking_note: "The site publishes no prices and no opening hours. Message or call 0533 191 07 77 to book and to check it is open, especially outside the summer season."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

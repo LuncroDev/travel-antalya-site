@@ -18,6 +18,8 @@ source_urls:
   - "https://www.alivrestaurant.com/"
 last_checked: "2026-11-25"
 excerpt: "Villa Hotel Tamara: 39 rooms in local stone on Kaş's Çukurbağ Peninsula, 4 km from town, with a sea platform on the rocks facing Meis."
+seo_title: "Villa Hotel Tamara Kaş: Rooms, Sea Platform"
+seo_description: "Villa Hotel Tamara on Kaş's Çukurbağ Peninsula: 39 stone-built rooms 4 km from town, a sea platform facing Meis, the Aliv restaurant and how to book."
 booking_note: "The site has no booking engine, prices, season dates or check-in times. Book by phone, WhatsApp or email, and ask whether the hotel and the Aliv restaurant are open on your dates."
 photos_official:
   - src: "/images/uploads/venue-villa-hotel-tamara-kas-1.jpg"

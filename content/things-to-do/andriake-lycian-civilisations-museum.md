@@ -4,6 +4,8 @@ category: "Ancient Ruins"
 tagline: "Myra's Roman harbour at Çayağzı, near Demre: Hadrian's granary, still roofed and now a museum of the Lycian League, beside a harbour agora, baths, churches and a synagogue"
 map_lat: 36.225866
 map_lng: 29.955549
+seo_title: "Andriake, Demre: Lycian Museum and Harbour"
+seo_description: "Andriake, Myra's Roman harbour near Demre: Hadrian's roofed granary, now the Lycian Civilisations Museum, plus the agora, a synagogue and hours."
 excerpt: "Andriake, Myra's Roman harbour near Demre, with a Lycian museum in Hadrian's granary. €4 for foreign visitors; official pages disagree on whether it's open."
 district_slug: "demre"
 photo_id: "andriake-harbour-agora"

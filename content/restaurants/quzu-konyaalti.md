@@ -13,6 +13,8 @@ source_urls:
   - "https://wanderlog.com/place/details/3579450/quzu"
 last_checked: "2026-12-09"
 excerpt: "QUZU in Konyaaltı, Antalya: Azerbaijani kebabs, piti, dolma and shah plov with a sea view on Akdeniz Bulvarı. Listed as open daily 09:00–24:00."
+seo_title: "QUZU Konyaaltı: Azerbaijani Kebabs and Plov"
+seo_description: "QUZU on Akdeniz Bulvarı, Konyaaltı: Azerbaijani lamb kebabs, piti, dolma and shah plov, with sea views, outdoor seating and a children's corner."
 booking_note: "QUZU's own page says daily 09:00–24:00, but another listing shows it closed on Mondays. Call +90 242 230 22 02 first. No prices are published."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

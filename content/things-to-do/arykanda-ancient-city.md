@@ -4,6 +4,8 @@ category: "Ancient Ruins"
 tagline: "A Lycian mountain city stacked in terraces below a sheer cliff on the Finike–Elmalı road, with baths, a theatre, a stadium and free entry"
 map_lat: 36.514386
 map_lng: 30.060429
+seo_title: "Arykanda Ancient City: Hours and Free Entry"
+seo_description: "Arykanda, 33 km north of Finike on the Elmalı road: a terraced Lycian city with a two-storey bath, theatre, stadium and agora. Free entry, hours and tips."
 excerpt: "Arykanda, a terraced Lycian city on the Finike–Elmalı road: the great bath, theatre, stadium, agora and tombs. Free entry; hours and how to visit."
 district_slug: "finike"
 featured: false

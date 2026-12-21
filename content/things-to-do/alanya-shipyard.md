@@ -2,6 +2,8 @@
 title: "Alanya Shipyard (Tersane)"
 category: "Historic Sites"
 tagline: "Five vaulted ship bays at the foot of Alanya's fortified peninsula"
+seo_title: "Alanya Shipyard (Tersane): Seljuk Ship Bays"
+seo_description: "Alanya Shipyard (Tersane): the Seljuk dockyard of 1228 with five vaulted bays, about 57 m long, now a maritime museum beside the Red Tower."
 excerpt: "Explore Alanya's Seljuk shipyard, its five waterfront bays and maritime story, with a practical plan for pairing it with the Red Tower."
 district_slug: "alanya"
 photo_id: "alanya-shipyard-from-tower-2024"

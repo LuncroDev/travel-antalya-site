@@ -8,6 +8,8 @@ source_url: "https://www.catiocakbasiantalya.com/menu"
 source_urls: ["https://www.catiocakbasiantalya.com/","https://www.catiocakbasiantalya.com/menu","https://www.catiocakbasiantalya.com/hakkimizda","https://www.catiocakbasiantalya.com/iletisim","https://www.catiocakbasiantalya.com/en/iletisim"]
 last_checked: "2026-11-13"
 excerpt: "A Şirinyalı ocakbaşı promising sea views: Adana, küşleme, ali nazik, içli köfte, 90 cold meze and a long rakı list. Open daily 14:00–01:00."
+seo_title: "Çatı Ocakbaşı Antalya: Menu, Meze, Hours"
+seo_description: "Çatı Ocakbaşı in Şirinyalı, Muratpaşa: charcoal-grilled Adana, küşleme and ali nazik, about 90 cold meze and a long rakı list, open daily 14:00–01:00."
 booking_note: "Call 0549 242 72 72, the site's phone and reservation line; its WhatsApp buttons carry no number. Home-page prices for Adana and beef tenderloin are lower than the menu's."
 category: "Ocakbaşı grill and meze"
 tagline: "Charcoal grills, a very long meze list and rakı in Şirinyalı, Muratpaşa."

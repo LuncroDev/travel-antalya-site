@@ -22,6 +22,8 @@ source_urls:
   - "https://www.sealifehotel.com/en/blog/konyaalti-family-hotel-water-slide-pool"
 last_checked: "2026-11-15"
 excerpt: "A five-star family hotel on Konyaaltı's seafront: 239–240 rooms, a heated indoor pool, a slide pool, kids' club and early-booking offers into 2027."
+seo_title: "SeaLife Family Resort Konyaaltı: Pools, Kids"
+seo_description: "SeaLife Family Resort Hotel on Konyaaltı's seafront: about 240 rooms, a heated indoor pool, a slide pool and a kids' club, 20 km from the airport."
 booking_note: "The site never names the board basis, and it gives 239 and 240 rooms on the same page. Ask what your rate includes before you pay."
 photos_official:
   - src: "/images/uploads/venue-sealife-family-resort-konyaalti-1.jpg"

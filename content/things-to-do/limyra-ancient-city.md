@@ -4,6 +4,8 @@ category: "Ancient Ruins"
 tagline: "King Perikle's Lycian capital on the slopes of Toçak Dağı near Finike, with more than 400 rock tombs, a theatre and a Roman cenotaph"
 map_lat: 36.343873
 map_lng: 30.171289
+seo_title: "Limyra, Finike: Rock Tombs, Theatre, Hours"
+seo_description: "Limyra near Finike: King Perikle's Lycian capital with more than 400 rock tombs, a Hellenistic theatre beside the road and the cenotaph of Gaius Caesar."
 excerpt: "Limyra near Finike: King Perikle's Lycian capital, 400+ rock tombs, a theatre and the cenotaph of Gaius Caesar. Hours, entry and how to visit."
 district_slug: "finike"
 photo_id: "limyra-tebursseli-tomb"

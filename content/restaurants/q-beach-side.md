@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://qbeachside.com/en/","https://qbeachside.com/menu/yiyecek-menu.pdf","https://qbeachside.com/menu/icecek-menu.pdf"]
 last_checked: "2026-11-22"
 excerpt: "Q Beach Side: a beach restaurant and lounge at Evrenseki, open daily 09:30–23:55 in season with steaks, grilled fish and pizza. Closed in winter."
+seo_title: "Q Beach Side: Beach Restaurant and Hours"
+seo_description: "Q Beach Side on the beach at Evrenseki, east of Side: breakfast, grilled fish, steaks and pizza on a lawn by the sand. Open 09:30–23:55, closed in winter."
 booking_note: "The site says it is closed during the winter season and gives no reopening date, so message +90 532 304 34 53 on WhatsApp before you go."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

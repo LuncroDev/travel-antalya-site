@@ -4,6 +4,8 @@ category: "Museums"
 tagline: "Alanya's archaeology museum by the castle road, home to a 52 cm bronze Heracles, Seljuk palace tiles and finds from the sea"
 map_lat: 36.5439
 map_lng: 31.9889
+seo_title: "Alanya Museum: Hours, Entry, Bronze Heracles"
+seo_description: "Alanya Museum at the start of the castle road: the 52 cm bronze Heracles, Seljuk palace tiles, finds from the sea, opening hours and entry fees."
 excerpt: "Alanya Museum: the bronze Heracles, Seljuk tiles from the castle, shipwreck finds and a Roman olive press in the garden. Hours, €4 entry and how to visit."
 district_slug: "alanya"
 photo_id: "alanya-museum-entrance"

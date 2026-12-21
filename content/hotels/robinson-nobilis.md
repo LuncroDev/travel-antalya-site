@@ -14,6 +14,8 @@ source_urls:
   - "https://www.robinson.com/gb/en/resort-holiday/turkey/nobilis/summer/club-details"
 last_checked: "2026-11-21"
 excerpt: "ROBINSON club east of Belek, open all year: 404 rooms, its own 18-hole golf course, a heated indoor pool and a beach over the river. 40 km from the airport."
+seo_title: "Robinson Nobilis Belek: Golf, Pools, Kids"
+seo_description: "ROBINSON Nobilis near Belek: an all-inclusive club open all year, with 404 rooms, its own 18-hole golf course, a heated indoor pool and a beach."
 booking_note: "ROBINSON says Wi-Fi covers many public areas but only some rooms, and the beach lies across a small river reached by a bridge, so ask which room category suits you if either matters."
 photos_official:
   - src: "/images/uploads/venue-robinson-nobilis-1.jpg"

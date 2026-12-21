@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://panoramalake.com.tr/","https://panoramalake.com.tr/en/best-restaurant-antalya/","https://panoramalake.com.tr/de/bestes-restaurant-antalya/","https://panoramalake.com.tr/ru/%d0%bb%d1%83%d1%87%d1%88%d0%b8%d0%b5-%d1%80%d0%b5%d1%81%d1%82%d0%be%d1%80%d0%b0%d0%bd%d1%8b-%d0%b0%d0%bd%d1%82%d0%b0%d0%bb%d0%b8%d0%b8/"]
 last_checked: "2026-11-24"
 excerpt: "Panorama Lake in Değirmenli, Manavgat: smoked eel and trout, grilled sea bass, sac kavurma and boat trips on the lake. Open daily 09:00–21:00."
+seo_title: "Panorama Lake Manavgat: Smoked Fish, Boats"
+seo_description: "Panorama Lake in Değirmenli, Manavgat: lake views, smoked eel and trout, grilled sea bass, sac kavurma and boat trips. Open daily 09:00–21:00."
 booking_note: "No prices or season dates are published, so call or WhatsApp +90 532 610 39 66 before you drive out to Değirmenli, especially outside summer."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 ---

@@ -13,6 +13,8 @@ source_urls:
   - "https://www.magiclife.com/en/en/resort-holiday/turkey/"
 last_checked: "2026-11-22"
 excerpt: "TUI MAGIC LIFE club near Çolaklı, 12 km from Side: open in winter 2026–27, 7 pools incl. a heated indoor pool, 8 restaurants, 300 m sandy beach. 50 km to AYT."
+seo_title: "TUI MAGIC LIFE Jacaranda: Winter, Pools"
+seo_description: "TUI MAGIC LIFE Jacaranda near Çolaklı: an all-inclusive club open in winter 2026–27, with 7 pools, heated indoor pools and a 300 m sandy beach."
 booking_note: "The aqua park runs only April to October and every outdoor pool is unheated, so for a winter stay the heated indoor pools are what you get. Ask how far your room is from the beach: TUI says up to 600 m."
 photos_official:
   - src: "/images/uploads/venue-tui-magic-life-jacaranda-1.jpg"

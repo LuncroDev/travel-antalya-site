@@ -12,6 +12,8 @@ source_urls:
   - "https://www.magiclife.com/en/en/resort-holiday/turkey/masmavi/resort-details/"
 last_checked: "2026-11-20"
 excerpt: "All-inclusive TUI MAGIC LIFE club on a sandy Belek-Kadriye beach: 13 pools, 5 slides, six restaurants, kids' clubs. Seasons to 29 Nov, then from 27 Feb 2027."
+seo_title: "TUI MAGIC LIFE Masmavi: Pools, Slides, Kids"
+seo_description: "TUI MAGIC LIFE Masmavi in Belek-Kadriye: an all-inclusive club on a sandy beach with 13 pools, a five-slide water park and kids' clubs from age three."
 booking_note: "No season dates are listed between 29 November 2026 and 27 February 2027, and the water park, Activity Pool and Lagoon pools run only April–October, so check what's open on your dates."
 photos_official:
   - src: "/images/uploads/venue-tui-magic-life-masmavi-1.jpg"

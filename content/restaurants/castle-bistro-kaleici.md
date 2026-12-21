@@ -16,6 +16,8 @@ source_urls:
   - "https://castlecafebistro.com/menu-i/"
 last_checked: "2026-12-08"
 excerpt: "Castle Bistro in Kaleiçi: a clifftop terrace by Hıdırlık Tower. Breakfast for two ₺1,450, Adana kebab ₺820, sea bass ₺820, draught beer from ₺170."
+seo_title: "Castle Bistro Kaleiçi: Menu, Sunset Terrace"
+seo_description: "Castle Bistro in Kaleiçi: a clifftop terrace by Hıdırlık Tower with breakfast, grills, seafood and cocktails over the Gulf of Antalya, open 10:00–00:00."
 booking_note: "No booking system is listed. For a sunset table, call 0242 248 65 94; the site's second number shows one thing and dials another, so use the landline."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 ---

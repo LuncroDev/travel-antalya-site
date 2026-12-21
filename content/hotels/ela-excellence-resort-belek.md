@@ -25,6 +25,8 @@ source_urls:
   - "https://www.elahotels.com/en/contact-us/"
 last_checked: "2026-11-11"
 excerpt: "A year-round all-inclusive resort in Belek: a 270 m sandy beach and pier, heated indoor and outdoor pools, the Elazen Spa and Everland Kids World."
+seo_title: "Ela Excellence Belek: Beach, Pools, Spa, Kids"
+seo_description: "Ela Excellence Resort Belek, open all year: 583 rooms, a 270 m sandy beach with a pier, heated pools, a 4,500 m² spa and the 5,000 m² Everland Kids World."
 booking_note: "Suite sizes and kids' club age bands differ between the website and the factsheet, and which à la carte restaurants cost extra changes by season. Confirm them for your dates."
 photos_official:
   - src: "/images/uploads/venue-ela-excellence-resort-belek-g01.webp"

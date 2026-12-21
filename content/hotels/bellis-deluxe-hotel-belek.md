@@ -26,6 +26,8 @@ source_urls:
   - "https://bellis.com.tr/en/eco-friendly-transportation"
 last_checked: "2026-11-12"
 excerpt: "A Kadriye family resort on 135,000 m²: a 290 m sandy beach, seven pools with two heated aquaparks, a 1,000 m² spa, horse riding and a private zoo."
+seo_title: "Bellis Deluxe Belek: Aquaparks, Beach, Riding"
+seo_description: "Bellis Deluxe Hotel in Kadriye, Belek: 135,000 m² of grounds, a 290 m sandy beach, seven pools with two heated aquaparks, a 1,000 m² spa and horse riding."
 booking_note: "The site publishes no season dates, airport distance, room count or kids' club ages, and its villa sizes conflict. Ask about these, and which à la carte restaurants are included."
 photos_official:
   - src: "/images/uploads/venue-bellis-deluxe-hotel-belek-2.webp"

@@ -17,6 +17,8 @@ source_urls:
   - "https://www.ihg.com/holidayinn/hotels/us/en/antalya/aytlg/hoteldetail/local-guide-whats-nearby"
 last_checked: "2026-11-20"
 excerpt: "A 139-room Holiday Inn on 13 floors in Güzeloba, Lara: third-floor pool, sea-view terrace bar, free parking and the airport 10.6 km away."
+seo_title: "Holiday Inn Antalya Lara: Rooms and Pool"
+seo_description: "Holiday Inn Antalya - Lara in Güzeloba: 139 rooms over 13 floors, a third-floor pool, a sea-view terrace bar, free parking and the airport 10.6 km away."
 booking_note: "The third-floor outdoor pool is closed from 1 November 2026 to 30 April 2027 and IHG lists no indoor pool, beach service or shuttle, so plan winter stays around the city."
 photos_official:
   - src: "/images/uploads/venue-holiday-inn-antalya-lara-1.avif"

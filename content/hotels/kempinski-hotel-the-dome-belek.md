@@ -17,6 +17,8 @@ source_urls:
 - https://www.kempinski.com/tr/hotel-the-dome/golfresort/the-dome-golf-resort-belek
 last_checked: '2026-11-09'
 excerpt: A beachfront Belek golf resort with villas between two 18-hole courses, a large spa and an all-inclusive rate option.
+seo_title: "Kempinski The Dome Belek: Golf, Rooms, Spa"
+seo_description: "Kempinski Hotel The Dome on the Belek beach: villas between two 18-hole Antalya Golf Club courses, 38 m² rooms, a 3,600 m² spa and an all-inclusive option."
 booking_note: Ask which rate you are booking (room only, luxury all-inclusive or a golf package) and whether green fees and tee times are included.
 photos_official:
   - src: "/images/uploads/venue-kempinski-hotel-the-dome-belek-p01.webp"

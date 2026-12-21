@@ -12,6 +12,8 @@ source_urls:
   - "https://www.tui-blue.com/en/en/hotels/tui-blue-xanthe/"
 last_checked: "2026-12-06"
 excerpt: "TUI BLUE Xanthe near Side: 243 rooms renovated in 2025, a fine-sand beach, a heated 50 m pool open all year, an aqua park and kids' clubs for ages 3–17."
+seo_title: "TUI BLUE Xanthe Side: Pools, Aqua Park, Kids"
+seo_description: "TUI BLUE Xanthe near Side: 243 rooms renovated in 2025, a fine-sand beach, a heated 50 m pool open all year, an aqua park and kids' clubs for ages 3–17."
 booking_note: "The page gives the beach as 10 m away in one place and 500 m in another, and no 2027 season dates; ask how far the sand is from your block and which pools are open on your dates."
 photos_official:
   - src: "/images/uploads/venue-tui-blue-xanthe-1.jpg"

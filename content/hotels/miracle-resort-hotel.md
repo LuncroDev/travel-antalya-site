@@ -14,6 +14,8 @@ source_urls:
   - "https://miraclehotel.com/en/about-us/"
 last_checked: "2026-11-17"
 excerpt: "A beachfront ultra all-inclusive resort in Lara, with family facilities and swim-up accommodation. Gallery photographs show the hotel in 2023."
+seo_title: "Miracle Resort Lara: Beach, Aquapark, Rooms"
+seo_description: "Miracle Resort Hotel in Güzeloba, Lara: a beachfront ultra all-inclusive with a pier, a kids' aquapark, swim-up rooms, an outdoor heated pool and a spa."
 booking_note: "Confirm the exact building, room category and seasonal facilities. The 2023 gallery predates the advertised 2026 new building."
 photos_official:
   - src: "/images/uploads/venue-miracle-resort-hotel-h01.webp"

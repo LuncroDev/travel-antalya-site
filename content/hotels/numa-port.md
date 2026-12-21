@@ -17,6 +17,8 @@ source_urls:
   - "https://numaport.com/photo-gallery/"
 last_checked: "2026-12-10"
 excerpt: "Numa Port, Alanya: a four-star harbour hotel 150 m from Red Tower Beach, with a rooftop pool, a guests-only rooftop bar and breakfast until 11:00."
+seo_title: "Numa Port Alanya: Rooftop Pool and Rooms"
+seo_description: "Numa Port on Alanya's harbour street: a four-star hotel 150 m from Red Tower Beach, with a rooftop pool, a guests-only rooftop bar and breakfast to 11:00."
 booking_note: "Breakfast is the only meal included as far as the site shows. Ask whether the rooftop pool is the 'outdoor pool' with 09:00–18:00 hours in the guest guide, and whether parking costs extra."
 photos_official:
   - src: "/images/uploads/venue-numa-port-1.jpg"

@@ -2,6 +2,8 @@
 title: "Alanya Red Tower (Kızılkule)"
 category: "Historic Sites"
 tagline: "The octagonal Seljuk landmark guarding Alanya's harbour"
+seo_title: "Alanya Red Tower (Kızılkule): History, Visit"
+seo_description: "Alanya's Red Tower (Kızılkule): the octagonal harbour tower of 1226, with five levels, a central cistern and steep stairs, next to the old shipyard."
 excerpt: "See Alanya's Red Tower: a 1226 harbour defence with brick upper walls, a central cistern and steep historic stairs."
 district_slug: "alanya"
 photo_id: "alanya-tower"

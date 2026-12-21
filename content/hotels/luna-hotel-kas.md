@@ -17,6 +17,8 @@ source_urls:
   - "https://www.lunakas.com/room/sea-view-suite-with-terrace/"
 last_checked: "2026-12-02"
 excerpt: "A family-run stone hotel above central Kaş, open all year, with sea-view rooms and kitchen suites up to 60 m², about five minutes' walk from the town centre."
+seo_title: "Luna Hotel Kaş: Sea-View Rooms and Suites"
+seo_description: "Luna Hotel Kaş, a family-run stone hotel above the town centre, open all year: sea-view rooms and kitchen suites up to 60 m², a short walk to the harbour."
 booking_note: "No page describes the pool, breakfast or check-in times, and there is no lift; ask about all three, and note that only the refundable rate returns the one-night deposit (cancel 7+ days ahead)."
 photos_official:
   - src: "/images/uploads/venue-luna-hotel-kas-1.webp"

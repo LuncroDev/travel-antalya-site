@@ -8,6 +8,8 @@ source_url: "https://kozzliman.com/menu"
 source_urls: ["https://kozzliman.com/","https://kozzliman.com/menu","https://kozzliman.com/menu/en"]
 last_checked: "2026-11-13"
 excerpt: "A charcoal grill and meze house in Konyaaltı's Liman quarter: Adana, ali nazik, lamb shish, hibeş and atom, with rakı. Open daily 14:00–00:00."
+seo_title: "Közz Liman Konyaaltı: Ocakbaşı Kebabs, Meze"
+seo_description: "Közz Liman in Konyaaltı's Liman quarter: charcoal Adana, ali nazik and lamb shish, meze such as atom and hibeş, and rakı. Open daily 14:00 to midnight."
 booking_note: "Book on WhatsApp or by phone on +90 532 485 67 07. Hours are 14:00–00:00 daily; parking, card payment and children's facilities are not published."
 category: "Ocakbaşı grill and meze"
 tagline: "Charcoal-grilled kebabs, house meze and cold rakı in Konyaaltı's Liman quarter."

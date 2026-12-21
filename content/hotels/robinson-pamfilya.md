@@ -13,6 +13,8 @@ source_urls:
   - "https://www.robinson.com/en/en/about-us/"
 last_checked: "2026-11-19"
 excerpt: "ROBINSON family club near Side: 284 rooms, sandy beach and jetty, 11 tennis courts and kids' clubs from age 1. Next season 23 April–6 November 2027."
+seo_title: "Robinson Pamfilya Side: Beach, Tennis, Kids"
+seo_description: "Robinson Pamfilya near Side: a family club with 284 rooms, a sandy beach and jetty, a 55 m waterslide, 11 tennis courts and kids' clubs from age 1."
 booking_note: "The club is closed until 23 April 2027 and lists German as the language spoken at the club, so check that the kids' clubs and evening programme work for your family in English before booking."
 photos_official:
   - src: "/images/uploads/venue-robinson-pamfilya-1.jpg"

@@ -22,6 +22,8 @@ source_urls:
   - "https://www.akkahotels.com/claros/en/offers-detail"
 last_checked: "2026-12-07"
 excerpt: "Four-star all-inclusive family hotel in Kiriş near Kemer: duplex family rooms of 55–60 m², a pool with two slides and a beach 350 m away."
+seo_title: "AKKA Claros Kemer: Family Rooms, Pool, Beach"
+seo_description: "AKKA Claros in Kiriş, Kemer: a four-star all-inclusive family hotel with duplex rooms of 55–60 m², a pool with two slides and a beach 350 m away."
 booking_note: "The beach is a 350 m walk and both pools open only in summer. The site gives no 2027 season dates, so confirm the hotel and kids' club are open on your dates."
 photos_official:
   - src: "/images/uploads/venue-akka-claros-1.webp"

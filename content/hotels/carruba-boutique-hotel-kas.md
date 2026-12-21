@@ -18,6 +18,8 @@ source_urls:
 - https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Root/Uzakliklar/ililcemesafe-ing.pdf
 last_checked: '2026-11-10'
 excerpt: 'A carob-tree boutique hotel in Andifli, Kaş: 25–55 m² rooms, some with a jacuzzi, a buffet breakfast under olive trees, 8 minutes'' walk to town.'
+seo_title: "Carruba Boutique Hotel Kaş: Rooms, Breakfast"
+seo_description: "Carruba Boutique Hotel in Andifli, Kaş: rooms of 25–55 m², some with a jacuzzi, a buffet breakfast in an olive garden and an 8-minute walk to town."
 booking_note: The site lists no child policy, opening season or sea access. Ask about all three, and check which rooms have the sea view you want.
 photos_official:
   - src: "/images/uploads/venue-carruba-boutique-hotel-kas-p01.webp"

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{{ pageTitle | escape }}{% if pageTitle != "Travel Antalya" %} | Travel Antalya{% endif %}</title>
+<title>{{ pageTitle | escape }}{% if pageTitle != "Travel Antalya" and (pageTitle | length) <= 42 %} | Travel Antalya{% endif %}</title>
 <meta name="description" content="{{ pageDescription | escape }}">
 <link rel="canonical" href="https://travel-antalya.com{{ page.url | replace('index.html', '') }}">
 <meta property="og:type" content="{{ ogType or 'website' }}">

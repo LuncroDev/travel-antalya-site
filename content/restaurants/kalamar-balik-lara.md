@@ -8,6 +8,8 @@ source_url: "https://www.kalamarbalik.com.tr/hakkimizda"
 source_urls: ["https://www.kalamarbalik.com.tr/","https://www.kalamarbalik.com.tr/hakkimizda","https://www.kalamarbalik.com.tr/iletisim","https://www.kalamarbalik.com.tr/corbalar","https://www.kalamarbalik.com.tr/soguk-mezeler","https://www.kalamarbalik.com.tr/ara-sicaklar","https://www.kalamarbalik.com.tr/ana-yemekler","https://www.kalamarbalik.com.tr/tatlilar-meyveler"]
 last_checked: "2026-11-11"
 excerpt: "A seafood restaurant on the Lara cliffs: grilled octopus, turbot, fish mantı and 34 cold meze, with sea-view tables. Book by phone; hours not published."
+seo_title: "Kalamar Balık Lara: Seafood, Meze, Sea Views"
+seo_description: "Kalamar Balık on the cliffs of Eski Lara: 34 cold meze, 36 hot starters, grilled octopus, turbot and fish mantı, with sea-view tables. Book by phone."
 booking_note: "The website publishes no opening hours, prices or drinks list. Call +90 535 458 49 39 to book and to check when the kitchen is open."
 category: "Seafood and meze"
 tagline: "Fresh fish, meze and sea-view tables on the cliffs of old Lara."

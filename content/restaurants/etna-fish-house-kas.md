@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://etnafishhouse.com/en/","https://etnafishhouse.com/en/menu/","https://etnafishhouse.com/en/iletisim/","https://etnafishhouse.com/en/hakkimizda/","https://etnafishhouse.com/en/galeri/","https://etnafishhouse.com/en/blog/where-to-eat-in-kas-turkey/"]
 last_checked: "2026-11-19"
 excerpt: "Family-run fish house in Kaş town: fish wraps from 590 TL, grilled sea bass 1,200 TL, a free salad bar, open daily 11:00 to midnight."
+seo_title: "Etna Fish House Kaş: Fish and Salad Bar"
+seo_description: "Etna Fish House, a family-run fish house in Kaş town: fish wraps, grilled sea bass, seafood platters and a free salad bar. Open daily 11:00 to midnight."
 booking_note: "Call +90 531 402 04 04; the restaurant asks you to book in July and August and says you can usually walk in the rest of the year. Prices change with the season and the day's catch, so confirm the fish price before ordering."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

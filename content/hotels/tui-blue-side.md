@@ -12,6 +12,8 @@ source_urls:
   - "https://www.tui-blue.com/en/en/hotels/tui-blue-side/"
 last_checked: "2026-11-21"
 excerpt: "Adults-only (16+) TUI BLUE hotel at Kumköy near Side: 234 rooms, a sandy beach, heated indoor pool, 2,000 m² spa and three à la carte restaurants."
+seo_title: "TUI BLUE Side: Adults-Only, Beach, Spa"
+seo_description: "TUI BLUE Side at Kumköy: an adults-only (16+) all-inclusive hotel with 234 rooms, a sandy beach, a heated indoor pool and a 2,000 m² spa."
 booking_note: "TUI says the beach is the hotel's own, but also that a street separates the rooms from the beach, so expect a short walk across the road."
 photos_official:
   - src: "/images/uploads/venue-tui-blue-side-1.jpg"

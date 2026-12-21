@@ -13,6 +13,8 @@ source_urls:
   - "https://www.tui-blue.com/en/en/hotels/turkey/"
 last_checked: "2026-12-07"
 excerpt: "Adults-only (16+) TUI BLUE hotel on Boğazkent beach near Belek: 230 rooms, swim-up rooms, indoor and outdoor pools and a 2,000 m² spa."
+seo_title: "TUI BLUE Belek: Adults-Only, Beach and Spa"
+seo_description: "TUI BLUE Belek on Boğazkent beach: an adults-only (16+) hotel with 230 rooms, swim-up rooms, indoor and outdoor pools and a 2,000 m² spa."
 booking_note: "You can book this hotel with breakfast only or all-inclusive, so check which board your price covers. The page gives no season dates and doesn't say whether the pools are heated."
 photos_official:
   - src: "/images/uploads/venue-tui-blue-belek-1.jpg"

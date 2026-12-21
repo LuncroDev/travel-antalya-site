@@ -29,6 +29,8 @@ source_urls:
   - "https://www.jet2holidays.com/turkey/antalya-area/kemer/dobedan-world-palace-kemer"
 last_checked: "2026-12-05"
 excerpt: "The former Alva Donna World Palace in Kiriş, Kemer: a 400 m beach with an over-16 section, swim-up rooms, a slide pool and four à la carte restaurants."
+seo_title: "Dobedan World Palace Kemer: Beach, Rooms"
+seo_description: "Dobedan World Palace, ex Alva Donna, in Kiriş, Kemer: a 400 m beach with an over-16 section, swim-up rooms, a slide pool and four à la carte restaurants."
 booking_note: "The hotel publishes no room count, season dates, pool heating or kids' club ages, and calls the beach sandy on one page and sand-and-pebble on another. Ask before booking."
 photos_official:
   - src: "/images/uploads/venue-dobedan-world-palace-1.jpg"

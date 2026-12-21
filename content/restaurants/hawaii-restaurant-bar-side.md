@@ -17,6 +17,8 @@ source_urls:
   - "https://hawaiirestaurantbar.com/blog/turkish-bread-lavash-and-balloon-bread-side/"
 last_checked: "2026-12-02"
 excerpt: "Side sports bar and restaurant since 2000: steaks ₺1,400, testi kebab for two ₺2,600, curries ₺650, karaoke nightly. Open daily 10:00 to 02:00."
+seo_title: "Hawaii Restaurant & Bar Side: Menu, Karaoke"
+seo_description: "Hawaii Restaurant & Bar on 512. Sokak, Side: steaks, kebabs, curries, pizza and grilled fish, live sport and karaoke nightly. Open daily 10:00–02:00."
 booking_note: "Book by WhatsApp on +90 533 930 12 83, by phone or with the site's form, which asks for your hotel if you want the free pick-up. The happy-hour times differ between pages, so ask."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

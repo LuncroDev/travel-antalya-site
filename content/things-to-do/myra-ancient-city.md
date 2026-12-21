@@ -4,6 +4,8 @@ category: "Ancient Ruins"
 tagline: "Demre's Lycian city: a theatre at the foot of the acropolis, with house-like rock tombs cut into the cliff on both sides"
 map_lat: 36.25917
 map_lng: 29.98528
+seo_title: "Myra Ancient City, Demre: Rock Tombs, Hours"
+seo_description: "Myra in Demre: a theatre below a cliff of Lycian rock tombs, the river necropolis, winter and summer opening hours, and pairing it with St Nicholas."
 excerpt: "Myra in Demre: a theatre below a cliff of Lycian rock tombs. Winter hours 08:30–17:30, €13 for foreign visitors. What to see and how to plan a visit."
 district_slug: "demre"
 photo_id: "myra-rock-tombs"

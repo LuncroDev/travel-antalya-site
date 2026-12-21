@@ -15,6 +15,8 @@ source_urls:
   - "https://7kapiocakbasi.com/wp-content/uploads/2026/09/7Kapi_Ocakbasi_Menu_TR.pdf"
 last_checked: "2026-12-01"
 excerpt: "Ocakbaşı a walk from Kaleiçi: 22 meze from ₺200, Adana and Urfa kebabs, lamb chops, Hatay künefe and rakı. Opens 14:00 weekdays, 12:00 at weekends."
+seo_title: "7 Kapı Ocakbaşı Antalya: Menu, Prices, Hours"
+seo_description: "7 Kapı Ocakbaşı in Haşim İşcan, a walk from Kaleiçi: 22 cold meze, Adana and Urfa kebabs, lamb chops and Hatay künefe, with lira prices and hours."
 booking_note: "Reserve by WhatsApp or phone on +90 533 580 07 62. The menu PDF is in Turkish, carries no date, and its grill prices do not line up cleanly with the dish names, so confirm prices as you order."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

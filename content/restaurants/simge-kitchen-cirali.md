@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://www.simgekitchen.com/","https://www.simgekitchen.com/menu","https://www.simgekitchen.com/menu?menu=kokteyl#1","https://www.simgekitchen.com/menu?menu=%25C5%259Farap#1","https://www.simgekitchen.com/blog","https://www.simgekitchen.com/post/çıralı-yemek-rehberi-doğanın-kalbinde-lezzet-durakları-ve-simge-kitchen","https://www.simgekitchen.com/post/antalya-çıralı-da-tatil-huzur-arayanlar-i-çin-gizli-sığınak","https://www.simgekitchen.com/paket-servis"]
 last_checked: "2026-11-23"
 excerpt: "Simge Kitchen in Çıralı: wood-fired pizzas from ₺630, grilled sea bass, vegan plates and house cocktails. Breakfast 08:30–11:00; no other hours published."
+seo_title: "Simge Kitchen Çıralı: Pizza and Cocktails"
+seo_description: "Simge Kitchen in Çıralı, by the Olympos ruins: wood-fired pizzas, grilled fish, vegan dishes, house cocktails and Turkish wines. Breakfast 08:30–11:00."
 booking_note: "The site publishes no hours beyond breakfast (08:30–11:00) and no season dates, so call +90 530 463 5988 before you drive out to Çıralı."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

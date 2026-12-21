@@ -4,6 +4,8 @@ category: "Museums"
 tagline: "Two 19th-century Kaleiçi mansions showing Seljuk and Ottoman Antalya: tiles from Aspendos, Döşemealtı carpets, furnished rooms and a garden of inscriptions. Free."
 map_lat: 36.883445
 map_lng: 30.703924
+seo_title: "Antalya Ethnography Museum: Free Entry, Hours"
+seo_description: "Antalya Ethnography Museum in Kaleiçi: two 19th-century mansions with Seljuk tiles from Aspendos, Döşemealtı carpets and period rooms. Free entry."
 excerpt: "The Antalya Ethnography Museum in Kaleiçi: two Ottoman mansions of Seljuk tiles, Döşemealtı carpets and period rooms. Free entry; winter 08:30–17:30."
 district_slug: "muratpasa"
 featured: false

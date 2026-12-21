@@ -4,6 +4,8 @@ category: "Ancient Ruins"
 tagline: "The proud capital of ancient Lycia at Kınık, with monumental tombs, a Roman theatre and a UNESCO listing shared with Letoon"
 map_lat: 36.3564
 map_lng: 29.3183
+seo_title: "Xanthos Ancient City: Tombs, Theatre, Hours"
+seo_description: "Xanthos at Kınık near Patara: Lycia's leading city, UNESCO-listed with Letoon, with monumental tombs, the Inscribed Tomb Monument and a Roman theatre."
 excerpt: "Xanthos, Lycia's leading city near Kalkan and Patara: monumental tombs, the inscribed monument, the theatre and acropolis. Hours, tickets and how to visit."
 district_slug: "kas"
 featured: false

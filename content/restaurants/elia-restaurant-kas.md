@@ -8,6 +8,8 @@ source_url: "https://eliakas.com.tr/en/menu/food-menu"
 source_urls: ["https://eliakas.com.tr/en","https://eliakas.com.tr/en/menu/food-menu","https://eliakas.com.tr/en/menu/snack-menu","https://eliakas.com.tr/en/our-story","https://eliakas.com.tr/en/contact","https://eliakas.com.tr/tr"]
 last_checked: "2026-11-10"
 excerpt: "A modern meyhane on Kaş's Çukurbağ Peninsula: seafood meze, wood-fired fish and octopus, and sunset views. Open daily from 14:00 to midnight."
+seo_title: "Elia Restaurant Kaş: Seafood Meze and Sunset"
+seo_description: "Elia on Kaş's Çukurbağ Peninsula: seafood meze, octopus and fish cooked over wood, and sunset sea views. Open daily 14:00 to midnight; book by phone."
 booking_note: "Book by phone or WhatsApp on +90 505 987 89 00. The site gives no parking, dress-code or age information, so ask if any of these matters."
 category: "Seafood and meze (modern meyhane)"
 tagline: "Seafood meze and wood-fired fish with a sunset view, out on the Çukurbağ Peninsula."

@@ -11,6 +11,8 @@ source_label: "Official venue website"
 source_urls: ["https://bahcerestaurantkas.com/home-english/","https://bahcerestaurantkas.com/","https://bahcerestaurantkas.com/mezeler","https://bahcerestaurantkas.com/?page_id=21","https://bahcerestaurantkas.com/?page_id=20","https://bahcerestaurantkas.com/?page_id=35","https://bahcerestaurantkas.com/ara-sicaklar/","https://bahcerestaurantkas.com/ana-yemekler/","https://bahcerestaurantkas.com/?page_id=316"]
 last_checked: "2026-11-22"
 excerpt: "Bahçe in Kaş: a meze restaurant on Uzunçarşı with priced menus — olive-oil and yoghurt mezes from 330 TL, octopus, lakerda and grills. No hours published."
+seo_title: "Bahçe Restaurant Kaş: Meze Menu, Booking"
+seo_description: "Bahçe Restaurant on Uzunçarşı in central Kaş: a garden meze restaurant with a priced list of olive-oil, yoghurt and seafood starters, octopus and grills."
 booking_note: "The site publishes no opening hours and two street numbers (No. 33 and No. 29), so call +90 242 836 23 70 to check it's open and where to find it."
 michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
 photos_official:

@@ -13,6 +13,8 @@ source_urls:
   - "https://www.hilton.com/en/hotels/aytakdi-doubletree-antalya-kemer-all-inclusive-resort/hotel-location"
 last_checked: "2026-11-17"
 excerpt: "Hilton's all-inclusive on Kemer's north shore: private beach club, heated indoor pool, five restaurants and kids' club. 56 km from Antalya Airport."
+seo_title: "DoubleTree Antalya-Kemer: Beach, Pools, Kids"
+seo_description: "DoubleTree by Hilton Antalya-Kemer, all-inclusive on Kemer's north side: a private beach club, a heated indoor pool, five restaurants and a kids' club."
 booking_note: "Hilton publishes no season dates or room sizes, and there is no airport shuttle — confirm the hotel is open on your dates and book a transfer."
 photos_official:
   - src: "/images/uploads/venue-doubletree-by-hilton-antalya-kemer-1.webp"

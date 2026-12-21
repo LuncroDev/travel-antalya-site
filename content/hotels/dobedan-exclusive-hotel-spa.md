@@ -25,6 +25,8 @@ source_urls:
   - "https://www.thomascook.com/holidays/turkey/antalya/belek/dobedan-exclusive-hotel-and-spa-ex-alva-donna-14947/"
 last_checked: "2026-11-30"
 excerpt: "The former Alva Donna Exclusive in Boğazkent, near Belek: a 300 m beach with an adults-only area, a main pool heated all year and five à la carte restaurants."
+seo_title: "Dobedan Exclusive Belek: Beach, Pools, Rooms"
+seo_description: "Dobedan Exclusive Hotel & Spa, ex Alva Donna, in Boğazkent, Belek: a 300 m beach with an adults-only area, a main pool heated all year and 16 room types."
 booking_note: "The website publishes no room count, season dates, kids' club ages or check-in times, and doesn't say what Unique Inclusive covers or whether à la carte dinners and VIP pavilions are paid. Ask before booking."
 photos_official:
   - src: "/images/uploads/venue-dobedan-exclusive-hotel-spa-1.jpg"

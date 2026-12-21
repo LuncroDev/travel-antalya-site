@@ -2,6 +2,8 @@
 title: "Simena Castle in Kaleköy"
 category: "Ancient Ruins"
 tagline: "A small Lycian theatre inside the hilltop walls above Kekova."
+seo_title: "Simena Castle Kaleköy: Theatre, Kekova View"
+seo_description: "Simena Castle above Kaleköy near Demre: medieval walls, a seven-row rock-cut theatre and views over Kekova, with tips for time ashore on a boat trip."
 excerpt: "Visit Simena Castle above Kaleköy for a small Lycian theatre, medieval walls and a view across Kekova. Check access before arranging a boat."
 district_slug: "demre"
 map_lat: 36.191636

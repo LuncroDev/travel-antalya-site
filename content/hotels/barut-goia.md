@@ -18,6 +18,8 @@ source_urls:
   - "https://barutgoia.com/en/how-to-get-there"
 last_checked: "2026-12-09"
 excerpt: "Barut Goia, Side: all-inclusive suites of 40 m² and up, four water slides, a heated indoor pool and a free shuttle to the beach 600 m away."
+seo_title: "Barut Goia Side: Suites, Slides, Beach"
+seo_description: "Barut Goia near Side: all-inclusive suites from 40 m², four water slides, a heated 248 m² indoor pool and a free shuttle to a sandy beach 600 m away."
 booking_note: "The beach is 600 m away by free shuttle, not outside the door. No 2027 season dates are published, so confirm your dates with reservations."
 photos_official:
   - src: "/images/uploads/venue-barut-goia-1.webp"
