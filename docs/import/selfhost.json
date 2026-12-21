@@ -888,5 +888,38 @@
    "https://casasurantalya.com/wp-content/uploads/2024/03/EN6A4657-1024x683.jpg",
    "https://casasurantalya.com/wp-content/uploads/2021/01/natura-2-bed-1024x683.jpg"
   ]
+ },
+ "restaurants/kushimoto-regnum-carya": {
+  "page": "https://regnumhotels.com/en/hotels/regnum-carya/dining/fine-dining-restaurants/kushimoto",
+  "images": [
+   "https://www.regnumhotels.com/media/2uapyndm/regnumcarya-kush%C4%B1moto-slider-1.jpg",
+   "https://www.regnumhotels.com/media/qbzmtpsx/regnumcarya-kush%C4%B1moto-slider-2.jpg",
+   "https://www.regnumhotels.com/media/jksprfmi/regnumcarya-kush%C4%B1moto-slider-6.jpg",
+   "https://www.regnumhotels.com/media/fcxng1qy/regnumcarya-kush%C4%B1moto-banner.jpg"
+  ]
+ },
+ "restaurants/the-kitchen-by-korsan-kalkan": {
+  "page": "https://www.korsankalkan.com/en/the-kitchen-by-korsan/",
+  "images": [
+   "https://www.korsankalkan.com/wp-content/uploads/2020/12/93689544-c324-4b04-8dba-a78269c6c7c7-1024x392.jpg"
+  ]
+ },
+ "hotels/sherwood-exclusive-lara": {
+  "page": "https://sherwoodhotels.com.tr/en/hotel/sherwood_exclusive_lara",
+  "images": [
+   "https://sherwoodhotels.com.tr/media/2oug1ffy/sherwood-exclusive-lara-plaj-card.jpg",
+   "https://sherwoodhotels.com.tr/media/0dmnc5kh/sherwood-lara-isitmali-havuz-banner.jpg",
+   "https://sherwoodhotels.com.tr/media/1z2d0ai4/sherwood-lara-kapali-isitmali-havuz-banner.jpg",
+   "https://sherwoodhotels.com.tr/media/ucqdp0qy/sherwood-exclusive-lara-aquapark-banner.jpg"
+  ]
+ },
+ "golf/robinson-nobilis-golf-club": {
+  "page": "https://www.robinson.com/en/en/resort-holiday/turkey/nobilis/club-details/",
+  "images": [
+   "https://www.robinson.com/media/_processed_/2/d/csm_RCNL_Golf_16492_WOL_2cd5093cf0.jpg",
+   "https://www.robinson.com/media/_processed_/9/a/csm_RCNL_Golf_16493_WOL_685a67a865.jpg",
+   "https://www.robinson.com/media/_processed_/4/5/csm_RCNL_GolfHole9_16524_WOL_d3448f8ab1.jpg",
+   "https://www.robinson.com/media/_processed_/8/2/csm_RCNL_GolfHole9_16443_WOL_c49e192852.jpg"
+  ]
  }
 }
