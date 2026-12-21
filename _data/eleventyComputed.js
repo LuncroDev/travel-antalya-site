@@ -72,6 +72,11 @@ module.exports = {
     const crumbs = { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Travel Antalya', item: lang === 'en' ? 'https://travel-antalya.com/' : `https://travel-antalya.com/${lang}/` }] };
     if (sectionName) crumbs.itemListElement.push({ '@type': 'ListItem', position: 2, name: sectionName, item: absoluteUrl(sectionUrl) });
     crumbs.itemListElement.push({ '@type': 'ListItem', position: crumbs.itemListElement.length + 1, name: item.title, item: url });
-    return { '@context': 'https://schema.org', '@graph': [schema, crumbs] };
+    const graph = [schema, crumbs];
+    // A page's own FAQ (front matter `faq`, shown in the body under the same words) becomes FAQPage.
+    if (Array.isArray(item.faq) && item.faq.length) {
+      graph.push({ '@type': 'FAQPage', '@id': url + '#faq', inLanguage: lang, mainEntity: item.faq.filter(f => f && f.q && f.a).map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+    }
+    return { '@context': 'https://schema.org', '@graph': graph };
   }
 };
