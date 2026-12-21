@@ -1019,5 +1019,42 @@
    "/images/uploads/venue-casa-sur-antalya-4.jpg"
   ],
   "errors": []
+ },
+ "restaurants/kushimoto-regnum-carya": {
+  "page": "https://regnumhotels.com/en/hotels/regnum-carya/dining/fine-dining-restaurants/kushimoto",
+  "saved": [
+   "/images/uploads/venue-kushimoto-regnum-carya-1.jpg",
+   "/images/uploads/venue-kushimoto-regnum-carya-2.jpg",
+   "/images/uploads/venue-kushimoto-regnum-carya-3.jpg",
+   "/images/uploads/venue-kushimoto-regnum-carya-4.jpg"
+  ],
+  "errors": []
+ },
+ "restaurants/the-kitchen-by-korsan-kalkan": {
+  "page": "https://www.korsankalkan.com/en/the-kitchen-by-korsan/",
+  "saved": [
+   "/images/uploads/venue-the-kitchen-by-korsan-kalkan-1.jpg"
+  ],
+  "errors": []
+ },
+ "hotels/sherwood-exclusive-lara": {
+  "page": "https://sherwoodhotels.com.tr/en/hotel/sherwood_exclusive_lara",
+  "saved": [
+   "/images/uploads/venue-sherwood-exclusive-lara-1.jpg",
+   "/images/uploads/venue-sherwood-exclusive-lara-2.jpg",
+   "/images/uploads/venue-sherwood-exclusive-lara-3.jpg",
+   "/images/uploads/venue-sherwood-exclusive-lara-4.jpg"
+  ],
+  "errors": []
+ },
+ "golf/robinson-nobilis-golf-club": {
+  "page": "https://www.robinson.com/en/en/resort-holiday/turkey/nobilis/club-details/",
+  "saved": [
+   "/images/uploads/venue-robinson-nobilis-golf-club-1.jpg",
+   "/images/uploads/venue-robinson-nobilis-golf-club-2.jpg",
+   "/images/uploads/venue-robinson-nobilis-golf-club-3.jpg",
+   "/images/uploads/venue-robinson-nobilis-golf-club-4.jpg"
+  ],
+  "errors": []
  }
 }
