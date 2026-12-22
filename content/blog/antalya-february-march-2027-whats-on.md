@@ -38,6 +38,7 @@ Antalya in February and March 2027 is a quieter, cheaper city than in summer, bu
 | 4–7 Mar | Tour of Antalya | Antalya province | Cycling |
 | Sun 14 Mar | [Kirill Richter](/events/kirill-richter-2027-03-14-muratpasa/) | AKM, Aspendos hall | Concert |
 | Thu 18 Mar | [Cambazın Cenazesi](/events/cambazin-cenazesi-2027-03-18-muratpasa/) | Türkan Şoray Kültür Merkezi | Theatre |
+| Sun 21 Mar | [Ceviz Adam Müzikali](/events/ceviz-adam-muzikali-2027-03-21-konyaalti/) (13:00, 15:00, 17:00) | Nazım Hikmet, Konyaaltı | Children's show |
 | Thu 25 Mar | Soytarılar | Türkan Şoray Kültür Merkezi | Theatre |
 | Sat 27 Mar | Süper Patiler | Nazım Hikmet, Konyaaltı | Children's show |
 | 27 Mar–3 Apr | [Cornelia Pro-Am](/events/cornelia-pro-am-2027-03-27-serik/) | Cornelia Golf Club, Belek | Golf |

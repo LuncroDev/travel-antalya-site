@@ -7095,5 +7095,32 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Alt%C4%B1nbesik.jpg",
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Alt%C4%B1nbesik.jpg/1920px-Alt%C4%B1nbesik.jpg",
   "usage_note": "Commons file and category pages returned url_not_found on 2026-12-20 (the file name was confirmed by a Commons search result). Author and licence read from Mapcarta's Commons attributions on its Altınbeşik Cave National Park and Düdensuyu Cave pages (mapcarta.com/28491652, mapcarta.com/28491650): 'Masisusenmez, CC BY-SA 4.0'. Date taken not readable. Downloaded by the selfhost Action and checked by eye: a rowing boat on the turquoise lake at the cave mouth under a limestone overhang."
+ },
+ {
+  "id": "commons-goreme-cappadocia-love-valley",
+  "src": "/images/editorial/commons-goreme-cappadocia-love-valley.jpg",
+  "alt": "Tall, smooth fairy chimneys of pale tuff with darker caps standing in a dry valley of scrub and footpaths under a grey sky, with eroded cliffs behind",
+  "caption": "Fairy chimneys in Love Valley, Göreme, in Cappadocia",
+  "region": "cappadocia",
+  "kind": "destination",
+  "author": "Arian Zwegers",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg",
+  "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg/1920px-G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg",
+  "attribution": "Fairy chimneys in Love Valley, Göreme, in Cappadocia. Photo: Arian Zwegers / Wikimedia Commons / CC BY 2.0.",
+  "width": 1920,
+  "height": 1280,
+  "changes": "Downloaded as the 1920-pixel Commons thumbnail; no compositional alteration.",
+  "verifiedOn": "2026-12-22",
+  "notPropertyPhotography": true,
+  "area": "cappadocia",
+  "district_slug": "cappadocia",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source_url": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg",
+  "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg/1920px-G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg",
+  "usage_note": "Commons file pages returned url_not_found on 2026-12-22. Author, licence and source read from the OsmAnd mirror of the Commons file page (download.osmand.net/wiki/File:…, stored copy, retrieval date unknown): 'Arian Zwegers from Brussels, Belgium', CC BY 2.0, Flickr photo 11894167096, FlickreviewR check 25 August 2017; date field blank, EXIF date 9 March 2013. Downloaded by the selfhost Action and checked by eye: fairy chimneys in Love Valley, Göreme. Not a property photograph."
  }
 ]

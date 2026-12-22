@@ -15,6 +15,7 @@ source_urls:
   - "https://www.ihg.com/crowneplaza/hotels/us/en/antalya/aytya/hoteldetail/rooms"
   - "https://www.ihg.com/crowneplaza/hotels/us/en/antalya/aytya/hoteldetail/local-guide-whats-nearby"
   - "https://www.ihg.com/antalya-turkey/pool-hotels"
+  - "https://www.akdenizgercek.com.tr/antalya/antalyada-tunektepe-teleferigi-ne-zaman-acilacak/326825"
 last_checked: "2026-11-16"
 excerpt: "A 194-room Crowne Plaza on Konyaaltı's seafront: heated indoor pool to midnight, spa, 10th-floor restaurant and free parking. 21–23 km from the airport."
 seo_title: "Crowne Plaza Antalya: Rooms, Pools and Spa"
@@ -36,7 +37,7 @@ Crowne Plaza Antalya is an IHG hotel on the Konyaaltı seafront, west of the cit
 
 ## Where it is
 
-The address is Gürsu Mahallesi, Akdeniz Bulvarı, 304. Sokak, Konyaaltı. IHG puts it 7.35 km from downtown Antalya. For the airport it gives two figures: 23 km in the hotel description and about 21 km in its FAQ. The Tünektepe cable car is next door, and IHG says the historic sites are about 15 minutes away by car, which covers [Kaleiçi](/things-to-do/kaleici-old-town/). See our [Konyaaltı district guide](/destinations/konyaalti/) for the area.
+The address is Gürsu Mahallesi, Akdeniz Bulvarı, 304. Sokak, Konyaaltı. IHG puts it 7.35 km from downtown Antalya. For the airport it gives two figures: 23 km in the hotel description and about 21 km in its FAQ. The Tünektepe cable car next door has been closed since an accident in April 2024, with a new system reported for 2027. IHG says the historic sites are about 15 minutes away by car, which covers [Kaleiçi](/things-to-do/kaleici-old-town/). See our [Konyaaltı district guide](/destinations/konyaalti/) for the area.
 
 ## The setting
 

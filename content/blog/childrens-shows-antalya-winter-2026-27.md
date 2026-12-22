@@ -31,6 +31,7 @@ Children's shows in Antalya fill the winter weekends. Puppet plays, fairy-tale m
 | Sat 9 Jan | Kırmızı Başlıklı Kız ve Yalancı Kurt | Nazım Hikmet (Tarık Akan Salonu) | 18:15 | 2+ |
 | Sun 24 Jan | [Çizmeli Kedi Müzikali](/events/cizmeli-kedi-muzikali-2027-01-24-konyaalti/) | Nazım Hikmet, Konyaaltı | 13:00, 15:00 | 3+ |
 | Sun 31 Jan | [Yaramazlar Sirki Çocuk Tiyatrosu](/events/yaramazlar-sirki-cocuk-tiyatrosu-2027-01-31-konyaalti/) | Nazım Hikmet, Konyaaltı | 13:00, 15:00, 17:00 | 2–11 |
+| Sun 21 Mar | [Ceviz Adam Müzikali](/events/ceviz-adam-muzikali-2027-03-21-konyaalti/) | Nazım Hikmet, Konyaaltı | 13:00, 15:00, 17:00 | General audience |
 | Sat 3 Apr | Ağustos Böceği ile Karınca | Nazım Hikmet, Konyaaltı | 18:15 | Not shown |
 
 All prices below were read on 29 November 2026.

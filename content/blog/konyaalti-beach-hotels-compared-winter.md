@@ -14,7 +14,7 @@ inline_photos:
 featured: false
 last_checked: "2026-11-21"
 source_url: "https://www.portobello.com.tr/en/about"
-source_urls: ["https://www.portobello.com.tr/en/about", "https://www.sealifehotel.com/en/about", "https://www.ihg.com/crowneplaza/hotels/us/en/antalya/aytya/hoteldetail", "https://www.hotelsu.com.tr/index.php/bize-ulasin/"]
+source_urls: ["https://www.portobello.com.tr/en/about", "https://www.sealifehotel.com/en/about", "https://www.ihg.com/crowneplaza/hotels/us/en/antalya/aytya/hoteldetail", "https://www.hotelsu.com.tr/index.php/bize-ulasin/", "https://www.akdenizgercek.com.tr/antalya/antalyada-tunektepe-teleferigi-ne-zaman-acilacak/326825"]
 ---
 Konyaaltı is Antalya's long western beach, backed by the Bey Mountains, and it is the best-placed part of the city for a winter stay: you can walk the seafront, reach the old town by taxi or tram, and use a hotel with an indoor pool when the weather turns. This guide compares four hotels on the Konyaaltı seafront using what their own websites say, as checked in mid-November 2026. We have not stayed at any of them.
 
@@ -44,7 +44,7 @@ A five-star family hotel on GMK Bulvarı with three connected blocks. It lists f
 
 ## Crowne Plaza Antalya
 
-IHG's 194-room hotel on Akdeniz Bulvarı is described as a business hotel, but it works for winter holidays. The heated indoor pool runs 09:00 to midnight, the spa 10:00 to midnight, and the 10th-floor Neapolis Fine Dining has a terrace. Konyaaltı Beach is across the boulevard; the Tünektepe cable car is next door.
+IHG's 194-room hotel on Akdeniz Bulvarı is described as a business hotel, but it works for winter holidays. The heated indoor pool runs 09:00 to midnight, the spa 10:00 to midnight, and the 10th-floor Neapolis Fine Dining has a terrace. Konyaaltı Beach is across the boulevard. The Tünektepe cable car next door has been closed since an accident in April 2024; a new system is reported for 2027.
 
 **Caveats:** IHG lists no private beach, sunbeds or airport shuttle. It gives the airport as 23 km in one place and 21 km in another. Minimum check-in age is 18. [Full profile](/hotels/crowne-plaza-antalya/).
 

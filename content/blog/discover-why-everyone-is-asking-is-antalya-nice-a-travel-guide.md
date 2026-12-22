@@ -102,7 +102,7 @@ photo_id: "kaleici-marina"
 
 <p>Antalya's natural wonders also include the fascinating Kursunlu Waterfall. Nestled within a verdant forest, it offers a refreshing retreat, ideal for picnics or a leisurely walk. The beauty of this secluded spot leaves a lasting impression.</p>
 
-<p>For a scenic overview of the region, the Tünektepe Teleferik cable car ride is breathtaking. The journey up the mountain rewards visitors with panoramic views of Antalya's coastline and beyond. It's an experience that showcases the area's striking natural features.</p>
+<p>For a view over the whole coast, the <a href="/things-to-do/tahtali-olympos-cable-car/">Tahtalı cable car</a> near Kemer climbs to 2,365 metres. The city's own Tünektepe cable car in Konyaaltı has been closed since an accident in April 2024; a local paper reported in April 2025 that a new system is planned for 2027.</p>
 
 <ul class="wp-block-list">
 <li><strong>Key Natural Attractions in Antalya:</strong>
@@ -119,7 +119,7 @@ photo_id: "kaleici-marina"
 
 <li>Kursunlu Waterfall</li>
 
-<li>Tünektepe Teleferik</li>
+<li>Tahtalı cable car</li>
 </ul>
 </li>
 </ul>

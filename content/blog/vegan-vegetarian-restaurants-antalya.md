@@ -20,8 +20,8 @@ Antalya is easier for meat-free eaters than its kebab reputation suggests. This 
 | Restaurant | Area | What it is | Hours on its own site |
 |---|---|---|---|
 | Level | Barbaros, Kaleiçi | Vegan and gluten-free | Tue–Sun 12:30–23:00 |
-| Sisu Vegan Kitchen | Meltem | Fully plant-based | Two versions, see below |
-| Gaiya's Vegan House | Altınkum, Konyaaltı | 100% plant-based | Not published |
+| [Sisu Vegan Kitchen](/restaurants/sisu-vegan-kitchen-meltem/) | Meltem | Fully plant-based | Two versions, see below |
+| [Gaiya's Vegan House](/restaurants/gaiyas-vegan-house-konyaalti/) | Altınkum, Konyaaltı | 100% plant-based | Not published |
 | Fatma Sultan | Haşimişcan | Turkish, with a vegan menu | Mon–Sat 09:00–22:30, Sun 12:00–22:30 |
 | Yalın | Akra hotel, Lara side | Vegan hotel restaurant | Not published |
 | Zula | Side | Mediterranean, vegan and vegetarian sections | Not published |
@@ -45,7 +45,7 @@ The contact page gives hours of 12:30 to 23:00, Tuesday to Sunday. The web menu 
 
 ### Sisu Vegan Kitchen, Meltem
 
-Ceren Sansar and Mehmet Can Birincioğlu opened Sisu in 2024 in Meltem, west of the old town. Their blog says Türkiye's environment and climate ministry invited them to run the vegan kitchen in the COP31 Blue Zone, where they started serving on 5 November 2026.
+Ceren Sansar and Mehmet Can Birincioğlu opened Sisu in 2024 in Meltem, west of the old town. Their blog says Türkiye's environment and climate ministry invited them to run the vegan kitchen in the COP31 Blue Zone, where they started serving on 5 November 2026. Our [Sisu Vegan Kitchen page](/restaurants/sisu-vegan-kitchen-meltem/) has the full priced menu, checked on 22 December.
 
 Prices are in lira and undated:
 
@@ -61,7 +61,7 @@ Gaiya's is at Altınkum, 470. Sokak No:9/E, in [Konyaaltı](/destinations/konyaa
 
 - **Cauliflower burger menu** (590 TL): a home-made cauliflower patty with cashew cheese sauce and crisp potatoes.
 - **Pesto ravioli** (560 TL): filled with cashew mozzarella and topped with cashew parmesan.
-- **Sweet chilli tofu bowl** (685 TL): crisp tofu, jasmine rice and seasonal vegetables, marked gluten-free.
+- **Sweet chilli tofu bowl** (685 TL): crisp tofu, jasmine rice and seasonal vegetables, marked gluten-free on 15 December; the menu showed no gluten-free tags on 22 December, so ask.
 
 Each shows its carbon footprint per serving, from 0.9 to 1.3 kg CO₂e. The visit page has a heading for opening hours but no times. Call 0242 228 07 00 or use the WhatsApp link; the contact form also takes allergen questions.
 

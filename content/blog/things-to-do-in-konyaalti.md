@@ -15,6 +15,7 @@ seo_title: "Things to Do in Konyaaltı, Antalya: Beach, Aquarium, Shows"
 seo_description: "Things to do in Konyaaltı, Antalya: the Blue Flag pebble beach, the aquarium, Nazım Hikmet shows, where to eat and stay, day trips and winter tips."
 source_url: "https://www.antalya.bel.tr/tr/plajlar-ve-koylar"
 source_urls:
+  - "https://www.akdenizgercek.com.tr/antalya/antalyada-tunektepe-teleferigi-ne-zaman-acilacak/326825"
   - "https://www.antalya.bel.tr/tr/plajlar-ve-koylar"
   - "https://mavibayrak.org.tr/english/city.aspx?il_refno=7"
   - "https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1389"
@@ -49,7 +50,7 @@ Start at the city end and walk west, with the mountains filling the far end of t
 
 ### What about the Tünektepe cable car?
 
-Our [Crowne Plaza page](/hotels/crowne-plaza-antalya/) notes that the Tünektepe cable car is next door to the hotel. On 12 December we found no official page with current hours or fares: the metropolitan municipality's page for it returned an error. Ask at your hotel first.
+It's closed. The cable car beside the [Crowne Plaza](/hotels/crowne-plaza-antalya/) has not run since a cabin accident on 12 April 2024. A local paper, Akdeniz Gerçek, reported on 29 April 2025 that the ropes and cabins had been taken down and that a new system is planned for 2027. We found no official reopening notice on 22 December 2026, so don't plan around it.
 
 ## 2. Swim at a Blue Flag beach
 

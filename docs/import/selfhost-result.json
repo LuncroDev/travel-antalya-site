@@ -1052,8 +1052,7 @@
    "/images/uploads/venue-rixos-beldibi-1.jpg",
    "/images/uploads/venue-rixos-beldibi-2.jpg",
    "/images/uploads/venue-rixos-beldibi-3.webp",
-   "/images/uploads/venue-rixos-beldibi-4.webp",
-   "/images/uploads/venue-rixos-beldibi-5.webp"
+   "/images/uploads/venue-rixos-beldibi-4.webp"
   ],
   "errors": []
  },
@@ -1063,18 +1062,7 @@
    "/images/uploads/venue-gardenia-hotel-kas-1.jpg",
    "/images/uploads/venue-gardenia-hotel-kas-2.jpg",
    "/images/uploads/venue-gardenia-hotel-kas-3.jpg",
-   "/images/uploads/venue-gardenia-hotel-kas-4.jpg",
-   "/images/uploads/venue-gardenia-hotel-kas-5.jpg"
-  ],
-  "errors": []
- },
- "restaurants/sisu-vegan-kitchen-meltem": {
-  "page": "https://www.sisukitchentr.com/en",
-  "saved": [
-   "/images/uploads/venue-sisu-vegan-kitchen-meltem-1.jpg",
-   "/images/uploads/venue-sisu-vegan-kitchen-meltem-2.webp",
-   "/images/uploads/venue-sisu-vegan-kitchen-meltem-3.webp",
-   "/images/uploads/venue-sisu-vegan-kitchen-meltem-4.png"
+   "/images/uploads/venue-gardenia-hotel-kas-4.jpg"
   ],
   "errors": []
  },
@@ -1082,17 +1070,7 @@
   "page": "https://gaiyasvegan.com/ziyaret",
   "saved": [
    "/images/uploads/venue-gaiyas-vegan-house-konyaalti-1.webp",
-   "/images/uploads/venue-gaiyas-vegan-house-konyaalti-2.webp",
-   "/images/uploads/venue-gaiyas-vegan-house-konyaalti-3.jpg",
-   "/images/uploads/venue-gaiyas-vegan-house-konyaalti-4.jpg",
-   "/images/uploads/venue-gaiyas-vegan-house-konyaalti-5.jpg"
-  ],
-  "errors": []
- },
- "blog/antalya-to-cappadocia": {
-  "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg",
-  "saved": [
-   "/images/uploads/venue-antalya-to-cappadocia-1.jpg"
+   "/images/uploads/venue-gaiyas-vegan-house-konyaalti-2.webp"
   ],
   "errors": []
  }

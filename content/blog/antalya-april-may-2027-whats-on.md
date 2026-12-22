@@ -35,6 +35,7 @@ April and May are when Antalya wakes up. The resorts reopen, the ruins switch to
 | 29 Apr – 2 May | Turkish Airlines Open, DP World Tour golf | National Golf Club, Belek |
 | Fri 30 Apr | Two plays: *Bremen Mızıkacıları* and [*Ayı*](/events/ayi-2027-04-30-konyaalti/) | Nazım Hikmet centre |
 | Sat 1 May | Labour Day, a public holiday | Nationwide |
+| Sat 1 May | [Bremen Mızıkacıları](/events/bremen-mizikacilari-2027-05-01-alanya/), a children's play (16:00) | Alanya Kültür Merkezi |
 | Tue 11 May | [Bir İdam Mahkumunun Son Günü](/events/bir-idam-mahkumunun-son-gunu-2027-03-18-alanya/), Victor Hugo as a one-man show | Nazım Hikmet centre |
 | 15–19 May | Kurban Bayramı (Feast of the Sacrifice): eve on the 15th, holiday 16–19 May | Nationwide |
 

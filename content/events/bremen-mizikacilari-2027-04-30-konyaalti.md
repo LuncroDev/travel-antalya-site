@@ -36,7 +36,7 @@ A donkey, a dog and a rooster have been treated badly by owners who think they'r
 
 The age limit is **2+**, so it's open to toddlers. Biletinial lists no running time, director or cast, so check the length when you book. The listing is in Turkish and mentions no other language.
 
-Can't make Friday? The same production plays the **Alanya Kültür Merkezi** the next day, **Saturday 1 May 2027 at 16:00**, from 448 ₺.
+Can't make Friday? The same production plays the **Alanya Kültür Merkezi** the next day, **Saturday 1 May 2027 at 16:00**, from 448 ₺. Our [Alanya listing](/events/bremen-mizikacilari-2027-05-01-alanya/) has the details for that date.
 
 ## Tickets
 
