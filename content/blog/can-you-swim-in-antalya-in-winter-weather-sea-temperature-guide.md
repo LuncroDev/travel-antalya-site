@@ -51,7 +51,7 @@ The Mediterranean waters around Antalya remain warmer than many other seas, but 
 
 * **December:** 18.8°C (65.8°F), cool but still warmer than many northern seas.
 
-* **January:** 17.7°C (63.9°F), making long swimming sessions uncomfortable for most people without proper preparation.
+* **January:** 17.7°C (63.9°F), making long swimming sessions uncomfortable for most people without proper preparation. More in [Antalya weather in January](/blog/is-january-a-bad-time-to-visit-antalya-weather-explained-honestly/).
 
 * **February:** 16.8°C (62.2°F), suitable only for short dips or for swimmers accustomed to cooler water.
 

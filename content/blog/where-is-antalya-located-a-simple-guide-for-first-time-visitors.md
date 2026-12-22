@@ -1,165 +1,163 @@
 ---
-title: Where Is Antalya Located? A Simple Guide for First-Time Visitors
+title: "Where Is Antalya? Map, Location and How to Get There"
 slug: where-is-antalya-located-a-simple-guide-for-first-time-visitors
 date: '2026-10-22T09:00:00+03:00'
 date_display: 'October 22, 2026'
+last_checked: "2026-12-22"
 category: Travel guide
 featured: false
 seo_title: "Where Is Antalya? Map, Location and How to Get There"
-seo_description: "Antalya is on Turkey's southwest Mediterranean coast, about 700 km south of Istanbul. Where it is on the map, the province and how to get there."
-excerpt: >-
-  Antalya is one of Turkey’s most famous and visited travel destinations,
-  attracting millions of tourists every year with its stunning beaches, rich…
+seo_description: "Antalya is on Türkiye's south-west Mediterranean coast, about 725 km by road from Istanbul. Map, quick facts, distances, airports and how to get there."
+excerpt: "Antalya is on Türkiye's south-west Mediterranean coast, between the sea and the Taurus Mountains. Map, distances, airports and how to get there."
 focus_keyword: where is antalya
 photo_id: commons-gulf-of-antalya
 inline_photos:
   - commons-gulf-of-antalya-2
   - commons-gulf-of-antalya-1
-source_doc: >-
-  https://docs.google.com/document/d/12A10A2fZ6thCEaHDL9v0t3DRlluptKu1K7fl29S00jU/edit
+source_url: "https://en.wikipedia.org/wiki/Antalya"
+source_urls:
+  - "https://en.wikipedia.org/wiki/Antalya"
+  - "https://www.wikiwand.com/en/Antalya_province"
+  - "https://en.wikipedia.org/wiki/Gulf_of_Antalya"
+  - "https://www.ktb.gov.tr/EN-99762/the-mediterranean-region.html"
+  - "https://turkeytravelplanner.com/go/med/Antalya/trans/distances.html"
+  - "https://turkeytravelplanner.com/go/med/Antalya/trans/airport.html"
+  - "https://www.antalya-airport.aero/passengers-visitors/transportation/buses-and-mass-transport"
+  - "https://origin.flypgs.com/en/airports/antalya-airport"
+  - "https://www.turkishairlines.com/en-ro/flights/flights-to-antalya/"
+faq:
+  - q: "Where is Antalya?"
+    a: "Antalya is a city on the Mediterranean coast of Türkiye (Turkey), in the south-west of the country, at about 36.9° N, 30.7° E. It faces the Gulf of Antalya, with the Taurus Mountains behind it, and is the capital of Antalya Province."
+  - q: "What country is Antalya in?"
+    a: "Antalya is in Türkiye, the country also known as Turkey. It is the main city of Türkiye's Mediterranean Region and of Antalya Province."
+  - q: "Is Antalya in Europe or Asia?"
+    a: "Antalya is in Asia. It lies on the Anatolian peninsula, the Asian part of Türkiye, far from the small European part around Istanbul."
+  - q: "How far is Antalya from Istanbul?"
+    a: "About 725 km by road, which takes around 11 hours by car or coach with stops. Most people fly: Istanbul to Antalya is about an hour in the air."
+  - q: "How far is Antalya Airport from the city centre?"
+    a: "About 13 km. The AntRay tram links the airport with the city centre and the intercity bus station, and bus 600 runs between the airport and the bus station about every 30 minutes."
+  - q: "Which sea is Antalya on?"
+    a: "The Mediterranean. The city faces the Gulf of Antalya, a large bay in the eastern Mediterranean, part of the Levantine Sea."
 ---
 {% raw %}
-Antalya is one of Turkey’s most famous and visited travel destinations, attracting millions of tourists every year with its stunning beaches, rich history, and warm Mediterranean climate. For first-time visitors to Turkey, knowing [**where Antalya is located**](https://travel-antalya.com/) is essential for planning a smooth and enjoyable trip. The city lies on the southwestern coast of Turkey, along the beautiful Mediterranean Sea, and is nestled between the Taurus Mountains and the shoreline. This unique location gives Antalya its mild, protected climate, with warm summers, mild winters, and plenty of sunny days. Antalya is not only famous for its beaches and resorts but also for nearby historical and natural attractions, including ancient ruins, waterfalls, and charming old towns. This guide provides all the essential information about Antalya’s location, geography, climate, popular tourist spots, and practical travel tips, explained in simple, easy-to-understand language for travelers visiting Turkey for the first time. By reading this guide, first-time visitors can plan their trip more effectively, enjoy the city’s natural and cultural beauty, and make the most of their time in one of Turkey’s most welcoming and picturesque destinations.
+**Antalya is a city on the Mediterranean coast of Türkiye (Turkey), in the south-west of the country.** It faces the Gulf of Antalya, with the Taurus Mountains rising behind it, at about 36.9° N, 30.7° E. It is the capital of Antalya Province and the main city of Türkiye's Mediterranean Region. Istanbul is about 725 km away by road and about an hour by plane, and Antalya Airport (AYT) is about 13 km from the city centre.
 
-## Where Is Antalya?
+This guide shows Antalya on the map, explains how the city, the province and the "Turkish Riviera" fit together, and gives distances, airports and the easiest ways to get there. We checked the facts on 22 December 2026, using the Ministry of Culture and Tourism, the airport operator, airline pages, Wikipedia and Turkey Travel Planner's distance tables.
 
-Antalya is located in southwestern Turkey, along the beautiful Mediterranean coast, and is the largest city in the Antalya Province. This province stretches along the coast and includes some of the country’s most popular tourist areas, such as Lara, Konyaaltı, and Belek. The city itself lies between the turquoise waters of the Mediterranean Sea and the towering Taurus Mountains, offering a unique mix of stunning beaches, natural scenery, and scenic landscapes. Because of its coastal and mountainous location, Antalya enjoys a mild Mediterranean climate, with hot and sunny summers, warm and pleasant springs and autumns, and mild winters. This favorable climate makes the city an ideal destination for travelers seeking sun, sea, and outdoor activities almost all year round. Understanding where Antalya is located also helps explain why it is one of Turkey’s top choices for beach holidays, cultural and historical trips, family vacations, and adventure tourism. With its combination of natural beauty, historical attractions, modern resorts, and easy accessibility, Antalya continues to be a favorite for visitors from around the world.
+## Antalya on the map
 
-## Geography of Antalya
+<div class="map-embed"><iframe title="Map showing where Antalya is in Türkiye" src="https://www.google.com/maps?q=Antalya,+T%C3%BCrkiye&amp;z=6&amp;output=embed" loading="lazy"></iframe></div>
 
-Antalya’s location is truly unique in Turkey, as the city stretches along the stunning Mediterranean coastline while the Taurus Mountains rise nearby. This combination of sea and mountains gives Antalya its breathtaking landscapes, featuring clear blue waters, long sandy beaches, and lush green hills. The city is made up of several distinct districts, each offering a different experience for travelers. Kaleiçi, the historic old town, sits near the harbor and showcases charming Ottoman-era architecture, narrow streets, and traditional shops. Konyaaltı and Lara are popular for their beautiful beaches, modern resorts, and vibrant seaside activities, while Belek is famous for luxury hotels, world-class golf courses, and high-end leisure facilities. Understanding where Antalya is located within Turkey helps visitors plan their stay according to their interests, whether they want to relax on the beach, explore historical sites, or enjoy adventure and outdoor activities. With its varied districts, natural beauty, and well-developed tourism infrastructure, Antalya provides something for every type of traveler, making it a top destination for holidays in Turkey.
+Zoom out and you will see Antalya roughly halfway along Türkiye's southern coast. The Aegean resorts of Bodrum and Marmaris are to the west, Cyprus lies across the sea to the south-east, and the high Anatolian plateau, with Konya and Cappadocia, lies to the north and north-east beyond the mountains. For places inside the region, open our [interactive map](/map/).
 
-## Why Antalya’s Location Is Ideal for Travelers
+## Antalya quick facts
 
-Advantages of Antalya’s Location
+| | |
+|---|---|
+| Country | Türkiye (Turkey) |
+| Continent | Asia (Anatolia) |
+| Region | Mediterranean Region |
+| Province | Antalya Province (capital: Antalya) |
+| Coordinates | 36.89° N, 30.70° E |
+| Sea | Mediterranean, Gulf of Antalya |
+| Mountains | Taurus Mountains, north and west of the city |
+| Province population | 2,722,103 (2024) |
+| Provincial coastline | about 657 km |
+| Neighbouring provinces | Muğla, Burdur, Isparta, Konya, Karaman, Mersin |
+| Time zone | UTC+3 all year (no clock change) |
+| Main airport | Antalya Airport (AYT), about 13 km from the centre |
 
-**Coastal Access:** Situated on the Mediterranean Sea, Antalya offers easy access to stunning beaches, warm turquoise waters, and a variety of water sports such as swimming, snorkeling, and sailing. Visitors can enjoy both relaxation and adventure along the coastline.
+The population figure is the 2024 count for the province and metropolitan municipality, as given on Wikipedia. The coastline length and the list of neighbouring provinces are from the Antalya Province article.
 
-**Mountain Views:** The nearby Taurus Mountains provide a dramatic backdrop to the city. They are ideal for hiking, nature excursions, and exploring traditional villages, giving travelers a mix of beach and mountain experiences in one trip.
+## Is Antalya in Europe or Asia?
 
-**Mild Weather:** Antalya’s geographic position ensures plenty of sunny days throughout the year, with milder winters compared to inland Turkish cities. This makes it a year-round destination suitable for sightseeing, outdoor activities, and leisure.
+Antalya is in Asia. Türkiye spans two continents, but only a small corner around Istanbul, called Thrace, is in Europe. Everything south and east of the Bosphorus, including Antalya, is on the Anatolian peninsula, which is part of Asia. Our article [is Antalya in Europe or Asia?](/blog/is-antalya-in-europe-or-asia-geography-explained/) explains the geography in more detail.
 
-**Transport Connectivity:** Antalya is well-connected to major Turkish cities like Istanbul, Ankara, and Izmir by air, road, and rail. Its international airport offers direct flights from Europe, Asia, and the Middle East, making it easy for travelers to reach the city conveniently.
+## Antalya city, the province and the Turkish Riviera
 
-**Traveler Insight:** Understanding where Antalya is located helps visitors plan trips efficiently, combining natural beauty, outdoor adventures, and seamless travel options into one memorable experience.
+"Antalya" can mean three different things, and it helps to know which one a hotel or tour means.
 
-## Antalya on the Map
+- **Antalya city.** A large modern city with an old walled centre, [Kaleiçi](/things-to-do/kaleici-old-town/), above a Roman harbour. The Ministry of Culture and Tourism describes it as lying at the foot of a mountain range, with [Konyaaltı Beach](/things-to-do/konyaalti-beach/) to the west and [Lara Beach](/things-to-do/lara-beach/) to the east.
+- **Antalya Province.** The wider administrative area, with a long coastline from the border with Muğla in the west to Gazipaşa in the east. Its districts include [Kemer](/destinations/kemer/), [Serik](/destinations/serik/) (which includes Belek), [Manavgat](/destinations/manavgat/) (which includes Side), [Alanya](/destinations/alanya/) and [Kaş](/destinations/kas/). See all of them on our [destinations](/destinations/) page.
+- **The Turkish Riviera.** A holiday name for this coast. The resorts around the Gulf of Antalya are often sold under it, so a "Riviera" package may put you in Belek, Side or Kemer rather than in the city.
 
-For first-time visitors, seeing Antalya on the map helps plan the trip better. Antalya is situated on the southwestern coast of Turkey along the Mediterranean Sea, with the Taurus Mountains to the north. This strategic location provides both coastal beauty and mountainous landscapes in proximity.
+When an offer says "Antalya", check the exact town. Belek is about 30 km east of the city, while Kaş is about three hours' drive west.
 
-* **Distance from Istanbul:** Approximately 700 km (435 miles) south, which is usually about 1 hour by plane or a 12-hour drive.
+## How far is Antalya from other places?
 
-* **Distance from Ankara:** Around 500 km (310 miles) southwest, accessible by plane, bus, or car.
+Road distances and typical travel times from Antalya city, from Turkey Travel Planner's tables. Times are averages for car and coach travel, including short rest stops.
 
-* **Distance from Europe:** Many European cities have direct flights to Antalya, making the city very convenient for international travelers.
+| From Antalya to | Distance by road | Typical time |
+|---|---|---|
+| Istanbul | 725 km (451 mi) | about 11 hours |
+| Ankara | 550 km (342 mi) | about 8 hours |
+| İzmir | 445 km (277 mi) | about 6.5 hours |
+| Cappadocia (Ürgüp) | 615 km (382 mi) | about 8.5 hours |
+| Konya | 350 km (218 mi) | about 6 hours |
+| Pamukkale | 240 km (149 mi) | about 4 hours |
+| Fethiye (coast road) | 295 km (183 mi) | about 6 hours |
+| Kaş | 185 km (115 mi) | about 3 hours |
+| Alanya | 115 km (72 mi) | about 2 hours |
+| Side | 65 km (40 mi) | about 1 hour |
+| Kemer | 35 km (22 mi) | about 40 minutes |
 
-**Traveler Insight:** Understanding where Antalya is on the map helps visitors plan flight tickets, road trips, sightseeing routes, and daily itineraries more efficiently. It also highlights how the city combines coastal charm with easy access to mountains and surrounding attractions.
+Flying is much quicker for the long distances. Pegasus puts the Istanbul to Antalya flight at about an hour, and Turkish Airlines flies the route from Istanbul too. Ideas for combining places are in our [Lycian coast road trip](/blog/lycian-coast-road-trip-three-days/) and [winter day trips from Antalya](/blog/winter-day-trips-from-antalya/).
 
-## Climate and Weather in Antalya
+## Which airport is closest to Antalya?
 
-Antalya’s position on the southwestern Mediterranean coast greatly affects its climate. The city experiences a classic Mediterranean climate, with hot, dry summers and mild, wetter winters, making it attractive for visitors year-round.
+Three airports serve the coast, and the right one depends on where you are staying.
 
-**Summer (June to August):** Daytime temperatures range from 30°C to 36°C (86–97°F), ideal for beach holidays, swimming, and water sports. Evenings remain warm, perfect for seaside walks and outdoor dining.
+1. **Antalya Airport (AYT)** is the main one, about 13 km north-east of the city centre. It handles almost all international holiday flights for the city, Lara, Belek, Side and Kemer. Our [Antalya Airport terminals guide](/blog/antalya-airport-terminals-guide/) explains which terminal you will use.
+2. **Gazipaşa–Alanya Airport (GZP)** is far to the east, near Gazipaşa, and is closer for Alanya and Mahmutlar. See our [Gazipaşa–Alanya Airport guide](/blog/gazipasa-alanya-airport-guide/).
+3. **Dalaman Airport** is in Muğla Province, west of Antalya Province, and is sometimes the better choice for Kaş and Kalkan. Our [airport transfer guide](/blog/antalya-airport-transfers-belek-side-kemer-kas/) compares the options.
 
-**Spring (March to May):** Temperatures rise gradually from 18°C to 25°C (64–77°F). Spring is excellent for sightseeing, exploring historical sites, and nature walks, with blooming flowers and lush landscapes.
+## Getting from Antalya Airport to the city
 
-**Autumn (September to November):** Warm and pleasant, with temperatures between 20°C and 28°C (68–82°F). Early autumn allows swimming and beach activities, while later months are ideal for cultural tours and peaceful city exploration.
+- **Tram.** The AntRay light rail line runs from the airport through the city centre (Meydan) to the intercity bus station and Fatih, according to the airport operator. Third-party timetables put the airport to Meydan ride at about 22 minutes. For Kaleiçi, get off at İsmetpaşa, by Hadrian's Gate. Details are in our [Antalya tram guide](/blog/antalya-tram-guide/).
+- **Bus.** Bus 600 runs between the airport and the intercity bus station (Otogar) about every 30 minutes, says Pegasus. The Otogar is 4 km north of the city centre, according to the airport operator.
+- **Taxi.** Turkish Airlines gives about 20 minutes to the centre by taxi. Agree the route at the rank.
+- **Paying.** Buses and trams take an AntalyaKart or a contactless bank card; see the [AntalyaKart guide](/blog/antalyakart-guide/).
 
-**Winter (December to February):** Mild temperatures of 10°C to 18°C (50–64°F) make Antalya suitable for cultural visits, sightseeing, and coastal walks. Rain is more frequent, but snow is rare.
+For the resorts, a hotel transfer or a taxi is usually easier. Everything else, from flights to driving, is in [how to get to Antalya](/blog/how-to-get-to-antalya-flights-airport-transport-options/).
 
-Knowing [**where Antalya is**](https://travel-antalya.com/), and its climate, helps visitors pack appropriately and choose the best season for their trip.
+## Why Antalya's location matters for your trip
 
-## How to Reach Antalya
+Antalya's position explains most of what visitors love about it.
 
-Antalya’s location provides multiple convenient ways to reach the city:
+- **Sea and mountains together.** The Taurus Mountains rise straight behind the coast. In one day you can visit [Düden Waterfalls](/things-to-do/duden-waterfalls/), climb to [Termessos](/things-to-do/termessos/) and be back on the beach for sunset.
+- **A southern climate.** Being on the south coast, sheltered by mountains, gives Antalya long, hot summers and mild winters. In July the average high is 34°C; in January it is 15°C. See [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) and our guide to [Antalya weather in January](/blog/is-january-a-bad-time-to-visit-antalya-weather-explained-honestly/).
+- **Ancient sites on the coastal plain.** The ministry notes that [Perge](/things-to-do/perge-ancient-city/), [Aspendos](/things-to-do/aspendos-theatre/) and [Side](/things-to-do/side-ancient-city/) lie on the plain east of the city, which makes them easy day trips.
 
-* **By Air:** Antalya International Airport is the main gateway for both international and domestic travelers. Many European cities, Middle Eastern destinations, and major Turkish cities like Istanbul, Ankara, and Izmir offer direct flights, making it easy and quick to reach Antalya.
+## Where to stay, based on location
 
-* **By Road:** The city is well-connected through modern highways and intercity buses. Travelers can drive or take buses from Istanbul, Ankara, Izmir, and other regions, enjoying comfortable and scenic road trips along the way.
+- **In the city:** [Kaleiçi hotels](/blog/kaleici-hotels-where-to-stay-old-town/) for the old town atmosphere, or Konyaaltı and Lara for the beach with the city close by.
+- **On the coast:** Belek for golf and big resorts, Kemer for pine forests and mountains by the sea, Side for ruins and sandy beaches.
 
-* **By Sea:** While Antalya is not a major cruise hub, some Mediterranean cruises include stops at Antalya’s port, offering a unique way to arrive by sea.
+Our guide to [where to stay in Antalya](/blog/where-to-stay-in-antalya-best-areas-for-different-travelers/) compares the areas, and you can browse all [hotels](/hotels/).
 
-Understanding where Antalya is in relation to major transport hubs helps first-time visitors plan their travel efficiently and choose the most convenient route.
+## Frequently asked questions
 
-## Nearby Attractions and Travel Opportunities
+### Where is Antalya?
 
-Antalya’s location makes it an ideal base for exploring a variety of nearby attractions.
+Antalya is a city on the Mediterranean coast of Türkiye (Turkey), in the south-west of the country, at about 36.9° N, 30.7° E. It faces the Gulf of Antalya, with the Taurus Mountains behind it, and is the capital of Antalya Province.
 
-**Historical Sites:** Ancient ruins like Perge, Aspendos, and Termessos are just 1–2 hours from the city. These sites offer a fascinating glimpse into Turkey’s rich history and are easily accessible for day trips.
+### What country is Antalya in?
 
-**Beaches:** Stunning beaches such as Lara Beach, Konyaaltı Beach, and Olympos Beach are within a short drive. Visitors can enjoy sunbathing, swimming, or peaceful walks along the coastline without traveling far.
+Antalya is in Türkiye, the country also known as Turkey. It is the main city of Türkiye's Mediterranean Region and of Antalya Province. There is more on the country in [what country is Antalya in?](/blog/what-country-is-antalya-in-and-why-its-so-popular/)
 
-**Nature and Mountains:** The nearby Taurus Mountains are perfect for hiking, exploring waterfalls, and visiting traditional villages. The natural scenery adds variety for travelers who enjoy outdoor adventures.
+### Is Antalya in Europe or Asia?
 
-**Adventure Activities:** Antalya’s mix of coast and mountains allows for exciting activities like paragliding, rafting, and boat trips, catering to thrill-seekers and nature lovers alike.
+Antalya is in Asia. It lies on the Anatolian peninsula, the Asian part of Türkiye, far from the small European part around Istanbul.
 
-Knowing where Antalya is located helps travelers plan their day trips and activities efficiently, ensuring they can enjoy the best of history, nature, and adventure in the region.
+### How far is Antalya from Istanbul?
 
-## Culture and Local Life in Antalya
+About 725 km by road, which takes around 11 hours by car or coach with stops. Most people fly: Istanbul to Antalya is about an hour in the air.
 
-Antalya’s location along the Mediterranean has shaped a unique blend of modern lifestyle and traditional Turkish culture, offering visitors a rich and authentic experience.
+### How far is Antalya Airport from the city centre?
 
-**Local Cuisine:** The city is famous for fresh seafood, savory kebabs, meze platters, and aromatic Turkish tea. Restaurants and local eateries provide an opportunity to taste flavors influenced by both the coast and the surrounding countryside.
+About 13 km. The AntRay tram links the airport with the city centre and the intercity bus station, and bus 600 runs between the airport and the bus station about every 30 minutes.
 
-**Festivals and Events:** Antalya hosts numerous cultural and music festivals, particularly in summer. These events celebrate local traditions, music, and arts, giving visitors a lively insight into the city’s vibrant culture.
+### Which sea is Antalya on?
 
-**Friendly Locals:** Hospitality is an important part of Turkish culture. Visitors often find locals warm, welcoming, and eager to share their traditions, which enhances the overall travel experience.
-
-Understanding where Antalya is located also helps travelers appreciate its cultural mix. Coastal trade, historical influences, and tourism have all contributed to a city that balances tradition with modern life, making Antalya a fascinating place to explore.
-
-## Accommodation in Antalya
-
-Antalya’s coastal location provides a wide range of accommodation options suitable for every type of traveler.
-
-**Luxury Resorts:** Areas like Lara and Belek are famous for large all-inclusive resorts, often with private beaches, pools, and full-service amenities. These are ideal for visitors seeking comfort, relaxation, and seaside luxury.
-
-**Mid-Range Hotels:** Konyaaltı is known for good mid-range hotels that are close to both the beach and city attractions. Guests can enjoy convenient access to restaurants, shopping, and local sightseeing without paying premium prices.
-
-**Boutique and Budget Stays:** The historic districts of Kaleiçi and the old town offer boutique hotels, guesthouses, and budget-friendly options. These accommodations let first-time visitors experience the charm of Antalya’s culture, narrow streets, and historic architecture.
-
-By understanding where Antalya is located in relation to beaches, old towns, and the airport, travelers can choose accommodation that saves time and enhances their overall experience.
-
-## Packing Tips for Antalya
-
-Your packing list should match Antalya’s climate, seasons, and geography to ensure a comfortable trip.
-
-* **Summer:** Bring light and breathable clothing, swimwear, sandals, sunscreen, hats, and sunglasses. The hot, dry weather and sunny beaches make sun protection essential.
-
-* **Spring and Autumn:** Layered clothing is best, along with light jackets or sweaters for cooler mornings and evenings. Comfortable walking shoes are recommended for sightseeing, hiking, and exploring the old town.
-
-* **Winter:** Pack sweaters, long pants or jeans, and a waterproof jacket or umbrella for occasional rain. Even in mild winter temperatures, layering helps you stay comfortable during city walks or nature excursions.
-
-By understanding where Antalya is located and its seasonal weather patterns, you can pack smartly and enjoy your trip comfortably in any season.
-
-## Safety and Travel Tips
-
-Antalya is generally considered a safe destination for tourists. Still, taking simple precautions can make your trip more comfortable and worry-free:
-
-* **Keep Valuables Secure:** In crowded markets, bus stations, or tourist attractions, keep your belongings safe and avoid displaying expensive items.
-
-* **Dress Appropriately:** When visiting mosques or religious sites, dress modestly to show respect for local customs.
-
-* **Water and Food Safety:** Tap water is generally safe, but some travelers prefer bottled water. Enjoy local cuisine at reputable restaurants to avoid any issues.
-
-* **Respect Local Culture:** Be mindful of Turkish traditions, greetings, and public behavior to ensure a positive experience.
-
-By understanding where Antalya is located and its local lifestyle, first-time travelers can enjoy the city safely and avoid common mistakes while experiencing its rich culture and hospitality.
-
-## Estimated Travel Expenses
-
-Antalya is generally more affordable than many European beach destinations, making it suitable for all types of travelers.
-
-**Accommodation:** The city offers options for every budget. Visitors can choose from budget hotels, comfortable mid-range hotels, or luxury resorts with private beaches and all-inclusive services.
-
-**Food and Dining:** Eating out is economical. Local restaurants and street food stalls serve delicious Turkish meals at low prices, while tourist-oriented restaurants are slightly more expensive but still reasonable.
-
-**Transport:** Getting around Antalya is easy and cost-effective. Public buses, trams, and shuttles are cheap, and taxis or car rentals are fairly priced for flexibility and convenience.
-
-**Attractions and Activities:** Many of Antalya’s beaches, parks, and old town areas are free to visit. Historical sites and museums charge low entry fees, allowing travelers to enjoy culture and history without spending much.
-
-Overall, whether you are on a budget, prefer mid-range comfort, or want a luxury holiday, Antalya provides excellent value for money while offering rich experiences and beautiful surroundings.
-
-## Conclusion
-
-For first-time visitors, knowing [**where Antalya is located**](https://travel-antalya.com/) is essential for planning a smooth and enjoyable trip. The city sits on Turkey’s southwestern Mediterranean coast, perfectly positioned between the sparkling sea and the Taurus Mountains, which gives it a unique combination of stunning beaches, mild weather, rich history, and modern resorts. Antalya offers a wide range of experiences, from exploring ancient ruins and historical sites to enjoying natural attractions like waterfalls, mountains, and pristine beaches. Visitors can also savor delicious local cuisine, experience Turkish culture, and participate in various outdoor and leisure activities. Understanding the city’s geography, climate, transportation options, and local customs helps ensure a safe, comfortable, and memorable trip. With proper preparation, Antalya becomes more than just a holiday destination; it is a place where travelers can enjoy nature, history, modern comforts, and genuine Turkish hospitality all in one visit, making it a truly unforgettable experience for families, couples, and solo travelers alike.
+The Mediterranean. The city faces the Gulf of Antalya, a large bay in the eastern Mediterranean, part of the Levantine Sea.
 {% endraw %}

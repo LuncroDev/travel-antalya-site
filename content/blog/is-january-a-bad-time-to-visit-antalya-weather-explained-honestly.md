@@ -1,102 +1,169 @@
 ---
-title: Is January a Bad Time to Visit Antalya? Weather Explained Honestly
+title: "Antalya Weather in January: Temperatures, Rain, Sea and What to Do"
 slug: is-january-a-bad-time-to-visit-antalya-weather-explained-honestly
 date: '2026-10-13T09:00:00+03:00'
 date_display: 'October 13, 2026'
+last_checked: "2026-12-22"
 category: Weather
 featured: false
-seo_title: "Antalya Weather in January: Temps, Rain, Sea and Snow"
-seo_description: "Antalya in January is mild but wet: highs of about 15°C, lows near 6°C, rain on about 12 days and a 17°C sea. Snow is very rare. What to do and pack."
-excerpt: "Antalya in January is mild but wet: highs of about 15°C, lows near 6°C, rain on about 12 days, a 17°C sea and very rare snow in the city."
+seo_title: "Antalya Weather in January: Temps, Rain, Sea, What to Wear"
+seo_description: "Antalya weather in January: highs of 15°C, lows of 6°C, rain on about 12 days, 5 hours of sun and a 17°C sea. What to wear and do, from official data."
+excerpt: "Antalya in January: highs of 15°C, lows of 6°C, rain on about 12 days, a sea near 17°C and very rare snow in the city. What to wear, pack and do."
 focus_keyword: antalya weather january
 photo_id: commons-antalya-saat-kulesi
 inline_photos:
   - commons-clock-tower-antalya
   - commons-antalya-clock-tower-in-2015-06
-source_doc: >-
-  https://docs.google.com/document/d/1FYxuCqrurW5y7sfKpAKbCBS3Yb1XfUzK0fYE135qvtM/edit
+source_url: "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+source_urls:
+  - "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+  - "https://mgm.gov.tr/FILES/resmi-istatistikler/denizSuyu/2025-Akdeniz.pdf"
+  - "https://www.turkiye.gov.tr/deniz-suyu-sicakliklari"
+  - "https://seatemperature.net/monthly/antalya-antalya-turkey-sea-temperature-in-january-4971"
+faq:
+  - q: "Is Antalya warm in January?"
+    a: "Mild rather than warm. Turkey's weather service (MGM) gives an average January high of 15.0°C (59°F) and a low of 6.1°C (43°F). Sunny afternoons feel pleasant in a light jacket, but evenings are cool."
+  - q: "How cold does Antalya get in January?"
+    a: "The average night-time low is about 6°C (43°F). The coldest January temperature MGM has recorded in Antalya since 1930 is −4.3°C (24°F), so frost can happen but is unusual."
+  - q: "Does it snow in Antalya in January?"
+    a: "Snow in the city itself is very rare. It falls on the Taurus Mountains behind the city, and the Saklıkent ski area, about 50 km west of the centre at 2,000–2,400 m, opens when there is enough snow."
+  - q: "How many rainy days does Antalya have in January?"
+    a: "About 12, with an average of 225.5 mm of rain for the month. Only December is wetter. Rain usually comes in heavy spells with dry, bright days in between."
+  - q: "Can you swim in the sea in Antalya in January?"
+    a: "Only for a short, cold dip. MGM's long-term January average for Turkey's Mediterranean coast is 16.7°C (62°F); recent Januaries off Antalya have often been a couple of degrees warmer. Most visitors use heated indoor pools instead."
+  - q: "What should I wear in Antalya in January?"
+    a: "Layers: T-shirts or long-sleeved tops for the day, a jumper or fleece, a waterproof jacket, long trousers and closed, water-resistant shoes. A warm coat is only needed for the mountains or late evenings."
 ---
 {% raw %}
-January is Antalya's coldest and one of its wettest months, but it is mild by European standards. Turkey's weather service puts the average high at about 15°C and the low at about 6°C, with rain on about 12 days, around 5 hours of sunshine a day and a sea near 17°C. Snow in the city itself is very rare.
+**Antalya weather in January is mild but wet.** It is the city's coldest month, yet daytime highs still average 15°C (59°F) and nights about 6°C (43°F). Expect rain on about 12 days, around 5 hours of sunshine a day and a sea of roughly 17°C (62°F). Snow in the city is very rare. It is not a beach month, but it is a good one for Kaleiçi, Roman ruins, waterfalls in full flow and quiet days out without crowds.
 
-This is our detailed guide to Antalya in January. For average temperatures, rain and sea temperature in every month, see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/); the months either side are [December](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/) and [February](/blog/what-is-antalya-weather-really-like-in-february/).
+All the climate figures on this page come from the Turkish State Meteorological Service (MGM), which has kept records at its Antalya station since 1930, and from MGM's sea temperature statistics. We checked them on 22 December 2026. For every other month, see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/); the months either side are [December](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/) and [February](/blog/what-is-antalya-weather-really-like-in-february/).
 
-In this detailed guide, we will explain [**Antalya weather in January**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) honestly. We will talk about temperature, rain, sunshine, sea conditions, outdoor activities, sightseeing, crowds, costs, and what kind of travelers will enjoy January the most. By the end, you will clearly know whether January is a bad time or a hidden gem for visiting Antalya.
+## Antalya weather in January at a glance
 
-## Understanding Antalya’s Winter Climate
+| | January average |
+|---|---|
+| Daytime high | 15.0°C (59°F) |
+| Night-time low | 6.1°C (43°F) |
+| Average temperature | 10.1°C (50°F) |
+| Rainy days | about 12 |
+| Total rain | 225.5 mm (8.9 in) |
+| Sunshine | 4.9 hours a day |
+| Daylight | about 9 h 40 m to 10 h |
+| Sea temperature | about 17°C (62°F) |
+| Warmest on record | 23.9°C (75°F) |
+| Coldest on record | −4.3°C (24°F) |
 
-Antalya has a Mediterranean climate, meaning summers are hot while winters are mild and comfortable. Unlike many European cities, Antalya does not experience harsh winter conditions. Snow is extremely rare in the city center, and freezing temperatures are uncommon. January falls in the heart of winter, but winter in Antalya is gentle rather than severe. The weather is generally cool, calm, and sometimes rainy, making it very different from the cold winters of Northern Europe or Eastern Turkey. One reason for this mild climate is the Taurus Mountains behind the city, which help protect Antalya from strong winds and extreme cold. Thanks to this natural barrier, Antalya weather in January remains stable and easy to handle, especially for travelers who prefer relaxed sightseeing and a peaceful travel experience without extreme winter weather.
+Air temperatures, rain and sunshine are MGM's long-term averages for Antalya (1930–2025). The sea figure is MGM's long-term January average for Turkey's Mediterranean coast (1970–2025). Daylight is from our [sunrise and sunset guide](/blog/sunrise-sunset-daylight-hours-antalya/). These are averages: one January week can be sunny and 18°C, the next grey and wet.
 
-## January Temperature Overview in Antalya
+## Is Antalya warm in January?
 
-January is often a concern for travelers who are unsure about winter weather, but Antalya remains relatively mild compared to many European destinations. The temperatures are cool yet comfortable, making it a pleasant time for sightseeing and outdoor exploration without the intense heat of summer.  
-Average conditions in January include:
+Warm is the wrong word; mild is the right one. A typical January day reaches about 15°C in the early afternoon. In sunshine and out of the wind, that is comfortable for a long walk around [Kaleiçi](/things-to-do/kaleici-old-town/) in a light jacket. Once the sun goes down, the temperature drops quickly towards 6–8°C, and a damp evening by the harbour feels colder than the number suggests.
 
-* **Daytime** temperatures between 10°C and 15°C
+The coldest January night MGM has recorded in Antalya is −4.3°C, and the warmest January day is 23.9°C. Both are extremes. Most days sit between 10°C and 16°C in the daytime, and frost on the coast is unusual.
 
-* **Nighttime** and early morning temperatures around 5°C to 8°C
+Higher up it is a different picture. Antalya sits at the foot of the Taurus Mountains, which are colder and catch snow in winter, which is why the [Saklıkent ski area](/blog/saklikent-ski-day-trip-from-antalya/), about an hour from the city, can open in January.
 
-* Rare chances of **freezing** temperatures
+## Rain in Antalya in January
 
-* **Mild sunshine** during the day, which can make afternoons feel warmer
+January is the second-wettest month of the year in Antalya, after December. MGM's averages give 225.5 mm of rain on about 12 days. To put that in context, Antalya gets about 1,030 mm in a whole year, and roughly three quarters of it falls between November and February. July and August get about 5 mm each.
 
-* **Cooler evenings**, especially near the coastline
+What this means for a trip:
 
-These conditions are ideal for walking, visiting historical sites, and exploring the city at a relaxed pace. While warm layers are recommended for evenings, heavy winter clothing is usually not needed. Overall, Antalya weather in January is cool but enjoyable, especially for travelers who prefer mild temperatures over hot and humid weather.
+- **Rain comes in spells.** A wet front can bring a day or two of heavy rain and wind, followed by clear, bright days. It rarely drizzles all week.
+- **Have a plan B.** Keep an indoor option for wet days, such as the museums in our [rainy day guide](/blog/antalya-museums-rainy-day/) or a hotel with a spa.
+- **Check the forecast, not the average.** For the next few days, see [Antalya weather today](/blog/current-antalya-weather-in-turkey/).
+- **Waterfalls are at their best.** Winter rain fills the rivers, so [Düden Waterfalls](/things-to-do/duden-waterfalls/) and [Kurşunlu Waterfall](/things-to-do/kursunlu-waterfall-nature-park/) are far fuller than in summer.
 
-## Daytime Weather: Calm and Comfortable
+## Sunshine and daylight in January
 
-January days in Antalya are generally calm, mild, and comfortable. While temperatures are cooler than in spring or summer, the weather is far from harsh. The sun often appears during the day, adding warmth and light to the city and making outdoor activities enjoyable. This gentle daytime climate is perfect for sightseeing—you can stroll through Kaleiçi (Old Town), visit ancient ruins like Perge and Aspendos, or explore bustling local markets without the intensity of summer heat. Many travelers find January ideal for slow-paced travel, photography, and fully immersing themselves in Antalya’s culture. Unlike in the hotter months, there’s no need to rush indoors to escape the sun, allowing you to spend long, relaxed hours outside, soaking up the city’s beauty at your own pace.
+Antalya averages 4.9 hours of sunshine a day in January, about the same as December (4.8) and less than half of July (11.7). On a clear day the light is low and soft, which is good for photography in the old town and at the ruins.
 
-## Evening and Night Weather
+The days are short. Sunrise is around 08:10 all month, and sunset moves from about 17:50 on 1 January to about 18:03 by mid-month, giving just under 10 hours of daylight. Plan mountain drives and ruins such as [Termessos](/things-to-do/termessos/) for the morning, and leave the evening for dinner in the city.
 
-Evenings in Antalya during January are cool, calm, and peaceful. After sunset, temperatures drop, and the air can feel crisp, especially along the coastline. Many restaurants, cafes, and hotels provide warm and cozy indoor spaces, making evenings enjoyable even in the cooler weather. A light jacket, sweater, or coat is usually sufficient for nighttime walks. Although outdoor nightlife is quieter than in summer, numerous cafes and restaurants stay open, giving travelers the chance to enjoy relaxed, authentic local experiences. These serene evenings are ideal for peaceful strolls along the marina or through the old town, quiet dinners, and simply soaking in Antalya’s winter charm without the crowds.
+## Sea temperature and swimming in January
 
-## Rainfall and Weather Patterns in January
+MGM's long-term average sea temperature for Turkey's Mediterranean coast in January is 16.7°C (62°F), and February is the coolest month at 16.0°C. Recent winters have often been warmer than that long-term figure: MGM's live reading at Konyaaltı was 19.2°C on 21 December 2026, and the archive at seatemperature.net shows daily January readings of about 18–21°C off Antalya in 2023–2026.
 
-January is one of the wetter months in Antalya, but rainfall rarely disrupts travel plans. The average monthly rainfall ranges between 180 mm and 220 mm, yet most rain comes in short, occasional showers rather than all-day downpours. You might experience a rainy morning followed by a sunny afternoon, or light showers that last an hour or two. Long, continuous rain is uncommon, so carrying a small umbrella or a waterproof jacket is usually sufficient. The winter rain also enhances Antalya’s natural beauty mountains become greener, waterfalls flow more powerfully, and parks look fresh and vibrant. For nature lovers and photographers, the occasional January shower adds a unique charm to the landscape, creating stunning scenery and photo opportunities.
+Either way, the sea in January is cold for most people. A short dip on a sunny afternoon is possible, and you will see a few locals swimming at [Konyaaltı Beach](/things-to-do/konyaalti-beach/), but beach facilities are mostly closed in winter, so swim only where others are around and the sea is calm. Our guide to [swimming in Antalya in winter](/blog/can-you-swim-in-antalya-in-winter-weather-sea-temperature-guide/) has safety tips. If you want to swim properly, choose one of the [Antalya hotels with heated pools](/blog/antalya-hotels-with-heated-pools-winter/).
 
-## Sunshine and Daylight Hours
+## What to wear in Antalya in January
 
-January days are shorter than in summer, but Antalya still enjoys a fair amount of sunshine. The city typically receives around 5 to 6 hours of sunlight each day, which is more than many European winter destinations. Sunrise comes later in the morning, and sunset arrives earlier in the evening, but the daylight hours are still sufficient for sightseeing and outdoor activities. Planning your trips and excursions around these daylight hours allows you to make the most of your visit. Even on cloudy or partly overcast days, the weather remains mild and comfortable, making it easy for travelers to explore the city, visit historical sites, or enjoy nature without feeling rushed or restricted.
+Pack for a mild, changeable spring rather than for winter:
 
-## Sea Temperature and Swimming in January
+- **Layers:** T-shirts or long-sleeved tops for the day, plus a jumper or fleece you can take off.
+- **A waterproof jacket** with a hood. An umbrella helps in the city, but the wind can make it hard to use on the seafront.
+- **Long trousers** and something warmer for the evenings.
+- **Closed, water-resistant shoes** with grip. Kaleiçi's old stone streets get slippery in the rain, and the ruins are uneven.
+- **A warm coat, hat and gloves** only if you are heading into the mountains or to Saklıkent.
+- **Sunglasses and sunscreen** for bright days, especially at altitude.
 
-One important thing to understand is that January is not a swimming month in Antalya. During this time, the Mediterranean sea cools down to around 16°C to 18°C, which is too chilly for most people to swim comfortably. While a few locals or very brave swimmers may enjoy a quick dip, the majority of tourists will find the water too cold. However, many hotels and resorts provide alternatives such as heated indoor pools, spa facilities, and wellness centers, which are popular during the winter months. Even without swimming, visitors can still enjoy the coastline through leisurely walks, breathtaking sea views, and the fresh, invigorating ocean air. The seaside remains beautiful and relaxing, offering a peaceful winter escape in Antalya.
+There is a fuller packing list, month by month, in [what to wear in Antalya](/blog/what-to-wear-in-antalya-in-different-months-weather-based-guide/).
 
-## Sightseeing and Historical Exploration
+## Things to do in Antalya in January
 
-January is actually one of the best months for sightseeing in Antalya. The cool and gentle weather makes exploring ancient ruins, museums, and old towns much more comfortable compared to the hot summer months. Check the current admission details for Hadrian’s Gate, Perge, Aspendos and Termessos before building an itinerary. Antalya Museum is temporarily closed; see the [current museum access guidance](/things-to-do/antalya-museum/) before planning a visit. The mild temperatures mean you can take your time wandering through historical sites, learning about the city’s rich past, and appreciating the architecture without feeling exhausted. Photography is especially enjoyable in January, as the soft winter sunlight and the fresh green landscapes after rainfall create beautiful, scenic views that are perfect for capturing memories.
+January suits sightseeing much better than summer does. You can walk around a Roman theatre at midday without heatstroke, and you will often have it almost to yourself.
 
-## Outdoor Activities and Nature in January
+- **Kaleiçi and the old harbour.** Walk through [Hadrian's Gate](/things-to-do/gate-of-hadrian/) into the old town, then down to the [old harbour](/things-to-do/antalya-old-harbour/). Our [Kaleiçi walking route](/blog/kaleici-walking-route/) takes a couple of hours.
+- **Ancient cities.** [Perge](/things-to-do/perge-ancient-city/), [Aspendos](/things-to-do/aspendos-theatre/), [Side](/things-to-do/side-ancient-city/) and Termessos are all within reach as day trips. Check opening hours before you go, as winter hours are shorter. The main Antalya Museum is temporarily closed; see our [Antalya Museum page](/things-to-do/antalya-museum/) for the latest.
+- **Waterfalls.** Düden and Kurşunlu are at their fullest after winter rain.
+- **Snow and sea in one day.** In a good snow year you can ski at Saklıkent in the morning and walk on the beach in the afternoon.
+- **Golf.** Winter is golf season in Belek; see [winter golf in Antalya](/blog/winter-golf-in-antalya/).
+- **Concerts, theatre and comedy.** The city's halls keep a busy calendar. Our list of [what's on in Antalya in January 2027](/blog/antalya-in-january-2027-whats-on/) has dated events.
+- **Day trips.** For routes that work in winter light, see [winter day trips from Antalya](/blog/winter-day-trips-from-antalya/).
 
-Although swimming and typical beach activities are limited in January, Antalya still offers plenty of enjoyable outdoor experiences. The cooler temperatures make hiking in nearby mountains, exploring national parks, and visiting waterfalls very comfortable. After winter rains, nature looks fresh and vibrant, with green landscapes and flowing streams adding charm to the surroundings. Düden Waterfalls, Kurşunlu Waterfall, and the surrounding forests are especially beautiful in January, offering peaceful spots for walking, photography, or simply enjoying the scenery. Light hiking, city strolls, and exploring local parks are all relaxing activities during this time, making January an excellent month for travelers who appreciate nature and quiet outdoor adventures.
+## Crowds and hotels in January
 
-## Tourist Crowds in January
+January is one of the quietest months of the year on the Antalya coast. Many seaside resorts close for the winter, beach clubs shut, and the hotels that stay open are much less busy. The city itself carries on as normal, because Antalya is a large working city, not just a resort.
 
-One of the biggest advantages of visiting [**Antalya in January**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) is the lack of crowds, making it the quietest month for tourists. Hotels, attractions, and city streets are calm and peaceful, so you rarely have to wait in long lines or deal with crowded beaches and busy tours. This tranquil atmosphere allows travelers to explore the city at a slow, relaxed pace and enjoy a more authentic experience of Antalya. For couples, solo travelers, and older visitors, January provides a stress-free holiday, where sightseeing, dining, and strolling through the old town can be done comfortably and without the rush of peak-season tourism.
+If you stay in the city, you have restaurants, trams and museums on your doorstep. Our [city centre hotels for winter](/blog/antalya-city-centre-hotels-winter/) and the list of [Kemer and Belek hotels open in winter](/blog/kemer-belek-hotels-open-winter-2026-27/) help you find somewhere that is actually open. Travelling with children? See [Antalya with kids in winter](/blog/antalya-with-kids-in-winter-2026-27/).
 
-## Hotel Prices and Travel Costs
+## January compared with December and February
 
-January is one of the most affordable months to visit Antalya. Hotel prices are significantly lower compared to the busy summer season, and flights are often easier on the budget. Many luxury resorts remain open during winter and offer special deals, spa packages, and discounts for longer stays, making it a great choice for travelers seeking comfort at lower costs. Restaurants, cafes, and tour operators also benefit from fewer visitors, often providing more personalized and attentive service. For budget-conscious tourists or those who want a high-quality holiday without the summer prices, January is an ideal time to explore Antalya.
+| | December | January | February |
+|---|---|---|---|
+| Daytime high | 16.7°C | 15.0°C | 15.6°C |
+| Night-time low | 7.7°C | 6.1°C | 6.4°C |
+| Rainy days | 12 | 12 | 10 |
+| Rain | 251 mm | 226 mm | 148 mm |
+| Sunshine | 4.8 h | 4.9 h | 5.7 h |
+| Sea (MGM average) | 18.5°C | 16.7°C | 16.0°C |
 
-## What to Pack for Antalya in January
+December has a warmer sea but more rain. February is a little drier and sunnier, with the coldest sea. January is the coldest of the three on land, by a degree or two. For the year as a whole, see [the best time to visit Antalya](/blog/what-is-the-best-time-to-visit-antalya-for-ideal-weather/) and our [Antalya in winter](/blog/antalya-in-winter/) guide.
 
-Packing wisely is important when visiting Antalya in January. Light layers work best, as daytime temperatures are mild but evenings can be cooler. Bring sweaters, jackets, or a light coat for evenings, and comfortable clothes for walking and sightseeing during the day. Waterproof shoes or a small rain jacket are helpful for occasional showers. There is no need for heavy winter gear like snow boots or thick coats, as the city rarely experiences freezing temperatures or snow. Proper packing ensures you stay comfortable and enjoy all that Antalya has to offer in winter.
+## Is January a good time to visit Antalya?
 
-## Who Should Visit Antalya in January?
+Yes, if you come for the right things. January is a good month if you want:
 
-January in Antalya is ideal for travelers who enjoy a calm and relaxed pace, sightseeing, and cultural experiences. The quiet streets, open historical sites, and peaceful atmosphere make it perfect for budget travelers, retirees, couples, and digital nomads looking for a stress-free getaway. However, those seeking lively beach parties, swimming in the sea, or bustling nightlife may find January too quiet and subdued. Knowing your travel preferences and what kind of holiday experience you enjoy is key to deciding whether January is the right time for your visit to Antalya.
+- sightseeing in Kaleiçi and at the ancient cities without heat or crowds;
+- a city break with mild days, good food and concerts in the evening;
+- winter golf, a spa hotel or a long stay somewhere milder than northern Europe.
 
-## Comparing January with Other Months
+It is the wrong month if you want beach days, sunbathing by the pool or boat trips; for that, look at late May to October. And whatever you plan, leave room for one or two wet days.
 
-Compared to the hot, busy summer months, January in Antalya is much cooler, quieter, and more affordable, making it an appealing option for travelers seeking a peaceful holiday. While it is colder and slightly wetter than spring or autumn, the temperatures remain mild enough for sightseeing, cultural exploration, and outdoor walks. The city is calm, attractions are less crowded, and accommodation and flight prices are significantly lower than in peak season. For those who enjoy slow travel, relaxed exploration, and budget-friendly trips, January provides a unique opportunity to experience Antalya in a calm, authentic, and comfortable way.
+## Frequently asked questions
 
-## Is January Really a Bad Time to Visit Antalya?
+### Is Antalya warm in January?
 
-Honestly, January is not a bad time to visit Antalya—it just offers a different kind of experience. While it is not suitable for typical beach holidays, it is excellent for cultural exploration, sightseeing, and enjoying nature at a relaxed pace. The mild winter weather, calm streets, and lower tourist crowds make it ideal for travelers who appreciate peaceful experiences and slow travel. Understanding Antalya weather in January helps set realistic expectations and allows visitors to make the most of their trip, fully enjoying the city’s history, landscapes, and authentic local atmosphere.
+Mild rather than warm. Turkey's weather service (MGM) gives an average January high of 15.0°C (59°F) and a low of 6.1°C (43°F). Sunny afternoons feel pleasant in a light jacket, but evenings are cool.
 
-## Conclusion
+### How cold does Antalya get in January?
 
-January in Antalya brings mild and comfortable temperatures, calm surroundings, lower travel costs, and a relaxed pace that is perfect for a winter getaway. While swimming and sunbathing are limited due to cooler sea temperatures, this is the best time for sightseeing, leisurely nature walks, and exploring the city’s rich culture and history. Ancient sites, museums, and old towns can be enjoyed without crowds, and the peaceful atmosphere makes every visit more pleasant. The city feels authentic, quiet, and welcoming, offering a chance to experience Antalya at a slower pace. For travelers seeking a serene holiday, beautiful winter scenery, and comfortable weather, [**Antalya in January**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) may pleasantly surprise you in ways that the busy summer months never could.
+The average night-time low is about 6°C (43°F). The coldest January temperature MGM has recorded in Antalya since 1930 is −4.3°C (24°F), so frost can happen but is unusual.
+
+### Does it snow in Antalya in January?
+
+Snow in the city itself is very rare. It falls on the Taurus Mountains behind the city, and the Saklıkent ski area, about 50 km west of the centre at 2,000–2,400 m, opens when there is enough snow.
+
+### How many rainy days does Antalya have in January?
+
+About 12, with an average of 225.5 mm of rain for the month. Only December is wetter. Rain usually comes in heavy spells with dry, bright days in between.
+
+### Can you swim in the sea in Antalya in January?
+
+Only for a short, cold dip. MGM's long-term January average for Turkey's Mediterranean coast is 16.7°C (62°F); recent Januaries off Antalya have often been a couple of degrees warmer. Most visitors use heated indoor pools instead.
+
+### What should I wear in Antalya in January?
+
+Layers: T-shirts or long-sleeved tops for the day, a jumper or fleece, a waterproof jacket, long trousers and closed, water-resistant shoes. A warm coat is only needed for the mountains or late evenings.
 {% endraw %}
