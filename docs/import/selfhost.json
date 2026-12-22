@@ -911,5 +911,50 @@
    "https://www.robinson.com/media/_processed_/2/d/csm_RCNL_Golf_16492_WOL_2cd5093cf0.jpg",
    "https://www.robinson.com/media/_processed_/9/a/csm_RCNL_Golf_16493_WOL_685a67a865.jpg"
   ]
+ },
+ "hotels/rixos-beldibi": {
+  "page": "https://www.rixos.com/hotel-resort/rixos-beldibi-16-land-legends-access",
+  "images": [
+   "https://www.rixos.com/sites/default/files/2025-09/TML_Beldibi_General%20View-2024-1.jpg",
+   "https://www.rixos.com/sites/default/files/2025-09/TML_Beldibi_General%20View_2023_5%20%281%29.jpg",
+   "https://mmf5angy1.twic.pics/sites/default/files/2026-04/TML_Beldibi_General%20View_2023_8%20%281%29%20%281%29.jpg",
+   "https://mmf5angy1.twic.pics/sites/default/files/2026-12/Rixos%20Beldibi_Classic%20Sea%20View%20Room_1.jpg",
+   "https://mmf5angy1.twic.pics/sites/default/files/2026-12/Rixos%20Beldibi%20Deluxe%20Sea%20View%20Room_1.jpg"
+  ]
+ },
+ "hotels/gardenia-hotel-kas": {
+  "page": "https://gardeniahotelkas.com/en/",
+  "images": [
+   "https://gardeniahotelkas.com/ajan360-content/uploads/2021/06/01-junior-suit-terasli-deniz-manzarali.jpg",
+   "https://gardeniahotelkas.com/ajan360-content/uploads/2021/05/deluxe-suite-jakuzili-1.jpg",
+   "https://gardeniahotelkas.com/ajan360-content/uploads/2021/06/01-cift-kisilik-oda-deniz-manzarali.jpg",
+   "https://gardeniahotelkas.com/ajan360-content/uploads/2021/06/01-4-kisilik-oda-balkonlu.jpg",
+   "https://gardeniahotelkas.com/ajan360-content/uploads/2021/05/1E3A3804.jpg"
+  ]
+ },
+ "restaurants/sisu-vegan-kitchen-meltem": {
+  "page": "https://www.sisukitchentr.com/en",
+  "images": [
+   "https://static.wixstatic.com/media/38ee72_fe16606333a54dc890304f04d7dd340b~mv2.jpg",
+   "https://static.wixstatic.com/media/38ee72_e20f641e01f2478e984064bda261fe40~mv2.webp",
+   "https://static.wixstatic.com/media/38ee72_8de67b3d195f46cbbc1414ff6134c73b~mv2.webp",
+   "https://static.wixstatic.com/media/38ee72_d754af9493a247ccbb7139fb7735fe7a~mv2.png"
+  ]
+ },
+ "restaurants/gaiyas-vegan-house-konyaalti": {
+  "page": "https://gaiyasvegan.com/ziyaret",
+  "images": [
+   "https://gaiyasvegan.com/assets/img/gaiyas-entrance-night.webp",
+   "https://gaiyasvegan.com/assets/img/gaiyas-entrance-day.webp",
+   "https://gaiyasvegan.com/uploads/badem-yogurtlu-manti-20260916-131354-9ff282.jpg",
+   "https://gaiyasvegan.com/uploads/vegmacun-2-adet-20260916-130637-1d991d.jpg",
+   "https://gaiyasvegan.com/uploads/falafel-tabagi-20260916-131626-ed5084.jpg"
+  ]
+ },
+ "blog/antalya-to-cappadocia": {
+  "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg",
+  "images": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg/1920px-G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg"
+  ]
  }
 }
