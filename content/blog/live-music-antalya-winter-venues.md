@@ -2,79 +2,145 @@
 title: "Live Music in Antalya This Winter: Venues and What's On"
 slug: "live-music-antalya-winter-venues"
 date: 2026-11-20T09:00:00+03:00
-date_display: "November 20, 2026"
+date_display: "Updated December 22, 2026"
 category: "Practical"
 seo_title: "Live Music in Antalya This Winter: Venues and Tickets"
-seo_description: "Live music in Antalya this winter: The Bar Kaleiçi, Holly Stone, The Sponge, jazz at The 251 Soul and municipal halls, with start times and ticket sites."
-excerpt: "Live music in Antalya this winter: The Bar in Kaleiçi, Holly Stone, The Sponge, jazz at The 251 Soul and municipal halls, with confirmed December dates."
+seo_description: "Live music in Antalya this winter: Holly Stone and The Bar in Kaleiçi, AKM, Türkan Şoray, chamber music at Re22 and the state orchestra, with dates and tickets."
+excerpt: "Live music in Antalya this winter: club gigs in Kaleiçi, concerts at AKM and Türkan Şoray, chamber music at Re22 and orchestra nights, with dates."
 photo_id: "kaleici-marina"
 inline_photos:
   - "commons-antalya-clock-tower-in-2015-06"
   - "kaleici-museum"
 featured: false
-last_checked: "2026-11-20"
-source_url: "https://www.biletix.com/etkinlik/5BHM4/ANTALYA/en/music-chris-potter-trio-27-11-2026-antalya"
-source_urls: ["https://www.biletix.com/etkinlik/5BHM4/ANTALYA/en/music-chris-potter-trio-27-11-2026-antalya", "https://www.biletix.com/mekan/070B6/TURKIYE/en", "https://iticket.com.tr/en/events/all/antalya", "https://biletinial.com/en-tr/venue/antalya-konyaalti-nazim-hikmet-kultur-merkezi", "https://www.hurriyetdailynews.com/antalya-state-symphony-orchestra-opens-season-228035"]
+last_checked: "2026-12-22"
+source_url: "https://www.bubilet.com.tr/antalya/etkinlik/gokhan-turkmen-konseri"
+source_urls: ["https://www.bubilet.com.tr/antalya/etkinlik/gokhan-turkmen-konseri", "https://www.bubilet.com.tr/antalya/etkinlik/paptircem-konseri", "https://iticket.com.tr/en/venues/holly-stone-antalya", "https://www.biletix.com/mekan/070A1/TURKIYE/en", "https://www.biletix.com/mekan/070B6/TURKIYE/en", "https://www.biletix.com/etkinlik/5UCOS/ANTALYA/en/rock-sympho-show-2027-02-02-2027-antalya", "https://biletinial.com/en-tr/music/ozge-arslan-solo-konser", "https://biletinial.com/tr-tr/muzik/antalya", "https://biletinial.com/tr-tr/mekan/re-kultursanat", "https://biletinial.com/tr-tr/mekan/antalya-devlet-senfoni-orkestras%C4%B1", "https://biletinial.com/tr-tr/muzik/yeni-yil-gala-konseri-pop-muzigin-senfonik-bulusmasi", "https://biletinial.com/tr-tr/mekan/antalya-devlet-opera-balesi", "https://biletinial.com/tr-tr/opera-bale/yilbasi-konseri-antalya-dob", "https://biletinial.com/tr-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi", "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?k=A&m=ANTALYA"]
+faq:
+  - q: "Where can I buy tickets for concerts in Antalya?"
+    a: "On the sites the organisers use: Biletinial for the state orchestra, the state opera and ballet and many hall concerts; Biletix for AKM and Türkan Şoray shows; and Bubilet for club gigs at Holly Stone and The Bar. Our event pages name the seller we checked."
+  - q: "Which live music venues in Kaleiçi are open this winter?"
+    a: "On 22 December 2026 Holly Stone Performance Hall had a concert on sale for 25 December and The Bar Kaleiçi one for 20 January 2027. Re22, a concert hall in Kaleiçi's Tuzcular quarter, had chamber concerts on 24 December, 18 January and 21 January."
+  - q: "Are concerts in Antalya in English?"
+    a: "Most headliners in the clubs and big halls are Turkish artists singing in Turkish. Orchestral, chamber and instrumental concerts need no translation."
+  - q: "What time do concerts start?"
+    a: "The club gigs we checked start at 21:00 or 22:00. Hall concerts start at 20:00 or 20:30, and the state orchestra plays Fridays at 20:30."
 ---
-Antalya's concert calendar does not stop when the beach season ends. From late November through the holidays, a handful of clubs and municipal halls book Turkish pop, rock, rap and jazz almost every weekend. This guide covers the venues we have confirmed shows at, with real dates from ticket sellers' pages, and what to expect from the nights. Most headliners are Turkish artists; that matters for what you will get out of a concert, and we say so where it applies.
+Antalya's concert calendar keeps going after the beach season. Through the holidays and into the new year, a couple of clubs in the old town and four or five halls across the city book Turkish pop and rock, chamber music, orchestral nights and tribute shows. This guide to live music in Antalya this winter covers only venues we could confirm today with a concert actually on sale, and lists those dates. Everything was checked on 22 December 2026 on the ticket sellers' pages. Most headliners are Turkish artists, so we say what to expect from each kind of night.
 
 ## How the concert scene works
 
-Three ticket sites cover almost everything: **Biletix**, **Biletinial** and **iTicket**. Event pages usually give the date, venue and start time, and many say whether ID is checked at the door. Evening club shows start late, at 21:00 or 22:00. Municipal halls start at 20:00 or 20:30.
+Three things are worth knowing before you start looking:
 
-Most acts in our listings are Turkish. If you do not speak Turkish you can still enjoy the music, but spoken stand-up and theatre are another matter (see [theatre and comedy for non-Turkish speakers](/blog/antalya-theatre-comedy-non-turkish-speakers/)).
+- **Tickets are sold online.** The state orchestra and the state opera and ballet sell through **Biletinial**. AKM and Türkan Şoray shows appear on **Biletix**. Club gigs in Kaleiçi were on **Bubilet** when we checked. Event pages give the date, venue and start time and usually the house rules.
+- **Club nights start late.** The gigs we checked start at 21:00 or 22:00 and are standing. Hall concerts start at 20:00 or 20:30 and are seated.
+- **Language.** Pop and rock headliners sing in Turkish. If that doesn't appeal, orchestral and chamber concerts are the safe choice; see also [theatre and comedy for non-Turkish speakers](/blog/antalya-theatre-comedy-non-turkish-speakers/).
 
-## The venues
+## Live music in Antalya this winter: the venues
 
-### The Bar Kaleiçi: club nights in the old town
+### Holly Stone Performance Hall, Kaleiçi
 
-The Bar is in [Kaleiçi](/things-to-do/kaleici-old-town/), which makes it the easiest place to combine a concert with dinner in the old town. Our listings show:
+iTicket gives the address as Selçuk Mahallesi, Uzun Çarşı Sokak No: 42, in the Selçuk quarter of [Kaleiçi](/things-to-do/kaleici-old-town/), and describes concerts and DJ nights. On 22 December Bubilet was selling:
 
-- **4 December:** [Madrigal](/events/madrigal-konseri-2026-12-04-muratpasa/), 22:00
-- **5 December:** [Dedublüman](/events/dedubluman-konseri-2026-12-05-muratpasa/), 21:00
-- **12 December:** [Emre Aydın](/events/emre-aydin-konseri-2026-12-12-muratpasa/), 21:00
-- **19 December:** [Emir Can İğrek](/events/emir-can-igrek-konseri-2026-12-19-muratpasa/), 22:00
-- **20 January:** [Gökhan Türkmen](/events/gokhan-turkmen-2027-01-20-muratpasa/), 22:00
+- **Fri 25 December, 21:00:** Paptırcem, standing, ₺300.
 
-### Holly Stone Performance Hall: rap, rock and pop
+Being inside the old town, it's easy to pair with dinner in Kaleiçi.
 
-Our listings place Holly Stone Antalya in the old-town area, and it books younger acts. Confirmed nights include [Allame, Hidra and Bossy](/events/allame-hidra-bossy-konseri-2026-12-03-muratpasa/) on 3 December, [Yung Ouzo](/events/yung-ouzo-2026-12-04-muratpasa/) on 4 December, [Ezginin Günlüğü](/events/ezginin-gunlugu-konseri-2026-12-09-muratpasa/) on 9 December at 21:00 and [Paptırcem](/events/paptircem-konseri-2026-12-25-muratpasa/) on 25 December at 21:00.
+### The Bar Kaleiçi
 
-### The Sponge Performance Hall, Konyaaltı
+The Bar is the other club stage in the old town. Bubilet listed:
 
-On the western side of the city, The Sponge has [Yeni Türkü](/events/yeni-turku-konseri-2026-12-10-konyaalti/) on 10 December at 22:00 and the [Türkçe Pop Fest](/events/turkce-pop-fest-2026-12-13-konyaalti/) on 13 December at 22:00.
+- **Wed 20 January 2027, 22:00:** [Gökhan Türkmen](/events/gokhan-turkmen-2027-01-20-muratpasa/), standing, ₺1,200.
 
-### The 251 Soul at Akra Antalya: jazz
+### Re22 Kültür Sanat, Kaleiçi: chamber music
 
-For a different evening, The 251 Soul is a music stage inside the Akra Antalya hotel on Lara Caddesi. Saxophonist Chris Potter plays there on [27 and 28 November](/events/chris-potter-trio-2026-11-27-muratpasa/) at 21:00, doors at 20:00. Biletix says guests must be 18 or older, seating is unreserved and you may be asked to share a table; outside food and drink are not allowed. Akra Hotels says guests staying at the hotel on those nights can attend free, with limited places, so ask when booking. See our [Akra Antalya hotel page](/hotels/akra-hotel/).
+Re22 is a concert hall at Paşa Cami Sokak No: 22 in the Tuzcular quarter of Kaleiçi, and its winter programme is chamber festival concerts. On 22 December Biletinial listed:
 
-### Municipal halls: bigger names, earlier starts
+| Date | Concert | From |
+|---|---|---|
+| 24 Dec | *Festivalin Genç Sesleri*: violin and chamber music with Can Özhan | ₺750 |
+| 18 Jan 2027 | [*Renkler ve Yansımalar*](/events/renkler-ve-yansimalar-2027-01-18-muratpasa/): Aslıhan And Say, Can Özhan and Müge Hendekli | ₺1,100 |
+| 21 Jan 2027 | [*Floransa Anıları*](/events/floransa-anilari-2027-01-21-muratpasa/): Cihat Aşkın, Gözde Yaşar and Cameratalia | ₺1,100 |
 
-The Konyaaltı Nazım Hikmet centre hosts [Birsen Tezer](/events/birsen-tezer-2026-12-12-konyaalti/) on 12 December at 21:00. The Türkan Şoray cultural centre has [Efkan Şeşen](/events/efkan-sesen-2026-12-08-muratpasa/) on 8 December at 20:30 and [Ayna](/events/ayna-konseri-2026-12-20-muratpasa/) on 20 December at 20:00. In Kepez, [Wegh](/events/wegh-konseri-2026-12-11-kepez/) plays Antalya Aktüel Sahne on 11 December at 21:00.
+For visitors who don't speak Turkish, this is the most rewarding small-venue music in town.
 
-### Classical and orchestral
+### Atatürk Cultural Center (AKM), Aspendos Hall
 
-The Antalya State Symphony Orchestra plays about 25 concerts this season at the Atatürk Cultural Center, usually on Fridays at 20:30, according to Hürriyet Daily News. Our guide to the [2026–27 season](/blog/antalya-state-symphony-orchestra-2026-27/) lists the special dates. Further ahead, [Rock Sympho Show](/events/rock-sympho-show-2027-02-02-kepez/) plays Mimar Sinan Kongre Merkezi in Kepez on 2 February 2027 at 20:00.
+AKM is in Atatürk Kültür Parkı on Sakıp Sabancı Bulvarı, between the old town and Konyaaltı. Biletix gives the address as Meltem Mah. Sakıp Sabancı Bulv., Atatürk Kültür Parkı İçi, AKM No: 7. Music on sale on 22 December:
+
+- **Tue 19 January, 20:00:** [Özge Arslan solo concert](/events/ozge-arslan-solo-konser-2027-01-19-muratpasa/), from ₺880 on Biletix.
+- **Sun 14 March, 20:00:** Kirill Richter, *Towards the Beloved City*. Biletix marked it **sold out**.
+- **Fridays at 20:30:** the Antalya State Symphony Orchestra (below).
+
+### Türkan Şoray Kültür Merkezi
+
+This hall is at Yeşilbahçe, 1455. Sokak No: 8, Muratpaşa. Its list is mostly theatre, but it has one big music night:
+
+- **Wed 3 February, 20:00:** [Rammstein Symphonic Experience](/events/rammstein-symphonic-experience-2027-02-03-muratpasa/), from ₺2,190 on Biletix. The title doesn't say the band itself is playing, so read the ticket page for who performs.
+
+### Mimar Sinan Kongre Merkezi
+
+- **Tue 2 February, 20:00:** [Rock Sympho Show 2027](/events/rock-sympho-show-2027-02-02-kepez/), from ₺1,480 on Biletix, on sale on 22 December. The Biletix page doesn't name the performers, so check before you buy.
+
+## Orchestra and opera nights
+
+The two state companies are the steadiest source of live music all winter.
+
+**Antalya State Symphony Orchestra** plays AKM's Aspendos Hall on Fridays at 20:30. Its 25 December New Year gala, billed as pop music meeting the symphony, was **sold out** on 22 December. Four January concerts were on sale at ₺430.01 full price and ₺355.01 discounted: 8, 15, 22 and 29 January. Our [orchestra season guide](/blog/antalya-state-symphony-orchestra-2026-27/) has the soloists and programmes.
+
+**Antalya State Opera and Ballet** plays the Haşim İşcan Cultural Center. Its New Year Concert of waltzes, polkas and opera melodies on 26 and 28 December was **sold out**, but Biletinial's page says 40 seats per night are released 24 hours before the show. In January it has a cello concert with opera and ballet soloists on 9 January, *Nefes*, a staged concert of Anatolian folk songs, on 19 January, and *The Nutcracker* on 12, 14 and 16 January.
+
+## Which night suits you
+
+| If you want... | Go to | When |
+|---|---|---|
+| A late standing gig in the old town | Holly Stone or The Bar | 25 Dec, 20 Jan |
+| Music with no language barrier | Re22 chamber concerts | 24 Dec, 18 and 21 Jan |
+| A full orchestra | State Symphony at AKM | Fridays in January |
+| Rock with strings | Rock Sympho Show or Rammstein Symphonic | 2 and 3 Feb |
+| A dressy night | Opera and ballet at Haşim İşcan | 24 Dec onwards |
+
+## Reading a Turkish ticket page
+
+Even on the English versions of the sites, a few Turkish words keep turning up. These are the ones we saw on the pages for this guide:
+
+| On the page | Meaning |
+|---|---|
+| Tükendi | Sold out |
+| Ayakta | Standing |
+| Tam | Full price |
+| İndirimli | Discounted (bring proof, such as a student card) |
+| Başlangıç Fiyatı | "Starting price", the cheapest ticket shown, not always one you can buy |
+| Yaş Sınırı | Age limit |
+| Seans | Session or show time |
+| Biletlerim | "My tickets", where you cancel if the rules allow it |
+
+If a page shows **Yakında** ("coming soon") instead of a price, sales haven't opened yet; the date and time they open is usually printed beside it.
 
 ## Practical tips
 
-1. **Check the ticket page the week before.** Times and acts change. Where two sites disagree on a time we use the ticket seller's own page, and we flag the difference in the event listing.
-2. **Bring ID.** Several pages say age-restricted or discounted tickets need ID at the door.
-3. **Plan the ride home.** Many shows end late. Taxis from the old town are easy; from Kepez or Konyaaltı you may want to pre-arrange a pick-up.
-4. **Dress for the season.** December evenings can be wet and cool; our [December weather guide](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/) helps.
-5. **Make a night of it.** Our [Antalya nightlife guide](/blog/antalya-nightlife/) covers bars, meyhanes and late dinners.
-6. **Browse the full list.** Our [concerts calendar](/events/category/concerts/) is updated as new dates are confirmed.
+1. **Check the ticket page the week before.** Organisers can change dates, times and line-ups, and some of the venue pages we read showed old dates beside new ones.
+2. **Bring ID.** Several sellers say age-limited and discounted tickets are checked at the door.
+3. **Read the refund rules.** Most pages say unused tickets can't be refunded or exchanged.
+4. **Plan the ride home.** Club gigs end late. From Kaleiçi a taxi is easy; from the halls, agree a pick-up or book a taxi before you go in.
+5. **Dress for wet evenings.** Turkey's state weather service (MGM) puts Antalya's long-term December average at about 250 mm of rain over 12 rainy days. Our [December weather guide](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/) has more.
+6. **Make a night of it.** Our [Antalya nightlife guide](/blog/antalya-nightlife/) covers bars and late dinners, and [ocakbaşı and meyhane nights](/blog/ocakbasi-and-meyhane-nights-in-antalya/) explains the long Turkish dinner.
+7. **New Year's Eve** is a different market of hotel galas and parties; see [New Year's Eve in Antalya](/blog/new-years-eve-in-antalya-2026/).
+8. **Browse everything** on our [events page](/events/), which we update as new dates are confirmed.
 
-## FAQ
+## Frequently asked questions
 
 ### Where can I buy tickets for concerts in Antalya?
 
-Mainly Biletix, Biletinial and iTicket. Each event page on our site links to the seller we checked.
+On the sites the organisers use: Biletinial for the state orchestra, the state opera and ballet and many hall concerts; Biletix for AKM and Türkan Şoray shows; and Bubilet for club gigs at Holly Stone and The Bar. Our event pages name the seller we checked.
+
+### Which live music venues in Kaleiçi are open this winter?
+
+On 22 December 2026 Holly Stone Performance Hall had a concert on sale for 25 December and The Bar Kaleiçi one for 20 January 2027. Re22, a concert hall in Kaleiçi's Tuzcular quarter, had chamber concerts on 24 December, 18 January and 21 January.
 
 ### Are concerts in Antalya in English?
 
-Most headliners in our listings are Turkish artists performing Turkish music. Jazz and orchestral concerts need no translation.
+Most headliners in the clubs and big halls are Turkish artists singing in Turkish. Orchestral, chamber and instrumental concerts need no translation.
 
-### What time do club concerts start?
+### What time do concerts start?
 
-Our listings show 21:00 or 22:00 starts for clubs and 20:00 or 20:30 for municipal halls.
+The club gigs we checked start at 21:00 or 22:00. Hall concerts start at 20:00 or 20:30, and the state orchestra plays Fridays at 20:30.

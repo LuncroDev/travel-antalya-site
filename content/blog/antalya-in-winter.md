@@ -1,7 +1,7 @@
 ---
 slug: "antalya-in-winter"
 date: 2025-12-24T17:30:44+03:00
-date_display: "December 24, 2025"
+date_display: "Updated December 22, 2026"
 category: "Weather"
 cover: "/images/photos/antalya-coastline.jpg"
 featured: false
@@ -9,88 +9,159 @@ photo_id: "commons-the-winter-sea-in-antalia-panoramio"
 title: "Antalya Winter Guide: Weather, Sea and Things to Do"
 seo_title: "Antalya in Winter: Weather, Sea and What Stays Open"
 seo_description: "Antalya in winter, December to February: mild days, sea temperature, which sights and hotels stay open and the best things to do in the off-season."
-excerpt: "Antalya winter guide: mild weather, sea temperature, what stays open and the best things to do from December to February."
+excerpt: "Antalya in winter: average highs of 15–17°C, a sea near 18–20°C in late December, winter hours at the ancient sites and what is closed."
+last_checked: "2026-12-22"
+source_url: "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+source_urls:
+  - "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+  - "https://pirireis.mgm.gov.tr/deniz-suyu-sicakliklari"
+  - "https://turkishmuseums.com/museum/detail/1963-antalya-aspendos-archaeological-site/1963/4"
+  - "https://turkishmuseums.com/museum/detail/1969-antalya-perge-archaeological-site/1969/4"
+  - "https://turkishmuseums.com/museum/detail/1974-antalya-termessos-archeological-site/1974/4"
+  - "https://kvmgm.ktb.gov.tr/TR-46782/gecici-sureyle-kapali-olan-muzeler-ve-bagli-birimler.html"
+  - "https://www.dha.com.tr/gundem/antalya-muzesi-tamamen-yikildi-2721397"
+  - "https://r.pl/news/muzeum-archeologiczne-antalya-otwarcie-2027"
+  - "https://www.ktb.gov.tr/EN-99228/antalya-saklikent.html"
+  - "https://www.olymposteleferik.com/en/sefer-saatleri"
+faq:
+  - q: "How warm is Antalya in winter?"
+    a: "Mild by European standards. Long-term state weather service figures (1930–2025) give average daily highs of 16.7°C in December, 15.0°C in January and 15.6°C in February, with average lows of 6–8°C. Nights feel cold, so pack layers."
+  - q: "Can you swim in the sea in Antalya in winter?"
+    a: "Some people do. On 22 December 2026 the state weather service measured 18.2°C at Konyaaltı and 19.8°C off Kemer. The air is cooler than the water and beach services are closed, so most visitors swim in heated hotel pools instead."
+  - q: "Is the Antalya Museum open in winter 2026–27?"
+    a: "No. The Ministry of Culture and Tourism lists it as closed since 16 July 2025 while a new museum is built. The old building was demolished in September 2025, and no opening date for the new one has been confirmed."
+  - q: "Are Aspendos, Perge and Termessos open in winter?"
+    a: "Yes. All three keep winter hours of 08:00–17:00 from 1 November to 30 April, according to the ministry's site pages. Perge's theatre has been closed for restoration since July 2024, but the rest of the site is open."
 ---
-<h2 class="wp-block-heading">Why Winter in Antalya Is a Hidden Gem</h2>
+Antalya in winter is a different city from the one in the summer brochures. Beach clubs shut, many big resorts close until spring, and the ancient sites are quiet. In return you get mild, often sunny days, a sea that is still warmer than the air, and old-town streets you can walk without queues. This guide covers December to February: what the weather really does, what stays open, what is closed this season and how to plan around the rain.
 
-<p class="has-medium-font-size">Most people think of Antalya as a summer vacation destination, but few realize that <strong>winter in Antalya</strong> is actually one of the best times to explore the Mediterranean. With mild temperatures, fewer crowds, and a slower pace of life, the city reveals a more authentic and cultural side of itself during the winter months.</p>
+## Antalya in winter: the weather in numbers
 
-<p class="has-medium-font-size">Unlike many winter destinations in Europe, Antalya enjoys bright days, comfortable weather, and an active local life throughout the year. This makes Antalya an excellent winter destination for travelers who love exploring, working remotely, or immersing themselves in local culture.</p>
+These are long-term averages for Antalya from the [Turkish State Meteorological Service](https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA), measured from 1930 to 2025.
 
-<div style="height:29px" aria-hidden="true" class="wp-block-spacer is-style-default"></div>
+| Month | Average high | Average low | Rainy days | Rainfall | Sunshine (hours per day) |
+|---|---|---|---|---|---|
+| December | 16.7°C | 7.7°C | 11.9 | 250.9 mm | 4.8 |
+| January | 15.0°C | 6.1°C | 12.4 | 225.5 mm | 4.9 |
+| February | 15.6°C | 6.4°C | 10.4 | 148.1 mm | 5.7 |
 
-<h2 class="wp-block-heading">What to Expect from Antalya’s Winter Weather</h2>
+### What the numbers mean for your trip
 
-<p class="has-medium-font-size">One of the biggest advantages of <strong>winter in Antalya</strong> is the weather. Daytime temperatures usually range between 12°C and 18°C (54°F–64°F), which is ideal for walking, sightseeing, and outdoor activities without the intense heat of summer.</p>
+- **December is the wettest month.** It gets more rain on average than any other month. Rain tends to come in spells, so plan indoor and outdoor days loosely and swap them as the forecast changes.
+- **January is the coolest.** Daytime highs around 15°C are fine for walking in the sun, but evenings drop fast. Bring a warm layer and a waterproof jacket.
+- **February is the turning point.** Fewer rainy days and more sunshine than December or January, which makes it a good month for ruins and coastal walks.
+- **Heating matters.** Older guesthouses can be chilly at night. Ask what heating your room has before you book.
 
-<p class="has-medium-font-size">Although there are occasional rainy days, the city remains charming—especially in historic neighborhoods and seaside cafés overlooking the Mediterranean.</p>
+For month-by-month detail, see [is December too cold in Antalya?](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/), [is January a bad time to visit?](/blog/is-january-a-bad-time-to-visit-antalya-weather-explained-honestly/) and [February weather](/blog/what-is-antalya-weather-really-like-in-february/).
 
-<div style="height:29px" aria-hidden="true" class="wp-block-spacer"></div>
+## Sea temperature in winter
 
-<h2 class="wp-block-heading">The Best Things to Do in Antalya During Winter</h2>
+The sea cools slowly, so in late December it is still warmer than the afternoon air. On 22 December 2026 the state weather service's [sea temperature page](https://pirireis.mgm.gov.tr/deniz-suyu-sicakliklari) showed:
 
-<h3 class="wp-block-heading">Explore Kaleiçi (Old Town) Without the Crowds</h3>
+| Station | Sea temperature, 22 Dec 2026 |
+|---|---|
+| Konyaaltı (Antalya port breakwater) | 18.2°C |
+| Kemer (Sığlık lighthouse) | 19.8°C |
+| Alanya | 19.2°C |
+| Finike | 19.3°C |
+| Kaş | 18.4°C |
 
-<p class="has-medium-font-size">Kaleiçi, Antalya’s Old Town, is at its most beautiful in winter. Narrow cobblestone streets, Ottoman-era houses, boutique hotels, and peaceful courtyards create a timeless and atmospheric setting.</p>
+A few hardy locals and visitors swim on calm, sunny days. Beach services, sunbeds and lifeguards are a summer thing, though, so swim near others and get out before you feel cold. Most people use heated pools instead: see [Antalya hotels with heated pools](/blog/antalya-hotels-with-heated-pools-winter/) and [can you swim in Antalya in winter?](/blog/can-you-swim-in-antalya-in-winter-weather-sea-temperature-guide/).
 
-<p class="has-medium-font-size">Winter allows you to slow down and truly experience the area. You can visit Hadrian’s Gate, walk down to the old harbor, and enjoy local cafés without long lines or crowded streets. For travelers interested in history and photography, winter in Antalya offers a calm and inspiring experience.</p>
+## What stays open, and what is closed this winter
 
-<div style="height:31px" aria-hidden="true" class="wp-block-spacer"></div>
+### Ancient sites keep winter hours
 
-<h3 class="wp-block-heading">Visit Ancient Cities in Comfort</h3>
+The three big sites near the city are open every day in winter. Hours below come from the ministry's official site pages, checked on 22 December 2026.
 
-<p class="has-medium-font-size">Antalya is home to some of the most impressive ancient sites in the region, and winter is the ideal time to explore them.</p>
+| Site | Winter hours (1 Nov–30 Apr) | Last tickets | Foreign adult ticket |
+|---|---|---|---|
+| [Aspendos](/things-to-do/aspendos-theatre/) | 08:00–17:00 | 16:30 | €15 |
+| [Perge](/things-to-do/perge-ancient-city/) | 08:00–17:00 | 16:30 | €11 |
+| [Termessos](/things-to-do/termessos/) | 08:00–17:00 | 15:30 | check the [official page](https://turkishmuseums.com/museum/detail/1974-antalya-termessos-archeological-site/1974/4) |
 
-<p class="has-medium-font-size">Aspendos Theatre is world-famous for its exceptional acoustics.<br>Perge Ancient City features wide colonnaded streets and well-preserved Roman ruins.<br>Termessos, set high in the Taurus Mountains, offers breathtaking views and a dramatic atmosphere.</p>
+Two closures matter. The ministry's [temporary closure list](https://kvmgm.ktb.gov.tr/TR-46782/gecici-sureyle-kapali-olan-muzeler-ve-bagli-birimler.html) shows **Perge's theatre** closed for restoration since 10 July 2024 and **Side's theatre** closed since 21 November 2024, with no reopening dates. The rest of both sites is open.
 
-<p class="has-medium-font-size">Thanks to cooler temperatures, walking through these archaeological sites is far more enjoyable during winter in Antalya.</p>
+Termessos sits high in the mountains, so it is colder than the coast and can be slippery after rain. Its ticket office closes earlier than the others. With winter sunset coming early, start any ruin before lunch.
 
-<div style="height:29px" aria-hidden="true" class="wp-block-spacer"></div>
+### The Antalya Museum is closed
 
-<h3 class="wp-block-heading">Enjoy Nature: Waterfalls, Mountains, and Coastal Walks</h3>
+The city's archaeology museum closed on 16 July 2025, and the same closure list says it stays shut until the new museum is finished. The old building was demolished in September 2025, [DHA reported](https://www.dha.com.tr/gundem/antalya-muzesi-tamamen-yikildi-2721397). A travel news report from 10 December 2026 says the opening has slipped to 2027 with no exact date. For wet days, use our [rainy-day museum guide](/blog/antalya-museums-rainy-day/) and the [Suna & İnan Kıraç Kaleiçi Museum](/things-to-do/suna-inan-kirac-kaleici-museum/).
 
-<p class="has-medium-font-size">Nature lovers will find that <strong>winter in Antalya</strong> offers surprisingly rich outdoor experiences.</p>
+### Hotels: fewer, but some good options
 
-<p class="has-medium-font-size">Düden Waterfalls and Kurşunlu Waterfall are especially powerful during winter, as increased rainfall makes the water flow stronger and more dramatic. Coastal walking paths provide peaceful sea views, fresh air, and beautiful winter skies.</p>
+Many beach resorts close for the winter, so check opening dates before you fix flights. Some stay open all year, especially in Belek, where golf keeps hotels busy. Start with:
 
-<p class="has-medium-font-size">For a unique contrast, you can even visit Mount Tahtalı, where snow-covered peaks meet the Mediterranean horizon. Yes, during winter in Antalya, it’s possible to see snow and the sea on the same day.</p>
+- [Kemer and Belek hotels open in winter 2026–27](/blog/kemer-belek-hotels-open-winter-2026-27/)
+- [Club resorts open in winter](/blog/antalya-club-resorts-open-in-winter/)
+- [City centre hotels for a winter break](/blog/antalya-city-centre-hotels-winter/)
+- [Konyaaltı beach hotels compared for winter](/blog/konyaalti-beach-hotels-compared-winter/)
+- [Winter long-stay offers](/blog/antalya-winter-long-stay-hotels-2026-27/)
 
-<div style="height:30px" aria-hidden="true" class="wp-block-spacer"></div>
+### Mountains: cable car and ski centre
 
-<h3 class="wp-block-heading">Winter Beaches: A Different Kind of Beauty</h3>
+The [Tahtalı cable car](/things-to-do/tahtali-olympos-cable-car/) runs all year on separate summer and winter timetables, [the operator says](https://www.olymposteleferik.com/en/sefer-saatleri). Check the day's times and the weather at the top before you drive out.
 
-<p class="has-medium-font-size">While swimming may be limited, Antalya’s beaches take on a quiet, poetic atmosphere in winter. Long walks along Konyaaltı or Lara Beach, with waves rolling in under soft winter light, are deeply relaxing.</p>
+Saklıkent ski centre is about 50 km from central Antalya, with ski areas between 2,000 m and 2,400 m, two T-bar lifts and two easy-to-moderate runs, according to the [Ministry of Culture and Tourism](https://www.ktb.gov.tr/EN-99228/antalya-saklikent.html). The ministry calls the season short, and everything depends on snowfall. Read our [Saklıkent ski day trip](/blog/saklikent-ski-day-trip-from-antalya/) before you go.
 
-<p class="has-medium-font-size">For travelers interested in slow travel and mindfulness, this is one of the most underrated aspects of winter in Antalya.</p>
+## The best things to do in Antalya in winter
 
-<div style="height:31px" aria-hidden="true" class="wp-block-spacer"></div>
+### Walk Kaleiçi without the crowds
 
-<h3 class="wp-block-heading">Discover Local Winter Flavors</h3>
+The old town is at its best on a bright winter morning. Start at [Hadrian's Gate](/things-to-do/gate-of-hadrian/), wander down to the old harbour and stop for tea in a courtyard. Our [Kaleiçi walking route](/blog/kaleici-walking-route/) gives a full loop.
 
-<p class="has-medium-font-size">Winter is the perfect season to explore Antalya’s culinary culture. Local restaurants focus more on traditional dishes, seasonal vegetables, and comforting flavors.</p>
+### Do the ruins in cool air
 
-<p class="has-medium-font-size">Expect fresh seafood, olive-oil-based mezes, warm soups, and regional desserts. Dining feels more personal and authentic in winter, which is one of the reasons many travelers prefer to visit Antalya during this season rather than summer.</p>
+Summer heat makes Perge and Aspendos hard work. In winter you can walk them at midday. Combine them in one day with our [Perge, Sillyon and Aspendos day trip](/blog/perge-sillyon-aspendos-day-trip/), or pair [Aspendos and Side](/blog/aspendos-and-side-in-one-day/).
 
-<div style="height:30px" aria-hidden="true" class="wp-block-spacer"></div>
+### See the waterfalls after rain
 
-<h2 class="wp-block-heading">Why Winter in Antalya Is Perfect for Slow Travel</h2>
+[Düden Waterfalls](/things-to-do/duden-waterfalls/) are inside the city and [Kurşunlu](/things-to-do/kursunlu-waterfall-nature-park/) is a short drive east. Both are easy half-day trips between rain spells.
 
-<p class="has-medium-font-size">With fewer tourists and a calmer atmosphere, winter allows you to connect more deeply with the city. You can spend more time talking with locals, discover hidden cafés and artisan shops, and benefit from better hotel prices and flexible travel options.</p>
+### Take a long beach walk
 
-<p class="has-medium-font-size">For long stays, remote work, or cultural exploration, <strong>Antalya winter travel</strong> offers exceptional value.</p>
+[Konyaaltı](/things-to-do/konyaalti-beach/) has a seafront path with the mountains behind it, and [Lara](/things-to-do/lara-beach/) is wide and quiet in winter. Neither has summer beach services, but both are fine for walking and cafés.
 
-<div style="height:30px" aria-hidden="true" class="wp-block-spacer"></div>
+### Play golf in Belek
 
-<h2 class="wp-block-heading">Who Should Visit Antalya in Winter?</h2>
+Belek's courses stay busy through the cooler months. See [winter golf in Antalya](/blog/winter-golf-in-antalya/) and [Belek golf season: when to play](/blog/belek-golf-season-when-to-play/).
 
-<p class="has-medium-font-size">Winter in Antalya is ideal for cultural travelers, couples looking for a relaxed escape, digital nomads, nature lovers, and travelers who want to avoid extremely cold winter destinations.</p>
+### Eat with the season
 
-<p class="has-medium-font-size">If you prefer depth over speed and atmosphere over crowds, winter in Antalya is a thoughtful and rewarding choice.</p>
+Read our guide to [Finike oranges and the winter citrus season](/blog/finike-oranges-antalya-winter-citrus/), and see [where to eat in Kaleiçi](/blog/where-to-eat-in-kaleici/) for restaurants near the old town.
 
-<div style="height:38px" aria-hidden="true" class="wp-block-spacer"></div>
+### Catch a show or concert
 
-<h2 class="wp-block-heading">Final Thoughts: Is Winter in Antalya Worth It?</h2>
+Theatre, concerts and stand-up keep going through the winter. Check our [events listing](/events/) and the month guides: [January 2027](/blog/antalya-in-january-2027-whats-on/) and [February and March 2027](/blog/antalya-february-march-2027-whats-on/).
 
-<p class="has-medium-font-size">Absolutely. Winter in Antalya reveals a quieter, more authentic side of the city—one that is deeply connected to its history, nature, and local life. It’s not about crowded resorts or beach parties; it’s about meaningful travel, balance, and discovery.</p>
+For more ideas outside the city, see [six winter day trips from Antalya](/blog/winter-day-trips-from-antalya/) and [Kaş in winter](/blog/kas-in-winter/).
 
-<p class="has-medium-font-size">Once you experience Antalya in winter, you may never look at Mediterranean travel the same way again.</p>
+## Getting around in winter
+
+For the tram and city buses, our [AntalyaKart guide](/blog/antalyakart-guide/) explains how to pay. For the ruins and the mountains, a hire car or a taxi gives you more control over timing, which matters when days are short and the weather changes quickly.
+
+## Is Antalya in winter right for you?
+
+**Go if you want:** sightseeing in comfortable temperatures, quiet ruins, golf, walking, a long stay or a city break with good food.
+
+**Think twice if you want:** guaranteed sunbathing, a full beach-resort programme, or every museum open. Beach services are seasonal, many resorts close, and the main archaeology museum is closed this winter.
+
+**Pack:** layers, a waterproof jacket, shoes with grip for wet stone, and swimwear for a heated pool.
+
+## Frequently asked questions
+
+### How warm is Antalya in winter?
+
+Mild by European standards. Long-term state weather service figures (1930–2025) give average daily highs of 16.7°C in December, 15.0°C in January and 15.6°C in February, with average lows of 6–8°C. Nights feel cold, so pack layers.
+
+### Can you swim in the sea in Antalya in winter?
+
+Some people do. On 22 December 2026 the state weather service measured 18.2°C at Konyaaltı and 19.8°C off Kemer. The air is cooler than the water and beach services are closed, so most visitors swim in heated hotel pools instead.
+
+### Is the Antalya Museum open in winter 2026–27?
+
+No. The Ministry of Culture and Tourism lists it as closed since 16 July 2025 while a new museum is built. The old building was demolished in September 2025, and no opening date for the new one has been confirmed.
+
+### Are Aspendos, Perge and Termessos open in winter?
+
+Yes. All three keep winter hours of 08:00–17:00 from 1 November to 30 April, according to the ministry's site pages. Perge's theatre has been closed for restoration since July 2024, but the rest of the site is open.
