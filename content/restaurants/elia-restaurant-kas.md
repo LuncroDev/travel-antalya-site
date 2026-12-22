@@ -14,7 +14,7 @@ booking_note: "Book by phone or WhatsApp on +90 505 987 89 00. The site gives no
 category: "Seafood and meze (modern meyhane)"
 tagline: "Seafood meze and wood-fired fish with a sunset view, out on the Çukurbağ Peninsula."
 source_label: "Official venue information"
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-elia-restaurant-kas-g01.webp"
     credit: "eliakas.com.tr"

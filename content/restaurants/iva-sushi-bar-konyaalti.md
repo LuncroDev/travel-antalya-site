@@ -14,7 +14,7 @@ excerpt: "Konyaaltı sushi bar since 2014: Philadelphia roll 690 TL, a 70-piece 
 seo_title: "Iva Sushi Konyaaltı: Rolls, Sets, Delivery"
 seo_description: "Iva Sushi Bar in Gürsu, Konyaaltı, near the beach: 23 special rolls, sets up to 70 pieces, noodles and steak, delivery within 15 km. Open 13:00–24:00."
 booking_note: "Call or WhatsApp +90 531 782 60 70. The site shows Gürsu Mahallesi 355. Sokak, N Blok No. 15/NG, but some pages say Boğaçay Caddesi No. 65/A, so check the map pin when you book."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-iva-sushi-bar-konyaalti-1.webp"
     alt: "Warm-lit dining room at Iva Sushi Bar with cream chairs, bamboo planters and a wooden lattice screen"

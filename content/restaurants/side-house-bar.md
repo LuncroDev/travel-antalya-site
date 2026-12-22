@@ -24,7 +24,7 @@ excerpt: "Side House Bar, in an old stone house by Side's harbour: grilled sea b
 seo_title: "Side House Bar: Sunset Dining and Cocktails"
 seo_description: "Side House Bar, in an old stone house by Side's harbour: grilled sea bass, steaks, cocktails and live music from sunset. Book by WhatsApp."
 booking_note: "The online menu shows no prices. Book by WhatsApp on +90 537 213 92 07, ask for a sunset table, and check it is open if you visit in winter."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-side-house-bar-2.jpg"
     alt: "Sunset over the sea and a harbour breakwater, seen from a wooden terrace with a set table and a hanging lamp"

@@ -14,7 +14,7 @@ booking_note: "Call 0549 242 72 72, the site's phone and reservation line; its W
 category: "Ocakbaşı grill and meze"
 tagline: "Charcoal grills, a very long meze list and rakı in Şirinyalı, Muratpaşa."
 source_label: "Official venue information"
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-cati-ocakbasi-antalya-1.jpg"
     alt: "Set tables at Çatı Ocakbaşı with a view out to the sea and mountains"

@@ -14,7 +14,7 @@ excerpt: "Bahçe in Kaş: a meze restaurant on Uzunçarşı with priced menus �
 seo_title: "Bahçe Restaurant Kaş: Meze Menu, Booking"
 seo_description: "Bahçe Restaurant on Uzunçarşı in central Kaş: a garden meze restaurant with a priced list of olive-oil, yoghurt and seafood starters, octopus and grills."
 booking_note: "The site publishes no opening hours and two street numbers (No. 33 and No. 29), so call +90 242 836 23 70 to check it's open and where to find it."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-bahce-restaurant-kas-1.jpg"
     alt: "A whitewashed arched gateway hung with bougainvillea and a Turkish flag, with a BAHÇE sign and a path leading into a garden with tables"

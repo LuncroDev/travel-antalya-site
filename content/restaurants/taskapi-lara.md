@@ -14,7 +14,7 @@ excerpt: "Taşkapı Lara: dinner with live Turkish music on Lara Caddesi, Tuesda
 seo_title: "Taşkapı Lara: Live Music, Meze and Booking"
 seo_description: "Taşkapı Lara on Lara Caddesi: dinner with live Turkish music Tuesday–Saturday 21:00–00:15, Sunday guest concerts, meze, grills and sac dishes."
 booking_note: "No menu prices are published and the programme is music-led, so book a table by phone or WhatsApp (0549 355 07 07) and ask for the set-menu price for your night."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-taskapi-lara-1.jpg"
     alt: "A packed, dimly lit dining room with long tables of meze and drinks facing a stage lit in purple and blue"

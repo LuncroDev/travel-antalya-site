@@ -20,7 +20,7 @@ excerpt: "French and Mediterranean classics with cocktails and wine in Kaş town
 seo_title: "L'apéro Kaş: French Bistro and Cocktail Bar"
 seo_description: "L'apéro in central Kaş: French and Mediterranean classics such as escargots and tomato tart, cocktails, wine and jazz nights. Open daily 16:00 to midnight."
 booking_note: "No prices or full menu are published online. Book by phone or WhatsApp on +90 537 789 20 85 and ask about the evening's music."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-lapero-kas-1.webp"
     alt: "Tables under a bougainvillea arch with a lit L'apéro sign, beside a cobbled street in Kaş with trees and potted plants"

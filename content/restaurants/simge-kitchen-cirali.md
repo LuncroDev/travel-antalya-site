@@ -14,7 +14,7 @@ excerpt: "Simge Kitchen in Çıralı: wood-fired pizzas from ₺630, grilled sea
 seo_title: "Simge Kitchen Çıralı: Pizza and Cocktails"
 seo_description: "Simge Kitchen in Çıralı, by the Olympos ruins: wood-fired pizzas, grilled fish, vegan dishes, house cocktails and Turkish wines. Breakfast 08:30–11:00."
 booking_note: "The site publishes no hours beyond breakfast (08:30–11:00) and no season dates, so call +90 530 463 5988 before you drive out to Çıralı."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-simge-kitchen-cirali-1.jpg"
     alt: "A pizza on a peel at the mouth of a wood-fired oven with flames behind"

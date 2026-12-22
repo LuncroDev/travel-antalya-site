@@ -14,7 +14,7 @@ excerpt: "Balamir Cafe in Beldibi, Kemer: pool and sunbeds, menemen from ₺220,
 seo_title: "Balamir Cafe Beldibi: Menu, Pool, Cocktails"
 seo_description: "Balamir Cafe in Beldibi, Kemer: an all-day café with a pool and sunbeds, egg breakfasts, döner, pizzas and burgers, cheesecakes and a long cocktail list."
 booking_note: "The online booking form is still marked 'coming soon' and the site gives two sets of hours, so message or call +90 506 193 43 45 before you go."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-balamir-cafe-beldibi-1.webp"
     alt: "Inside Balamir Cafe: a straw lampshade in the foreground and arched wall niches with a menu screen behind"

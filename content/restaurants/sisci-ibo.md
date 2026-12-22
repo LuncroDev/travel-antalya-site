@@ -14,7 +14,7 @@ booking_note: "The official site lists phone numbers but no opening hours or res
 category: "Şiş köfte and grills"
 tagline: "Third-generation şiş köfte and tahini piyaz in Lara and Konyaaltı."
 source_label: "Official venue information"
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-sisci-ibo-p01.webp"
   - src: "/images/uploads/venue-sisci-ibo-p02.webp"

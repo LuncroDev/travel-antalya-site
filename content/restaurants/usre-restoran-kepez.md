@@ -14,7 +14,7 @@ excerpt: "Kebabs, köfte, Antalya-style piyaz and a weekend breakfast buffet bes
 seo_title: "Usre Restoran Kepez: Grills, Weekend Buffet"
 seo_description: "Usre Restoran beside Kepez City Forest: kebabs, köfte, Antalya-style piyaz and an open breakfast buffet on Saturdays and Sundays, open daily 08:30–23:00."
 booking_note: "Book ahead for the weekend breakfast buffet (Sat–Sun 08:00–14:00), as the restaurant itself advises. Phone (0242) 251 04 44; there is no online booking form."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-usre-restoran-kepez-1.webp"
     alt: "Arched entrance of Usre Restoran with the restaurant's name above the doors"

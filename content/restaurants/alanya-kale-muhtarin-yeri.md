@@ -14,7 +14,7 @@ excerpt: "Serpme breakfast from 08:30, then grills, steaks and gözleme until mi
 seo_title: "Muhtarın Yeri Alanya Castle: Breakfast, Grill"
 seo_description: "Alanya Kale Muhtarın Yeri on the road up Alanya Castle: serpme breakfast from 08:30, then grills, steaks and gözleme until midnight, open daily."
 booking_note: "The website shows no prices (every dish reads \"….₺\"), so ask for the menu before you order. Book on +90 242 513 51 88 or through the site's contact form."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-alanya-kale-muhtarin-yeri-1.jpg"
     alt: "Wooden deck terrace with tables and chairs among plants and vines at Muhtarın Yeri on the castle road in Alanya"

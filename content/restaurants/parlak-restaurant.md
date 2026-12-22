@@ -33,7 +33,8 @@ slug: parlak-restaurant
 category: Traditional Turkish
 tagline: "A family restaurant in an old trading inn opposite the Clock Tower, open since 1954 and known for charcoal-grilled chicken."
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 22 December 2026)."
+source_urls: ["https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/parlak-restaurant"]
 seo_title: "Parlak Restaurant, Kalekapısı Antalya: Menu & Booking"
 seo_description: "Parlak in Antalya's Zincirli Han by the Clock Tower: charcoal chicken since 1954, the wider menu, daily hours 12:00–00:00 and how to book."
 photos_official:
@@ -85,3 +86,5 @@ Gault&Millau Türkiye gave Parlak **one toque (11.5/20)** in its 2026 guide, in 
 ## Around the Clock Tower
 
 You step out of the han right by the [Clock Tower](/things-to-do/antalya-clock-tower/), so Parlak works well before or after a walk down into [Kaleiçi](/things-to-do/kaleici-old-town/). To learn what makes Antalya's bean salad different, read our [Antalya piyaz guide](/blog/antalya-piyaz-tahini-bean-dish/). For more tables nearby, see [where to eat in Kaleiçi](/blog/where-to-eat-in-kaleici/).
+
+**MICHELIN Guide:** Parlak Restaurant is listed in the 2027 MICHELIN Guide Türkiye, the first edition to cover Antalya. It is a selected restaurant, without a star or Bib Gourmand. See [its MICHELIN page](https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/parlak-restaurant).

@@ -20,7 +20,7 @@ excerpt: "Side sports bar and restaurant since 2000: steaks ₺1,400, testi keba
 seo_title: "Hawaii Restaurant & Bar Side: Menu, Karaoke"
 seo_description: "Hawaii Restaurant & Bar on 512. Sokak, Side: steaks, kebabs, curries, pizza and grilled fish, live sport and karaoke nightly. Open daily 10:00–02:00."
 booking_note: "Book by WhatsApp on +90 533 930 12 83, by phone or with the site's form, which asks for your hotel if you want the free pick-up. The happy-hour times differ between pages, so ask."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-hawaii-restaurant-bar-side-1.jpg"
     alt: "A white platter of grilled meats with lamb chops, köfte, chicken, chips, rice and orange slices, with a Hawaii Restaurant Cafe & Bar menu held up behind it"

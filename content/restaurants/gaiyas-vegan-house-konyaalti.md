@@ -14,7 +14,7 @@ excerpt: "Gaiya's Vegan House, Konyaaltı: 12 plant-based dishes from vegan lahm
 booking_note: "Gaiya's publishes no opening hours and no online booking, so call 0242 228 07 00 or send a WhatsApp message before you go."
 seo_title: "Gaiya's Vegan House, Konyaaltı: Plant-Based Food"
 seo_description: "Gaiya's Vegan House in Altınkum, Konyaaltı: vegan lahmacun, mantı, burgers and pizza at ₺490–745, a carbon figure per plate, phone and WhatsApp."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-gaiyas-vegan-house-konyaalti-1.webp"
     alt: "Gaiya's Vegan House at night: a lit wooden sign above glass doors, a paved garden path with small tables and leafy plants inside an iron gate."

@@ -19,7 +19,8 @@ slug: seraser-fine-dining
 category: "Contemporary Anatolian, fine dining"
 tagline: "An old-town fine-dining room in a historic residence beside the Tuvana Hotel, cooking Anatolian and Mediterranean produce over fire."
 source_label: Official venue information
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 22 December 2026)."
+source_urls: ["https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/seraser-fine-dining-restaurant"]
 seo_title: "Seraser Fine Dining, Kaleiçi Antalya: Menu & Booking"
 seo_description: "Seraser in Kaleiçi, Antalya: Anatolian fine dining in a historic house, menu prices read December 2026, opening hours, dress code and how to book."
 photos_official:
@@ -65,3 +66,5 @@ Seraser serves every day from **16:00 to midnight**, so it's a dinner place. In 
 - **Address:** Tuzcular Mah., Paşa Cami Sk. No:14, Muratpaşa. Gault&Millau gives the neighbourhood as Selçuk.
 
 For more old-town tables, see our guide to [where to eat in Kaleiçi](/blog/where-to-eat-in-kaleici/).
+
+**MICHELIN Guide:** Seraser Fine Dining Restaurant is listed in the 2027 MICHELIN Guide Türkiye, the first edition to cover Antalya. It is a selected restaurant, without a star or Bib Gourmand. See [its MICHELIN page](https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/seraser-fine-dining-restaurant).

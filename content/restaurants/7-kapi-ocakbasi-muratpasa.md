@@ -13,12 +13,13 @@ source_urls:
   - "https://7kapiocakbasi.com/hikayemiz/"
   - "https://7kapiocakbasi.com/iletisim/"
   - "https://7kapiocakbasi.com/wp-content/uploads/2026/09/7Kapi_Ocakbasi_Menu_TR.pdf"
+  - "https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/7-kap%C4%B1-ocakba%C5%9F%C4%B1"
 last_checked: "2026-12-01"
 excerpt: "Ocakbaşı a walk from Kaleiçi: 22 meze from ₺200, Adana and Urfa kebabs, lamb chops, Hatay künefe and rakı. Opens 14:00 weekdays, 12:00 at weekends."
 seo_title: "7 Kapı Ocakbaşı Antalya: Menu, Prices, Hours"
 seo_description: "7 Kapı Ocakbaşı in Haşim İşcan, a walk from Kaleiçi: 22 cold meze, Adana and Urfa kebabs, lamb chops and Hatay künefe, with lira prices and hours."
 booking_note: "Reserve by WhatsApp or phone on +90 533 580 07 62. The menu PDF is in Turkish, carries no date, and its grill prices do not line up cleanly with the dish names, so confirm prices as you order."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Bib Gourmand in the 2027 MICHELIN Guide Türkiye (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-1.jpg"
     alt: "A dining room with white tablecloths, wooden chairs and booths, decorative plates on cream walls and a slatted roof with lights"
@@ -61,3 +62,5 @@ The contact page gives **Monday to Friday 14:00–00:00** and **Saturday and Sun
 ## Booking
 
 Reserve by WhatsApp or phone on **+90 533 580 07 62**, or email info@7kapiocakbasi.com. The address is **Haşim İşcan Mahallesi, 1305. Sokak No. 13, Muratpaşa**, in [Muratpaşa district](/destinations/muratpasa/). We read the prices on 1 December 2026; the PDF shows no menu date.
+
+**MICHELIN Guide:** 7 Kapı Ocakbaşı holds a **Bib Gourmand** in the 2027 MICHELIN Guide Türkiye, the first edition to cover Antalya. The Bib Gourmand marks good cooking at a reasonable price; it is not a star. See [its MICHELIN page](https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/7-kap%C4%B1-ocakba%C5%9F%C4%B1).

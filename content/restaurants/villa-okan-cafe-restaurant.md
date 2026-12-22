@@ -13,7 +13,7 @@ slug: villa-okan-cafe-restaurant
 category: Italian, Mexican and international
 tagline: A central Alanya garden restaurant with Italian-Mexican dishes and family amenities.
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-villa-okan-cafe-restaurant-p01.webp"
     alt: "Villa Okan Cafe and Restaurant in Alanya"

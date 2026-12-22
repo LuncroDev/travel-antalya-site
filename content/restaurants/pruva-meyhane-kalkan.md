@@ -14,7 +14,7 @@ excerpt: "Kalkan harbour meyhane: cold mezes from 350 TL, grilled sea bass 1,000
 seo_title: "Pruva Meyhane Kalkan: Harbour Meze and Fish"
 seo_description: "Pruva on Kalkan harbour: a meyhane with cold mezes, grilled octopus, sea bass and lamb, sea and sunset views and live fasıl music. Open daily 11:00–01:00."
 booking_note: "Reserve by phone or WhatsApp on +90 535 458 55 44. Menu prices are in Turkish lira with no service-charge note, and some dishes appear on the online menu with a price but no name — ask for the day's fish and its price before you order."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-pruva-meyhane-kalkan-1.webp"
     alt: "Pruva's dining room seen through its glass front: wooden tables, hanging lamps and the Pruva logo, with Kalkan harbour visible through the far windows"

@@ -17,7 +17,7 @@ slug: vanilla-lounge
 category: "Mediterranean, Thai and grill"
 tagline: "A chef-owned old-town restaurant in a candlelit stone house, cooking Mediterranean, Turkish and Thai dishes and wood-fired grills since 2007."
 source_label: Official venue information
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 seo_title: "Vanilla Restaurant Kaleiçi, Antalya: Hours & Booking"
 seo_description: "Vanilla in Kaleiçi, Antalya: a candlelit stone-house restaurant since 2007 for Mediterranean, Thai and grilled dishes. Opening hours and how to book."
 photos_official:

@@ -14,7 +14,7 @@ excerpt: "An Italian restaurant in Kadriye, Belek: nine pizzas, pasta, risotto a
 seo_title: "Piazzetta Italiana Belek: Pizza and Pasta"
 seo_description: "Piazzetta Italiana in Kadriye, Belek: nine pizzas, pasta, risotto, ossobuco, seafood and Italian cocktails, plus a kids' menu. Open daily 12:30–23:00."
 booking_note: "Open daily 12:30–23:00 per the site. Book by phone or WhatsApp on +90 507 634 08 34, or through the online booking link on the home page."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-piazzetta-italiana-belek-1.jpg"
     alt: "Dining room at Piazzetta Italiana with teal velvet chairs, marble pillars and a painted ceiling"

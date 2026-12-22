@@ -24,7 +24,7 @@ slug: asmani-restaurant
 category: Contemporary international and local cuisine
 tagline: "Akra Antalya's terrace restaurant on Lara Caddesi: seasonal Turkish and international cooking, sushi and wine with a view across the bay, and one Gault&Millau toque."
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-asmani-restaurant-p01.webp"
   - src: "/images/uploads/venue-asmani-restaurant-p02.webp"

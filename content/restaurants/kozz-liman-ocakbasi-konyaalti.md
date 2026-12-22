@@ -14,7 +14,7 @@ booking_note: "Book on WhatsApp or by phone on +90 532 485 67 07. Hours are 14:0
 category: "Ocakbaşı grill and meze"
 tagline: "Charcoal-grilled kebabs, house meze and cold rakı in Konyaaltı's Liman quarter."
 source_label: "Official venue information"
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-kozz-liman-ocakbasi-konyaalti-1.webp"
     alt: "Diners inside Közz Liman Ocakbaşı under the lit restaurant sign"

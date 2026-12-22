@@ -19,7 +19,7 @@ excerpt: "Castle Bistro in Kaleiçi: a clifftop terrace by Hıdırlık Tower. Br
 seo_title: "Castle Bistro Kaleiçi: Menu, Sunset Terrace"
 seo_description: "Castle Bistro in Kaleiçi: a clifftop terrace by Hıdırlık Tower with breakfast, grills, seafood and cocktails over the Gulf of Antalya, open 10:00–00:00."
 booking_note: "No booking system is listed. For a sunset table, call 0242 248 65 94; the site's second number shows one thing and dials another, so use the landline."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 ---
 Castle Bistro (you'll also see "Castle Cafe Bistro") is a terrace restaurant on the cliffs at the southern edge of Kaleiçi, near [Hıdırlık Tower](/things-to-do/hidirlik-tower/). It says it has been here for more than 30 years. The draw is the view: the Gulf of Antalya in front, with the Beydağları mountains behind it. We read its website on 8 December 2026; the footer is © 2026.
 

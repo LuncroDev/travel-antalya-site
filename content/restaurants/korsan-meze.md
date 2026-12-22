@@ -15,7 +15,7 @@ slug: korsan-meze
 category: Turkish meze and Mediterranean
 tagline: "One of Kalkan's first restaurants, overlooking the town beach, with a daily meze tray, small plates for sharing, lamb and grills."
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 seo_title: "Korsan Meze Kalkan: 2026 Menu Prices and Booking"
 seo_description: "Korsan Meze in Kalkan: beach-view meze and grills since 1979. Dishes and prices from the 2026 dinner menu, no service charge, booking and what to check."
 photos_official:

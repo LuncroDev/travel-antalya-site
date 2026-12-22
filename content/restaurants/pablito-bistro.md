@@ -20,7 +20,7 @@ source_urls:
 last_checked: "2026-12-19"
 excerpt: "Pablito Bistro at Akra Antalya: an all-day Cuban-styled bistro with pizzas from 595 TL, grills, wraps and cocktails, open 08:00–23:20."
 booking_note: "Akra's pages don't say whether non-residents can walk in or book, and the QR menu is undated, so ring the hotel to confirm prices and a table."
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 seo_title: "Pablito Bistro, Akra Antalya: Menu, Prices, Hours"
 seo_description: "Pablito Bistro at Akra Antalya on Lara Caddesi: Cuban-style all-day bistro, pizzas, grills, wraps, salads and cocktails, 08:00–23:20, menu prices."
 photos_official:

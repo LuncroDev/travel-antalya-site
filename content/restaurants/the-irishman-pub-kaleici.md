@@ -19,7 +19,7 @@ excerpt: "Kaleiçi Irish pub with live football and darts: English breakfast ₺
 seo_title: "The Irishman Pub Kaleiçi: Menu, Sport, Darts"
 seo_description: "The Irishman Pub on Hesapçı Sokak, Kaleiçi: live football and F1 on screens, darts, draught Guinness and a menu from English breakfast to steaks."
 booking_note: "Book with the site's form, by phone on +90 553 981 13 93 or by email. The form only offers times from 11:00 to 23:30, and the contact page's map gives a different door number, so check both."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-the-irishman-pub-kaleici-1.jpg"
     alt: "Black-and-white view along a long wooden bar with beer taps, leather bar stools, brick walls, hanging metal shelves and patterned floor tiles"

@@ -14,7 +14,7 @@ booking_note: "Book by WhatsApp or phone. The site gives two different closing t
 category: "Modern Mediterranean and meze"
 tagline: "Long tables, rakı set menus and sunset over the Bey Mountains in Konyaaltı."
 source_label: "Official venue information"
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-4-kose-restaurant-konyaalti-p01.webp"
     photo_role: "host-building"

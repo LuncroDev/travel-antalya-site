@@ -106,4 +106,4 @@ The park's guide says so, and the Musical Boat Parade is billed as free. The Can
 
 ### Is any restaurant at The Land of Legends Michelin-starred?
 
-No. The MICHELIN Guide Türkiye does not cover Antalya. NEMO and Asil have been recognised by Gault&Millau instead.
+No. The 2027 MICHELIN Guide Türkiye, the first edition to cover Antalya, lists no restaurant at The Land of Legends, and none of its 21 Antalya restaurants has a star. NEMO and Asil have been recognised by Gault&Millau instead.

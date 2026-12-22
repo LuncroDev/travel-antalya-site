@@ -18,7 +18,7 @@ slug: korsan-fish-terrace
 category: Mediterranean seafood
 tagline: "A rooftop above Korsan Meze and Kalkan's town beach, cooking Mediterranean fish served off the bone, with a short meat list for non-fish eaters."
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 seo_title: "Korsan Fish Terrace Kalkan: 2026 Menu Prices, Booking"
 seo_description: "Rooftop seafood in Kalkan above Korsan Meze: dishes and prices from the 2026 dinner menu, wine, live music nights, booking and what to check first."
 photos_official:

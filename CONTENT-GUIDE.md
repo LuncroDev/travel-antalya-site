@@ -40,7 +40,10 @@ When `_data/thinPages.json` is empty, switch the 4 upgrades to refreshing the ol
 3. **No copied text.** Write in your own words; never paste paragraphs from hotel sites, TripAdvisor, etc.
 4. **Events:** set `date_verified: true` only when the exact day/month/year is on the primary page.
    Never roll last year's festival forward.
-5. **Michelin:** the 2026 MICHELIN Guide Türkiye does not cover Antalya — never call a venue starred/selected.
+5. **Michelin:** the 2027 MICHELIN Guide Türkiye (published December 2026) is the first to cover Antalya. Its Antalya list
+   (https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurants) had 21 restaurants on 2026-12-22: 7 Bib Gourmand,
+   14 selected, no stars. Only state a venue's Michelin status if its own guide.michelin.com page shows it today; never call
+   an Antalya venue starred unless that page says so.
 6. **Photos:** only use photos you can license (Wikimedia Commons CC BY / CC BY-SA, Pexels, Unsplash, or
    photos the owner supplied). Add each to `_data/editorialPhotos.json` with author, licence, licence URL,
    source URL, caption, `kind` (`property` or `destination`), `district_slug`, and for properties
@@ -76,7 +79,8 @@ if published), *What to check for this stay*.
 
 **Restaurant** — same keys as the hotel minus `category` values; use a cuisine `category`
 (e.g. "Seafood and meze"), a precise `neighborhood` (e.g. "Kaleiçi / Mescit Sokak"), and add
-`michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."`.
+`michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked YYYY-MM-DD)."`, or the venue's
+actual status ("Bib Gourmand in…" / "Listed in…, without a star or Bib Gourmand") after checking its guide.michelin.com page.
 Body 300–500 words: *The food*, *The setting*, *When to go*, *Booking*.
 
 **Event** — copy the keys of an existing file in `content/events/` (`start_date`, optional `end_date`,

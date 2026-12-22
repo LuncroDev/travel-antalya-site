@@ -18,7 +18,7 @@ excerpt: "Sade Lounge, Alanya: sushi rolls from 470 TL, sets for two to four, gr
 seo_title: "Sade Lounge Alanya: Sushi, Cocktails, Harbour"
 seo_description: "Sade Lounge on Alanya's harbour street, opposite the Red Tower: sushi rolls, sashimi, sushi sets, grills and cocktails, with a terrace over the harbour."
 booking_note: "Its own site gives no opening hours; the 12:00–24:00 comes from the guest guide of Numa Port, the group's hotel. Book by WhatsApp on +90 530 596 24 14, and order the Mi-Su set ahead."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-sade-lounge-alanya-1.jpg"
     alt: "Sade's blue neon sign and glass front on the harbour street at night, with the lit harbour, boats and hillside behind"

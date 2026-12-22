@@ -16,7 +16,7 @@ excerpt: "La Spezia, Side: pizza, pasta, sushi, steaks and Turkish grills, with 
 seo_title: "La Spezia Side: Pizza, Sushi and Live Music"
 seo_description: "La Spezia on Fatih Sultan Mehmet Bulvarı, Side: pizza, pasta, sushi, steaks and Turkish grills, with live a cappella on Fridays. Open daily 11:30–01:00."
 booking_note: "We couldn't read any prices: the 36-page menu is a scanned PDF. Message Murat on WhatsApp, +90 537 495 60 85, and confirm winter opening before you go."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-la-spezia-side-1.jpg"
     alt: "The front of La Spezia at dusk, with neon signs for steak and burgers, a black awning, steps and a suit of armour by the door"

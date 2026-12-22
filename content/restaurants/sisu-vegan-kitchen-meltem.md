@@ -14,7 +14,7 @@ excerpt: "Sisu Vegan Kitchen, Meltem: a 100% plant-based kitchen with ramen, bow
 booking_note: "Book with the form on Sisu's website. Its contact page, with the phone number and a second set of hours, didn't load for us on 22 December, so check the hours before a Sunday visit."
 seo_title: "Sisu Vegan Kitchen, Meltem Antalya: Plant-Based Food"
 seo_description: "Sisu Vegan Kitchen in Meltem, Antalya: 100% plant-based ramen, bowls, wraps and smoothie bowls, lira prices read Dec 2026, hours, cakes and booking."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 ---
 Sisu is a small, fully plant-based kitchen in Meltem, the residential neighbourhood west of Antalya's old town. Ceren Sansar and Mehmet Can Birincioğlu opened it in 2024. The home page also promises no added sugar or additives. We read Sisu's website, online menu and blog on 22 December 2026. We have not eaten here.
 

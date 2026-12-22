@@ -14,7 +14,7 @@ excerpt: "Sea-view fish restaurant on Lara Caddesi: set menus from 2,400 TL with
 seo_title: "Kumm Balık Lara: Set Menus, Fish, Kids' Area"
 seo_description: "Kumm Balık on Lara Caddesi, Çağlayan: a sea-view fish restaurant with three set menus of meze, sea bass and dessert, and a supervised kids' play area."
 booking_note: "Book by phone or WhatsApp on 0546 242 17 17. The site publishes no opening hours and prices most fish only at the table, so ask both when you book."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-kumm-balik-lara-r01.jpg"
     alt: "Bright glass-walled dining room with white tablecloths, blue upholstered chairs, white service stations and amber pendant lamps, with daylight streaming through the windows."

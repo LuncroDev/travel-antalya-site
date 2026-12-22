@@ -26,7 +26,7 @@ excerpt: "NEMO, The Land of Legends: aquarium dining in Kadriye with seafood, su
 booking_note: "Book through SevenRooms or WhatsApp (+90 505 178 13 46) and ask which last-order time applies, whether you need a park ticket to reach the restaurant, and the dress code."
 seo_title: "NEMO Land of Legends: Aquarium Restaurant in Belek"
 seo_description: "NEMO at The Land of Legends, Belek: aquarium dining with seafood, sushi and a Peruvian chef, two Gault&Millau toques (2027), hours and how to book."
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-nemo-restaurant-lounge-p01.webp"
   - src: "/images/uploads/venue-nemo-restaurant-lounge-p02.webp"

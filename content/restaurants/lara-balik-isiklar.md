@@ -27,7 +27,7 @@ slug: lara-balik-isiklar
 category: Seafood and meze
 tagline: "A big fish-and-meze house on Tevfik Işık Caddesi in Gençlik, known for its Lara salad and close to a hundred meze, with views over the cliffs and the bay."
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-lara-balik-isiklar-p01.webp"
   - src: "https://larabalik.com/wp-content/uploads/2023/01/060A4644-scaled.jpg"

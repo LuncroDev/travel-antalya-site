@@ -12,7 +12,7 @@ slug: "bi-lokma-restaurant"
 category: "Turkish home-style cooking"
 tagline: "A central Kaş restaurant for Turkish breakfast, meze and home-style mains."
 source_label: "Official venue information"
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-bi-lokma-restaurant-r01.jpg"
     alt: "A stone building with a wooden balcony and blue shutters behind a white picket fence, with a green bi lokma Mama's Kitchen sign by the gate."

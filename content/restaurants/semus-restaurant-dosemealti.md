@@ -18,7 +18,7 @@ excerpt: "Semus Restaurant in Döşemealtı: Adana kebab, pide, lahmacun, soups 
 seo_title: "Semus Restaurant Döşemealtı: Kebab, Breakfast"
 seo_description: "Semus in Döşemealtı, near Termessos: Adana kebab, pide, lahmacun, soups and serpme kahvaltı, with a garden, a children's corner and free parking."
 booking_note: "The website gives three different sets of opening hours (07:00–00:00, 08:00–02:00 and 24 hours), so call +90 242 421 37 00 before an early breakfast or a late visit."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-semus-restaurant-dosemealti-1.jpg"
     alt: "A glass-fronted single-storey restaurant with a large yellow SEMUS RESTAURANT sign on the roof, reached by stone steps and a green carpet between low hedges"

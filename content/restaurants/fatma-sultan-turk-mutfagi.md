@@ -18,7 +18,8 @@ slug: fatma-sultan-turk-mutfagi
 category: Turkish and Ottoman; vegan options
 tagline: "Hand-made mantı, Ottoman classics and a proper vegan menu in a restored 19th-century house with a garden, a short walk from Kaleiçi."
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 22 December 2026)."
+source_urls: ["https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/fatma-sultan"]
 seo_title: "Fatma Sultan, Haşimişcan Antalya: Menu, Vegan & Hours"
 seo_description: "Fatma Sultan in Haşimişcan near Kaleiçi: mantı, hünkar beğendi and vegan dishes in a restored 1800s house. Prices, hours and booking."
 photos_official:
@@ -83,3 +84,5 @@ Book with the form on the website's reservation page, or call 0530 254 16 80. Yo
 ## Around the old town
 
 From here it's an easy stroll into [Kaleiçi Old Town](/things-to-do/kaleici-old-town/). For more tables inside the walls, see [where to eat in Kaleiçi](/blog/where-to-eat-in-kaleici/). Planning a slow morning? Our [Turkish breakfast guide](/blog/turkish-breakfast-in-antalya/) explains what arrives on the table. Our guide to [Antalya's local dishes](/blog/what-food-is-antalya-known-for-local-dishes-to-try/) covers what to try next.
+
+**MICHELIN Guide:** Fatma Sultan is listed in the 2027 MICHELIN Guide Türkiye, the first edition to cover Antalya. It is a selected restaurant, without a star or Bib Gourmand. See [its MICHELIN page](https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/fatma-sultan).

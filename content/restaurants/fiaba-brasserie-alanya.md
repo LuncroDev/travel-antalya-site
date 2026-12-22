@@ -27,7 +27,7 @@ excerpt: "Italian brasserie below Alanya Castle: breakfast from ₺650, Black Pe
 seo_title: "Fiaba Brasserie Alanya: Breakfast and Dinner"
 seo_description: "Fiaba Brasserie below Alanya Castle: breakfast until 13:00, then risotto, pasta, pizza, steak and fish. Open daily from 09:00, to 01:00 at weekends."
 booking_note: "Book with the site's form, by phone or by WhatsApp on +90 539 382 88 58; a request only stands once the team replies. Main-course prices in the PDF menu are hard to match to dishes, so ask."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-fiaba-brasserie-alanya-1.jpg"
     alt: "Grilled octopus on a creamy purée with a red sauce, served on a grey plate beside a glass of white wine and a salad, on a table with a patterned placemat"

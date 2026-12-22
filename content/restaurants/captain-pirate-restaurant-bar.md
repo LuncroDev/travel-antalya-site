@@ -14,7 +14,7 @@ slug: captain-pirate-restaurant-bar
 category: International restaurant and bar
 tagline: A pirate-themed Kemer restaurant and bar combining dinner with a lively atmosphere.
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-captain-pirate-restaurant-bar-p01.webp"
   - src: "/images/uploads/venue-captain-pirate-restaurant-bar-p02.webp"

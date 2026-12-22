@@ -22,7 +22,7 @@ excerpt: "Kale Panorama on Kale Caddesi, Alanya: terraces above Tophane, brunch,
 booking_note: "Book by phone or WhatsApp, ask for a terrace table, and ask whether the 'free service' (shuttle) on its contact page still runs and from where."
 seo_title: "Kale Panorama Restaurant, Alanya: Terraces, Food"
 seo_description: "Kale Panorama Restaurant at Kale Caddesi 15, Alanya: terraces on the castle road, brunch, Mediterranean food, steaks and cocktails, hours and booking."
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-kale-panorama-restaurant-p01.webp"
   - src: "https://alanyapanorama.com/upload/galeri/thump_1781622518.jpeg"

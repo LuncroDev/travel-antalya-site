@@ -25,7 +25,8 @@ slug: vahap-usta-et-restaurant
 category: Steaks, kebabs and Turkish grills
 tagline: "A Konyaaltı meat house for dry-aged steaks, grilled lamb and more than twenty kebabs, with meze to start and baklava to finish."
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Bib Gourmand in the 2027 MICHELIN Guide Türkiye (checked 22 December 2026)."
+source_urls: ["https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/vahap-restaurant"]
 seo_title: "Vahap Usta Et Restaurant, Konyaaltı: Steaks & Kebabs"
 seo_description: "Vahap Usta in Gürsu, Konyaaltı: dry-aged steaks, lamb, kebabs and meze. What's on the menu, the setting and how to book a table."
 photos_official:
@@ -84,3 +85,5 @@ The website describes a modern, stylish dining room and speaks of a view of Anta
 ## More in Konyaaltı
 
 A steak dinner here rounds off a day on [Konyaaltı Beach](/things-to-do/konyaalti-beach/). Our [Konyaaltı guide](/blog/things-to-do-in-konyaalti/) has more ideas for the area. For charcoal grills and meze in Konyaaltı's Liman quarter, compare [Közz Liman](/restaurants/kozz-liman-ocakbasi-konyaalti/), and read [how an ocakbaşı night works](/blog/ocakbasi-and-meyhane-nights-in-antalya/) before you order.
+
+**MICHELIN Guide:** Vahap Restaurant holds a **Bib Gourmand** in the 2027 MICHELIN Guide Türkiye, the first edition to cover Antalya. The Bib Gourmand marks good cooking at a reasonable price; it is not a star. See [its MICHELIN page](https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/vahap-restaurant).

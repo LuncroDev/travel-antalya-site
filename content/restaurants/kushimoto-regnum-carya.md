@@ -14,7 +14,7 @@ excerpt: "Kushimoto at Regnum Carya, Belek: Japanese sushi bar and teppanyaki ta
 booking_note: "Booking is required and Kushimoto charges a per-person cover that Regnum doesn't publish, with teppanyaki at menu prices, so ask for both when you reserve."
 seo_title: "Kushimoto, Regnum Carya Belek: Japanese Restaurant"
 seo_description: "Kushimoto at Regnum Carya, Belek: sushi bar, tempura and teppanyaki, one Gault&Millau toque (11.5) for 2027, cover charge, booking and phone numbers."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-kushimoto-regnum-carya-1.jpg"
     alt: "A dining room panelled in light wood with grey upholstered chairs, small table lamps, black pendant lights and white blossom trees by tall windows."

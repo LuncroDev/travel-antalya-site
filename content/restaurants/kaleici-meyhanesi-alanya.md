@@ -14,7 +14,7 @@ excerpt: "Meyhane on Alanya's harbour street: 33 mezes from 125 TL, sea bass or 
 seo_title: "Kaleiçi Meyhanesi Alanya: Meze, Rakı, Hours"
 seo_description: "Kaleiçi Meyhanesi on İskele Caddesi, Alanya's harbour street: 33 mezes, grills and fish, and 30 rakı options on a priced menu. Listed as open 16:00–24:00."
 booking_note: "The menu site gives no hours; the guest guide of Numa Port, the group's hotel on the same street, lists 16:00–24:00 (checked 10 December 2026). Call +90 546 639 42 63 in winter, and ask whether the menu prices are current."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-kaleici-meyhanesi-alanya-r01.jpg"
     alt: "Grilled Tekirdağ-style meatballs on a white oval plate with a charred green pepper, a roasted tomato, rice pilaf with vermicelli and purple basil leaves."

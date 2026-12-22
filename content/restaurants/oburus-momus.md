@@ -15,7 +15,7 @@ source_urls:
 last_checked: "2026-12-19"
 excerpt: "Oburus Momus, Kaş: a vegan and vegetarian restaurant on the peninsula with Asian and Italian dishes from 360, cocktails and sunsets. Bookings only."
 booking_note: "Momus takes reservations only, online or by WhatsApp, and its site gives no season, so check it is open before you head out to the peninsula."
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 status_note: "The official site lists daily hours of 17:00–00:00 but no season; confirm it is open on your dates."
 seo_title: "Oburus Momus, Kaş: Vegan Restaurant, Menu, Prices"
 seo_description: "Oburus Momus on the Kaş peninsula: vegan and vegetarian menu with prices, cocktails, 17:00–midnight hours, reservations only, and what to check first."

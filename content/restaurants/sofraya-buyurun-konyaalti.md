@@ -21,7 +21,7 @@ excerpt: "Home-style Turkish cooking near Konyaaltı Beach: soup ₺95, olive-oi
 seo_title: "Sofraya Buyurun Konyaaltı: Menu and Hours"
 seo_description: "Sofraya Buyurun on Atatürk Bulvarı, Konyaaltı: home-style soups, olive-oil dishes, güveç and stone-oven pide near the beach, open daily 11:30–21:30."
 booking_note: "There is no online booking. Call +90 242 229 29 00, especially for groups. The site gives 21:30 as closing time in most places but 22:00 in its meta description, so arrive well before 21:30."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-sofraya-buyurun-konyaalti-1.webp"
     alt: "A dining room with wooden chairs, light-blue table runners and a retractable awning roof, glass walls onto the street and a serving counter at the back"

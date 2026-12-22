@@ -28,7 +28,8 @@ slug: 7-mehmet
 category: Turkish and Mediterranean
 tagline: "Three generations of the Akdağ family cooking Antalya classics, from cive to candied pumpkin, in a city park above Konyaaltı Beach."
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 22 December 2026)."
+source_urls: ["https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/7-mehmet-restaurant"]
 seo_title: "7 Mehmet Antalya: Kültür Parkı Menu, Hours & Booking"
 seo_description: "7 Mehmet in Antalya's Atatürk Kültür Parkı: a family kitchen since 1937. Signature dishes, the sea-view terrace, opening hours and how to book."
 photos_official:
@@ -87,3 +88,5 @@ Atatürk Kültür Parkı is a large green park at the top of Konyaaltı Beach, n
 In Gault&Millau Türkiye's 2026 guide, 7 Mehmet scored **15/20 and three toques** in the Traditional Cuisine category. Mehmet Akdağ also took a Second-Generation Business Award. The 2027 guide is due on 14 December 2026, so scores may change. Our [Gault&Millau Antalya guide](/blog/gault-millau-antalya-restaurants-2026/) lists the other local winners.
 
 Pair lunch with a walk down to [Konyaaltı Beach](/things-to-do/konyaalti-beach/), or see our [Muratpaşa district guide](/destinations/muratpasa/). To read up on the dishes first, try our guide to [Antalya's local food](/blog/what-food-is-antalya-known-for-local-dishes-to-try/). For a traditional lunch in the city centre, [Parlak](/restaurants/parlak-restaurant/) has cooked in an old han by the Clock Tower since 1954.
+
+**MICHELIN Guide:** 7 Mehmet Restaurant is listed in the 2027 MICHELIN Guide Türkiye, the first edition to cover Antalya. It is a selected restaurant, without a star or Bib Gourmand. See [its MICHELIN page](https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/7-mehmet-restaurant).

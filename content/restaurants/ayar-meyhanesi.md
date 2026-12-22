@@ -16,7 +16,7 @@ slug: ayar-meyhanesi
 category: Turkish meyhane, seafood and meze
 tagline: "A Kaleiçi meyhane on the old town's main lane, built around fresh fish, cold meze and a long, sociable dinner."
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 seo_title: "Ayar Meyhanesi Kaleiçi: Fish, Meze and Booking"
 seo_description: "Ayar Meyhanesi on Hesapçı Sokak, Kaleiçi: a fish and meze meyhane since 2017. Dishes to try, how a meyhane night works, booking and what to check."
 photos_official:

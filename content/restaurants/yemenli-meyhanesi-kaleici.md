@@ -14,7 +14,7 @@ excerpt: "Yemenli Meyhanesi in Kaleiçi: meze, grilled fish and live music night
 seo_title: "Yemenli Meyhanesi Kaleiçi: Meze, Fish, Music"
 seo_description: "Yemenli Meyhanesi on Zeytin Sokak, Kaleiçi: a stone-house meyhane with a garden for about 120, 20+ cold meze, seafood and live music every night."
 booking_note: "The website prints dishes but no prices; the priced menu is a PDF we could not open. Call or WhatsApp to ask for current prices and the set (fiks) menu, and ask about the private car park when you book."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-yemenli-meyhanesi-kaleici-1.webp"
     alt: "Tables with white and turquoise cloths set outside an old stone house on a lantern-lit Kaleiçi lane at dusk"

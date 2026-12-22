@@ -21,7 +21,8 @@ slug: sirali-kebap-antalya
 category: Turkish and Ottoman-inspired kebabs
 tagline: "A modern kebab house on Eski Lara Caddesi in Çağlayan, reworking Turkish and Ottoman classics, with its first Gault&Millau toque in the 2027 guide."
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Bib Gourmand in the 2027 MICHELIN Guide Türkiye (checked 22 December 2026)."
+source_urls: ["https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/s%C4%B1ral%C4%B1-kebap-1207880"]
 photos_official:
   - src: "/images/uploads/venue-sirali-kebap-antalya-p01.webp"
   - src: "https://www.siralikebap.com/wp-content/uploads/2022/10/slider_1-1500x550.jpg"
@@ -68,3 +69,5 @@ None of the Sıralı pages we opened gives opening hours or a closing day. Oggus
 - **Online:** the site's "Reservation" button only jumps to the contact list. There's no booking form.
 
 Make a Lara afternoon of it with the [Düden Waterfalls](/things-to-do/duden-waterfalls/) before dinner. Our [where to eat in Lara](/blog/where-to-eat-in-lara-antalya/) guide covers the fish houses and grills nearby, [ocakbaşı and meyhane nights](/blog/ocakbasi-and-meyhane-nights-in-antalya/) explains how a grill-side evening runs, and the [Muratpaşa guide](/destinations/muratpasa/) has the wider district.
+
+**MICHELIN Guide:** Sıralı Kebap holds a **Bib Gourmand** in the 2027 MICHELIN Guide Türkiye, the first edition to cover Antalya. The Bib Gourmand marks good cooking at a reasonable price; it is not a star. See [its MICHELIN page](https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/s%C4%B1ral%C4%B1-kebap-1207880).

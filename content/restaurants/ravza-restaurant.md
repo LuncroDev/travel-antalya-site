@@ -14,7 +14,7 @@ slug: ravza-restaurant
 category: Traditional Turkish
 tagline: A family-founded Alanya restaurant dating to 1955, with a broad Turkish menu.
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-ravza-restaurant-p01.webp"
   - src: "/images/uploads/venue-ravza-restaurant-p02.webp"

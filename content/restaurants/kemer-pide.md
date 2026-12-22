@@ -17,7 +17,7 @@ excerpt: "Kemer Pide, open since 1990 in central Kemer: stone-oven pide from 400
 seo_title: "Kemer Pide: Stone-Oven Pide, Kebabs, Hours"
 seo_description: "Kemer Pide, family-run on Atatürk Caddesi in central Kemer: stone-oven pide, lahmacun, kebabs and home-style stews, with outdoor seating. Open every day."
 booking_note: "Its two websites give different hours: 08:00–22:00 and 07:00–23:00. Call +90 242 814 42 95 if you plan to come early or late."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 ---
 Kemer Pide, also written Kemerpide, is the kind of place resort towns need more of: a pide and kebab house in the centre of Kemer with a stone oven, a tray of daily stews and prices you can read before you go. Hüseyin Çakmak opened it in 1990, and Özkan and Gökhan Çakmak run it today. We read its website (© 2026) and its second page on the DISH platform on 7 December 2026.
 

@@ -14,7 +14,7 @@ excerpt: "Karma in ancient Side: a sunset restaurant and night club since 2012, 
 booking_note: "Karma's online form is switched off, so book by phone or WhatsApp, and note the smart-casual dress code: no shorts, slippers or tracksuits."
 seo_title: "Karma Side: Sunset Restaurant in Ancient Side"
 seo_description: "Karma, Turgut Reis Caddesi 160, ancient Side: a seafront restaurant and night club since 2012 with daily mezes, cocktails, phone bookings and a dress code."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-karma-side-p02.webp"
   - src: "/images/uploads/venue-karma-side-g01.webp"

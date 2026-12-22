@@ -13,7 +13,7 @@ slug: barinak-balik-evi-lara
 category: Seafood and meze
 tagline: A Lara seafood restaurant with seasonal meze and a garden setting.
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-barinak-balik-evi-lara-p01.webp"
   - src: "https://www.barinakbalikevi.com/wp-content/uploads/2024/12/Snapinsta.app_321612689_1388014048621445_1813172985508198839_n_1080-e1728472951826-768x553.jpg"

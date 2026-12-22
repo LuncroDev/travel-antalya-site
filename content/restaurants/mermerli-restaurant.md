@@ -25,7 +25,7 @@ excerpt: "Mermerli, Kaleiçi: a governorship-run café above Mermerli beach with
 booking_note: "No opening hours are published and the site's phone and WhatsApp numbers are placeholders, so check Instagram (@mermerlirestoran) before you walk down. The beach below is run separately."
 seo_title: "Mermerli, Kaleiçi: Regional Café Above Mermerli Beach"
 seo_description: "Mermerli in Kaleiçi: a governorship-run café above Mermerli beach with Antalya desserts, peel jams, honey and Turkish coffee. Menu prices and tips."
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-mermerli-restaurant-p01.webp"
     alt: "Mermerli Restaurant in Kaleiçi"

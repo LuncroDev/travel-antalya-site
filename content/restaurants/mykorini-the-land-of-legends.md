@@ -14,7 +14,7 @@ excerpt: "MykOrini at The Land of Legends, Kadriye: Greek meze and seafood, sirt
 seo_title: "MykOrini Land of Legends: Greek Taverna"
 seo_description: "MykOrini at The Land of Legends, Kadriye: Greek meze and seafood, sirtaki and plate smashing at night. Open daily 16:00–00:00; elegant dress code."
 booking_note: "Book through the online form or WhatsApp +90 507 634 08 34. The dress code is 'elegant', and New Year's Eve, Valentine's Day and public holidays need pre-payment."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-mykorini-the-land-of-legends-r01.jpg"
     alt: "White Aegean-style dining room with blue cushioned banquettes and suspended light fittings, seen through an arch framed by pink bougainvillea"

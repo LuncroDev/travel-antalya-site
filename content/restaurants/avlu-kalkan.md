@@ -14,7 +14,7 @@ booking_note: "Breakfast only, 09:30–15:00 daily according to the site; season
 category: "Turkish breakfast (serpme kahvaltı)"
 tagline: "A long Turkish spread breakfast in the village of Bezirgan, near Kalkan."
 source_label: "Official venue information"
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-avlu-kalkan-2.jpg"
     alt: "Breakfast tables under an olive tree in the garden at Avlu Kalkan"

@@ -8,13 +8,13 @@ district_slug: "muratpasa"
 official_url: "https://gozbalik.com/"
 source_url: "https://gozbalik.com/menu"
 source_label: "Official venue information"
-source_urls: ["https://gozbalik.com/","https://gozbalik.com/menu"]
+source_urls: ["https://gozbalik.com/","https://gozbalik.com/menu", "https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/goz-bal%C4%B1k"]
 last_checked: "2026-11-14"
 excerpt: "Seafood on Lara Caddesi, Şirinyalı: lakerda, shrimp mantı, sea bass simit, fish by the kilo and a long rakı list. Opening hours are not published."
 seo_title: "Göz Balık Lara: Seafood Meze and Rakı"
 seo_description: "Göz Balık on Lara Caddesi, Şirinyalı: nearly 40 cold meze, around 30 hot starters, fish by the kilo and a long rakı list. No hours published; call first."
 booking_note: "No opening hours on the site; call or WhatsApp +90 543 529 99 86. Most whole fish is priced by the kilo, so ask the price before it goes on the grill."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-goz-balik-lara-1.webp"
     alt: "Glass-walled dining room with white tablecloths and wicker lamps at Göz Balık"
@@ -56,3 +56,5 @@ Neither the home page nor the menu gives opening hours, so phone first, above al
 Call or WhatsApp +90 543 529 99 86, the only number on the site. It does not say whether a reservation is required. Card payment is not published.
 
 Göz Balık joins a crowded seafood row. Compare [Kalamar Balık](/restaurants/kalamar-balik-lara/), [Barınak Balık Evi](/restaurants/barinak-balik-evi-lara/) and [Lara Balık Işıklar](/restaurants/lara-balik-isiklar/), or swap fish for grills at [Çatı Ocakbaşı](/restaurants/cati-ocakbasi-antalya/), also in Şirinyalı. For a base nearby, browse the [Lara & Kundu hotels](/hotels/?area=Lara%20%26%20Kundu).
+
+**MICHELIN Guide:** Göz Balık is listed in the 2027 MICHELIN Guide Türkiye, the first edition to cover Antalya. It is a selected restaurant, without a star or Bib Gourmand. See [its MICHELIN page](https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/goz-bal%C4%B1k).

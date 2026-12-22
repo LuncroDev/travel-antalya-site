@@ -14,7 +14,7 @@ booking_note: "The website publishes no opening hours or prices. Call +90 242 78
 category: "Mediterranean, seafood and grills"
 tagline: "Meze, seafood and grills on Alanya's harbour street, looking up at the castle and the Red Tower."
 source_label: "Official venue information"
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-guverte-restaurant-alanya-1.webp"
     alt: "A table set with wine and starters at Güverte, with boats in Alanya harbour behind"

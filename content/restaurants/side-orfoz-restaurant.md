@@ -16,7 +16,7 @@ slug: side-orfoz-restaurant
 category: Seafood, Turkish and international
 tagline: "Fresh fish, Turkish grills and steaks on the harbour street of ancient Side, in a historic building with sunset views."
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 seo_title: "Side Orfoz Restaurant, Side Harbour: Menu and Prices"
 seo_description: "Side Orfoz on Liman Caddesi in ancient Side: fresh fish, grills and steaks, menu prices read on 15 December 2026, booking and what to check first."
 photos_official:

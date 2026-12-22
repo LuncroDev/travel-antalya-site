@@ -14,7 +14,7 @@ excerpt: "Lebanese, Turkish and Moroccan mezes and grills in Kadriye near Belek:
 seo_title: "Asil Restaurant Kadriye: Menu and Set Lunch"
 seo_description: "Asil Restaurant at The Land of Legends in Kadriye: Lebanese, Turkish and Moroccan mezes and grills, a five-course set lunch, open daily 14:00–00:00."
 booking_note: "Book through the online booking link on the site, or by phone or WhatsApp on +90 507 634 08 34. À la carte prices are only in PDF menus, and the €35 lunch and €45 rakı-night sets are for two or more people."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-asil-restaurant-kadriye-1.webp"
     alt: "Asil's dining room: red walls, clusters of gold pendant lamps, patterned floor tiles and velvet chairs"

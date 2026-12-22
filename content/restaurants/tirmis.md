@@ -15,7 +15,7 @@ slug: tirmis
 category: Regional Antalya cuisine
 tagline: A resort restaurant devoted to Antalya flavours such as hibeş, tahini piyaz and pumpkin dessert.
 source_label: Official venue information
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 status_note: Brand pages are transitioning between Lara Barut Collection and BAYOU Lara. Confirm the restaurant’s current booking destination before travelling.
 photos_official:
   - src: "/images/uploads/venue-tirmis-p01.webp"

@@ -15,7 +15,7 @@ excerpt: "Alâ Restaurant in Kalkan's old town: 20 mezes, salt-baked fish for tw
 seo_title: "Alâ Restaurant Kalkan: Menu, Meze, Hours"
 seo_description: "Alâ Restaurant in Kalkan's old town: 20 cold mezes, salt-baked fish for two, steaks and vegan mains in a lantern-lit courtyard, open daily 12:00–01:00."
 booking_note: "The online menu has a TL column but no prices in it. Book by WhatsApp on +90 531 335 30 90, ask for the priced menu, and check it's open if you come in winter."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-ala-restaurant-kalkan-1.jpg"
     alt: "A stone-paved courtyard seen from above at dusk, with white tables, potted trees, woven lanterns and an old stone wall with the Alâ Kalkan sign"

@@ -19,7 +19,7 @@ excerpt: "A Kepez pide and kebab salon open 10:45–04:00 daily: lahmacun from �
 seo_title: "Ali Baba Pide Kebap Kepez: Menu and Hours"
 seo_description: "Ali Baba Pide Kebap Salonu in Kepez: a neighbourhood pide, lahmacun and kebab salon open 10:45–04:00 daily, with a priced menu and a delivery line."
 booking_note: "No online booking. Phone 0242 503 16 36 rather than using the site's WhatsApp link, which is one digit short of the delivery number (0545 939 10 30)."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 ---
 Ali Baba Pide Kebap Salonu is a neighbourhood pide and kebab house on 75. Yıl Caddesi in Kültür Mahallesi, in [Kepez](/destinations/kepez/), the inland district north of Antalya's centre: a place for a quick lahmacun at lunch or a pide after midnight. We read its website on 30 November 2026. The site prints no founding date or © line, but its footer carries a 2026 credit, every image sits in a June 2026 upload folder, and the whole menu is priced.
 

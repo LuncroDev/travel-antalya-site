@@ -14,7 +14,7 @@ category: Turkish and Mediterranean
 tagline: A legacy Kaleiçi restaurant address on Mescit Sokak, now also listed under Hasanağa Karma / Karma Kaleiçi.
 source_label: Identity and address source
 identity_unverified: true
-michelin_note: No verified Michelin distinction for this Antalya venue in the 2026 selection.
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 status_note: 'Identity requires confirmation: older Hasanağa page remains live; a 2025 institutional listing uses Karma Kaleiçi / Hasanağa Karma.'
 photos_official:
   - src: "/images/uploads/venue-hasanaga-restaurant-p01.webp"

@@ -14,7 +14,7 @@ excerpt: "A sea-view restaurant in Side: a long serpme breakfast, octopus and se
 seo_title: "Zula Side: Sea-View Breakfast and Menu"
 seo_description: "Zula in central Side: a sea-view restaurant with a long serpme breakfast, octopus and sea bass, çökertme, testi kebabı, vegan bowls and a kids' menu."
 booking_note: "The site publishes no prices and no opening hours. Message or call 0533 191 07 77 to book and to check it is open, especially outside the summer season."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-zula-side-1.jpg"
     alt: "Diners at lamp-lit tables on Zula's seafront terrace in Side at night"

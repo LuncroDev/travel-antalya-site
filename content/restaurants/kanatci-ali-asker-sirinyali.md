@@ -25,7 +25,7 @@ excerpt: "Şirinyalı grill house since 2002: charcoal chicken wings ₺780, Ada
 seo_title: "Kanatçı Ali Asker Şirinyalı: Wings and Kebabs"
 seo_description: "Kanatçı Ali Asker on Eski Lara Caddesi, Şirinyalı: oak-charcoal chicken wings, liver, Adana, ali nazik, pide and künefe. Open daily 10:00 to midnight."
 booking_note: "Book through the site's form or call 0242 323 62 67 or 0532 200 41 21; no WhatsApp number is listed. The menu pages show 2026 photos but no menu date, so check prices as you order."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-kanatci-ali-asker-sirinyali-r01.jpg"
     alt: "Garden entrance with a wooden arch bearing the Kanatçı Ali Asker sign, framed by clipped hedges and large shady trees, with the terrace visible behind."

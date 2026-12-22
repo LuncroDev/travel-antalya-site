@@ -14,7 +14,7 @@ excerpt: "The Kitchen by Korsan, Kalkan: an all-day upstairs bistro with handmad
 booking_note: "The Kitchen publishes no opening hours or season, and Korsan's two pages give different phone numbers, so email admin@korsankalkan.com to book and check it's open."
 seo_title: "The Kitchen by Korsan, Kalkan: Bistro and Café"
 seo_description: "The Kitchen by Korsan on Kalkan's Kalamar Road: all-day bistro and barista café, 2026 menu prices in lira, desserts, cocktails, live music, how to book."
-michelin_note: "No verified Michelin distinction for this Antalya venue in the 2026 selection."
+michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 ---
 The Kitchen by Korsan is a coffee shop with a bistro upstairs, a short walk from the centre of Kalkan on the Kalamar Road. It belongs to Korsan, the Kalkan company founded in 1979 that also runs [Korsan Meze](/restaurants/korsan-meze/) and the [Korsan Fish Terrace](/restaurants/korsan-fish-terrace/). We read Korsan's pages and the menus it uploaded in 2026 on 21 December 2026. We have not eaten here.
 
