@@ -18,6 +18,7 @@ source_urls:
 - https://vahaprestaurant.com/antalya-steak-restaurant/
 - https://vahaprestaurant.com/iletisim/
 - https://vahaprestaurant.com/antalya-restaurant-rezervasyon/
+- https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/vahap-restaurant
 last_checked: '2026-12-14'
 excerpt: "Vahap Usta in Gürsu, Konyaaltı: dry-aged steaks, lamb chops, beyti sarma and a long meze list. Book online or by phone; no hours or prices online."
 booking_note: "Book through the website's online form (run by Eat App) or call +90 242 229 51 51. No opening hours or prices are published, so ask about both when you book."
@@ -26,7 +27,6 @@ category: Steaks, kebabs and Turkish grills
 tagline: "A Konyaaltı meat house for dry-aged steaks, grilled lamb and more than twenty kebabs, with meze to start and baklava to finish."
 source_label: Official venue information
 michelin_note: "Bib Gourmand in the 2027 MICHELIN Guide Türkiye (checked 22 December 2026)."
-source_urls: ["https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/vahap-restaurant"]
 seo_title: "Vahap Usta Et Restaurant, Konyaaltı: Steaks & Kebabs"
 seo_description: "Vahap Usta in Gürsu, Konyaaltı: dry-aged steaks, lamb, kebabs and meze. What's on the menu, the setting and how to book a table."
 photos_official:

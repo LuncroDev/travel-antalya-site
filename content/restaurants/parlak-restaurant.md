@@ -26,6 +26,7 @@ source_urls:
 - https://www.kaleicioldtown.com/tr/tarihi-yerler/kale-kapisi-hanlari/4
 - https://kaleicioldtown.com/en/historic-sites/castle-gate-inns/14
 - https://www.hurriyetdailynews.com/amp/opinion/aylin-oney-tan/astonishing-antalya-187280
+- https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/parlak-restaurant
 last_checked: '2026-12-13'
 excerpt: "Parlak, Antalya: charcoal chicken and Turkish classics in the Zincirli Han by the Clock Tower since 1954. Open daily 12:00–00:00; book by phone."
 booking_note: "Book on +90 242 241 65 53 or +90 553 305 35 02, and reserve the 20-seat private room well ahead. No prices are published online, so ask when you call."
@@ -34,7 +35,6 @@ category: Traditional Turkish
 tagline: "A family restaurant in an old trading inn opposite the Clock Tower, open since 1954 and known for charcoal-grilled chicken."
 source_label: Official venue information
 michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 22 December 2026)."
-source_urls: ["https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/parlak-restaurant"]
 seo_title: "Parlak Restaurant, Kalekapısı Antalya: Menu & Booking"
 seo_description: "Parlak in Antalya's Zincirli Han by the Clock Tower: charcoal chicken since 1954, the wider menu, daily hours 12:00–00:00 and how to book."
 photos_official:

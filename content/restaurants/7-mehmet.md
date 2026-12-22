@@ -21,6 +21,7 @@ source_urls:
 - https://www.milliyet.com.tr/yazarlar/ali-eyuboglu/85-yillik-bir-restoran-7-mehmetin-oykusu-6783294
 - https://www.nationalgeographic.com/travel/article/best-restaurants-in-antalya-turkey
 - https://www.greenflagaward.org/park-summary/?park=4991
+- https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/7-mehmet-restaurant
 last_checked: '2026-12-13'
 excerpt: "7 Mehmet, Antalya: a family kitchen since 1937, now in Atatürk Kültür Parkı above Konyaaltı. Antalya classics, a sea-view terrace, 3 Gault&Millau toques."
 booking_note: "Book online (choose 7 Mehmet Antalya on the form) or call 444 07 07, and note allergies in the form. Listed hours are 11:00–00:00. We couldn't view prices online, so ask when you book."
@@ -29,7 +30,6 @@ category: Turkish and Mediterranean
 tagline: "Three generations of the Akdağ family cooking Antalya classics, from cive to candied pumpkin, in a city park above Konyaaltı Beach."
 source_label: Official venue information
 michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 22 December 2026)."
-source_urls: ["https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/7-mehmet-restaurant"]
 seo_title: "7 Mehmet Antalya: Kültür Parkı Menu, Hours & Booking"
 seo_description: "7 Mehmet in Antalya's Atatürk Kültür Parkı: a family kitchen since 1937. Signature dishes, the sea-view terrace, opening hours and how to book."
 photos_official:

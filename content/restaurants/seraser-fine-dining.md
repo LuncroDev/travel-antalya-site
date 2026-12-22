@@ -12,6 +12,7 @@ source_urls:
 - https://tuvanahotel.com/seraser-fine-dining-restaurant/
 - https://tuvanahotel.com/location/
 - https://www.gault-millau.com.tr/seraser-fine-dining-restaurant-5/
+- https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/seraser-fine-dining-restaurant
 last_checked: '2026-12-11'
 excerpt: "Seraser, Kaleiçi: Anatolian dishes reworked over fire in a historic house, dinner daily 16:00–24:00, mains about ₺1,350–2,950. Gault&Millau 1 toque."
 booking_note: "Booking isn't required but is recommended; give dietary needs when you book. The site asks for smart casual or formal dress. The tasting menu has no published dishes or price."
@@ -20,7 +21,6 @@ category: "Contemporary Anatolian, fine dining"
 tagline: "An old-town fine-dining room in a historic residence beside the Tuvana Hotel, cooking Anatolian and Mediterranean produce over fire."
 source_label: Official venue information
 michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 22 December 2026)."
-source_urls: ["https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/seraser-fine-dining-restaurant"]
 seo_title: "Seraser Fine Dining, Kaleiçi Antalya: Menu & Booking"
 seo_description: "Seraser in Kaleiçi, Antalya: Anatolian fine dining in a historic house, menu prices read December 2026, opening hours, dress code and how to book."
 photos_official:

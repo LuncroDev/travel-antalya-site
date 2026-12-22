@@ -11,6 +11,7 @@ source_urls:
 - https://www.fatmasultanrestaurant.com/en/masa-ay%C4%B1rt
 - https://www.fatmasultanrestaurant.com/general-5
 - https://www.fatmasultanrestaurant.com/ru/experience-details
+- https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/fatma-sultan
 last_checked: '2026-12-14'
 excerpt: "Fatma Sultan, Antalya: mantı, hünkar beğendi and a full vegan menu in a restored 1800s house in Haşimişcan. Open daily, with prices online."
 booking_note: "Book with the form on the website or call 0530 254 16 80, and mention vegan or allergy needs. The online menu prices carry no date, so they may have changed."
@@ -19,7 +20,6 @@ category: Turkish and Ottoman; vegan options
 tagline: "Hand-made mantı, Ottoman classics and a proper vegan menu in a restored 19th-century house with a garden, a short walk from Kaleiçi."
 source_label: Official venue information
 michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 22 December 2026)."
-source_urls: ["https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/fatma-sultan"]
 seo_title: "Fatma Sultan, Haşimişcan Antalya: Menu, Vegan & Hours"
 seo_description: "Fatma Sultan in Haşimişcan near Kaleiçi: mantı, hünkar beğendi and vegan dishes in a restored 1800s house. Prices, hours and booking."
 photos_official:

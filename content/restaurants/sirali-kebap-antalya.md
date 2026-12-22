@@ -12,6 +12,7 @@ source_urls:
 - https://www.siralikebap.com/?page_id=504&lang=en
 - https://www.gault-millau.com.tr/gaultmillau-turkiye-2027-gastronomi-rehberi-odulleri-sahiplerini-buldu/
 - https://www.oggusto.com/gastronomi/turkiye/antalyanin-en-iyi-restoranlari
+- https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/s%C4%B1ral%C4%B1-kebap-1207880
 last_checked: "2026-12-17"
 excerpt: "Sıralı Kebap Antalya: a modern kebab house in Çağlayan with charcoal grills, meze and vegan plates, a first Gault&Millau toque (2027) and booking numbers."
 booking_note: "No hours or online booking are published: call 0533 890 21 21 or 0242 323 21 23 and use the brand's address, Eski Lara Caddesi No:319 (one magazine prints No:419)."
@@ -22,7 +23,6 @@ category: Turkish and Ottoman-inspired kebabs
 tagline: "A modern kebab house on Eski Lara Caddesi in Çağlayan, reworking Turkish and Ottoman classics, with its first Gault&Millau toque in the 2027 guide."
 source_label: Official venue information
 michelin_note: "Bib Gourmand in the 2027 MICHELIN Guide Türkiye (checked 22 December 2026)."
-source_urls: ["https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/s%C4%B1ral%C4%B1-kebap-1207880"]
 photos_official:
   - src: "/images/uploads/venue-sirali-kebap-antalya-p01.webp"
   - src: "https://www.siralikebap.com/wp-content/uploads/2022/10/slider_1-1500x550.jpg"
