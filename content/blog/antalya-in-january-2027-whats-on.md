@@ -30,6 +30,7 @@ For the weather side of the question, read [is January a bad time to visit Antal
 | 9 January | [Doğu Demirkol](/events/dogu-demirkol-2027-01-09-muratpasa/) (stand-up, Turkish, 8+, 20:30) | AKM Aspendos Hall, Muratpaşa |
 | 9–10 January | U.S. Kids Golf local tour | National, Belek |
 | 10 January | [Dil Tengi and Alican Özveren](/events/dil-tengi-alican-ozveren-2027-01-10-konyaalti/) (folk songs, 18:00) | Nazım Hikmet centre, Konyaaltı |
+| 10 January | [1984](/events/1984-2027-01-10-konyaalti/) (Orwell's novel on stage, Angora Tiyatro, Turkish, 18:00) | Nazım Hikmet centre, Konyaaltı |
 | 10 January | [Kürk Mantolu Madonna](/events/kurk-mantolu-madonna-2027-01-10-konyaalti/) (Madonna in a Fur Coat with Sezen Aksu songs, theatre, Turkish, 20:00) | Nazım Hikmet centre, Konyaaltı |
 | 10 January | [Ozanların İzinden](/events/ozanlarin-izinden-2027-01-10-alanya/) (minstrel poets' songs and stories, Turkish folk, 10+, 19:30) | Alanya Kültür Merkezi, Alanya |
 | 12–15 January | [ANFAŞ Food Product](/events/anfas-food-product-2027/) and [ANFAŞ Hotel Equipment](/events/anfas-hotel-equipment-2027/) trade fairs | ANFAŞ Expo Center, Aksu |

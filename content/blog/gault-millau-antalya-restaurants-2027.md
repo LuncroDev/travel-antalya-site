@@ -165,4 +165,4 @@ Seraser, NEMO and Seasons, each now at 13 out of 20. Chayote keeps two toques at
 
 ### Is Gault&Millau the same as the Michelin Guide?
 
-No. They are separate guides with their own inspectors, scores and symbols. A Gault&Millau toque is not a Michelin star, and this page covers only Gault&Millau results.
+No. They are separate guides with their own inspectors, scores and symbols. A Gault&Millau toque is not a Michelin star, and this page covers only Gault&Millau results. For the 2027 MICHELIN Guide Türkiye's 21 Antalya restaurants, see our [Michelin restaurants in Antalya](/blog/michelin-restaurants-antalya/) guide.

@@ -32,6 +32,7 @@ April and May are when Antalya wakes up. The resorts reopen, the ruins switch to
 | 8–11 Apr | [Auto World Expo Antalya](/events/auto-world-expo-antalya-2027/) | ANFAŞ Expo Center, Aksu |
 | Sat 10 Apr | [Emir Can İğrek](/events/emir-can-igrek-konseri-2027-04-10-konyaalti/) in concert | Nazım Hikmet centre |
 | Fri 23 Apr | National Sovereignty and Children's Day, a public holiday | Nationwide |
+| Tue 27 Apr | [Dönüşüm – Franz Kafka](/events/donusum-franz-kafka-2027-04-27-konyaalti/), a one-actor *Metamorphosis* (20:00) | Nazım Hikmet centre |
 | 29 Apr – 2 May | Turkish Airlines Open, DP World Tour golf | National Golf Club, Belek |
 | Fri 30 Apr | Two plays: *Bremen Mızıkacıları* and [*Ayı*](/events/ayi-2027-04-30-konyaalti/) | Nazım Hikmet centre |
 | Sat 1 May | Labour Day, a public holiday | Nationwide |
@@ -45,6 +46,7 @@ Most of Antalya's spring stage programme isn't on sale yet. The Konyaaltı Munic
 
 - **3 April:** *Lady Macbeth*, Özge Durmuşcan's one-woman retelling of Shakespeare, and *Ağustos Böceği ile Karınca* (*The Grasshopper and the Ant*), from 500 TL.
 - **10 April:** singer **Emir Can İğrek** at 21:00. See the [event page](/events/emir-can-igrek-konseri-2027-04-10-konyaalti/).
+- **27 April:** Onur Gözeten alone on stage in *Dönüşüm*, Atakan Yılmaz's version of Kafka's *Metamorphosis*, 20:00, 10+, from 750 TL. See the [event page](/events/donusum-franz-kafka-2027-04-27-konyaalti/).
 - **30 April:** *Bremen Mızıkacıları* (*The Town Musicians of Bremen*) from 450 TL, and [*Ayı*](/events/ayi-2027-04-30-konyaalti/) (Chekhov's *The Bear*, 20:00) from 750 TL on the venue list, 840 TL on the event page.
 - **11 May:** Oğuz Öztaş in *Bir İdam Mahkumunun Son Günü*, 20:00, 16+, 1,344 TL on the event page.
 - **5 June:** a **Turan Şengül** concert, from 1,000 TL, if you're staying into early summer.
