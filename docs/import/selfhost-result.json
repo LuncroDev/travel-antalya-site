@@ -1073,5 +1073,44 @@
    "/images/uploads/venue-gaiyas-vegan-house-konyaalti-2.webp"
   ],
   "errors": []
+ },
+ "hotels/port-nature-luxury-resort": {
+  "page": "https://portnature.com.tr/",
+  "saved": [
+   "/images/uploads/venue-port-nature-luxury-resort-1.webp",
+   "/images/uploads/venue-port-nature-luxury-resort-2.webp",
+   "/images/uploads/venue-port-nature-luxury-resort-3.webp",
+   "/images/uploads/venue-port-nature-luxury-resort-4.webp",
+   "/images/uploads/venue-port-nature-luxury-resort-5.webp"
+  ],
+  "errors": []
+ },
+ "restaurants/halis-erzurum-cag-kebap-konyaalti": {
+  "page": "https://haliserzurumcagkebap.com/tr/subeler",
+  "saved": [
+   "/images/uploads/venue-halis-erzurum-cag-kebap-konyaalti-1.jpg",
+   "/images/uploads/venue-halis-erzurum-cag-kebap-konyaalti-2.jpg",
+   "/images/uploads/venue-halis-erzurum-cag-kebap-konyaalti-3.jpg",
+   "/images/uploads/venue-halis-erzurum-cag-kebap-konyaalti-4.jpg",
+   "/images/uploads/venue-halis-erzurum-cag-kebap-konyaalti-5.jpg"
+  ],
+  "errors": []
+ },
+ "restaurants/ci-neo-cucina-kas": {
+  "page": "https://www.cineocucina.com/en",
+  "saved": [
+   "/images/uploads/venue-ci-neo-cucina-kas-1.jpg",
+   "/images/uploads/venue-ci-neo-cucina-kas-2.jpg",
+   "/images/uploads/venue-ci-neo-cucina-kas-3.jpg",
+   "/images/uploads/venue-ci-neo-cucina-kas-4.jpg"
+  ],
+  "errors": []
+ },
+ "things-to-do/sapadere-canyon": {
+  "page": "https://unsplash.com/photos/a-view-of-a-canyon-from-inside-a-cave-TbO4W4WoUBo",
+  "saved": [
+   "/images/uploads/venue-sapadere-canyon-1.avif"
+  ],
+  "errors": []
  }
 }
