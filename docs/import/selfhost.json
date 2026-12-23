@@ -936,5 +936,40 @@
    "https://gaiyasvegan.com/assets/img/gaiyas-entrance-night.webp",
    "https://gaiyasvegan.com/assets/img/gaiyas-entrance-day.webp"
   ]
+ },
+ "hotels/port-nature-luxury-resort": {
+  "page": "https://portnature.com.tr/",
+  "images": [
+   "https://portnature.com.tr/assets/frontend/images/home/banner/carousel-1-2560.webp",
+   "https://portnature.com.tr/assets/frontend/images/home/banner/carousel-3-2560.webp",
+   "https://portnature.com.tr/assets/frontend/images/home/banner/carousel-4-2560.webp",
+   "https://portnature.com.tr/assets/frontend/images/beach/1.webp",
+   "https://portnature.com.tr/assets/frontend/images/home/homeBanner.webp"
+  ]
+ },
+ "restaurants/halis-erzurum-cag-kebap-konyaalti": {
+  "page": "https://haliserzurumcagkebap.com/tr/subeler",
+  "images": [
+   "https://haliserzurumcagkebap.com/assets/img/halis-uncali.jpeg",
+   "https://haliserzurumcagkebap.com/resize/gallery/d8be29524dhnk.jpeg",
+   "https://haliserzurumcagkebap.com/resize/gallery/97a4754e65hnk.jpeg",
+   "https://haliserzurumcagkebap.com/resize/gallery/6b920ff9dchnk.jpeg",
+   "https://haliserzurumcagkebap.com/resize/gallery/afccd58745hnk.jpeg"
+  ]
+ },
+ "restaurants/ci-neo-cucina-kas": {
+  "page": "https://www.cineocucina.com/en",
+  "images": [
+   "https://www.cineocucina.com/images/imported/restaurant-garden-night.jpg",
+   "https://www.cineocucina.com/images/imported/home-hero-table.jpg",
+   "https://wwzdqqtyeuphzdyneydr.supabase.co/storage/v1/object/public/gallery/gallery/flowers-pergola.jpg",
+   "https://wwzdqqtyeuphzdyneydr.supabase.co/storage/v1/object/public/gallery/gallery/gallery-pasta.jpg"
+  ]
+ },
+ "things-to-do/sapadere-canyon": {
+  "page": "https://unsplash.com/photos/a-view-of-a-canyon-from-inside-a-cave-TbO4W4WoUBo",
+  "images": [
+   "https://images.unsplash.com/photo-1661365306856-436e323443e3?fm=jpg&q=80&w=1920&auto=format&fit=crop"
+  ]
  }
 }
