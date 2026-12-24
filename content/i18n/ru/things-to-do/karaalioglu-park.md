@@ -12,8 +12,8 @@ photos:
   - "/images/photos/antalya-coastline.jpg"
   - "/images/photos/coastal-extra-1.jpg"
   - "/images/photos/coastal-extra-2.jpg"
-map_lat: 36.8815
-map_lng: 30.6965
+map_lat: 36.8797
+map_lng: 30.7054
 featured: false
 photo_id: "sight-karaalioglu-park-1"
 photo_exact: true

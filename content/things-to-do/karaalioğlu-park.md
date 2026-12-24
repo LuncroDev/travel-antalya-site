@@ -7,8 +7,8 @@ photos:
   - "/images/photos/antalya-coastline.jpg"
   - "/images/photos/coastal-extra-1.jpg"
   - "/images/photos/coastal-extra-2.jpg"
-map_lat: 36.8815
-map_lng: 30.6965
+map_lat: 36.8797
+map_lng: 30.7054
 excerpt: "Karaalioğlu Park, Antalya: a 1940s clifftop park beside Kaleiçi with sea terraces, sculptures and sunset views. History, getting there and tips."
 featured: false
 photo_id: "sight-karaalioglu-park-1"

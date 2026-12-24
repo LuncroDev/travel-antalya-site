@@ -2,8 +2,9 @@
 // grouped links on the left and two photo features on the right.
 module.exports = {
   utility: [
-    { label: 'Blog', href: '/blog/' },
+    { label: 'Trip planner', href: '/trip-planner/' },
     { label: 'Map', href: '/map/' },
+    { label: 'Blog', href: '/blog/' },
     { label: 'Destinations', href: '/destinations/' },
     { label: 'Plan your trip', href: '/plan-your-trip/' },
     { label: 'Contact', href: '/contact/' }
@@ -29,8 +30,10 @@ module.exports = {
           { label: 'Antalya Museum', href: '/things-to-do/antalya-museum/' }
         ] },
         { title: 'Plan your trip', href: '/plan-your-trip/', links: [
-          { label: 'Getting around', href: '/plan-your-trip/#getting-around' },
-          { label: 'Itineraries', href: '/plan-your-trip/#itineraries' },
+          { label: 'Trip planner', href: '/trip-planner/' },
+          { label: 'Antalya map', href: '/map/' },
+          { label: 'Beach finder', href: '/beaches/' },
+          { label: 'Drive times', href: '/distances/' },
           { label: 'Weather by month', href: '/blog/antalya-weather-by-months-what-to-expect-before-you-visit/' },
           { label: 'Travel blog', href: '/blog/' }
         ] }
@@ -69,6 +72,7 @@ module.exports = {
       label: 'Places To Stay', href: '/hotels/', icon: 'bed',
       groups: [
         { title: 'By area', href: '/hotels/', links: [
+          { label: 'Which area suits me?', href: '/where-to-stay/' },
           { label: 'Antalya city', href: '/hotels/?area=Antalya%20city' },
           { label: 'Kaleiçi', href: '/hotels/?area=Kalei%C3%A7i' },
           { label: 'Konyaaltı', href: '/hotels/?area=Konyaalt%C4%B1' },

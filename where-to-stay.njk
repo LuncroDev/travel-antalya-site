@@ -1,0 +1,47 @@
+---
+layout: base.njk
+pageTitle: "Where to Stay in Antalya: Find Your Area"
+pageDescription: "Kaleiçi, Lara, Belek, Side, Kaş or Alanya? Answer six quick questions and see which Antalya area fits you, with hotels and airport drive times compared."
+permalink: /where-to-stay/index.html
+ogImage: /images/editorial/kaleici-marina.jpg
+bodyClass: tool-page
+tools_js: [ta-core, ta-mapkit, stay-finder]
+schema:
+  "@context": https://schema.org
+  "@type": BreadcrumbList
+  itemListElement:
+    - { "@type": ListItem, position: 1, name: Travel Antalya, item: "https://travel-antalya.com/" }
+    - { "@type": ListItem, position: 2, name: Where to stay, item: "https://travel-antalya.com/where-to-stay/" }
+---
+{% from 'ui.njk' import icon, pic, wave %}
+{% set rows = stayAreas | stayRows(collections, editorialPhotos) %}
+{% set steps = [
+  { q: 'What do you want outside the door?', a: [['sand', 'Soft sand', 'alanya-kleopatra'], ['streets', 'Old streets', 'hadrians-gate'], ['forest', 'Mountains and pines', 'commons-tahtali-cirali-strand'], ['prom', 'A seafront walk', 'konyaalti-beach'], ['golf', 'A fairway', 'regnum-carya-golf-2022']] },
+  { q: 'Who’s coming?', a: [['couple', 'Two of us'], ['family', 'Family with kids'], ['friends', 'Friends'], ['solo', 'Just me']] },
+  { q: 'What kind of place?', a: [['resort', 'Big resort, all sorted'], ['small', 'Small and personal'], ['cityhotel', 'Simple city hotel']] },
+  { q: 'And in the evening?', a: [['quiet', 'Quiet, early night'], ['dinner', 'A long dinner out'], ['bars', 'Bars and music'], ['show', 'Something at the hotel']] },
+  { q: 'How will you get around?', a: [['foot', 'On foot, tram or bus'], ['car', 'Rental car'], ['transfer', 'Hotel transfer, then stay put']] },
+  { q: 'How long a ride from the airport?', a: [['near', 'Under 45 minutes'], ['mid', 'Up to an hour and a half'], ['any', 'I don’t mind']] }
+] %}
+<section class="sf-page">
+  <div class="container">
+    <h1>Where should you stay in Antalya?</h1>
+    <div class="sf" data-stay>
+      <div class="sf-head"><p class="sf-n" role="status">Question 1 of {{ steps.length }}</p><div class="sf-bar" aria-hidden="true"><span></span></div><button type="button" class="pl-link sf-back" hidden>Back</button></div>
+      {% for s in steps %}<fieldset class="sf-step"{% if not loop.first %} hidden{% endif %}><legend tabindex="-1">{{ s.q }}</legend><div class="sf-opts{% if s.a[0][2] %} sf-opts-img{% endif %}">{% for a in s.a %}<button type="button" data-pick="{{ a[0] }}">{% if a[2] %}{% set ph = editorialPhotos | photoById(a[2]) %}{{ pic(ph.src, '', '(max-width: 700px) 45vw, 20vw', false, ph.width, ph.height) }}{% endif %}<span>{{ a[1] }}</span></button>{% endfor %}</div></fieldset>{% endfor %}
+      <div class="sf-result" hidden></div>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="stay-data">{{ rows | jsonForHtml | safe }}</script>
+<section class="section section-sand" aria-labelledby="areas-title"><div class="container">
+  <h2 id="areas-title">Ten areas, side by side</h2>
+  <div class="area-cards">{% for a in rows %}
+    <article id="{{ a.id }}"><a class="ready-img" href="{{ a.link }}" tabindex="-1" aria-hidden="true"><img src="{{ a.p | replace('-1280.', '-640.') }}" alt="" width="640" height="427" loading="lazy" decoding="async"></a>
+      <h3><a href="{{ a.link }}">{{ a.name }}</a></h3><p>{{ a.line }}</p><p class="muted">{{ a.trade }}</p>
+      <p class="area-meta"><span>{{ icon('plane') }}{{ a.airportText }} from AYT</span>{% if a.count %}<span>{{ icon('bed') }}{{ a.count }} in our guide</span>{% endif %}</p></article>{% endfor %}
+  </div>
+  <p class="muted">The matches are our editors’ view of each area, not a hotel rating, and nobody pays to rank higher. Airport times are by car from Antalya Airport without heavy traffic. For Alanya, compare <a href="/blog/gazipasa-alanya-airport-guide/">flights to Gazipaşa</a> too.</p>
+</div></section>
+{% set skipTool = '/where-to-stay/' %}
+{% include 'tool-cards.njk' %}

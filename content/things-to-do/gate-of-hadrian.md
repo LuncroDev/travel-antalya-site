@@ -7,8 +7,8 @@ photos:
   - "/images/photos/antiochia-ruins-1.jpg"
   - "/images/photos/antiochia-ruins-2.jpg"
   - "/images/photos/antiochia-ruins-3.jpg"
-map_lat: 36.8892
-map_lng: 30.7078
+map_lat: 36.8852
+map_lng: 30.7085
 excerpt: "Hadrian's Gate (Üç Kapılar), Antalya's Roman triple arch on the edge of Kaleiçi: its history, towers, carvings, wheel ruts and how to visit."
 featured: false
 photo_id: "hadrians-gate"

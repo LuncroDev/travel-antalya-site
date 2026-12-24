@@ -4,7 +4,7 @@
   "scripts": {
     "build": "node scripts/clean.js && node scripts/thin-pages.js && eleventy",
     "serve": "node scripts/thin-pages.js && eleventy --serve",
-    "test": "node --test tests/content.test.js tests/events.test.js tests/discovery.test.js tests/photo-rights.test.js",
+    "test": "node --test tests/content.test.js tests/events.test.js tests/discovery.test.js tests/photo-rights.test.js tests/tools.test.js",
     "validate": "npm test && npm run build && node scripts/validate-build.js && npm run test:dom",
     "test:e2e": "playwright test",
     "content:audit": "node scripts/audit-content.js",
@@ -18,5 +18,9 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@netlify/blobs": "^11.1.15"
   }
 }

@@ -4,6 +4,7 @@ pageTitle: "Antalya Travel Guide: Hotels, Beaches & Things to Do"
 pageDescription: "Plan a trip to Antalya: beaches, ancient cities, hotels, restaurants, Belek golf and what's on, in an independent guide to Turkey's Turquoise Coast."
 permalink: /index.html
 homepageDesign: true
+tools_js: [ta-core, ta-mapkit, explorer]
 ogImage: /images/editorial/kaleici-marina.jpg
 schema:
   "@context": https://schema.org
@@ -46,6 +47,23 @@ schema:
       <a href="/events/">{{ icon('calendar') }}<span>Events</span></a>
       <a href="/golf/">{{ icon('golf') }}<span>Golf</span></a>
     </nav>
+  </div>
+</section>
+
+{% set askPhoto = editorialPhotos | photoById('phaselis-harbour') %}
+<section class="section home-ask" aria-labelledby="ask-title">
+  <div class="container home-ask-grid">
+    <div>
+      <p class="eyebrow">Trip planner</p>
+      <h2 id="ask-title">Tell us about your trip. Get your days on a map.</h2>
+      <form class="ask-card" action="/trip-planner/" method="get">
+        <label for="home-wish">In your own words</label>
+        <textarea id="home-wish" name="q" rows="2" maxlength="400" placeholder="4 days in May with two kids, staying in Side"></textarea>
+        <div class="ask-row"><button type="submit" class="btn btn-orange">Build my plan</button></div>
+      </form>
+      <div class="ask-chips"><a href="/beaches/">Find my beach</a><a href="/where-to-stay/">Which area suits me?</a><a href="/distances/">How far is it?</a></div>
+    </div>
+    <div class="home-ask-img">{{ pic(askPhoto.src, askPhoto.alt, '(max-width: 960px) 92vw, 45vw', false, askPhoto.width, askPhoto.height) }}</div>
   </div>
 </section>
 
@@ -110,11 +128,11 @@ schema:
   </div>
 </section>
 
-<section class="section section-sand" aria-labelledby="map-title">
+<section class="section" aria-labelledby="map-title">
   <div class="container">
-    <div class="section-head"><div><p class="eyebrow">Explore on the map</p><h2 id="map-title">Explore our areas &amp; beaches</h2><p class="subhead">From Kaleiçi to Belek, Side and Kaş — tap a pin to see the hotels, restaurants and sights in each area.</p></div><a class="btn btn-sm" href="/map/">Open full map</a></div>
-    {% set mapHeight = 520 %}
-    {% include 'map-embed.njk' %}
+    <div class="section-head"><div><p class="eyebrow">Explore on the map</p><h2 id="map-title">What’s near what?</h2></div><a class="btn btn-sm" href="/map/">Open the full map</a></div>
+    {% set explorerCompact = true %}
+    {% include 'explorer.njk' %}
   </div>
 </section>
 

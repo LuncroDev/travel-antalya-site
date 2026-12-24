@@ -1,0 +1,11 @@
+{# Row of links to the interactive tools. Set skipTool to the current page's URL. #}
+{% from 'ui.njk' import icon, pic %}
+<section class="section-tight tool-cards" aria-labelledby="tools-title">
+  <div class="container">
+    <h2 id="tools-title">More ways to plan</h2>
+    <div class="tool-row">
+      {% if skipTool != '/map/' %}{% set ph = editorialPhotos | photoById('commons-gulf-of-antalya-1') %}<a class="tile" href="/map/">{% if ph %}{{ pic(ph.src, ph.alt, '(max-width: 700px) 82vw, 25vw', false, ph.width, ph.height) }}{% endif %}<span class="tile-copy"><small>Hotels, food, ruins and events</small><strong>Explore the map{{ icon('arrow-up-right') }}</strong></span></a>{% endif %}
+      {% for t in tools.cards %}{% if t.href != skipTool %}{% set ph = editorialPhotos | photoById(t.photo) %}<a class="tile" href="{{ t.href }}">{{ pic(ph.src, ph.alt, '(max-width: 700px) 82vw, 25vw', false, ph.width, ph.height) }}<span class="tile-copy"><small>{{ t.text }}</small><strong>{{ t.title }}{{ icon('arrow-up-right') }}</strong></span></a>{% endif %}{% endfor %}
+    </div>
+  </div>
+</section>

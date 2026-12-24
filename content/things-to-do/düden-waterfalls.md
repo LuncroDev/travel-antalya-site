@@ -6,8 +6,8 @@ cover: "/images/photos/manavgat-waterfall.jpg"
 photos:
   - "/images/photos/manavgat-waterfall.jpg"
   - "/images/photos/coastal-extra-4.jpg"
-map_lat: 36.911
-map_lng: 30.736
+map_lat: 36.9638
+map_lng: 30.7267
 excerpt: "Upper and Lower Düden Waterfalls in Antalya: a shady park in Kepez and a 40 m fall into the sea at Lara. Getting there, hours and tips."
 featured: false
 photo_id: "duden-waterfall"

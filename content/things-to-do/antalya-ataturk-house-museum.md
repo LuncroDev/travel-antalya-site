@@ -49,7 +49,7 @@ Is it open at all? The museum isn't on the ministry's list of temporarily closed
 
 ## Getting there on foot
 
-The address is Haşim İşcan Mahallesi, Işıklar Caddesi, in Muratpaşa. Wikipedia and Wiki Loves Monuments Turkey put it at 36.88051, 30.70773. By those coordinates it lies about 350 m from [Hıdırlık Tower](/things-to-do/hidirlik-tower/) and roughly 1 km in a straight line from [Hadrian's Gate](/things-to-do/gate-of-hadrian/). The simplest plan is to walk from [Kaleiçi](/things-to-do/kaleici-old-town/). The ministry pages we read don't mention parking or bus stops.
+The address is Haşim İşcan Mahallesi, Işıklar Caddesi, in Muratpaşa. Wikipedia and Wiki Loves Monuments Turkey put it at 36.88051, 30.70773. By those coordinates it lies about 350 m from [Hıdırlık Tower](/things-to-do/hidirlik-tower/) and roughly 500 m in a straight line from [Hadrian's Gate](/things-to-do/gate-of-hadrian/). The simplest plan is to walk from [Kaleiçi](/things-to-do/kaleici-old-town/). The ministry pages we read don't mention parking or bus stops.
 
 ## When to go
 

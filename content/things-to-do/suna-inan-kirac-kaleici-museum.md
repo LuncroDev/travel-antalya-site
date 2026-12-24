@@ -6,6 +6,8 @@ seo_title: "Kaleiçi Museum: Ottoman House and Old Church"
 seo_description: "Suna & İnan Kıraç Kaleiçi Museum in Antalya's old town: a restored house with Ottoman domestic scenes and the former Aya Yorgi church with ceramics."
 excerpt: "Visit Kaleiçi Museum for recreated Ottoman domestic scenes and Çanakkale ceramics in a restored house-and-church complex."
 district_slug: "muratpasa"
+map_lat: 36.8842
+map_lng: 30.7073
 photo_id: "kaleici-museum"
 photo_exact: true
 featured: false

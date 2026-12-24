@@ -6,6 +6,8 @@ seo_title: "Kurşunlu Waterfall: 18 m Cascade and Pools"
 seo_description: "Kurşunlu Waterfall Nature Park in Aksu: an 18 m main cascade and seven small pools in a wooded canyon, with viewing terraces, play areas and parking."
 excerpt: "Visit Kurşunlu Waterfall in Aksu for woodland paths, an 18-metre cascade and linked pools. Practical planning without unverified prices or hours."
 district_slug: "aksu"
+map_lat: 37.0031
+map_lng: 30.8211
 photo_id: "kursunlu-waterfall"
 photo_exact: true
 featured: false

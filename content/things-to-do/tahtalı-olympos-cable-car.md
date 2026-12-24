@@ -6,8 +6,8 @@ cover: "/images/photos/bozburun-mountain.jpg"
 photos:
   - "/images/photos/bozburun-mountain.jpg"
   - "/images/photos/coastal-extra-3.jpg"
-map_lat: 36.5239
-map_lng: 30.4297
+map_lat: 36.5425
+map_lng: 30.4864
 excerpt: "Tahtalı cable car near Kemer: a 4,350 m line to a 2,365 m summit, winter and summer hours, transfers, what to pack and what to pair it with."
 featured: false
 photo_id: "commons-cable-car-antalya"

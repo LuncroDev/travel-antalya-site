@@ -34,6 +34,8 @@ permalink: /destinations/{{ destination.slug }}/index.html
       <p class="eyebrow" style="margin:0">Build your trip</p>
       <h2>Next steps</h2>
       <a href="/hotels/?area={{ {district_slug: d.slug} | hotelAreaFor | encodeUri }}">Places to stay {{ icon('arrow-right') }}</a>
+      {% set vb = {district_slug: d.slug} | baseFor %}<a href="/map/{% if vb %}?base={{ vb }}&amp;reach=60{% endif %}">Explore on the map {{ icon('arrow-right') }}</a>
+      <a href="/trip-planner/{% if vb %}?days=3&amp;base={{ vb }}{% endif %}">Plan days from here {{ icon('arrow-right') }}</a>
       <a href="/events/">What’s on {{ icon('arrow-right') }}</a>
       <a href="/plan-your-trip/">Transport &amp; essentials {{ icon('arrow-right') }}</a>
       <a href="/search/?q={{ d.name | encodeUri }}">Search {{ d.name }} {{ icon('arrow-right') }}</a>

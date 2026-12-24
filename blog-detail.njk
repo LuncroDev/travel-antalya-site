@@ -29,6 +29,7 @@ ogType: "article"
 </section>
 <div class="container article-layout">
   <article class="article-body prose">
+{% if post.data.category == 'Weather' or 'weather' in post.data.slug %}{% include 'weather-now.njk' %}{% else %}{% set strip = post.data.slug | toolFor(post.data.category) %}{% include 'tool-strip.njk' %}{% endif %}
 {{ body | injectFigures(figs) | safe }}
   </article>
   <aside class="article-aside" aria-label="On this page">
@@ -48,6 +49,8 @@ ogType: "article"
     <div class="side-card" style="position:static">
       <h2>Plan your trip</h2>
       <div class="side-links">
+        <a href="/trip-planner/">Trip planner {{ icon('arrow-right') }}</a>
+        <a href="/map/">Explore the map {{ icon('arrow-right') }}</a>
         <a href="/hotels/">Places to stay {{ icon('arrow-right') }}</a>
         <a href="/things-to-do/">Things to do {{ icon('arrow-right') }}</a>
         <a href="/events/">What’s on {{ icon('arrow-right') }}</a>

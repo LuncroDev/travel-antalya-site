@@ -23,6 +23,9 @@ eleventyExcludeFromCollections: true
 <p>Some outbound links go to booking partners. Clicking them may set cookies on the partner's site so a booking can be attributed to us. See the <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
 <h2>Third-party services</h2>
 <p>The site uses Netlify for hosting and form handling, Google Maps embeds on place pages, and Google AdSense for advertising. These providers have their own privacy policies.</p>
+<h2>Trip planner and maps</h2>
+<p>Places you add to a trip are kept in your own browser. A plan you build lives in the page address, so anyone you send the link to can open it. We don't keep a copy of either. Our maps load map images from OpenFreeMap, which receives your IP address and the area you are looking at.</p>
+{% if features.aiPlanner %}<p>When you type a request into the trip planner, the text and your trip settings are sent to an AI model run by Anthropic through our host, Netlify, to write the plan. We don't store the text or link it to you. Please don't type personal details. To prevent misuse we count how many plans are made and limit requests per visitor.</p>{% endif %}
 <h2>Your rights</h2>
 <p>Depending on where you live (including under the GDPR in the EU/UK and the KVKK in Turkey) you may have the right to access, correct or delete personal data we hold about you, and to object to certain processing. To exercise these rights, contact us through the <a href="/contact/">contact page</a>.</p>
 <h2>Data retention</h2>

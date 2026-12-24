@@ -1,0 +1,102 @@
+---
+layout: base.njk
+pageTitle: "Antalya Trip Planner: Free Itinerary on a Map"
+pageDescription: "Tell us your days, dates and what you like, and get a day-by-day Antalya itinerary on a map with drive times, lunch stops and events. Free, no sign-up."
+permalink: /trip-planner/index.html
+ogImage: /images/editorial/kaleici-marina.jpg
+bodyClass: tool-page
+tools_js: [ta-core, ta-mapkit, planner]
+schema:
+  "@context": https://schema.org
+  "@graph":
+    - "@type": WebApplication
+      name: Antalya trip planner
+      url: https://travel-antalya.com/trip-planner/
+      applicationCategory: TravelApplication
+      operatingSystem: Any
+      isAccessibleForFree: true
+      offers: { "@type": Offer, price: 0, priceCurrency: EUR }
+      publisher: { "@type": Organization, name: Travel Antalya, url: "https://travel-antalya.com/" }
+    - "@type": BreadcrumbList
+      itemListElement:
+        - { "@type": ListItem, position: 1, name: Travel Antalya, item: "https://travel-antalya.com/" }
+        - { "@type": ListItem, position: 2, name: Trip planner, item: "https://travel-antalya.com/trip-planner/" }
+---
+{% from 'ui.njk' import icon, pic, wave, sectionHead %}
+{% set hero = editorialPhotos | photoById('commons-antalya-varyant') %}
+<div data-planner data-ai="{{ 'on' if features.aiPlanner else 'off' }}">
+<form action="/trip-planner/" method="get">
+  <section class="tool-hero">
+    <div class="tool-hero-media">{{ pic(hero.src, hero.alt, '100vw', true, hero.width, hero.height) }}{{ wave('var(--bg)') }}</div>
+    <div class="container tool-hero-copy">
+      <h1>Plan your days in Antalya</h1>
+      <div class="ask-card">
+        <label for="wish">Tell us about your trip</label>
+        <textarea id="wish" name="q" rows="2" maxlength="400" placeholder="4 days in May with two kids, staying in Side, beaches and one big ruin"></textarea>
+        <div class="ask-row">
+          <button type="submit" class="btn btn-orange pl-go">Build my plan</button>
+          {% if features.aiPlanner %}<p class="ask-note">AI reads your words and picks from places in our guide. Don’t type anything private.</p>{% endif %}
+        </div>
+      </div>
+      <div class="ask-chips" role="group" aria-label="Try an example">
+        <button type="button" data-say="3 days in Kaleiçi as a couple, old streets, ruins and one beach">Couple’s long weekend</button>
+        <button type="button" data-say="5 days in Side with kids, beaches and easy days">Side with kids</button>
+        <button type="button" data-say="7 day road trip west in September, beaches and nature">Coast road trip</button>
+        <button type="button" data-say="2 days in Antalya in winter without a car, museums and old streets">Winter, no car</button>
+      </div>
+    </div>
+  </section>
+  <section class="pl-set" aria-label="Trip settings">
+    <div class="container pl-set-grid">
+      <div class="f"><span class="f-l" id="l-days">Days</span><div class="step" role="group" aria-labelledby="l-days"><button type="button" data-step="-1" aria-label="One day less">−</button><output class="pl-days-n" aria-live="polite">3</output><button type="button" data-step="1" aria-label="One day more">+</button><input type="hidden" name="days" value="3"></div></div>
+      <div class="f"><label class="f-l" for="p-base">Sleeping in</label><select id="p-base" name="base">{% for b in tools.bases %}<option value="{{ b.id }}">{{ b.name }}</option>{% endfor %}<optgroup label="Keep moving">{% for b in tools.roadtrips %}<option value="{{ b.id }}">{{ b.name }}</option>{% endfor %}</optgroup></select></div>
+      <div class="f"><label class="f-l" for="p-month">Month</label><select id="p-month" name="month">{% for m in tools.months %}<option value="{{ loop.index }}">{{ m }}</option>{% endfor %}</select></div>
+      <div class="f"><label class="f-l" for="p-date">First day, if you know it</label><input id="p-date" type="date" name="date"></div>
+      <div class="f"><label class="f-l" for="p-pace">Pace</label><select id="p-pace" name="pace"><option value="easy">Easy</option><option value="steady" selected>Steady</option><option value="full">See it all</option></select></div>
+      <fieldset class="f f-wide"><legend class="f-l">Who’s going</legend><div class="seg">{% for w in [['couple','Couple'],['family','Family'],['friends','Friends'],['solo','Solo']] %}<label><input type="radio" name="who" value="{{ w[0] }}"{% if loop.first %} checked{% endif %}><span>{{ w[1] }}</span></label>{% endfor %}</div></fieldset>
+      <fieldset class="f f-wide"><legend class="f-l">More of this, please</legend><div class="picks">{% for l in tools.interests %}<label><input type="checkbox" name="likes" value="{{ l.id }}"><span>{{ l.name }}</span></label>{% endfor %}</div></fieldset>
+      <div class="f"><label class="switch"><input type="checkbox" name="car" checked><span></span>We’ll have a car</label></div>
+    </div>
+  </section>
+</form>
+<p class="container pl-said" role="status" hidden></p>
+<section class="pl-board" aria-label="Your plan" hidden>
+  <div class="container container-wide pl-cols">
+    <div class="pl-main">
+      <div class="pl-top"><div class="pl-head"></div><div class="pl-tools"><button type="button" class="btn btn-sm" data-plan="share">Share plan</button><button type="button" class="btn btn-sm btn-outline" data-plan="again">Different ideas</button><button type="button" class="btn btn-sm btn-outline" data-plan="print">Print or PDF</button></div></div>
+      <div class="pl-days"></div>
+      <p class="pl-fine">Drive times are estimates without heavy traffic, and the lines on the map are a sketch, not directions. Opening hours change by season, so check each place before you set off. Your plan lives in the page address, and nothing is stored on our side.</p>
+    </div>
+    <div class="pl-side"><div class="tk-map pl-map" role="region" aria-label="Your plan on the map"></div></div>
+  </div>
+</section>
+</div>
+
+<section class="section section-sand" aria-labelledby="ready-title">
+  <div class="container">
+    {{ sectionHead('In a hurry?', 'Start from a ready-made plan', '', '', 'ready-title') }}
+    <div class="ready">
+      {% for s in tools.samples %}{% set ph = editorialPhotos | photoById(s.photo) %}
+      <article class="ready-card">
+        <a class="ready-img" href="{{ collections | planLink(s.q) }}" tabindex="-1" aria-hidden="true">{{ pic(ph.src, ph.alt, '(max-width: 860px) 92vw, 32vw', false, ph.width, ph.height) }}</a>
+        <h3><a href="{{ collections | planLink(s.q) }}">{{ s.title }}</a></h3>
+        <p>{{ s.text }}</p>
+        <ol>{% for d in collections | samplePlan(s.q) %}{% set solo = d.stops.length == 1 and d.stops[0].t == d.title %}<li><strong>{% if solo %}<a href="{{ d.stops[0].u }}">{{ d.title }}</a>{% else %}{{ d.title }}{% endif %}</strong>{% if d.stops.length and not solo %}<span>{% for p in d.stops %}<a href="{{ p.u }}">{{ p.t }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</span>{% endif %}</li>{% endfor %}</ol>
+        <a class="btn btn-sm btn-outline" href="{{ collections | planLink(s.q) }}">Open and change it</a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% set skipTool = '/trip-planner/' %}
+{% include 'tool-cards.njk' %}
+
+<section class="section-tight" aria-labelledby="faq-title"><div class="container narrow">
+  <h2 id="faq-title">Good to know</h2>
+  <div class="faq-list">
+    <details><summary>How many days do you need in Antalya?</summary><p>Three days cover the old town, the city beaches and one big ruin such as Perge or Aspendos. With five you can add the mountains or the Olympos coast. For Kaş or Alanya, give yourself a week and change hotels once.</p></details>
+    <details><summary>Do I need a car?</summary><p>Not in the city. The tram and buses reach the airport, Konyaaltı and Lara. For Termessos, the Olympos coast or the beaches around Kaş, a car saves hours. Turn the car switch off and the plan stays closer to where you sleep.</p></details>
+    <details><summary>Who picks the places?</summary><p>Every stop is a page in our own guide, checked against official sources. The planner groups places that sit near each other, skips the ones that are closed or out of season, and never takes payment to include a stop.</p></details>
+  </div>
+</div></section>

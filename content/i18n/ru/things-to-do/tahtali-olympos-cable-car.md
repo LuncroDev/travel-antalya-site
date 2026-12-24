@@ -11,8 +11,8 @@ cover: "/images/photos/bozburun-mountain.jpg"
 photos:
   - "/images/photos/bozburun-mountain.jpg"
   - "/images/photos/coastal-extra-3.jpg"
-map_lat: 36.5239
-map_lng: 30.4297
+map_lat: 36.5425
+map_lng: 30.4864
 featured: false
 photo_id: "commons-cable-car-antalya"
 photo_exact: true

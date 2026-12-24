@@ -1,0 +1,49 @@
+---
+layout: base.njk
+pageTitle: "Antalya Beaches: Find Yours by Sand or Quiet"
+pageDescription: "Compare 17 Antalya beaches on a map: sand or pebble, free or ticketed, quiet or family-friendly, with drive times from your hotel and sea temperature by month."
+permalink: /beaches/index.html
+ogImage: /images/editorial/kaputas-beach.jpg
+bodyClass: tool-page
+tools_js: [ta-core, ta-mapkit, beach-finder]
+schema:
+  "@context": https://schema.org
+  "@type": BreadcrumbList
+  itemListElement:
+    - { "@type": ListItem, position: 1, name: Travel Antalya, item: "https://travel-antalya.com/" }
+    - { "@type": ListItem, position: 2, name: Beach finder, item: "https://travel-antalya.com/beaches/" }
+---
+{% from 'ui.njk' import icon, pic, pageHero %}
+{% set rows = beaches | beachRows(collections, editorialPhotos) %}
+{% set groundName = {sand: 'Sand', mixed: 'Sand and pebble', pebble: 'Pebble', rock: 'Rock and platforms'} %}
+{% set tagName = {family: 'Good with kids', quiet: 'Quiet', ruins: 'Beside ruins', town: 'Walk from town', cove: 'Small cove', turtles: 'Turtle beach', wild: 'Wild', boat: 'Boats', step: '', resort: 'Resort coast', view: 'Big view'} %}
+{{ pageHero(editorialPhotos | photoById('alanya-kleopatra'), '', 'Find your beach in Antalya', '', [{label: 'Beach finder'}]) }}
+<div class="container container-wide bf" data-beaches>
+  <form class="bf-form" aria-label="Filter beaches">
+    <fieldset class="f f-wide"><legend class="f-l">Under your feet</legend><div class="seg">{% for g in [['','Anything'],['sand','Sand'],['pebble','Pebble'],['rock','Rock']] %}<label><input type="radio" name="ground" value="{{ g[0] }}"{% if loop.first %} checked{% endif %}><span>{{ g[1] }}</span></label>{% endfor %}</div></fieldset>
+    <fieldset class="f f-wide"><legend class="f-l">It should be</legend><div class="picks">{% for t in [['free','Free to enter'],['family','Good with kids'],['quiet','Quiet'],['ruins','Beside ruins'],['town','A walk from town'],['cove','A small cove'],['flag','Blue Flag']] %}<label><input type="checkbox" name="tag" value="{{ t[0] }}"><span>{{ t[1] }}</span></label>{% endfor %}</div></fieldset>
+    <div class="f"><label class="f-l" for="b-base">Coming from</label><select id="b-base" name="base"><option value="">Anywhere</option>{% for b in tools.bases %}<option value="{{ b.id }}">{{ b.name }}</option>{% endfor %}</select></div>
+    <div class="f"><label class="f-l" for="b-month">Month</label><select id="b-month" name="month">{% for m in tools.months %}<option value="{{ loop.index }}">{{ m }}</option>{% endfor %}</select></div>
+    <p class="bf-sea" role="status"></p>
+    <button type="reset" class="pl-link">Clear filters</button>
+  </form>
+  <div class="bf-body">
+    <div><p class="bf-count" role="status">{{ rows.length }} beaches</p>
+    <ul class="bf-list">{% for b in rows %}
+      <li class="bf-card" data-id="{{ b.id }}">
+        <div class="bf-img"><img src="{{ b.p }}" alt="{{ b.area_photo or b.alt }}" width="640" height="427" loading="lazy" decoding="async">{% if b.area_photo %}<small>{{ b.area_photo }}</small>{% endif %}{% if b.flag %}<b class="bf-flag">Blue Flag</b>{% endif %}</div>
+        <div><p class="xp-kick">{{ b.area }}</p><h2><a href="{{ b.url }}">{{ b.name }}</a></h2><p>{{ b.line }}</p>
+        <ul class="bf-tags"><li>{{ b.groundNote }}</li><li>{{ b.entryNote }}</li>{% for t in b.tags %}{% if tagName[t] %}<li>{{ tagName[t] }}</li>{% endif %}{% endfor %}</ul>
+        <p class="bf-tip">{{ b.tip }} <span class="bf-drive"></span></p></div>
+      </li>{% endfor %}</ul></div>
+    <div class="bf-side"><div class="tk-map bf-map" role="region" aria-label="Beaches on the map"></div></div>
+  </div>
+</div>
+<script type="application/json" id="beach-data">{{ rows | jsonForHtml | safe }}</script>
+<section class="section section-sand" aria-labelledby="sea-title"><div class="container">
+  <h2 id="sea-title">When is the sea warm?</h2>
+  <ol class="sea-year">{% for c in tools.climate %}<li style="--h:{{ (c.sea - 12) * 6 }}%"><b>{{ c.sea }}°</b><i></i><span>{{ c.month | truncate(3, true, '') }}</span></li>{% endfor %}</ol>
+  <p>Average sea temperature in °C. Most people are happy from June to October. <a href="/blog/antalya-beach-weather-which-months-are-best-for-sea-sun/">More on the best beach months</a>, or read our picks for <a href="/blog/best-beaches-in-antalya/">the best beaches in Antalya</a>, <a href="/blog/best-beaches-in-kas/">Kaş</a> and <a href="/blog/best-beaches-in-kalkan/">Kalkan</a>. Need ramps or level access? See <a href="/blog/accessible-beaches-in-antalya/">accessible beaches</a>.</p>
+</div></section>
+{% set skipTool = '/beaches/' %}
+{% include 'tool-cards.njk' %}

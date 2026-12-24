@@ -1,0 +1,22 @@
+{# The explorer map. Full version on /map/; set explorerCompact = true for the homepage. Needs tools_js ta-core, ta-mapkit, explorer. #}
+<div class="xp{% if explorerCompact %} xp-compact{% endif %}" data-explorer="{{ 'compact' if explorerCompact else 'full' }}">
+  <div class="xp-bar">
+    <div class="xp-chips" role="group" aria-label="Show on the map">
+      {% for k in [['see','See & do'],['beach','Beaches'],['history','Ruins'],['nature','Nature'],['family','With kids'],['stay','Hotels'],['eat','Food'],['golf','Golf'],['event','Events']] %}<button type="button" data-kind="{{ k[0] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ k[1] }}</button>{% endfor %}
+    </div>
+    {% if not explorerCompact %}
+    <form class="xp-form">
+      <label><span class="f-l">I’m staying in</span><select name="base"><option value="">Not sure yet</option>{% for b in tools.bases %}<option value="{{ b.id }}">{{ b.name }}</option>{% endfor %}</select></label>
+      <label><span class="f-l">How far I’ll drive</span><select name="reach"><option value="0">Any distance</option><option value="30">30 minutes</option><option value="60">1 hour</option><option value="90">1½ hours</option></select></label>
+      <label><span class="f-l">Name or word</span><input type="search" name="find" placeholder="Perge, seafood…" autocomplete="off"></label>
+    </form>
+    {% endif %}
+  </div>
+  <div class="xp-body">
+    {% if not explorerCompact %}<div class="xp-side"><p class="xp-count" role="status"></p><ul class="xp-list" tabindex="0" aria-label="Places on the map">
+      {% for p in (collections | places) %}<li class="xp-card"><div><p class="xp-kick">{{ p.c }}</p><h3><a href="{{ p.u }}">{{ p.t }}</a></h3><p class="xp-text">{{ p.x }}</p></div></li>{% endfor %}
+    </ul></div>{% endif %}
+    <div class="tk-map xp-map" role="region" aria-label="Map of Antalya"></div>
+  </div>
+  <a class="xp-trip btn btn-orange" data-trip-link href="/trip-planner/?saved=1" hidden>Plan my <b>0</b> places</a>
+</div>

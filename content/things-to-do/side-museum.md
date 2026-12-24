@@ -4,6 +4,8 @@ category: "Museums"
 tagline: "Side's archaeological museum, set inside a 2nd-century Roman bath beside the agora, with the city's statues, sarcophagi and inscriptions; reopened after a refit in November 2024"
 excerpt: "Side Museum: a Roman bath turned museum in Side's old town, reopened in November 2024. Winter and summer hours, the €5 ticket and what not to miss."
 district_slug: "manavgat"
+map_lat: 36.769
+map_lng: 31.391
 photo_id: "side-apollo"
 photo_exact: false
 featured: false

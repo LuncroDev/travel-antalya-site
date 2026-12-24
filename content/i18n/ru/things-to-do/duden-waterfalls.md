@@ -11,8 +11,8 @@ cover: "/images/photos/manavgat-waterfall.jpg"
 photos:
   - "/images/photos/manavgat-waterfall.jpg"
   - "/images/photos/coastal-extra-4.jpg"
-map_lat: 36.911
-map_lng: 30.736
+map_lat: 36.9638
+map_lng: 30.7267
 featured: false
 photo_id: "duden-waterfall"
 photo_exact: true

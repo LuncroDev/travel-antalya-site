@@ -6,6 +6,8 @@ seo_title: "Alanya Red Tower (Kızılkule): History, Visit"
 seo_description: "Alanya's Red Tower (Kızılkule): the octagonal harbour tower of 1226, with five levels, a central cistern and steep stairs, next to the old shipyard."
 excerpt: "See Alanya's Red Tower: a 1226 harbour defence with brick upper walls, a central cistern and steep historic stairs."
 district_slug: "alanya"
+map_lat: 36.5364
+map_lng: 31.9983
 photo_id: "alanya-tower"
 photo_exact: true
 featured: false

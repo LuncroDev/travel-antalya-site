@@ -68,6 +68,7 @@
     {% if v.booking_url %}<a class="btn" href="{{ v.booking_url | escape }}" rel="sponsored noopener" target="_blank">Check prices {{ icon('external') }}</a>{% endif %}
     <p class="small">No live prices or availability. Confirm the details for your dates directly.</p>
     <div class="side-links">
+      {% set vb = v | baseFor %}{% if vb %}<a href="/map/?base={{ vb }}&amp;reach=60">What’s within an hour {{ icon('arrow-right') }}</a>{% endif %}
       <a href="{{ listHref }}">All {{ listLabel | lower }} {{ icon('arrow-right') }}</a>
       {% if kind != 'hotel' %}<a href="/hotels/?area={{ v | hotelAreaFor | encodeUri }}">Places to stay nearby {{ icon('arrow-right') }}</a>{% endif %}
       {% if kind != 'restaurant' %}<a href="/restaurants/">Where to eat {{ icon('arrow-right') }}</a>{% endif %}

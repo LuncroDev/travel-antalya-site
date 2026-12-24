@@ -1,0 +1,52 @@
+const { test, expect } = require('@playwright/test');
+// Outside services are cut off: the tools have to work from our own files.
+test.beforeEach(async ({ page }) => {
+  await page.route(/^https:\/\//, r => r.abort());
+  await page.route('**/styles/liberty', r => r.fulfill({ json: { version: 8, sources: {}, layers: [{ id: 'background', type: 'background' }] } }));
+  await page.route('**/.netlify/images**', r => r.abort());
+});
+const noOverflow = page => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+
+test('trip planner turns a sentence into days that can be changed and shared', async ({ page }) => {
+  await page.goto('/trip-planner/');
+  await page.getByLabel('Tell us about your trip').fill('4 days in June with kids in Side, beaches');
+  await page.getByRole('button', { name: 'Build my plan' }).click();
+  await expect(page.locator('.pl-day')).toHaveCount(4);
+  await expect(page.locator('.pl-said')).toContainText('staying in Side');
+  const before = await page.locator('.pl-stop').count();
+  await page.locator('.pl-stop [data-act="del"]').first().click();
+  await expect(page.locator('.pl-stop')).toHaveCount(before - 1);
+  const url = page.url(); expect(url).toContain('base=side');
+  await page.goto(url); await expect(page.locator('.pl-stop')).toHaveCount(before - 1);
+  expect(await noOverflow(page)).toBeLessThanOrEqual(0);
+});
+test('map explorer filters by drive time and sends saved places to the planner', async ({ page }) => {
+  await page.goto('/map/');
+  await page.getByLabel('I’m staying in').selectOption('side'); await page.getByLabel('How far I’ll drive').selectOption('60');
+  await expect(page.locator('.xp-count')).toContainText('within 60 min of Side');
+  await expect(page.locator('.xp-card h3').first()).toContainText('Side');
+  await page.locator('.xp-list [data-save]').first().click();
+  await page.locator('[data-trip-link]').click();
+  await expect(page.locator('.pl-said')).toContainText('1 place');
+  await page.goto('/map/?type=stay'); await expect(page.locator('.xp-count')).toContainText('hotels');
+  expect(await noOverflow(page)).toBeLessThanOrEqual(0);
+});
+test('beach finder, area finder and distances give an answer', async ({ page }) => {
+  await page.goto('/beaches/'); const all = await page.locator('.bf-card:visible').count();
+  await page.getByRole('radio', { name: 'Sand', exact: true }).check();
+  await expect.poll(() => page.locator('.bf-card:visible').count()).toBeLessThan(all);
+  expect(await noOverflow(page)).toBeLessThanOrEqual(0);
+  await page.goto('/where-to-stay/');
+  for (const pick of ['golf', 'friends', 'resort', 'show', 'transfer', 'near']) await page.locator(`[data-pick="${pick}"]`).click();
+  await expect(page.locator('.sf-result h2')).toHaveText('Belek');
+  expect(await noOverflow(page)).toBeLessThanOrEqual(0);
+  await page.goto('/distances/?from=city&to=kas'); await expect(page.locator('.ds-out')).toContainText('187 km');
+  expect(await noOverflow(page)).toBeLessThanOrEqual(0);
+});
+test('tool pages still show their content without scripts', async ({ browser }) => {
+  const page = await (await browser.newContext({ javaScriptEnabled: false })).newPage();
+  await page.goto('http://127.0.0.1:8091/trip-planner/'); expect(await page.locator('.ready-card li a').count()).toBeGreaterThan(15);
+  await page.goto('http://127.0.0.1:8091/beaches/'); await expect(page.locator('.bf-card')).toHaveCount(17);
+  await page.goto('http://127.0.0.1:8091/map/'); expect(await page.locator('.xp-card a').count()).toBeGreaterThan(50);
+  await page.close();
+});

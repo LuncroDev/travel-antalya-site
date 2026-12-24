@@ -10,8 +10,8 @@ translationOf: "/things-to-do/manavgat-waterfall/"
 cover: "/images/photos/manavgat-waterfall.jpg"
 photos:
   - "/images/photos/manavgat-waterfall.jpg"
-map_lat: 36.8814
-map_lng: 31.4436
+map_lat: 36.8136
+map_lng: 31.4544
 featured: true
 photo_id: "manavgat-waterfall"
 photo_exact: true

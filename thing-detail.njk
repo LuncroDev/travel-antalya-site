@@ -10,7 +10,7 @@ ogType: "website"
 ---
 {% from 'ui.njk' import icon, pic, credit, card, wave %}
 {% set t = thing.data %}
-{% set hero = t | cardPhoto(editorialPhotos) %}
+{% set hero = t | cardPhoto(editorialPhotos) %}{% set around = collections | dayAround(t.title | slugify) %}
 <section class="page-hero">
   <div class="page-hero-media">
     {{ pic(hero.src, hero.alt, '100vw', true, hero.width, hero.height) }}
@@ -44,8 +44,10 @@ ogType: "website"
     <dl>
       <div><dt>Type</dt><dd>{{ t.category }}</dd></div>
       {% for d in destinations %}{% if d.slug == t.district_slug %}<div><dt>District</dt><dd>{{ d.name }}</dd></div>{% endif %}{% endfor %}
+      {% if around %}<div><dt>From the old town</dt><dd>{{ around.city }}</dd></div>{% endif %}
     </dl>
     {% if t.map_lat %}<a class="btn btn-orange" href="https://www.google.com/maps/dir/?api=1&amp;destination={{ t.map_lat }},{{ t.map_lng }}" target="_blank" rel="noopener">Get directions {{ icon('external') }}</a>{% endif %}
+    {% if around %}<a class="btn btn-outline" href="{{ around.href }}">Make a day of it</a>{% if around.others.length %}<p class="small">Our day: {{ t.title }}{% for o in around.others %}, <a href="{{ o.u }}">{{ o.t }}</a>{% endfor %}.</p>{% endif %}{% endif %}
     <p class="small">Opening hours and tickets change by season. Check the official site before you go.</p>
     <div class="side-links">
       <a href="/things-to-do/">More things to do {{ icon('arrow-right') }}</a>

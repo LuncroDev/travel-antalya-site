@@ -1,32 +1,32 @@
 ---
 layout: base.njk
-pageTitle: "Antalya Map — Hotels, Restaurants, Beaches & Ancient Sites"
-pageDescription: "Explore Antalya on one map: resort areas from Belek to Kaş, with hotels, restaurants, golf, beaches and ancient sites linked to our sourced guides."
-pageUrl: "/map/"
+pageTitle: "Antalya Map: Beaches, Ruins, Hotels & Food"
+pageDescription: "Interactive Antalya map: tell it where you sleep and how far you'll drive, and see beaches, ruins, waterfalls, hotels, restaurants and events within reach."
 permalink: "/map/index.html"
+ogImage: /images/editorial/kaleici-marina.jpg
 eleventyExcludeFromCollections: true
+bodyClass: tool-page map-tool
+tools_js: [ta-core, ta-mapkit, explorer]
+schema:
+  "@context": https://schema.org
+  "@type": WebApplication
+  name: Antalya map explorer
+  url: https://travel-antalya.com/map/
+  applicationCategory: TravelApplication
+  operatingSystem: Any
+  isAccessibleForFree: true
 ---
-{% from 'ui.njk' import pageHero %}
-<section class="map-page">
-  <div class="container">
-    <p class="eyebrow">Explore Antalya</p>
-    <h1 class="map-title">Our areas, beaches &amp; ancient sites</h1>
-    <p class="map-lede">Numbered blue pins are the areas we cover — click one to see how many hotels, restaurants and golf clubs it has and jump straight to them. Icon pins are exact places: columns for ruins and museums, umbrellas for beaches, trees for nature, mountains for adventure. Hotel and restaurant pins show the <em>area</em>, not the building, so always confirm the address on the venue’s own site.</p>
-  </div>
-  <div class="container container-wide">
-    {% set mapHeight = 680 %}
-    {% include 'map-embed.njk' %}
-  </div>
-  {% set mp = collections | mapPoints %}
-  <div class="container map-featured-wrap">
-    <h2>Featured places</h2>
-    {% if mp.featured.length %}
-    <ul class="map-featured">
-      {% for f in mp.featured %}<li><a href="{{ f.url }}"><span class="feat-tag">{{ f.label }}</span> {{ f.title }}</a>{% if f.area %} <span class="feat-area">· {{ f.area }}</span>{% endif %}</li>{% endfor %}
-    </ul>
-    {% else %}
-    <p>Featured placements for hotels, restaurants and tours are opening soon. Featured places are always labelled and never change how we describe or verify a venue.</p>
-    {% endif %}
-    <p><a class="btn btn-orange" href="/advertise/">Get your business featured</a></p>
-  </div>
+<section class="xp-page">
+  <div class="container container-wide xp-intro"><h1>Antalya map</h1><p>Say where you’re sleeping and see what’s within reach. Found something good? Add it to your trip and we’ll plan the days.</p></div>
+  <div class="container container-wide">{% include 'explorer.njk' %}</div>
+  <p class="container container-wide xp-fine">Sights sit at their real position. Hotels, restaurants and golf clubs are grouped by area, so check the exact address on their page. Drive times are estimates without heavy traffic.</p>
 </section>
+{% set mp = collections | mapPoints %}
+<section class="section-tight"><div class="container">
+  <h2>By area</h2>
+  <ul class="area-list">{% for a in mp.areas %}<li><strong>{{ a.label }}</strong><span>{{ a.counts.hotel }} hotels, {{ a.counts.restaurant }} restaurants{% if a.counts.golf %}, {{ a.counts.golf }} golf{% endif %}</span></li>{% endfor %}</ul>
+  {% if mp.featured.length %}<h2>Featured places</h2><ul class="map-featured">{% for f in mp.featured %}<li><a href="{{ f.url }}"><span class="feat-tag">{{ f.label }}</span> {{ f.title }}</a>{% if f.area %} <span class="feat-area">· {{ f.area }}</span>{% endif %}</li>{% endfor %}</ul>
+  {% else %}<p class="muted">Run a hotel, restaurant or tour? Featured places are always labelled and never change what we write. <a href="/advertise/">Get your business featured</a>.</p>{% endif %}
+</div></section>
+{% set skipTool = '/map/' %}
+{% include 'tool-cards.njk' %}

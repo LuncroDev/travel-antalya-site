@@ -24,6 +24,7 @@
 <link rel="stylesheet" href="/css/site.css?v={{ buildDate }}">
 <script src="/js/site.js?v={{ buildDate }}" defer></script>
 <script src="/js/lightbox.js?v={{ buildDate }}" defer></script>
+{% if tools_js %}<link rel="stylesheet" href="/css/tools.css?v={{ buildDate }}">{% for s in tools_js %}<script src="/js/{{ s }}.js?v={{ buildDate }}" defer></script>{% endfor %}{% endif %}
 {% if resolvedSchema %}
 <script type="application/ld+json">{{ resolvedSchema | jsonForHtml | safe }}</script>
 {% endif %}
@@ -38,7 +39,7 @@ addEventListener('load',function(){setTimeout(go,3000);});})();</script>{% endif
 
 <div class="topbar">
   <div class="container topbar-row">
-    <p>{{ L.tagline if L else 'Your independent guide to Antalya &amp; the Turquoise Coast' }}</p>
+    <p>{{ L.tagline if L else 'Your independent guide to Antalya & the Turquoise Coast' }}</p>
     <nav aria-label="Secondary">{% for l in (L.utility if L else nav.utility) %}<a href="{{ l.href }}">{{ l.label }}</a>{% endfor %}</nav>
   </div>
 </div>
@@ -82,6 +83,8 @@ addEventListener('load',function(){setTimeout(go,3000);});})();</script>{% endif
           </div>
         </li>
         {% endfor %}
+        <li class="nav-item nav-item-mobile-only"><a class="nav-link" href="/trip-planner/">Trip planner</a></li>
+        <li class="nav-item nav-item-mobile-only"><a class="nav-link" href="/map/">Map</a></li>
         <li class="nav-item nav-item-mobile-only"><a class="nav-link" href="/blog/">Blog</a></li>
         <li class="nav-item nav-item-mobile-only"><a class="nav-link" href="/plan-your-trip/">Plan your trip</a></li>{% endif %}
         {% if alts %}<li class="nav-item nav-lang"><nav class="lang-switch" aria-label="{{ L.langLabel if L else 'Language' }}">{% for code in ['en', 'de', 'ru'] %}{% if alts[code] %}<a href="{{ alts[code] }}" hreflang="{{ code }}" lang="{{ code }}"{% if code == (locale or 'en') %} aria-current="true"{% endif %}>{{ i18n[code].name }}</a>{% endif %}{% endfor %}</nav></li>{% endif %}
@@ -143,11 +146,20 @@ addEventListener('load',function(){setTimeout(go,3000);});})();</script>{% endif
           <p class="footer-head">Explore</p>
           <ul>
             <li><a href="/things-to-do/">Things to do</a></li>
-            <li><a href="/map/">Map</a></li>
             <li><a href="/destinations/">Destinations</a></li>
             <li><a href="/events/">Events</a></li>
             <li><a href="/golf/">Golf</a></li>
             <li><a href="/blog/">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-head">Plan</p>
+          <ul>
+            <li><a href="/trip-planner/">Trip planner</a></li>
+            <li><a href="/map/">Antalya map</a></li>
+            <li><a href="/beaches/">Beach finder</a></li>
+            <li><a href="/where-to-stay/">Where to stay</a></li>
+            <li><a href="/distances/">Drive times</a></li>
           </ul>
         </div>
         <div>

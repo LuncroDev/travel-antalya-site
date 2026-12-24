@@ -5,8 +5,8 @@ tagline: "A low, wide curtain of white water 3–4 km from Manavgat town, an eas
 cover: "/images/photos/manavgat-waterfall.jpg"
 photos:
   - "/images/photos/manavgat-waterfall.jpg"
-map_lat: 36.8814
-map_lng: 31.4436
+map_lat: 36.8136
+map_lng: 31.4544
 excerpt: "Manavgat Waterfall near Side: a 4 m drop across the whole river. How to get there from Antalya and Side, opening hours, and what to pair it with."
 featured: true
 photo_id: "manavgat-waterfall"

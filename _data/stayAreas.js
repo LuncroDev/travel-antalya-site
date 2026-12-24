@@ -1,0 +1,35 @@
+// "Where to stay" finder. Scores (0 to 5) are our editors' judgement, based on the
+// area and hotel guides on this site. `area` is the lib/map.js area id, `node` the
+// road-graph node used for airport times. No prices: we don't publish rates.
+module.exports = [
+  { id: 'city', name: 'Kaleiçi', sub: 'Antalya old town', area: 'kaleici', node: 'city', photo: 'kaleici-marina', hotels: '/hotels/?area=Kalei%C3%A7i', guide: '/blog/kaleici-hotels-where-to-stay-old-town/',
+    line: 'Ottoman houses, a Roman harbour and dinner two lanes from your door.', trade: 'No sandy beach, and cars can’t reach every hotel door.',
+    s: { sand: 0, sea: 3, old: 5, resort: 0, quiet: 2, out: 5, nature: 1, golf: 0, kids: 2, nocar: 5, small: 5, city: 5 } },
+  { id: 'konyaalti', name: 'Konyaaltı', sub: 'City beach', area: 'konyaalti', node: 'konyaalti', photo: 'konyaalti-beach', hotels: '/hotels/?area=Konyaalt%C4%B1', guide: '/blog/things-to-do-in-konyaalti/',
+    line: 'Seven kilometres of beach, mountains across the bay, cafés behind you.', trade: 'Pebbles, not sand.',
+    s: { sand: 1, sea: 5, old: 1, resort: 1, quiet: 2, out: 4, nature: 2, golf: 0, kids: 4, nocar: 5, small: 1, city: 5 } },
+  { id: 'lara', name: 'Lara & Kundu', sub: 'Resorts by the airport', area: 'lara', node: 'lara', photo: 'lower-duden-coast', hotels: '/hotels/?area=Lara%20%26%20Kundu', guide: '/blog/lara-public-beaches/',
+    line: 'Big resorts on soft sand, minutes from the runway.', trade: 'You’ll take a taxi or bus to the old town.',
+    s: { sand: 5, sea: 5, old: 0, resort: 5, quiet: 2, out: 2, nature: 1, golf: 0, kids: 5, nocar: 3, small: 0, city: 2 } },
+  { id: 'belek', name: 'Belek', sub: 'Golf and grand resorts', area: 'belek', node: 'belek', photo: 'regnum-carya-golf-2022', hotels: '/hotels/?area=Belek', guide: '/blog/where-to-stay-in-belek/',
+    line: 'Pine forest, fairways, kids’ clubs and beaches you rarely leave.', trade: 'Life happens inside the resort, not in town.',
+    s: { sand: 5, sea: 5, old: 0, resort: 5, quiet: 4, out: 0, nature: 2, golf: 5, kids: 5, nocar: 2, small: 0, city: 0 } },
+  { id: 'side', name: 'Side', sub: 'Beach and temples', area: 'side', node: 'side', photo: 'side-temple', hotels: '/hotels/?area=Side', guide: '/things-to-do/side-ancient-city/',
+    line: 'Sandy beaches either side of a Roman town you can stroll at night.', trade: 'About an hour from the airport.',
+    s: { sand: 5, sea: 5, old: 4, resort: 4, quiet: 2, out: 4, nature: 2, golf: 1, kids: 5, nocar: 4, small: 2, city: 2 } },
+  { id: 'alanya', name: 'Alanya', sub: 'Castle, sand and nightlife', area: 'alanya', node: 'alanya', photo: 'alanya-kleopatra', hotels: '/hotels/?area=Alanya', guide: '/blog/alanya-in-a-day/',
+    line: 'A lively beach city under a Seljuk castle, with golden sand in town.', trade: 'A long transfer from AYT. Look at flights to Gazipaşa too.',
+    s: { sand: 5, sea: 5, old: 3, resort: 3, quiet: 1, out: 5, nature: 2, golf: 0, kids: 3, nocar: 5, small: 1, city: 4 } },
+  { id: 'kemer', name: 'Kemer', sub: 'Mountains meet marina', area: 'kemer', node: 'kemer', photo: 'kemer-marina', hotels: '/hotels/?area=Kemer', guide: '/blog/where-to-stay-in-kemer/',
+    line: 'Pine-covered peaks behind the pool and Phaselis down the road.', trade: 'Beaches are mostly pebble.',
+    s: { sand: 1, sea: 4, old: 1, resort: 4, quiet: 3, out: 3, nature: 5, golf: 0, kids: 4, nocar: 3, small: 1, city: 1 } },
+  { id: 'cirali', name: 'Çıralı & Olympos', sub: 'Barefoot village', area: 'kemer', node: 'cirali', photo: 'commons-tahtali-cirali-strand', hotels: '/blog/cirali-and-olympos-where-to-stay-eat-walk/', guide: '/blog/cirali-and-olympos-where-to-stay-eat-walk/', own: true,
+    line: 'Bungalows in orange groves, a turtle beach, flames on the hill at night.', trade: 'No big hotels and very little nightlife.',
+    s: { sand: 2, sea: 5, old: 2, resort: 0, quiet: 5, out: 1, nature: 5, golf: 0, kids: 3, nocar: 2, small: 5, city: 0 } },
+  { id: 'kas', name: 'Kaş', sub: 'Harbour town', area: 'kas', node: 'kas', photo: 'kas-harbour', hotels: '/hotels/?area=Ka%C5%9F', guide: '/blog/where-to-stay-in-kas/',
+    line: 'Swim off the rocks, dive before lunch, eat meze by the harbour.', trade: 'Over three hours by road from Antalya Airport.',
+    s: { sand: 0, sea: 5, old: 3, resort: 0, quiet: 4, out: 4, nature: 4, golf: 0, kids: 2, nocar: 4, small: 5, city: 1 } },
+  { id: 'kalkan', name: 'Kalkan', sub: 'Views and rooftops', area: 'kalkan', node: 'kalkan', photo: 'kalkan-harbour', hotels: '/hotels/?area=Kalkan', guide: '/blog/best-beaches-in-kalkan/',
+    line: 'White houses stacked above a bay, with dinner on the roof.', trade: 'Steep streets, and a long road from the airport.',
+    s: { sand: 1, sea: 4, old: 3, resort: 0, quiet: 5, out: 4, nature: 3, golf: 0, kids: 2, nocar: 3, small: 5, city: 0 } }
+];

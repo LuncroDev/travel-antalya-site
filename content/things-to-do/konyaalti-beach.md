@@ -5,8 +5,8 @@ tagline: "Antalya's long pebble city beach, with free stretches, a Blue Flag sec
 cover: "/images/photos/antalya-beach-drone.jpg"
 photos:
   - "/images/photos/antalya-beach-drone.jpg"
-map_lat: 36.8628
-map_lng: 30.6506
+map_lat: 36.865
+map_lng: 30.6444
 excerpt: "Konyaaltı Beach, Antalya: about 7 km of pebbles below the Beydağları, free and paid sections, a 2026 Blue Flag stretch, access and tips."
 featured: false
 photo_id: "konyaalti-beach"
