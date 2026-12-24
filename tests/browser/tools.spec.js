@@ -72,3 +72,20 @@ test('hospital finder sorts by where you stay and works without scripts', async 
   const plain = await (await browser.newContext({ javaScriptEnabled: false })).newPage();
   await plain.goto('http://127.0.0.1:8091/health/hospitals/'); await expect(plain.locator('.hf-card')).toHaveCount(all); await plain.close();
 });
+
+for (const [lang, w] of Object.entries({
+  de: { base: 'Ich wohne in', e24: '24-Stunden-Notaufnahme', near: 'die nächsten zu Alanya zuerst', all: 'Alle ', first: 'Alanya', menu: 'Gesundheit & Krankenhäuser' },
+  ru: { base: 'Я живу в районе', e24: 'Приёмный покой 24 часа', near: 'сначала ближайшие (Аланья)', all: 'Показать все', first: 'Аланья', menu: 'Здоровье и больницы' }
+})) test(`${lang}: health section, finder, menu and language links`, async ({ page }) => {
+  await page.goto(`/${lang}/health/hospitals/`); const all = await page.locator('.hf-card').count(); expect(all).toBeGreaterThan(50);
+  await expect(page.locator('html')).toHaveAttribute('lang', lang); await expect(page.locator('.hf-card:visible')).toHaveCount(8);
+  await page.getByLabel(w.base).selectOption('alanya');
+  await expect(page.locator('.bf-count')).toContainText(w.near); await expect(page.locator('.hf-card:visible').first()).toContainText(w.first);
+  await page.getByRole('checkbox', { name: w.e24 }).check(); await expect(page.locator('.bf-count')).not.toContainText(String(all));
+  await page.getByRole('checkbox', { name: w.e24 }).uncheck(); await page.locator('.hf-more').click(); await expect(page.locator('.hf-card:visible')).toHaveCount(all);
+  for (const code of ['en', 'de', 'ru']) await expect(page.locator(`link[rel=alternate][hreflang=${code}]`)).toHaveAttribute('href', `https://travel-antalya.com${code === 'en' ? '' : '/' + code}/health/hospitals/`);
+  for (const p of ['', 'hospitals/', 'hair-transplant/', 'cosmetic-surgery/', 'dental-treatment/', 'eye-treatment/', 'check-a-clinic/', 'flying-home/']) { await page.goto(`/${lang}/health/` + p); await expect(page.locator('h1')).toHaveCount(1); expect(await noOverflow(page), p).toBeLessThanOrEqual(0); }
+  await page.goto(`/${lang}/`); await expect(page.locator(`main a[href="/${lang}/health/hospitals/"]`).first()).toBeVisible(); expect(await noOverflow(page)).toBeLessThanOrEqual(0);
+  if (await page.locator('.mobile-menu-toggle').isVisible()) { await page.locator('.mobile-menu-toggle').click(); await expect(page.locator('#mainNavLinks').getByRole('link', { name: w.menu })).toBeVisible(); }
+  else await expect(page.locator(`.topbar a[href="/${lang}/health/"]`)).toBeVisible();
+});
