@@ -1315,7 +1315,14 @@
  },
  "golf/kaya-palazzo-golf-club": {
   "page": "https://www.kayapalazzohotels.com/en/kaya-palazzo-golf-club-2/course-information/",
-  "images": []
+  "images": [
+   "https://www.kayapalazzohotels.com/kaya-palazzo-social.jpg",
+   "https://www.kayapalazzohotels.com/golf-club/saha-bilgileri/1170x600-1.jpg",
+   "https://www.kayapalazzohotels.com/golf-club/saha-bilgileri/1170x600-2.jpg",
+   "https://www.kayapalazzohotels.com/golf-club/saha-bilgileri/1170x600-3.jpg",
+   "https://www.kayapalazzohotels.com/golf-club/saha-bilgileri/1170x600-4.jpg",
+   "https://www.kayapalazzohotels.com/golf-club/saha-bilgileri/1170x600-5.jpg"
+  ]
  },
  "golf/lykia-links-antalya": {
   "page": "https://lykiaworld.com/golf",
