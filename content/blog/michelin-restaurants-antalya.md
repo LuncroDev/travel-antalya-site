@@ -77,8 +77,8 @@ All four are walkable from each other; our [where to eat in Kaleiçi](/blog/wher
 ### Lara, Şirinyalı and Güzeloba
 
 - **[Göz Balık](/restaurants/goz-balik-lara/)** — fish and seafood on Lara Caddesi. ₺₺₺.
-- **İskele Balık Pişiricisi** — busy fish restaurant on the same boulevard (Lara Caddesi No. 199), open daily 11:00–00:00. The inspectors like the simply cooked fish and suggest Denizli Kale peppers with thick strained yoghurt to start. ₺₺₺.
-- **Ahura** — Turkish and Persian cooking from chef Hejar Ghaemi on 1537. Sokak in Şirinyalı, open daily 12:30–23:30, with live piano on Thursday to Saturday evenings. Its online menu, with prices dated September and December 2026, runs from fesenjan (chicken in walnut and pomegranate sauce, ₺795) to lamb shank (₺1,490). ₺₺.
+- **[İskele Balık Pişiricisi](/restaurants/iskele-balik-pisiricisi-lara/)** — busy fish restaurant on the same boulevard (Lara Caddesi No. 199), open daily 11:00–00:00. The inspectors like the simply cooked fish and suggest Denizli Kale peppers with thick strained yoghurt to start. ₺₺₺.
+- **[Ahura](/restaurants/ahura-restaurant-sirinyali/)** — Turkish and Persian cooking from chef Hejar Ghaemi on 1537. Sokak in Şirinyalı, open daily 12:30–23:30, with live piano on Thursday to Saturday evenings. Its online menu, with prices dated September and December 2026, runs from fesenjan (chicken in walnut and pomegranate sauce, ₺795) to lamb shank (₺1,490). ₺₺.
 - **Chayote** — inside the Nirvana Cosmopolitan resort on Yaşar Sobutay Bulvarı in Güzeloba. Contemporary Mediterranean and Aegean dishes with charcoal grilling; the tasting menu must be ordered a day ahead. Tuesday to Sunday 14:00–23:00. ₺₺₺₺.
 
 See our [where to eat in Lara](/blog/where-to-eat-in-lara-antalya/) guide for the rest of the strip.
@@ -107,7 +107,7 @@ See our [where to eat in Lara](/blog/where-to-eat-in-lara-antalya/) guide for th
 - **Check the days.** Seasons and Chayote close on Mondays, Çi Neo Cucina on Sundays, and Volkan only serves until 18:30 and shuts on Sundays.
 - **Alcohol.** Halis and Volkan serve none. The meyhane-style places do; ask if it matters to you.
 - **Winter.** The guide doesn't show seasonal closures. Village and resort restaurants such as Capra, Sibel's and Chayote are the ones to double-check between November and April.
-- **Prices.** Bib Gourmand doesn't mean cheap in lira terms; it means good value for the cooking. Of the restaurants without a page on our site, Ahura is the only one whose own website showed prices when we checked; our restaurant pages give published prices for the others where they exist.
+- **Prices.** Bib Gourmand doesn't mean cheap in lira terms; it means good value for the cooking. Ahura's own website shows dated prices, and our new [Ahura page](/restaurants/ahura-restaurant-sirinyali/) lists them; our other restaurant pages give published prices where they exist.
 
 ## Michelin and Gault&Millau: two different lists
 

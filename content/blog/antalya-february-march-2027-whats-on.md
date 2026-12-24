@@ -24,6 +24,7 @@ Antalya in February and March 2027 is a quieter, cheaper city than in summer, bu
 | Wed 3 Feb | [Rammstein Symphonic Experience](/events/rammstein-symphonic-experience-2027-02-03-muratpasa/) | Türkan Şoray Kültür Merkezi | Concert |
 | Wed 3 and Thu 4 Feb | [Seçmen Lazım](/events/secmen-lazim-2027-02-04-muratpasa/) | Alanya Kültür Merkezi (3rd), Türkan Şoray (4th) | Comedy |
 | Tue 9 Feb | [Boeing Boeing](/events/boeing-boeing-2027-02-09-konyaalti/) (20:30) | Nazım Hikmet, Konyaaltı | Theatre |
+| Wed 10 Feb | [İçimizdeki Şeytan](/events/icimizdeki-seytan-2027-02-10-muratpasa/) (20:30) | Türkan Şoray Kültür Merkezi | Theatre |
 | Sat 13 Feb | [Bir Evlilik Müzikali](/events/bir-evlilik-muzikali-2027-02-13-konyaalti/) (20:00) | Nazım Hikmet, Konyaaltı | Musical |
 | Sat 13 Feb | [Çok Güzel Hareketler 2](/events/cok-guzel-hareketler-2-2027-02-13-muratpasa/) (15:30 and 20:30) | AKM, Muratpaşa | Comedy |
 | Sat 13 Feb | Grand Prix Antalya | Antalya | Cycling |
@@ -39,6 +40,7 @@ Antalya in February and March 2027 is a quieter, cheaper city than in summer, bu
 | Sun 14 Mar | [Kirill Richter](/events/kirill-richter-2027-03-14-muratpasa/) | AKM, Aspendos hall | Concert |
 | Thu 18 Mar | [Cambazın Cenazesi](/events/cambazin-cenazesi-2027-03-18-muratpasa/) | Türkan Şoray Kültür Merkezi | Theatre |
 | Sun 21 Mar | [Ceviz Adam Müzikali](/events/ceviz-adam-muzikali-2027-03-21-konyaalti/) (13:00, 15:00, 17:00) | Nazım Hikmet, Konyaaltı | Children's show |
+| Sun 21 Mar | [Birbirimizi Hiç Göremeyecekmişiz](/events/birbirimizi-hic-goremeyecekmisiz-2027-03-21-konyaalti/) (20:30) | Nazım Hikmet, Konyaaltı | Theatre |
 | Thu 25 Mar | Soytarılar | Türkan Şoray Kültür Merkezi | Theatre |
 | Sat 27 Mar | Süper Patiler | Nazım Hikmet, Konyaaltı | Children's show |
 | 27 Mar–3 Apr | [Cornelia Pro-Am](/events/cornelia-pro-am-2027-03-27-serik/) | Cornelia Golf Club, Belek | Golf |

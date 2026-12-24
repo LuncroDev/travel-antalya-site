@@ -138,7 +138,7 @@ The fish houses on the cliffs pair well with the [Lower Düden falls](/things-to
 
 ### Are any Lara restaurants in the Gault&Millau guide?
 
-Göz Balık and Antalya Balıkevi each hold one toque in the 2026 guide, and so does İskele Balık Lara, which we don't profile yet. Our [Gault&Millau Antalya list](/blog/gault-millau-antalya-restaurants-2026/) has the scores.
+Göz Balık and Antalya Balıkevi each hold one toque in the 2026 guide, and so does [İskele Balık Lara](/restaurants/iskele-balik-pisiricisi-lara/), which is also listed in the 2027 MICHELIN Guide. Our [Gault&Millau Antalya list](/blog/gault-millau-antalya-restaurants-2026/) has the scores.
 
 ### How much does a fish dinner in Lara cost?
 

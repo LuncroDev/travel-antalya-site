@@ -7122,5 +7122,32 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg",
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg/1920px-G%C3%B6reme,_Love_Valley,_fairy_chimneys_(11894167096).jpg",
   "usage_note": "Commons file pages returned url_not_found on 2026-12-22. Author, licence and source read from the OsmAnd mirror of the Commons file page (download.osmand.net/wiki/File:…, stored copy, retrieval date unknown): 'Arian Zwegers from Brussels, Belgium', CC BY 2.0, Flickr photo 11894167096, FlickreviewR check 25 August 2017; date field blank, EXIF date 9 March 2013. Downloaded by the selfhost Action and checked by eye: fairy chimneys in Love Valley, Göreme. Not a property photograph."
+ },
+ {
+  "id": "commons-lyrbe-agora-dosseman",
+  "src": "/images/editorial/commons-lyrbe-agora-dosseman.jpg",
+  "alt": "The two-storey stone façade of the market hall at Lyrbe, with rectangular doorways below and window openings above, a row of column stumps and fallen blocks on the grass in front, and pine trees behind",
+  "caption": "The agora façade at Lyrbe (Seleukeia), in the hills above Manavgat",
+  "region": "manavgat",
+  "kind": "destination",
+  "author": "Dosseman",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lyrbe_4449.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Lyrbe_4449.jpg",
+  "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Lyrbe_4449.jpg/1920px-Lyrbe_4449.jpg",
+  "attribution": "The agora façade at Lyrbe (Seleukeia), in the hills above Manavgat. Photo: Dosseman / Wikimedia Commons / CC BY-SA 4.0.",
+  "width": 1920,
+  "height": 1278,
+  "changes": "Downloaded as the 1920-pixel Commons thumbnail; no compositional alteration.",
+  "verifiedOn": "2026-12-24",
+  "notPropertyPhotography": true,
+  "area": "manavgat",
+  "district_slug": "manavgat",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Lyrbe_4449.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Lyrbe_4449.jpg",
+  "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Lyrbe_4449.jpg/1920px-Lyrbe_4449.jpg",
+  "usage_note": "Commons file pages returned url_not_found on 2026-12-24. Author, licence and description read from the wiki.riteme.site mirror of the Wikipedia file page for File:Lyrbe_4449.jpg (stored copy, retrieval date unknown): author 'Dosseman', 'Own work', Creative Commons Attribution-Share Alike 4.0 International, original 4,256 × 2,832 px; metadata date 22 March 2011; the description names the Lyrbe agora with eight halls standing on the east side. Downloaded by the selfhost Action and checked by eye: the agora façade at Lyrbe. Not a property photograph."
  }
 ]

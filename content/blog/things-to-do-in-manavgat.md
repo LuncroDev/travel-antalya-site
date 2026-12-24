@@ -73,7 +73,7 @@ Two landmarks are worth a look on market day:
 
 The ruined city north-east of town has two names, and that's half its appeal. The ministry's Turkish district history calls it **Lyrbe (Seleukeia)**, places it at Şıhlar village and lists an agora, bath, heroon, church, necropolis and city walls. Wikipedia explains the double name. It puts the ruins about 1 km north of Bucakşeyhler (Bucakşıhlar), roughly 12 km north-east of Manavgat, and says scholars now take them to be Lyrbe, placing Pamphylian Seleucia itself near Şıhlar, west of Side. It describes an agora with two- and three-storey façades, a gate and a mausoleum. The ministry's English page, which still uses the name Seleukia, gives 23 km north-east of Side, so check the route on a map before you set off.
 
-Kültür Envanteri, the heritage inventory, lists Lyrbe as accessible. Last month, though, the ministry's culture portal listed it as temporarily closed; we couldn't reopen that page today. Ask locally before you drive up. Our [Lyrbe and Side heritage piece](/blog/cop31-antalya-icomos-lyrbe-heritage/) has the background.
+Kültür Envanteri, the heritage inventory, lists Lyrbe as accessible. Last month, though, the ministry's culture portal listed it as temporarily closed; we couldn't reopen that page today. Ask locally before you drive up. Our [Lyrbe (Seleukeia) page](/things-to-do/lyrbe-seleukeia-ancient-city/) covers the ruins in detail, and the [Lyrbe and Side heritage piece](/blog/cop31-antalya-icomos-lyrbe-heritage/) has the background.
 
 ## 6. Climb to Etenna above Sırtköy
 
