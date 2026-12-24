@@ -156,3 +156,13 @@ German and Russian pages live in `content/i18n/de/` and `content/i18n/ru/` and a
 - Translate only pages whose English text is complete (over 550 words). Translate faithfully: no new facts, same numbers and dates.
 - When you change facts on an English page that has a translation, change the German and Russian files the same day.
 - Link to the German or Russian version of a page when one exists; otherwise link to the English page.
+
+## Health pages (`/health/`)
+
+Text lives in `_data/health.js`, hospitals in `_data/healthFacilities.json`. The daily run does not add or change health pages by itself.
+
+- **Information only.** Türkiye's promotion rules for health services (Official Gazette 12 November 2025, no. 33075) forbid steering patients to a clinic or doctor, and only authorised facilities and facilitators may promote health tourism (regulation of 26 April 2025, no. 32882). So: no rankings or "best clinic" lists, no named doctors, no prices or offers, no patient reviews, no before/after or patient photos, no lead forms, no commission and no paid places. Do not write blog posts that do this either.
+- **Sources:** NHS, national regulators, surgeons' colleges, aviation authorities, Turkish law and ministry pages. Never a clinic's own marketing. Every number needs a source in that page's `sources`, opened on the date in `checked`. Where sources disagree, show the more careful figure and say so.
+- **Risks get the same space as benefits.** Never promise a result or say a place is safe, best or leading.
+- **Hospital list:** only places on the Antalya Health Directorate's lists. Alphabetical. `emergency24` is true only when the hospital's own site says so. `exact` is true only for a published marker; otherwise the pin is shown as approximate. Leave a pin out rather than guess.
+- **Photos:** real places in Antalya, or an example photo with a `label` such as "Example photo, not Antalya".

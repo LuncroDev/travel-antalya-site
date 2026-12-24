@@ -15,6 +15,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter('absoluteUrl', absoluteUrl);
   eleventyConfig.addFilter('mapPoints', require('./lib/map').mapPoints);
   for (const [name, fn] of Object.entries(require('./lib/explore'))) eleventyConfig.addFilter(name, fn);
+  eleventyConfig.addFilter('healthRows', require('./lib/health').healthRows);
   eleventyConfig.addFilter('take', (items, count) => (items || []).slice(0, count));
   eleventyConfig.addFilter('encodeUri', value => encodeURIComponent(value || ''));
   for (const [name, fn] of Object.entries(require('./lib/discovery'))) eleventyConfig.addFilter(name, fn);

@@ -4,8 +4,8 @@
   var K = window.TAKit, core = window.TACore, root = document.querySelector('[data-explorer]');
   if (!K || !core || !root) return;
   var compact = root.getAttribute('data-explorer') === 'compact', mapEl = root.querySelector('.xp-map'), list = root.querySelector('.xp-list'), count = root.querySelector('.xp-count'), chips = root.querySelector('.xp-chips'), base = root.querySelector('[name=base]'), reach = root.querySelector('[name=reach]'), search = root.querySelector('[name=find]'), tripBtn = document.querySelector('[data-trip-link]');
-  var KINDS = { see: 'See & do', beach: 'Beach', history: 'Ancient site', oldtown: 'Old town', nature: 'Nature', adventure: 'Adventure', museum: 'Museum', stay: 'Hotel', eat: 'Restaurant', golf: 'Golf', event: 'Event' };
-  var VENUE = { stay: 1, eat: 1, golf: 1, event: 1 }, state = { kind: 'see', base: '', reach: 0, q: '', area: '', max: 24 }, D, facts = {}, ctx, layer, pop, shown = [];
+  var KINDS = { see: 'See & do', beach: 'Beach', history: 'Ancient site', oldtown: 'Old town', nature: 'Nature', adventure: 'Adventure', museum: 'Museum', stay: 'Hotel', eat: 'Restaurant', golf: 'Golf', event: 'Event', health: 'Hospital' };
+  var VENUE = { stay: 1, eat: 1, golf: 1, event: 1, health: 1 }, state = { kind: 'see', base: '', reach: 0, q: '', area: '', max: 24 }, D, facts = {}, ctx, layer, pop, shown = [];
 
   var params = new URLSearchParams(compact ? '' : location.search);
   if (KINDS[params.get('type')]) state.kind = params.get('type');
@@ -72,7 +72,7 @@
     [].forEach.call(chips.querySelectorAll('button'), function (b) { var on = b.dataset.kind === state.kind; b.setAttribute('aria-pressed', String(on)); });
     if (list) {
       var areaName = state.area && (D.areas.filter(function (a) { return a.id === state.area; })[0] || {}).t;
-      count.innerHTML = '<strong>' + shown.length + '</strong> ' + (state.kind in VENUE ? { stay: 'hotels', eat: 'restaurants', golf: 'golf clubs', event: 'events' }[state.kind] : 'places') + (areaName ? ' in ' + K.esc(areaName) + ' <button type="button" class="xp-clear" data-clear-area>Show all areas</button>' : state.base && state.reach ? ' within ' + state.reach + ' min of ' + K.esc(core.BASES[state.base][0]) : '');
+      count.innerHTML = '<strong>' + shown.length + '</strong> ' + (state.kind in VENUE ? { stay: 'hotels', eat: 'restaurants', golf: 'golf clubs', event: 'events', health: 'hospitals and clinics' }[state.kind] : 'places') + (areaName ? ' in ' + K.esc(areaName) + ' <button type="button" class="xp-clear" data-clear-area>Show all areas</button>' : state.base && state.reach ? ' within ' + state.reach + ' min of ' + K.esc(core.BASES[state.base][0]) : '');
       list.innerHTML = shown.slice(0, state.max).map(card).join('') + (shown.length > state.max ? '<li class="xp-more"><button type="button" class="btn btn-sm btn-outline" data-more>Show ' + Math.min(24, shown.length - state.max) + ' more</button></li>' : '') + (shown.length ? '' : '<li class="xp-none"><strong>Nothing fits that yet.</strong> Try a longer drive or another category.</li>');
       var p = new URLSearchParams(); if (state.kind !== 'see') p.set('type', state.kind); if (state.base) p.set('base', state.base); if (state.reach) p.set('reach', state.reach); if (state.area) p.set('area', state.area);
       history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : '') + location.hash);

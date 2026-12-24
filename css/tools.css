@@ -391,3 +391,27 @@
   .pl-cols { display: block; }
   .pl-day, .pl-stop { break-inside: avoid; }
 }
+
+/* ---------- Hospital finder (/health/hospitals/) ---------- */
+.hf-form { display: flex; flex-wrap: wrap; gap: 20px 36px; align-items: end; margin-bottom: 30px; }
+.hf-form > .f:first-child { flex: 0 1 260px; }
+.hf-list { list-style: none; margin: 0; padding: 0; }
+.hf-card { padding: 24px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 120px; }
+.hf-card:first-child { border-top: 1px solid var(--line); }
+.hf-card:target { background: var(--orange-soft); box-shadow: 0 0 0 14px var(--orange-soft); border-radius: 4px; }
+.hf-card h3 { font-size: 1.5rem; line-height: 1.2; margin: 0 0 2px; }
+.hf-card p { margin: 0 0 8px; }
+.hf-tr, .hf-note { color: var(--muted); font-size: 1rem; }
+.hf-act { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; padding-top: 6px; }
+.hf-card .hf-act { margin: 0; }
+.hf-act a:not(.btn) { font-weight: 700; padding: 10px 0; }
+.hf-act .btn { letter-spacing: 0; }
+.hf-pin i { display: block; width: 26px; height: 26px; border-radius: 50%; border: 3px solid #fff; background: var(--blue); box-shadow: 0 2px 8px rgba(7, 43, 68, .4); }
+.hf-pin.k-public i { background: var(--blue-deep); }
+.hf-pin.k-clinic i { background: #C2410C; }
+.hf-pin.is-active i { background: var(--orange); }
+.hf-pop .maplibregl-popup-content { padding-top: 16px; }
+.hf-pop h3 { padding-right: 20px; }
+.hf .tk-group-img { width: 40px; height: 40px; background: var(--blue); }
+.hf .tk-group b { right: 0; bottom: 0; width: 40px; height: 40px; border-radius: 50%; background: var(--blue); line-height: 40px; padding: 0; text-align: center; }
+@media (max-width: 960px) { .hf-form { gap: 18px; } .hf-form > .f:first-child { flex: 1 1 100%; } }

@@ -1,0 +1,52 @@
+---
+pagination:
+  data: health.pages
+  size: 1
+  alias: hp
+permalink: "/health/{{ hp.slug }}/index.html"
+layout: base.njk
+ogType: "article"
+bodyClass: health-page
+---
+{% from 'ui.njk' import icon, pic, pageHero, card %}
+{% from 'health-kit.njk' import healthNav, faqList, sourceList, asideNote %}
+{% set heroPhoto = editorialPhotos | photoById(hp.photo) %}{{ pageHero(heroPhoto, '', hp.title, hp.sub, [{label: 'Health', href: '/health/'}, {label: hp.nav}]) }}{% if heroPhoto.label %}<p class="container hl-example">{{ icon('camera') }}{{ heroPhoto.label }}</p>{% endif %}
+{{ healthNav(health.pages, hp.slug) }}
+<div class="container hl-top">
+  <p class="hl-lead">{{ hp.lead }}</p>
+  <ul class="hl-glance">{% for g in hp.glance %}<li><strong>{{ g[0] }}</strong><span>{{ g[1] }}</span></li>{% endfor %}</ul>
+  {{ asideNote() }}
+</div>
+{% for b in hp.blocks %}
+{% if b.type == 'split' %}{% set ph = editorialPhotos | photoById(b.photo) %}
+<section class="section-tight"><div class="container"><div class="split{% if loop.index is odd %} reverse{% endif %} split-navy">
+  <div class="split-media">{{ pic(ph.src, ph.alt, '(max-width: 860px) 100vw, 55vw', false, ph.width, ph.height) }}</div>
+  <div class="split-copy"><h2>{{ b.title }}</h2>{{ b.html | safe }}<div class="button-row"><a class="btn btn-light" href="{{ b.href }}">{{ b.link }}</a></div></div>
+</div></div></section>
+{% else %}
+<section class="hl-block hl-{{ b.type }}"><div class="container{% if b.type == 'text' %} hl-narrow{% endif %}">
+  <h2>{{ b.h }}</h2>
+  {% if b.intro %}<p class="hl-intro">{{ b.intro | safe }}</p>{% endif %}
+  {% if b.type == 'text' %}<div class="hl-prose">{{ b.html | safe }}</div>
+  {% elif b.type == 'cards' %}<ul class="hl-cards hl-n{{ b.items.length }}">{% for i in b.items %}<li>{{ icon(i.icon) }}<h3>{{ i.t }}</h3><p>{{ i.x }}</p></li>{% endfor %}</ul>
+  {% elif b.type == 'timeline' %}<ol class="hl-time">{% for i in b.items %}<li><strong>{{ i[0] }}</strong><p>{{ i[1] | safe }}</p></li>{% endfor %}</ol>
+  {% elif b.type == 'steps' %}<ol class="hl-steps">{% for i in b.items %}<li><h3>{{ i[0] }}</h3><p>{{ i[1] | safe }}</p></li>{% endfor %}</ol>
+  {% elif b.type == 'warn' %}<div class="hl-warns">{% for i in b.items %}<div><h3>{{ i[0] }}</h3><p>{{ i[1] | safe }}</p></div>{% endfor %}</div>
+  {% elif b.type == 'table' %}<div class="hl-scroll" tabindex="0" role="region" aria-label="{{ b.h }}"><table><thead><tr>{% for h in b.head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead><tbody>{% for r in b.rows %}<tr>{% for c in r %}{% if loop.first %}<th scope="row">{{ c | safe }}</th>{% else %}<td data-l="{{ b.head[loop.index0] }}">{{ c | safe }}</td>{% endif %}{% endfor %}</tr>{% endfor %}</tbody></table></div>{% if b.note %}<p class="hl-small">{{ b.note | safe }}</p>{% endif %}
+  {% elif b.type == 'places' %}<div class="card-grid cols-3">{% for i in b.items %}{{ card(i.href, editorialPhotos | photoById(i.photo), i.t, i.x, '', '', '', '(max-width: 700px) 92vw, 32vw') }}{% endfor %}</div>
+  {% endif %}
+</div></section>
+{% endif %}
+{% endfor %}
+<section class="section-tight" aria-label="Before you book"><div class="container hl-two">
+  <div class="hl-ask"><h2>Ask this first</h2><ul>{% for q in hp.ask %}<li>{{ icon('check') }}<span>{{ q }}</span></li>{% endfor %}</ul></div>
+  <div class="hl-flags"><h2>Walk away if</h2><ul>{% for q in hp.flags %}<li>{{ icon('close') }}<span>{{ q }}</span></li>{% endfor %}</ul></div>
+</div></section>
+{{ faqList(hp.faq) }}
+<div class="container hl-narrow">{{ sourceList(hp.sources, hp.checked) }}</div>
+<section class="section section-sand" aria-labelledby="more-health"><div class="container">
+  <div class="section-head"><h2 id="more-health">Keep planning</h2><a class="btn btn-sm" href="/health/">All health guides</a></div>
+  <div class="card-grid cols-3">
+    {% for p in hp.related %}{{ card('/health/' + p.slug + '/', editorialPhotos | photoById(p.photo), p.nav, p.card, '', '', '', '(max-width: 700px) 92vw, 32vw') }}{% endfor %}
+  </div>
+</div></section>

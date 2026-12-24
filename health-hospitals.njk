@@ -1,0 +1,71 @@
+---
+layout: base.njk
+pageTitle: "Hospitals & Pharmacies in Antalya for Visitors"
+pageDescription: "Ill on holiday? Call 112 in an emergency. Find hospitals in Antalya, Side, Belek, Kemer, Alanya and Kaş on a map, with phone numbers and night pharmacies."
+permalink: /health/hospitals/index.html
+bodyClass: tool-page health-page
+tools_js: [ta-core, ta-mapkit, health-finder]
+health_page: hospitals
+health_checked: "2026-12-24"
+ogImage: /images/editorial/commons-akseki-state-hospital-2.jpg
+---
+{% from 'ui.njk' import icon, pic, pageHero, card %}
+{% from 'health-kit.njk' import healthNav, faqList, sourceList %}
+{{ pageHero(editorialPhotos | photoById(health.hospitals.photo), '', 'Ill or hurt in Antalya?', 'Who to call, where to go, what it costs', [{label: 'Health', href: '/health/'}, {label: 'Hospitals & pharmacies'}]) }}
+{{ healthNav(health.pages, 'hospitals') }}
+<section class="hl-now" aria-label="What to do now"><div class="container hl-now-grid">
+  <a class="hl-112" href="tel:112"><small>Emergency</small><strong>112</strong><span>Ambulance, police and fire. Free, day and night.</span></a>
+  <div><h2>Not an emergency</h2><p>Ask your hotel for a doctor, or pick a hospital below and ring first. Call your insurer before you go if you can.</p><a class="btn btn-sm" href="#find">Find a hospital</a></div>
+  <div><h2>Just need a pharmacy</h2><p>Look for <strong>Eczane</strong>. They take turns to open out of hours.</p><a class="btn btn-sm btn-outline" href="{{ health.links.pharmacy }}" target="_blank" rel="noopener">Tonight’s list {{ icon('external') }}</a></div>
+</div></section>
+<section id="find" class="section-tight" aria-labelledby="find-title"><div class="container container-wide bf hf" data-health>
+  <h2 id="find-title">Find one near you</h2>
+  <form class="hf-form" aria-label="Filter hospitals">
+    <div class="f"><label class="f-l" for="h-base">I’m staying in</label><select id="h-base" name="base"><option value="">Anywhere</option>{% for b in tools.bases %}<option value="{{ b.id }}">{{ b.name }}</option>{% endfor %}</select></div>
+    <fieldset class="f"><legend class="f-l">Show</legend><div class="seg">{% for g in [['','All'],['private','Private'],['public','Public'],['clinic','Foreigners’ clinics']] %}<label><input type="radio" name="kind" value="{{ g[0] }}"{% if loop.first %} checked{% endif %}><span>{{ g[1] }}</span></label>{% endfor %}</div></fieldset>
+    <fieldset class="f"><legend class="f-l">It should have</legend><div class="picks"><label><input type="checkbox" name="need" value="emergency24"><span>24-hour emergency</span></label><label><input type="checkbox" name="need" value="intl"><span>International patient desk</span></label></div></fieldset>
+  </form>
+  <div class="bf-body">
+    <div><p class="bf-count" role="status">{{ healthFacilities.length }} places, in alphabetical order</p>
+    <ul class="hf-list">{% for h in healthFacilities %}
+      <li class="hf-card k-{{ h.kind }}" id="{{ h.id }}" data-id="{{ h.id }}">
+        <p class="xp-kick">{{ h.label }} · {{ h.where }}</p>
+        <h3>{{ h.name }}</h3>
+        <p class="hf-tr" lang="tr">{{ h.tr }}</p>
+        {% if h.emergency24 or h.intl %}<ul class="bf-tags">{% if h.emergency24 %}<li>24-hour emergency</li>{% endif %}{% if h.intl %}<li>International patient desk</li>{% endif %}</ul>{% endif %}
+        <p class="hf-addr">{{ h.address }} <span class="bf-drive"></span></p>
+        {% if h.note %}<p class="hf-note">{{ h.note }}</p>{% endif %}
+        <p class="hf-act">{% if h.phone %}<a class="btn btn-sm" href="tel:{{ h.phone | replace(r/\s/g, '') }}">{{ h.phone }}</a>{% endif %}<a href="https://www.google.com/maps/search/?api=1&amp;query={% if h.exact %}{{ h.lat }},{{ h.lng }}{% else %}{{ (h.tr + ', ' + h.address) | encodeUri }}{% endif %}" target="_blank" rel="noopener">Map</a>{% if h.website %}<a href="{{ h.website }}" target="_blank" rel="noopener">Website</a>{% else %}<a href="{{ h.source_urls[0] }}" target="_blank" rel="noopener">Official entry</a>{% endif %}</p>
+      </li>{% endfor %}</ul></div>
+    <div class="bf-side"><div class="tk-map bf-map" role="region" aria-label="Hospitals on the map"></div></div>
+  </div>
+  <p class="hl-small">Names come from the <a href="{{ health.links.private }}" target="_blank" rel="noopener">Antalya Health Directorate</a>, details from each hospital’s own site, checked 24 December 2026. “24-hour emergency” means the hospital says so itself. Others may have one too, so ring. This is a list, not a recommendation, and nobody can pay to be on it. A few places have no pin because we couldn’t confirm their exact position.</p>
+</div></section>
+<script type="application/json" id="health-data">{{ healthFacilities | healthRows | jsonForHtml | safe }}</script>
+<section class="hl-block"><div class="container">
+  <h2>What it costs, and who pays</h2>
+  <ul class="hl-cards hl-n4">
+    <li>{{ icon('heart') }}<h3>Emergencies come first</h3><p>By law you must be <a href="{{ health.links.tourLaw }}" target="_blank" rel="noopener">treated without delay</a>. The bill comes once you’re stable.</p></li>
+    <li>{{ icon('wallet') }}<h3>Care isn’t free</h3><p>Visitors pay in public hospitals too. EHIC and GHIC cards <a href="{{ health.links.fcdo }}" target="_blank" rel="noopener">don’t work here</a>.</p></li>
+    <li>{{ icon('car') }}<h3>Hurt in a road accident?</h3><p>The same rules say you can’t be charged for that treatment yourself, whatever your nationality.</p></li>
+    <li>{{ icon('book') }}<h3>Keep the paper</h3><p>Ask for an itemised bill and a report. Don’t hand over your passport as security.</p></li>
+  </ul>
+</div></section>
+<section class="hl-block hl-warn"><div class="container">
+  <h2>The holiday usuals</h2>
+  <div class="hl-warns hl-w3">
+    <div><h3>Too much sun</h3><p>Dizzy, sick, sweating, cramps: get into the shade, drink and cool the skin. <strong>Not better in 30 minutes</strong>, or confused, or hot with dry skin? That’s <a href="{{ health.links.heat }}" target="_blank" rel="noopener">heatstroke</a>. Call 112.</p></div>
+    <div><h3>Bad stomach</h3><p>Rest and small sips. See a doctor if there’s blood, you can’t keep fluids down, vomiting lasts over two days or diarrhoea <a href="{{ health.links.food }}" target="_blank" rel="noopener">over a week</a>. Sooner for babies and older people.</p></div>
+    <div><h3>A bite or scratch</h3><p><a href="{{ health.links.thp }}" target="_blank" rel="noopener">Rabies exists in Türkiye</a>. Wash any animal bite, scratch or lick on broken skin well with soap, and see a doctor the same day, even if it looks like nothing.</p></div>
+  </div>
+</div></section>
+<section class="hl-block"><div class="container hl-narrow">
+  <h2>Show this on your phone</h2>
+  <dl class="hl-say">{% for w in [['I need a doctor','Doktora ihtiyacım var'],['Please call an ambulance','Lütfen ambulans çağırın'],['It hurts here','Burası ağrıyor'],['I’m allergic to penicillin','Penisiline alerjim var'],['Where is the nearest pharmacy?','En yakın eczane nerede?'],['Emergency department','Acil servis']] %}<div><dt>{{ w[0] }}</dt><dd lang="tr">{{ w[1] }}</dd></div>{% endfor %}</dl>
+</div></section>
+{{ faqList(health.hospitals.faq) }}
+<div class="container hl-narrow">{{ sourceList(health.hospitals.sources, health.hospitals.checked) }}</div>
+<section class="section section-sand" aria-labelledby="more-health"><div class="container">
+  <div class="section-head"><h2 id="more-health">Here for treatment?</h2><a class="btn btn-sm" href="/health/">All health guides</a></div>
+  <div class="card-grid">{% for p in health.pages %}{% if loop.index <= 4 %}{{ card('/health/' + p.slug + '/', editorialPhotos | photoById(p.photo), p.nav, p.card) }}{% endif %}{% endfor %}</div>
+</div></section>

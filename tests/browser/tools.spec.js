@@ -57,3 +57,17 @@ test('the distance line is drawn even while map tiles are still loading', async 
   await page.goto('/distances/?from=side&to=kas');
   await expect.poll(() => page.evaluate(() => { const m = document.querySelector('.ds-map').taMap; return !!(m && m.getLayer('ta-route')); }), { timeout: 15000 }).toBe(true);
 });
+
+test('hospital finder sorts by where you stay and works without scripts', async ({ page, browser }) => {
+  await page.goto('/health/hospitals/'); const all = await page.locator('.hf-card:visible').count(); expect(all).toBeGreaterThan(50);
+  await page.getByLabel('I’m staying in').selectOption('alanya');
+  await expect(page.locator('.bf-count')).toContainText('nearest to Alanya first');
+  await expect(page.locator('.hf-card:visible').first()).toContainText('Alanya');
+  await page.getByRole('checkbox', { name: '24-hour emergency' }).check();
+  await expect.poll(() => page.locator('.hf-card:visible').count()).toBeLessThan(all);
+  expect(await noOverflow(page)).toBeLessThanOrEqual(0);
+  for (const p of ['', 'hair-transplant/', 'cosmetic-surgery/', 'dental-treatment/', 'eye-treatment/', 'check-a-clinic/', 'flying-home/']) { await page.goto('/health/' + p); await expect(page.locator('h1')).toHaveCount(1); expect(await noOverflow(page), p).toBeLessThanOrEqual(0); }
+  await page.goto('/map/?type=health'); await expect(page.locator('.xp-count')).toContainText('hospitals and clinics');
+  const plain = await (await browser.newContext({ javaScriptEnabled: false })).newPage();
+  await plain.goto('http://127.0.0.1:8091/health/hospitals/'); await expect(plain.locator('.hf-card')).toHaveCount(all); await plain.close();
+});

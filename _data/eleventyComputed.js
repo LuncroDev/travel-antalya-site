@@ -1,5 +1,6 @@
 const { absoluteUrl, publicUrl, slugify } = require('../lib/content');
 const { eventStatus, eventDateLabel } = require('../lib/events');
+const { healthSchema } = require('../lib/health');
 const entity = data => data.hotel || data.event || data.thing || data.restaurant || data.r || data.golf || data.post;
 const kindOf = data => data.hotel ? 'hotels' : (data.restaurant || data.r) ? 'restaurants' : data.golf ? 'golf' : data.thing ? 'things-to-do' : data.event ? 'events' : data.post ? 'blog' : '';
 const SECTION = { hotels: ['Places to stay', '/hotels/'], restaurants: ['Eat & drink', '/restaurants/'], golf: ['Golf', '/golf/'], 'things-to-do': ['Things to do', '/things-to-do/'], events: ['Events', '/events/'], blog: ['Blog', '/blog/'] };
@@ -28,12 +29,12 @@ module.exports = {
   // Language of the page ('en', 'de' or 'ru') and the English URL it translates.
   locale: localeOf,
   altKey: data => data.thing?.data.translationOf || data.translationOf || publicUrl(data.page.url),
-  pageTitle: data => entity(data)?.data.seo_title || listingTitle(data) || entity(data)?.data.title || data.cat?.name && `${data.cat.name} events in Antalya` || data.destination?.name && `${data.destination.name} travel guide` || data.pageTitle || 'Travel Antalya',
-  pageDescription: data => entity(data)?.data.seo_description || entity(data)?.data.excerpt || data.cat?.name && `Explore sourced ${data.cat.name.toLowerCase()} listings, upcoming dates and past editions in Antalya.` || data.destination?.description || data.pageDescription || 'An independent guide to Antalya and its coast.',
+  pageTitle: data => entity(data)?.data.seo_title || data.hp?.seo_title || listingTitle(data) || entity(data)?.data.title || data.cat?.name && `${data.cat.name} events in Antalya` || data.destination?.name && `${data.destination.name} travel guide` || data.pageTitle || 'Travel Antalya',
+  pageDescription: data => entity(data)?.data.seo_description || data.hp?.seo_description || entity(data)?.data.excerpt || data.cat?.name && `Explore sourced ${data.cat.name.toLowerCase()} listings, upcoming dates and past editions in Antalya.` || data.destination?.description || data.pageDescription || 'An independent guide to Antalya and its coast.',
   pageUrl: data => publicUrl(data.page.url),
-  ogImage: data => absoluteUrl(entity(data)?.data.cover || data.cat?.events?.[0]?.data.cover || data.ogImage),
+  ogImage: data => absoluteUrl(entity(data)?.data.cover || data.cat?.events?.[0]?.data.cover || (data.hp && `/images/editorial/${data.hp.photo}.jpg`) || data.ogImage),
   // Last time the page's facts were checked; used for the sitemap's <lastmod>.
-  lastModified: data => { const item = entity(data)?.data; return item ? (isoDay(item.last_checked) || isoDay(item.date)) : ''; },
+  lastModified: data => { const item = entity(data)?.data; return item ? (isoDay(item.last_checked) || isoDay(item.date)) : (data.hp?.checked || data.health_checked || ''); },
   // Thin venue pages and finished one-off events stay out of Google (and get no ads)
   // until they are expanded; see scripts/thin-pages.js.
   noindex: data => {
@@ -47,6 +48,8 @@ module.exports = {
   },
   resolvedSchema: data => {
     const item = entity(data)?.data;
+    if (data.hp) return healthSchema(absoluteUrl(publicUrl(data.page.url)), { ...data.hp, description: data.hp.seo_description, article: true });
+    if (data.health_page) return healthSchema(absoluteUrl(publicUrl(data.page.url)), { ...data.health[data.health_page], title: data.pageTitle, description: data.pageDescription });
     if (!item) return data.schema ? JSON.parse(JSON.stringify(data.schema)) : null;
     // Omit Event rich results until time, admission and structured venue fields are fully maintained.
     if (data.event) return null;

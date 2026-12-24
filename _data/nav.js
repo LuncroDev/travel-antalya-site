@@ -7,6 +7,7 @@ module.exports = {
     { label: 'Blog', href: '/blog/' },
     { label: 'Destinations', href: '/destinations/' },
     { label: 'Plan your trip', href: '/plan-your-trip/' },
+    { label: 'Health', href: '/health/' },
     { label: 'Contact', href: '/contact/' }
   ],
   main: [
@@ -35,6 +36,8 @@ module.exports = {
           { label: 'Beach finder', href: '/beaches/' },
           { label: 'Drive times', href: '/distances/' },
           { label: 'Weather by month', href: '/blog/antalya-weather-by-months-what-to-expect-before-you-visit/' },
+          { label: 'Hospitals & pharmacies', href: '/health/hospitals/' },
+          { label: 'Health & treatment', href: '/health/' },
           { label: 'Travel blog', href: '/blog/' }
         ] }
       ],

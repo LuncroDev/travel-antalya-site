@@ -218,11 +218,12 @@ schema:
 <section class="section" aria-labelledby="plan-title">
   <div class="container">
     {{ sectionHead('A little planning goes a long way', 'Plan your trip', '/plan-your-trip/', 'Travel essentials', 'plan-title') }}
-    <div class="card-grid cols-3">
+    <div class="card-grid">
       {% set p1 = editorialPhotos | photoById('lower-duden-coast') %}{% set p2 = editorialPhotos | photoById('phaselis-harbour') %}{% set p3 = editorialPhotos | photoById('kemer-marina') %}
       {{ card('/plan-your-trip/#getting-around', p1, 'Arrive & get around', 'Airports, trams and coastal transfers.', 'Getting here', '', '', '(max-width: 700px) 92vw, 32vw') }}
       {{ card('/plan-your-trip/#itineraries', p2, 'One, three or seven days', 'Route ideas that leave room to slow down.', 'Itineraries', '', '', '(max-width: 700px) 92vw, 32vw') }}
       {{ card('/blog/antalya-weather-by-months-what-to-expect-before-you-visit/', p3, 'Antalya weather by month', 'Sea temperature, rain and the best time to go.', 'When to go', '', '', '(max-width: 700px) 92vw, 32vw') }}
+      {% set p4 = editorialPhotos | photoById('commons-antalya-cliff-june-15-2022') %}{{ card('/health/', p4, 'Health in Antalya', 'Hospitals, night pharmacies and treatment, explained.', 'Stay well') }}
     </div>
   </div>
 </section>

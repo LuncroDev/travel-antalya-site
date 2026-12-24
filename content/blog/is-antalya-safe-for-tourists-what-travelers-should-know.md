@@ -48,7 +48,7 @@ Families often ask whether Antalya is safe for kids, and the answer is a clear y
 
 ## Health and Medical Safety in Antalya
 
-Health safety is an important consideration when deciding if Antalya is safe, and the city performs very well in this regard. Antalya has excellent healthcare facilities, including modern private hospitals and clinics that meet international standards, with many doctors speaking English, particularly in tourist areas. Tap water is generally safe for brushing teeth, but most visitors prefer to drink bottled water for extra precaution. Pharmacies are widely available, well-stocked, and staffed by helpful pharmacists who can assist with common ailments. While Antalya is very safe medically, having travel insurance is always recommended, especially for travelers planning activities like water sports, hiking, or renting a car, as it provides extra peace of mind and protection during your trip.
+Health is the part of safety people forget until they need it. Antalya has large public and private hospitals, and many of the private ones have a desk for international patients. Call 112 in an emergency. For anything else, our [hospital and pharmacy finder](/health/hospitals/) shows what’s close to where you’re staying. Most visitors drink bottled water, and European and UK health cards don’t work in Türkiye, so travel insurance with medical cover is worth having, above all if you plan water sports, hiking or driving.
 
 ## Transportation Safety in Antalya
 

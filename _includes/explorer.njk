@@ -3,6 +3,7 @@
   <div class="xp-bar">
     <div class="xp-chips" role="group" aria-label="Show on the map">
       {% for k in [['see','See & do'],['beach','Beaches'],['history','Ruins'],['nature','Nature'],['family','With kids'],['stay','Hotels'],['eat','Food'],['golf','Golf'],['event','Events']] %}<button type="button" data-kind="{{ k[0] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ k[1] }}</button>{% endfor %}
+      {% if not explorerCompact %}<button type="button" data-kind="health" aria-pressed="false">Hospitals</button>{% endif %}
     </div>
     {% if not explorerCompact %}
     <form class="xp-form">

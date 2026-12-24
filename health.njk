@@ -1,0 +1,40 @@
+---
+layout: base.njk
+pageTitle: "Health in Antalya: Hospitals & Treatment Guide"
+pageDescription: "Find a hospital or night pharmacy in Antalya, or plan a hair transplant, dental, eye or cosmetic treatment with the rules, risks and recovery times."
+permalink: /health/index.html
+bodyClass: health-page
+health_page: hub
+health_checked: "2026-12-24"
+ogImage: /images/editorial/commons-antalya-cliff-june-15-2022.jpg
+---
+{% from 'ui.njk' import icon, pic, pageHero, card, sectionHead %}
+{% from 'health-kit.njk' import healthNav, faqList, sourceList, asideNote %}
+{{ pageHero(editorialPhotos | photoById('commons-antalya-cliff-june-15-2022'), '', 'Health in Antalya', 'Ill on holiday, or here for treatment', [{label: 'Health'}]) }}
+{% set hosp = editorialPhotos | photoById('commons-emergency-ambulance-turkiye') %}
+<section class="hl-hub-now"><div class="container"><div class="split split-orange">
+  <div class="split-media">{{ pic(hosp.src, hosp.alt, '(max-width: 860px) 100vw, 55vw', false, hosp.width, hosp.height) }}</div>
+  <div class="split-copy"><h2>Need help now?</h2><p>Call <a href="tel:112"><strong>112</strong></a> for an ambulance. For anything else, find the nearest hospital or tonight’s pharmacy.</p><div class="button-row"><a class="btn btn-light" href="/health/hospitals/">Find a hospital</a></div></div>
+</div></div></section>
+<section class="section" aria-labelledby="treat-title"><div class="container">
+  {{ sectionHead('', 'Coming for treatment', '', '', 'treat-title', 'What to know before you book, in plain English') }}
+  <div class="card-grid">{% for p in health.pages %}{% if loop.index <= 4 %}{{ card('/health/' + p.slug + '/', editorialPhotos | photoById(p.photo), p.nav, p.card) }}{% endif %}{% endfor %}</div>
+</div></section>
+<section class="section-tight section-sand" aria-labelledby="safe-title"><div class="container">
+  <h2 id="safe-title" class="hl-h">Two things to read before you pay</h2>
+  <div class="card-grid cols-2">{% for p in health.pages %}{% if loop.index > 4 %}{{ card('/health/' + p.slug + '/', editorialPhotos | photoById(p.photo), p.title, p.card, '', '', '', '(max-width: 700px) 92vw, 48vw') }}{% endif %}{% endfor %}</div>
+</div></section>
+<section class="hl-block"><div class="container">
+  <h2>How we write these pages</h2>
+  <ul class="hl-cards hl-n4">
+    <li>{{ icon('book') }}<h3>From medical sources</h3><p>The NHS, surgeons’ colleges, aviation authorities and Turkish law. Never clinic adverts.</p></li>
+    <li>{{ icon('users') }}<h3>No “best clinic” lists</h3><p>Turkish rules bar steering patients to a clinic, and no website can judge a surgeon.</p></li>
+    <li>{{ icon('wallet') }}<h3>Nobody pays to be here</h3><p>No commission, no paid places, and we don’t collect or pass on your details.</p></li>
+    <li>{{ icon('calendar') }}<h3>Dated</h3><p>Every page says when it was checked and links to where each fact comes from.</p></li>
+  </ul>
+</div></section>
+{% set faqs = health.hub.faq %}
+{{ faqList(faqs) }}
+<div class="container hl-narrow">{{ asideNote() }}{{ sourceList(health.hub.sources, health.checked) }}</div>
+{% set skipTool = '' %}
+{% include 'tool-cards.njk' %}
