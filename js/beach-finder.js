@@ -18,7 +18,7 @@
     sea.style.setProperty('--fill', Math.round((t - 14) / 15 * 100) + '%');
     if (!ctx) return;
     layer.set(out.map(function (o) { var b = o.b; return { id: b.id, lng: b.ln, lat: b.la, cls: 'tk-photo k-beach', label: b.name, photo: b.p, html: function () { return K.img(b.p, 96, 96, ''); }, onClick: function () { open(o); } }; }));
-    if (refit && out.length) K.fit(ctx, out.map(function (o) { return [o.b.ln, o.b.la]; }), { maxZoom: 12 });
+    if (refit && out.length) K.fit(ctx, out.map(function (o) { return [o.b.ln, o.b.la]; }), { maxZoom: 12, padding: { top: 60, bottom: 50, left: 50, right: 60 } });
   }
   function open(o) {
     var b = o.b; if (pop) pop.remove();

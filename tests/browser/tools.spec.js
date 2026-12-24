@@ -50,3 +50,10 @@ test('tool pages still show their content without scripts', async ({ browser }) 
   await page.goto('http://127.0.0.1:8091/map/'); expect(await page.locator('.xp-card a').count()).toBeGreaterThan(50);
   await page.close();
 });
+
+test('the distance line is drawn even while map tiles are still loading', async ({ page }) => {
+  await page.route('**/styles/liberty', r => r.fulfill({ json: { version: 8, sources: { slow: { type: 'vector', url: 'https://tiles.openfreemap.org/never' } }, layers: [{ id: 'background', type: 'background' }, { id: 'l', type: 'line', source: 'slow', 'source-layer': 'x' }] } }));
+  await page.route('**/never', () => {});
+  await page.goto('/distances/?from=side&to=kas');
+  await expect.poll(() => page.evaluate(() => { const m = document.querySelector('.ds-map').taMap; return !!(m && m.getLayer('ta-route')); }), { timeout: 15000 }).toBe(true);
+});

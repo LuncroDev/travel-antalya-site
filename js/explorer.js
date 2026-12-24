@@ -102,7 +102,7 @@
     K.data().then(function (d) {
       D = d; D.places.forEach(function (p) { facts[p.id] = core.fact(p); });
       root.classList.add('is-ready'); tripCount(); render(false);
-      return K.create(mapEl, { page: compact || window.innerWidth <= 960, three: true }).then(function (c) { ctx = c; layer = K.pins(ctx, compact ? 46 : 42); drawPins(true); }, function () { K.failed(mapEl); });
+      return K.create(mapEl, { page: compact || window.innerWidth <= 960, three: function () { var n = state.base && core.NODES[core.BASES[state.base][1]]; return n && state.base !== 'city' ? [n[2], n[1]] : null; } }).then(function (c) { ctx = c; layer = K.pins(ctx, compact ? 46 : 42); drawPins(true); }, function () { K.failed(mapEl); });
     }).catch(function () { K.failed(mapEl, 'The map data did not load. Please reload the page.'); });
   }
   if (compact) K.near(root, start); else start();

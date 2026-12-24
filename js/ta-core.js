@@ -266,7 +266,7 @@
         if (!must && one > (trip ? 240 : cap)) return;
         var pick = [], score = 0;
         cand.forEach(function (x) {
-          if (pick.length >= (c.id === 'oldtown' ? 7 : q.pace === 'full' ? 5 : 4)) return;
+          if (pick.length >= (c.id === 'oldtown' ? (kids ? 5 : 7) : q.pace === 'full' ? 5 : 4)) return;
           var tryList = order(pick.concat([x.f]), start, end), s = schedule(tryList, start, end);
           var over = s.ends - 9.5 * 60 > budget;
           if ((over && pick.length && x.w < 30) || (s.drive > cap * 2.3 && pick.length && !trip)) return;

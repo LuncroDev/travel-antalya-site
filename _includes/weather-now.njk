@@ -1,8 +1,8 @@
 {# Live forecast strip. Hidden until /api/weather answers. Needs js/weather-now.js and css/tools.css. #}
-<link rel="stylesheet" href="/css/tools.css?v={{ buildDate }}">
+<link rel="stylesheet" href="/css/tools.css?v={{ assetVersion }}">
 <section class="wx" data-weather hidden aria-label="Weather now">
   <label><span class="f-l">Weather in</span><select><option value="city">Antalya city</option><option value="belek">Belek</option><option value="side">Side</option><option value="alanya">Alanya</option><option value="kemer">Kemer</option><option value="kas">Kaş</option></select></label>
   <div class="wx-now"></div><ol class="wx-days"></ol>
   <p class="wx-src">Forecast data from <a href="https://www.met.no/en" target="_blank" rel="noopener">MET Norway</a> (CC BY 4.0)</p>
 </section>
-<script src="/js/weather-now.js?v={{ buildDate }}" defer></script>
+<script src="/js/weather-now.js?v={{ assetVersion }}" defer></script>

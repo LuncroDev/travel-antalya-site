@@ -21,10 +21,10 @@
 <link rel="icon" type="image/png" href="/images/favicon.png">
 <link rel="preload" href="/fonts/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/fraunces-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/site.css?v={{ buildDate }}">
-<script src="/js/site.js?v={{ buildDate }}" defer></script>
-<script src="/js/lightbox.js?v={{ buildDate }}" defer></script>
-{% if tools_js %}<link rel="stylesheet" href="/css/tools.css?v={{ buildDate }}">{% for s in tools_js %}<script src="/js/{{ s }}.js?v={{ buildDate }}" defer></script>{% endfor %}{% endif %}
+<link rel="stylesheet" href="/css/site.css?v={{ assetVersion }}">
+<script src="/js/site.js?v={{ assetVersion }}" defer></script>
+<script src="/js/lightbox.js?v={{ assetVersion }}" defer></script>
+{% if tools_js %}<link rel="stylesheet" href="/css/tools.css?v={{ assetVersion }}">{% for s in tools_js %}<script src="/js/{{ s }}.js?v={{ assetVersion }}" defer></script>{% endfor %}{% endif %}
 {% if resolvedSchema %}
 <script type="application/ld+json">{{ resolvedSchema | jsonForHtml | safe }}</script>
 {% endif %}

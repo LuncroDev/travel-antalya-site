@@ -23,6 +23,9 @@ module.exports = function (eleventyConfig) {
   for (const name of ['eventDate', 'eventStatus', 'eventStatusLabel', 'eventDateLabel']) eleventyConfig.addFilter(name, eventUtils[name]);
   eleventyConfig.on('eleventy.after', () => { require('./scripts/sitemap')(); require('./scripts/validate-built-photo-rights')(); });
   eleventyConfig.addGlobalData('buildDate', () => new Date().toISOString().slice(0, 10));
+  // Files are cached for an hour, so a second publish on one day needs its own address.
+  const assetVersion = new Date().toISOString().slice(0, 16).replace(/\D/g, '');
+  eleventyConfig.addGlobalData('assetVersion', () => assetVersion);
   eleventyConfig.addGlobalData('buildYear', () => new Date().getFullYear());
   eleventyConfig.addCollection('publicPages', api => api.getAll().filter(item => item.url && !item.url.startsWith('/content/') && !item.url.endsWith('.xml')));
 

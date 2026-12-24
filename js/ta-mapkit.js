@@ -51,15 +51,17 @@
     try { map.setLight({ anchor: 'viewport', color: '#FFF6E5', intensity: 0.38, position: [1.4, 210, 38] }); map.setSky({ 'sky-color': '#BFE6F5', 'horizon-color': '#F4ECDD', 'fog-color': '#F4ECDD', 'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.4, 'fog-ground-blend': 0.2 }); } catch (e) { /* looks only */ }
   }
   // "3D view" button: tilts the map and moves in until buildings stand up.
-  function threeD(map) {
-    var b, on = false;
+  // From far out it needs somewhere to land: where they are staying, or the old town.
+  function threeD(map, spot) {
+    var b, on = false, was;
     return {
       onAdd: function () {
         var box = el('div', 'maplibregl-ctrl tk-3d'); b = el('button', '', '3D view'); b.type = 'button'; b.setAttribute('aria-pressed', 'false'); box.appendChild(b);
         b.addEventListener('click', function () {
           on = !on; b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'Flat view' : '3D view';
           var z = map.getZoom(), far = z < 12;
-          map.easeTo(on ? { pitch: 60, bearing: -28, zoom: far ? 15.2 : Math.max(z, 14.6), center: far ? [30.7056, 36.8841] : map.getCenter(), duration: move() * 2 } : { pitch: 0, bearing: 0, zoom: Math.min(z, 12.5), duration: move() });
+          if (on) was = { center: map.getCenter(), zoom: z };
+          map.easeTo(on ? { pitch: 60, bearing: -28, zoom: far ? 15.2 : Math.max(z, 14.6), center: far ? (typeof spot === 'function' && spot()) || [30.7056, 36.8841] : map.getCenter(), duration: move() * 2 } : Object.assign({ pitch: 0, bearing: 0, duration: move() }, was));
         });
         return box;
       }, onRemove: function () {}
@@ -72,8 +74,9 @@
         try {
           map = new ml.Map(Object.assign({ container: node, style: 'https://tiles.openfreemap.org/styles/liberty', center: [30.75, 36.72], zoom: 8.3, minZoom: 6, maxZoom: 18, maxBounds: [[27.6, 34.9], [34.2, 38.6]], attributionControl: { compact: true }, cooperativeGestures: !!(opts && opts.page), fadeDuration: 150 }, opts && opts.map));
         } catch (e) { return no(e); }
+        node.taMap = map; // for the browser tests
         map.addControl(new ml.NavigationControl({ visualizePitch: true }), 'top-right');
-        if (opts && opts.three) map.addControl(threeD(map), 'top-left');
+        if (opts && opts.three) map.addControl(threeD(map, opts.three), 'top-left');
         map.on('style.load', function () { restyle(map); });
         map.on('error', function (ev) { if (!done && /style|webgl|context|fetch/i.test(String(ev && ev.error && ev.error.message))) { done = true; no(ev.error); } });
         // Pins do not need the tiles, so hand the map over as soon as the canvas exists.
@@ -128,16 +131,17 @@
   function move() { return window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 700; }
   // lines: [{ id, color, coords }]
   function routes(ctx, lines) {
-    var map = ctx.map, data = { type: 'FeatureCollection', features: lines.map(function (l) { return { type: 'Feature', properties: { color: l.color, dim: l.dim ? 0.35 : 1 }, geometry: { type: 'LineString', coordinates: l.coords } }; }) };
+    var map = ctx.map; ctx.lines = { type: 'FeatureCollection', features: lines.map(function (l) { return { type: 'Feature', properties: { color: l.color, dim: l.dim ? 0.35 : 1 }, geometry: { type: 'LineString', coordinates: l.coords } }; }) };
     function put() {
       try {
-        if (map.getSource('ta-route')) return map.getSource('ta-route').setData(data);
-        map.addSource('ta-route', { type: 'geojson', data: data });
+        if (map.getSource('ta-route')) return map.getSource('ta-route').setData(ctx.lines);
+        map.addSource('ta-route', { type: 'geojson', data: ctx.lines });
         map.addLayer({ id: 'ta-route-halo', type: 'line', source: 'ta-route', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#fff', 'line-width': 8, 'line-opacity': ['get', 'dim'] } });
         map.addLayer({ id: 'ta-route', type: 'line', source: 'ta-route', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['get', 'color'], 'line-width': 4, 'line-dasharray': [0.2, 1.9], 'line-opacity': ['get', 'dim'] } });
-      } catch (e) { map.once('styledata', put); }
+      } catch (e) { map.once('style.load', put); }
     }
-    if (map.isStyleLoaded() || map.getSource('ta-route')) put(); else map.once('style.load', put);
+    // addSource throws only until the style is in. isStyleLoaded() stays false while tiles load, so it can't be the test.
+    put();
   }
 
   // Saved places ("My trip"), kept in this browser only.
