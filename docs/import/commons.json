@@ -132,6 +132,20 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "author": "Alper Zafer Gündeş",
    "description": "Antalya varyant sunset moment"
+  },
+  {
+   "id": "commons-mountain-peak-at-dusk-over-a-stony-plain-near-antalya-february-2023",
+   "src": "/images/editorial/commons-mountain-peak-at-dusk-over-a-stony-plain-near-antalya-february-2023.jpg",
+   "title": "File:Mountain peak at dusk over a stony plain near Antalya - February 2023.jpg",
+   "width": 3200,
+   "height": 2400,
+   "mime": "image/jpeg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Mountain_peak_at_dusk_over_a_stony_plain_near_Antalya_-_February_2023.jpg/1920px-Mountain_peak_at_dusk_over_a_stony_plain_near_Antalya_-_February_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mountain_peak_at_dusk_over_a_stony_plain_near_Antalya_-_February_2023.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Tetiana Stepanets",
+   "description": "A sharp pyramid-shaped peak stands against a pale dusk sky above a wide stony riverbed. Taken in February 2023. Location: Antalya, Turkey."
   }
  ],
  "8": [
@@ -1457,5 +1471,60 @@
    "author": "Orçun Edipoğlu",
    "description": "Sunrise Antalya"
   }
- ]
+ ],
+ "901": [],
+ "902": [],
+ "903": [],
+ "904": [
+  {
+   "id": "commons-emergency-ambulance-sagl-k-bakanl-g-turkiye",
+   "src": "/images/editorial/commons-emergency-ambulance-sagl-k-bakanl-g-turkiye.jpg",
+   "title": "File:Emergency Ambulance (Sağlık Bakanlığı) (Türkiye).jpg",
+   "width": 3638,
+   "height": 2215,
+   "mime": "image/jpeg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Emergency_Ambulance_%28Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1%29_%28T%C3%BCrkiye%29.jpg/1920px-Emergency_Ambulance_%28Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1%29_%28T%C3%BCrkiye%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Emergency_Ambulance_(Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1)_(T%C3%BCrkiye).jpg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Zalasem1",
+   "description": "Ambulans pogotowia ratunkowego (Sağlık Bakanlığı) (Batman, Turcja)"
+  },
+  {
+   "id": "commons-istanbul-ambulance",
+   "src": "/images/editorial/commons-istanbul-ambulance.jpg",
+   "title": "File:Istanbul Ambulance.jpg",
+   "width": 1200,
+   "height": 900,
+   "mime": "image/jpeg",
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Istanbul_Ambulance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Istanbul_Ambulance.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Reise Reise",
+   "description": "Ambulance in Istanbul"
+  },
+  {
+   "id": "commons-adana-112-il-ambulans-servisi",
+   "src": "/images/editorial/commons-adana-112-il-ambulans-servisi.jpg",
+   "title": "File:Adana 112 İl Ambülans Servisi.jpg",
+   "width": 2175,
+   "height": 1386,
+   "mime": "image/jpeg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Adana_112_%C4%B0l_Amb%C3%BClans_Servisi.jpg/1920px-Adana_112_%C4%B0l_Amb%C3%BClans_Servisi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Adana_112_%C4%B0l_Amb%C3%BClans_Servisi.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Zeynel Cebeci",
+   "description": "112 Emergency Ambulance Services of Adana, Turkey."
+  }
+ ],
+ "905": [],
+ "906": [],
+ "907": [],
+ "908": [],
+ "909": [],
+ "910": [],
+ "911": [],
+ "912": []
 }
