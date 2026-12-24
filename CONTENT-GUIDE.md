@@ -156,10 +156,19 @@ German and Russian pages live in `content/i18n/de/` and `content/i18n/ru/` and a
 - Translate only pages whose English text is complete (over 550 words). Translate faithfully: no new facts, same numbers and dates.
 - When you change facts on an English page that has a translation, change the German and Russian files the same day.
 - Link to the German or Russian version of a page when one exists; otherwise link to the English page.
+- The health section works differently: see **Health pages in German and Russian** below.
 
 ## Health pages (`/health/`)
 
 Text lives in `_data/health.js`, hospitals in `_data/healthFacilities.json`. The daily run does not add or change health pages by itself.
+
+### Health pages in German and Russian
+
+The wording for `/de/health/` and `/ru/health/` lives in `lib/health-i18n/de.js` and `lib/health-i18n/ru.js`; English page labels are in `lib/health-i18n/en.js`. Layout, links, map points and phone numbers come from the English files, so only words are translated.
+
+- A changed fact, number, warning or limit goes into all three languages the same day. `tests/health.test.js` compares the numbers and fails when they differ. A number that is only true for German or Russian readers must be added to `LOCAL` there.
+- The three versions differ on purpose where the reader's own country has its own rule: insurance (T/A 11 for Germany, Urlaubskrankenschein for Austria, travel insurance for Russia), who pays for complications, and local health sources.
+- Every rule below applies to all three languages. The promotion rules are stricter abroad: only authorised facilities and facilitators may promote health tourism in foreign languages.
 
 - **Information only.** Türkiye's promotion rules for health services (Official Gazette 12 November 2025, no. 33075) forbid steering patients to a clinic or doctor, and only authorised facilities and facilitators may promote health tourism (regulation of 26 April 2025, no. 32882). So: no rankings or "best clinic" lists, no named doctors, no prices or offers, no patient reviews, no before/after or patient photos, no lead forms, no commission and no paid places. Do not write blog posts that do this either.
 - **Sources:** NHS, national regulators, surgeons' colleges, aviation authorities, Turkish law and ministry pages. Never a clinic's own marketing. Every number needs a source in that page's `sources`, opened on the date in `checked`. Where sources disagree, show the more careful figure and say so.

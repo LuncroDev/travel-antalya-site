@@ -18,6 +18,7 @@ module.exports = {
       { label: 'Sehenswürdigkeiten', href: '/de/things-to-do/' },
       { label: 'Karte', href: '/map/' },
       { label: 'Reiseziele', href: '/destinations/' },
+      { label: 'Gesundheit', href: '/de/health/' },
       { label: 'Kontakt', href: '/contact/' }
     ],
     main: [
@@ -28,6 +29,7 @@ module.exports = {
       { label: 'Veranstaltungen', href: '/events/' },
       { label: 'Reiseziele', href: '/destinations/' }
     ],
+    health: { label: 'Gesundheit & Krankenhäuser', href: '/de/health/' },
     englishNote: 'Seiten ohne deutsche Fassung sind auf Englisch.',
     footerText: 'Strände, antike Städte, Altstadt-Restaurants und die Golfplätze von Belek. Ihr unabhängiger Reiseführer für die Türkische Riviera.',
     planTrip: 'Reise planen', contact: 'Kontakt',
@@ -35,6 +37,7 @@ module.exports = {
       { head: 'Entdecken', links: [
         { label: 'Sehenswürdigkeiten', href: '/de/things-to-do/' },
         { label: 'Wetter in Antalya', href: '/de/wetter-antalya/' },
+        { label: 'Gesundheit & Krankenhäuser', href: '/de/health/' },
         { label: 'Karte', href: '/map/' },
         { label: 'Reiseziele', href: '/destinations/' },
         { label: 'Veranstaltungen', href: '/events/' },
@@ -91,6 +94,7 @@ module.exports = {
       { label: 'Достопримечательности', href: '/ru/things-to-do/' },
       { label: 'Карта', href: '/map/' },
       { label: 'Направления', href: '/destinations/' },
+      { label: 'Здоровье', href: '/ru/health/' },
       { label: 'Контакты', href: '/contact/' }
     ],
     main: [
@@ -101,6 +105,7 @@ module.exports = {
       { label: 'События', href: '/events/' },
       { label: 'Направления', href: '/destinations/' }
     ],
+    health: { label: 'Здоровье и больницы', href: '/ru/health/' },
     englishNote: 'Страницы без русской версии открываются на английском.',
     footerText: 'Пляжи, античные города, рестораны старого города и гольф-поля Белека. Независимый путеводитель по Турецкой Ривьере.',
     planTrip: 'Спланировать поездку', contact: 'Контакты',
@@ -108,6 +113,7 @@ module.exports = {
       { head: 'Что посмотреть', links: [
         { label: 'Достопримечательности', href: '/ru/things-to-do/' },
         { label: 'Погода в Анталии', href: '/ru/pogoda-v-antalii/' },
+        { label: 'Здоровье и больницы', href: '/ru/health/' },
         { label: 'Карта', href: '/map/' },
         { label: 'Направления', href: '/destinations/' },
         { label: 'События', href: '/events/' },

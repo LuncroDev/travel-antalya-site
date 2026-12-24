@@ -51,7 +51,17 @@ schema:
   </div>
 </section>
 
-<section class="section section-sand" aria-labelledby="ru-more">
+<section class="section section-sand" aria-labelledby="ru-health">
+  <div class="container">
+    {{ sectionHead('Здоровье', 'Заболели на отдыхе или едете на лечение', '/ru/health/', 'Все темы', 'ru-health') }}
+    <div class="card-grid cols-3">
+      {% set H = healthI18n.ru %}{% set T = H.ui %}{{ card(T.base + 'hospitals/', editorialPhotos | photoById(H.hospitals.photo) | localPhoto(T.photos), T.navHospitals, 'Номер 112, 58 больниц и клиник на карте и дежурные аптеки.', '', '', '', '(max-width: 700px) 92vw, 32vw') }}
+      {% for p in H.pages %}{% if p.slug == 'hair-transplant' or p.slug == 'cosmetic-surgery' %}{{ card(p.path, editorialPhotos | photoById(p.photo) | localPhoto(T.photos), p.nav, p.card, '', '', '', '(max-width: 700px) 92vw, 32vw') }}{% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="ru-more">
   <div class="container">
     {{ sectionHead('Другие разделы', 'Отели, рестораны, гольф и события', '', '', 'ru-more', 'Эти разделы пока доступны только на английском.') }}
     <div class="side-links">

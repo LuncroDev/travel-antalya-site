@@ -1,0 +1,13 @@
+---
+pagination:
+  data: healthI18n.allPages
+  size: 1
+  alias: hp
+permalink: "{{ hp.path }}index.html"
+layout: base.njk
+ogType: "article"
+bodyClass: health-page
+eleventyExcludeFromCollections: true
+---
+{% set H = healthI18n[hp.lang] %}{% set T = H.ui %}
+{% include 'health-body-detail.njk' %}

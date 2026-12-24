@@ -107,14 +107,14 @@
 {%- endmacro %}
 
 {# Full-bleed photo hero with a wave, then the page title below it. #}
-{% macro pageHero(photo, eyebrow, title, lead='', crumbs=[]) -%}
+{% macro pageHero(photo, eyebrow, title, lead='', crumbs=[], home={href: '/', label: 'Home'}) -%}
 <section class="page-hero">
   <div class="page-hero-media">
     {% if photo %}{{ pic(photo.src, photo.alt or title, '100vw', true, photo.width, photo.height) }}{{ credit(photo) }}{% endif %}
     {{ wave('var(--bg)') }}
   </div>
   <div class="container page-hero-copy">
-    {% if crumbs.length %}<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>{% for c in crumbs %} <span aria-hidden="true">/</span> {% if c.href %}<a href="{{ c.href }}">{{ c.label }}</a>{% else %}<span aria-current="page">{{ c.label }}</span>{% endif %}{% endfor %}</nav>{% endif %}
+    {% if crumbs.length %}<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ home.href }}">{{ home.label }}</a>{% for c in crumbs %} <span aria-hidden="true">/</span> {% if c.href %}<a href="{{ c.href }}">{{ c.label }}</a>{% else %}<span aria-current="page">{{ c.label }}</span>{% endif %}{% endfor %}</nav>{% endif %}
     {% if eyebrow %}<p class="eyebrow">{{ eyebrow }}</p>{% endif %}
     <h1>{{ title | safe }}</h1>
     {% if lead %}<p class="subhead">{{ lead }}</p>{% endif %}
