@@ -10,11 +10,11 @@ excerpt: "Antalya Airport transfers to Belek, Side, Kemer and Kaş: terminals, t
 photo_id: "commons-antalya-varyant"
 featured: false
 last_checked: "2026-11-11"
-source_urls: ["https://www.antalya-airport.aero/homepage","https://www.antalya-airport.aero/passengers-visitors/transportation","https://www.antalya-airport.aero/passengers-visitors/transportation/taxis","https://www.antalya-airport.aero/passengers-visitors/transportation/car-rental-companies","https://www.antalya-airport.aero/passengers-visitors/transportation/buses-and-mass-transport","https://www.antalya-airport.aero/yolcu-ve-ziyaretciler/ulasim-ve-otopark/otobusler-ve-toplu-tasima","https://www.antalya-airport.aero/passengers-visitors/transportation/transport-to-the-airport","https://www.havas.net/en/bus-services","https://www.antalyakart.com.tr/Page/Faqs","https://www.antalyaulasim.com.tr/Hizmetlerimiz/Antray","https://www.antalyaulasim.com.tr/","https://www.antalya.bel.tr/tr/sera-gazi-azaltimi-ve-iklim-degisikligine-uyum","https://www.ktb.gov.tr/EN-36188/how-to-get.html","https://www.ktb.gov.tr/EN-36175/how-to-get.html","https://www.ktb.gov.tr/EN-36066/how-to-get.html","https://www.elahotels.com/media/wt1codj2/ela_winter-2025-2026_factsheet-eng.pdf","https://goturkiye.com/golf/antalya","https://baruthotels.com/uploads/09-2024/barut-hotels1726213432baruthotels-en-2025pdf.pdf","https://radissonhotels.com/en-us/hotels/radisson-blu-kas/contact","https://www.dalamanairport.aero/tr/bolgemiz/kas","https://www.dalamanairport.aero/en/passengers/public-transport","https://dhmi.gov.tr/AIPDocuments/LT_AD_2_LTFG_en.pdf","https://goturkiye.com/events/cop31"]
+source_urls: ["https://www.antalya-airport.aero/homepage","https://www.antalya-airport.aero/passengers-visitors/transportation","https://www.antalya-airport.aero/passengers-visitors/transportation/taxis","https://www.antalya-airport.aero/passengers-visitors/transportation/car-rental-companies","https://www.antalya-airport.aero/passengers-visitors/transportation/buses-and-mass-transport","https://www.antalya-airport.aero/yolcu-ve-ziyaretciler/ulasim-ve-otopark/otobusler-ve-toplu-tasima","https://www.antalya-airport.aero/passengers-visitors/transportation/transport-to-the-airport","https://www.havas.net/en/bus-services","https://www.antalyakart.com.tr/Page/Faqs","https://www.antalyaulasim.com.tr/Hizmetlerimiz/Antray","https://www.antalyaulasim.com.tr/","https://www.antalya.bel.tr/tr/sera-gazi-azaltimi-ve-iklim-degisikligine-uyum","https://www.ktb.gov.tr/EN-36188/how-to-get.html","https://www.ktb.gov.tr/EN-36175/how-to-get.html","https://www.ktb.gov.tr/EN-36066/how-to-get.html","https://www.elahotels.com/media/wt1codj2/ela_winter-2025-2026_factsheet-eng.pdf","https://goturkiye.com/golf/antalya","https://baruthotels.com/uploads/09-2024/barut-hotels1726213432baruthotels-en-2025pdf.pdf","https://radissonhotels.com/en-us/hotels/radisson-blu-kas/contact","https://www.dalamanairport.aero/tr/bolgemiz/kas","https://www.dalamanairport.aero/en/passengers/public-transport","https://dhmi.gov.tr/AIPDocuments/LT_AD_2_LTFG_en.pdf","https://goturkiye.com/events/cop31","https://ulasim.antalya.bel.tr/Home/TarifeListesi","https://havahaber.com/antalya-havalimani-terminal-2/"]
 ---
 Antalya Airport transfers are simple once you know three things: which terminal you land at, how far your resort is, and whether you want door-to-door or the cheapest option. Belek is close, Kemer is about an hour away, Side a little further, and Kaş is a long drive west. This guide sets out every option for the trip to Belek, Side, Kemer and Kaş: taxis, hotel transfers, car hire, the AntRay tram, city buses and minibuses. We use the airport operator's own pages, the Ministry of Culture and Tourism, Antalya's transport authorities and hotels' published distances, all checked on 11 November 2026.
 
-For flights and the trip into Antalya city itself, see our guide on [how to get to Antalya](/blog/how-to-get-to-antalya-flights-airport-transport-options/) and our [plan your trip](/plan-your-trip/) page.
+Want a quick answer for one area? Pick it in our [airport to hotel guide](/airport-to-hotel/). For flights and the trip into Antalya city itself, see our guide on [how to get to Antalya](/blog/how-to-get-to-antalya-flights-airport-transport-options/) and our [plan your trip](/plan-your-trip/) page.
 
 ## First, which terminal?
 
@@ -44,9 +44,9 @@ The airport lists ten car rental companies with offices on site, including Avis,
 
 ## Public transport: AntRay, buses and AntalyaKart
 
-The airport operator's Turkish transport page says the **AntRay tram** runs on the **Havalimanı (Airport) – Meydan – Fatih** line, linking the airport, the city centre, the intercity bus station (Otogar) and Fatih. The Antalya Metropolitan Municipality describes this second-stage light-rail line, Meydan–Havaalanı–Expo, as 19.1 km long with 15 stations. We could not confirm from official pages where the tram stop sits in relation to each terminal, so ask at the information desk when you land.
+The airport operator's Turkish transport page says the **AntRay tram** runs on the **Havalimanı (Airport) – Meydan – Fatih** line, linking the airport, the city centre, the intercity bus station (Otogar) and Fatih. The Antalya Metropolitan Municipality describes this second-stage light-rail line, Meydan–Havaalanı–Expo, as 19.1 km long with 15 stations. The stop is on the Domestic and Terminal 1 side, not at Terminal 2, according to [HavaHaber's terminal guide](https://havahaber.com/antalya-havalimani-terminal-2/) of 22 December 2026. If you land at T2, take the free shuttle to Domestic first.
 
-**City buses** also run from the airport to the Otogar and the city centre. The airport says to check times in the AntalyaKart mobile app or on the transport information line, **0242 606 07 07**.
+**City buses** run from T2 and Domestic too: 400 to Konyaaltı, 600 to the Otogar and 800 along Lara road to Meydan, says the [city's timetable](https://ulasim.antalya.bel.tr/Home/TarifeListesi), checked on 24 December 2026. Our [airport to hotel guide](/airport-to-hotel/) shows which one suits your area. The airport says to check times in the AntalyaKart mobile app or on the transport information line, **0242 606 07 07**.
 
 **How to pay.** The AntalyaKart FAQ gave these fares when we checked: 42 TL for a full-fare ride on an AntalyaKart, 46 TL for a single-use "Kullan At" ticket, and 50 TL with a contactless bank card, which gets no transfer discount. The FAQ adds that a transfer is free within an hour on buses, or within two hours between tram lines. The tram operator says children under seven ride free with a parent.
 
@@ -56,7 +56,7 @@ The airport operator's Turkish transport page says the **AntRay tram** runs on t
 
 ## Antalya Airport to Belek
 
-Belek is the closest resort area. Ela Excellence Resort's factsheet puts the airport 35 km away, and GoTürkiye's golf page lists Sueno Golf Belek at "30 minutes to airport". A taxi or hotel transfer is the practical way to go: we found no official public bus route from the airport to Belek, and Havaş does not serve it. Browse [Belek hotels](/hotels/?area=Belek) or read our [Serik and Belek guide](/destinations/serik/). Golfers should check whether their package includes the transfer; our [Belek golf season guide](/blog/belek-golf-season-when-to-play/) covers the rest.
+Belek is the closest resort area. Ela Excellence Resort's factsheet puts the airport 35 km away, and GoTürkiye's golf page lists Sueno Golf Belek at "30 minutes to airport". A taxi or hotel transfer is the practical way to go. No bus runs straight from the airport to Belek, and Havaş does not serve it. The city's timetable lists line BA22 from Meydan to Belek, about an hour, so by public transport you take the tram to Meydan and change. Browse [Belek hotels](/hotels/?area=Belek) or read our [Serik and Belek guide](/destinations/serik/). Golfers should check whether their package includes the transfer; our [Belek golf season guide](/blog/belek-golf-season-when-to-play/) covers the rest.
 
 ## Antalya Airport to Side
 
@@ -88,7 +88,7 @@ Terminal 2. The airport operator says all international flights have been operat
 
 ### Is there a tram from Antalya Airport to the city?
 
-Yes. The airport operator says the AntRay tram serves the airport on the Havalimanı–Meydan–Fatih line, which also stops at the Otogar. Ask at the information desk where to board for your terminal.
+Yes. The airport operator says the AntRay tram serves the airport on the Havalimanı–Meydan–Fatih line, which also stops at the Otogar. The stop is on the Domestic side, so take the free shuttle there if you land at Terminal 2.
 
 ### How far is Belek from Antalya Airport?
 

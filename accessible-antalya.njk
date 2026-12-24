@@ -1,0 +1,47 @@
+---
+layout: base.njk
+permalink: /accessible-antalya/index.html
+guide_page: accessible
+ogType: article
+ogImage: /images/editorial/konyaalti-coast.jpg
+bodyClass: health-page
+tools_js: [beach-access]
+---
+{% from 'ui.njk' import icon, pic, pageHero %}
+{% from 'guide-kit.njk' import moreGuides, iconCards, steps, faqList, sourceList %}
+{% set g = guides.accessible %}
+{{ pageHero(editorialPhotos | photoById(g.photo), '', g.title, 'What’s published about access, and what isn’t', [{label: 'Plan your trip', href: '/plan-your-trip/'}, {label: g.title}]) }}
+<div class="container hl-top">
+  <p class="hl-lead">{{ g.lead }}</p>
+  <ul class="hl-glance">{% for x in g.glance %}<li><strong>{{ x[0] }}</strong><span>{{ x[1] }}</span></li>{% endfor %}</ul>
+  <p class="hl-note">{{ icon('info') }}<span>We haven’t tested any of these places with a wheelchair. If nothing is published, we say so. That doesn’t mean a place is accessible, or that it isn’t.</span></p>
+</div>
+<section class="hl-block" id="beaches" data-beach-access><div class="container">
+  <h2>Find a beach with what you need</h2>
+  <form><fieldset><legend class="f-l">Show beaches that list</legend><div class="picks">{% for k, label in g.TICKS %}{% if k in ['s', 'l', 'w', 'r'] %}<label><input type="checkbox" name="need" value="{{ k }}"><span>{{ label }}</span></label>{% endif %}{% endfor %}</div></fieldset></form>
+  <p class="ba-count" role="status" hidden></p>
+  <ul class="ba-list">{% for b in g.beaches %}<li data-t="{{ b.t }}"><h3>{{ b.name }}</h3><p class="ba-where">{{ b.where }}{% if b.ground %} · {{ b.ground }}{% endif %}</p><ul class="ba-tags">{% for x in b.has %}<li{% if x.k == 's' %} class="ba-sea"{% endif %}>{{ x.label }}</li>{% endfor %}</ul></li>{% endfor %}</ul>
+  <p class="hl-small">These are the boxes ticked on each beach’s Blue Flag page, run by the foundation TÜRÇEV. The sunbeds, umbrellas and toilets named are the accessible ones. A tick has no detail behind it, and the season runs from 15 May to 30 September. More beaches in the <a href="/blog/accessible-beaches-in-antalya/">full beach list</a>.</p>
+</div></section>
+<section class="section-tight"><div class="container"><div class="split split-navy">
+  <div class="split-media"><img src="/images/uploads/venue-accessible-beaches-in-antalya-r01.jpg" alt="Entrance to a barrier-free beach with a blue Engelsiz Plaj sign, a guide path for blind visitors and a ramp towards the sea" width="900" height="600" loading="lazy" decoding="async"></div>
+  <div class="split-copy"><h2>The city’s own barrier-free beaches</h2><p>There are two, in Konyaaltı and Lara, both called Engelsiz Plaj. News reports say staff help you in and out of the water for free.</p><p>The exact spots and hours aren’t published, so call first.</p><div class="button-row"><a class="btn btn-light" href="tel:+902422495000">0242 249 50 00</a></div></div>
+</div></div></section>
+<section class="hl-block"><div class="container"><h2>Flying in</h2>{{ steps(g.arrive) }}</div></section>
+<section class="hl-block"><div class="container"><h2>Getting around</h2>{{ iconCards(g.around) }}</div></section>
+<section class="hl-block" id="sights"><div class="container">
+  <h2>What the sights say</h2>
+  <div class="hl-scroll" tabindex="0" role="region" aria-label="What the sights say"><table><thead><tr><th scope="col">Place</th><th scope="col">It says</th><th scope="col">Good to know</th></tr></thead><tbody>{% for r in g.sights %}<tr><th scope="row">{{ r[0] | safe }}</th><td data-l="It says">{{ r[1] }}</td>{% if r[2] %}<td data-l="Good to know">{{ r[2] }}</td>{% else %}<td class="ba-none"></td>{% endif %}</tr>{% endfor %}</tbody></table></div>
+</div></section>
+<section class="hl-block" id="hotels"><div class="container">
+  <h2>Hotels that publish something useful</h2>
+  <div class="hl-scroll" tabindex="0" role="region" aria-label="Hotels that publish something useful"><table><thead><tr><th scope="col">Hotel</th><th scope="col">Area</th><th scope="col">Its own site says</th></tr></thead><tbody>{% for r in g.hotels %}<tr><th scope="row">{{ r[0] | safe }}</th><td data-l="Area">{{ r[1] }}</td><td data-l="Its own site says">{{ r[2] }}</td></tr>{% endfor %}</tbody></table></div>
+  <p class="hl-small">Not a ranking, and nobody pays to be here. Ask the hotel to confirm for your dates.</p>
+</div></section>
+<section class="section-tight" aria-label="Before you book"><div class="container hl-two">
+  <div class="hl-ask"><h2>Ask the hotel this</h2><ul>{% for q in g.ask %}<li>{{ icon('check') }}<span>{{ q }}</span></li>{% endfor %}</ul></div>
+  <div class="hl-flags"><h2>Good to know</h2><ul>{% for q in g.before %}<li>{{ icon('info') }}<span>{{ q }}</span></li>{% endfor %}</ul></div>
+</div></section>
+{{ faqList(g.faq) }}
+<div class="container hl-narrow">{{ sourceList(g) }}</div>
+{{ moreGuides(guides.list, editorialPhotos, g.url) }}

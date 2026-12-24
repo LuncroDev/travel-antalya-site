@@ -114,7 +114,7 @@ With an AntalyaKart, you get one free transfer within an hour, or within two hou
 
 For a couple of rides, tap your bank card. For a week, buy the AntalyaKart. It saves 8 TL a ride against a bank card, so the 100 TL card pays for itself after about 13 rides, sooner if you change between bus and tram. The FAQ does not say whether the 100 TL includes any credit. It lists card centres at Batıgar and Doğu Garajı, plus top-up points, machines and the AntalyaKart app.
 
-Landing at the airport? Our [airport transfer guide](/blog/antalya-airport-transfers-belek-side-kemer-kas/) covers the AntRay tram and the minibuses from the bus station.
+Landing at the airport? Our [airport to hotel guide](/airport-to-hotel/) shows the tram or bus for your area.
 
 ## A free and cheap day in Antalya
 

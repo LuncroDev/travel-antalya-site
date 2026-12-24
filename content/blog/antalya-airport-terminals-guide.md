@@ -50,7 +50,7 @@ source_urls:
   - "https://www.jet2.com/en/FAQs/airport-information/turkey/antalya"
   - "https://www.prioritypass.com/de-DE/lounges/turkey/antalya/ayt5-comfort-lounge"
 ---
-Antalya Airport terminals confuse plenty of first-time visitors. There are three passenger buildings, two of them 2.5 km apart, and the airport's own pages haven't all caught up with how they are used this winter. This guide covers the buildings: which terminal you need, moving between them, lounges and their prices, fast track, food, shops, Wi-Fi, left luggage, health, prayer rooms, smoking, assistance and parking. We read the operator's site, DHMİ (the state airports authority) and airline pages on 21 December 2026, and flag stored copies. For the ride to your hotel, see our [airport transfer guide](/blog/antalya-airport-transfers-belek-side-kemer-kas/) and [tram guide](/blog/antalya-tram-guide/).
+Antalya Airport terminals confuse plenty of first-time visitors. There are three passenger buildings, two of them 2.5 km apart, and the airport's own pages haven't all caught up with how they are used this winter. This guide covers the buildings: which terminal you need, moving between them, lounges and their prices, fast track, food, shops, Wi-Fi, left luggage, health, prayer rooms, smoking, assistance and parking. We read the operator's site, DHMİ (the state airports authority) and airline pages on 21 December 2026, and flag stored copies. For the ride to your hotel, pick your area in our [airport to hotel guide](/airport-to-hotel/), or see the [airport transfer guide](/blog/antalya-airport-transfers-belek-side-kemer-kas/) and [tram guide](/blog/antalya-tram-guide/).
 
 ## Antalya Airport terminals at a glance
 
@@ -147,7 +147,7 @@ Non-residents can reclaim VAT: ask the shop for a refund cheque, have it stamped
 
 Tell your airline or tour operator what help you need when you book. The operator provides a wheelchair if you don't have one, ground staff help you on and off the aircraft, and you get priority at check-in and passport control, plus a special lift to baggage claim on arrival. Independent travellers can ask for a wheelchair at the information desk. Jet2 says Havaş handles its assisted travel, from the T2 main entrance.
 
-The operator's barrier-free guide dates from 2018, before the expansion. It describes dedicated entrances, a separate security checkpoint, accessible toilets with emergency buttons, and certified guide dogs welcome. Cars of disabled passengers park free for up to 15 days. Once you've landed, see our guide to [accessible beaches in Antalya](/blog/accessible-beaches-in-antalya/).
+The operator's barrier-free guide dates from 2018, before the expansion. It describes dedicated entrances, a separate security checkpoint, accessible toilets with emergency buttons, and certified guide dogs welcome. Cars of disabled passengers park free for up to 15 days. Once you've landed, see our [accessible Antalya guide](/accessible-antalya/).
 
 ## Arriving at AYT
 

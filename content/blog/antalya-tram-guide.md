@@ -29,6 +29,7 @@ source_urls:
   - "https://www.urban-transport-magazine.com/en/antalya-historic-tramway-service-suspended-for-the-time-being/"
   - "https://www.ekonomigazetesi.com/sehirler/antalya-buyuksehir-belediye-baskan-vekili-busra-ozdemir-gunu-kurtaran-kisa-vadeli-cozumler-degil-gelecegi-planlayan-uzun-vadeli-cozumler-uretiyoruz-70195"
   - "https://en.wikipedia.org/wiki/Trams_in_Antalya"
+  - "https://havahaber.com/antalya-havalimani-terminal-2/"
 ---
 The Antalya tram, called AntRay, is the cheapest way between the airport, the city centre, the intercity bus station and the edge of Konyaaltı. It runs as two light-rail lines, and you can tap a contactless bank card at the turnstile. This guide explains which line goes where, which stops matter to visitors, how to pay and carry luggage, and what has changed in 2026, from the paused red heritage tram to the COP31 timetable. We read Antalya Ulaşım, AntalyaKart, municipal and airport pages on 20 December 2026. Where only third-party timetable sites had the figures, we say so.
 
@@ -46,9 +47,9 @@ The municipal timetable list uses codes such as T1A, T1B and T3. Third-party tim
 
 ## By tram to and from Antalya Airport
 
-The airport branch is the reason many visitors try the tram. The airport operator's transport page names the Airport–Meydan–Fatih line, and the AntalyaKart list of card machines includes one at the "Havalimanı Dış Hatlar" (international) stop. What no official page says is which terminal the stop serves. International Terminals 1 and 2 are about 2.5 km apart, and the airport runs a free ring shuttle between them, so ask at the information desk where the tram leaves from and allow time for the shuttle if you land at the other terminal.
+The airport branch is the reason many visitors try the tram. The airport operator's transport page names the Airport–Meydan–Fatih line, and the AntalyaKart list of card machines includes one at the "Havalimanı Dış Hatlar" (international) stop. The stop is on the Domestic and Terminal 1 side, according to [HavaHaber's terminal guide](https://havahaber.com/antalya-havalimani-terminal-2/) of 22 December 2026. International flights now use Terminal 2, about 2.5 km away, so take the airport's free ring shuttle to Domestic first and allow time for it.
 
-Third-party timetable sites put the ride from the airport to Meydan at about 22 minutes. The tram doesn't reach the resort areas, so it helps if you are staying in the city, in [Kaleiçi](/blog/kaleici-hotels-where-to-stay-old-town/) or near the bus station; for Belek, Side or Kemer, see our [airport transfers guide](/blog/antalya-airport-transfers-belek-side-kemer-kas/). Staying a night by the runway instead? Compare [hotels near Antalya Airport](/blog/hotels-near-antalya-airport/).
+Third-party timetable sites put the ride from the airport to Meydan at about 22 minutes. The tram doesn't reach the resort areas, so it helps if you are staying in the city, in [Kaleiçi](/blog/kaleici-hotels-where-to-stay-old-town/) or near the bus station; for anywhere else, pick your area in our [airport to hotel guide](/airport-to-hotel/) or read the [airport transfers guide](/blog/antalya-airport-transfers-belek-side-kemer-kas/). Staying a night by the runway instead? Compare [hotels near Antalya Airport](/blog/hotels-near-antalya-airport/).
 
 ## The old town: get off at İsmetpaşa
 
@@ -85,7 +86,7 @@ Antalya Ulaşım's tram rules are short and clear:
 - **Folding bikes:** allowed at any time, in a bag.
 - **Full-size bikes:** allowed outside 07:00–09:30 and 16:00–20:00 on weekdays and Saturdays, and all day on Sunday.
 - **Not allowed:** e-scooters, skateboards and electric bikes.
-- **Accessibility:** wheelchairs and pushchairs may board, and disabled and older passengers, pregnant women and people with babies have priority for seats. The page doesn't describe step-free access or lifts at stations.
+- **Accessibility:** wheelchairs and pushchairs may board, and disabled and older passengers, pregnant women and people with babies have priority for seats. The page doesn't describe step-free access or lifts at stations. See our [accessible Antalya guide](/accessible-antalya/).
 
 ## Hours and how often trams run
 
@@ -110,7 +111,7 @@ The municipality says work has started on a fourth stage, from Konyaaltı to Var
 
 ### Does the tram go to Antalya Airport?
 
-Yes. The Fatih–Airport–Expo line has an airport stop, listed by AntalyaKart as "Havalimanı Dış Hatlar". No official page says which international terminal it serves, so ask at the airport, and use the free ring shuttle between terminals if you need to.
+Yes. The Fatih–Airport–Expo line has an airport stop, listed by AntalyaKart as "Havalimanı Dış Hatlar". The stop is on the Domestic and Terminal 1 side. From Terminal 2, take the free ring shuttle to Domestic first.
 
 ### Can I pay for the Antalya tram with a bank card?
 

@@ -418,3 +418,48 @@
 .hf .tk-group-img { width: 40px; height: 40px; background: var(--blue); }
 .hf .tk-group b { right: 0; bottom: 0; width: 40px; height: 40px; border-radius: 50%; background: var(--blue); line-height: 40px; padding: 0; text-align: center; }
 @media (max-width: 960px) { .hf-form { gap: 18px; } .hf-form > .f:first-child { flex: 1 1 100%; } }
+
+/* ---------- Practical guides: airport to hotel, accessible Antalya, long stay ---------- */
+.ah fieldset, [data-beach-access] fieldset, .ls-calc fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.ah .ds-grid { grid-template-columns: minmax(0, 600px) minmax(0, 1fr); }
+.ah h2 { font-size: clamp(1.6rem, 2.4vw, 2.1rem); margin: 28px 0 0; }
+.ah .ds-big { margin: 8px 0 10px; }
+.ah-pick { font-size: 1.25rem; line-height: 1.45; color: var(--blue-deep); margin: 0 0 18px; }
+.ah-ways { list-style: none; margin: 0 0 18px; padding: 0; }
+.ah-ways li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 14px; padding: 14px 0; border-top: 1px solid var(--line); font-size: 1.125rem; line-height: 1.5; }
+.ah-ways .i { width: 26px; height: 26px; color: var(--orange); margin-top: 1px; }
+.ah-ways strong { display: block; color: var(--blue-deep); }
+.hl-last { padding-bottom: clamp(24px, 3vw, 40px); }
+.ba-count { font-weight: 700; color: var(--blue-deep); margin: 18px 0 0; }
+.ba-list { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 40px; }
+.ba-list > li { border-top: 3px solid var(--sky); padding-top: 14px; }
+.ba-list > li[hidden] { display: none; }
+.ba-list h3 { font-size: 1.375rem; margin: 0; }
+.ba-where { color: var(--muted); margin: 2px 0 10px; }
+.ba-tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.ba-tags li { background: var(--sky); color: var(--blue-deep); font-size: 1rem; line-height: 1.35; padding: 4px 12px; border-radius: 12px; }
+.ba-tags .ba-sea { background: #C2410C; color: #fff; }
+.ls-months { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+.ls-months li { border-top: 4px solid var(--orange); padding-top: 12px; }
+.ls-months p { font: 700 1.125rem var(--sans); margin: 0; }
+.ls-months strong { display: block; font: 700 clamp(2.4rem, 4vw, 3.5rem)/1.1 var(--display); color: var(--blue); }
+.ls-months span { display: block; color: var(--muted); line-height: 1.45; }
+.ls-calc { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px clamp(28px, 5vw, 72px); background: var(--sky); border-radius: 28px; padding: clamp(24px, 3.4vw, 48px); align-items: center; }
+.ls-calc form { display: grid; gap: 22px; }
+.ls-calc input[type="date"] { min-height: 50px; width: 100%; max-width: 260px; font: inherit; font-size: 1.0625rem; font-weight: 500; color: var(--blue-deep); background: #fff; border: 2px solid #C9D9E4; border-radius: 12px; padding: 8px 14px; }
+.ls-pair { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+.ls-pair input[type="date"] { flex: 1 1 150px; max-width: 200px; }
+.ls-big { margin: 0 0 8px; }
+.ls-big strong { display: block; font: 700 clamp(3rem, 5.5vw, 4.75rem)/1 var(--display); color: var(--blue); }
+.ls-big span { font-size: 1.375rem; font-weight: 500; color: var(--blue-deep); }
+.ls-out p { font-size: 1.1875rem; }
+.ls-routes .card-eyebrow { margin: 0 0 4px; }
+.ls-work { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 14px; font-size: 1.1875rem; }
+.ls-work a { font-weight: 700; }
+.ls-work span { opacity: .92; }
+@media (max-width: 960px) { .ba-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ls-calc { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) {
+  .ba-list { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .ls-months { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hl-scroll td.ba-none { display: none; }
+}

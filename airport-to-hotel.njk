@@ -1,0 +1,51 @@
+---
+layout: base.njk
+permalink: /airport-to-hotel/index.html
+guide_page: airport
+ogType: article
+ogImage: /images/editorial/commons-antalya-airport-ayt-turkey-2022.jpg
+bodyClass: tool-page
+tools_js: [ta-core, ta-mapkit, airport-guide]
+---
+{% from 'ui.njk' import icon, pic %}
+{% from 'guide-kit.njk' import moreGuides, iconCards, steps, faqList, sourceList %}
+{% set g = guides.airport %}
+<section class="ds ah" data-airport-guide>
+  <div class="container container-wide ds-grid">
+    <div class="ds-copy">
+      <h1>{{ g.title }}</h1>
+      <form><fieldset><legend class="f-l">Where are you staying?</legend><div class="seg">{% for x in g.areas %}<label><input type="radio" name="to" value="{{ x.id }}"{% if loop.first %} checked{% endif %}><span>{{ x.short }}</span></label>{% endfor %}</div></fieldset></form>
+      <div class="ah-out" role="status">
+      {% for x in g.areas %}<article class="ah-panel" data-area="{{ x.id }}"{% if not loop.first %} hidden{% endif %}>
+        <h2>{{ x.name }}</h2>
+        <p class="ds-big"><strong>{{ x.time }}</strong><span>{{ x.km }} by car</span></p>
+        <p class="ah-pick">{{ x.pick | safe }}</p>
+        <ul class="ah-ways">
+          <li>{{ icon('car') }}<div><strong>Taxi</strong> {{ x.taxiText }}{% if x.taxi != 'none' %} on the meter{% endif %}</div></li>
+          <li>{{ icon('ticket') }}<div><strong>Bus or tram</strong> {{ x.bus | safe }}</div></li>
+          <li>{{ icon('clock') }}<div><strong>Landing late</strong> {{ x.late }}</div></li>
+        </ul>
+        <a class="text-link" href="{{ x.hotels }}">Hotels in {{ x.name }} {{ icon('arrow-right') }}</a>
+      </article>{% endfor %}
+      </div>
+      <noscript><style>.ah-panel[hidden]{display:block}</style></noscript>
+    </div>
+    <div class="tk-map ds-map" role="region" aria-label="The drive from the airport on the map"></div>
+  </div>
+</section>
+<section class="hl-block"><div class="container"><h2>First, which terminal?</h2>{{ iconCards(g.terminals) }}</div></section>
+<section class="hl-block" id="compare"><div class="container">
+  <h2>Every area at a glance</h2>
+  <div class="hl-scroll" tabindex="0" role="region" aria-label="Every area at a glance"><table><thead><tr><th scope="col">Area</th><th scope="col">By car</th><th scope="col">Taxi, rough sum</th><th scope="col">Bus or tram</th></tr></thead><tbody>{% for x in g.areas %}<tr><th scope="row"><a href="/airport-to-hotel/?to={{ x.id }}">{{ x.name }}</a></th><td data-l="By car">{{ x.time }}, {{ x.km }}</td><td data-l="Taxi">{{ x.taxiText }}</td><td data-l="Bus or tram">{{ x.busShort }}</td></tr>{% endfor %}</tbody></table></div>
+  <p class="hl-small">Drive times are our estimate without heavy traffic. The taxi sums are ours too: distance times the council’s March 2026 tariff as the press reported it. For places outside the city the two figures use the city rate and the higher district rate, because we couldn’t confirm which one applies. The fare board at the rank decides. Bus and tram lines come from the city’s timetable, first and last runs from an unofficial timetable site. Check yours in the AntalyaKart app or on 0242 606 07 07.</p>
+</div></section>
+<section class="hl-block"><div class="container"><h2>How you pay</h2>{{ iconCards(g.pay) }}</div></section>
+{% set bus = editorialPhotos | photoById('commons-bus-no-800-antalya-airport-ayt-turkey') %}
+<section class="section-tight"><div class="container"><div class="split split-navy">
+  <div class="split-media">{{ pic(bus.src, 'On board bus 800 at Antalya Airport', '(max-width: 860px) 100vw, 55vw', false, bus.width, bus.height) }}</div>
+  <div class="split-copy"><h2>Landing after midnight?</h2><p>The tram has stopped by then. Take a taxi in the city, or have a transfer waiting for anywhere further.</p><div class="button-row"><a class="btn btn-light" href="/blog/hotels-near-antalya-airport/">Hotels near the airport</a></div></div>
+</div></div></section>
+<section class="hl-block hl-last"><div class="container"><h2>Going back to the airport</h2>{{ steps(g.back) }}</div></section>
+{{ faqList(g.faq) }}
+<div class="container hl-narrow"><p>More on each resort run: <a href="/blog/antalya-airport-transfers-belek-side-kemer-kas/">transfers to Belek, Side, Kemer and Kaş</a>. For lounges, bags and Wi-Fi, see the <a href="/blog/antalya-airport-terminals-guide/">terminals guide</a>.</p>{{ sourceList(g) }}</div>
+{{ moreGuides(guides.list, editorialPhotos, g.url) }}

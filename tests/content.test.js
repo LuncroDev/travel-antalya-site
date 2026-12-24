@@ -72,7 +72,7 @@ test('Aspendos separates site hours, ticket office and performance admission', (
  assert.match(text,/10 November 2026/);
 });
 
-test('airport advice attributes AntRay, Terminal 2 and the shuttle to the operator without inventing a stop or timetable', () => {
+test('airport advice attributes AntRay, Terminal 2 and the shuttle to the operator without inventing service hours', () => {
  const fs=require('node:fs');
  const text=fs.readFileSync('plan-your-trip.njk','utf8');
  // AntRay: the operator's Turkish page says the tram serves the airport
@@ -80,15 +80,17 @@ test('airport advice attributes AntRay, Terminal 2 and the shuttle to the operat
  assert.match(text,/AntRay tram serves the airport/);
  assert.match(text,/Havalimanı \(Airport\) – Meydan – Fatih/);
  assert.doesNotMatch(text,/not a confirmed tram connection/);
- // the stop's position relative to T1/T2 is not published, so the page must not claim one
- assert.match(text,/does not say which terminal the airport tram stop is next to/);
+ // the stop is on the Domestic side; the claim names and dates its source
+ assert.match(text,/tram stop is on the Domestic side, not at Terminal 2, according to <a href="https:\/\/havahaber\.com/);
+ assert.match(text,/datetime="2026-12-22"/);
  // all international flights moved to Terminal 2 on 27 October 2025
  assert.match(text,/all international flights have operated from Terminal 2 since 27 October 2025/);
  assert.match(text,/about 2\.5 km apart/);
- // shuttle: attributed, no invented frequency or hours
+ // shuttle: attributed, frequency from the operator's transport page, no invented hours
  assert.match(text,/transportation\/transport-to-the-airport/);
  assert.match(text,/International Terminal 1 and Terminal 2/);
- assert.match(text,/does not publish shuttle frequency or operating hours/);
+ assert.match(text,/every 20 minutes/);
+ assert.match(text,/No hours are published/);
  assert.match(text,/datetime="2026-11-11"/);
 });
 

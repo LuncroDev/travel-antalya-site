@@ -1,0 +1,23 @@
+{# Building blocks for the practical guides (/airport-to-hotel/, /accessible-antalya/, /long-stay/). #}
+{% from 'ui.njk' import icon, card %}
+{% macro moreGuides(list, photos, current) -%}
+<section class="section section-sand" aria-labelledby="more-guides"><div class="container">
+  <div class="section-head"><h2 id="more-guides">Keep planning</h2><a class="btn btn-sm" href="/plan-your-trip/">Plan your trip</a></div>
+  <div class="card-grid cols-3">
+    {% for g in list %}{% if g.url != current %}{{ card(g.url, photos | photoById(g.photo), g.nav, g.card, '', '', '', '(max-width: 700px) 92vw, 32vw') }}{% endif %}{% endfor %}
+    {{ card('/health/hospitals/', photos | photoById('commons-emergency-ambulance-turkiye'), 'Hospitals & pharmacies', 'The nearest hospital to where you’re staying, and tonight’s pharmacies.', '', '', '', '(max-width: 700px) 92vw, 32vw') }}
+  </div>
+</div></section>
+{%- endmacro %}
+{% macro iconCards(items) -%}
+<ul class="hl-cards">{% for i in items %}<li>{{ icon(i.icon) }}<h3>{{ i.t }}</h3><p>{{ i.x }}{% if i.href %} <a href="{{ i.href }}">{{ i.link }}</a>.{% endif %}</p></li>{% endfor %}</ul>
+{%- endmacro %}
+{% macro steps(items) -%}
+<ol class="hl-steps">{% for i in items %}<li><h3>{{ i[0] }}</h3><p>{{ i[1] | safe }}</p></li>{% endfor %}</ol>
+{%- endmacro %}
+{% macro faqList(items) -%}
+<section class="section-tight" aria-labelledby="faq-title"><div class="container hl-narrow"><h2 id="faq-title">Questions people ask</h2><div class="faq-list">{% for f in items %}<details><summary>{{ f[0] }}</summary><p>{{ f[1] | safe }}</p></details>{% endfor %}</div></div></section>
+{%- endmacro %}
+{% macro sourceList(g) -%}
+<details class="hl-sources"><summary>Where this comes from</summary><p>We opened these pages on <time datetime="{{ g.checked }}">{{ g.checkedText }}</time>. Rules, times and prices change, so check the original before you go.</p><ul>{% for s in g.sources %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.label }}</a></li>{% endfor %}</ul></details>
+{%- endmacro %}

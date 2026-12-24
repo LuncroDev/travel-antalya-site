@@ -176,7 +176,7 @@ Antalya's winter is mild by northern standards, but it isn't summer. Days suit w
 
 ## Visas and residence permits
 
-A long stay can run past the time your passport allows without a visa, or past your visa. If yours might, check your own case with official sources before you book, starting with the [Ministry of Foreign Affairs visa pages](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa). This guide isn't legal advice.
+A long stay can run past the time your passport allows without a visa, or past your visa. If yours might, check your own case with official sources before you book, starting with the [Ministry of Foreign Affairs visa pages](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa). Our [long-stay guide](/long-stay/) counts your visa days and explains the residence permit and digital nomad routes. This guide isn't legal advice.
 
 ## How to compare winter long-stay offers
 

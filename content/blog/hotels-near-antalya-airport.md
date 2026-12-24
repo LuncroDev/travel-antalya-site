@@ -91,7 +91,7 @@ Antalya Airport has **International Terminal 1, International Terminal 2, the Do
 - **By car:** the operator says about 20 minutes from the city centre.
 - **Taxis:** ranks are outside every arrivals exit, with a fare board beside the rank.
 - **Tram:** Antalya Ulaşım's AntRay line runs between the airport, the city centre, the intercity bus station and Fatih; the AntalyaKart FAQ names it the "Fatih – Havalimanı – Expo" line. A full fare is 42.00 TL with an AntalyaKart, or 50.00 TL by contactless bank card (no transfers or discounts), and a card costs 100.00 TL. A temporary "Havalimanı – COP31" ring line ran until 25 November 2026. Our [AntalyaKart guide](/blog/antalyakart-guide/) explains the card.
-- **Buses:** city buses run to the centre and the bus station; Antalya Ulaşım publishes times in the AntalyaKart app or on 0242 606 07 07, but no official page we opened gives line numbers.
+- **Buses:** city buses run to the centre and the bus station; Antalya Ulaşım publishes times in the AntalyaKart app or on 0242 606 07 07, and its timetable lists 400 to Konyaaltı, 600 to the bus station and 800 to Lara road and Meydan. See [the way to your area](/airport-to-hotel/).
 - **Parking:** the airport's example tariff is 140 TL for an hour, and the first 15 minutes are free only in the Domestic open car park.
 
 For the full arrivals picture, read [how to get to Antalya](/blog/how-to-get-to-antalya-flights-airport-transport-options/) and our [airport transfer guide](/blog/antalya-airport-transfers-belek-side-kemer-kas/). Flying from Gazipaşa instead? See the [Gazipaşa–Alanya Airport guide](/blog/gazipasa-alanya-airport-guide/).

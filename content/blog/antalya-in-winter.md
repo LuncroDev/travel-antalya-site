@@ -97,6 +97,7 @@ Many beach resorts close for the winter, so check opening dates before you fix f
 - [City centre hotels for a winter break](/blog/antalya-city-centre-hotels-winter/)
 - [Konyaaltı beach hotels compared for winter](/blog/konyaalti-beach-hotels-compared-winter/)
 - [Winter long-stay offers](/blog/antalya-winter-long-stay-hotels-2026-27/)
+- [Staying for months or working from here](/long-stay/)
 
 ### Mountains: cable car and ski centre
 

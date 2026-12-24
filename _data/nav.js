@@ -38,7 +38,8 @@ module.exports = {
           { label: 'Weather by month', href: '/blog/antalya-weather-by-months-what-to-expect-before-you-visit/' },
           { label: 'Hospitals & pharmacies', href: '/health/hospitals/' },
           { label: 'Health & treatment', href: '/health/' },
-          { label: 'Travel blog', href: '/blog/' }
+          { label: 'Airport to your hotel', href: '/airport-to-hotel/' },
+          { label: 'Accessible Antalya', href: '/accessible-antalya/' }
         ] }
       ],
       features: [
@@ -90,6 +91,7 @@ module.exports = {
           { label: 'Golf resorts', href: '/hotels/?type=Golf%20resort' },
           { label: 'Boutique & heritage', href: '/hotels/?type=Boutique%20%26%20heritage' },
           { label: 'City hotels', href: '/hotels/?type=City%20hotel' },
+          { label: 'Long stays & remote work', href: '/long-stay/' },
           { label: 'Airbnb homes', href: '/holiday-homes/' },
           { label: 'All hotels', href: '/hotels/' }
         ] }

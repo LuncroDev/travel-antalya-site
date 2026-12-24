@@ -89,3 +89,19 @@ for (const [lang, w] of Object.entries({
   if (await page.locator('.mobile-menu-toggle').isVisible()) { await page.locator('.mobile-menu-toggle').click(); await expect(page.locator('#mainNavLinks').getByRole('link', { name: w.menu })).toBeVisible(); }
   else await expect(page.locator(`.topbar a[href="/${lang}/health/"]`)).toBeVisible();
 });
+
+test('airport guide, accessible beaches and the stay counter answer', async ({ page }) => {
+  await page.goto('/airport-to-hotel/'); await expect(page.locator('.ah-panel:visible h2')).toHaveText('Kaleiçi & city centre');
+  await page.getByRole('radio', { name: 'Belek' }).check();
+  await expect(page.locator('.ah-panel:visible')).toHaveCount(1); await expect(page.locator('.ah-panel:visible')).toContainText('BA22');
+  expect(page.url()).toContain('to=belek'); expect(await noOverflow(page)).toBeLessThanOrEqual(0);
+  await page.goto('/airport-to-hotel/?to=kas'); await expect(page.locator('.ah-panel:visible h2')).toHaveText('Kaş & Kalkan');
+  await page.goto('/accessible-antalya/');
+  await page.getByRole('checkbox', { name: 'Ramp and handrail into the sea' }).check();
+  await expect(page.locator('.ba-list > li:visible')).toHaveCount(5); await expect(page.locator('.ba-count')).toContainText('5 beaches');
+  expect(await noOverflow(page)).toBeLessThanOrEqual(0);
+  await page.goto('/long-stay/'); await page.getByLabel('Day you plan to arrive').fill('2027-01-01');
+  await expect(page.locator('.ls-out')).toContainText('90 days'); await expect(page.locator('.ls-out')).toContainText('31 March 2027');
+  await page.locator('#ls-a').fill('2026-11-01'); await page.locator('#ls-b').fill('2026-11-30');
+  await expect(page.locator('.ls-out')).toContainText('60 days'); expect(await noOverflow(page)).toBeLessThanOrEqual(0);
+});
