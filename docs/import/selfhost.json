@@ -960,5 +960,54 @@
    "https://www.cineocucina.com/images/imported/home-hero-table.jpg",
    "https://wwzdqqtyeuphzdyneydr.supabase.co/storage/v1/object/public/gallery/gallery/flowers-pergola.jpg"
   ]
+ },
+ "hotels/ma-biche-kemer": {
+  "page": "https://mabiche.werdehotels.com/en",
+  "images": [
+   "https://mabiche.werdehotels.com/uploads/about_us/about_us/otelimiz-acb306ae05c7f540f0.webp",
+   "https://mabiche.werdehotels.com/uploads/gallery/havuz_plaj_tr/havuz-sahil-4-a061f6ae1cd4360421.webp",
+   "https://mabiche.werdehotels.com/uploads/gallery/havuz_plaj_tr/havuz-sahil-4-4b5416ae1cd3e860bc.webp",
+   "https://mabiche.werdehotels.com/uploads/gallery/havuz_plaj_tr/havuz-sahil-4-7b4166ae1cd403970d.webp",
+   "https://mabiche.werdehotels.com/uploads/gallery/yiyecek_icecek_tr/yeme-icme-e11b66ae1d57865ec9.webp",
+   "https://mabiche.werdehotels.com/uploads/room/family_room_with_sea_view/deniz-manzarali-aile-odasi-68c0d6ae20bfb028a7-768.webp"
+  ]
+ },
+ "hotels/sherwood-dreams-resort": {
+  "page": "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-dreams-resort/",
+  "images": [
+   "https://sherwoodhotels.com.tr/media/vhpftwu2/sherwood-dreams-resort-plaj-ve-havuzlar-plaj-banner.jpg?width=1920&format=webp&quality=75",
+   "https://sherwoodhotels.com.tr/media/tlnk25bf/sherwood-dreams-resort-plaj-ve-havuzlar-havuz-banner.jpg?width=1920&format=webp&quality=75",
+   "https://sherwoodhotels.com.tr/media/1dbogne2/sherwood-dreams-resort-plaj-ve-havuzlar-aquapark-banner-1-1.jpg?width=1920&format=webp&quality=75",
+   "https://sherwoodhotels.com.tr/media/fisfhchl/sherwood-dreams-resort-plaj-ve-havuzlar-plaj-galeri.jpg?width=1920&format=webp&quality=75",
+   "https://sherwoodhotels.com.tr/media/alyhuxov/sherwood-dreams-resort-cuisinatolia-ana-restoran-teras.jpg?width=1005&format=webp&quality=75",
+   "https://sherwoodhotels.com.tr/media/hcsfifvo/sherwood-dreams-resort-plaj-ve-havuzlar-heated-pool-galeri.jpg?width=1920&format=webp&quality=75"
+  ]
+ },
+ "restaurants/iskele-balik-pisiricisi-lara": {
+  "page": "https://www.iskelebalikpisiricisi.com/en/",
+  "images": [
+   "https://www.iskelebalikpisiricisi.com/assets/iskele-2026/images/iskele-lara-salon.webp",
+   "https://www.iskelebalikpisiricisi.com/assets/iskele-2026/images/v3/iskele-lara-salon-secimi.webp",
+   "https://www.iskelebalikpisiricisi.com/assets/iskele-2026/images/v3/iskele-lara-salon-detay.webp",
+   "https://www.iskelebalikpisiricisi.com/assets/iskele-2026/images/iskele-lara-meze-sofrasi.webp",
+   "https://www.iskelebalikpisiricisi.com/assets/iskele-2026/images/iskele-lara-levrek-tepsi-terleme.webp"
+  ]
+ },
+ "restaurants/ahura-restaurant-sirinyali": {
+  "page": "https://ahurarestaurant.net/en/",
+  "images": [
+   "https://ahurarestaurant.net/wp-content/uploads/2024/04/AHURA-MEZE-TABAGI-scaled-e1746354389457.jpg",
+   "https://ahurarestaurant.net/wp-content/uploads/2024/04/FESENCUM-scaled-e1745857755334.jpg",
+   "https://ahurarestaurant.net/wp-content/uploads/2024/04/KUZU-INCIK-scaled-e1745858246780.jpg",
+   "https://ahurarestaurant.net/wp-content/uploads/2024/04/18-1024x576.jpg",
+   "https://ahurarestaurant.net/wp-content/uploads/2024/04/17-1024x576.jpg",
+   "https://ahurarestaurant.net/wp-content/uploads/2024/04/16-1024x576.jpg"
+  ]
+ },
+ "things-to-do/lyrbe-seleukeia-ancient-city": {
+  "page": "https://commons.wikimedia.org/wiki/File:Lyrbe_4449.jpg",
+  "images": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Lyrbe_4449.jpg/1920px-Lyrbe_4449.jpg"
+  ]
  }
 }
