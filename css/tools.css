@@ -406,6 +406,8 @@
 .hf-card .hf-act { margin: 0; }
 .hf-act a:not(.btn) { font-weight: 700; padding: 10px 0; }
 .hf-act .btn { letter-spacing: 0; }
+.hf-more { margin-top: 26px; }
+.hf-more[hidden] { display: none; }
 .hf-pin i { display: block; width: 26px; height: 26px; border-radius: 50%; border: 3px solid #fff; background: var(--blue); box-shadow: 0 2px 8px rgba(7, 43, 68, .4); }
 .hf-pin.k-public i { background: var(--blue-deep); }
 .hf-pin.k-clinic i { background: #C2410C; }

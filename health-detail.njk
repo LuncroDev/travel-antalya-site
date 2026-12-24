@@ -24,7 +24,7 @@ bodyClass: health-page
   <div class="split-copy"><h2>{{ b.title }}</h2>{{ b.html | safe }}<div class="button-row"><a class="btn btn-light" href="{{ b.href }}">{{ b.link }}</a></div></div>
 </div></div></section>
 {% else %}
-<section class="hl-block hl-{{ b.type }}"><div class="container{% if b.type == 'text' %} hl-narrow{% endif %}">
+<section class="hl-block"><div class="container{% if b.type == 'text' %} hl-narrow{% endif %}">
   <h2>{{ b.h }}</h2>
   {% if b.intro %}<p class="hl-intro">{{ b.intro | safe }}</p>{% endif %}
   {% if b.type == 'text' %}<div class="hl-prose">{{ b.html | safe }}</div>

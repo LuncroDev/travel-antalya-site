@@ -36,7 +36,8 @@ ogImage: /images/editorial/commons-akseki-state-hospital-2.jpg
         <p class="hf-addr">{{ h.address }} <span class="bf-drive"></span></p>
         {% if h.note %}<p class="hf-note">{{ h.note }}</p>{% endif %}
         <p class="hf-act">{% if h.phone %}<a class="btn btn-sm" href="tel:{{ h.phone | replace(r/\s/g, '') }}">{{ h.phone }}</a>{% endif %}<a href="https://www.google.com/maps/search/?api=1&amp;query={% if h.exact %}{{ h.lat }},{{ h.lng }}{% else %}{{ (h.tr + ', ' + h.address) | encodeUri }}{% endif %}" target="_blank" rel="noopener">Map</a>{% if h.website %}<a href="{{ h.website }}" target="_blank" rel="noopener">Website</a>{% else %}<a href="{{ h.source_urls[0] }}" target="_blank" rel="noopener">Official entry</a>{% endif %}</p>
-      </li>{% endfor %}</ul></div>
+      </li>{% endfor %}</ul>
+    <button type="button" class="btn btn-outline hf-more" hidden>Show all</button></div>
     <div class="bf-side"><div class="tk-map bf-map" role="region" aria-label="Hospitals on the map"></div></div>
   </div>
   <p class="hl-small">Names come from the <a href="{{ health.links.private }}" target="_blank" rel="noopener">Antalya Health Directorate</a>, details from each hospital’s own site, checked 24 December 2026. “24-hour emergency” means the hospital says so itself. Others may have one too, so ring. This is a list, not a recommendation, and nobody can pay to be on it. A few places have no pin because we couldn’t confirm their exact position.</p>
