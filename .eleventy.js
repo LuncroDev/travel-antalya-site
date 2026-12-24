@@ -16,6 +16,9 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter('mapPoints', require('./lib/map').mapPoints);
   for (const [name, fn] of Object.entries(require('./lib/explore'))) eleventyConfig.addFilter(name, fn);
   eleventyConfig.addFilter('healthRows', require('./lib/health').healthRows);
+  for (const [name, fn] of Object.entries(require('./lib/booking'))) eleventyConfig.addFilter(name, fn);
+  eleventyConfig.addFilter('twoDecimals', n => Number(n).toFixed(2));
+  eleventyConfig.addFilter('shortDay', d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }));
   eleventyConfig.addFilter('take', (items, count) => (items || []).slice(0, count));
   eleventyConfig.addFilter('encodeUri', value => encodeURIComponent(value || ''));
   for (const [name, fn] of Object.entries(require('./lib/discovery'))) eleventyConfig.addFilter(name, fn);

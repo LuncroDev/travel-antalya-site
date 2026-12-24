@@ -1,12 +1,12 @@
 ---
 layout: base.njk
 pageTitle: "Antalya Hotel Guide — Compare Areas & Places to Stay"
-pageDescription: "Explore 100 sourced hotel profiles across Antalya city, Kaleiçi, Lara, Belek, Kemer, Side, Alanya, Kaş and Kalkan. Filter by area and stay style."
+pageDescription: "Compare hotels across Antalya city, Kaleiçi, Lara, Belek, Kemer, Side, Alanya, Kaş and Kalkan. Filter by area and stay style."
 pageUrl: "/hotels/"
 permalink: "/hotels/index.html"
 eleventyExcludeFromCollections: true
 ---
-{% from 'ui.njk' import icon, rowCard, pageHero, sectionHead %}
+{% from 'ui.njk' import icon, pic, rowCard, pageHero, sectionHead %}
 {{ pageHero(editorialPhotos | photoById('rixos-belek-2015-2'), 'Places to stay', 'Where to stay in Antalya', collections.hotels.length + ' hotels · 10 areas · resorts, boutique & city stays', [{label: 'Places to stay'}]) }}
 
 <section class="intro-band" aria-label="Choosing an area">
@@ -48,4 +48,10 @@ eleventyExcludeFromCollections: true
     <div id="hotel-empty" class="hotel-empty" hidden><h3>No hotels match these filters</h3><p>Try a broader keyword, choose another area or reset your filters.</p><button type="button" id="hotel-reset-empty" class="btn btn-orange">Show all hotels</button></div>
   </div>
 </section>
+<section class="section" aria-labelledby="homes-title"><div class="container">
+  <div class="split reverse">
+    <div class="split-media">{% set ph = editorialPhotos | photoById('commons-tahtali-cirali-strand') %}{{ pic(ph.src, ph.alt, '(max-width: 860px) 100vw, 50vw', false, ph.width, ph.height) }}</div>
+    <div class="split-copy"><p class="eyebrow">Rather have a kitchen?</p><h2 id="homes-title">Homes guests keep praising</h2><p>{{ homes.count }} Airbnb flats, villas and stone houses, from Kaleiçi to Kaş, each with its permit number checked.</p><div class="button-row"><a class="btn btn-light" href="/holiday-homes/">See the homes</a></div></div>
+  </div>
+</div></section>
 <script src="/js/hotels.js" defer></script>

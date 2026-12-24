@@ -90,7 +90,8 @@ module.exports = {
           { label: 'Golf resorts', href: '/hotels/?type=Golf%20resort' },
           { label: 'Boutique & heritage', href: '/hotels/?type=Boutique%20%26%20heritage' },
           { label: 'City hotels', href: '/hotels/?type=City%20hotel' },
-          { label: 'All 100 hotels', href: '/hotels/' }
+          { label: 'Airbnb homes', href: '/holiday-homes/' },
+          { label: 'All hotels', href: '/hotels/' }
         ] }
       ],
       features: [

@@ -166,3 +166,7 @@ Text lives in `_data/health.js`, hospitals in `_data/healthFacilities.json`. The
 - **Risks get the same space as benefits.** Never promise a result or say a place is safe, best or leading.
 - **Hospital list:** only places on the Antalya Health Directorate's lists. Alphabetical. `emergency24` is true only when the hospital's own site says so. `exact` is true only for a published marker; otherwise the pin is shown as approximate. Leave a pin out rather than guess.
 - **Photos:** real places in Antalya, or an example photo with a `label` such as "Example photo, not Antalya".
+
+## Booking links and holiday homes
+
+Hotel partner links and `/holiday-homes/` have their own rules in `docs/booking-links.md`. The daily run does not touch `_data/hotelBooking.json`, `_data/bookingPartner.js` or `_data/homes.js`. For a new hotel, leave `booking_url` empty.

@@ -1,0 +1,37 @@
+---
+layout: base.njk
+pageTitle: "Airbnb in Antalya: Homes With the Best Reviews"
+pageDescription: "Airbnb flats, villas and stone houses in Kaleiçi, Lara, Belek, Side, Alanya, Olympos and Kaş, rated 4.8 or higher, each with its permit number."
+permalink: /holiday-homes/index.html
+ogImage: /images/editorial/commons-tahtali-cirali-strand.jpg
+schema:
+  "@context": https://schema.org
+  "@type": BreadcrumbList
+  itemListElement:
+    - { "@type": ListItem, position: 1, name: Travel Antalya, item: "https://travel-antalya.com/" }
+    - { "@type": ListItem, position: 2, name: Places to stay, item: "https://travel-antalya.com/hotels/" }
+    - { "@type": ListItem, position: 3, name: Airbnb homes, item: "https://travel-antalya.com/holiday-homes/" }
+---
+{% from 'ui.njk' import icon, pic, pageHero %}
+{{ pageHero(editorialPhotos | photoById('commons-tahtali-cirali-strand'), '', 'Airbnb homes guests keep praising', homes.count + ' flats, villas and stone houses, Kaleiçi to Kaş', [{label: 'Places to stay', href: '/hotels/'}, {label: 'Airbnb homes'}]) }}
+<nav class="container hh-jump" aria-label="Areas"><ul class="chips">{% for a in homes.areas %}<li><a href="#{{ a.id }}">{{ a.name }}</a></li>{% endfor %}</ul></nav>
+{% for a in homes.areas %}{% set ph = editorialPhotos | photoById(a.photo) %}
+<section class="hh-area{% if loop.index is even %} section-sand{% endif %}" id="{{ a.id }}" aria-labelledby="{{ a.id }}-title"><div class="container hh-grid">
+  <div class="hh-side"><div class="hh-photo">{{ pic(ph.src, ph.alt, '(max-width: 960px) 92vw, 38vw', false, ph.width, ph.height) }}</div>
+    <h2 id="{{ a.id }}-title">{{ a.name }}</h2><p>{{ a.line }}</p><p><a class="text-link" href="{{ a.stay }}">{{ a.stayLabel or 'Hotels here' }} {{ icon('arrow-right') }}</a></p></div>
+  <ul class="hh-list">{% for h in a.homes %}
+    <li data-home><p class="hh-score"><strong>{{ h.rating | twoDecimals }}</strong><span>{{ h.reviews }} reviews</span></p>
+      <div><h3><a href="https://www.airbnb.com/rooms/{{ h.id }}" target="_blank" rel="noopener">{{ h.name }}{{ icon('external') }}<span class="sr-only"> on Airbnb (opens in a new tab)</span></a></h3>
+      <p class="hh-meta">{{ h.where }} · {% if h.beds %}{{ h.beds }} bedroom{% if h.beds != 1 %}s{% endif %}{% else %}Studio{% endif %} · {{ h.baths }} bath{% if h.baths != 1 %}s{% endif %}</p>
+      <p>{{ h.line }}</p>
+      <p class="hh-permit">Permit {{ h.permit }} · score read <time datetime="{{ h.read }}">{{ h.read | shortDay }}</time></p></div></li>{% endfor %}</ul>
+</div></section>{% endfor %}
+<section class="section" aria-labelledby="how-title"><div class="container">
+  <h2 id="how-title">How we picked them</h2>
+  <div class="hh-how">
+    <div><h3>Many happy guests</h3><p>Every home had at least {{ homes.minReviews }} reviews and scored {{ homes.minRating | twoDecimals }} or more on Airbnb the day we read its page. Scores move, so look again before you book.</p></div>
+    <div><h3>A real permit</h3><p>Holiday lets in Türkiye need a tourism permit. We matched each number with the <a href="{{ homes.register }}" target="_blank" rel="noopener">ministry’s public register</a>, by district and size.</p></div>
+    <div><h3>Nobody paid</h3><p>We haven’t stayed in these homes, and neither Airbnb nor the hosts pay us. The photos show the area. For the rooms, see Airbnb.</p></div>
+  </div>
+  <p class="button-row"><a class="btn" href="/where-to-stay/">Which area suits me?</a><a class="btn btn-outline" href="/hotels/">See hotels</a></p>
+</div></section>

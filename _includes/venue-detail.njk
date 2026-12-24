@@ -61,11 +61,14 @@
     <dl>
       <div><dt>Area</dt><dd>{{ v.neighborhood }}</dd></div>
       {% if v.category %}<div><dt>Style</dt><dd>{{ v.category }}</dd></div>{% endif %}
+      {% set licence = (v | licenceNo(hotelBooking)) if kind == 'hotel' else '' %}{% if licence %}<div><dt>Ministry licence no.</dt><dd>{{ licence }}</dd></div>{% endif %}
       <div><dt>Source checked</dt><dd><time datetime="{{ v.last_checked }}">{{ v.last_checked }}</time></dd></div>
     </dl>
     {% if v.official_url %}<a class="btn btn-orange" href="{{ v.official_url | escape }}" rel="noopener" target="_blank">{{ officialLabel }} {{ icon('external') }}<span class="sr-only"> (opens in a new tab)</span></a>
     {% elif v.source_url %}<a class="btn btn-orange" href="{{ v.source_url | escape }}" rel="noopener" target="_blank">Official information {{ icon('external') }}</a>{% endif %}
-    {% if v.booking_url %}<a class="btn" href="{{ v.booking_url | escape }}" rel="sponsored noopener" target="_blank">Check prices {{ icon('external') }}</a>{% endif %}
+    {% set bookHref = (v | bookingLink(bookingPartner, hotelBooking)) if kind == 'hotel' else v.booking_url %}
+    {% if bookHref %}<div class="book-partner"><a class="btn" href="{{ bookHref | escape }}" rel="sponsored noopener" target="_blank">Check prices {{ icon('external') }}<span class="sr-only"> (opens in a new tab)</span></a>
+    <p class="small"><strong>Ad link.</strong> We may earn a commission if you book. <a href="/affiliate-disclosure/">How that works</a></p></div>{% endif %}
     <p class="small">No live prices or availability. Confirm the details for your dates directly.</p>
     <div class="side-links">
       {% set vb = v | baseFor %}{% if vb %}<a href="/map/?base={{ vb }}&amp;reach=60">What’s within an hour {{ icon('arrow-right') }}</a>{% endif %}
