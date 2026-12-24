@@ -31,7 +31,7 @@ tools_js: [beach-access]
 <section class="hl-block"><div class="container"><h2>Getting around</h2>{{ iconCards(g.around) }}</div></section>
 <section class="hl-block" id="sights"><div class="container">
   <h2>What the sights say</h2>
-  <div class="hl-scroll" tabindex="0" role="region" aria-label="What the sights say"><table><thead><tr><th scope="col">Place</th><th scope="col">It says</th><th scope="col">Still open</th></tr></thead><tbody>{% for r in g.sights %}<tr><th scope="row">{{ r[0] | safe }}</th><td data-l="It says">{{ r[1] }}</td>{% if r[2] %}<td data-l="Still open">{{ r[2] }}</td>{% else %}<td class="ba-none"></td>{% endif %}</tr>{% endfor %}</tbody></table></div>
+  <div class="hl-scroll" tabindex="0" role="region" aria-label="What the sights say"><table><thead><tr><th scope="col">Place</th><th scope="col">It says</th><th scope="col">Good to know</th></tr></thead><tbody>{% for r in g.sights %}<tr><th scope="row">{{ r[0] | safe }}</th><td data-l="It says">{{ r[1] }}</td>{% if r[2] %}<td data-l="Good to know">{{ r[2] }}</td>{% else %}<td class="ba-none"></td>{% endif %}</tr>{% endfor %}</tbody></table></div>
 </div></section>
 <section class="hl-block" id="hotels"><div class="container">
   <h2>Hotels that publish something useful</h2>

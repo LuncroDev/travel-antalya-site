@@ -127,11 +127,11 @@ const accessible = {
     { icon: 'car', t: 'Parking', x: 'Turkish rules reserve the bays for card holders and don’t mention foreign cards. Bring yours, but don’t rely on it.' }
   ],
   sights: [
-    [a('/things-to-do/antalya-aquarium/', 'Antalya Aquarium'), 'Lends wheelchairs free, first come first served. Has disabled parking. Reduced or free entry with a disability card.', 'Lifts. The Turkish and English pages also give different discount rules.'],
+    [a('/things-to-do/antalya-aquarium/', 'Antalya Aquarium'), 'Lends wheelchairs free, first come first served. Has disabled parking. Reduced or free entry with a disability card.', 'It doesn’t mention lifts. Discount rules differ between its Turkish and English pages, so call.'],
     [a('/things-to-do/the-land-of-legends-theme-park/', 'The Land of Legends'), 'Free wheelchairs, an accessibility map and discounts with a disability card.', 'You must come with an adult, and staff may not lift you.'],
-    [a('/things-to-do/sandland-antalya/', 'Sandland'), 'The ground is fairly hard and “wheelchairs can be driven on it”.', 'Toilets and tickets.'],
-    [a('/things-to-do/alanya-museum/', 'Alanya Museum'), 'The only one in the province that the ministry labels “Handicap Friendly”.', 'What the label means: no word on ramps or toilets.'],
-    ['Perge, Aspendos, Side, Myra, Alanya Castle', 'Nothing about access on the ministry’s pages.', 'Everything. Call the site before you build a day around it.'],
+    [a('/things-to-do/sandland-antalya/', 'Sandland'), 'The ground is fairly hard and “wheelchairs can be driven on it”.', 'It says nothing about toilets or disabled tickets.'],
+    [a('/things-to-do/alanya-museum/', 'Alanya Museum'), 'The only one in the province that the ministry labels “Handicap Friendly”.', 'The ministry doesn’t explain the label, so ask about ramps and toilets.'],
+    ['Perge, Aspendos, Side, Myra, Alanya Castle', 'Nothing about access on the ministry’s pages.', 'Call the site before you build a day around it.'],
     ['Antalya Museum, Tünektepe cable car', 'Closed.', '']
   ],
   hotels: [
