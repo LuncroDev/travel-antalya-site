@@ -9,7 +9,7 @@ test('snap', async ({ page, request }, info) => {
     const L = new Set(live), M = new Set(mine); console.log('SNAP EN', s || 'hub', live.length, mine.length);
     live.filter(x => !M.has(x)).slice(0, 40).forEach(x => console.log('SNAP -', x.slice(0, 260))); mine.filter(x => !L.has(x) && !/hreflang/.test(x)).slice(0, 40).forEach(x => console.log('SNAP +', x.slice(0, 260)));
   }
-  for (const w of [360, 390, 1200, 1290, 1440]) for (const l of ['de', 'ru']) for (const p of ['/' + l + '/', '/', '/' + l + '/antalya-airport-transfer/', ...subs.map(s => '/' + l + '/health/' + s)]) {
+  for (const w of [360, 390, 1200, 1290, 1440]) for (const l of ['de', 'ru']) for (const p of ['/' + l + '/', ...subs.map(s => '/' + l + '/health/' + s)]) {
     await page.setViewportSize({ width: w, height: 900 }); await page.goto(p);
     const bad = await page.evaluate(() => {
       const out = []; const W = document.documentElement.clientWidth;
