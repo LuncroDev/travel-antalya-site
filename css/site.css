@@ -168,6 +168,7 @@ ul, ol { padding-left: 1.2em; }
 .mega-group ul { list-style: none; padding: 0; margin: 0; }
 .mega-group li a { display: block; padding: 6px 0; font-size: 1.125rem; color: var(--ink); text-decoration: none; }
 .mega-group li a:hover { color: var(--blue); text-decoration: underline; }
+@media (min-width: 1181px) { .mega-group:nth-child(3) { grid-column: 1 / -1; } .mega-group:nth-child(3) ul { columns: 2; column-gap: 28px; } .mega-group:nth-child(3) li { break-inside: avoid; } }
 .mega-features { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-content: start; }
 .mega-feature { text-decoration: none; color: var(--blue-deep); }
 .mega-feature img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); background: var(--sky); }

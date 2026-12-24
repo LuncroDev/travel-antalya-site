@@ -109,7 +109,7 @@ const beachList = [
 ].map(([name, where, ground, t]) => ({ name, where, ground, t, has: t.split('').map(k => ({ k, label: TICKS[k] })) }));
 
 const accessible = {
-  url: '/accessible-antalya/', photo: 'sight-karaalioglu-park-1', nav: 'Accessible Antalya',
+  url: '/accessible-antalya/', photo: 'konyaalti-coast', nav: 'Accessible Antalya',
   title: 'Accessible Antalya', card: 'Beaches, sights, hotels and the airport, in the venues’ own words.',
   seo_title: 'Accessible Antalya: Wheelchair Travel Guide',
   seo_description: 'Antalya with a wheelchair: airport help, beaches with a ramp into the sea, what sights and hotels publish about access, and what to ask before you go.',
@@ -181,7 +181,7 @@ const accessible = {
 // ---------- 3. Long stays and remote work ----------
 const winter = [10, 11, 0, 1, 2].map(i => ({ month: core.MONTHS[i], high: Math.round(core.CLIMATE[i][0]), low: Math.round(core.CLIMATE[i][1]), rain: core.CLIMATE[i][2], sea: Math.round(core.CLIMATE[i][3]) }));
 const stay = {
-  url: '/long-stay/', photo: 'commons-the-winter-sea-in-antalia-panoramio', nav: 'Long stays & remote work',
+  url: '/long-stay/', photo: 'konyaalti-cliffs', nav: 'Long stays & remote work',
   title: 'Long stays and remote work in Antalya', card: 'A winter by the sea: how long you may stay, where to live and where to work.',
   seo_title: 'Long Stay in Antalya: Visa Days & Remote Work',
   seo_description: 'Planning a winter or a few working months in Antalya? Count your visa days, see the residence and digital nomad routes, and find where to live and work.',

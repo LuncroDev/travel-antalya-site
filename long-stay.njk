@@ -3,7 +3,7 @@ layout: base.njk
 permalink: /long-stay/index.html
 guide_page: stay
 ogType: article
-ogImage: /images/editorial/commons-the-winter-sea-in-antalia-panoramio.jpg
+ogImage: /images/editorial/konyaalti-cliffs.jpg
 bodyClass: health-page
 tools_js: [stay-days]
 ---
@@ -45,7 +45,7 @@ tools_js: [stay-days]
 {% set cafe = editorialPhotos | photoById('commons-konyaalt-beach-antalya-turkey-march-2022-cafe') %}
 <section class="section-tight" id="work"><div class="container"><div class="split reverse split-navy">
   <div class="split-media">{{ pic(cafe.src, 'A café on Konyaaltı Beach in March', '(max-width: 860px) 100vw, 55vw', false, cafe.width, cafe.height) }}</div>
-  <div class="split-copy"><h2>Where to work</h2><ul class="ls-work">{% for w in g.work %}<li><a href="{{ w[3] }}" target="_blank" rel="noopener">{{ w[0] }}</a>, {{ w[1] }}<br><span>{{ w[2] }}</span></li>{% endfor %}</ul><p>Both are from the places’ own pages. We haven’t worked there ourselves, so try a day first.</p></div>
+  <div class="split-copy"><h2>Where to work</h2><ul class="ls-work">{% for w in g.work %}<li><a href="{{ w[3] }}" target="_blank" rel="noopener">{{ w[0] }}</a>, {{ w[1] }}<br><span>{{ w[2] }}</span></li>{% endfor %}</ul><p>Both are from the places’ own pages. We haven’t worked there ourselves, so look around before you pay.</p></div>
 </div></div></section>
 <section class="hl-block hl-last"><div class="container"><h2>Three small things to sort out</h2>{{ iconCards(g.small) }}</div></section>
 {{ faqList(g.faq) }}
