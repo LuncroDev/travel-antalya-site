@@ -1,0 +1,17 @@
+---
+pagination:
+  data: healthI18n.hubs
+  size: 1
+  alias: hl
+permalink: "{{ hl.path }}index.html"
+layout: base.njk
+bodyClass: health-page
+eleventyExcludeFromCollections: true
+---
+{% from 'ui.njk' import card %}
+{% set H = healthI18n[hl.lang] %}{% set T = H.ui %}
+{% include 'health-body-hub.njk' %}
+<section class="section section-sand" aria-labelledby="more-title"><div class="container">
+  <h2 id="more-title" class="hl-h">{{ T.hub.more.h }}</h2>
+  <div class="card-grid cols-3">{% for i in T.hub.more.items %}{{ card(i.href, editorialPhotos | photoById(i.photo) | localPhoto(T.photos), i.t, i.x, '', '', '', '(max-width: 700px) 92vw, 32vw') }}{% endfor %}</div>
+</div></section>

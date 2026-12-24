@@ -1,0 +1,26 @@
+{# Body of the health front page in every language. Needs H (texts) and T (H.ui). #}
+{% from 'ui.njk' import icon, pic, pageHero, card, sectionHead %}
+{% from 'health-kit.njk' import faqList, sourceList, asideNote %}
+{{ pageHero(editorialPhotos | photoById('commons-antalya-cliff-june-15-2022') | localPhoto(T.photos), '', T.hub.h1, T.hub.sub, [{label: T.crumb}], T.home) }}
+{% set hosp = editorialPhotos | photoById('commons-emergency-ambulance-turkiye') | localPhoto(T.photos) %}
+<section class="hl-hub-now"><div class="container"><div class="split split-orange">
+  <div class="split-media">{{ pic(hosp.src, hosp.alt, '(max-width: 860px) 100vw, 55vw', false, hosp.width, hosp.height) }}</div>
+  <div class="split-copy"><h2>{{ T.hub.now.h }}</h2><p>{{ T.hub.now.html | safe }}</p><div class="button-row"><a class="btn btn-light" href="{{ T.base }}hospitals/">{{ T.hub.now.btn }}</a></div></div>
+</div></div></section>
+<section class="section" aria-labelledby="treat-title"><div class="container">
+  {{ sectionHead('', T.hub.treat.h, '', '', 'treat-title', T.hub.treat.sub) }}
+  <div class="card-grid">{% for p in H.pages %}{% if loop.index <= 4 %}{{ card(T.base + p.slug + '/', editorialPhotos | photoById(p.photo) | localPhoto(T.photos), p.nav, p.card) }}{% endif %}{% endfor %}</div>
+</div></section>
+<section class="section-tight section-sand" aria-labelledby="safe-title"><div class="container">
+  <h2 id="safe-title" class="hl-h">{{ T.hub.safe }}</h2>
+  <div class="card-grid cols-2">{% for p in H.pages %}{% if loop.index > 4 %}{{ card(T.base + p.slug + '/', editorialPhotos | photoById(p.photo) | localPhoto(T.photos), p.title, p.card, '', '', '', '(max-width: 700px) 92vw, 48vw') }}{% endif %}{% endfor %}</div>
+</div></section>
+<section class="hl-block"><div class="container">
+  <h2>{{ T.hub.how.h }}</h2>
+  <ul class="hl-cards hl-n4">
+    {% for i in T.hub.how.items %}<li>{{ icon(i[0]) }}<h3>{{ i[1] }}</h3><p>{{ i[2] }}</p></li>
+    {% endfor %}
+  </ul>
+</div></section>
+{{ faqList(T, H.hub.faq) }}
+<div class="container hl-narrow">{{ asideNote(T) }}{{ sourceList(T, H.hub.sources, H.checked) }}</div>

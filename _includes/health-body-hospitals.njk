@@ -1,0 +1,59 @@
+{# Body of the hospital finder in every language. Needs H (texts), T (H.ui), F = T.finder, rows (hospitals) and bases (towns). #}
+{% from 'ui.njk' import icon, pic, pageHero, card %}
+{% from 'health-kit.njk' import healthNav, faqList, sourceList %}
+{{ pageHero(editorialPhotos | photoById(H.hospitals.photo) | localPhoto(T.photos), '', F.h1, F.sub, [{label: T.crumb, href: T.base}, {label: T.navHospitals}], T.home) }}
+{{ healthNav(T, H.pages, 'hospitals') }}
+<section class="hl-now" aria-label="{{ F.nowAria }}"><div class="container hl-now-grid">
+  <a class="hl-112" href="tel:112"><small>{{ F.e.kick }}</small><strong>112</strong><span>{{ F.e.text }}</span></a>
+  <div><h2>{{ F.not.h }}</h2><p>{{ F.not.html | safe }}</p><a class="btn btn-sm" href="#find">{{ F.not.btn }}</a></div>
+  <div><h2>{{ F.pharm.h }}</h2><p>{{ F.pharm.html | safe }}</p><a class="btn btn-sm btn-outline" href="{{ H.links.pharmacy }}" target="_blank" rel="noopener">{{ F.pharm.btn }} {{ icon('external') }}</a></div>
+</div></section>
+<section id="find" class="section-tight" aria-labelledby="find-title"><div class="container container-wide bf hf" data-health{% if F.js %} data-text="{{ F.js | jsonText }}"{% endif %}>
+  <h2 id="find-title">{{ F.h2 }}</h2>
+  <form class="hf-form" aria-label="{{ F.formAria }}">
+    <div class="f"><label class="f-l" for="h-base">{{ F.base }}</label><select id="h-base" name="base"><option value="">{{ F.any }}</option>{% for b in bases %}<option value="{{ b.id }}">{{ b.name }}</option>{% endfor %}</select></div>
+    <fieldset class="f"><legend class="f-l">{{ F.show }}</legend><div class="seg">{% for g in F.kinds %}<label><input type="radio" name="kind" value="{{ g[0] }}"{% if loop.first %} checked{% endif %}><span>{{ g[1] }}</span></label>{% endfor %}</div></fieldset>
+    <fieldset class="f"><legend class="f-l">{{ F.need }}</legend><div class="picks"><label><input type="checkbox" name="need" value="emergency24"><span>{{ F.e24 }}</span></label><label><input type="checkbox" name="need" value="intl"><span>{{ F.intl }}</span></label></div></fieldset>
+  </form>
+  <div class="bf-body">
+    <div><p class="bf-count" role="status">{{ rows.length }} {{ F.count }}</p>
+    <ul class="hf-list">{% for h in rows %}
+      <li class="hf-card k-{{ h.kind }}" id="{{ h.id }}" data-id="{{ h.id }}">
+        <p class="xp-kick">{{ h.label }} · {{ h.where }}</p>
+        <h3>{{ h.name }}</h3>
+        <p class="hf-tr" lang="tr">{{ h.tr }}</p>
+        {% if h.emergency24 or h.intl %}<ul class="bf-tags">{% if h.emergency24 %}<li>{{ F.e24 }}</li>{% endif %}{% if h.intl %}<li>{{ F.intl }}</li>{% endif %}</ul>{% endif %}
+        <p class="hf-addr">{{ h.address }} <span class="bf-drive"></span></p>
+        {% if h.note %}<p class="hf-note">{{ h.note }}</p>{% endif %}
+        <p class="hf-act">{% if h.phone %}<a class="btn btn-sm" href="tel:{{ h.phone | replace(r/\s/g, '') }}">{{ h.phone }}</a>{% endif %}<a href="https://www.google.com/maps/search/?api=1&amp;query={% if h.exact %}{{ h.lat }},{{ h.lng }}{% else %}{{ (h.tr + ', ' + h.address) | encodeUri }}{% endif %}" target="_blank" rel="noopener">{{ F.map }}</a>{% if h.website %}<a href="{{ h.website }}" target="_blank" rel="noopener">{{ F.website }}</a>{% else %}<a href="{{ h.source_urls[0] }}" target="_blank" rel="noopener">{{ F.entry }}</a>{% endif %}</p>
+      </li>{% endfor %}</ul>
+    <button type="button" class="btn btn-outline hf-more" hidden>{{ F.more }}</button></div>
+    <div class="bf-side"><div class="tk-map bf-map" role="region" aria-label="{{ F.mapAria }}"></div></div>
+  </div>
+  <p class="hl-small">{{ F.small | safe }}</p>
+</div></section>
+<script type="application/json" id="health-data">{{ rows | healthRows | jsonForHtml | safe }}</script>
+<section class="hl-block"><div class="container">
+  <h2>{{ F.pay.h }}</h2>
+  <ul class="hl-cards hl-n4">
+    {% for i in F.pay.items %}<li>{{ icon(i[0]) }}<h3>{{ i[1] }}</h3><p>{{ i[2] | safe }}</p></li>
+    {% endfor %}
+  </ul>
+</div></section>
+<section class="hl-block hl-warn"><div class="container">
+  <h2>{{ F.usual.h }}</h2>
+  <div class="hl-warns hl-w3">
+    {% for i in F.usual.items %}<div><h3>{{ i[0] }}</h3><p>{{ i[1] | safe }}</p></div>
+    {% endfor %}
+  </div>
+</div></section>
+<section class="hl-block"><div class="container hl-narrow">
+  <h2>{{ F.say.h }}</h2>
+  <dl class="hl-say">{% for w in F.say.items %}<div><dt>{{ w[0] }}</dt><dd lang="tr">{{ w[1] }}</dd></div>{% endfor %}</dl>
+</div></section>
+{{ faqList(T, H.hospitals.faq) }}
+<div class="container hl-narrow">{{ sourceList(T, H.hospitals.sources, H.hospitals.checked) }}</div>
+<section class="section section-sand" aria-labelledby="more-health"><div class="container">
+  <div class="section-head"><h2 id="more-health">{{ F.end }}</h2><a class="btn btn-sm" href="{{ T.base }}">{{ T.detail.all }}</a></div>
+  <div class="card-grid">{% for p in H.pages %}{% if loop.index <= 4 %}{{ card(T.base + p.slug + '/', editorialPhotos | photoById(p.photo) | localPhoto(T.photos), p.nav, p.card) }}{% endif %}{% endfor %}</div>
+</div></section>

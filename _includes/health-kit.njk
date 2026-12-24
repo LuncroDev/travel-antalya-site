@@ -1,17 +1,18 @@
-{# Building blocks for the /health/ pages. Import with: {% from 'health-kit.njk' import healthNav, faqList, sourceList, asideNote %} #}
+{# Building blocks for the /health/ pages in every language. T is the page's wording (lib/health-i18n/<lang>.js, `ui`).
+   Import with: {% from 'health-kit.njk' import healthNav, faqList, sourceList, asideNote %} #}
 {% from 'ui.njk' import icon %}
-{% macro healthNav(pages, current='') -%}
-<nav class="hl-nav" aria-label="Health guides"><div class="container"><ul>
-  <li><a href="/health/hospitals/"{% if current == 'hospitals' %} aria-current="page"{% endif %}>Hospitals &amp; pharmacies</a></li>
-  {% for p in pages %}<li><a href="/health/{{ p.slug }}/"{% if current == p.slug %} aria-current="page"{% endif %}>{{ p.nav }}</a></li>{% endfor %}
+{% macro healthNav(T, pages, current='') -%}
+<nav class="hl-nav" aria-label="{{ T.navAria }}"><div class="container"><ul>
+  <li><a href="{{ T.base }}hospitals/"{% if current == 'hospitals' %} aria-current="page"{% endif %}>{{ T.navHospitals }}</a></li>
+  {% for p in pages %}<li><a href="{{ T.base }}{{ p.slug }}/"{% if current == p.slug %} aria-current="page"{% endif %}>{{ p.nav }}</a></li>{% endfor %}
 </ul></div></nav>
 {%- endmacro %}
-{% macro faqList(items, id='faq-title', title='Questions people ask') -%}
-<section class="section-tight" aria-labelledby="{{ id }}"><div class="container hl-narrow"><h2 id="{{ id }}">{{ title }}</h2><div class="faq-list">{% for f in items %}<details><summary>{{ f[0] }}</summary><p>{{ f[1] | safe }}</p></details>{% endfor %}</div></div></section>
+{% macro faqList(T, items, id='faq-title') -%}
+<section class="section-tight" aria-labelledby="{{ id }}"><div class="container hl-narrow"><h2 id="{{ id }}">{{ T.faqTitle }}</h2><div class="faq-list">{% for f in items %}<details><summary>{{ f[0] }}</summary><p>{{ f[1] | safe }}</p></details>{% endfor %}</div></div></section>
 {%- endmacro %}
-{% macro sourceList(items, checked) -%}
-<details class="hl-sources"><summary>Where this comes from</summary><p>We opened these pages on <time datetime="{{ checked }}">24 December 2026</time>. Rules and advice change, so check the original before you decide.</p><ul>{% for s in items %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.label }}</a></li>{% endfor %}</ul></details>
+{% macro sourceList(T, items, checked) -%}
+<details class="hl-sources"><summary>{{ T.src.summary }}</summary><p>{{ T.src.before }} <time datetime="{{ checked }}">{{ T.src.date }}</time>{{ T.src.verb }}. {{ T.src.after }}</p><ul>{% for s in items %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.label }}</a></li>{% endfor %}</ul></details>
 {%- endmacro %}
-{% macro asideNote() -%}
-<p class="hl-note">{{ icon('info') }}<span>General information, not medical advice. Your own doctor’s advice comes first. We don’t arrange treatment, take commission or rank clinics.</span></p>
+{% macro asideNote(T) -%}
+<p class="hl-note">{{ icon('info') }}<span>{{ T.aside }}</span></p>
 {%- endmacro %}

@@ -3,7 +3,8 @@
 // authorised facilities and facilitators may promote health tourism. So: no rankings,
 // no named doctors, no prices, no lead forms, no paid places, no patient photos.
 // Every number below comes from a page in that entry's `sources`, opened on `checked`.
-// Before editing, read "Health pages" in CONTENT-GUIDE.md.
+// Before editing, read "Health pages" in CONTENT-GUIDE.md. The German and Russian texts are
+// in lib/health-i18n/de.js and ru.js: change a fact here and change it there the same day.
 const S = {
   fcdo: ['UK government: health advice for Türkiye', 'https://www.gov.uk/foreign-travel-advice/turkey/health'],
   fcdoHospital: ['UK government: in hospital abroad', 'https://www.gov.uk/guidance/in-hospital-abroad'],
@@ -62,6 +63,7 @@ const src = (...keys) => keys.map(k => { if (!S[k]) throw new Error('health sour
 const a = (key, text) => `<a href="${S[key][1]}" target="_blank" rel="noopener">${text}</a>`;
 const checked = '2026-12-24';
 const interview = { label: 'Interview with the Antalya health director, January 2026 (in Turkish)', url: 'https://cumha.com.tr/antalya-il-saglik-muduru-prof-dr-behzat-ozkan-antalya-saglikta-guvenin-ve-kalitenin-akdenize-acilan-kapisidir' };
+const aaNews = { label: 'Anadolu Agency: health visitors to Türkiye in 2024, citing USHAŞ (in Turkish)', url: 'https://www.aa.com.tr/tr/saglik/turkiyede-saglik-turizminin-toplam-turizm-geliri-icerisindeki-payi-yuzde-6-9a-ulasti-/3594914' };
 
 const pages = [
   {
@@ -133,7 +135,7 @@ const pages = [
       ['How long should I stay in Antalya?', 'At least as long as the flying gap above, and until your stitches and first check are done. The international society ISAPS suggests staying near the clinic for at least a week, depending on the operation.'],
       ['Do you work with any clinics?', 'No. We take no commission, we don’t pass on your details and nobody can pay to appear here.']
     ],
-    sources: src('abroad', 'nose', 'breast', 'lipo', 'tuck', 'eyelid', 'face', 'fat', 'choosing', 'filler', 'ecdc', 'fcdo', 'fcdoHospital', 'caa', 'cdc', 'isaps', 'bapras', 'baaps', 'pe').concat([{ label: 'Anadolu Agency: health visitors to Türkiye in 2024, citing USHAŞ (in Turkish)', url: 'https://www.aa.com.tr/tr/saglik/turkiyede-saglik-turizminin-toplam-turizm-geliri-icerisindeki-payi-yuzde-6-9a-ulasti-/3594914' }])
+    sources: src('abroad', 'nose', 'breast', 'lipo', 'tuck', 'eyelid', 'face', 'fat', 'choosing', 'filler', 'ecdc', 'fcdo', 'fcdoHospital', 'caa', 'cdc', 'isaps', 'bapras', 'baaps', 'pe').concat([aaNews])
   },
   {
     slug: 'dental-treatment', nav: 'Dental treatment', photo: 'commons-dental-chair-example',
@@ -289,4 +291,9 @@ const hub = {
   ],
   sources: src('fcdo', 'adLaw', 'lists', 'private', 'abroad', 'fcdoHospital').concat([interview])
 };
-module.exports = { pages, hospitals, hub, checked, links: Object.fromEntries(Object.entries(S).map(([k, v]) => [k, v[1]])) };
+// Headings, buttons and the finder's wording live in lib/health-i18n/en.js.
+const links = Object.fromEntries(Object.entries(S).map(([k, v]) => [k, v[1]]));
+const ui = require('../lib/health').fillLinks(require('../lib/health-i18n/en').ui, links);
+// `sources` is for the German and Russian versions, see _data/healthI18n.js.
+const sources = { ...S, interview: [interview.label, interview.url], aaNews: [aaNews.label, aaNews.url] };
+module.exports = { pages, hospitals, hub, checked, links, ui, sources };

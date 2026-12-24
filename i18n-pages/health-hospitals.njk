@@ -1,0 +1,13 @@
+---
+pagination:
+  data: healthI18n.finders
+  size: 1
+  alias: hl
+permalink: "{{ hl.path }}index.html"
+layout: base.njk
+bodyClass: tool-page health-page
+tools_js: [ta-core, ta-mapkit, health-finder]
+eleventyExcludeFromCollections: true
+---
+{% set H = healthI18n[hl.lang] %}{% set T = H.ui %}{% set F = T.finder %}{% set rows = H.facilities %}{% set bases = H.bases %}
+{% include 'health-body-hospitals.njk' %}

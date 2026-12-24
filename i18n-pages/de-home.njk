@@ -51,7 +51,17 @@ schema:
   </div>
 </section>
 
-<section class="section section-sand" aria-labelledby="de-more">
+<section class="section section-sand" aria-labelledby="de-health">
+  <div class="container">
+    {{ sectionHead('Gesundheit', 'Krank im Urlaub oder zur Behandlung hier', '/de/health/', 'Alle Themen', 'de-health') }}
+    <div class="card-grid cols-3">
+      {% set H = healthI18n.de %}{% set T = H.ui %}{{ card(T.base + 'hospitals/', editorialPhotos | photoById(H.hospitals.photo) | localPhoto(T.photos), T.navHospitals, 'Notruf 112, 58 Krankenhäuser auf der Karte und die Notdienstapotheke.', '', '', '', '(max-width: 700px) 92vw, 32vw') }}
+      {% for p in H.pages %}{% if p.slug == 'hair-transplant' or p.slug == 'cosmetic-surgery' %}{{ card(p.path, editorialPhotos | photoById(p.photo) | localPhoto(T.photos), p.nav, p.card, '', '', '', '(max-width: 700px) 92vw, 32vw') }}{% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="de-more">
   <div class="container">
     {{ sectionHead('Weitere Bereiche', 'Hotels, Restaurants, Golf und Veranstaltungen', '', '', 'de-more', 'Diese Bereiche gibt es bisher nur auf Englisch.') }}
     <div class="side-links">

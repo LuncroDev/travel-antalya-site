@@ -51,7 +51,7 @@ addEventListener('load',function(){setTimeout(go,3000);});})();</script>{% endif
       <ul class="nav-list" id="mainNavLinks">
         {% if L %}{% for item in L.main %}
         <li class="nav-item"><div class="nav-top"><a class="nav-link" href="{{ item.href }}">{{ item.label }}</a></div></li>
-        {% endfor %}{% else %}
+        {% endfor %}{% if L.health %}<li class="nav-item nav-item-mobile-only"><a class="nav-link" href="{{ L.health.href }}">{{ L.health.label }}</a></li>{% endif %}{% else %}
         {% for item in nav.main %}
         <li class="nav-item">
           <div class="nav-top">

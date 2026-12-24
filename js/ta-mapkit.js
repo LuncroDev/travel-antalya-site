@@ -89,7 +89,7 @@
 
   // Pins that merge into a counted bubble when closer than `gap` pixels.
   // items: [{ lng, lat, label, html(), cls, onClick, keep }]
-  function pins(ctx, gap) {
+  function pins(ctx, gap, groupText) { // groupText: '{n} places here. Zoom in.' in the page's language
     var map = ctx.map, ml = ctx.ml, items = [], live = [], active = null, timer = 0;
     function clear() { live.forEach(function (m) { m.remove(); }); live = []; }
     function add(cls, html, label, lngLat, fn, anchor, item) {
@@ -112,7 +112,7 @@
             if (sum) return add('tk-area', '<b>' + sum + '</b> ' + esc(grp[0].it.name) + (map.getContainer().clientWidth < 480 ? ' +' : ' and nearby'), sum + ' in ' + grp.map(function (x) { return x.it.name; }).join(', ') + '. Zoom in.', [grp[0].it.lng, grp[0].it.lat], function () {
               var b = new ml.LngLatBounds(); grp.forEach(function (x) { b.extend([x.it.lng, x.it.lat]); }); map.fitBounds(b, { padding: 110, maxZoom: 13, duration: move() });
             });
-            add('tk-group', '<span class="tk-group-img">' + (grp[0].it.photo ? img(grp[0].it.photo, 96, 96, '') : '') + '</span><b>' + grp.length + '</b>', grp.length + ' places here. Zoom in.', [lng, lat], function () {
+            add('tk-group', '<span class="tk-group-img">' + (grp[0].it.photo ? img(grp[0].it.photo, 96, 96, '') : '') + '</span><b>' + grp.length + '</b>', (groupText || '{n} places here. Zoom in.').replace('{n}', grp.length), [lng, lat], function () {
               var b = new ml.LngLatBounds(); grp.forEach(function (x) { b.extend([x.it.lng, x.it.lat]); }); map.fitBounds(b, { padding: 90, maxZoom: Math.max(map.getZoom() + 2, 15.5), duration: move() });
             }, 'center');
           })(group);

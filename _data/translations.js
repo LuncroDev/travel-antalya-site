@@ -9,6 +9,7 @@ module.exports = function () {
   for (const lang of LANGS) {
     add('/', lang);
     add('/things-to-do/', lang);
+    for (const page of ['', 'hospitals/', ...require('./health').pages.map(p => p.slug + '/')]) add('/health/' + page, lang);
     const dir = path.join(__dirname, '..', 'content', 'i18n', lang, 'things-to-do');
     if (!fs.existsSync(dir)) continue;
     for (const file of fs.readdirSync(dir).filter(f => f.endsWith('.md'))) {
