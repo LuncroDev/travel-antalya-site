@@ -100,11 +100,15 @@
       clear(); var left = items.map(function (it) { return { it: it, p: map.project([it.lng, it.lat]) }; }), z = map.getZoom();
       while (left.length) {
         var a = left.shift(), group = [a], g = gap || 40;
-        if (!a.it.keep) left = left.filter(function (b) { if (b.it.keep || Math.hypot(b.p.x - a.p.x, b.p.y - a.p.y) > g || z > 16.4) return true; group.push(b); return false; });
+        if (!a.it.keep) left = left.filter(function (b) { if (b.it.keep || z > 16.4 || (a.it.n ? Math.abs(b.p.x - a.p.x) > 118 || Math.abs(b.p.y - a.p.y) > 44 : Math.hypot(b.p.x - a.p.x, b.p.y - a.p.y) > g)) return true; group.push(b); return false; });
         if (group.length === 1) add(a.it.cls, a.it.html(), a.it.label, [a.it.lng, a.it.lat], a.it.onClick, a.it.anchor, a.it);
         else {
           var lng = 0, lat = 0; group.forEach(function (x) { lng += x.it.lng / group.length; lat += x.it.lat / group.length; });
           (function (grp) {
+            var sum = grp.reduce(function (n, x) { return n + (x.it.n || 0); }, 0);
+            if (sum) return add('tk-area', '<b>' + sum + '</b> ' + esc(grp[0].it.name) + (map.getContainer().clientWidth < 480 ? ' +' : ' and nearby'), sum + ' in ' + grp.map(function (x) { return x.it.name; }).join(', ') + '. Zoom in.', [grp[0].it.lng, grp[0].it.lat], function () {
+              var b = new ml.LngLatBounds(); grp.forEach(function (x) { b.extend([x.it.lng, x.it.lat]); }); map.fitBounds(b, { padding: 110, maxZoom: 13, duration: move() });
+            });
             add('tk-group', '<span class="tk-group-img">' + (grp[0].it.photo ? img(grp[0].it.photo, 96, 96, '') : '') + '</span><b>' + grp.length + '</b>', grp.length + ' places here. Zoom in.', [lng, lat], function () {
               var b = new ml.LngLatBounds(); grp.forEach(function (x) { b.extend([x.it.lng, x.it.lat]); }); map.fitBounds(b, { padding: 90, maxZoom: Math.max(map.getZoom() + 2, 15.5), duration: move() });
             }, 'center');

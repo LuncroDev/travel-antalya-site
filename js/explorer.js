@@ -56,14 +56,15 @@
     if (!ctx) return; var items = [];
     if (state.kind in VENUE) {
       var by = {}; rowsNoArea().forEach(function (o) { (by[o.r.a] = by[o.r.a] || []).push(o); });
-      D.areas.forEach(function (a) { var n = by[a.id]; if (!n) return; items.push({ id: a.id, lng: a.ln, lat: a.la, keep: false, cls: 'tk-area' + (state.area === a.id ? ' is-active' : ''), label: a.t + ': ' + n.length, photo: n[0].r.p, html: function () { return '<b>' + n.length + '</b> ' + K.esc(a.t); }, onClick: function () { state.area = state.area === a.id ? '' : a.id; state.max = 24; render(true); if (compact) location.href = '/map/?type=' + state.kind + '&area=' + a.id; } }); });
+      D.areas.forEach(function (a) { var n = by[a.id]; if (!n) return; items.push({ id: a.id, n: n.length, name: a.t, lng: a.ln, lat: a.la, cls: 'tk-area' + (state.area === a.id ? ' is-active' : ''), label: a.t + ': ' + n.length, photo: n[0].r.p, html: function () { return '<b>' + n.length + '</b> ' + K.esc(a.t); }, onClick: function () { state.area = state.area === a.id ? '' : a.id; state.max = 24; render(true); if (compact) location.href = '/map/?type=' + state.kind + '&area=' + a.id; } }); });
+      items.sort(function (a, b) { return b.n - a.n; });
     } else shown.forEach(function (o) {
       var r = o.r; if (!r.la || !r.ln) return;
       items.push({ id: r.id, lng: r.ln, lat: r.la, cls: 'tk-photo k-' + r.k, label: r.t + (o.leg ? ', ' + driveText(o) : ''), photo: r.p, html: function () { return K.img(r.p, 96, 96, ''); }, onClick: function () { popup(o, [r.ln, r.la]); focusCard(r.k + ':' + r.id); } });
     });
     if (state.base) { var n = core.NODES[core.BASES[state.base][1]]; items.push({ id: 'base', lng: n[2], lat: n[1], keep: true, anchor: 'bottom', cls: 'tk-base', label: 'You are staying in ' + core.BASES[state.base][0], html: function () { return 'You stay here'; }, onClick: function () { ctx.map.flyTo({ center: [n[2], n[1]], zoom: 12, duration: K.move() }); } }); }
     layer.set(items);
-    if (refit && items.length) K.fit(ctx, items.map(function (i) { return [i.lng, i.lat]; }), compact ? { padding: 50 } : undefined);
+    if (refit && items.length) K.fit(ctx, items.map(function (i) { return [i.lng, i.lat]; }), state.kind in VENUE ? { padding: { top: 70, bottom: 50, left: 75, right: 85 } } : compact ? { padding: 50 } : undefined);
   }
   function rowsNoArea() { var a = state.area; state.area = ''; var r = rows(); state.area = a; return r; }
   function render(refit) {
