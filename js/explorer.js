@@ -44,7 +44,7 @@
   function saveBtn(r) { if (r.k in VENUE) return ''; var on = K.trip.has(r.id); return '<button type="button" class="xp-save' + (on ? ' on' : '') + '" data-save="' + r.id + '" aria-pressed="' + on + '">' + (on ? 'In my trip' : 'Add to trip') + '</button>'; }
   function card(o) {
     var r = o.r;
-    return '<li class="xp-card" data-id="' + K.esc(r.k + ':' + r.id) + '"><a class="xp-card-img" href="' + r.u + '" tabindex="-1" aria-hidden="true">' + K.img(r.p, 240, 180, '') + (r.ph ? '<small>Area photo</small>' : '') + '</a><div><p class="xp-kick">' + meta(o) + '</p><h3><a href="' + r.u + '">' + K.esc(r.t) + '</a></h3>' + (r.x ? '<p class="xp-text">' + K.esc(r.x) + '</p>' : r.v ? '<p class="xp-text">' + K.esc(r.v) + '</p>' : '') + '<p class="xp-foot">' + (o.leg ? '<span class="xp-drive">' + driveText(o) + '</span>' : '') + saveBtn(r) + '</p></div></li>';
+    return '<li class="xp-card' + (r.k === 'health' ? ' no-img' : '') + '" data-id="' + K.esc(r.k + ':' + r.id) + '">' + (r.k === 'health' ? '' : '<a class="xp-card-img" href="' + r.u + '" tabindex="-1" aria-hidden="true">' + K.img(r.p, 240, 180, '') + (r.ph ? '<small>Area photo</small>' : '') + '</a>') + '<div><p class="xp-kick">' + meta(o) + '</p><h3><a href="' + r.u + '">' + K.esc(r.t) + '</a></h3>' + (r.x ? '<p class="xp-text">' + K.esc(r.x) + '</p>' : r.v ? '<p class="xp-text">' + K.esc(r.v) + '</p>' : '') + '<p class="xp-foot">' + (o.leg ? '<span class="xp-drive">' + driveText(o) + '</span>' : '') + saveBtn(r) + '</p></div></li>';
   }
   function popup(o, lngLat) {
     if (pop) pop.remove(); var r = o.r;
