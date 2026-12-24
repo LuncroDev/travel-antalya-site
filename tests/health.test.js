@@ -46,8 +46,8 @@ test('hospital list is alphabetical, sourced and never pins an unconfirmed door 
 const i18n = require('../_data/healthI18n');
 const numbers = value => new Set((words(JSON.stringify(value)).replace(/https?:[^"\s]+/g, ' ').match(/\d[\d.,\u00a0 ]*\d|\d/g) || [])
   .flatMap(x => /^\d{1,3}([., \u00a0]\d{3})+$/.test(x) ? [x.replace(/\D/g, '')] : x.split(/\D+/)).filter(Boolean));
-// Numbers that exist only for German or Russian readers: § 52 SGB V, form T/A 11, 48 hours (gesund.bund.de), the ministry's phone line, the SGK's 10 days.
-const LOCAL = new Set(['52', '11', '48', '10', '90', '850', '288', '38']);
+// Numbers that exist only for German or Russian readers: § 52 SGB V, form T/A 11, 48 hours (gesund.bund.de), the ministry's phone line, the SGK's 10 days, 15 minutes of washing a bite (gesundheit.gv.at, Роспотребнадзор).
+const LOCAL = new Set(['52', '11', '48', '10', '15', '90', '850', '288', '38']);
 for (const lang of ['de', 'ru']) {
   test(`${lang} health pages carry the same numbers and keep to the same rules`, () => {
     const t = i18n[lang], textOnly = o => ({ ...o, photo: '', href: '', js: '' });

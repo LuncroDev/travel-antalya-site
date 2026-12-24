@@ -1,7 +1,7 @@
 {# Body of one health guide in every language. Needs hp (the guide), H (all texts) and T (H.ui). #}
 {% from 'ui.njk' import icon, pic, pageHero, card %}
 {% from 'health-kit.njk' import healthNav, faqList, sourceList, asideNote %}
-{% set heroPhoto = editorialPhotos | photoById(hp.photo) | localPhoto(T.photos) %}{{ pageHero(heroPhoto, '', hp.title, hp.sub, [{label: T.crumb, href: T.base}, {label: hp.nav}], T.home) }}{% if heroPhoto.label %}<p class="container hl-example">{{ icon('camera') }}{{ heroPhoto.label }}</p>{% endif %}
+{% set heroPhoto = editorialPhotos | photoById(hp.photo) | localPhoto(T.photos) %}{{ pageHero(heroPhoto, '', hp.h1 or hp.title, hp.sub, [{label: T.crumb, href: T.base}, {label: hp.nav}], T.home) }}{% if heroPhoto.label %}<p class="container hl-example">{{ icon('camera') }}{{ heroPhoto.label }}</p>{% endif %}
 {{ healthNav(T, H.pages, hp.slug) }}
 <div class="container hl-top">
   <p class="hl-lead">{{ hp.lead }}</p>

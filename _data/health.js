@@ -31,7 +31,7 @@ const S = {
   rcs: ['Royal College of Surgeons of England: having surgery abroad', 'https://www.rcseng.ac.uk/patient-care/cosmetic-surgery/having-surgery-abroad/'],
   bapras: ['BAPRAS: cosmetic surgery abroad', 'https://www.bapras.org.uk/public/patient-information/cosmetic-surgery/cosmetic-surgery-abroad'],
   baaps: ['BAAPS: cosmetic surgery tourism', 'https://baaps.org.uk/patients/safety_in_surgery/cosmetic_tourism.aspx'],
-  isaps: ['ISAPS: after surgery abroad', 'https://www.isaps.org/discover/patients-home/considering-your-procedure-abroad/post-surgery-considerations-abroad/'],
+  isaps: ['ISAPS: planning surgery abroad', 'https://www.isaps.org/discover/patients-home/considering-your-procedure-abroad/make-a-plan/'],
   nose: ['NHS: nose reshaping', 'https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/cosmetic-surgery/nose-reshaping-rhinoplasty/'],
   breast: ['NHS: breast enlargement', 'https://www.nhs.uk/conditions/cosmetic-procedures/cosmetic-surgery/breast-enlargement/'],
   lipo: ['NHS: liposuction', 'https://www.nhs.uk/conditions/cosmetic-procedures/cosmetic-surgery/liposuction/'],
@@ -83,7 +83,7 @@ const pages = [
         { icon: 'bed', t: 'One patient per room', x: 'Two people being treated side by side in one room breaks the rules.' }
       ] },
       { type: 'timeline', h: 'How healing usually goes', intro: `Based on ${a('hair', 'NHS guidance')}. Your own clinic’s written instructions come first.`, items: [
-        ['Days 2 to 5', 'Bandages come off. Don’t touch the grafts.'], ['Around day 6', 'Gentle washing by hand can usually start.'], ['Days 10 to 14', 'Stitches out, if yours don’t dissolve.'], ['Weeks 1 to 2', 'Plan to be off work. Grafts are still loose.'], ['Week 3 on', `Hard exercise can come back ${a('asps', 'after about three weeks')}, later if you’re sore.`], ['Weeks after', 'The new hair often falls out. That’s normal. It grows back.']
+        ['Days 2 to 5', 'Bandages come off. Don’t touch the grafts.'], ['Around day 6', 'Gentle washing by hand can usually start.'], ['Days 10 to 14', 'Stitches out, if yours don’t dissolve.'], ['Weeks 1 to 2', 'Plan to be off work. Grafts are still loose.'], ['After week 3', `Hard exercise can come back ${a('asps', 'after at least three weeks')}, later if you’re sore.`], ['Weeks after', 'The new hair often falls out. That’s normal. It grows back.']
       ] },
       { type: 'split', photo: 'konyaalti-cliffs', title: 'Not a beach holiday', html: '<p>The NHS advises no sunbathing, swimming or alcohol while you heal from any surgery. So see Antalya <em>before</em> the operation, and plan slow, shaded days after it.</p>', href: '/health/flying-home/', link: 'Flying and recovering' },
       { type: 'text', h: 'What can go wrong', html: `<p>Most people get a tight, sore, swollen scalp and some scabs. Bleeding, infection, a reaction to the anaesthetic, grafts that don’t take and visible scars are less common, but real. With untrained operators the ISHRS warns of ${a('ishrs', 'far worse')}: a donor area stripped bare, dead skin and overdoses of local anaesthetic.</p><p><strong>Fainting, a fit, an uneven heartbeat, trouble breathing or heavy bleeding: call 112.</strong></p>` }
@@ -105,9 +105,9 @@ const pages = [
     seo_description: 'Nose jobs, breast surgery, tummy tucks, BBL, Botox and fillers in Antalya: real recovery times, when you can fly, the risks and what to ask first.',
     card: 'Real recovery times, the risks, and when you can fly.',
     lead: 'People fly to Türkiye for surgery because it’s often quicker and cheaper than at home. It’s still surgery. Give the healing as much thought as the price.',
-    glance: [['1–2 weeks', 'off work after a nose job or breast implants'], ['4–6 weeks', 'off work after a tummy tuck'], ['5–10 days', 'before flying, and longer for some operations'], ['Up to 6 months', 'for swelling to settle after a nose job']],
+    glance: [['1–2 weeks', 'off work after a nose job or breast implants'], ['4–6 weeks', 'off work after a tummy tuck'], ['5–10 days', 'at least, before flying. Longer for some operations'], ['Up to 6 months', 'for swelling to settle after a nose job']],
     blocks: [
-      { type: 'table', h: 'How long you’ll really need', intro: 'Time off and flying figures from the NHS. Where sources differ, we show the longer one.', head: ['Operation', 'Off work', 'Exercise and swimming', 'Before you fly'], rows: [
+      { type: 'table', h: 'How long you’ll really need', intro: `Time off from the NHS, and its ${a('abroad', 'advice on flying after surgery abroad')}. Where sources differ, we show the longer one.`, head: ['Operation', 'Off work', 'Exercise and swimming', 'Before you fly'], rows: [
         [a('nose', 'Nose reshaping'), 'Up to 2 weeks', 'Swimming from about 3 weeks, hard exercise after 4 to 6', '7 to 10 days'],
         [a('breast', 'Breast implants'), '1 to 2 weeks', 'No heavy lifting or hard exercise for at least a month', '5 to 7 days'],
         [a('lipo', 'Liposuction'), 'Depends on the area', 'Gentle at first, hard exercise after 10 to 12 weeks', '5 to 7 days'],
@@ -116,16 +116,16 @@ const pages = [
         [a('face', 'Facelift'), '2 to 4 weeks', 'No hard exercise for at least 2 weeks', '7 to 10 days']
       ], note: `For a tummy tuck the NHS says 7 to 10 days. The ${a('caa', 'UK aviation authority')} and ${a('cdc', 'US CDC')} say 10 after abdominal surgery, so we use that. These are minimums. Your surgeon decides.` },
       { type: 'warn', h: 'Two procedures to think twice about', items: [
-        ['Brazilian butt lift (BBL)', `The NHS says it has ${a('fat', 'the highest death rate of all cosmetic procedures')}, mainly because fat can block a blood vessel in the lungs. The British surgeons’ association has told its members not to do it.`],
+        ['Brazilian butt lift (BBL)', `The NHS says it has ${a('fat', 'the highest death rate of all cosmetic procedures')}, mainly because fat can block a blood vessel in the lungs. The British association of aesthetic plastic surgeons (BAAPS) has told its members not to do it.`],
         ['“Stomach Botox” for weight loss', `In 2023, 87 people got botulism after these injections at two hospitals in Istanbul and Izmir. Europe’s disease agency ${a('ecdc', 'advised people to avoid the treatment')} in Türkiye. Antalya was not named.`]
       ] },
       { type: 'cards', h: 'Botox and fillers', intro: 'Quick is not the same as minor.', items: [
         { icon: 'info', t: 'Botox is a medicine', x: 'A qualified prescriber should see you in person first. Ask who that is.' },
         { icon: 'tag', t: 'Know the product', x: 'Ask for the brand and batch, and watch the pack being opened.' },
         { icon: 'clock', t: 'Mostly temporary', x: 'Most fillers fade and need repeating. Never use filler or silicone to shape the body.' },
-        { icon: 'heart', t: 'Rare but serious', x: 'Filler in a blood vessel can cause skin death, stroke or blindness. Sudden pain, pale skin or changes in sight need help at once.' }
+        { icon: 'heart', t: 'Rare but serious', x: 'Filler in a blood vessel can cause skin death, stroke or blindness. Sudden pain, pale skin or changes in sight: call 112.' }
       ] },
-      { type: 'text', h: 'The honest part', html: `<p>The UK government knows of ${a('fcdo', 'seven British people who died in Türkiye in 2025')} after medical procedures. About 1.5 million people came to Türkiye for health care in 2024, so most go home fine, but nobody publishes a reliable complication rate for Antalya. Be wary of anyone who tells you theirs is zero.</p><p>Many problems start after you land. A wound that swells, leaks or won’t close weeks later needs a doctor. Tell them where you had surgery.</p><p><strong>Sudden breathlessness, chest pain, coughing blood or collapse: call 112.</strong> One leg that is swollen and sore needs a doctor the same day.</p>` }
+      { type: 'text', h: 'The honest part', html: `<p>The UK government knows of ${a('fcdo', 'seven British people who died in Türkiye in 2025')} after medical procedures. About 1.5 million people came to Türkiye for health care in 2024. How often things go wrong is not known: nobody publishes a reliable complication rate for Antalya. Be wary of anyone who tells you theirs is zero.</p><p>Many problems start after you land. A wound that swells, leaks or won’t close weeks later needs a doctor. Tell them where you had surgery.</p><p><strong>Sudden breathlessness, chest pain, coughing blood or collapse: call 112.</strong> One leg that is swollen or sore needs a doctor the same day.</p>` }
     ],
     ask: ['Can I meet the surgeon who will operate, not just a coordinator, before I pay?', 'Are you a plastic surgery specialist? How many of these did you do last year?', 'What are your infection and re-operation rates?', 'Does the hospital have intensive care?', 'Who pays if I need a second operation, a hotel or a new flight?'],
     flags: ['Surgery sold as part of a holiday package', 'Several big operations in one session, offered as a deal', 'Paid influencers doing the talking', 'No cooling-off time', 'Pressure to pay cash today'],
@@ -144,15 +144,15 @@ const pages = [
     seo_description: 'Crowns, veneers and implants in Antalya: how many trips you need, how long they last, when you can fly and the questions to ask before drilling.',
     card: 'Crowns, veneers, implants, and how many trips you need.',
     lead: 'Teeth are the top reason people travel to Antalya for care. The good results come from slow, planned work. The regrets come from healthy teeth cut down in a hurry.',
-    glance: [['8–10 years', 'how long a crown or veneer normally lasts'], ['2 visits', 'about two weeks apart for a crown, in NHS practice'], ['3–6 months', 'for an implant to heal into the bone'], ['72 hours', 'before flying after an implant']],
+    glance: [['8–10 years', 'how long a crown or veneer normally lasts'], ['2 visits', 'about two weeks apart for a crown, in NHS practice'], ['3–6 months', 'for an implant to heal into the bone'], ['72 hours', 'at the very least before flying after an implant. A week is better']],
     blocks: [
       { type: 'cards', h: 'Three treatments, three commitments', items: [
         { icon: 'sparkle', t: 'Veneer', x: 'A thin new front for a tooth. Some enamel is taken off. It can chip or come loose.' },
         { icon: 'star', t: 'Crown', x: 'A cap over the whole tooth. Much more tooth is cut away, for good. Not a good idea on healthy teeth just for looks.' },
-        { icon: 'check', t: 'Implant', x: 'A titanium screw that holds a new tooth. Allow about a year from start to finish. A bone graft adds at least four months.' }
+        { icon: 'check', t: 'Implant', x: 'A titanium screw that holds a new tooth. Allow at least a year from start to finish. A bone graft adds at least four months.' }
       ] },
       { type: 'text', h: '“New smile in five days”?', html: `<p>Whitening or a few fillings can fit a short trip. Implants usually can’t: the screw goes in on one visit and the final tooth ${a('implants', 'three to six months later')}. If someone promises everything in one stay, ask exactly what is temporary.</p><p>Do the sums over a lifetime too. A set of crowns at 25 may need replacing ${a('crowns', 'every eight to ten years')}, and each round is bigger work than the last.</p>` },
-      { type: 'table', h: 'Before you fly', intro: `Only if there is no pain, swelling or bleeding. From a ${a('dentalFly', 'review in the British Dental Journal')} whose authors call the evidence limited.`, head: ['Treatment', 'Wait at least'], rows: [['Filling', '24 hours'], ['Simple extraction', '24 to 48 hours'], ['Surgical extraction, implant or root canal', '72 hours'], ['Sinus lift', '2 weeks, and ask your surgeon: the same paper also mentions 6']] },
+      { type: 'table', h: 'Before you fly', intro: `Only if there is no pain, swelling or bleeding. From a ${a('dentalFly', 'review in the British Dental Journal')} whose authors call the evidence limited.`, head: ['Treatment', 'Wait at least'], rows: [['Filling', '24 hours'], ['Simple extraction', '24 to 48 hours'], ['Surgical extraction, implant or root canal', '72 hours'], ['Bone graft', '2 weeks'], ['Sinus lift', '6 weeks is recommended. If you can’t avoid the flight, 2 weeks, and only after asking your surgeon']], note: 'These are minimums. The same paper recommends a week after most dental work.' },
       { type: 'text', h: 'What can go wrong', html: `<p>Too much drilling can hurt or kill the nerve. A bad bite can mean visit after visit. Implants can get infected or fail to join the bone, and smokers lose far more of them. In a survey of 1,000 UK dentists, ${a('bda', 'most had seen patients with problems')} after treatment abroad, mostly crowns and implants. That tells you what goes wrong, not how often.</p><p>After an implant or extraction, <strong>bleeding that won’t stop after 30 minutes of firm pressure needs an emergency department.</strong> Swelling that makes it hard to breathe or swallow: call 112.</p>` }
     ],
     ask: ['Do I need crowns, or would whitening, straightening or veneers do?', 'How much healthy tooth will you remove? Show me on the X-ray.', 'What is temporary, and what is final, when I fly home?', 'Which implant brand and part numbers go on my records?', 'What does the guarantee cover, and who pays for flights?'],
@@ -180,9 +180,9 @@ const pages = [
         { icon: 'info', t: 'Cataract surgery', x: 'The same kind of swap, done because the lens has gone cloudy. You may still need glasses.' }
       ] },
       { type: 'text', h: 'The numbers worth knowing', html: `<p>The UK’s eye surgeons say ${a('laser', 'over 95% of laser patients are satisfied')}, up to 1 in 10 need more surgery and fewer than 1 in 5,000 end up needing a corneal transplant. Dry eyes, glare and halos are common at first and usually fade within months.</p><p>${a('lens', 'Lens replacement')} is a bigger step: about 1 in 500 people permanently lose serious sight, and the risk of a detached retina goes up for years. If you’re under 50 and short-sighted, ask why laser wouldn’t do.</p>` },
-      { type: 'table', h: 'Back to normal', intro: 'Sources disagree on some of these, so we show the more careful one.', head: ['', 'Laser (LASIK)', 'Cataract or lens replacement'], rows: [['Work', 'Often the next day. About a week for surface laser (PRK)', 'Ask your surgeon'], ['Driving', 'Not home on the day', 'Not home on the day'], ['Swimming', '2 weeks or more', 'Up to 4 weeks'], ['Flying', 'No effect on healing, says the US academy', 'A week, to be careful. Some surgeons allow the next day']] },
+      { type: 'table', h: 'Back to normal', intro: 'Sources disagree on some of these, so we show the more careful one.', head: ['', 'Laser (LASIK)', 'Cataract or lens replacement'], rows: [['Work', 'Often the next day. About a week for surface laser (PRK)', 'Ask your surgeon'], ['Driving', 'Not on the day. After that, only once your surgeon says you see well enough. With surface laser that can take a week or longer', 'Not on the day. After that, only once your sight is back to normal and your surgeon agrees'], ['Swimming', '2 weeks or more', 'Up to 4 weeks'], ['Flying', 'No effect on healing, says the US academy', 'A week, to be careful. Some surgeons allow the next day']] },
       { type: 'warn', h: 'Two things never to risk', items: [
-        ['A gas or air bubble in the eye', 'After some retina operations the surgeon leaves a bubble inside. Flying with it can blind you. Don’t fly until they say it has gone.'],
+        ['A gas or air bubble in the eye', 'After some retina operations the surgeon leaves a bubble inside. Flying with it can blind you. Don’t fly until your surgeon confirms it has gone.'],
         ['Skipping the check-ups', 'Go to every review before you leave Antalya, even if your eyes feel perfect.']
       ] },
       { type: 'text', h: 'Get help the same day if', html: '<p>your eye gets more painful, redder, more sensitive to light or blurrier, or you see <strong>sudden flashes, a shower of new floaters or a dark curtain</strong> across part of your view. That last group can mean the retina is coming loose, and hours matter.</p>' }
@@ -211,18 +211,18 @@ const pages = [
         ['Ask for the certificate', 'It’s called the International Health Tourism Authorization Certificate. Authorised places must show it on their website and use the HealthTürkiye logo. Agencies need their own.'],
         ['Match the names', 'The name on the certificate, the invoice, the bank account and the door should be the same. If the money goes to a person or a different company, stop.'],
         ['Talk to the doctor', 'Ask for the full name and specialty of the person who will treat you, and a video call with them. A coordinator can’t give medical advice.'],
-        ['Ask about complication insurance', `Turkish rules say hospitals must insure ${a('tourLaw', 'operations on health tourists')} done in an operating theatre against complications. Ask for the policy, and read what it leaves out.`],
+        ['Ask about complication insurance', `Turkish rules say clinics and hospitals must insure ${a('tourLaw', 'operations on health tourists')} done in an operating theatre against complications. Ask for the policy, and read what it leaves out.`],
         ['Get it all in writing', 'What’s included, what’s not, the refund rule, aftercare and who pays if you need more surgery. You’re entitled to an itemised invoice.']
       ] },
-      { type: 'text', h: 'What a badge does and doesn’t mean', html: `<p>An authorisation means the place meets the state’s rules. A quality mark such as JCI means it passed an audit. Neither promises you a good result, says the ${a('cdc', 'US CDC')}. Reviews don’t either: they can be bought, and few people post about problems that turned up six months later.</p>` },
-      { type: 'split', photo: 'commons-emergency-ambulance-turkiye', title: 'If something goes wrong here', html: '<p>Call the clinic’s doctor first, and 112 if it’s urgent. Then ring the Ministry’s international patient line on <a href="tel:+908502883838">+90 850 288 38 38</a>, open day and night in six languages. Keep every paper, photo and message.</p>', href: '/health/hospitals/', link: 'Find a hospital' },
-      { type: 'text', h: 'Insurance, in plain words', html: `<p>European and UK health cards (EHIC and GHIC) ${a('fcdo', 'don’t work in Türkiye')}. Normal travel insurance usually leaves out surgery you planned, and any problems from it. Tell your insurer what you’re having done, and get their answer by email.</p><p>Your embassy can’t pay bills or settle an argument with a clinic.</p>` }
+      { type: 'text', h: 'What a badge does and doesn’t mean', html: `<p>An authorisation means the place meets the state’s rules. A quality mark such as JCI means it passed an audit. Neither promises you a good result: the ${a('cdc', 'US CDC')} says so about quality marks. Reviews don’t either: they can be bought, and few people post about problems that turned up six months later.</p>` },
+      { type: 'split', photo: 'commons-emergency-ambulance-turkiye', title: 'If something goes wrong here', html: '<p>In an emergency, call 112 first. Otherwise ring the clinic’s doctor, then the Ministry’s international patient line on <a href="tel:+908502883838">+90 850 288 38 38</a>, open day and night in six languages. Keep every paper, photo and message.</p>', href: '/health/hospitals/', link: 'Find a hospital' },
+      { type: 'text', h: 'Insurance, in plain words', html: `<p>European and UK health cards (EHIC and GHIC) ${a('fcdo', 'don’t work in Türkiye')}. Normal travel insurance usually leaves out surgery you planned, and any problems from it. Tell your insurer what you’re having done, and get their answer by email.</p><p>Your embassy can’t pay bills and usually can’t help in a dispute with a clinic.</p>` }
     ],
     ask: ['What is the legal name on your licence and certificate?', 'Which hospital will I be treated in, and is it on the Ministry’s list?', 'Who is my doctor, and when do we speak?', 'What happens if I change my mind the day before?', 'Can I have my full records in English before I leave?'],
     flags: ['The address is a hotel, an office or “sent after payment”', 'They won’t name the hospital or the doctor', 'Deposit by crypto, gift card or to a private account', 'Perfect reviews, all from the same month', 'A quote with no exam'],
     faq: [
       ['Does Travel Antalya check clinics?', 'No. We list licensed hospitals from the Antalya Health Directorate with their address and phone number, in alphabetical order. That isn’t a recommendation, and we have not inspected any of them.'],
-      ['Can I trust an agency that arranges everything?', 'Some are authorised and some are not. An agency needs its own certificate and must name the hospital that treats you. Check both on the Ministry’s lists.'],
+      ['Can I trust an agency that arranges everything?', 'Some are authorised and some are not. An agency needs its own certificate and should name the hospital that treats you. Check both on the Ministry’s lists.'],
       ['Should I pay a deposit?', 'Only after you know the legal name, the doctor and the refund rule. Pay by card if you can, so you have a way to dispute it.'],
       ['Is cheaper always worse?', 'No. A low price can just reflect lower costs. But a price far below everyone else’s has to come from somewhere, so ask where.']
     ],
@@ -235,13 +235,13 @@ const pages = [
     seo_description: 'How long to wait before flying after surgery, dental or eye treatment in Antalya, the warning signs of a clot, and calm, shady places to recover.',
     card: 'How long to wait before a flight, and calm places to heal.',
     lead: 'Book a ticket you can change. Healing doesn’t follow a timetable, and a clinic that promises a fly-home date before operating is guessing.',
-    glance: [['24–72 hours', 'after most dental work'], ['5–7 days', 'after breast surgery or liposuction'], ['7–10 days', 'after surgery on the face'], ['10 days+', 'after a tummy tuck or other abdominal surgery']],
+    glance: [['24–72 hours', 'at the very least after most dental work. A week is better'], ['5–7 days', 'after breast surgery or liposuction'], ['7–10 days', 'after surgery on the face'], ['10 days+', 'after a tummy tuck or other abdominal surgery']],
     blocks: [
-      { type: 'table', h: 'How long to wait', intro: 'The shortest waits given by medical and aviation sources. Your surgeon can say longer, never shorter.', head: ['After', 'Wait at least', 'Who says so'], rows: [
-        ['Filling', '24 hours', a('dentalFly', 'British Dental Journal')], ['Implant, surgical extraction, root canal', '72 hours', a('dentalFly', 'British Dental Journal')], ['Breast surgery, liposuction', '5 to 7 days', a('abroad', 'NHS')], ['Nose, eyelids, facelift', '7 to 10 days', a('abroad', 'NHS')], ['Operation inside the eye', '1 week', a('caa', 'UK aviation authority')], ['Tummy tuck', '10 days', `${a('caa', 'UK aviation authority')}, ${a('cdc', 'US CDC')}`], ['Hair transplant', 'No official figure', 'Ask your surgeon']
-      ], note: 'Airlines can ask for a letter from your doctor. Check before you travel to the airport.' },
+      { type: 'table', h: 'How long to wait', intro: 'The shortest waits given by medical and aviation sources. If your surgeon says longer, go by that. If they say shorter, ask why.', head: ['After', 'Wait at least', 'Who says so'], rows: [
+        ['Filling', '24 hours', a('dentalFly', 'British Dental Journal')], ['Implant, surgical extraction, root canal', '72 hours', a('dentalFly', 'British Dental Journal')], ['Sinus lift', '6 weeks recommended, never under 2', a('dentalFly', 'British Dental Journal')], ['Breast surgery, liposuction', '5 to 7 days', a('abroad', 'NHS')], ['Nose, eyelids, facelift', '7 to 10 days', a('abroad', 'NHS')], ['Operation inside the eye', '1 week. With a gas or air bubble in the eye, not until your surgeon confirms it has gone', a('caa', 'UK aviation authority')], ['Tummy tuck', '10 days', `${a('caa', 'UK aviation authority')}, ${a('cdc', 'US CDC')}`], ['Hair transplant', 'No official figure', 'Ask your surgeon']
+      ], note: 'For fillings, extractions and implants the paper recommends a week. Airlines can ask for a letter from your doctor. Check before you travel to the airport.' },
       { type: 'warn', h: 'Know the signs of a clot', items: [
-        ['In the leg', `Throbbing pain and swelling in ${a('dvt', 'one leg')}, usually the calf or thigh. See a doctor the same day.`],
+        ['In the leg', `Throbbing pain or swelling in ${a('dvt', 'one leg')}, usually the calf or thigh. See a doctor the same day.`],
         ['In the lungs', `Sudden breathlessness, chest pain, coughing blood or fainting. ${a('pe', 'It’s an emergency')}: call 112.`]
       ] },
       { type: 'text', h: 'On the plane', html: '<p>Surgery and long flights both raise the risk of clots, and together they raise it more. Wear loose clothes, drink water, skip the alcohol, move your feet every half hour and stand up about once an hour. Ask your surgeon whether you need compression socks or medicine.</p>' },
@@ -253,11 +253,11 @@ const pages = [
       { type: 'text', h: 'Picking a month and a bed', html: '<p>June to September is hot, which makes resting outdoors and wearing compression clothes harder. <a href="/blog/antalya-weather-by-months-what-to-expect-before-you-visit/">Spring and autumn</a> are kinder. Choose somewhere quiet with a lift and a pharmacy nearby, close to your clinic rather than close to the beach. Our <a href="/distances/">distance tool</a> shows the drive, and the <a href="/where-to-stay/">area quiz</a> helps with the rest.</p>' }
     ],
     ask: ['What date do you think I can fly, and what would change it?', 'Will you write a fit-to-fly letter?', 'Do I need compression socks or blood thinners?', 'Who takes out my stitches, and when?', 'Which hospital should I go to at night?'],
-    flags: ['Return flight booked for you the day after surgery', 'Nobody asks how long your flight is', 'No check-up before you leave', 'You’re travelling alone after a general anaesthetic'],
+    flags: ['Return flight booked for you the day after surgery', 'Nobody asks how long your flight is', 'No check-up before you leave', 'They’d let you travel alone after a general anaesthetic'],
     faq: [
       ['Can I sunbathe while I recover?', 'No. The NHS says to avoid sunbathing after surgery, along with alcohol, swimming and long sightseeing days. Cover up, use shade and ask your surgeon about scars and sun cream.'],
       ['Should someone come with me?', 'Yes, if you’re having more than minor dental work. You’ll need help with bags, medicines and getting to the clinic, and someone who can call for help.'],
-      ['What should I carry on the plane?', 'Your records in English, a list of your medicines in their original boxes, your surgeon’s number, and your insurance details. Keep them in your hand luggage.'],
+      ['What should I carry on the plane?', 'Your records in English, your medicines in their original boxes and a list of them, your surgeon’s number, and your insurance details. Keep them in your hand luggage.'],
       ['What if I feel ill once I’m home?', 'See a doctor straight away and tell them what you had done and where. Some infections show up weeks later.']
     ],
     sources: src('abroad', 'caa', 'cdc', 'dentalFly', 'aaoFly', 'dvt', 'pe', 'fcdoHospital', 'bapras')
@@ -284,7 +284,7 @@ const hospitals = {
 const hub = {
   checked,
   faq: [
-    ['How many people come to Antalya for treatment?', 'The city’s health director counted about 150,000 people who came for planned care in 2025, and about 506,000 visitors who needed a doctor while they were here. Dental care was the most requested treatment.'],
+    ['How many people come to Antalya for treatment?', 'The province’s health director counted about 150,000 people who came for planned care in 2025, and about 506,000 visitors who needed a doctor while they were here. Dental care was the most requested treatment.'],
     ['Do doctors in Antalya speak English?', 'Some do, but don’t count on it. Many private hospitals have an international patient desk. Our <a href="/health/hospitals/">hospital finder</a> shows which ones say so on their own site. Ring first and ask for your language.'],
     ['Is it safe to have treatment here?', 'There are well-equipped hospitals and there are careless operators, as in most places. No reliable complication rate exists for Antalya, so judge the hospital, the doctor and the aftercare. <a href="/health/check-a-clinic/">Our six checks</a> are the place to start.'],
     ['Do I need special insurance?', 'For a holiday, normal travel insurance with medical cover. For planned treatment, normal policies usually don’t pay if it goes wrong, so ask about specialist cover before you book.']

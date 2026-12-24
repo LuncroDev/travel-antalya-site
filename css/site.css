@@ -740,3 +740,12 @@ html.lb-open{overflow:hidden}
 }
 .hl-example { display: flex; align-items: center; gap: 8px; font-size: 1rem; color: var(--muted); margin-top: -8px; margin-bottom: 20px; }
 .hl-example .i { width: 18px; height: 18px; }
+
+/* German and Russian: longer words. Smaller menu and headings, and words may break when nothing else fits. */
+html:lang(de) .nav-link, html:lang(ru) .nav-link { font-size: 1.125rem; padding: 10px 12px; }
+html:lang(de) :is(h1, h2, h3, summary, dt, dd), html:lang(ru) :is(h1, h2, h3, summary, dt, dd), html:is(:lang(de), :lang(ru)) :is(.hl-glance strong, .hl-glance span, .eyebrow, .hl-warns p, .hl-cards p) { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 12 5 5; overflow-wrap: anywhere; }
+html:is(:lang(de), :lang(ru)) .section-head > div { min-width: 0; }
+@media (max-width: 1400px) { html:lang(de) .nav-link, html:lang(ru) .nav-link { font-size: 1.0625rem; padding: 10px 9px; } }
+@media (max-width: 1280px) { html:lang(de) .nav-link, html:lang(ru) .nav-link { font-size: 1rem; padding: 10px 8px; } html:is(:lang(de), :lang(ru)) .header-row { gap: 16px; } }
+@media (max-width: 1180px) { html:lang(de) .nav-link, html:lang(ru) .nav-link { font-size: 1.75rem; padding: 16px 0; } }
+@media (max-width: 700px) { html:lang(de), html:lang(ru) { --fs-h1: clamp(2.1rem, 10vw, 2.75rem); --fs-h2: clamp(1.75rem, 8.2vw, 2.25rem); } html:is(:lang(de), :lang(ru)) :is(.hl-block h2, .hl-h, .hl-two h2) { font-size: clamp(1.625rem, 7.4vw, 1.9rem); } }

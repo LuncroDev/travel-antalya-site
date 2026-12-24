@@ -7,20 +7,21 @@ test('snap', async ({ page, request }, info) => {
   for (const s of subs) {
     const live = norm(await (await fetch('https://travel-antalya.com/health/' + s)).text()), mine = norm(await (await request.get('/health/' + s)).text());
     const L = new Set(live), M = new Set(mine); console.log('SNAP EN', s || 'hub', live.length, mine.length);
-    live.filter(x => !M.has(x)).slice(0, 12).forEach(x => console.log('SNAP -', x.slice(0, 260))); mine.filter(x => !L.has(x)).slice(0, 12).forEach(x => console.log('SNAP +', x.slice(0, 260)));
+    live.filter(x => !M.has(x)).slice(0, 40).forEach(x => console.log('SNAP -', x.slice(0, 260))); mine.filter(x => !L.has(x) && !/hreflang/.test(x)).slice(0, 40).forEach(x => console.log('SNAP +', x.slice(0, 260)));
   }
   for (const w of [360, 390, 768, 1024, 1200, 1290, 1440]) for (const l of ['de', 'ru']) for (const p of ['/' + l + '/', ...subs.map(s => '/' + l + '/health/' + s)]) {
     await page.setViewportSize({ width: w, height: 900 }); await page.goto(p);
     const bad = await page.evaluate(() => {
       const out = []; const W = document.documentElement.clientWidth;
-      for (const e of document.querySelectorAll('main h1,main h2,main h3,main p,main li,main a,main button,main span,main strong,main td,main th,main legend,main label,.topbar p,.topbar a,.nav-link,.header-actions,.logo')) {
+      for (const e of document.querySelectorAll('main h1,main h2,main h3,main p,main li,main a,main button,main span,main strong,main td,main th,main legend,main label,main summary,main dt,main dd,main select,.topbar p,.topbar a,.nav-link,.header-actions,.logo')) {
         const r = e.getBoundingClientRect(); if (!r.width || e.closest('.hl-nav,.tool-row,.nav-list') && innerWidth < 1181) continue; if (e.closest('.hl-nav')) continue;
         const par = e.parentElement.getBoundingClientRect();
         if (r.right > W + 1 || e.scrollWidth > e.clientWidth + 2 && getComputedStyle(e).display !== 'inline' || r.right > par.right + 3 && !['absolute', 'fixed'].includes(getComputedStyle(e).position)) out.push(e.tagName + '.' + e.className + ' "' + e.textContent.trim().slice(0, 40) + '" ' + Math.round(r.right) + '/' + Math.round(par.right) + ' sw' + e.scrollWidth + '/' + e.clientWidth);
       }
       const h = document.querySelector('.site-header').offsetHeight, t = document.querySelector('.topbar').offsetHeight;
       const btns = [...document.querySelectorAll('main .btn')].filter(b => b.offsetHeight > 60).map(b => 'tall btn ' + b.textContent.trim());
-      return [...out.slice(0, 8), ...btns, 'hdr' + h + '/' + t];
+      const sw = document.documentElement.scrollWidth - W; if (sw > 0) out.unshift('PAGE +' + sw);
+      return [...out.filter(x => !(W < 701 && x.startsWith('TH.'))).slice(0, 8), ...btns, 'hdr' + h + '/' + t];
     });
     if (bad.length > 1 || p.endsWith('/' + l + '/')) console.log('SNAP LAY', w, p, JSON.stringify(bad));
   }
