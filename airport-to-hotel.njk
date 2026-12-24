@@ -21,7 +21,7 @@ tools_js: [ta-core, ta-mapkit, airport-guide]
         <p class="ds-big"><strong>{{ x.time }}</strong><span>{{ x.km }} by car</span></p>
         <p class="ah-pick">{{ x.pick | safe }}</p>
         <ul class="ah-ways">
-          <li>{{ icon('car') }}<div><strong>Taxi</strong> {{ x.taxiText }}{% if x.taxi != 'none' %} on the meter{% endif %}</div></li>
+          <li>{{ icon('car') }}<div><strong>Taxi</strong> A{{ x.taxiText.slice(1) }}{% if x.taxi != 'none' %} on the meter{% endif %}</div></li>
           <li>{{ icon('ticket') }}<div><strong>Bus or tram</strong> {{ x.bus | safe }}</div></li>
           <li>{{ icon('clock') }}<div><strong>Landing late</strong> {{ x.late }}</div></li>
         </ul>

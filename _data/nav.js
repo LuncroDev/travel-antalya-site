@@ -32,13 +32,13 @@ module.exports = {
         ] },
         { title: 'Plan your trip', href: '/plan-your-trip/', links: [
           { label: 'Trip planner', href: '/trip-planner/' },
+          { label: 'Airport to your hotel', href: '/airport-to-hotel/' },
           { label: 'Antalya map', href: '/map/' },
           { label: 'Beach finder', href: '/beaches/' },
           { label: 'Drive times', href: '/distances/' },
           { label: 'Weather by month', href: '/blog/antalya-weather-by-months-what-to-expect-before-you-visit/' },
           { label: 'Hospitals & pharmacies', href: '/health/hospitals/' },
           { label: 'Health & treatment', href: '/health/' },
-          { label: 'Airport to your hotel', href: '/airport-to-hotel/' },
           { label: 'Accessible Antalya', href: '/accessible-antalya/' }
         ] }
       ],

@@ -448,7 +448,7 @@
 .ls-calc form { display: grid; gap: 22px; }
 .ls-calc input[type="date"] { min-height: 50px; width: 100%; max-width: 260px; font: inherit; font-size: 1.0625rem; font-weight: 500; color: var(--blue-deep); background: #fff; border: 2px solid #C9D9E4; border-radius: 12px; padding: 8px 14px; }
 .ls-pair { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
-.ls-pair input[type="date"] { flex: 1 1 150px; max-width: 200px; }
+.ls-pair input[type="date"] { flex: 0 1 200px; min-width: 0; }
 .ls-big { margin: 0 0 8px; }
 .ls-big strong { display: block; font: 700 clamp(3rem, 5.5vw, 4.75rem)/1 var(--display); color: var(--blue); }
 .ls-big span { font-size: 1.375rem; font-weight: 500; color: var(--blue-deep); }
@@ -462,4 +462,5 @@
   .ba-list { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .ls-months { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hl-scroll td.ba-none { display: none; }
+  .ls-pair { display: grid; grid-template-columns: 48px minmax(0, 260px); }
 }
