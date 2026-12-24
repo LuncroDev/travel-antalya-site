@@ -777,7 +777,7 @@ html:is(:lang(de), :lang(ru)) .section-head > div { min-width: 0; }
 .hh-list h3 { font-size: clamp(1.5rem, 2vw, 1.875rem); margin: 0 0 .25em; }
 .hh-list h3 a { color: var(--blue); text-decoration: none; }
 .hh-list h3 a:hover { color: var(--orange-deep); }
-.hh-list h3 .i { width: 18px; height: 18px; margin-left: 8px; color: var(--orange); }
+.hh-list h3 .i { display: inline-block; vertical-align: -1px; width: 18px; height: 18px; margin-left: 8px; color: var(--orange); }
 .hh-list p { margin: 0 0 .35em; }
 .hh-meta { font-weight: 500; color: var(--blue-deep); }
 .hh-list .hh-permit { font-size: 1rem; color: var(--muted); margin: 0; }
