@@ -5,7 +5,7 @@ date: 2026-12-04T09:00:00+03:00
 date_display: "December 4, 2026"
 category: "Beaches"
 seo_title: "Accessible Beaches in Antalya: Ramps, WCs, Sea Entry"
-seo_description: "Accessible beaches in Antalya: Blue Flag ticks for ramps, accessible WCs and floating sunbeds at 29 beaches, and three Kemer beaches with ramped sea entry."
+seo_description: "Accessible beaches in Antalya: Blue Flag ticks for ramps, accessible WCs and floating sunbeds, and the five beaches with a ramp and handrail into the sea."
 excerpt: "Accessible beaches in Antalya: which Blue Flag beaches list ramps, accessible WCs, floating sunbeds or ramped sea entry, and what is not published."
 photo_id: "konyaalti-coast"
 photo_exact: false
@@ -13,7 +13,7 @@ photo_label: "Konyaaltı Beach and the Beydağları · general view of the beach
 featured: false
 last_checked: "2026-12-04"
 source_url: "https://mavibayrak.org.tr/english/city.aspx?il_refno=7"
-source_urls: ["https://mavibayrak.org.tr/english/city.aspx?il_refno=7","https://www.mavibayrak.org.tr/turkiye/sehir.aspx?il_refno=7","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1192","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=2176","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1566","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1759","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=908","https://mavibayrak.org.tr/english/beach.aspx?plaj_refno=1193","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1389","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1926","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1927","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1153","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1159","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1928","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1295","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1296","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1613","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1160","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1961","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1849","https://mavibayrak.org.tr/english/beach.aspx?plaj_refno=1849","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1838","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=2045","https://www.mavibayrak.org.tr/english/beach.aspx?plaj_refno=1040","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=791","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1552","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=789","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1395","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1923","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1924","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=960","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1808","https://mavibayrak.org.tr/english/beach.aspx?plaj_refno=1808","https://www.antalya.bel.tr/tr/plajlar-ve-koylar","https://www.aile.gov.tr/antalya/haberler/erisilebilirlik-belge-takdim-toreni-gerceklestirildi-1/","https://aile.gov.tr/antalya/haberler/erisilebilirlik-belgesi-almaya-hak-kazanan-kurum-ve-kuruluslara-belgelerini-takdim-ettik/","https://www.aile.gov.tr/antalya/haberler/engelli-erisilebilirlik-belgesi-takdim-torenini-gerceklestirdik/","https://www.aile.gov.tr/antalya/haberler/ulusal-erisilebilirlik-gununde-34-erisilebilirlik-belge-takdimi-gerceklestirdik/","https://www.muratpasa-bld.gov.tr/haber/10293/akdeniz-in-en-temiz-plajlari-muratpasa-nin","https://muratpasa-bld.gov.tr/haber/10142/dunyaca-unlu-ama-ucretsiz","https://muratpasa-bld.gov.tr/haber/10157/plajlarda-sezon-hazirliklari","https://www.karar.com/sehir-haberleri/engelsiz-plajda-denize-kolay-ulasim-2068604","https://haberkenti.com/engelsiz-plaj-45-bin-engelli-vatandasa-kapi-acti"]
+source_urls: ["https://mavibayrak.org.tr/english/city.aspx?il_refno=7","https://www.mavibayrak.org.tr/turkiye/sehir.aspx?il_refno=7","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1192","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=2176","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1566","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1759","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=908","https://mavibayrak.org.tr/english/beach.aspx?plaj_refno=1193","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1389","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1926","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1927","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1153","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1159","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1928","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1295","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1296","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1613","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1160","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1961","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1849","https://mavibayrak.org.tr/english/beach.aspx?plaj_refno=1849","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1838","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=2045","https://www.mavibayrak.org.tr/english/beach.aspx?plaj_refno=1040","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=791","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1552","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=789","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1395","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1923","https://mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1924","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=960","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1808","https://mavibayrak.org.tr/english/beach.aspx?plaj_refno=1808","https://www.antalya.bel.tr/tr/plajlar-ve-koylar","https://www.aile.gov.tr/antalya/haberler/erisilebilirlik-belge-takdim-toreni-gerceklestirildi-1/","https://aile.gov.tr/antalya/haberler/erisilebilirlik-belgesi-almaya-hak-kazanan-kurum-ve-kuruluslara-belgelerini-takdim-ettik/","https://www.aile.gov.tr/antalya/haberler/engelli-erisilebilirlik-belgesi-takdim-torenini-gerceklestirdik/","https://www.aile.gov.tr/antalya/haberler/ulusal-erisilebilirlik-gununde-34-erisilebilirlik-belge-takdimi-gerceklestirdik/","https://www.muratpasa-bld.gov.tr/haber/10293/akdeniz-in-en-temiz-plajlari-muratpasa-nin","https://muratpasa-bld.gov.tr/haber/10142/dunyaca-unlu-ama-ucretsiz","https://muratpasa-bld.gov.tr/haber/10157/plajlarda-sezon-hazirliklari","https://mavibayrak.org.tr/english/beach.aspx?plaj_refno=1067","https://mavibayrak.org.tr/english/beach.aspx?plaj_refno=1857","https://mavibayrak.org.tr/english/beach.aspx?plaj_refno=2046","https://www.karar.com/sehir-haberleri/engelsiz-plajda-denize-kolay-ulasim-2068604","https://haberkenti.com/engelsiz-plaj-45-bin-engelli-vatandasa-kapi-acti"]
 photos_official:
   - src: "/images/uploads/venue-accessible-beaches-in-antalya-r01.jpg"
     alt: "Entrance to a barrier-free beach with a blue Engelsiz Plaj sign over a gate, a tactile guide path and a ramp leading down towards the sea."
@@ -22,12 +22,12 @@ photos_official:
     source: "https://www.karamanhabercisi.com/d/other/2024/07/26/antalya-buyuksehir-belediyesinin-konyaalti-ve-lara-sahillerindeki-002.jpg"
 photo_source: "https://www.karamanhabercisi.com/d/other/2024/07/26/antalya-buyuksehir-belediyesinin-konyaalti-ve-lara-sahillerindeki-002.jpg"
 ---
-Accessible beaches in Antalya are easier to find than you might think, because the Blue Flag programme publishes an accessibility checklist for every flagged beach. On 4 December 2026 we read those pages on the website of TÜRÇEV, the foundation that runs the Blue Flag in Türkiye, for 29 public beaches from Konyaaltı to Kalkan. We also read what the municipalities and the Ministry of Family and Social Services publish about barrier-free beaches. We list only what those pages tick, and say plainly what isn't published.
+Accessible beaches in Antalya are easier to find than you might think, because the Blue Flag programme publishes an accessibility checklist for every flagged beach. On 4 December 2026 we read those pages on the website of TÜRÇEV, the foundation that runs the Blue Flag in Türkiye, for 29 public beaches from Konyaaltı to Kalkan. We also read what the municipalities and the Ministry of Family and Social Services publish about barrier-free beaches. We list only what those pages tick, and say plainly what isn't published. On 24 December 2026 we added three more beaches, in Belek, Side and Alanya. For sights, hotels and transport, see our [accessible Antalya guide](/accessible-antalya/).
 
 ## Accessible beaches in Antalya at a glance
 
 - **Most boxes ticked:** six of TÜRÇEV's nine, at best. In the city, Lara Halk Plajı 1, Sarısu, Kadınlar Plajı and Sahil Antalya Yaşam Parkı 2 each tick six.
-- **Getting into the water:** only three beaches tick a ramp with a handrail into the sea: Beldibi Bahçecik, Çifteçeşmeler and Çamyuva, all in Kemer district.
+- **Getting into the water:** five beaches tick a ramp with a handrail into the sea: Beldibi Bahçecik, Çifteçeşmeler and Çamyuva in Kemer district, Turaş Belek, and Damlataş in Alanya.
 - **Lift:** in 2024 Muratpaşa Municipality called İnciraltı, on the Lara cliffs, its only beach with a lift.
 - **Never ticked:** no beach we checked has a lift from a pier into the sea or sea access for blind and partially sighted visitors.
 - **Municipal barrier-free beaches:** the metropolitan municipality runs two, in Konyaaltı and Lara. In August 2026 news reports, its disability services chief said staff help people in and out of the sea.
@@ -83,9 +83,9 @@ In 2024 Muratpaşa Municipality called İnciraltı its only beach with a lift, o
 
 The metropolitan municipality's beaches page also lists an "Engelsiz Kafe Halk Plajı" (barrier-free café beach) on the cliffs, but describes no accessible features there.
 
-## Kemer: the only ramped sea entries we found
+## Kemer: three ramped sea entries
 
-Kemer is the place to look if getting into the sea matters most. Three public beaches that carry the Ministry of Culture and Tourism's name, with Kemer Municipality as the responsible body, tick a ramp with handrail into the sea. Browse [Kemer hotels](/hotels/?area=Kemer) or our [Kemer district guide](/destinations/kemer/) to stay nearby.
+Kemer is the first place to look if getting into the sea matters most. The other two ramped entries are at Belek and Alanya, below. Three public beaches that carry the Ministry of Culture and Tourism's name, with Kemer Municipality as the responsible body, tick a ramp with handrail into the sea. Browse [Kemer hotels](/hotels/?area=Kemer) or our [Kemer district guide](/destinations/kemer/) to stay nearby.
 
 - **Beldibi Bahçecik Halk Plajı (Göynük):** accessible WC on the beach, ramp, accessible sunbeds and umbrellas, ramp and handrail into the sea, floating sunbed. Sand and pebble. Flagged since 2006, including 2026. TÜRÇEV mentions a 250-car car park, but not whether any bays are reserved for disabled drivers.
 - **Çifteçeşmeler Halk Plajı (Göynük):** accessible WC in the facility, ramp, accessible sunbeds and umbrellas, ramp and handrail into the sea, floating sunbed. Blue Flags 2023–2026.
@@ -93,10 +93,15 @@ Kemer is the place to look if getting into the sea matters most. Three public be
 - **Mustafa Ertuğrul Aker Halk Plajı (Kemer centre):** accessible WC on the beach, ramp, accessible sunbeds and umbrellas. Pebble. Blue Flags 2021–2026.
 - **Tekirova Halk Plajı:** six ticks, including both WCs and a floating sunbed. But its page lists Blue Flags for 2024 and 2025 only, even though it appears on TÜRÇEV's current Antalya list. Treat its 2026 status as unconfirmed.
 
-## Alanya: Cleopatra and Keykubat
+## Belek: Turaş
 
-Alanya Municipality is the responsible body for the town beaches either side of the castle. All four below are 1 km from the centre and flagged for 2026. Our [Cleopatra Beach page](/things-to-do/cleopatra-beach/) covers the beach itself.
+- **Turaş Belek Halk Plajı:** accessible WCs on the beach and in the facility, ramp, accessible sunbeds and umbrellas, and a [ramp with handrail into the sea](https://mavibayrak.org.tr/english/beach.aspx?plaj_refno=1067). No floating sunbed. Sand. Flagged for 2026.
 
+## Alanya: Damlataş, Cleopatra and Keykubat
+
+Alanya Municipality is the responsible body for the town beaches either side of the castle. The Cleopatra and Keykubat beaches below are 1 km from the centre, and all five are flagged for 2026. Our [Cleopatra Beach page](/things-to-do/cleopatra-beach/) covers the beach itself.
+
+- **Damlataş Halk Plajı:** accessible WC on the beach, ramp, accessible sunbeds and a [ramp with handrail into the sea](https://mavibayrak.org.tr/english/beach.aspx?plaj_refno=1857), the only one we found in Alanya. No accessible umbrellas or floating sunbed.
 - **Kleopatra Batı (West) Halk Plajı:** accessible WC on the beach, ramp, accessible sunbeds and umbrellas. Sand. Entry is free, and sunbeds and umbrellas cost extra.
 - **Kleopatra Doğu (East) Halk Plajı:** an accessible WC on the beach, and nothing else ticked.
 - **Keykubat Doğu Halk Plajı:** accessible WC on the beach, ramp, accessible sunbeds and umbrellas, floating sunbed. Sand and pebble. It is the only Alanya beach we checked with a floating sunbed.
@@ -108,6 +113,7 @@ Flying into Gazipaşa? Our [Gazipaşa airport guide](/blog/gazipasa-alanya-airpo
 
 Manavgat Municipality is the responsible body here; our [Manavgat district guide](/destinations/manavgat/) covers the area.
 
+- **Ilıca Halk Plajı:** accessible WCs on the beach and in the facility, ramp, accessible sunbeds and umbrellas, [floating sunbed](https://mavibayrak.org.tr/english/beach.aspx?plaj_refno=2046). Blue Flags 2024–2026.
 - **Evrenseki Halk Plajı:** accessible WCs on the beach and in the facility, accessible sunbeds and umbrellas, floating sunbed. No ramp is ticked. Sand. Blue Flags 2022–2026.
 - **Nar Beach 1 and Nar Beach 3 (Side):** no accessibility boxes ticked. Nar Beach 3's page lists no 2026 flag.
 
@@ -139,7 +145,7 @@ Compare the whole coast in our [best beaches in Antalya](/blog/best-beaches-in-a
 
 ### Which beach in Antalya is the most wheelchair accessible?
 
-No beach we checked ticks more than six of TÜRÇEV's nine boxes. In the city, try Lara Halk Plajı 1, Sarısu, Kadınlar Plajı or Sahil Antalya Yaşam Parkı 2. For getting into the water, Kemer's Beldibi Bahçecik, Çifteçeşmeler and Çamyuva are the only beaches with a ramp and handrail into the sea.
+No beach we checked ticks more than six of TÜRÇEV's nine boxes. In the city, try Lara Halk Plajı 1, Sarısu, Kadınlar Plajı or Sahil Antalya Yaşam Parkı 2. For getting into the water, five tick a ramp and handrail into the sea: Beldibi Bahçecik, Çifteçeşmeler and Çamyuva in Kemer, Turaş Belek, and Damlataş in Alanya.
 
 ### Do Antalya beaches have amphibious wheelchairs or beach mats?
 

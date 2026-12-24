@@ -175,3 +175,11 @@ The wording for `/de/health/` and `/ru/health/` lives in `lib/health-i18n/de.js`
 - **Risks get the same space as benefits.** Never promise a result or say a place is safe, best or leading.
 - **Hospital list:** only places on the Antalya Health Directorate's lists. Alphabetical. `emergency24` is true only when the hospital's own site says so. `exact` is true only for a published marker; otherwise the pin is shown as approximate. Leave a pin out rather than guess.
 - **Photos:** real places in Antalya, or an example photo with a `label` such as "Example photo, not Antalya".
+
+## Practical guides (`/airport-to-hotel/`, `/accessible-antalya/`, `/long-stay/`)
+
+Text and facts live in `_data/guides.js`. Change them there, move `checked` to the day you opened the sources, and keep the matching blog posts in step (airport transfers, tram, AntalyaKart, terminals, accessible beaches, winter long stay).
+
+- **Airport:** drive times come from `js/ta-core.js`. Taxi sums are worked out from `TARIFF`, so a new council tariff is one edit. Bus and tram routes come from the city's timetable form; times from anywhere else are called unofficial.
+- **Accessibility:** only what the venue or an authority says, in its own words. Nothing published means we write that. Never infer that a place is accessible or isn't. Beaches use the ticks on TÜRÇEV's pages.
+- **Long stay:** visa, residence and tax lines need an official source. No legal advice, no fees that change yearly. The day counter in `js/stay-days.js` has its own tests.

@@ -41,6 +41,8 @@ Domestic flights are one of the easiest and most convenient ways to reach Antaly
 
 Once you arrive at Antalya Airport, the next step is getting to your hotel or accommodation. Fortunately, Antalya offers several convenient and budget-friendly options.
 
+Pick your area in our [airport to hotel guide](/airport-to-hotel/) to see the drive, the bus or tram and a rough taxi fare.
+
 **Airport Shuttle Services**  
 Many hotels in Antalya provide free or paid shuttle services for their guests. It is recommended to book a shuttle in advance, especially during the busy summer months. These shuttles are comfortable, reliable, and often cheaper than taxis, making them a stress-free option for families or travelers with luggage.
 

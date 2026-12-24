@@ -11,7 +11,7 @@ photo_id: "commons-antalya-turkey-feb-2022-tram"
 featured: false
 last_checked: "2026-11-14"
 source_url: "https://www.antalyakart.com.tr/Page/Faqs"
-source_urls: ["https://www.antalyakart.com.tr/Page/Faqs","https://www.antalyakart.com.tr/Page/KartCesitleri","https://www.antalyakart.com.tr/Page/KartMerkezleri","https://www.antalyakart.com.tr/Page/DolumCihazlari","https://www.antalyakart.com.tr/Page/NasilYapilir","https://www.antalyakart.com.tr/Page/MobilUygulama","https://www.antalyakart.com.tr/","https://www.antalyaulasim.com.tr/Hizmetlerimiz/Antray","https://www.antalyaulasim.com.tr/Hizmetlerimiz/Nostalji","https://www.antalyaulasim.com.tr/Hizmetlerimiz/Antobus","https://www.antalyaulasim.com.tr/Haberler/Habericerik","https://www.antalyaulasim.com.tr/","https://ulasim.antalya.bel.tr/Home/YuklemeNoktalari","https://www.antalya-airport.aero/yolcu-ve-ziyaretciler/ulasim-ve-otopark/otobusler-ve-toplu-tasima"]
+source_urls: ["https://www.antalyakart.com.tr/Page/Faqs","https://www.antalyakart.com.tr/Page/KartCesitleri","https://www.antalyakart.com.tr/Page/KartMerkezleri","https://www.antalyakart.com.tr/Page/DolumCihazlari","https://www.antalyakart.com.tr/Page/NasilYapilir","https://www.antalyakart.com.tr/Page/MobilUygulama","https://www.antalyakart.com.tr/","https://www.antalyaulasim.com.tr/Hizmetlerimiz/Antray","https://www.antalyaulasim.com.tr/Hizmetlerimiz/Nostalji","https://www.antalyaulasim.com.tr/Hizmetlerimiz/Antobus","https://www.antalyaulasim.com.tr/Haberler/Habericerik","https://www.antalyaulasim.com.tr/","https://ulasim.antalya.bel.tr/Home/YuklemeNoktalari","https://www.antalya-airport.aero/yolcu-ve-ziyaretciler/ulasim-ve-otopark/otobusler-ve-toplu-tasima","https://ulasim.antalya.bel.tr/Home/TarifeListesi","https://havahaber.com/antalya-havalimani-terminal-2/"]
 ---
 The AntalyaKart is Antalya's contactless travel card, and it is the cheapest way to ride the city's buses and AntRay trams. A full-fare ride costs 42 TL on the card, against 50 TL with a contactless bank card, and only the card gives you a free change from bus to tram. This AntalyaKart guide covers what the card costs, where to buy and top it up, how transfers work, which lines follow different rules, and who rides free. Every figure comes from the card's own [FAQ](https://www.antalyakart.com.tr/Page/Faqs) and [card-types page](https://www.antalyakart.com.tr/Page/KartCesitleri), and from Antalya Ulaşım, the municipal company that runs the trams, all checked on 14 November 2026. Where they say nothing, we say so.
 
@@ -66,7 +66,7 @@ The app can turn a phone with NFC into a card for a one-off 19 TL. The FAQ says 
 
 ### Machines
 
-The card's [list of sales and top-up machines](https://www.antalyakart.com.tr/Page/DolumCihazlari) runs to more than a hundred entries, most of them at tram stops. Three are listed at the airport's international (Dış Hatlar) tram stop, and one at the domestic terminal, opposite the bus stop. The list doesn't name the international terminal, and the airport operator does not say which terminal the airport tram stop is next to either, so ask at the information desk when you land. Other machines stand at the Otogar (the intercity bus station), Meydan, İsmetpaşa and the Müze stop on Konyaaltı Caddesi. The list does not say what payment the machines take.
+The card's [list of sales and top-up machines](https://www.antalyakart.com.tr/Page/DolumCihazlari) runs to more than a hundred entries, most of them at tram stops. Three are listed at the airport's international (Dış Hatlar) tram stop, and one at the domestic terminal, opposite the bus stop. The tram stop is on the Domestic and Terminal 1 side, so from Terminal 2 take the free shuttle there first ([HavaHaber](https://havahaber.com/antalya-havalimani-terminal-2/), 22 December 2026). Other machines stand at the Otogar (the intercity bus station), Meydan, İsmetpaşa and the Müze stop on Konyaaltı Caddesi. The list does not say what payment the machines take.
 
 ### Dealers
 
@@ -117,7 +117,7 @@ During the [COP31 conference](/events/cop31-antalya/), Antalya Ulaşım changed 
 
 ### Airport buses
 
-The airport operator says city buses run from the airport to the Otogar and the city centre. For times, it points to the AntalyaKart app or the transport line on 0242 606 07 07. No official page we found gives a separate airport fare, or says whether any of the excluded line numbers above are airport routes.
+The city's timetable lists three day lines from the airport: 400 to Konyaaltı, 600 to the Otogar and 800 to Lara road and Meydan. See [which one suits your area](/airport-to-hotel/). For times, it points to the AntalyaKart app or the transport line on 0242 606 07 07. No official page we found gives a separate airport fare, or says whether any of the excluded line numbers above are airport routes.
 
 ### The nostalgic tram
 
@@ -160,4 +160,4 @@ On the trams, yes: under-sevens ride free with a parent. The AntalyaKart pages a
 
 ### Can I buy an AntalyaKart at Antalya Airport?
 
-The machine list includes card sales and top-up machines at the airport, three of them at the international (Dış Hatlar) tram stop. Neither the list nor the airport operator says which terminal that stop is next to, so ask at the information desk.
+The machine list includes card sales and top-up machines at the airport, three of them at the international (Dış Hatlar) tram stop. That stop is on the Domestic and Terminal 1 side, a free shuttle ride from Terminal 2.
