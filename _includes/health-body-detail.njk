@@ -11,7 +11,7 @@
 {% for b in hp.blocks %}
 {% if b.type == 'split' %}{% set ph = editorialPhotos | photoById(b.photo) | localPhoto(T.photos) %}
 <section class="section-tight"><div class="container"><div class="split{% if loop.index is odd %} reverse{% endif %} split-navy">
-  <div class="split-media">{{ pic(ph.src, ph.alt, '(max-width: 860px) 100vw, 55vw', false, ph.width, ph.height) }}</div>
+  <div class="split-media">{{ pic(ph.src, ph.alt, '(max-width: 860px) 100vw, 55vw', false, ph.width, ph.height) }}{% if ph.label %}<span class="card-area">{{ icon('camera') }} {{ ph.label }}</span>{% endif %}</div>
   <div class="split-copy"><h2>{{ b.title }}</h2>{{ b.html | safe }}<div class="button-row"><a class="btn btn-light" href="{{ b.href }}">{{ b.link }}</a></div></div>
 </div></div></section>
 {% else %}

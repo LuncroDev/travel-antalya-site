@@ -99,7 +99,7 @@ const pages = [
     sources: src('hair', 'hairLaw', 'hairList', 'ishrs', 'ishrsSurgery', 'asps', 'abroad')
   },
   {
-    slug: 'cosmetic-surgery', nav: 'Cosmetic surgery', photo: 'commons-operating-theatre-example',
+    slug: 'cosmetic-surgery', nav: 'Cosmetic surgery', photo: 'pexels-consultation-example',
     title: 'Cosmetic surgery in Antalya', sub: 'Nose, breast, tummy, face, Botox and fillers, without the sales talk',
     seo_title: 'Cosmetic Surgery in Antalya: Before You Book',
     seo_description: 'Nose jobs, breast surgery, tummy tucks, BBL, Botox and fillers in Antalya: real recovery times, when you can fly, the risks and what to ask first.',
@@ -138,7 +138,7 @@ const pages = [
     sources: src('abroad', 'nose', 'breast', 'lipo', 'tuck', 'eyelid', 'face', 'fat', 'choosing', 'filler', 'ecdc', 'fcdo', 'fcdoHospital', 'caa', 'cdc', 'isaps', 'bapras', 'baaps', 'pe').concat([aaNews])
   },
   {
-    slug: 'dental-treatment', nav: 'Dental treatment', photo: 'commons-dental-chair-example',
+    slug: 'dental-treatment', nav: 'Dental treatment', photo: 'pexels-dentist-patient-example',
     title: 'Dental treatment in Antalya', sub: 'Crowns, veneers and implants, and why the calendar matters',
     seo_title: 'Dental Treatment in Antalya: What to Know',
     seo_description: 'Crowns, veneers and implants in Antalya: how many trips you need, how long they last, when you can fly and the questions to ask before drilling.',
@@ -215,7 +215,7 @@ const pages = [
         ['Get it all in writing', 'What’s included, what’s not, the refund rule, aftercare and who pays if you need more surgery. You’re entitled to an itemised invoice.']
       ] },
       { type: 'text', h: 'What a badge does and doesn’t mean', html: `<p>An authorisation means the place meets the state’s rules. A quality mark such as JCI means it passed an audit. Neither promises you a good result: the ${a('cdc', 'US CDC')} says so about quality marks. Reviews don’t either: they can be bought, and few people post about problems that turned up six months later.</p>` },
-      { type: 'split', photo: 'commons-emergency-ambulance-turkiye', title: 'If something goes wrong here', html: '<p>In an emergency, call 112 first. Otherwise ring the clinic’s doctor, then the Ministry’s international patient line on <a href="tel:+908502883838">+90 850 288 38 38</a>, open day and night in six languages. Keep every paper, photo and message.</p>', href: '/health/hospitals/', link: 'Find a hospital' },
+      { type: 'split', photo: 'pexels-doctor-patient-example', title: 'If something goes wrong here', html: '<p>In an emergency, call 112 first. Otherwise ring the clinic’s doctor, then the Ministry’s international patient line on <a href="tel:+908502883838">+90 850 288 38 38</a>, open day and night in six languages. Keep every paper, photo and message.</p>', href: '/health/hospitals/', link: 'Find a hospital' },
       { type: 'text', h: 'Insurance, in plain words', html: `<p>European and UK health cards (EHIC and GHIC) ${a('fcdo', 'don’t work in Türkiye')}. Normal travel insurance usually leaves out surgery you planned, and any problems from it. Tell your insurer what you’re having done, and get their answer by email.</p><p>Your embassy can’t pay bills and usually can’t help in a dispute with a clinic.</p>` }
     ],
     ask: ['What is the legal name on your licence and certificate?', 'Which hospital will I be treated in, and is it on the Ministry’s list?', 'Who is my doctor, and when do we speak?', 'What happens if I change my mind the day before?', 'Can I have my full records in English before I leave?'],
