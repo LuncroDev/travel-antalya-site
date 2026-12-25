@@ -6,12 +6,12 @@ test('shots', async ({ browser, baseURL }) => {
   for (const [size, w, h] of [['d', 1440, 900], ['m', 390, 844]]) {
     const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1, reducedMotion: 'reduce', isMobile: size === 'm', hasTouch: size === 'm' });
     const page = await ctx.newPage();
-    for (const [name, url] of [['eat', '/restaurants/'], ['stay', '/hotels/'], ['eatbars', '/restaurants/?vibe=bars'], ['bar', '/restaurants/the-irish-pub-alanya/']]) {
+    for (const [name, url] of [['eat', '/restaurants/'], ['stay', '/hotels/?vibe=nature'], ['hotel', '/hotels/tuvana-hotel/'], ['golf', '/golf/']]) {
       await page.goto(baseURL + url);
       const H = await page.evaluate(() => document.documentElement.scrollHeight);
       for (let y = 0; y < H; y += 700) { await page.evaluate(v => scrollTo(0, v), y); await page.waitForTimeout(60); }
       await page.evaluate(() => scrollTo(0, 0)); await page.waitForTimeout(300);
-      const max = name === 'eatbars' || name === 'bar' ? 2600 : 11000;
+      const max = name === 'eat' ? 11000 : 2200;
       out(size + '-' + name, await page.screenshot({ type: 'jpeg', quality: 55, fullPage: true, clip: { x: 0, y: 0, width: w, height: Math.min(H, max) } }));
     }
     await ctx.close();

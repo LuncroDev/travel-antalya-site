@@ -1,11 +1,12 @@
 ---
 layout: base.njk
 pageTitle: "Antalya Distances: Drive Times Between Towns"
-pageDescription: "How far is Kaş, Side or Alanya from Antalya? Check road distance and drive time between towns, the airport and sights, with a full table and map."
+pageDescription: "How far is Kaş, Side or Alanya from Antalya, and what does it cost? Drive times on a map, plus bus, taxi, VIP driver and rental car prices for any two places."
 permalink: /distances/index.html
 ogImage: /images/editorial/kaputas-beach.jpg
 bodyClass: tool-page
-tools_js: [ta-core, ta-mapkit, distances]
+tools_js: [ta-core, ta-rides, ta-mapkit, distances]
+tools_css: planner
 schema:
   "@context": https://schema.org
   "@type": BreadcrumbList
@@ -27,10 +28,18 @@ schema:
         <div class="f"><label class="f-l" for="d-to">To</label><select id="d-to" name="to">{{ options('kas') }}</select></div>
       </form>
       <div class="ds-out" role="status"></div>
+      <div class="ds-more" hidden>
+        <div class="ds-party"><span class="f-l" id="l-party">How many of you</span><div class="step" role="group" aria-labelledby="l-party"><button type="button" data-step="-1" aria-label="One person less">−</button><output class="ds-n" aria-live="polite">2</output><button type="button" data-step="1" aria-label="One person more">+</button></div></div>
+        <ul class="ds-ways" aria-label="Ways to get there"></ul>
+        <div class="ds-ads"></div>
+        <p class="sub">Daytime prices for everyone together, one way. ~ means an estimate. Checked in December 2026. <a href="/trip-planner/">Plan the whole trip</a></p>
+      </div>
     </div>
     <div class="tk-map ds-map" role="region" aria-label="The drive on the map"></div>
   </div>
 </section>
+<template id="ds-icons">{% for n in ['walk','bus','taxi','van','car'] %}<i data-i="{{ n }}">{{ icon(n) }}</i>{% endfor %}</template>
+<script type="application/json" id="ride-data">{{ null | rideData | jsonForHtml | safe }}</script>
 <script type="application/json" id="distance-data">{{ spots | jsonForHtml | safe }}</script>
 <section class="section section-sand" aria-labelledby="table-title"><div class="container container-wide">
   <h2 id="table-title">Every town to every town</h2>

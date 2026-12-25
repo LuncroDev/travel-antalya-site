@@ -6,7 +6,7 @@ test('homepage search, layout and mobile navigation',async({page,isMobile})=>{
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();
  await page.screenshot({path:test.info().outputPath('homepage.png'),fullPage:true});
  if(isMobile){const menu=page.getByRole('button',{name:'Menu',exact:true});await menu.click();await expect(menu).toHaveAttribute('aria-expanded','true');await page.keyboard.press('Escape');await expect(menu).toHaveAttribute('aria-expanded','false');await menu.click();await menu.click();await expect(menu).toHaveAttribute('aria-expanded','false');}
- await page.getByRole('searchbox',{name:'Search places, hotels and events'}).fill('kaleici');await page.getByRole('button',{name:'Search',exact:true}).click();await expect(page.locator('#search-count')).not.toContainText('0 results');await expect(page.locator('[data-search-item]:visible').first()).toContainText(/Kaleiçi|Old Town/i);
+ await page.getByRole('searchbox',{name:'Search places, hotels and events'}).fill('kaleici');await page.getByRole('button',{name:'Search',exact:true}).click();await expect(page.locator('#search-count')).toHaveText(/^[1-9]\d* results/);await expect(page.locator('[data-search-item]:visible').first()).toContainText(/Kaleiçi|Old Town/i);
 });
 test('hotel filters, empty state, reset and query links',async({page})=>{
  await page.goto('/hotels/?q=Belek');await expect(page.locator('#hotel-search')).toHaveValue('Belek');expect(await page.locator('[data-hotel]:visible').count()).toBeGreaterThan(0);

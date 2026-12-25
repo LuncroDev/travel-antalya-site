@@ -11,7 +11,7 @@ const food = [
   { id: 'grill', label: 'Smoke & fire', icon: 'flame', title: 'Smoke, charcoal and fire', line: 'Ocakbaşı counters, spit-roasted cağ kebab and wood ovens.', photo: 'Halis Erzurum Cağ Kebap' },
   { id: 'datenight', label: 'Date night', icon: 'heart', title: 'Date-night tables', line: 'Low lights, good corners and somewhere to walk afterwards.', photo: 'Çi Neo Cucina, Kaş' },
   { id: 'local', label: 'Eat like a local', icon: 'pot', title: 'Where locals actually eat', line: 'Piyaz, şiş köfte, slow stews and places that care more about lunch than looks.', photo: 'Şişçi İbo' },
-  { id: 'breakfast', label: 'Slow breakfast', icon: 'cup', title: 'Slow Turkish breakfasts', line: 'A table you can’t see for plates, and tea that keeps coming.', photo: 'Avlu, Kalkan' },
+  { id: 'breakfast', label: 'Slow breakfast', icon: 'cup', title: 'Slow Turkish breakfasts', line: 'A table you can’t see for plates, and tea that keeps coming.', photo: 'Zula, Side' },
   { id: 'garden', label: 'Garden & courtyard', icon: 'tree', title: 'Gardens and hidden courtyards', line: 'Vines, orange trees and stone walls instead of traffic.', photo: 'Ehl-i Keyf Meyhane, Kaş' },
   { id: 'fish', label: 'Catch of the day', icon: 'fish', title: 'Catch of the day', line: 'Pick it from the ice, ask the price by weight, wait for the grill.', photo: 'Etna Fish House, Kaş' },
   { id: 'special', label: 'Make it special', icon: 'award', title: 'Dinners worth dressing up for', line: 'Tasting menus, chef’s tables and the big birthday.', photo: 'The Rabbit Hole, Beycik' },

@@ -1,11 +1,12 @@
 ---
 layout: base.njk
 pageTitle: "Antalya Trip Planner: Free Itinerary on a Map"
-pageDescription: "Tell us your days, dates and what you like, and get a day-by-day Antalya itinerary on a map with drive times, lunch stops and events. Free, no sign-up."
+pageDescription: "Get a day-by-day Antalya itinerary on a map, from your hotel door: bus, taxi, VIP or rental car for every trip, with prices, lunch and dinner. Free, no sign-up."
 permalink: /trip-planner/index.html
 ogImage: /images/editorial/kaleici-marina.jpg
 bodyClass: tool-page
-tools_js: [ta-core, ta-mapkit, planner]
+tools_js: [ta-core, ta-rides, ta-guide, ta-mapkit, planner]
+tools_css: planner
 schema:
   "@context": https://schema.org
   "@graph":
@@ -25,7 +26,7 @@ schema:
 {% from 'ui.njk' import icon, pic, wave, sectionHead %}
 {% set hero = editorialPhotos | photoById('commons-antalya-varyant') %}
 <div data-planner data-ai="{{ 'on' if features.aiPlanner else 'off' }}">
-<form action="/trip-planner/" method="get">
+<form id="pl-form" action="/trip-planner/" method="get">
   <section class="tool-hero">
     <div class="tool-hero-media">{{ pic(hero.src, hero.alt, '100vw', true, hero.width, hero.height) }}{{ wave('var(--bg)') }}</div>
     <div class="container tool-hero-copy">
@@ -42,34 +43,44 @@ schema:
         <button type="button" data-say="3 days in Kaleiçi as a couple, old streets, ruins and one beach">Couple’s long weekend</button>
         <button type="button" data-say="5 days in Side with kids, beaches and easy days">Side with kids</button>
         <button type="button" data-say="7 day road trip west in September, beaches and nature">Coast road trip</button>
-        <button type="button" data-say="2 days in Antalya in winter without a car, museums and old streets">Winter, no car</button>
+        <button type="button" data-say="2 days in Antalya in winter by bus and tram, museums and old streets">Winter by tram</button>
       </div>
     </div>
   </section>
   <section class="pl-set" aria-label="Trip settings">
-    <div class="container pl-set-grid">
-      <div class="f"><span class="f-l" id="l-days">Days</span><div class="step" role="group" aria-labelledby="l-days"><button type="button" data-step="-1" aria-label="One day less">−</button><output class="pl-days-n" aria-live="polite">3</output><button type="button" data-step="1" aria-label="One day more">+</button><input type="hidden" name="days" value="3"></div></div>
-      <div class="f"><label class="f-l" for="p-base">Sleeping in</label><select id="p-base" name="base">{% for b in tools.bases %}<option value="{{ b.id }}">{{ b.name }}</option>{% endfor %}<optgroup label="Keep moving">{% for b in tools.roadtrips %}<option value="{{ b.id }}">{{ b.name }}</option>{% endfor %}</optgroup></select></div>
-      <div class="f"><label class="f-l" for="p-month">Month</label><select id="p-month" name="month">{% for m in tools.months %}<option value="{{ loop.index }}">{{ m }}</option>{% endfor %}</select></div>
-      <div class="f"><label class="f-l" for="p-date">First day, if you know it</label><input id="p-date" type="date" name="date"></div>
-      <div class="f"><label class="f-l" for="p-pace">Pace</label><select id="p-pace" name="pace"><option value="easy">Easy</option><option value="steady" selected>Steady</option><option value="full">See it all</option></select></div>
-      <fieldset class="f f-wide"><legend class="f-l">Who’s going</legend><div class="seg">{% for w in [['couple','Couple'],['family','Family'],['friends','Friends'],['solo','Solo']] %}<label><input type="radio" name="who" value="{{ w[0] }}"{% if loop.first %} checked{% endif %}><span>{{ w[1] }}</span></label>{% endfor %}</div></fieldset>
-      <fieldset class="f f-wide"><legend class="f-l">More of this, please</legend><div class="picks">{% for l in tools.interests %}<label><input type="checkbox" name="likes" value="{{ l.id }}"><span>{{ l.name }}</span></label>{% endfor %}</div></fieldset>
-      <div class="f"><label class="switch"><input type="checkbox" name="car" checked><span></span>We’ll have a car</label></div>
+    <div class="container set-grid">
+      <div class="f set-days"><span class="f-l f-i" id="l-days">{{ icon('calendar') }}Days</span><div class="step" role="group" aria-labelledby="l-days"><button type="button" data-step="-1" aria-label="One day less">−</button><output id="pl-days" aria-live="polite">3</output><button type="button" data-step="1" aria-label="One day more">+</button></div></div>
+      <div class="f set-bed combo"><label class="f-l f-i" for="pl-hotel">{{ icon('bed') }}Your hotel or area</label><input id="pl-hotel" type="text" role="combobox" aria-expanded="false" aria-controls="pl-hotels" aria-autocomplete="list" aria-describedby="pl-hotel-err" autocomplete="off" spellcheck="false" value="Kaleiçi &amp; city centre"><ul id="pl-hotels" role="listbox" aria-label="Hotels and areas" hidden></ul><p id="pl-hotel-err" role="alert" hidden></p></div>
+      <div class="f"><label class="f-l f-i" for="pl-date">{{ icon('sun') }}First day</label><input id="pl-date" type="date"></div>
+      <div class="f set-air"><label class="f-l f-i" for="pl-air">{{ icon('plane') }}Arriving</label><select id="pl-air"><option value="AYT">Antalya Airport</option><option value="GZP">Gazipaşa Airport</option><option value="none">Already here</option></select></div>
+      <div class="f set-land" id="pl-land-f"><label class="f-l f-i" for="pl-land">{{ icon('clock') }}Landing at</label><input id="pl-land" type="time" step="900" value="11:00"></div>
+      <fieldset class="f set-who"><legend class="f-l">Who’s going</legend><div class="tiles">{% for w in [['couple','Couple','heart'],['family','Family','family'],['friends','Friends','users'],['solo','Solo','user']] %}<label><input type="radio" name="who" value="{{ w[0] }}"{% if loop.first %} checked{% endif %}><span>{{ icon(w[2]) }}<b>{{ w[1] }}</b></span></label>{% endfor %}</div></fieldset>
+      <fieldset class="f set-ride"><legend class="f-l">How you’ll get around</legend><div class="tiles">{% for w in [['smart','Best mix','sparkle'],['local','Bus, dolmuş','bus'],['taxi','Taxi','taxi'],['vip','VIP driver','van'],['car','Rental car','car']] %}<label><input type="radio" name="ride" value="{{ w[0] }}"{% if loop.first %} checked{% endif %}><span>{{ icon(w[2]) }}<b>{{ w[1] }}</b></span></label>{% endfor %}</div></fieldset>
+      <fieldset class="f set-likes"><legend class="f-l">More of this, please</legend><div class="picks picks-i">{% set li = { beach: 'waves', history: 'landmark', nature: 'mountain', adventure: 'compass', oldtown: 'house', family: 'family', museum: 'picture' } %}{% for l in tools.interests %}<label><input type="checkbox" name="likes" value="{{ l.id }}"{% if l.id == 'history' %} checked{% endif %}><span>{{ icon(li[l.id] or 'star') }}{{ l.name }}</span></label>{% endfor %}</div></fieldset>
+      <div class="f set-more"><span class="f-l">Food, evenings and pace</span><button type="button" data-open="prefs:">{{ icon('food') }}<span id="pl-pref-now">Breakfast at the hotel</span>{{ icon('chevron-right', 'go') }}</button></div>
     </div>
   </section>
 </form>
-<p class="container pl-said" role="status" hidden></p>
-<section class="pl-board" aria-label="Your plan" hidden>
+<p class="container pl-said" id="pl-said" role="status" hidden></p>
+<section class="pl-board" id="pl-board" aria-label="Your plan" hidden>
   <div class="container container-wide pl-cols">
     <div class="pl-main">
-      <div class="pl-top"><div class="pl-head"></div><div class="pl-tools"><button type="button" class="btn btn-sm" data-plan="share">Share plan</button><button type="button" class="btn btn-sm btn-outline" data-plan="again">Different ideas</button><button type="button" class="btn btn-sm btn-outline" data-plan="print">Print or PDF</button></div></div>
-      <div class="pl-days"></div>
-      <p class="pl-fine">Drive times are estimates without heavy traffic, and the lines on the map are a sketch, not directions. Opening hours change by season, so check each place before you set off. Your plan lives in the page address, and nothing is stored on our side.</p>
+      <div class="pl-head"><h2 id="pl-ttl" tabindex="-1">Your plan</h2><p id="pl-meta"></p></div>
+      <div class="pl-tools"><button type="button" class="btn btn-sm" data-plan="share">{{ icon('share') }}Share plan</button><button type="button" class="btn btn-sm btn-outline" data-open="around:">{{ icon('wallet') }}Compare rides</button><button type="button" class="btn btn-sm btn-outline" data-plan="again">{{ icon('shuffle') }}Different ideas</button><button type="button" class="btn btn-sm btn-outline pl-ic" data-plan="copy" aria-label="Copy the plan as text" title="Copy as text">{{ icon('copy') }}</button><button type="button" class="btn btn-sm btn-outline pl-ic" data-plan="print" aria-label="Print or save as PDF" title="Print or PDF">{{ icon('print') }}</button></div>
+      <div id="pl-notes"></div>
+      <div class="dt" id="pl-tabs" role="tablist" aria-label="Days"></div>
+      <div id="pl-day" role="tabpanel"><div class="dh" id="pl-dayh"></div><ol class="pl-stops" id="pl-list"></ol><div class="pl-foot" id="pl-foot"></div></div>
+      <p class="pl-fine">Times and taxi sums are estimates without heavy traffic, and the lines on the map are a sketch, not directions. Restaurants aren’t pinned. Hours change by season, so check each place before you set off. Your plan lives in the page address, and nothing is stored on our side.</p>
     </div>
-    <div class="pl-side"><div class="tk-map pl-map" role="region" aria-label="Your plan on the map"></div></div>
+    <div class="pl-side"><div class="tk-map pl-map" role="region" aria-label="Your day on the map"></div></div>
   </div>
 </section>
+<div class="pl-print container" id="pl-print"></div>
+<dialog id="pl-sheet" aria-labelledby="pl-stitle">
+  <div class="sh"><button type="button" class="pl-link" id="pl-sback" hidden>Back</button><h2 id="pl-stitle" tabindex="-1">Details</h2><button type="button" class="icon-btn" data-close aria-label="Close">{{ icon('close') }}</button></div>
+  <div id="pl-sbody"></div><div id="pl-sfoot" hidden></div>
+</dialog>
+<template id="pl-icons">{% for n in ['walk','bus','taxi','van','car','sparkle','plane','bed','food','coffee','moon','music','ticket','pin','sun','key','rain','plus','fish','flame','house','leaf','pizza','soup','star','chevron-right'] %}<i data-i="{{ n }}">{{ icon(n) }}</i>{% endfor %}</template>
 </div>
 
 <section class="section section-sand" aria-labelledby="ready-title">
@@ -96,7 +107,8 @@ schema:
   <h2 id="faq-title">Good to know</h2>
   <div class="faq-list">
     <details><summary>How many days do you need in Antalya?</summary><p>Three days cover the old town, the city beaches and one big ruin such as Perge or Aspendos. With five you can add the mountains or the Olympos coast. For Kaş or Alanya, give yourself a week and change hotels once.</p></details>
-    <details><summary>Do I need a car?</summary><p>Not in the city. The tram and buses reach the airport, Konyaaltı and Lara. For Termessos, the Olympos coast or the beaches around Kaş, a car saves hours. Turn the car switch off and the plan stays closer to where you sleep.</p></details>
+    <details><summary>Do I need a car?</summary><p>Not in the city. The tram and buses reach the airport, Konyaaltı and Lara. For Termessos, the Olympos coast or the beaches around Kaş, a car saves hours. Pick “Bus, dolmuş” above and the plan stays closer to where you sleep. Pick “Rental car” to see what a small car costs next to taxis.</p></details>
+    <details><summary>Where do the ride prices come from?</summary><p>Bus and minibus fares are the regulated ones, taxi sums follow the meter rates reported in March 2026, and VIP and rental prices are typical figures from several operators, checked in December 2026. They are a guide, not an offer. A paid link or a sponsor, if there is one, always carries the word “Ad” and never changes the plan.</p></details>
     <details><summary>Who picks the places?</summary><p>Every stop is a page in our own guide, checked against official sources. The planner groups places that sit near each other, skips the ones that are closed or out of season, and never takes payment to include a stop.</p></details>
   </div>
 </div></section>

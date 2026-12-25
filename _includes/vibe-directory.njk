@@ -4,7 +4,7 @@
 {% from 'vibe-card.njk' import vibeCard %}
 {% set mixed = dirItems | mixOrder(dirKind, editorialPhotos, buildDate) %}
 <div class="vibe-dir" data-vibe-dir data-one="{{ dirOne }}" data-plural="{{ dirPlural }}" data-title="{{ dirDefault }}" data-line="{{ dirDefaultLine }}">
-  <form class="vibe-bar" id="{{ dirId }}-filters" hidden aria-label="Find {{ dirPlural }}">
+  <form class="vibe-bar{% if not dirTypes %} one-select{% endif %}" id="{{ dirId }}-filters" hidden aria-label="Find {{ dirPlural }}">
     <div class="search-pill">{{ icon('search') }}<label class="sr-only" for="{{ dirId }}-search">Search {{ dirPlural }}</label><input type="search" id="{{ dirId }}-search" name="q" placeholder="{{ dirSearchHint }}" autocomplete="off"></div>
     <label class="vibe-select"><span class="sr-only">Area</span>{{ icon('pin') }}<select id="{{ dirId }}-area" name="area"><option value="">All areas</option>{% for area in dirItems | dirAreas(dirKind) %}<option value="{{ area | escape }}">{{ area }}</option>{% endfor %}</select></label>
     {% if dirTypes %}<label class="vibe-select"><span class="sr-only">Style</span>{{ icon('bed') }}<select id="{{ dirId }}-type" name="type"><option value="">All styles</option>{% for type in dirTypes %}<option value="{{ type | escape }}">{{ type }}</option>{% endfor %}</select></label>{% endif %}
@@ -19,7 +19,7 @@
       <li><a class="vibe-tile" href="/{{ dirPath }}/?vibe={{ v.id }}#{{ dirId }}-list" data-vibe="{{ v.id }}" data-label="{{ v.label | escape }}" data-title="{{ v.title | escape }}" data-line="{{ v.line | escape }}">
         <img src="/images/vibes/{{ dirKind }}-{{ v.id }}.webp" alt="" width="420" height="560" {% if loop.index > 6 %}loading="lazy" {% endif %}decoding="async">
         <span class="vibe-tile-icon">{{ v.icon | vibeIcon | safe }}</span>
-        <span class="vibe-tile-text"><strong>{{ v.label }}</strong><small>{{ dirItems | vibeCount(v.id) }} places</small></span>
+        <span class="vibe-tile-text"><strong>{{ v.label }}</strong><small>{{ dirItems | vibeCount(v.id) }} {{ dirPlural }}</small></span>
       </a></li>
       {% endfor %}
     </ul>

@@ -24,7 +24,7 @@ michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (c
 vibes: ["bars", "sunset", "breakfast"]
 vibe_line: "Daybeds by day, a DJ when the sun drops."
 ---
-Roxy Beach Lounge, also called Roxy Beach Club, sits right on the Konyaaltı shore, on Beach No. 5 of the city's seafront park. By day it's loungers and lunch. Towards evening the lights come on along the water and a DJ takes over. We read its website on 25 December 2026. The footer says © 2026.
+Roxy Beach Lounge, also called Roxy Beach Club, sits right on the Konyaaltı shore, on Beach No. 5 of the city's seafront park. By day it's loungers and lunch. Towards evening the lights come on along the water and a DJ takes over. We read its website on 25 December 2026.
 
 ## Pick your spot on the shore
 

@@ -42,7 +42,7 @@ photos_official:
     credit: "hawaiirestaurantbar.com"
     source: "https://hawaiirestaurantbar.com/"
 photo_source: "https://hawaiirestaurantbar.com/"
-vibes: ["bars", "family", "music", "grill"]
+vibes: ["music", "bars", "family", "grill"]
 vibe_line: "Steaks, nightly karaoke and a kids’ play area."
 ---
 Hawaii Restaurant & Bar is a restaurant, sports bar and karaoke venue in Side, on 512. Sokak in Manavgat district. We read its official website on 2 December 2026. The footer reads © 2026, and the blog carries posts dated July and November 2026. The site says it has served guests since 2000, and its blog places it in Side's old town.

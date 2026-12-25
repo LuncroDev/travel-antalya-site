@@ -1,0 +1,22 @@
+{
+  "checked": "24 December 2026",
+  "eur": 55.2,
+  "city": { "card": 42, "bank": 50 },
+  "taxi": { "centre": { "open": 40, "km": 50, "min": 200 }, "outer": { "open": 60, "km": 70, "min": 250 } },
+  "link": {
+    "antalya-kemer": 170, "antalya-serik": 170, "antalya-manavgat": 295, "antalya-kumluca": 295, "antalya-finike": 350, "antalya-demre": 410, "antalya-alanya": 410, "antalya-kas": 485, "antalya-gazipasa": 485, "antalya-elmali": 320,
+    "manavgat-serik": 170, "alanya-manavgat": 235, "alanya-serik": 270, "alanya-gazipasa": 180, "gazipasa-serik": 335, "kemer-kumluca": 205, "finike-kemer": 270, "demre-kemer": 300, "kas-kemer": 410,
+    "finike-kumluca": 65, "demre-kumluca": 145, "kas-kumluca": 240, "demre-finike": 100, "finike-kas": 205, "demre-kas": 140, "elmali-finike": 230, "elmali-kumluca": 270
+  },
+  "sideHop": 60,
+  "hop": 60,
+  "vip": { "city": [35, 50], "konyaalti": [35, 50], "lara": [35, 50], "belek": [35, 60], "kemer": [45, 65], "side": [45, 80], "alanya": [65, 120], "kas": [190, 190], "kalkan": [195, 195] },
+  "driverDay": [170, 300],
+  "rental": {
+    "checked": "25 December 2026",
+    "perDay": [[20, 31], [20, 31], [20, 31], [24, 41], [24, 41], [28, 39], [34, 49], [34, 49], [29, 41], [29, 41], [20, 31], [20, 31]],
+    "deposit": [300, 400],
+    "age": 21,
+    "ageBigger": 25
+  }
+}

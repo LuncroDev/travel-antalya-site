@@ -192,10 +192,10 @@ The wording for `/de/health/` and `/ru/health/` lives in `lib/health-i18n/de.js`
 
 Text and facts live in `_data/guides.js`. Change them there, move `checked` to the day you opened the sources, and keep the matching blog posts in step (airport transfers, tram, AntalyaKart, terminals, accessible beaches, winter long stay).
 
-- **Airport:** drive times come from `js/ta-core.js`. Taxi sums are worked out from `TARIFF`, so a new council tariff is one edit. Bus and tram routes come from the city's timetable form; times from anywhere else are called unofficial.
+- **Airport:** drive times come from `js/ta-core.js`. Taxi sums are worked out from the tariff in `_data/fares.json` (shared with the planner), so a new council tariff is one edit. Bus and tram routes come from the city's timetable form; times from anywhere else are called unofficial.
 - **Accessibility:** only what the venue or an authority says, in its own words. Nothing published means we write that. Never infer that a place is accessible or isn't. Beaches use the ticks on TÜRÇEV's pages.
 - **Long stay:** visa, residence and tax lines need an official source. No legal advice, no fees that change yearly. The day counter in `js/stay-days.js` has its own tests.
 
 ## Booking links and holiday homes
 
-Hotel partner links and `/holiday-homes/` have their own rules in `docs/booking-links.md`. The daily run does not touch `_data/hotelBooking.json`, `_data/bookingPartner.js` or `_data/homes.js`. For a new hotel, leave `booking_url` empty.
+Paid links and sponsors in the planner: `docs/partner-links.md`. Hotel partner links and `/holiday-homes/` have their own rules in `docs/booking-links.md`. The daily run does not touch `_data/hotelBooking.json`, `_data/bookingPartner.js`, `_data/partners.js`, `_data/fares.json` or `_data/homes.js`. For a new hotel, leave `booking_url` empty.

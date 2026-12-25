@@ -8,17 +8,44 @@ test.beforeEach(async ({ page }) => {
 const noOverflow = page => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 
 test('trip planner turns a sentence into days that can be changed and shared', async ({ page }) => {
+  const errors = []; page.on('pageerror', e => errors.push(e.message));
   await page.goto('/trip-planner/');
-  await page.getByLabel('Tell us about your trip').fill('4 days in June with kids in Side, beaches');
+  await page.getByLabel('Tell us about your trip').fill('4 days in June with kids in Side, beaches, landing at 14:30');
   await page.getByRole('button', { name: 'Build my plan' }).click();
-  await expect(page.locator('.pl-day')).toHaveCount(4);
-  await expect(page.locator('.pl-said')).toContainText('staying in Side');
-  const before = await page.locator('.pl-stop').count();
-  await page.locator('.pl-stop [data-act="del"]').first().click();
-  await expect(page.locator('.pl-stop')).toHaveCount(before - 1);
-  const url = page.url(); expect(url).toContain('base=side');
-  await page.goto(url); await expect(page.locator('.pl-stop')).toHaveCount(before - 1);
+  await expect(page.getByRole('tab')).toHaveCount(4);
+  await expect(page.locator('.pl-said')).toContainText('staying in Side'); await expect(page.locator('.pl-said')).toContainText('landing at 14:30');
+  await expect(page.locator('#pl-list')).toContainText('14:30');
+  await page.getByRole('tab').nth(3).click();
+  const stops = page.locator('#pl-list [data-stop]'), first = (await stops.first().getAttribute('data-stop')).split(' ')[0], had = await page.evaluate(() => new URL(location.href).searchParams.get('p'));
+  await page.locator('#pl-list [data-stop] .pl-stop-card').first().click(); if (await page.locator('#pl-sheet .mini').count()) await page.locator('#pl-sheet .row').first().click();
+  await page.locator('#pl-sheet [data-del]').click();
+  await expect.poll(() => page.url()).not.toContain('p=' + had); expect(page.url()).toContain('base=side'); expect(page.url().split('p=')[1]).not.toContain(first);
+  const url = page.url(), text = await page.locator('#pl-list').innerText();
+  await page.goto(url); await page.getByRole('tab').nth(3).click(); await expect.poll(() => page.locator('#pl-list').innerText()).toBe(text);
+  expect(await noOverflow(page)).toBeLessThanOrEqual(0); expect(errors).toEqual([]);
+});
+test('every ride offers bus, taxi, driver and rental car, and the choice survives sharing', async ({ page }) => {
+  await page.goto('/trip-planner/'); const leg = page.locator('[data-leg="0.0"]');
+  await expect(leg.getByRole('button', { name: /^(Bus|Taxi|VIP|Rental)/ })).toHaveCount(4);
+  await leg.getByRole('button', { name: /^VIP driver/ }).click(); await expect(leg).toContainText('with a VIP driver'); await expect(leg).toContainText('€');
+  expect(page.url()).toContain('r=0.0_vip'); await page.goto(page.url()); await expect(leg).toContainText('with a VIP driver');
+  await page.getByRole('radio', { name: 'Rental car' }).check(); await expect(page.locator('#pl-meta')).toContainText('small rental car'); await expect(page.locator('#pl-list')).toContainText('Pick up the rental car');
+  await page.getByRole('button', { name: 'Before you rent' }).first().click(); await expect(page.locator('#pl-sheet')).toContainText('Deposit'); await page.getByRole('button', { name: 'Close' }).click();
+  await page.getByRole('button', { name: 'Compare rides' }).click(); await expect(page.locator('#pl-sheet [role=radio]')).toHaveCount(5);
+  await expect(page.locator('.ad')).toHaveCount(0); // nothing paid shows until _data/partners.js is filled in
   expect(await noOverflow(page)).toBeLessThanOrEqual(0);
+});
+test('the plan map shows the day, its stops and the bed', async ({ page }) => {
+  await page.goto('/trip-planner/?days=2&base=side&p=side-ancient-city.manavgat-waterfall~aspendos-theatre'); await page.locator('.pl-map').scrollIntoViewIfNeeded();
+  await expect.poll(() => page.evaluate(() => { const m = document.querySelector('.pl-map').taMap; return !!(m && m.getLayer('ta-route')); }), { timeout: 15000 }).toBe(true);
+  await expect(page.locator('.pl-map .tk-pin').first()).toBeVisible(); await expect(page.locator('.pl-map .tk-base')).toContainText('Side');
+  const pins = await page.locator('.pl-map .tk-pin').count(); await page.getByRole('tab').nth(1).click(); await expect(page.locator('.pl-map .tk-pin[aria-label*="Aspendos"]')).toBeVisible(); expect(pins).toBeGreaterThan(1);
+});
+test('older plan links, road trips and hotels still open', async ({ page }) => {
+  await page.goto('/trip-planner/?days=2&base=side&month=6&who=family&likes=beach&car=0&p=side-ancient-city.manavgat-waterfall~aspendos-theatre');
+  await expect(page.getByRole('tab')).toHaveCount(2); await expect(page.locator('#pl-list')).toContainText('Manavgat'); await expect(page.getByRole('radio', { name: 'Bus, dolmuş' })).toBeChecked();
+  await page.goto('/trip-planner/?days=7&base=west&month=9'); await expect(page.locator('#pl-ttl')).toHaveText('7 days on the road'); await expect(page.getByRole('radio', { name: 'Rental car' })).toBeChecked();
+  await page.goto('/trip-planner/'); await page.getByLabel('Your hotel or area').fill('akra kemer'); await page.locator('#pl-hotels [data-id]').first().click(); await expect(page.locator('#pl-ttl')).toContainText('from Akra Kemer');
 });
 test('map explorer filters by drive time and sends saved places to the planner', async ({ page }) => {
   await page.goto('/map/');
@@ -40,7 +67,7 @@ test('beach finder, area finder and distances give an answer', async ({ page }) 
   for (const pick of ['golf', 'friends', 'resort', 'show', 'transfer', 'near']) await page.locator(`[data-pick="${pick}"]`).click();
   await expect(page.locator('.sf-result h2')).toHaveText('Belek');
   expect(await noOverflow(page)).toBeLessThanOrEqual(0);
-  await page.goto('/distances/?from=city&to=kas'); await expect(page.locator('.ds-out')).toContainText('187 km');
+  await page.goto('/distances/?from=city&to=kas'); await expect(page.locator('.ds-out')).toContainText('187 km'); await expect(page.locator('.ds-ways li')).toHaveCount(4); await expect(page.locator('.ds-ways')).toContainText('₺485');
   expect(await noOverflow(page)).toBeLessThanOrEqual(0);
 });
 test('tool pages still show their content without scripts', async ({ browser }) => {
@@ -54,7 +81,7 @@ test('tool pages still show their content without scripts', async ({ browser }) 
 test('the distance line is drawn even while map tiles are still loading', async ({ page }) => {
   await page.route('**/styles/liberty', r => r.fulfill({ json: { version: 8, sources: { slow: { type: 'vector', url: 'https://tiles.openfreemap.org/never' } }, layers: [{ id: 'background', type: 'background' }, { id: 'l', type: 'line', source: 'slow', 'source-layer': 'x' }] } }));
   await page.route('**/never', () => {});
-  await page.goto('/distances/?from=side&to=kas');
+  await page.goto('/distances/?from=side&to=kas'); await page.locator('.ds-map').scrollIntoViewIfNeeded(); // below the ride options on a phone
   await expect.poll(() => page.evaluate(() => { const m = document.querySelector('.ds-map').taMap; return !!(m && m.getLayer('ta-route')); }), { timeout: 15000 }).toBe(true);
 });
 

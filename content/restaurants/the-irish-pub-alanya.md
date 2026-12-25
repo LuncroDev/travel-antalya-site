@@ -22,7 +22,7 @@ michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (c
 vibes: ["bars", "music"]
 vibe_line: "Dark wood, live bands and the match on screen."
 ---
-The Irish Pub Alanya is the place to know when you want a band and a proper indoor room instead of a beach terrace. It belongs to the local Sunpark Hotels group and sits on the ground floor of the main building of the ananea Kleopatra Beach hotel. We read the group's pages on 25 December 2026. The site's footer is dated 2026.
+The Irish Pub Alanya is the place to know when you want a band and a proper indoor room instead of a beach terrace. It belongs to the local Sunpark Hotels group and sits on the ground floor of the main building of the ananea Kleopatra Beach hotel. We read the group's pages on 25 December 2026.
 
 ## Two bands on the weekly board
 
