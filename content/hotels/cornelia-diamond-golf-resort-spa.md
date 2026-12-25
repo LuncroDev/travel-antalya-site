@@ -36,6 +36,7 @@ photos_official:
   - src: "/images/uploads/venue-cornelia-diamond-golf-resort-spa-p01.webp"
   - src: "/images/uploads/venue-cornelia-diamond-golf-resort-spa-p02.webp"
 photo_source: "https://corneliaresort.com/EN/Cornelia-Diamond-Luxury-Golf-Resort-Spa-Hotel-Belek-Antalya"
+vibes: ["golf", "spa", "lux", "winter"]
 ---
 Cornelia Diamond Golf Resort & Spa is the beach resort of Cornelia Resort & Spa Hotels in İskele, on the Belek coast. Its board is called Diamond All Inclusive, and its neighbour is the Cornelia Golf Club, a 27-hole course designed by Sir Nick Faldo. We read the hotel's official English pages and its guest concept PDF on 21 December 2026.
 

@@ -47,6 +47,7 @@ photos_official:
     credit: "carrubahotel.com"
     source: "https://carrubahotel.com/app/files/9215_6225_7252-1beyazgenel.jpg"
 photo_source: "https://carrubahotel.com/en"
+vibes: ["small", "nature", "views"]
 ---
 Carruba Boutique Hotel is a small hotel in Kaş named after a carob tree. The hotel says the tree at its entrance is about 250 years old, and that the owners' family once gathered its pods in the garden to make carob molasses. *Carruba* is Italian for carob. The hotel's own site places the start of its story there.
 

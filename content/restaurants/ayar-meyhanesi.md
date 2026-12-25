@@ -20,8 +20,8 @@ michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (c
 seo_title: "Ayar Meyhanesi Kaleiçi: Fish, Meze and Booking"
 seo_description: "Ayar Meyhanesi on Hesapçı Sokak, Kaleiçi: a fish and meze meyhane since 2017. Dishes to try, how a meyhane night works, booking and what to check."
 photos_official:
-  - src: "/images/uploads/venue-ayar-meyhanesi-p01.webp"
   - src: "/images/uploads/venue-ayar-meyhanesi-p02.webp"
+  - src: "/images/uploads/venue-ayar-meyhanesi-p01.webp"
   - src: "https://www.ayarmeyhanesi.com/images/about-main.jpg"
   - src: "https://www.ayarmeyhanesi.com/images/about-inset.jpg"
   - src: "https://www.ayarmeyhanesi.com/images/oduller_1.jpg"
@@ -37,6 +37,8 @@ photos_official:
     credit: "antalya-direkt.de"
     source: "https://www.antalya-direkt.de/media/b7/ba/14/1734007790/Meyhanesi_007.jpg"
 photo_source: "https://www.ayarmeyhanesi.com/en"
+vibes: ["meyhane", "fish"]
+vibe_line: "Fish, cold meze and a long night on Hesapçı Sokak."
 ---
 Ayar Meyhanesi is the old town's fish-and-meze house: a corner building with red awnings on Hesapçı Sokak, the lane that runs through [Kaleiçi](/things-to-do/kaleici-old-town/) from [Hadrian's Gate](/things-to-do/gate-of-hadrian/) towards Hıdırlık Tower. It has served here since 2017. Come for a long table of cold meze, fried calamari and a grilled fish, not for a quick bite. We read Ayar's own pages and a Turkish food site's November 2026 list of Antalya fish restaurants on 12 December 2026.
 

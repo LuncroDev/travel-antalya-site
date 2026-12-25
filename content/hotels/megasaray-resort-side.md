@@ -45,6 +45,7 @@ photos_official:
     alt: "A twin room with two white beds, an orange leaf-print wall, a sofa, a TV and a balcony door looking out to trees and the sea"
     caption: "Standard Sea View room"
 photo_source: "https://www.megasarayhotels.com/megasaray-resort-side"
+vibes: ["kids", "fun"]
 ---
 Megasaray Resort Side is a five-star, all-inclusive family resort in the Titreyengöl area of Side, in Manavgat district. The group says the hotel was completely renovated in 2024, including its rooms, restaurants and beach area, and the adult aquapark was redesigned in 2025. It has 347 rooms. One page's summary says 346, but the main text, the group's About page and its home page all say 347. It is the Side sister of [Megasaray Westbeach Antalya](/hotels/megasaray-westbeach-antalya/) and [Megasaray Club Belek](/hotels/megasaray-club-belek/). The site carries a © 2026 footer.
 

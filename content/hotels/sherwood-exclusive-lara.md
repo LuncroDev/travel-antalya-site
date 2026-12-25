@@ -64,6 +64,7 @@ photos_official:
     credit: "sherwoodhotels.com.tr"
     source: "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-lara/"
 photo_source: "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-lara/"
+vibes: ["fun", "kids"]
 ---
 Sherwood Exclusive Lara is a family resort on the Kundu end of the Lara coast, with a long beach, a pier, an aquapark and two heated pools. We read Sherwood's own pages on 21 December 2026, two of them as stored copies from 11 and 17 December. We have not stayed here.
 

@@ -42,6 +42,7 @@ photos_official:
   - src: "https://www.maxxroyal.com/media/zofjwjmr/maxx-royal-kemer-yatak-odali-laguna.jpeg?width=448&height=224"
   - src: "https://www.maxxroyal.com/media/3crgj0my/maxx-royal-kemer-3-5-yatak-odali-villalar.jpeg?width=448&height=224"
 photo_source: "https://www.maxxroyal.com/Maxx-Royal-Kemer"
+vibes: ["lux", "beach", "fun"]
 ---
 Maxx Royal Kemer Resort sits on the shore at Kiriş, in the Kemer district, with three beaches, an aquapark and villas whose gardens open straight onto the beach. Maxx Royal names it a Leading Hotels of the World property, and unlike its Belek sister it has no golf. We read Maxx Royal's Kemer pages and Türkiye's Blue Flag register on 14 December 2026.
 

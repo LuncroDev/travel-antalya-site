@@ -33,6 +33,11 @@ faq:
   - q: "Is there a room for a family of four that is not a villa?"
     a: "Yes. The 26 m² Quad Standard Room sleeps four in a French bed and two twin beds, and the 52 m² Family Room and Kids Suite give more space. The Kids Suite has a double bed and a bunk bed."
 photos_official:
+  - src: "/images/uploads/venue-ic-hotels-green-palace-villas-r02.jpg"
+    alt: "Aerial view of linked blue pools with wooden pergola bridges among pine and palm trees, the hotel wing on the left and the sea on the horizon."
+    caption: "The pools from above"
+    credit: "ichotels.com.tr"
+    source: "https://www.ichotels.com.tr/media/onsb1euz/ic-hotels-green-palace-big-pools-galeri-2.jpg"
   - src: "/images/uploads/venue-ic-hotels-green-palace-villas-p01.webp"
   - src: "/images/uploads/venue-ic-hotels-green-palace-villas-p02.webp"
   - src: "https://www.ichotels.com.tr/media/4nmbhtqn/ic-hotels-green-palace-villas-konaklama-engelli-odasi-card.jpg"
@@ -42,17 +47,13 @@ photos_official:
     caption: "Aerial view of the resort"
     credit: "obilet.com"
     source: "https://www.obilet.com/otel/antalya-kundu-ic-hotels-green-palace-villas"
-  - src: "/images/uploads/venue-ic-hotels-green-palace-villas-r02.jpg"
-    alt: "Aerial view of linked blue pools with wooden pergola bridges among pine and palm trees, the hotel wing on the left and the sea on the horizon."
-    caption: "The pools from above"
-    credit: "ichotels.com.tr"
-    source: "https://www.ichotels.com.tr/media/onsb1euz/ic-hotels-green-palace-big-pools-galeri-2.jpg"
   - src: "/images/uploads/venue-ic-hotels-green-palace-villas-r03.jpg"
     alt: "Colourful children's water playground with pink and teal slides, candy-themed towers and fountains in a shallow pool, with sunloungers under trees."
     caption: "The children's splash pool"
     credit: "ichotels.com.tr"
     source: "https://www.ichotels.com.tr/media/mdol3d4m/ic-hotels-green-palace-aquapark-galeri-7.jpg"
 photo_source: "https://www.ichotels.com.tr/en/our-hotels/green-palace-villas/"
+vibes: ["kids", "fun", "lux"]
 ---
 Green Palace & Villas is the IC Hotels resort on the Kundu stretch of the Aksu coast, and its villa estate is what sets it apart from the group's other two properties. Alongside a conventional hotel wing there are eight villa types grouped around a lake, the beach and a Bali-style garden. The website does not state a board plan, so ask what your rate covers. We read the hotel's official English pages, including the contact, fact sheet and FAQ pages, on 21 December 2026.
 

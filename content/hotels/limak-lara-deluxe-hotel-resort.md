@@ -52,6 +52,7 @@ photos_official:
     credit: "limakhotels.com"
     source: "https://www.limakhotels.com/lara"
 photo_source: "https://www.limakhotels.com/lara"
+vibes: ["views", "winter", "beach"]
 ---
 Limak Lara Deluxe Hotel & Resort belongs to Limak Hotels, the hotel arm of Turkey's Limak group, and stands on the Lara to Kundu coast in Kemerağzı, east of Antalya city. Limak sells it as an all-inclusive family resort, and parts of its site call the plan ultra all-inclusive. We read the hotel's official English pages and the Limak group's page on the hotel on 21 December 2026.
 

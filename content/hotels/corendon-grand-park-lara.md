@@ -42,6 +42,7 @@ photos_official:
     alt: "A hotel room with a double bed in white linen, a grey upholstered wall, an abstract painting, a desk with a kettle and a wall-mounted TV"
     caption: "A Standard Room"
 photo_source: "https://www.corendonhotels.com.tr/corendon-grand-park-lara/en/beach-and-pools"
+vibes: ["kids", "beach", "winter"]
 ---
 Corendon Grand Park Lara is a large Ultra All Inclusive resort in Kemerağzı, in the Lara–Kundu hotel area. It opened in May 2013. We read its pages on Corendon's Turkish and international websites and its 2025–26 winter factsheet on 3 December 2026. The Turkish site's footer reads © 2026.
 

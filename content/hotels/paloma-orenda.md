@@ -42,6 +42,7 @@ photos_official:
   - src: "/images/uploads/venue-paloma-orenda-p02.webp"
   - src: "https://www.palomahotels.com/Content/imgUpload/12-20-2020-5-50-27-PM10-6-2020-1-19-55-pmorenda-index1.jpg"
 photo_source: "https://www.palomahotels.com/en/paloma-orenda"
+vibes: ["sport", "beach", "nature"]
 ---
 Paloma Orenda is the Paloma Hotels resort for families who like to keep moving, set in the Sorgun and Titreyengöl area of Manavgat, about 6 km from Side. The hotel calls itself a five-star resort with ultra all-inclusive hospitality. Its neighbour is the design-led Paloma Finesse, and the Palomaqua water park sits between the two. We read the hotel's official English pages and the Paloma group pages on 21 December 2026.
 

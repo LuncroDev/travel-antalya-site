@@ -51,6 +51,7 @@ photos_official:
     credit: "limakhotels.com"
     source: "https://www.limakhotels.com/limra"
 photo_source: "https://www.limakhotels.com/limra"
+vibes: ["winter", "kids"]
 ---
 Limak Limra Hotel & Resort is part of Limak Hotels, the tourism business of the Limak group, and stands in Kiriş in the Kemer district. It runs on an ultra all-inclusive plan and calls itself one of the largest family resorts around Kemer. We read the hotel's official pages on limakhotels.com and the Limak group's own profile of the resort on 21 December 2026.
 

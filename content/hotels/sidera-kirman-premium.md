@@ -29,8 +29,8 @@ faq:
   - q: "Does Sidera have a sandy beach?"
     a: "Kirman's pages describe the pier rather than a beach at Sidera, so we can't confirm the beach type. Ask the hotel if a sandy shore matters to you."
 photos_official:
-  - src: "/images/uploads/venue-sidera-kirman-premium-p01.webp"
   - src: "/images/uploads/venue-sidera-kirman-premium-p02.webp"
+  - src: "/images/uploads/venue-sidera-kirman-premium-p01.webp"
   - src: "https://www.kirmanpremium.com/image/icerik/676008ea60b59.jpg"
   - src: "/images/uploads/venue-sidera-kirman-premium-r01.jpg"
     alt: "Elevated view of the hotel's cream facade with arched balconies, domed corner towers and a landscaped entrance, with the sea and palm-lined coast behind."
@@ -43,6 +43,7 @@ photos_official:
     credit: "cdng.jollytur.com"
     source: "https://cdng.jollytur.com/files/cms/media/hotel/ecd5e384-2740-4e5e-8b11-a30350a16def-1024.jpg"
 photo_source: "https://www.kirmanpremium.com/sidera-kirman-premium"
+vibes: ["beach", "fun"]
 ---
 Sidera Kirman Premium is the Kirman Premium group's quieter, couples-leaning hotel in Okurcalar, on the Alanya coast, and the one with the biggest restaurant choice of the three Okurcalar properties. It runs on ultra all-inclusive and was renovated over the 2023/2024 winter. We read the hotel's official English page and the group's comparison, Okurcalar and FAQ pages on 21 December 2026.
 

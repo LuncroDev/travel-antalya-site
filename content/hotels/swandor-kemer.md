@@ -45,6 +45,7 @@ photos_official:
     alt: "An open-plan living and dining room with a curved beige sofa and a white dining table, with sliding doors onto a private pool, loungers and a lawn"
     caption: "An Executive Private Pool Suite"
 photo_source: "https://www.swandorhotels.com/swandor-kemer/experiences"
+vibes: ["fun", "beach"]
 ---
 Swandor Kemer (Swandor Hotels & Resorts Kemer) is an Ultra All Inclusive resort from the group behind [Swandor Topkapı Palace](/hotels/swandor-topkapi-palace/). On 4 December 2026 we read its pages on the group website, whose footer reads © 2026 Swandor Group. They give no room count, beach details, airport distance or season dates.
 

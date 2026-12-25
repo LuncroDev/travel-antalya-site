@@ -29,6 +29,8 @@ photos_official:
     alt: "A spread of plates on a brass tray: hummus, salads, a meat stew and rice topped with almonds"
     caption: "Mezes and mains to share"
 photo_source: "https://www.thelandoflegends.com/en/theme-park/restaurants/asil-restaurant"
+vibes: ["world", "grill"]
+vibe_line: "Red velvet, gold lamps and a Levantine feast."
 ---
 Asil is a Lebanese, Turkish and Moroccan restaurant in Kadriye, the resort strip next to Belek. [The Land of Legends](/blog/is-antalya-good-for-families-things-to-do-in-antalya-with-kids/) lists it among the restaurants on its Shopping Avenue, and Asil gives its address as Kadriye Mahallesi, Atatürk 3 Caddesi No. 1/11, Serik. It belongs to SWOT Hospitality, the group behind [NEMO](/restaurants/nemo-restaurant-lounge/) and [Piazzetta Italiana](/restaurants/piazzetta-italiana-belek/) on the same avenue. One thing to know: the website is shared with a sister Asil in Dubai, so stay on the Turkey pages. They carry a "© 2026" footer, and the Antalya menus are dated October 2026.
 

@@ -74,6 +74,7 @@ photos_official:
 photo_source: "https://beach.sueno.com.tr/en/anasayfa-en/"
 seo_title: "Sueno Hotels Beach Side, Sorgun: Family Resort Guide"
 seo_description: "Sueno Hotels Beach Side in Sorgun, Side: rooms and Lake Houses, à la carte dining, heated indoor pool, aquaparks, kids' club and 2027 concerts."
+vibes: ["kids", "fun", "winter"]
 ---
 Sueno Hotels Beach Side is a large all-inclusive resort on the sand at Sorgun, in Side, Manavgat district. Sueno says it opened on 10 June 2006, and with 761 rooms, two aquaparks and an evening funfair, it is built around families. It is separate from Sueno's two golf hotels in Belek. We read Sueno's own pages on 17 December 2026, two of them as stored copies from 5 December. We have not stayed here.
 

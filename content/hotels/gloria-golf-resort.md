@@ -46,6 +46,7 @@ photos_official:
     credit: "gloria.com.tr"
     source: "https://www.gloria.com.tr/en/hotels/gloria-golf-resort/"
 photo_source: "https://www.gloria.com.tr/en/hotels/gloria-golf-resort/"
+vibes: ["golf", "winter", "kids", "nature"]
 ---
 Gloria Golf Resort is the largest of the three Gloria hotels in Belek, and the busiest. It has 515 rooms and villas, the group's aquapark, its main kids' club and a conference centre. Its name is a little misleading. The hotel is on the coast, and [Gloria Golf Club](/golf/gloria-golf-club/) is about 2 km inland, so you'll take the shuttle to the first tee. We read the hotel pages, the 2026 concept sheet, the meetings brochure and the resort map on 11 December 2026.
 

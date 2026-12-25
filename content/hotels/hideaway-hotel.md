@@ -56,6 +56,7 @@ photos_official:
     credit: "hotelhideaway.com"
     source: "https://www.hotelhideaway.com/"
 photo_source: "https://www.hotelhideaway.com/"
+vibes: ["small", "views"]
 ---
 Hideaway Hotel is an independent, family-run hotel of 20 rooms in Kaş town, right next to the ancient theatre. Its sister properties are [Luna Kaş](/hotels/luna-hotel-kas/) and Payam Hotel. Breakfast is the main meal, served as an open buffet and included in most room rates, with dinner also on offer. We read the hotel's official English and Turkish pages on 21 December 2026.
 

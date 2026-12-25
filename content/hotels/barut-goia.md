@@ -32,6 +32,7 @@ photos_official:
     alt: "A bedroom with a blue patterned bed cover and a window, with a sliding door open to a living room with a grey corner sofa"
     caption: "A Two Bedroom Deluxe Suite, with the living room behind"
 photo_source: "https://barutgoia.com/en/stay"
+vibes: ["kids"]
 ---
 Barut Goia is an all-suite, all-inclusive hotel near Side. The smallest room here is 40 m² before you count the balcony, so a family of four isn't climbing over suitcases. It belongs to Barut Hotels, the group that also runs [Barut B Suites](/hotels/barut-b-suites/), [Barut Hemera](/hotels/barut-hemera/) and [Arum Barut Collection](/hotels/arum-barut-collection/). We read its website on 9 December 2026; the footer is © 2026, though the pool and restaurant pages reached us as October copies.
 

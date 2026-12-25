@@ -22,6 +22,8 @@ photos_official:
     credit: "menu.kaleicimeyhanesi.com"
     source: "https://menu.kaleicimeyhanesi.com/en"
 photo_source: "https://menu.kaleicimeyhanesi.com/en"
+vibes: ["meyhane", "grill"]
+vibe_line: "Thirty-three meze on Alanya’s harbour street."
 ---
 Kaleiçi Meyhanesi is a meyhane on İskele Caddesi, the harbour street below [Alanya Castle](/things-to-do/alanya-castle/), not to be confused with Antalya city's old town of the same name. A meyhane evening is built on cold mezes, a few hot starters and rakı, with a grill or a fish to finish, and this one publishes its full menu with prices. The digital menu we used carries a 2026 footer.
 

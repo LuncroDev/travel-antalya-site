@@ -38,6 +38,7 @@ photos_official:
     alt: "Main building and pool with a footbridge at Fame Residence Lara & Spa"
     caption: "Main building and pool"
 photo_source: "https://www.famehotels.com/fame-residence-lara-spa/"
+vibes: ["kids", "beach"]
 ---
 Fame Residence Lara & Spa is a 559-room all-inclusive resort on the beach east of Antalya, one of three Fame Residence hotels. It says it has been running since 2006. Its "Fame Style All Inclusive" concept for summer 2026 ran from 1 April to 31 October 2026, and the website footer carries a 2026 date.
 

@@ -23,12 +23,12 @@ seo_title: "Xanadu Resort Belek: Beach, Pools, Kids' Club"
 seo_description: "Xanadu Resort in Belek: all-inclusive, with 421 rooms, a 415 m Blue Flag beach, heated pools, the 5,500 m² Fancyland kids' club and seven restaurants."
 booking_note: "Fancyland runs seasonally and is replaced by a smaller Mini Club (ages 4–12) when closed, so families booking winter dates should ask which kids' club and pools will be open."
 photos_official:
-  - src: "/images/uploads/venue-xanadu-resort-belek-1.jpg"
-    alt: "Guests doing aqua aerobics in an outdoor pool at Xanadu Resort, with shaded sunbeds along the edge"
-    caption: "An outdoor pool during an activity session"
   - src: "/images/uploads/venue-xanadu-resort-belek-2.jpg"
     alt: "A group stretching on mats on the lawn under tall pine trees in the Xanadu Resort gardens"
     caption: "The pine gardens"
+  - src: "/images/uploads/venue-xanadu-resort-belek-1.jpg"
+    alt: "Guests doing aqua aerobics in an outdoor pool at Xanadu Resort, with shaded sunbeds along the edge"
+    caption: "An outdoor pool during an activity session"
   - src: "/images/uploads/venue-xanadu-resort-belek-3.jpg"
     alt: "Standard room at Xanadu Resort with a double bed, armchairs, a desk and a window onto the trees"
     caption: "A standard room"
@@ -53,6 +53,7 @@ photos_official:
     credit: "a.loveholidays.com"
     source: "https://a.loveholidays.com/hotels/7889/835dc61e4b8ab364cac51537cef25911d0f5776f.jpg"
 photo_source: "https://www.xanaduhotels.com.tr/en/xanadu-resort/activity"
+vibes: ["nature", "kids", "winter"]
 ---
 Xanadu Resort is a big all-inclusive hotel in Belek, which it sells as "High Class All Inclusive". It sits on 184,000 m² of land at Acısu Mevkii in the Belek tourism zone, beside the mouth of the Acısu stream. The hotel says it is celebrating 26 years of hospitality, and its news page already lists a festive programme from 24 December 2026 to 1 January 2027, so it is open over the holidays.
 

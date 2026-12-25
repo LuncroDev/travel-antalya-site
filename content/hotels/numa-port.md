@@ -21,12 +21,12 @@ seo_title: "Numa Port Alanya: Rooftop Pool and Rooms"
 seo_description: "Numa Port on Alanya's harbour street: a four-star hotel 150 m from Red Tower Beach, with a rooftop pool, a guests-only rooftop bar and breakfast to 11:00."
 booking_note: "Breakfast is the only meal included as far as the site shows. Ask whether the rooftop pool is the 'outdoor pool' with 09:00–18:00 hours in the guest guide, and whether parking costs extra."
 photos_official:
-  - src: "/images/uploads/venue-numa-port-1.jpg"
-    alt: "A balcony with cane armchairs and a glass railing, looking down over Alanya harbour, its breakwater and the coast towards the mountains"
-    caption: "The harbour view from a balcony"
   - src: "/images/uploads/venue-numa-port-2.jpg"
     alt: "Laid tables on a wooden rooftop deck beside an infinity pool, looking across the bay to Alanya's hills at sunset"
     caption: "Noa rooftop and the infinity pool"
+  - src: "/images/uploads/venue-numa-port-1.jpg"
+    alt: "A balcony with cane armchairs and a glass railing, looking down over Alanya harbour, its breakwater and the coast towards the mountains"
+    caption: "The harbour view from a balcony"
   - src: "/images/uploads/venue-numa-port-3.jpg"
     alt: "A double bed with a blue patterned runner, a desk and a glass door opening onto a balcony above the harbour"
     caption: "A Sea View Standard Room"
@@ -34,6 +34,7 @@ photos_official:
     alt: "A lounge under an ornate white ceiling, with curved leather sofas, mustard armchairs and a bar counter behind"
     caption: "The lobby lounge"
 photo_source: "https://numaport.com/photo-gallery/"
+vibes: ["city", "views"]
 ---
 Numa Port is a four-star hotel on İskele Caddesi, the harbour street of Alanya, a few minutes' walk from the [Red Tower](/things-to-do/alanya-red-tower-kizilkule/). It's the city-break member of the Numa family. The beach resorts are [Numa Bay Exclusive](/hotels/numa-bay-exclusive/) and [Numa Konaktepe](/hotels/numa-konaktepe/) further west, and Numa Club Side near Side. We read the hotel's website on 10 December 2026; its footer says © 2024–2026.
 

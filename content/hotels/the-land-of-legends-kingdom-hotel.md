@@ -49,6 +49,7 @@ photos_official:
     credit: "thelandoflegends.com"
     source: "https://www.thelandoflegends.com/en/hotels/kingdom-hotel"
 photo_source: "https://www.thelandoflegends.com/en/hotels/kingdom-hotel"
+vibes: ["fun", "kids"]
 ---
 Kingdom Hotel is The Land of Legends' own hotel at its theme park and shopping complex in Kadriye, in the Belek area. It runs on an All In Concept, and the park calls it Türkiye's first hotel designed for children. We read the hotel's official English pages on thelandoflegends.com on 21 December 2026.
 

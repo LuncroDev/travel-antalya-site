@@ -35,6 +35,7 @@ photos_official:
     alt: "A bright bedroom with a double and a single bed, a wooden headboard and a balcony with a table and chairs"
     caption: "A Standard Room"
 photo_source: "https://www.numakonaktepe.com/swimming-pools-and-beach/"
+vibes: ["beach"]
 ---
 Numa Konaktepe is a four-star all-inclusive hotel in Konaklı, on the coast west of Alanya. It's the straightforward choice in the Numa family: one buffet, plenty of pools and a beach on the other side of the road. Its bigger sister up the coast is [Numa Bay Exclusive](/hotels/numa-bay-exclusive/). We read the hotel's website on 9 December 2026. One footer says © 2025 and another © 2026, and the guest guide has full timetables.
 

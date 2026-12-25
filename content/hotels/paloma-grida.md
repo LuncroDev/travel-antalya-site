@@ -45,6 +45,7 @@ photos_official:
     credit: "palomahotels.com"
     source: "https://www.palomahotels.com/en/contact"
 photo_source: "https://www.palomahotels.com/en/paloma-grida"
+vibes: ["kids", "fun", "beach"]
 ---
 Paloma Grida is the Belek resort of Paloma Hotels, the Antalya-based group behind five other resorts on this coast and one near İzmir. It sits directly on the beach at İskele Mevkii, about 700 metres from Belek, and Paloma's homepage places it among its ultra all-inclusive resorts, although Grida's own pages never name the board plan. We read the hotel's official English and Turkish pages, plus the Paloma group pages, on 21 December 2026.
 

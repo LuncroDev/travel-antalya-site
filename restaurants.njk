@@ -1,12 +1,40 @@
 ---
 layout: base.njk
-pageTitle: "Restaurant Antalya, Turkey | Local Tables & Coastal Dining"
-pageDescription: "Restaurant Antalya guide: source-linked profiles by area and cuisine, from Kaleiçi meyhanes to Lara seafood and Kaş harbour tables, with reservation links."
+pageTitle: "Antalya Restaurants & Bars: Eat & Drink by Vibe"
+pageDescription: "Where to eat and drink in Antalya, picked by vibe: sea and sunset tables, long meze nights, bars and live music, slow breakfasts, charcoal grills and more."
 permalink: /restaurants/index.html
 eleventyExcludeFromCollections: true
+vibe_page: true
+bodyClass: vibe-page
 ---
 {% from 'ui.njk' import icon, pageHero %}
-{{ pageHero(editorialPhotos | photoById('kalkan-harbour'), 'Eat & drink', 'Restaurants in Antalya', 'Meze, seafood & old-town tables', [{label: 'Eat & drink'}]) }}
+{% from 'vibe-card.njk' import vibeCard %}
+{{ pageHero(editorialPhotos | photoById('kalkan-harbour'), 'Eat & drink', 'Eat & drink in Antalya', 'Restaurants, meyhanes & bars, picked by mood', [{label: 'Eat & drink'}]) }}
+
+<section class="directory" id="restaurant-directory" aria-label="Find a place to eat or drink">
+  <div class="container">
+    {% set dirKind = 'food' %}{% set dirItems = collections.restaurants %}{% set dirPath = 'restaurants' %}{% set dirOne = 'place' %}{% set dirPlural = 'places' %}{% set dirId = 'venue' %}
+    {% set dirAsk = 'What are you in the mood for?' %}{% set dirHint = 'Tap a vibe and the list changes with you.' %}
+    {% set dirDefault = 'A bit of everything' %}{% set dirDefaultLine = 'Mixed on purpose, from village breakfasts to late nights.' %}
+    {% set dirSearchHint = 'Name, area or dish' %}{% set dirTypes = null %}
+    {% include 'vibe-directory.njk' %}
+  </div>
+</section>
+
+<section class="vibe-night" aria-labelledby="bars-title">
+  <div class="container"><div class="scroller" data-scroller>
+    <div class="section-head">
+      <div><p class="eyebrow">After dark</p><h2 id="bars-title">Bars & a night out</h2><p>Beach lounges, old-town rooms, pubs with a stage. Go for the place, the music and the people; opening nights change with the season, so check before you set off.</p></div>
+      <div class="scroller-btns"><button type="button" data-dir="-1" aria-label="Previous bars">{{ icon('arrow-right') }}</button><button type="button" data-dir="1" aria-label="Next bars">{{ icon('arrow-right') }}</button></div>
+    </div>
+    <div class="scroller-track" tabindex="0" role="group" aria-label="Bars and nightlife">
+      {% for item in collections.restaurants | mixOrder('food', editorialPhotos, buildDate) | barPicks(editorialPhotos, 12) %}
+      {{ vibeCard('/restaurants/' + (item.data.slug or (item.data.title | slugify)) + '/', item.data | matchedVenuePhoto(editorialPhotos), item.data, 'food') }}
+      {% endfor %}
+    </div>
+    <div class="vibe-night-foot"><a class="btn btn-orange" href="/restaurants/?vibe=bars#venue-list">See all {{ collections.restaurants | vibeCount('bars') }} bars</a><p>In Türkiye alcohol is only served to people aged 18 and over.</p></div>
+  </div></div>
+</section>
 
 <section class="intro-band" aria-label="About eating in Antalya">
   <div class="container">
@@ -20,11 +48,5 @@ eleventyExcludeFromCollections: true
     </div>
   </div>
 </section>
-
-<section class="directory" id="restaurant-directory" aria-labelledby="dir-title">
-  <div class="container">
-    <div class="section-head"><div><p class="eyebrow">Find a table</p><h2 id="dir-title">Discover Antalya restaurants</h2></div></div>
-    {% set venueItems = collections.restaurants %}{% set venuePlural = 'restaurants' %}{% set venuePath = 'restaurants' %}{% set venueIcon = 'food' %}
-    {% include 'venue-directory.njk' %}
-  </div>
-</section>
+{% include 'vibe-index.njk' %}
+<script src="/js/vibes.js?v={{ assetVersion }}" defer></script>

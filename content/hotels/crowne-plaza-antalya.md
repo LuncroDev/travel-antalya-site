@@ -22,16 +22,17 @@ seo_title: "Crowne Plaza Antalya: Rooms, Pools and Spa"
 seo_description: "Crowne Plaza Antalya on the Konyaaltı seafront: 194 rooms, a heated indoor pool open to midnight, a spa, free parking and the beach across the road."
 booking_note: "IHG lists no private beach, sunbeds or airport shuttle, so plan your own beach kit and transfer. Minimum check-in age is 18."
 photos_official:
-  - src: "/images/uploads/venue-crowne-plaza-antalya-1.avif"
-    alt: "The tall cream facade of Crowne Plaza Antalya at dusk, with its arched glass entrance and the sea and mountains behind"
-    caption: "The hotel at dusk"
   - src: "/images/uploads/venue-crowne-plaza-antalya-2.jpg"
     alt: "Outdoor pool at Crowne Plaza Antalya with sunbeds and parasols, the hotel tower on the right and mountains beyond"
     caption: "The outdoor pool"
+  - src: "/images/uploads/venue-crowne-plaza-antalya-1.avif"
+    alt: "The tall cream facade of Crowne Plaza Antalya at dusk, with its arched glass entrance and the sea and mountains behind"
+    caption: "The hotel at dusk"
   - src: "/images/uploads/venue-crowne-plaza-antalya-3.jpg"
     alt: "Guest room at Crowne Plaza Antalya with a king bed, a desk and a balcony door"
     caption: "A guest room"
 photo_source: "https://www.ihg.com/crowneplaza/hotels/gb/en/antalya/aytya/hoteldetail"
+vibes: ["city", "winter"]
 ---
 Crowne Plaza Antalya is an IHG hotel on the Konyaaltı seafront, west of the city centre. IHG calls it a business hotel, but its pools, spa and position facing the beach make it a practical year-round base for holidays too. The pages we used carry a "© 2026 IHG" footer.
 

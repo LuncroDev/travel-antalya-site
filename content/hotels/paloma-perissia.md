@@ -38,6 +38,7 @@ photos_official:
   - src: "/images/uploads/venue-paloma-perissia-p02.webp"
   - src: "https://www.palomahotels.com/Content/imgUpload/12-20-2020-7-13-38-PM10-8-2020-12-33-43-pmperissia-aerial-4-copy_edit.jpg"
 photo_source: "https://www.palomahotels.com/en/paloma-perissia"
+vibes: ["winter", "beach"]
 ---
 Paloma Perissia is the Paloma Hotels resort nearest to Side's ancient town, on the beach at Kumköy, 3 km from the centre according to the hotel. It runs on an ultra all-inclusive plan and is open all year. We read the hotel's official English pages and the Paloma group pages on 21 December 2026.
 

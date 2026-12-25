@@ -38,6 +38,7 @@ photos_official:
     credit: "all.accor.com"
     source: "https://all.accor.com/hotel/B1K1/index.en.shtml"
 photo_source: "https://all.accor.com/hotel/B1K1/index.en.shtml"
+vibes: ["beach", "fun", "nature"]
 ---
 Rixos Sungate is a large all-inclusive resort at Beldibi, on the northern stretch of the [Kemer](/destinations/kemer/) coast, with a private beach of 720 metres and two piers. We read Rixos's own hotel page (a stored copy of 19 December), its frequently asked questions and the room pages on 20 December 2026. We have not stayed here.
 

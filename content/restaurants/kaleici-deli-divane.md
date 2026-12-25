@@ -35,6 +35,8 @@ photos_official:
     caption: "Kaleiçi Deli Divane"
     alt: "Kaleiçi Deli Divane"
 photo_source: "https://www.delidivanekaleici.com/"
+vibes: ["meyhane", "music"]
+vibe_line: "A fasıl band, a singer and a long table, every night."
 ---
 Kaleiçi Deli Divane is a meyhane, the Turkish tavern where an evening runs on small plates, rakı and music. It sits on Uzun Çarşı Sokak inside [Kaleiçi](/things-to-do/kaleici-old-town/), Antalya's walled old town, and it is young: the website says it opened on New Year's Eve 2024. What sets it apart from quieter meze places is the programme. A fasıl band (Turkish classical and folk songs) plays every night, followed by a different solo singer for each day of the week. The site carries a "© 2026" footer.
 

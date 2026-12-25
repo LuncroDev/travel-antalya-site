@@ -35,6 +35,7 @@ photos_official:
     alt: "A kitchen corner with a hob and red pans, a blue sofa, a bed at the far end and a glass door to a balcony"
     caption: "A Junior Suite with its kitchen corner"
 photo_source: "https://barutbsuites.com/en/pools-beach"
+vibes: ["kids"]
 ---
 Barut B Suites is an all-suite family hotel in Evrenseki, west of Side. Every unit has a kitchen or kitchen corner, yet the hotel sells an all-inclusive board, so you can warm a bottle at midnight and still skip the washing-up. It's part of Barut Hotels Group, the family company behind [Barut Hemera](/hotels/barut-hemera/) and [Arum Barut Collection](/hotels/arum-barut-collection/) in Side. We read its website on 8 December 2026; the footer is © 2026.
 

@@ -18,6 +18,7 @@ function listingTitle(data) {
   const where = area(item); const kind = kindOf(data); const t = item.title;
   const place = where && !mentions(t, where) ? `, ${where}` : (mentions(t, 'antalya') ? '' : ', Antalya');
   if (kind === 'hotels') return `${t}${place}: Hotel Guide`;
+  if (kind === 'restaurants' && item.kind === 'bar') return `${t}${place}: Bar Guide`;
   if (kind === 'restaurants') return /restaurant|restoran|lokanta/i.test(t) ? `${t}${place}` : `${t}${place}: Restaurant Guide`;
   if (kind === 'golf') return `${t}${place}: Golf Guide`;
   if (kind === 'things-to-do') return `${t}${mentions(t, 'antalya') ? '' : ', Antalya'}: Visitor Guide`;
@@ -60,7 +61,7 @@ module.exports = {
     // Omit Event rich results until time, admission and structured venue fields are fully maintained.
     if (data.event) return null;
     const url = absoluteUrl(publicUrl(data.page.url));
-    const schema = { '@type': data.hotel ? 'Hotel' : (data.restaurant || data.r) ? 'Restaurant' : data.golf ? 'GolfCourse' : data.thing ? 'TouristAttraction' : 'BlogPosting', '@id': url + '#main', name: item.title, description: item.excerpt, url };
+    const schema = { '@type': data.hotel ? 'Hotel' : (data.restaurant || data.r) ? ((data.restaurant || data.r).data.kind === 'bar' ? 'BarOrPub' : 'Restaurant') : data.golf ? 'GolfCourse' : data.thing ? 'TouristAttraction' : 'BlogPosting', '@id': url + '#main', name: item.title, description: item.excerpt, url };
     if (item.cover) schema.image = absoluteUrl(item.cover);
     if (!data.post) {
       schema.address = { '@type': 'PostalAddress', addressRegion: 'Antalya', addressCountry: 'TR' };

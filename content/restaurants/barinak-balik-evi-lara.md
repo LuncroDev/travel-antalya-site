@@ -24,6 +24,8 @@ photos_official:
     credit: "antalyacityzone.com"
     source: "https://antalyacityzone.com/images/cityguideplaces/barinak-balik-evi/barinak1532075068.jpg"
 photo_source: "https://www.barinakbalikevi.com/lara/"
+vibes: ["fish", "garden", "family"]
+vibe_line: "Grilled sea bass in a garden made for families."
 ---
 Barınak Balık Evi’s Lara branch is on 2047 Sokak in Çağlayan. The venue advertises daily seafood, regional meze and a garden suited to families and groups.
 

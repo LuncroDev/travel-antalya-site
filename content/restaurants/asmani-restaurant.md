@@ -38,6 +38,8 @@ photos_official:
     credit: "akrahotels.com"
     source: "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/asmani-restaurant/"
 photo_source: "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/asmani-restaurant/"
+vibes: ["sunset", "special", "datenight"]
+vibe_line: "Akra’s terrace, with the whole bay in front of you."
 ---
 Asmani Restaurant is the terrace restaurant at Akra Antalya, the large city hotel on Lara Caddesi in Şirinyalı, east of the old town. Akra calls it casual fine dining: seasonal, farm-to-table cooking that puts local dishes next to international ones, with a wide Mediterranean view. It also holds a Gault&Millau toque. We read Akra's pages, Gault&Millau's and a recent magazine round-up on 17 December 2026.
 

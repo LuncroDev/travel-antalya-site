@@ -16,16 +16,18 @@ seo_description: "Piazzetta Italiana in Kadriye, Belek: nine pizzas, pasta, riso
 booking_note: "Open daily 12:30–23:00 per the site. Book by phone or WhatsApp on +90 507 634 08 34, or through the online booking link on the home page."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-piazzetta-italiana-belek-3.jpg"
+    alt: "Outdoor tables set for a meal beside flower beds and red umbrellas"
+    caption: "Tables outside among the flower beds"
   - src: "/images/uploads/venue-piazzetta-italiana-belek-1.jpg"
     alt: "Dining room at Piazzetta Italiana with teal velvet chairs, marble pillars and a painted ceiling"
     caption: "The dining room"
   - src: "/images/uploads/venue-piazzetta-italiana-belek-2.jpg"
     alt: "Outdoor tables under an orange-striped umbrella by the Piazzetta sign"
     caption: "The outdoor seating"
-  - src: "/images/uploads/venue-piazzetta-italiana-belek-3.jpg"
-    alt: "Outdoor tables set for a meal beside flower beds and red umbrellas"
-    caption: "Tables outside among the flower beds"
 photo_source: "https://piazzettaitaliana.com/"
+vibes: ["world"]
+vibe_line: "Pizza and pasta, indoors or out, in Kadriye."
 ---
 Piazzetta Italiana is an Italian restaurant in Kadriye, in the Belek resort area of Serik district. It calls itself "casual chic" Italian family dining, with some ingredients imported from Italy and local produce on a seasonal menu. The menus online carry prices "valid as of 07.10.2026". It belongs to SWOT Hospitality, which also runs the Asil restaurant at the same address.
 

@@ -20,6 +20,8 @@ photos_official:
     alt: "Tables with white and turquoise cloths set outside an old stone house on a lantern-lit Kaleiçi lane at dusk"
     caption: "Street tables outside the stone house at dusk"
 photo_source: "https://kaleiciyemenli.com/home"
+vibes: ["meyhane", "music", "garden"]
+vibe_line: "Live music every night in a 19th-century house."
 ---
 Yemenli Meyhanesi is a meyhane in the heart of [Kaleiçi](/things-to-do/kaleici-old-town/), set in an old stone house with an indoor room and a garden. The restaurant says it first opened in December 2010 and took its current name and meyhane concept in 2017. We read its official website on 27 November 2026; the footer reads © 2026.
 

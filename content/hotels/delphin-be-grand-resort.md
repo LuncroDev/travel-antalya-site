@@ -59,6 +59,7 @@ photos_official:
     credit: "panel.sebagolf.com"
     source: "https://panel.sebagolf.com/uploads/hotel_15097/orginal/photo-15097-fq5N8pQZl4K7mgs.jpg"
 photo_source: "https://www.delphinhotel.com/en/delphin-be-grand-resort"
+vibes: ["fun", "kids", "sport"]
 ---
 Delphin Be Grand Resort is the biggest of the Delphin Hotels & Resorts properties on the Lara coast: 837 rooms on a 112,000 m² site in Güzeloba, in the Muratpaşa district. It is a five-star, ultra all-inclusive hotel right on the beach, with an aquapark of its own rather than the shared one its sisters use. We read the hotel's official English pages and the group's FAQ on 21 December 2026.
 

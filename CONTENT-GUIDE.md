@@ -148,6 +148,18 @@ photo_id: "editorial-photo-id"
 
 The site owner has decided that venue listings use photos from the venue's **own official website**, credited and linked (see `docs/photo-rights-policy.md` → Owner decision). Add up to 4 such image URLs to `photos_official` plus `photo_source`, and record each in `docs/photo-rights.json` → `owner_accepted`. Never use a sister property's photos, stock images, AI images, or photos from booking/review sites. Excluded assets stay excluded. Do not remove existing venue photos unless the owner asks.
 
+## Vibes: eat & drink and places to stay
+
+`/restaurants/` and `/hotels/` open as a mix, not A to Z. Visitors pick a vibe (`_data/vibes.js`), press "Surprise me", search, or choose an area.
+
+- Give every restaurant, bar and hotel 1 to 4 `vibes`, the strongest first. Only use a vibe that the place's own page or our article supports: `adults` needs a stated age rule, `winter` needs heated pools or year-round opening, `green` needs real vegan or vegetarian dishes.
+- Restaurants and bars also need a `vibe_line`: one line under 110 letters about how it feels to be there.
+- The first photo in `photos_official` is the card. Choose food, the room or the terrace first; a building seen from the street goes last. Never put a third party's photo ahead of the venue's own.
+- A place with no photo of its own shows a drawn panel. Do not fill it with a stock, generated or someone else's photo.
+- The order is reshuffled on each build: labelled partners first, then places with photos, areas and vibes spread out.
+- A new vibe needs an entry in `_data/vibes.js`, a tile in `images/vibes/` (420 × 560), and its id in `admin/schema.js`.
+- **Bars** use `kind: "bar"`. Write about the place, the music and the setting. Turkish law (4250, article 6) forbids advertising or promoting alcoholic drinks, so no drink brands, alcohol prices, happy hours or "best cocktails" lines.
+
 ## German and Russian versions
 
 German and Russian pages live in `content/i18n/de/` and `content/i18n/ru/` and are published under `/de/` and `/ru/` with hreflang links to the English page.

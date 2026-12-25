@@ -23,6 +23,8 @@ seo_title: "Nasreddin Konyaaltı: Lamb Tandır and Grills"
 seo_description: "Nasreddin Et ve Tandır in Konyaaltı: whole lamb roasted five hours in a stone oven, stuffed ribs ordered a day ahead, grills and a garden. Open from noon."
 booking_note: "The website publishes no prices, so ask when you book. Kaburga dolma (stuffed ribs) must be ordered at least a day ahead: call or WhatsApp +90 242 229 06 06."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
+vibes: ["grill", "garden", "family", "local"]
+vibe_line: "Stone-oven lamb in a calm Konyaaltı garden."
 ---
 Nasreddin Et ve Tandır is a meat restaurant on Atatürk Bulvarı in Altınkum, Konyaaltı, built around one dish: lamb tandır, roasted slowly in a stone oven. On 6 December 2026 we read its official website, including the about, story, menu and contact pages. Every footer reads © 2026, and the menu and story pages were last updated in November 2026.
 

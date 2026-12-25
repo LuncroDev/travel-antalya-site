@@ -16,13 +16,14 @@ seo_title: "Wyndham Garden Konyaaltı: Suites and Pool"
 seo_description: "Wyndham Garden Antalya Konyaaltı in Sarısu: 17 km from the airport, with kitchenette suites, an outdoor pool, a Turkish bath and free parking."
 booking_note: "Wyndham states no room count, room sizes, board basis or check-in times, and gives no distance to the beach. Ask whether breakfast is included and how you get to the sea."
 photos_official:
-  - src: "/images/uploads/venue-wyndham-garden-antalya-konyaalti-1.webp"
-    alt: "A modern six-storey hotel with curved white balconies and a green Wyndham Garden sign, with forested limestone mountains behind"
-    caption: "The hotel below the Sarısu mountains"
   - src: "/images/uploads/venue-wyndham-garden-antalya-konyaalti-2.webp"
     alt: "The hotel's curved white-and-timber façade seen from the road, with a steep grey rock face and pine forest rising behind it"
     caption: "The façade from the road"
+  - src: "/images/uploads/venue-wyndham-garden-antalya-konyaalti-1.webp"
+    alt: "A modern six-storey hotel with curved white balconies and a green Wyndham Garden sign, with forested limestone mountains behind"
+    caption: "The hotel below the Sarısu mountains"
 photo_source: "https://www.wyndhamhotels.com/wyndham-garden/antalya-turkiye/wyndham-garden-antalya-konyaalti/overview"
+vibes: ["city"]
 ---
 Wyndham Garden Antalya Konyaaltı is a modern mid-size hotel in Sarısu, where the long Konyaaltı seafront ends and the mountains begin. It suits travellers who want a self-contained suite, a pool and a car park rather than a big all-inclusive resort. We read the hotel's official Wyndham page on 27 November 2026; its footer reads ©2026. The page is brief, so here is what it does and doesn't say.
 

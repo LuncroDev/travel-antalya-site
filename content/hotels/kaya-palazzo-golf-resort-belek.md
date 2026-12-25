@@ -55,6 +55,7 @@ photos_official:
     credit: "kayapalazzohotels.com"
     source: "https://www.kayapalazzohotels.com/kaya-palazzo-golf-resort/"
 photo_source: "https://www.kayapalazzohotels.com/kaya-palazzo-golf-resort/"
+vibes: ["golf", "lux", "fun", "nature"]
 ---
 Kaya Palazzo Golf Resort is the Kaya group's big Belek resort, with a beach, an aquapark, a large spa and an 18-hole golf course on one estate. WATG designed it, and the meal plan is Kaya's own ultra all-inclusive, called Palazzo All Inclusive. We read the resort's and the golf club's official pages on 13 December 2026.
 

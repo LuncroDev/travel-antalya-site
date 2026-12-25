@@ -29,6 +29,7 @@ photos_official:
     alt: "The pool, lawns and jetties of Robinson Çamyuva seen from above, with a wooden gulet moored offshore"
     caption: "Pool, gardens and jetties"
 photo_source: "https://www.robinson.com/en/en/resort-holiday/turkey/camyuva/club-details/"
+vibes: ["adults", "sport", "nature"]
 ---
 Robinson Çamyuva is an adults-only club run by ROBINSON, the German club-holiday brand, on a pine-backed bay south of Kemer. Guests must be 18 or over, and the programme leans hard on sport: tennis, padel, catamarans and a big open-air fitness area. The club page carries a "© 2026 Robinson Club GmbH" footer.
 

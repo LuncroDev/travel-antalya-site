@@ -41,6 +41,7 @@ photos_official:
     alt: "A wooden pier platform over turquoise water with sunbeds, parasols and small cabanas, the beach behind"
     caption: "The pier, open in summer"
 photo_source: "https://www.megasarayhotels.com/megasaray-club-belek/beach-pools"
+vibes: ["sport", "beach", "winter"]
 ---
 Megasaray Club Belek was the Megasaray group's first hotel, open since 1992 on the coast at Kadriye. It is a large "ultra-all-inclusive" resort with 591 rooms, a sandy beach with a pier, and a serious tennis set-up. Its pages carry a © 2026 footer.
 

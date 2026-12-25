@@ -23,8 +23,8 @@ booking_note: "À la carte dinners need a booking and carry a cover charge, and 
 seo_title: "Cullinan Belek: Aquapark, Spa, Kids' Club and Golf"
 seo_description: "Cullinan Belek, Kadriye: 800 m Blue Flag beach, heated 13-slide aquapark, 8,000 m² spa, Upupa Kids Club, swim-up rooms and 36 holes of golf next door."
 photos_official:
-  - src: "/images/uploads/venue-cullinan-belek-p01.webp"
   - src: "/images/uploads/venue-cullinan-belek-p02.webp"
+  - src: "/images/uploads/venue-cullinan-belek-p01.webp"
   - src: "https://image-tc.galaxy.tf/wijpeg-1cw1g4er4k4gutgj7gymi9lqn/cullinan-belek-azure-pool-1.jpg?width=668&height=400"
   - src: "https://image-tc.galaxy.tf/wijpeg-3a0if9yn9f4tp1lx9aqbc1t5x/cullinan-belek-main-restaurant-4.jpg?width=668&height=400"
   - src: "/images/uploads/venue-cullinan-belek-r01.jpg"
@@ -48,6 +48,7 @@ photos_official:
     credit: "image-tc.galaxy.tf"
     source: "https://image-tc.galaxy.tf/wijpeg-9l42e6y352bljln551v3zpp39/292-cullinan-azure-pool-bar_wide.jpg?crop=0%2C100%2C1920%2C1080"
 photo_source: "https://www.cullinanhotels.com/"
+vibes: ["golf", "spa", "beach", "lux"]
 ---
 Cullinan Belek is one of the big all-inclusive resorts in Kadriye, at the Belek end of the coast, and it is built for families who want everything on site: a long sandy beach, a heated aquapark, a large spa, a kids' club that runs late into the evening, and its own golf club next door. We read the resort's pages on 12 December 2026.
 

@@ -33,19 +33,20 @@ seo_title: "Dobedan World Palace Kemer: Beach, Rooms"
 seo_description: "Dobedan World Palace, ex Alva Donna, in Kiriş, Kemer: a 400 m beach with an over-16 section, swim-up rooms, a slide pool and four à la carte restaurants."
 booking_note: "The hotel publishes no room count, season dates, pool heating or kids' club ages, and calls the beach sandy on one page and sand-and-pebble on another. Ask before booking."
 photos_official:
+  - src: "/images/uploads/venue-dobedan-world-palace-3.jpg"
+    alt: "A large outdoor pool edged with loungers and white parasols, with pine trees and mountains behind"
+    caption: "An outdoor pool"
   - src: "/images/uploads/venue-dobedan-world-palace-1.jpg"
     alt: "Aerial view of a long beach lined with rows of white cabanas and sunbeds, a pier running out to a platform in the sea, and wooded mountains along the coast behind"
     caption: "The beach and pier"
   - src: "/images/uploads/venue-dobedan-world-palace-2.jpg"
     alt: "A long block of rooms with ground-floor terraces and loungers opening straight onto a curving pool, with palm trees at the end"
     caption: "Superior Swim-up rooms"
-  - src: "/images/uploads/venue-dobedan-world-palace-3.jpg"
-    alt: "A large outdoor pool edged with loungers and white parasols, with pine trees and mountains behind"
-    caption: "An outdoor pool"
   - src: "/images/uploads/venue-dobedan-world-palace-4.jpg"
     alt: "Aerial view of a children's pool with a play tower and yellow water slides, surrounded by loungers, palm trees and hotel buildings"
     caption: "The Aqua Tower children's slide pool"
 photo_source: "https://www.dobedanhotels.com/en/hotels/dobedan-world-palace-kemer/gallery/"
+vibes: ["beach"]
 ---
 Dobedan World Palace is a large beach resort in Kiriş, on the Kemer coast. Thomas Cook lists it as "Ex Brand Alva Donna World Palace"; the hotel's website doesn't use the old name. Its sisters are [Dobedan Exclusive Hotel & Spa](/hotels/dobedan-exclusive-hotel-spa/) in Belek and [Dobedan Beach Resort Comfort](/hotels/dobedan-beach-resort-comfort/) in Side. On 5 December 2026 we read the hotel's pages on the group website; the footer reads © 2026.
 

@@ -29,6 +29,11 @@ seo_title: "Ela Excellence Belek: Beach, Pools, Spa, Kids"
 seo_description: "Ela Excellence Resort Belek, open all year: 583 rooms, a 270 m sandy beach with a pier, heated pools, a 4,500 m² spa and the 5,000 m² Everland Kids World."
 booking_note: "Suite sizes and kids' club age bands differ between the website and the factsheet, and which à la carte restaurants cost extra changes by season. Confirm them for your dates."
 photos_official:
+  - src: "/images/uploads/venue-ela-excellence-resort-belek-r03.jpg"
+    alt: "A rooftop terrace at sunset with a wooden pergola, a raised jacuzzi reached by steps, potted plants and a view out to the sea."
+    caption: "King Suite rooftop terrace"
+    credit: "elahotels.com"
+    source: "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/"
   - src: "/images/uploads/venue-ela-excellence-resort-belek-g01.webp"
     alt: "Ela Excellence Resort Belek"
     caption: "Ela Excellence Resort Belek"
@@ -49,11 +54,6 @@ photos_official:
     caption: "The Ela Palace villa"
     credit: "elahotels.com"
     source: "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/"
-  - src: "/images/uploads/venue-ela-excellence-resort-belek-r03.jpg"
-    alt: "A rooftop terrace at sunset with a wooden pergola, a raised jacuzzi reached by steps, potted plants and a view out to the sea."
-    caption: "King Suite rooftop terrace"
-    credit: "elahotels.com"
-    source: "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/"
   - src: "/images/uploads/venue-ela-excellence-resort-belek-r04.jpg"
     alt: "A spacious suite bedroom with a large white bed, a curved blue velvet sofa, a wave-textured wall and large bowl-shaped ceiling lamps."
     caption: "The Presidential Suite"
@@ -65,6 +65,7 @@ photos_official:
     credit: "elahotels.com"
     source: "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/"
 photo_source: "https://www.elahotels.com/en/our-hotels/ela-excellence-resort-belek/"
+vibes: ["lux", "spa", "winter", "kids"]
 ---
 Ela Excellence Resort Belek is a big all-inclusive resort on the Belek coast. The hotel's winter factsheet says it opened in May 2007, was fully renovated in 2022, stands on 110,000 m² of grounds and opens all year. The website is current, with a Christmas package for 21–28 December 2026 and 2027 early-booking offers.
 

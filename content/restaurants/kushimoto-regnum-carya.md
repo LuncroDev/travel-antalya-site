@@ -16,6 +16,11 @@ seo_title: "Kushimoto, Regnum Carya Belek: Japanese Restaurant"
 seo_description: "Kushimoto at Regnum Carya, Belek: sushi bar, tempura and teppanyaki, one Gault&Millau toque (11.5) for 2027, cover charge, booking and phone numbers."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-kushimoto-regnum-carya-3.jpg"
+    alt: "A long sushi bar with white high-backed chairs below a wide mural of a lantern-lit lake, a black wooden boat hanging from a ceiling of pink blossom."
+    caption: "The sushi bar"
+    credit: "regnumhotels.com"
+    source: "https://regnumhotels.com/en/hotels/regnum-carya/dining/fine-dining-restaurants/kushimoto"
   - src: "/images/uploads/venue-kushimoto-regnum-carya-1.jpg"
     alt: "A dining room panelled in light wood with grey upholstered chairs, small table lamps, black pendant lights and white blossom trees by tall windows."
     caption: "The main dining room"
@@ -26,12 +31,9 @@ photos_official:
     caption: "The teppanyaki tables"
     credit: "regnumhotels.com"
     source: "https://regnumhotels.com/en/hotels/regnum-carya/dining/fine-dining-restaurants/kushimoto"
-  - src: "/images/uploads/venue-kushimoto-regnum-carya-3.jpg"
-    alt: "A long sushi bar with white high-backed chairs below a wide mural of a lantern-lit lake, a black wooden boat hanging from a ceiling of pink blossom."
-    caption: "The sushi bar"
-    credit: "regnumhotels.com"
-    source: "https://regnumhotels.com/en/hotels/regnum-carya/dining/fine-dining-restaurants/kushimoto"
 photo_source: "https://regnumhotels.com/en/hotels/regnum-carya/dining/fine-dining-restaurants/kushimoto"
+vibes: ["world", "special"]
+vibe_line: "Teppanyaki tables and a sushi bar in Belek."
 ---
 Kushimoto is the Japanese restaurant of [Regnum Carya](/hotels/regnum-carya/), the resort at Kadriye in Belek. Regnum calls it one of the hotel's trademark restaurants, and says the name reflects the long friendship between Turks and Japanese. We read Regnum's restaurant pages and its two 2026 fact sheets on 21 December 2026. We have not eaten here.
 

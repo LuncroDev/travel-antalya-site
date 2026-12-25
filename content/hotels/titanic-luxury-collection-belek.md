@@ -38,6 +38,7 @@ photos_official:
   - src: "https://image-tc.galaxy.tf/wijpeg-1w4n5u8vg33n43foq2xkob79b/titanic-deluxe-golf-belek-bali-house-swim-up-1.jpg?width=668&height=400"
   - src: "https://image-tc.galaxy.tf/wijpeg-1qo6whhkimcvtfxfj7uo724fk/241-titanic-deluxe-golf-belek-asian-restaurant.jpg?width=668&height=400"
 photo_source: "https://www.titanic.com.tr/titanic-luxury-collection-belek"
+vibes: ["lux", "nature", "golf", "fun"]
 ---
 Titanic Luxury Collection Belek is the Titanic Hotels resort in Kadriye, in the Belek area, and runs on what the group calls Luxury All Inclusive. What sets it apart is the setting: 170,000 m² of grounds among pine trees, beside the Beşgöz River, with the sea a short ride away. We read the hotel's official English pages on titanic.com.tr on 21 December 2026.
 

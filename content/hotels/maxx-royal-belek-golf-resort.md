@@ -44,6 +44,7 @@ photos_official:
   - src: "https://www.maxxroyal.com/media/m45enuh3/mrr-moment5.jpg"
   - src: "https://www.maxxroyal.com/media/amwjmwpo/maxxroyal_subat2024_101341.jpg?width=600&height=906"
 photo_source: "https://www.maxxroyal.com/"
+vibes: ["lux", "golf", "beach", "nature"]
 ---
 Maxx Royal Belek Golf Resort is an ultra all-inclusive resort on the Belek coast with its own 18-hole course, the Montgomerie Maxx Royal. Maxx Royal says it belongs to The Leading Hotels of the World. We read the resort's pages, the golf club's site and Türkiye's Blue Flag register on 14 December 2026.
 

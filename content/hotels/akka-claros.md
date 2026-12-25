@@ -39,6 +39,7 @@ photos_official:
     alt: "Two beds under green covers on an upper sleeping level with a black railing and a sloping ceiling"
     caption: "The upper level of a Duplex Family Room"
 photo_source: "https://www.akkahotels.com/claros/en/rooms"
+vibes: ["kids", "nature"]
 ---
 AKKA Claros is a four-star, all-inclusive hotel in Kiriş, just south of Kemer, aimed squarely at families. It is the simpler sister of the five-star [AKKA Alinda](/hotels/akka-alinda/), also in Kiriş. On 7 December 2026 we read its pages on the AKKA Hotels website.
 

@@ -41,6 +41,7 @@ photos_official:
     credit: "kempinski.com"
     source: "https://www.kempinski.com/en/hotel-the-dome/overview"
 photo_source: "https://www.kempinski.com/en/hotel-the-dome/overview"
+vibes: ["golf", "lux", "spa", "nature"]
 ---
 Kempinski Hotel The Dome sits on the Belek coast east of Antalya, and golf shapes almost everything about it. The hotel's own pages describe villas placed between two 18-hole championship courses, and its golf packages are built around the neighbouring [Antalya Golf Club](/golf/antalya-golf-club/).
 

@@ -24,6 +24,11 @@ seo_description: "Ahura in Şirinyalı, Antalya: chef Hejar Ghaemi's Turkish-Per
 booking_note: "Call or WhatsApp +90 531 088 48 45; there is no online booking. The website gives only a map link, so use MICHELIN's address: 1537. Sokak No: 4B, Şirinyalı."
 michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 24 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-ahura-restaurant-sirinyali-4.jpg"
+    alt: "A large scalloped metal tray of mixed kebabs, grilled chicken, peppers, onions and tomatoes, with small bowls of yoghurt and salad on a red table runner."
+    caption: "A kebab tray"
+    credit: "ahurarestaurant.net"
+    source: "https://ahurarestaurant.net/en/iranian-cuisine-a-blend-of-flavors/"
   - src: "/images/uploads/venue-ahura-restaurant-sirinyali-1.jpg"
     alt: "An oval platter holding four small pans of meze, including white yoghurt dips and a pink beetroot spread, on a wooden table beside a black napkin printed with the Ahura logo."
     caption: "The Ahura meze platter"
@@ -39,12 +44,9 @@ photos_official:
     caption: "Lamb shank"
     credit: "ahurarestaurant.net"
     source: "https://ahurarestaurant.net/en/main-dishes/"
-  - src: "/images/uploads/venue-ahura-restaurant-sirinyali-4.jpg"
-    alt: "A large scalloped metal tray of mixed kebabs, grilled chicken, peppers, onions and tomatoes, with small bowls of yoghurt and salad on a red table runner."
-    caption: "A kebab tray"
-    credit: "ahurarestaurant.net"
-    source: "https://ahurarestaurant.net/en/iranian-cuisine-a-blend-of-flavors/"
 photo_source: "https://ahurarestaurant.net/en/"
+vibes: ["world", "music", "special"]
+vibe_line: "Saffron rice, fesenjan and live piano from Thursday to Saturday."
 ---
 Ahura is a Turkish-Persian restaurant in Şirinyalı, the residential quarter of [Muratpaşa](/destinations/muratpasa/) on the way to Lara. Chef Hejar Ghaemi cooks Iranian classics alongside Turkish grills, and the 2027 MICHELIN Guide Türkiye lists it, without a star or Bib Gourmand. It's one of very few places in Antalya to eat Persian food. We read the restaurant's menu, chef and home pages and its MICHELIN page on 24 December 2026 (MICHELIN's came back as a stored copy from 16 December). We have not eaten here.
 

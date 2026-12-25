@@ -45,6 +45,7 @@ photos_official:
 photo_source: "https://alppasa.com/en/"
 seo_title: "Alp Paşa Hotel, Kaleiçi: Ottoman Mansion Stay"
 seo_description: "Alp Paşa Hotel in Kaleiçi, Antalya: three restored mansions, room sizes, pools, meal hours, parking, airport distance and what to check before booking."
+vibes: ["oldtown"]
 ---
 Alp Paşa Hotel is a group of restored Ottoman mansions inside [Kaleiçi](/things-to-do/kaleici-old-town/), Antalya's walled old town. The houses date from the 18th and 19th centuries, and businessman Mehmet Alp turned them into a hotel in 1995. It suits couples and adults who want to walk out of the door straight into the old lanes. Children under 12 are not accepted. We read the hotel's own pages on 18 December 2026, some room and restaurant pages as stored copies from 28 September to 29 November. We have not stayed here.
 

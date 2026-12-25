@@ -28,16 +28,16 @@ seo_title: "Sherwood Dreams Resort, Belek: Pools and Kids"
 seo_description: "Sherwood Dreams Resort in Boğazkent, Belek: 200 m beach and pier, five pools with two heated, Splash Aquapark, rooms from 27 to 45 m² and Robin's Kids Club."
 booking_note: "Sherwood publishes no season dates, room count or airport distance for Dreams, and its spa page carries text from a sister hotel. Confirm the spa, the heated pools' opening and any à la carte charges before you book."
 photos_official:
-  - src: "/images/uploads/venue-sherwood-dreams-resort-1.webp"
-    alt: "Overhead view of a wooden pier with white parasols running out over turquoise water from a sandy beach lined with rows of white shades."
-    caption: "The pier and beach from above"
-    credit: "sherwoodhotels.com.tr"
-    source: "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-dreams-resort/beach-and-pools/beach/beach/"
   - src: "/images/uploads/venue-sherwood-dreams-resort-2.webp"
     alt: "A large curving pool at dusk reflecting palm trees and white parasols, with sunloungers around its edge."
     caption: "The main pool at dusk"
     credit: "sherwoodhotels.com.tr"
     source: "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-dreams-resort/beach-and-pools/pools/main-pool/"
+  - src: "/images/uploads/venue-sherwood-dreams-resort-1.webp"
+    alt: "Overhead view of a wooden pier with white parasols running out over turquoise water from a sandy beach lined with rows of white shades."
+    caption: "The pier and beach from above"
+    credit: "sherwoodhotels.com.tr"
+    source: "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-dreams-resort/beach-and-pools/beach/beach/"
   - src: "/images/uploads/venue-sherwood-dreams-resort-3.webp"
     alt: "Overhead view of a splash pool with lane markings and a cluster of yellow, blue and striped water slides, surrounded by lawn, palms and parasols."
     caption: "The Splash Aquapark slides"
@@ -49,6 +49,7 @@ photos_official:
     credit: "sherwoodhotels.com.tr"
     source: "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-dreams-resort/gastronomy/restaurant-snack/cuisinatolia-main-restaurant/"
 photo_source: "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-dreams-resort/"
+vibes: ["beach", "kids"]
 ---
 Sherwood Dreams Resort stands on the beach at Boğazkent, the quiet eastern end of the Belek coast in [Serik](/destinations/serik/). The Sherwood group pitches it as "Dreams in Mediterranean Style": a pool-and-slide family resort rather than a golf hotel. We read its home, contact, rooms, beach, pool, dining, kids' club and activities pages on 24 December 2026; several pool and room pages came back as stored copies from October to early December 2026. We have not stayed here.
 

@@ -40,6 +40,7 @@ photos_official:
     source: "https://barutarum.com/en"
   - src: "https://api.baruthotelsgroup.com/uploads/pages/67225f93-49b0-97fd-c9c9-c57bf6fc983c/28d4706eab8d32a8eed6128eef93f79c.jpg"
 photo_source: "https://barutarum.com/en"
+vibes: ["beach", "kids", "winter"]
 ---
 Arum Barut Collection is a beachfront resort in Side, run by Barut Hotels Group under its Barut Collection brand. Its board is ultra all-inclusive, and it suits families who want sand, plenty of pools and old Side within walking distance. We read the hotel's official English pages on 21 December 2026.
 

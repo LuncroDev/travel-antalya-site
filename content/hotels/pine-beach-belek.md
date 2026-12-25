@@ -41,6 +41,7 @@ photos_official:
   - src: "https://www.pinebeach.com.tr/media/images/tesis-ve-imkanlar/ala-carte.jpg"
   - src: "https://www.pinebeach.com.tr/media/images/tesis-ve-imkanlar/spa-havuz.jpg"
 photo_source: "https://www.pinebeach.com.tr/en"
+vibes: ["nature", "fun", "winter"]
 ---
 Pine Beach Belek is a big seafront resort in Belek, in the Serik district east of Antalya, set inside a pine forest of about 120 decares (roughly 12 hectares). Its website lists Palan Otel among its other hotels but doesn't name a parent group, and the official pages we read don't spell out the board plan, so confirm what is included when you book. The hotel calls itself a five-star resort. We read the hotel's official English pages on 21 December 2026.
 

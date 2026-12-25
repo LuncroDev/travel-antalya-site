@@ -37,6 +37,11 @@ faq:
   - q: "Is it open in winter?"
     a: "No closing season is published, and Aqua Nick is listed as open all year. The theme park is open all year too, but its Aqua Land water park closes in the winter season."
 photos_official:
+  - src: "/images/uploads/venue-nickelodeon-hotels-resorts-antalya-r01.jpg"
+    alt: "A bright restaurant with white tables, green and orange chairs, colourful pop-art wall panels and large windows opening onto a terrace with striped awnings."
+    caption: "The restaurant"
+    credit: "thelandoflegends.com"
+    source: "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya"
   - src: "/images/uploads/venue-nickelodeon-hotels-resorts-antalya-p01.webp"
   - src: "https://cdn.legendsdxp.com/cdn-cgi/image/width=1600,quality=80,format=webp,fit=scale-down/img/01a0cdf2-d728-7587-baae-5124249d72fb/orig/source.webp"
   - src: "/images/uploads/venue-nickelodeon-hotels-resorts-antalya-g01.webp"
@@ -54,11 +59,6 @@ photos_official:
     caption: "Nickelodeon Hotels & Resorts Antalya"
     credit: "onthebeach.ie"
     source: "https://www.onthebeach.ie/hotels/turkey/antalya/belek/the-land-of-legends-nickelodeon-hotels-and-resorts-antalya"
-  - src: "/images/uploads/venue-nickelodeon-hotels-resorts-antalya-r01.jpg"
-    alt: "A bright restaurant with white tables, green and orange chairs, colourful pop-art wall panels and large windows opening onto a terrace with striped awnings."
-    caption: "The restaurant"
-    credit: "thelandoflegends.com"
-    source: "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya"
   - src: "/images/uploads/venue-nickelodeon-hotels-resorts-antalya-r02.jpg"
     alt: "A colourful lounge with a small stage and screen wall, purple columns, a swirling blue patterned floor, orange armchairs and tables near the bar."
     caption: "The lounge and stage"
@@ -75,6 +75,7 @@ photos_official:
     credit: "thelandoflegends.com"
     source: "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya"
 photo_source: "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya"
+vibes: ["kids", "fun"]
 ---
 Nickelodeon Hotels & Resorts Antalya sits inside The Land of Legends, the theme park and shopping complex in Kadriye, on the Belek side of Antalya. It opened in 2025 with 238 rooms and 924 beds, and every room is themed on a Nickelodeon show: SpongeBob SquarePants, PAW Patrol, Dora, Teenage Mutant Ninja Turtles or Star Trek. We read The Land of Legends' official hotel and park pages on 21 December 2026.
 

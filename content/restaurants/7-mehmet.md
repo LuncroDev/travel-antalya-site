@@ -33,8 +33,8 @@ michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bi
 seo_title: "7 Mehmet Antalya: Kültür Parkı Menu, Hours & Booking"
 seo_description: "7 Mehmet in Antalya's Atatürk Kültür Parkı: a family kitchen since 1937. Signature dishes, the sea-view terrace, opening hours and how to book."
 photos_official:
-  - src: "/images/uploads/venue-7-mehmet-p01.webp"
   - src: "/images/uploads/venue-7-mehmet-p02.webp"
+  - src: "/images/uploads/venue-7-mehmet-p01.webp"
   - src: "https://7mehmet.com/images/restaurant/1_7-mehmet-antalya_0.jpg"
   - src: "/images/uploads/venue-7-mehmet-r01.jpg"
     source: "https://7mehmet.com/en/7-mehmet-antalya"
@@ -44,6 +44,8 @@ photos_official:
     credit: "7mehmet.com"
     source: "https://7mehmet.com/en/7-mehmet-antalya"
 photo_source: "https://7mehmet.com/en/7-mehmet-antalya"
+vibes: ["sunset", "special", "local"]
+vibe_line: "Antalya classics since 1937, above Konyaaltı Beach."
 ---
 7 Mehmet has been feeding Antalya since **1937**, when the first stove was lit at the old fish market. Today the Antalya restaurant sits in Atatürk Kültür Parkı in Meltem, west of the old town, and the third generation of the Akdağ family runs it. The cooking pairs old Antalya recipes and local produce with a lighter, modern Mediterranean touch. We read 7 Mehmet's own pages, Gault&Millau Türkiye's profile and the press articles listed for this page on 13 December 2026.
 

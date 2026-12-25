@@ -16,13 +16,15 @@ seo_description: "Balamir Cafe in Beldibi, Kemer: an all-day café with a pool a
 booking_note: "The online booking form is still marked 'coming soon' and the site gives two sets of hours, so message or call +90 506 193 43 45 before you go."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-balamir-cafe-beldibi-1.webp"
-    alt: "Inside Balamir Cafe: a straw lampshade in the foreground and arched wall niches with a menu screen behind"
-    caption: "Inside the café"
   - src: "/images/uploads/venue-balamir-cafe-beldibi-2.webp"
     alt: "A lit pool at night in front of Balamir Cafe's terrace tables and open doorway"
     caption: "The pool and terrace at night"
+  - src: "/images/uploads/venue-balamir-cafe-beldibi-1.webp"
+    alt: "Inside Balamir Cafe: a straw lampshade in the foreground and arched wall niches with a menu screen behind"
+    caption: "Inside the café"
 photo_source: "https://www.balamircafe.com/"
+vibes: ["breakfast", "bars"]
+vibe_line: "A pool, sunbeds and an all-day kitchen in Beldibi."
 ---
 Balamir Cafe is an all-day café-restaurant in Beldibi, the resort village outside Kemer town, at Molla Musa Caddesi 26/1 in Bahçecik Mahallesi. The site dates the business to 2004 and claims more than 20 years in the trade. It is clearly current: the footer reads © 2026, the menu says prices were last updated on 18 August 2026, and the blog posts are dated August 2026. Every price is in lira with VAT included, and the menu warns that a service charge may be added.
 

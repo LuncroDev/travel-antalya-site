@@ -23,8 +23,8 @@ michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bi
 seo_title: "Fatma Sultan, Haşimişcan Antalya: Menu, Vegan & Hours"
 seo_description: "Fatma Sultan in Haşimişcan near Kaleiçi: mantı, hünkar beğendi and vegan dishes in a restored 1800s house. Prices, hours and booking."
 photos_official:
-  - src: "/images/uploads/venue-fatma-sultan-turk-mutfagi-p01.webp"
   - src: "/images/uploads/venue-fatma-sultan-turk-mutfagi-p02.webp"
+  - src: "/images/uploads/venue-fatma-sultan-turk-mutfagi-p01.webp"
   - src: "/images/uploads/venue-fatma-sultan-turk-mutfagi-g01.webp"
     credit: "fatmasultanrestaurant.com"
     source: "https://www.fatmasultanrestaurant.com/tr"
@@ -41,6 +41,8 @@ photos_official:
     caption: "Fatma Sultan Türk Mutfağı"
     alt: "Fatma Sultan Türk Mutfağı"
 photo_source: "https://www.fatmasultanrestaurant.com/tr"
+vibes: ["green", "garden", "breakfast", "local"]
+vibe_line: "Hand-made mantı and a full vegan menu in an 1800s house."
 ---
 Fatma Sultan Türk Mutfağı cooks Turkish home dishes and Ottoman classics in an old house in Haşimişcan, a short walk from Kaleiçi. Breakfast starts in the morning. Later come hand-made mantı, aubergine-and-meat dishes and a full vegan menu, served until late evening. We read the restaurant's own website on 14 December 2026.
 

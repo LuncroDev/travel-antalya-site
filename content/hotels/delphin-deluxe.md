@@ -43,6 +43,7 @@ photos_official:
     credit: "media-cdn.holidaycheck.com"
     source: "https://media-cdn.holidaycheck.com/w_1280%2Ch_720%2Cc_fit%2Cq_auto%2Cf_auto/ugc/images/5b3534a5-2ca1-468d-b914-bc6327416d19"
 photo_source: "https://www.delphinhotel.com/en/"
+vibes: ["beach"]
 ---
 Delphin Deluxe is based in the Alara tourism area at Okurcalar, within Alanya district. It is a separate property from Delphin Palace and the other Lara hotels, useful to distinguish when comparing transfer routes.
 

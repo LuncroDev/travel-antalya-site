@@ -53,6 +53,7 @@ photos_official:
     credit: "vtours.com"
     source: "https://www.vtours.com/vtours.de/daten/hotel/AYT1032/870/ayt1032_concorde_de_luxe_resort_1101234_1.jpg"
 photo_source: "https://concordehotels.com/tr/oteller/concorde-de-luxe-resort"
+vibes: ["beach", "winter", "fun"]
 ---
 Concorde De Luxe Resort belongs to Concorde Hotels & Resorts, part of ZAF Grup, and stands on the Lara coast. Its building takes its cue from the Concorde airliner, and the hotel's Turkish pages describe the board as Ultra Her Şey Dahil, ultra all-inclusive. We read the hotel's official Turkish and English pages on 21 December 2026.
 

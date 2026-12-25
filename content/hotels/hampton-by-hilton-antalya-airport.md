@@ -21,6 +21,9 @@ seo_title: "Hampton Antalya Airport: Breakfast, Parking"
 seo_description: "Hampton by Hilton Antalya Airport in Altınova: 150 rooms, free hot breakfast and parking, pets up to 30 kg allowed, but no pool and no airport shuttle."
 booking_note: "Hilton lists no airport shuttle, so budget for a taxi, and its pages give the airport as both 0 km and 5 km away — check the drive time for an early flight."
 photos_official:
+  - src: "/images/uploads/venue-hampton-by-hilton-antalya-airport-4.jpg"
+    alt: "The Hub, the hotel's breakfast area: round tables with wicker chairs, grey banquettes and paper pendant lamps by tall windows"
+    caption: "The Hub, the breakfast area"
   - src: "/images/uploads/venue-hampton-by-hilton-antalya-airport-1.jpg"
     alt: "Hampton by Hilton Antalya Airport at dusk: a tall glass and dark-panelled tower with red Hampton signs on the roof and above the entrance"
     caption: "The hotel at dusk"
@@ -30,10 +33,8 @@ photos_official:
   - src: "/images/uploads/venue-hampton-by-hilton-antalya-airport-3.jpg"
     alt: "A twin room at Hampton by Hilton Antalya Airport with two beds, an armchair and a full-height window"
     caption: "A twin room"
-  - src: "/images/uploads/venue-hampton-by-hilton-antalya-airport-4.jpg"
-    alt: "The Hub, the hotel's breakfast area: round tables with wicker chairs, grey banquettes and paper pendant lamps by tall windows"
-    caption: "The Hub, the breakfast area"
 photo_source: "https://www.hilton.com/en/hotels/aytaahx-hampton-antalya-airport/"
+vibes: ["city"]
 ---
 Hampton by Hilton Antalya Airport is a plain, practical stop for the night before an early flight or after a late one. It belongs to Hilton's Hampton brand, has 150 rooms, and keeps things simple: a free hot breakfast, free Wi-Fi and free parking, but no pool, spa or bar. Hilton's pages for the hotel carry a "©2026 Hilton" footer.
 

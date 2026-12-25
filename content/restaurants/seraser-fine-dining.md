@@ -34,6 +34,8 @@ photos_official:
     credit: "seraserrestaurant.com"
     source: "https://www.seraserrestaurant.com/en/"
 photo_source: "https://www.seraserrestaurant.com/en/"
+vibes: ["special", "datenight"]
+vibe_line: "Kaleiçi’s dress-up dinner, cooked over fire."
 ---
 Seraser is Kaleiçi's dress-up dinner. It sits in one of the old town's historic houses on Paşa Cami Sokak, and the cooking starts from Anatolian recipes and reworks them, often over the kitchen fire. If you want one special meal in [Kaleiçi](/things-to-do/kaleici-old-town/), this is the obvious candidate. We read Seraser's menu, story and booking pages, the Tuvana Hotel's pages and Gault&Millau's entry on 11 December 2026.
 

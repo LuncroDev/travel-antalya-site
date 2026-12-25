@@ -16,19 +16,21 @@ seo_description: "Zula in central Side: a sea-view restaurant with a long serpme
 booking_note: "The site publishes no prices and no opening hours. Message or call 0533 191 07 77 to book and to check it is open, especially outside the summer season."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-zula-side-3.jpg"
+    alt: "Grilled octopus, squid, prawns and fish on a plate with rocket at Zula, Side"
+    caption: "The mixed fish plate"
   - src: "/images/uploads/venue-zula-side-1.jpg"
     alt: "Diners at lamp-lit tables on Zula's seafront terrace in Side at night"
     caption: "The seafront terrace at night"
   - src: "/images/uploads/venue-zula-side-2.jpg"
     alt: "A serpme breakfast spread with eggs, cheeses, jams and pastries at Zula, Side"
     caption: "The serpme breakfast"
-  - src: "/images/uploads/venue-zula-side-3.jpg"
-    alt: "Grilled octopus, squid, prawns and fish on a plate with rocket at Zula, Side"
-    caption: "The mixed fish plate"
   - src: "/images/uploads/venue-zula-side-4.jpg"
     alt: "Çökertme kebabı with matchstick potatoes and yoghurt in a bowl at Zula, Side"
     caption: "Çökertme kebabı"
 photo_source: "https://www.zulaside.com/"
+vibes: ["breakfast", "sunset", "fish", "green", "family"]
+vibe_line: "A long breakfast or grilled octopus, with the sea in view."
 ---
 Zula is a restaurant in Side, in Manavgat district, that sells itself on the view as much as the food. Its pages talk of the Mediterranean at sunset, sea breezes and moonlight, and describe a kitchen built on Mediterranean cooking with Ottoman dishes and a few world-food detours. The site carries a 2026 copyright and a long menu in Turkish.
 

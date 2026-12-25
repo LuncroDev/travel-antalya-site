@@ -38,6 +38,8 @@ photos_official:
     credit: "cineocucina.com"
     source: "https://www.cineocucina.com/en"
 photo_source: "https://www.cineocucina.com/en"
+vibes: ["datenight", "garden", "special"]
+vibe_line: "Candle-lit stone terraces among olive trees."
 ---
 Çi Neo Cucina is an evening restaurant in a garden of olive trees on Uğur Mumcu Caddesi, the road from [Kaş](/destinations/kas/) town towards the peninsula. Chef **Simge Manacıoğlu** cooks a short, seasonal menu from local produce, and the 2027 MICHELIN Guide Türkiye lists it among its Antalya selections, without a star or Bib Gourmand. We read the restaurant's English home page, its about and chef pages, and its MICHELIN page on 23 December 2026. We have not eaten here.
 

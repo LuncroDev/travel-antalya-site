@@ -60,6 +60,7 @@ photos_official:
     credit: "content.tui.co.uk"
     source: "https://content.tui.co.uk/adamtui/2023_2/28_15/f1895b16-3ff7-40c4-bc45-afb70101bfc8/ACC_038787_TUR_35_F2B01_WEBWebOriginalCompressed.jpg?i10c=img.resize%28width%3A1080%29%3Bimg.crop%28width%3A1080%2Cheight%3A608%29"
 photo_source: "https://www.alibey.com/en/club"
+vibes: ["fun", "sport", "kids"]
 ---
 Ali Bey Club Manavgat is the Ali Bey Hotels & Resorts family holiday village in the Kızılağaç tourism area of Manavgat. Its rooms are spread through gardens in a style the group calls traditional Turkish, and it shares its address with the separately named Ali Bey Park Manavgat. Ali Bey does not publish a board basis for the Club on its website. We read the hotel's official English and Turkish pages on 21 December 2026.
 

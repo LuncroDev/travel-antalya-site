@@ -87,6 +87,8 @@ module.exports = {
           { label: 'Alanya', href: '/hotels/?area=Alanya' }
         ] },
         { title: 'By style', href: '/hotels/', links: [
+          { label: 'Pure luxury', href: '/hotels/?vibe=lux' },
+          { label: 'Into nature', href: '/hotels/?vibe=nature' },
           { label: 'Coastal resorts', href: '/hotels/?type=Coastal%20resort' },
           { label: 'Golf resorts', href: '/hotels/?type=Golf%20resort' },
           { label: 'Boutique & heritage', href: '/hotels/?type=Boutique%20%26%20heritage' },
@@ -104,19 +106,22 @@ module.exports = {
     {
       label: 'Eat & Drink', href: '/restaurants/', icon: 'food',
       groups: [
-        { title: 'Restaurants', href: '/restaurants/', links: [
-          { label: 'All restaurants', href: '/restaurants/' },
-          { label: 'Seafood & meze', href: '/restaurants/?q=seafood' },
+        { title: 'Restaurants & bars', href: '/restaurants/', links: [
+          { label: 'All restaurants & bars', href: '/restaurants/' },
+          { label: 'Bars & night out', href: '/restaurants/?vibe=bars' },
+          { label: 'Sea & sunset tables', href: '/restaurants/?vibe=sunset' },
+          { label: 'Slow breakfasts', href: '/restaurants/?vibe=breakfast' },
+          { label: 'Seafood & meze', href: '/restaurants/?vibe=fish' },
           { label: 'Traditional Turkish', href: '/restaurants/?q=turkish' },
           { label: 'Regional Antalya dishes', href: '/restaurants/?q=regional' },
-          { label: 'Vegan & vegetarian', href: '/restaurants/?q=vegan' }
+          { label: 'Vegan & vegetarian', href: '/restaurants/?vibe=green' }
         ] },
         { title: 'Where to eat', href: '/restaurants/', links: [
-          { label: 'Kaleiçi', href: '/restaurants/?q=kaleici' },
-          { label: 'Lara', href: '/restaurants/?q=lara' },
-          { label: 'Side', href: '/restaurants/?q=side' },
+          { label: 'Kaleiçi', href: '/restaurants/?area=Kalei%C3%A7i%20old%20town' },
+          { label: 'Lara', href: '/restaurants/?area=Lara%20%26%20%C5%9Eirinyal%C4%B1' },
+          { label: 'Side', href: '/restaurants/?area=Side' },
           { label: 'Kaş & Kalkan', href: '/restaurants/?q=kas' },
-          { label: 'Alanya', href: '/restaurants/?q=alanya' }
+          { label: 'Alanya', href: '/restaurants/?area=Alanya' }
         ] }
       ],
       features: [

@@ -49,6 +49,8 @@ photos_official:
     credit: "coinventmediastorage.blob.core.windows.net"
     source: "https://coinventmediastorage.blob.core.windows.net/restaurant/b60624c921d6707a49b5c3e3b2edccb9cf43d25752ad6f5320823ab8cd0962bb"
 photo_source: "https://vahaprestaurant.com/"
+vibes: ["grill", "special"]
+vibe_line: "Dry-aged steaks and more than twenty kebabs."
 ---
 Vahap Usta Et Restaurant is a meat restaurant in Gürsu, a Konyaaltı neighbourhood west of Antalya's centre. "Et" means meat, and the menu means it: dry-aged steaks, lamb from the grill, a long list of kebabs and plenty of meze to start. Come hungry, and come with friends. We read the restaurant's own website on 14 December 2026. It publishes no prices and no opening hours.
 

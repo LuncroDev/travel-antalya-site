@@ -23,6 +23,8 @@ photos_official:
   - src: "https://www.villaokan.com/sayfa/files/images/bg-11.jpg"
   - src: "https://www.villaokan.com/sayfa/files/images/bg-13.jpg"
 photo_source: "https://www.villaokan.com/en/"
+vibes: ["garden", "family", "music", "world"]
+vibe_line: "A garden, a playground and live music evenings."
 ---
 Villa Okan is on Bostancıpınarı Caddesi in central Alanya. The official site highlights its garden, historic atmosphere, Italian and Mexican dishes, cocktails and live music evenings.
 

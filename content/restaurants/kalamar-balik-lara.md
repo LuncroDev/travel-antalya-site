@@ -16,6 +16,11 @@ tagline: "Fresh fish, meze and sea-view tables on the cliffs of old Lara."
 source_label: "Official venue information"
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-kalamar-balik-lara-g03.webp"
+    credit: "kalamarbalik.com.tr"
+    source: "https://www.kalamarbalik.com.tr/"
+    caption: "Kalamar Balık"
+    alt: "Kalamar Balık"
   - src: "/images/uploads/venue-kalamar-balik-lara-g01.webp"
     credit: "kalamarbalik.com.tr"
     source: "https://www.kalamarbalik.com.tr/"
@@ -26,11 +31,8 @@ photos_official:
     source: "https://antalyain.com/mekan/restaurant/kalamar-balik"
     caption: "Kalamar Balık"
     alt: "Kalamar Balık"
-  - src: "/images/uploads/venue-kalamar-balik-lara-g03.webp"
-    credit: "kalamarbalik.com.tr"
-    source: "https://www.kalamarbalik.com.tr/"
-    caption: "Kalamar Balık"
-    alt: "Kalamar Balık"
+vibes: ["fish", "sunset", "datenight"]
+vibe_line: "Fish mantı and sea-view tables on the Lara cliffs."
 ---
 Kalamar Balık is a seafood restaurant in Eski Lara, the older part of Antalya's Lara district. Its own pages promise fish and seafood bought fresh every day, cooked by its chefs to traditional recipes with modern touches, and served at sea-view tables on the cliffs. The site carries a 2026 copyright and a full online menu, in Turkish.
 

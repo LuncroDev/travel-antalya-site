@@ -29,6 +29,8 @@ photos_official:
     alt: "Flames leaping from a cast-iron pan of meat on a gas burner in a dark kitchen"
     caption: "A sac dish finished over the flame"
 photo_source: "https://www.taskapilara.com/"
+vibes: ["music", "meyhane", "bars"]
+vibe_line: "A singer on stage from Tuesday to Saturday."
 ---
 Taşkapı Lara is a restaurant built around the evening's music: you come for dinner, a table of meze and Turkish singers on stage until past midnight. It is on Lara Caddesi in Çağlayan, on the city side of Lara, and says it is in its tenth year. We read its official website on 27 November 2026; the footer reads © 2026.
 

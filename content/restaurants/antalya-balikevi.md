@@ -29,10 +29,12 @@ tagline: "A garden fish restaurant off Eski Lara Yolu in Çağlayan, cooking sea
 source_label: Official venue information
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-antalya-balikevi-1.webp"
   - src: "/images/uploads/venue-antalya-balikevi-2.webp"
+  - src: "/images/uploads/venue-antalya-balikevi-1.webp"
   - src: "/images/uploads/venue-antalya-balikevi-3.webp"
 photo_source: "https://antalyabalikevi.com.tr/"
+vibes: ["fish", "garden", "special"]
+vibe_line: "Seasonal fish and olive-oil meze in a garden."
 ---
 Antalya Balıkevi is a seafood restaurant on a side street off Eski Lara Yolu in Çağlayan, on the Lara side of Muratpaşa. Don't confuse it with Lara Balık or Barınak Balık Evi, separate restaurants with similar names. Its motto is *Gelenekten Geleceğe*, "from tradition to the future", and it holds a Gault&Millau toque. We read its website, Gault&Millau's pages and two Oggusto reports on 18 December 2026.
 

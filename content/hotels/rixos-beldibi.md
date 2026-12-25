@@ -21,6 +21,11 @@ seo_title: "Rixos Beldibi, Kemer: 13+ Beach Resort Guide"
 seo_description: "Rixos Beldibi near Kemer: 190 rooms for guests 13+, a 275 m sand-and-pebble beach with a pier, Anjana Spa, a heated indoor pool and Land of Legends entry."
 booking_note: "Rixos calls the hotel 13+, but one rixos.com listing says +16 and Accor tags it family friendly. Confirm the age rule and which pool is heated on your dates."
 photos_official:
+  - src: "/images/uploads/venue-rixos-beldibi-3.webp"
+    alt: "A large curved outdoor pool ringed by lawns, palms and pines, with hotel wings on the right and the open sea on the left."
+    caption: "The main outdoor pool"
+    credit: "rixos.com"
+    source: "https://www.rixos.com/hotel-resort/rixos-beldibi-16-land-legends-access"
   - src: "/images/uploads/venue-rixos-beldibi-1.jpg"
     alt: "An aerial view of a wooden pier with white parasols reaching into calm blue water, a long pale beach and a white hotel block below a rocky mountain."
     caption: "The pier and the beach"
@@ -31,17 +36,13 @@ photos_official:
     caption: "Beach cabanas in front of the hotel"
     credit: "rixos.com"
     source: "https://www.rixos.com/hotel-resort/rixos-beldibi-16-land-legends-access"
-  - src: "/images/uploads/venue-rixos-beldibi-3.webp"
-    alt: "A large curved outdoor pool ringed by lawns, palms and pines, with hotel wings on the right and the open sea on the left."
-    caption: "The main outdoor pool"
-    credit: "rixos.com"
-    source: "https://www.rixos.com/hotel-resort/rixos-beldibi-16-land-legends-access"
   - src: "/images/uploads/venue-rixos-beldibi-4.webp"
     alt: "A Classic Room with a wide bed, a padded headboard, two armchairs and a balcony door looking out over palms to the sea."
     caption: "A Classic Room with a sea view"
     credit: "rixos.com"
     source: "https://www.rixos.com/hotel-resort/rixos-beldibi-16-land-legends-access"
 photo_source: "https://www.rixos.com/hotel-resort/rixos-beldibi-16-land-legends-access"
+vibes: ["adults", "winter"]
 ---
 Rixos Beldibi is a five-star all-inclusive on the shore at Beldibi, on the northern stretch of the [Kemer](/destinations/kemer/) coast. Rixos sells it under its "Just Two" concept, which it describes as 13+ and adults-only: a resort for couples, friends and solo travellers. We read Rixos's hotel page (a stored copy of 21 December), its FAQ and its Polish long-stay offer, plus the Accor booking page (a stored copy of 21 December), on 22 December 2026. We have not stayed here.
 

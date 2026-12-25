@@ -14,6 +14,11 @@ tagline: "A central Kaş restaurant for Turkish breakfast, meze and home-style m
 source_label: "Official venue information"
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-bi-lokma-restaurant-r02.jpg"
+    alt: "Terrace tables with green chairs and floral cushions overlooking the harbour, with moored boats, a palm trunk, and the sea and hills beyond."
+    caption: "Harbour-view terrace"
+    credit: "cdn-europe.dugunbuketi.com"
+    source: "https://cdn-europe.dugunbuketi.com/media/141308/conversions/bi-lokma-restaurant-4ZgpyV4-lg.jpg"
   - src: "/images/uploads/venue-bi-lokma-restaurant-r01.jpg"
     alt: "A stone building with a wooden balcony and blue shutters behind a white picket fence, with a green bi lokma Mama's Kitchen sign by the gate."
     caption: "The entrance and sign"
@@ -34,12 +39,9 @@ photos_official:
     caption: "Bi Lokma Restaurant"
     credit: "dugunbuketi.com"
     source: "https://dugunbuketi.com/fiyati/bi-lokma-restaurant-nikah-sonrasi-yemek-mekanlari-kas-antalya"
-  - src: "/images/uploads/venue-bi-lokma-restaurant-r02.jpg"
-    alt: "Terrace tables with green chairs and floral cushions overlooking the harbour, with moored boats, a palm trunk, and the sea and hills beyond."
-    caption: "Harbour-view terrace"
-    credit: "cdn-europe.dugunbuketi.com"
-    source: "https://cdn-europe.dugunbuketi.com/media/141308/conversions/bi-lokma-restaurant-4ZgpyV4-lg.jpg"
 photo_source: "https://www.tripadvisor.com/LocationPhotoDirectLink-g297965-d1788488-i137228533-Bi_Lokma_Restaurant-Kas_Turkish_Mediterranean_Coast.html"
+vibes: ["local", "garden", "breakfast"]
+vibe_line: "Home-style mantı and garden tables in Kaş."
 ---
 Bi Lokma’s official site describes breakfast, garden dining, meze and freshly prepared Turkish dishes. It is on Uğur Mumcu Caddesi in Andifli and offers a broad menu rather than a fixed tasting format.
 

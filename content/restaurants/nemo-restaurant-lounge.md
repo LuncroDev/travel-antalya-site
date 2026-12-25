@@ -33,6 +33,8 @@ photos_official:
   - src: "https://cdn.prod.website-files.com/676813ee717640eb15aace28/69e8c8f82e57dd86a5d441d7_Nemo%20Slider%20Image%203%20-%20Embrace%20Elegance.webp"
   - src: "https://cdn.prod.website-files.com/676813ee717640eb15aace28/69ea08b18934147ca6390b1d_68baabfd9e25ae12b879bcec_68834346fc3d71c8560f4155_Nemo1823%20(1).webp"
 photo_source: "https://www.nemorestaurants.com/"
+vibes: ["special", "world", "fish"]
+vibe_line: "Dinner beside an aquarium, with two toques to its name."
 ---
 NEMO is the aquarium restaurant at The Land of Legends, the theme park and shopping complex in Kadriye, Belek. Tables look into an underwater tank, and the kitchen mixes modern European seafood with Japanese and wider Asian cooking. Gault&Millau raised it from one toque to two in its 2027 guide. We read NEMO's own pages and Gault&Millau's on 16 December 2026.
 

@@ -16,12 +16,12 @@ seo_description: "Etna Fish House, a family-run fish house in Kaş town: fish wr
 booking_note: "Call +90 531 402 04 04; the restaurant asks you to book in July and August and says you can usually walk in the rest of the year. Prices change with the season and the day's catch, so confirm the fish price before ordering."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-etna-fish-house-kas-1.webp"
-    alt: "Etna Fish House at night: lit yellow signs over a wooden front, glass-fronted fridges inside and a board advertising the free salad bar"
-    caption: "The street front at night"
   - src: "/images/uploads/venue-etna-fish-house-kas-3.jpg"
     alt: "A mixed seafood platter with grilled salmon, prawns in a cast-iron dish, calamari rings, mussel skewers, chips and dips"
     caption: "A mixed seafood platter"
+  - src: "/images/uploads/venue-etna-fish-house-kas-1.webp"
+    alt: "Etna Fish House at night: lit yellow signs over a wooden front, glass-fronted fridges inside and a board advertising the free salad bar"
+    caption: "The street front at night"
   - src: "/images/uploads/venue-etna-fish-house-kas-4.webp"
     alt: "Steel trays at the salad bar holding green salad, onion salad with sumac and chopped tomato salad"
     caption: "The free salad bar"
@@ -31,6 +31,8 @@ photos_official:
     credit: "etnafishhouse.com"
     source: "https://etnafishhouse.com/en/"
 photo_source: "https://etnafishhouse.com/en/galeri/"
+vibes: ["fish", "local"]
+vibe_line: "Fish sandwiches and platters on a Kaş back street."
 ---
 Etna Fish House is a small, family-run fish restaurant in the old part of Kaş, a couple of minutes uphill from the harbour. It's a casual place for a fish sandwich at lunch or a grilled fish and a glass of rakı in the evening, and every main dish comes with a free salad bar. The website carries a "© 2026 Etna Fish House" footer, and its own Kaş eating guide was updated on 1 September 2026. The address is Öztürk Sokak No. 17 D:F in Andifli, next to the Upper House hotel.
 

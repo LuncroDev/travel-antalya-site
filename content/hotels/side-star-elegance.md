@@ -38,6 +38,7 @@ photos_official:
     source: "https://travel-antalya.com/hotels/side-star-elegance/"
   - src: "https://www.sidestarhotels.com/storage/dinings/January2026/rhH0hNJDgjsqwsmcsRXO-medium.webp"
 photo_source: "https://www.sidestarhotels.com/elegance/en/activity/beach-and-pools"
+vibes: ["beach", "winter"]
 ---
 Side Star Elegance is the Side Star group's five-star, ultra all-inclusive hotel at Kumköy, just outside Side. It opened in 1987 and was last renovated in 2015. We read its website and its summer 2026 and winter 2026–27 concept sheets on 21 December 2026.
 

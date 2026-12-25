@@ -45,6 +45,7 @@ photos_official:
     credit: "ngphaselisbay.com"
     source: "https://ngphaselisbay.com/en/gallery-album/"
 photo_source: "https://ngphaselisbay.com/en/"
+vibes: ["lux", "spa", "beach", "kids"]
 ---
 NG Phaselis Bay belongs to NG Hotels, a Turkish group with resorts in several parts of the country. It stands in Göynük, about 5 km from Kemer town centre, and runs on the group's NG Ultra All-Inclusive concept. The hotel calls itself a five-star "Unique Lifestyle Resort". We read the hotel's official English pages on 21 December 2026.
 

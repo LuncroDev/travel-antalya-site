@@ -20,10 +20,12 @@ michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (c
 seo_title: "Side Orfoz Restaurant, Side Harbour: Menu and Prices"
 seo_description: "Side Orfoz on Liman Caddesi in ancient Side: fresh fish, grills and steaks, menu prices read on 15 December 2026, booking and what to check first."
 photos_official:
+  - src: "/images/uploads/venue-side-orfoz-restaurant-3.jpg"
   - src: "/images/uploads/venue-side-orfoz-restaurant-1.jpg"
   - src: "/images/uploads/venue-side-orfoz-restaurant-2.jpg"
-  - src: "/images/uploads/venue-side-orfoz-restaurant-3.jpg"
 photo_source: "https://sideorfozrestaurant.com/EN"
+vibes: ["fish", "sunset"]
+vibe_line: "Fish and sunset views by ancient Side’s harbour."
 ---
 Side Orfoz is a seafood and grill restaurant on Nar Sokak, just off Liman Caddesi, the harbour street of ancient Side. Its site calls it the oldest restaurant in old Side but gives no founding year. The menu runs from daily meze and fresh fish to Turkish grills and steaks. We read the restaurant's own website and its English and Turkish menus on 15 December 2026.
 

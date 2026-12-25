@@ -31,6 +31,8 @@ photos_official:
     source: "https://ehlikeyfkas.com/tr/gallery"
     caption: "Ehl-i Keyf Meyhane Kaş"
     alt: "Ehl-i Keyf Meyhane Kaş"
+vibes: ["meyhane", "garden"]
+vibe_line: "Forty cold meze under the olive trees."
 ---
 Ehl-i Keyf is a meyhane, the Turkish tavern where an evening is built from small plates and rakı. Its own story page frames it as a meeting place that mixes old meyhane culture with a relaxed Mediterranean mood: modern takes on traditional meze, produce from local suppliers, fresh seafood, and long tables made for conversation. The site carries a 2026 footer and a current menu.
 

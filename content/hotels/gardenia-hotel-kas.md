@@ -28,16 +28,16 @@ seo_title: "Gardenia Hotel Kaş: Art-Filled Rooms in Central Kaş"
 seo_description: "Gardenia Hotel Kaş on Hükümet Caddesi: guests 12 and over, 250 paintings, seven room types of 20–50 m², a terrace breakfast and no lift."
 booking_note: "The site gives no room count, opening months or breakfast price. Ask whether breakfast is included, and remember there's no lift."
 photos_official:
-  - src: "/images/uploads/venue-gardenia-hotel-kas-1.jpg"
-    alt: "A bright suite with a sofa, desk and wall TV, glass doors open onto a terrace with sun loungers and a view of the sea and a wooded headland."
-    caption: "Junior Suite with terrace and sea view"
-    credit: "gardeniahotelkas.com"
-    source: "https://gardeniahotelkas.com/en/our-rooms/junior-suite-with-terrace-sea-view/"
   - src: "/images/uploads/venue-gardenia-hotel-kas-4.jpg"
     alt: "A breakfast table laid with bread, cheeses, olives, tomatoes and orange juice on a terrace above the blue sea, with a palm in front."
     caption: "Breakfast on the terrace"
     credit: "gardeniahotelkas.com"
     source: "https://gardeniahotelkas.com/en/breakfast/"
+  - src: "/images/uploads/venue-gardenia-hotel-kas-1.jpg"
+    alt: "A bright suite with a sofa, desk and wall TV, glass doors open onto a terrace with sun loungers and a view of the sea and a wooded headland."
+    caption: "Junior Suite with terrace and sea view"
+    credit: "gardeniahotelkas.com"
+    source: "https://gardeniahotelkas.com/en/our-rooms/junior-suite-with-terrace-sea-view/"
   - src: "/images/uploads/venue-gardenia-hotel-kas-3.jpg"
     alt: "A double room with white bedding, framed paintings, a leather armchair and a balcony door open to the blue sea."
     caption: "Double Room with sea view"
@@ -49,6 +49,7 @@ photos_official:
     credit: "gardeniahotelkas.com"
     source: "https://gardeniahotelkas.com/en/our-rooms/deluxe-suite-with-jacuzzi-sea-view/"
 photo_source: "https://gardeniahotelkas.com/en/our-rooms/"
+vibes: ["adults", "small", "views"]
 ---
 Gardenia Hotel Kaş, which also calls itself Gardenia Boutique Hotel, is a small hotel on Hükümet Caddesi in the middle of [Kaş](/destinations/kas/). Its calling card is art: 250 paintings fill the walls, lobby and rooms, and the hotel bills itself as the most art-loving in town. We read its English and Turkish pages on 22 December 2026. The footer says © 2026, though most photos were uploaded in 2021. We have not stayed here.
 

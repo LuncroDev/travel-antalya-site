@@ -75,6 +75,7 @@ photos_official:
     credit: "papillon.com.tr"
     source: "https://papillon.com.tr/en/accommodation/"
 photo_source: "https://papillon.com.tr/en/accommodation/"
+vibes: ["kids", "fun", "nature"]
 ---
 Papillon Belvil is the family hotel of Papillon Hotels, the Belek group behind Papillon Zeugma Relaxury and Papillon Ayscha, and Papillon calls it one of Turkey's most popular family hotels. Its official pages do not name the board plan, so treat that as a question for the hotel. We read Papillon's official English pages for Belvil on 21 December 2026; its fact sheet PDF would not open for us.
 

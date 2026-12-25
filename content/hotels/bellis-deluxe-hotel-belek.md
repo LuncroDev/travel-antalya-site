@@ -43,6 +43,7 @@ photos_official:
     alt: "Buffet counters in the Bellissimo main restaurant at Bellis Deluxe Hotel"
     caption: "Bellissimo main restaurant"
 photo_source: "https://bellis.com.tr/en"
+vibes: ["kids", "nature", "winter"]
 ---
 Bellis Deluxe Hotel is a large family resort on the Belek coast. Its history page says it took its first guests in 1992 and was fully renovated in 2014. The grounds cover 135,000 m² of pine and eucalyptus. The site is current: it has an accommodation page for COP31, the climate conference held in Antalya from 9 to 20 November 2026.
 

@@ -35,6 +35,8 @@ photos_official:
     credit: "dynamic-media-cdn.tripadvisor.com"
     source: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/25/4c/e4/3a/caption.jpg?h=1200&s=1&w=1200"
 photo_source: "https://guverterestoran.com/"
+vibes: ["sunset", "fish"]
+vibe_line: "Harbour street seafood, facing the castle and the Red Tower."
 ---
 Güverte, Turkish for "deck", is a restaurant on İskele Caddesi, the harbour street in central Alanya. Its site says it has served here since 2009 and sells it on the view: Alanya Castle and the Red Tower above the sea, and the harbour below. It belongs to the local Kaptan Hotels group, and the site carries a 2026 copyright and a full menu in Turkish.
 

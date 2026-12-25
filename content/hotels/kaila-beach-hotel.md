@@ -45,6 +45,7 @@ photos_official:
     credit: "kailabeachhotel.com"
     source: "https://kailabeachhotel.com/rooms/deluxe-standard/"
 photo_source: "https://kailabeachhotel.com/"
+vibes: ["kids", "winter"]
 ---
 Kaila Beach Hotel is a five-star all-inclusive resort in Oba, the residential quarter on the eastern side of Alanya town in [Alanya district](/destinations/alanya/). It's run by Kaila Hotels, which says it has been in business since 1991. Unlike most big Alanya resorts, which sit 20 km or more out along the coast road, this one is on the edge of town. We read the hotel's home, contact, rooms, pools, kids' club, dining and gallery pages on 25 December 2026; the rooms and contact pages came back as stored copies from 9 December and 27 November 2026. We have not stayed here.
 

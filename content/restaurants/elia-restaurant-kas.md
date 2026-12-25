@@ -16,6 +16,11 @@ tagline: "Seafood meze and wood-fired fish with a sunset view, out on the Çukur
 source_label: "Official venue information"
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-elia-restaurant-kas-g03.webp"
+    credit: "eliakas.com.tr"
+    source: "https://eliakas.com.tr/en"
+    caption: "Elia Restaurant Kaş"
+    alt: "Elia Restaurant Kaş"
   - src: "/images/uploads/venue-elia-restaurant-kas-g01.webp"
     credit: "eliakas.com.tr"
     source: "https://eliakas.com.tr/"
@@ -26,11 +31,8 @@ photos_official:
     source: "https://eliakas.com.tr/tr"
     caption: "Elia Restaurant Kaş"
     alt: "Elia Restaurant Kaş"
-  - src: "/images/uploads/venue-elia-restaurant-kas-g03.webp"
-    credit: "eliakas.com.tr"
-    source: "https://eliakas.com.tr/en"
-    caption: "Elia Restaurant Kaş"
-    alt: "Elia Restaurant Kaş"
+vibes: ["sunset", "fish", "meyhane"]
+vibe_line: "Wood-fired fish and a Kaş sunset."
 ---
 Elia is a seafood and meze restaurant on the Çukurbağ Peninsula, west of Kaş town. It calls its style a "modern meyhane": the long, slow evening of a Turkish tavern, updated for today. The name comes from the olive tree, and the restaurant's own story puts local fish and an open fire at the centre of the kitchen.
 

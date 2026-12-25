@@ -50,6 +50,7 @@ photos_official:
     caption: "Delphin Imperial"
     alt: "Delphin Imperial"
 photo_source: "https://www.delphinhotel.com/"
+vibes: ["fun", "kids"]
 ---
 Delphin Imperial is one of six five-star hotels in the Delphin Hotels & Resorts group, four of them on the Lara coast east of Antalya. It is in Kemerağzı, in the Aksu district, right on the beach, and runs on an ultra all-inclusive plan. We read the hotel's official English pages and the group's FAQ on 21 December 2026.
 

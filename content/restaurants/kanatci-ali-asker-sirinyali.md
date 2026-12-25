@@ -33,6 +33,8 @@ photos_official:
     credit: "cdn-europe.dugunbuketi.com"
     source: "https://cdn-europe.dugunbuketi.com/media/139851/conversions/kanatci-ali-asker-restaurant-6sJ4O1G-display.webp"
 photo_source: "https://cdn-europe.dugunbuketi.com/media/139851/conversions/kanatci-ali-asker-restaurant-6sJ4O1G-display.webp"
+vibes: ["grill", "local"]
+vibe_line: "Charcoal wings in Şirinyalı since 2002."
 ---
 Kanatçı Ali Asker is a grill house on Eski Lara Caddesi in Şirinyalı, built around one dish: chicken wings over charcoal. We read its official website on 1 December 2026. The footer reads © 2026, and the dish photos on its menu pages were uploaded in May and June 2026. The about page says it opened in Kaleiçi in 2002 and moved to its present address on the old Lara road in 2005.
 

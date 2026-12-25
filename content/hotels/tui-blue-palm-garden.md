@@ -29,6 +29,7 @@ photos_official:
     alt: "A hotel room with a double bed under a green throw, wooden headboard with reading lamps, an armchair and striped curtains at a balcony door"
     caption: "A Standard Double Room"
 photo_source: "https://www.tui-blue.com/en/en/hotels/tui-blue-palm-garden/"
+vibes: ["kids", "beach"]
 ---
 TUI BLUE Palm Garden is an all-inclusive beach resort at Kızılağaç, on the coast east of Manavgat town and well east of Side. It is run under TUI's own hotel brand, and everything below comes from the hotel's page on the TUI BLUE website, which we read on 6 December 2026 (footer © 2026). It is not the same hotel as the adults-only [TUI BLUE Side](/hotels/tui-blue-side/) at Kumköy.
 

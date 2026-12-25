@@ -31,8 +31,8 @@ booking_note: "The à la carte restaurants carry a cover charge in winter and ne
 seo_title: "Regnum Carya Belek: Rooms, Villas, Spa & Golf"
 seo_description: "Regnum Carya in Belek: 557 rooms and villas, open all year, heated winter pools, a 5,000 m² spa, a kids' world for ages 4–12 and guest rates at Carya golf."
 photos_official:
-  - src: "/images/uploads/venue-regnum-carya-p01.webp"
   - src: "/images/uploads/venue-regnum-carya-p02.webp"
+  - src: "/images/uploads/venue-regnum-carya-p01.webp"
   - src: "https://www.regnumhotels.com/media/23jlrgy1/regnum_bamboo_kids_world-3-banner.jpg"
   - src: "/images/uploads/venue-regnum-carya-r01.jpg"
     source: "https://www.regnumhotels.com/en/hotels/regnum-carya/"
@@ -52,6 +52,7 @@ photos_official:
     credit: "regnumhotels.com"
     source: "https://www.regnumhotels.com/en/hotels/regnum-carya/"
 photo_source: "https://www.regnumhotels.com/en/hotels/regnum-carya/"
+vibes: ["lux", "golf", "spa", "winter"]
 ---
 Regnum Carya is one of the big names of Belek: a luxury all-inclusive resort with 557 rooms, suites and villas, open all year. The hotel opened on 1 April 2014, and [Carya Golf Club](/golf/carya-golf-club/), its neighbour, dates from 2007. We read Regnum's two winter 2026–27 fact sheets, its room, dining, pool, spa and kids' pages, and Carya's green-fee page on 11 December 2026. The two fact sheets word some things differently, and we flag the gaps below.
 

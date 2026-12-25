@@ -35,6 +35,7 @@ photos_official:
     source: "https://travel-antalya.com/hotels/hotel-su-aqualand/"
   - src: "https://www.hotelsu.com.tr/wp-content/uploads/2025/01/95-HAFTA-3-1024x683.jpg"
 photo_source: "https://www.hotelsu.com.tr/"
+vibes: ["city", "fun"]
 ---
 Hotel SU belongs to Sunis Hotels and stands on Dumlupınar Bulvarı in the Meltem neighbourhood of Muratpaşa, Antalya. Its official site does not name a board basis: the main restaurant serves breakfast and an evening buffet, and the rest are à la carte. We read the hotel's official website pages, mostly in Turkish, on 21 December 2026.
 

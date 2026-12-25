@@ -10,8 +10,8 @@ test('homepage search, layout and mobile navigation',async({page,isMobile})=>{
 });
 test('hotel filters, empty state, reset and query links',async({page})=>{
  await page.goto('/hotels/?q=Belek');await expect(page.locator('#hotel-search')).toHaveValue('Belek');expect(await page.locator('[data-hotel]:visible').count()).toBeGreaterThan(0);
- await page.locator('#hotel-search').fill('');await page.locator('#hotel-area').selectOption('Belek');await page.locator('#hotel-type').selectOption('Golf resort');await expect(page.locator('[data-hotel]:visible')).toHaveCount(hotels.filter(h=>h.neighborhood==='Belek'&&h.category==='Golf resort').length);
- await page.locator('#hotel-search').fill('does-not-exist-123');await expect(page.locator('#hotel-empty')).toBeVisible();await page.getByRole('button',{name:'Show all hotels',exact:true}).click();await expect(page.locator('[data-hotel]:visible')).toHaveCount(hotels.length);
+ await page.locator('#hotel-search').fill('');await page.locator('#hotel-area').selectOption('Belek');await page.locator('#hotel-type').selectOption('Golf resort');await expect(page.locator('[data-hotel]:visible')).toHaveCount(Math.min(12,hotels.filter(h=>h.neighborhood==='Belek'&&h.category==='Golf resort').length));
+ await page.locator('#hotel-search').fill('does-not-exist-123');await expect(page.locator('#hotel-empty')).toBeVisible();await page.getByRole('button',{name:'Show all hotels',exact:true}).click();await expect(page.locator('[data-hotel]:not([hidden])')).toHaveCount(hotels.length);await expect(page.locator('[data-hotel]:visible')).toHaveCount(12);
  await page.locator('#hotel-search').fill('kaleici');await expect(page.locator('[data-hotel]:visible')).toHaveCount(hotels.filter(h=>h.neighborhood==='Kaleiçi').length);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();
 });
 test('events honor time, archive, awaiting dates and reset',async({page})=>{
@@ -31,7 +31,7 @@ test('no JavaScript still exposes hotel and event content',async({browser,baseUR
 });
 
 test('dining and golf filters, clear, and profile links',async({page})=>{
- for(const section of ['restaurants','golf']){await page.goto('/'+section+'/');const total=await page.locator('[data-venue]').count();expect(total).toBeGreaterThan(0);await page.locator('input[name=q]').fill('not-a-real-venue-123');await expect(page.locator('[data-venue-empty]')).toBeVisible();await page.locator('[data-venue-reset]').click();await expect(page.locator('[data-venue]:visible')).toHaveCount(total);await page.locator('[data-venue] h3 a').first().click();await expect(page.locator('h1')).not.toBeEmpty();await expect(page.locator('.related-guide a').first()).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();await page.screenshot({path:test.info().outputPath(section+'-profile.png'),fullPage:true});}
+ for(const section of ['restaurants','golf']){await page.goto('/'+section+'/');const total=await page.locator('[data-venue]').count();expect(total).toBeGreaterThan(0);await page.locator('input[name=q]').fill('not-a-real-venue-123');await expect(page.locator('[data-venue-empty]')).toBeVisible();await page.locator('[data-venue-reset]').click();await expect(page.locator('[data-venue]:not([hidden])')).toHaveCount(total);await page.locator('[data-venue] h3 a').first().click();await expect(page.locator('h1')).not.toBeEmpty();await expect(page.locator('.related-guide a').first()).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();await page.screenshot({path:test.info().outputPath(section+'-profile.png'),fullPage:true});}
 });
 test('hotel galleries distinguish archives and destination images',async({page})=>{
  await page.goto('/hotels/rixos-premium-belek/');await expect(page.locator('.editorial-photo')).toHaveCount(8);await expect(page.locator('.editorial-gallery')).toContainText('archival');await expect(page.locator('.editorial-gallery')).toContainText('2015');await expect(page.locator('.editorial-photo .photo-credit a').first()).toHaveAttribute('href',/^https:/);await page.screenshot({path:test.info().outputPath('hotel-gallery.png'),fullPage:true});
@@ -69,4 +69,13 @@ test('ANFAS trade fairs have inclusive date filters and clear visitor eligibilit
  await expect(page.locator('.detail-layout article')).toContainText('Visitors under 18 are not admitted to those zones');await expect(page.locator('.detail-side .event-admission-note')).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();
  await page.goto('/events/category/trade-fairs/');await expect(page.locator('[data-event]:visible')).toHaveCount(events.filter(e=>e.category==='Trade fairs'&&['current','upcoming'].includes(eventStatus(e,'2026-11-09'))).length);for(const slug of ['anfas-hotel-equipment-2027','anfas-food-product-2027'])await expect(page.locator(`[data-event]:visible a[href="/events/${slug}/"]`).first()).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();
+});
+
+test('vibe pages: tiles, surprise and phone width',async({page})=>{
+ for(const [path,vibe] of [['restaurants','Bars & night out'],['hotels','Into nature']]){
+  await page.goto('/'+path+'/');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();
+  await page.locator(`[data-vibe][data-label="${vibe}"]`).click();await expect(page.locator('[data-vibe-now]')).toHaveText(vibe);await expect(page).toHaveURL(/vibe=/);
+  await page.getByRole('button',{name:'Surprise me'}).click();await expect(page.locator('.vibe-grid > .card:visible')).toHaveCount(3);
+  await page.getByRole('button',{name:'Clear all'}).click();await expect(page.locator('.vibe-grid > .card:visible')).toHaveCount(12);
+ }
 });

@@ -34,6 +34,8 @@ photos_official:
     caption: "Captain Pirate Restaurant & Bar"
     alt: "Captain Pirate Restaurant & Bar"
 photo_source: "https://captainpiraterestaurant.com/"
+vibes: ["bars"]
+vibe_line: "Dinner inside a pirate story in the middle of Kemer."
 ---
 Captain Pirate is a themed restaurant and bar in central Kemer. Its official presentation stresses imaginative pirate-inspired decor and an energetic dining experience, rather than a quiet fine-dining room.
 

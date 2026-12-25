@@ -21,12 +21,12 @@ seo_title: "DoubleTree Antalya City Centre: Pools and Spa"
 seo_description: "DoubleTree by Hilton Antalya City Centre in Muratpaşa: indoor and rooftop pools, a spa, a 24-hour lobby bar and free parking, under 2 km from Kaleiçi."
 booking_note: "Hilton publishes no room count, sizes or views, and breakfast costs extra, so check your room type and whether your rate includes breakfast."
 photos_official:
-  - src: "/images/uploads/venue-doubletree-by-hilton-antalya-city-centre-1.jpg"
-    alt: "DoubleTree by Hilton Antalya City Centre at dusk: a modern multi-storey building with lit windows beside a wide boulevard"
-    caption: "The hotel on Adnan Menderes Bulvarı"
   - src: "/images/uploads/venue-doubletree-by-hilton-antalya-city-centre-2.jpg"
     alt: "The rooftop pool under a sail canopy, with sunloungers and a view over the city to the mountains at dusk"
     caption: "The rooftop pool"
+  - src: "/images/uploads/venue-doubletree-by-hilton-antalya-city-centre-1.jpg"
+    alt: "DoubleTree by Hilton Antalya City Centre at dusk: a modern multi-storey building with lit windows beside a wide boulevard"
+    caption: "The hotel on Adnan Menderes Bulvarı"
   - src: "/images/uploads/venue-doubletree-by-hilton-antalya-city-centre-3.jpg"
     alt: "The indoor pool, lit from above, with stone pillars and loungers along both sides"
     caption: "The indoor pool"
@@ -34,6 +34,7 @@ photos_official:
     alt: "A King Deluxe room with a large bed, a sofa and armchair, a desk with a wall-mounted TV and a floor-to-ceiling window"
     caption: "A King Deluxe room"
 photo_source: "https://www.hilton.com/en/hotels/aytccdi-doubletree-antalya-city-centre/gallery/"
+vibes: ["city", "spa"]
 ---
 DoubleTree by Hilton Antalya City Centre is a Hilton-brand hotel in Muratpaşa, the central district that also holds the old town. It is a base for business trips and short city breaks rather than a beach resort, with two pools, a spa and free parking. Hilton's pages for it carry a "©2026 Hilton" footer.
 

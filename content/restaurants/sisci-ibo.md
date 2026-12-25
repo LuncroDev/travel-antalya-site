@@ -21,6 +21,8 @@ photos_official:
   - src: "/images/uploads/venue-sisci-ibo-r01.jpg"
     source: "https://travel-antalya.com/restaurants/sisci-ibo/"
 photo_source: "https://www.sisciibo.com.tr/"
+vibes: ["local", "grill"]
+vibe_line: "Şiş köfte and tahini piyaz since 1974."
 ---
 Şiş köfte with tahini piyaz is one of Antalya's best-known local meals, and Şişçi İbo is a family business built around it. Its website says the trade began with the founders' grandfather in Korkuteli in the 1950s, that the name Şişçi İbo dates from 1974, and that the third generation now runs it.
 

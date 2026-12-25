@@ -39,6 +39,7 @@ photos_official:
     alt: "A children's pool with a whale-shaped slide in a fenced garden, with colourful water slides and pine trees behind"
     caption: "The children's pool and slides"
 photo_source: "https://www.sirene.com.tr/en/our-hotels/sirene-belek-hotel/beach-pools/"
+vibes: ["golf", "winter", "beach"]
 ---
 Sirene Belek Hotel is a big beach resort in Kadriye, in the Belek resort area. Its selling point is golf next door: the hotel's main page says its sister company, [Antalya Golf Club](/golf/antalya-golf-club/), with the PGA Sultan and Pasha courses, is "a walking distance away". The hotel belongs to Akkanat Holding, which calls it one of its first investments in tourism. We read the official Sirene pages on 29 November 2026; the footer reads 2026 © Sirene Hotels.
 

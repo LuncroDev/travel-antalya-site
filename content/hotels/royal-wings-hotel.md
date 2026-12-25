@@ -31,6 +31,7 @@ photos_official:
   - src: "https://cdn.woxxtech.com/httpsroyalwingshotel/royal-wings-standard-room-09-1784809481892_w32.webp"
   - src: "https://cdn.woxxtech.com/httpsroyalwingshotel/royal-wings-standard-room-10-1784809501419_w32.webp"
 photo_source: "https://www.royalwingshotel.com/en"
+vibes: ["fun", "beach"]
 ---
 Royal Wings Hotel is an all-inclusive beach resort run by Royal Group Hotels, whose website also lists the Royal Taj Mahal Hotel as a sister property. It stands in the Kundu part of Lara, in Antalya's Aksu district. We read the hotel's official English pages on 21 December 2026.
 

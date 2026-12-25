@@ -10,7 +10,7 @@ const load=async(page,script,query='')=>{
 const visible=(doc,selector)=>[...doc.querySelectorAll(selector)].filter(el=>!el.hidden);
 const change=(window,selector,value)=>{const el=window.document.querySelector(selector);el.value=value;el.dispatchEvent(new window.Event('input',{bubbles:true}));el.dispatchEvent(new window.Event('change',{bubbles:true}));};
 test('hotel URL filters, combined filters, empty state and reset',async()=>{
- const dom=await load('hotels','hotels','?q=Belek'),w=dom.window,d=w.document;
+ const dom=await load('hotels','vibes','?q=Belek'),w=dom.window,d=w.document;
  assert.equal(d.querySelector('#hotel-search').value,'Belek');assert.ok(visible(d,'[data-hotel]').length>0);
  change(w,'#hotel-search','');change(w,'#hotel-area','Belek');change(w,'#hotel-type','Golf resort');assert.equal(visible(d,'[data-hotel]').length,hotels.filter(h=>h.neighborhood==='Belek'&&h.category==='Golf resort').length);
  change(w,'#hotel-search','missing-hotel-123');assert.equal(visible(d,'[data-hotel]').length,0);assert.equal(d.querySelector('#hotel-empty').hidden,false);
@@ -38,7 +38,7 @@ test('mobile menu opens, closes repeatedly and escapes accessibly',()=>{
 });
 
 test('restaurant and golf filters keep working after reset',async()=>{
- for(const page of ['restaurants','golf']){const dom=await load(page,'venues'),w=dom.window,d=w.document;const total=d.querySelectorAll('[data-venue]').length;assert.ok(total>0);change(w,'input[name=q]','does-not-exist-123');assert.equal(visible(d,'[data-venue]').length,0);assert.equal(d.querySelector('[data-venue-empty]').hidden,false);d.querySelector('[data-venue-reset]').click();await new Promise(r=>setTimeout(r,5));assert.equal(visible(d,'[data-venue]').length,total);dom.window.close();}
+ for(const page of ['restaurants','golf']){const dom=await load(page,page==='golf'?'venues':'vibes'),w=dom.window,d=w.document;const total=d.querySelectorAll('[data-venue]').length;assert.ok(total>0);change(w,'input[name=q]','does-not-exist-123');assert.equal(visible(d,'[data-venue]').length,0);assert.equal(d.querySelector('[data-venue-empty]').hidden,false);d.querySelector('[data-venue-reset]').click();await new Promise(r=>setTimeout(r,5));assert.equal(visible(d,'[data-venue]').length,total);dom.window.close();}
 });
 
 test('trade-fair filters preserve two date ranges and visible admission conditions',async()=>{
@@ -82,4 +82,22 @@ test('airport advisory only appears during its Antalya date window and expires i
  assert.match(notice.textContent,/possible traffic/);
  assert.ok(notice.querySelector('a[href="https://www.antalya-airport.aero/homepage"]'));
  dom.window.close();
+});
+
+test('vibe tiles, the address, paging and the surprise button work together',async()=>{
+ for(const [page,vibe,attr] of [['restaurants','bars','[data-venue]'],['hotels','nature','[data-hotel]']]){
+  const dom=await load(page,'vibes'),w=dom.window,d=w.document,rows=records(page),expected=rows.filter(r=>r.vibes.includes(vibe)).length;
+  const onScreen=()=>visible(d,attr).filter(c=>!c.classList.contains('is-more')).length;
+  assert.equal(d.querySelectorAll(attr).length,rows.length);assert.equal(onScreen(),12);
+  d.querySelector('[data-vibe-more]').click();assert.equal(onScreen(),24);
+  d.querySelector(`[data-vibe="${vibe}"]`).click();assert.equal(visible(d,attr).length,expected);assert.equal(w.location.search,`?vibe=${vibe}`);assert.equal(d.querySelector(`[data-vibe="${vibe}"]`).getAttribute('aria-current'),'true');
+  assert.ok([...d.querySelectorAll(attr)].slice(0,expected).every(c=>!c.hidden&&c.dataset.vibes.split(' ').includes(vibe)));
+  d.querySelector('[data-vibe-dice]').click();assert.equal(visible(d,attr).length,3);assert.ok(visible(d,attr).every(c=>c.dataset.vibes.split(' ').includes(vibe)));
+  d.querySelector('[data-vibe-clear]').click();assert.equal(visible(d,attr).length,rows.length);assert.equal(w.location.search,'');dom.window.close();
+  const linked=await load(page,'vibes',`?vibe=${vibe}`);assert.equal(visible(linked.window.document,attr).length,expected);linked.window.close();
+ }
+});
+test('older restaurant links still find places',async()=>{
+ for(const q of ['seafood','turkish','regional','vegan','kaleici','lara','side','kas','kalkan','alanya']){const dom=await load('restaurants','vibes','?q='+q);assert.ok(visible(dom.window.document,'[data-venue]').length>0,q);dom.window.close();}
+ const dom=await load('restaurants','vibes','?area='+encodeURIComponent('Kaleiçi / Hesapçı Sokak'));assert.ok(visible(dom.window.document,'[data-venue]').length>3);dom.window.close();
 });

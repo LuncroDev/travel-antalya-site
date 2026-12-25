@@ -34,6 +34,11 @@ faq:
   - q: "How is Trendy Palm Beach different from Trendy Side Beach?"
     a: "Both are adults only from 16. Palm Beach is in Kumköy, has annex rooms and a slide pool, and lists Italian, Mediterranean and Anatolian dining. Side Beach is in Side itself, within walking distance of the Temple of Apollo, with two room types."
 photos_official:
+  - src: "/images/uploads/venue-trendy-palm-beach-r01.jpg"
+    alt: "Curved pool reflecting palm trees at sunrise, lined with green-and-white striped sunloungers and parasols, with the white hotel block rising behind the palms"
+    caption: "The main pool"
+    credit: "trendy.com.tr"
+    source: "https://trendy.com.tr/en/galeri/"
   - src: "/images/uploads/venue-trendy-palm-beach-p01.webp"
   - src: "/images/uploads/venue-trendy-palm-beach-p02.webp"
   - src: "/images/uploads/venue-trendy-palm-beach-g01.webp"
@@ -46,12 +51,8 @@ photos_official:
     caption: "Trendy Palm Beach"
     credit: "trendy.com.tr"
     source: "https://trendy.com.tr/en/trendy-palm-beach/"
-  - src: "/images/uploads/venue-trendy-palm-beach-r01.jpg"
-    alt: "Curved pool reflecting palm trees at sunrise, lined with green-and-white striped sunloungers and parasols, with the white hotel block rising behind the palms"
-    caption: "The main pool"
-    credit: "trendy.com.tr"
-    source: "https://trendy.com.tr/en/galeri/"
 photo_source: "https://trendy.com.tr/en/trendy-palm-beach/"
+vibes: ["adults", "beach"]
 ---
 Trendy Palm Beach is the adults-only member of the Trendy Hotels group in Kumköy, in the Ilıca neighbourhood of Manavgat near Side. Guests must be 16 or older. The hotel's dining pages don't name a board plan, though one of its room pages calls it all-inclusive, so confirm what your rate covers. We read the hotel's official English and Turkish pages, and its room pages, on 21 December 2026.
 

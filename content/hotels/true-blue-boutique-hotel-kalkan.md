@@ -22,12 +22,12 @@ seo_title: "True Blue Hotel Kalkan: Suites, Pool, Beach"
 seo_description: "True Blue Boutique Hotel in Kalkan: suites, studios and stone houses above Kalamar Bay, a pool open April–November and free entry to two beach clubs."
 booking_note: "The pool runs April to November and the site gives no hotel opening dates, so confirm it's open. Free cancellation ends 5 days before arrival."
 photos_official:
-  - src: "/images/uploads/venue-true-blue-boutique-hotel-kalkan-1.webp"
-    alt: "The pool at True Blue Boutique Hotel lit up at dusk, with sunbeds and gardens around it"
-    caption: "The pool at night"
   - src: "/images/uploads/venue-true-blue-boutique-hotel-kalkan-2.webp"
     alt: "Breakfast laid out on a balcony table looking over Kalkan's rooftops to the bay"
     caption: "Breakfast with a view of the bay"
+  - src: "/images/uploads/venue-true-blue-boutique-hotel-kalkan-1.webp"
+    alt: "The pool at True Blue Boutique Hotel lit up at dusk, with sunbeds and gardens around it"
+    caption: "The pool at night"
   - src: "/images/uploads/venue-true-blue-boutique-hotel-kalkan-3.webp"
     alt: "Attic suite with a double bed under a mosquito net and sloping white ceiling"
     caption: "An attic suite"
@@ -35,6 +35,7 @@ photos_official:
     alt: "Breakfast buffet with flowers, jams and pastries in the True Blue dining room"
     caption: "The breakfast buffet"
 photo_source: "https://www.truebluehotel.com.tr/"
+vibes: ["small"]
 ---
 True Blue Boutique Hotel is a small hotel in Kalkan, in the Kaş district. It describes its spot as the Teke Peninsula, above Kalamar Bay and along the Lycian Way. Rooms run from attic suites to stone houses and a villa. The site carries a "© 2022 – 2026" footer and lists its partner beach clubs for the 2026 season.
 

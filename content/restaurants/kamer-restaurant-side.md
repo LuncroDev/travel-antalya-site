@@ -29,6 +29,8 @@ photos_official:
     alt: "A table by the sea with a bowl of salad, a hot dish in an earthenware bowl, a glass of a dark red drink and a glass of a milky-white drink"
     caption: "Dinner by the water"
 photo_source: "https://www.kamerrestoran.com/en/galeri.php"
+vibes: ["sunset", "fish"]
+vibe_line: "Tables on the rocks, right over the sea."
 ---
 Kamer is a restaurant on Barbaros Caddesi in the old town of Side, with tables on a stone terrace right above the rocks and the sea. Its About page says the story began in 1975 under the shade of fig trees. The menu runs from grilled fish to kebabs and pizza, so it works for a mixed group after a day at the ruins. The website carries a "Copyright 2026" footer. The address is Barbaros Cad. No. 47, Side.
 

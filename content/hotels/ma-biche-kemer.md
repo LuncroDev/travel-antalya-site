@@ -46,6 +46,7 @@ photos_official:
     credit: "mabiche.werdehotels.com"
     source: "https://mabiche.werdehotels.com/en/gallery/havuz-plaj"
 photo_source: "https://mabiche.werdehotels.com/en"
+vibes: ["nature", "beach"]
 ---
 Ma Biche Kemer is an eight-storey, 350-room resort right on the beach at Göynük, just north of Kemer town in [Kemer district](/destinations/kemer/). It is now run under the Werde Hotels name and sells an ultra all-inclusive concept. We read the hotel's home, contact, facilities, pool and beach, food, activities, rooms and gallery pages on 24 December 2026; the activities page came back as a stored copy from 5 November 2026. We have not stayed here.
 

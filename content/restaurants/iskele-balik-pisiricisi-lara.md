@@ -46,6 +46,8 @@ photos_official:
     credit: "iskelebalikpisiricisi.com"
     source: "https://www.iskelebalikpisiricisi.com/en/michelin-guide.html"
 photo_source: "https://www.iskelebalikpisiricisi.com/en/"
+vibes: ["fish", "special"]
+vibe_line: "Steamed fish under bright murals, and no fuss."
 ---
 İskele Balık Pişiricisi is a fish restaurant on Eski Lara Yolu in Şirinyalı, the stretch of [Muratpaşa](/destinations/muratpasa/) between the city and Lara. Tahsin Fettahoğlu founded it in 2013, and it is now one of the 14 Antalya restaurants listed, without a star or Bib Gourmand, in the 2027 MICHELIN Guide Türkiye. We read the restaurant's English and Turkish pages, its menus and its MICHELIN page on 24 December 2026 (MICHELIN's page came back as a stored copy from 4 December). We have not eaten here.
 

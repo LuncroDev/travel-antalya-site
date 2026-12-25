@@ -41,6 +41,7 @@ photos_official:
     source: "https://www.sunasunhotel.com/en/gallery/"
     caption: "Suna Sun Hotel"
     alt: "Suna Sun Hotel"
+vibes: ["adults", "small", "views"]
 ---
 Suna Sun Hotel is a small hotel on the Çukurbağ Peninsula, the long finger of land that runs west from Kaş town. It describes itself as small and elegant, and its rules shape the stay: guests must be 14 or older, breakfast is included, and pets are not allowed.
 

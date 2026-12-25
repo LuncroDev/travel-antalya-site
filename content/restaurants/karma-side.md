@@ -33,6 +33,8 @@ photos_official:
     caption: "Karma Side"
     alt: "Karma Side"
 photo_source: "https://karmaside.com/index.html"
+vibes: ["sunset", "bars", "datenight"]
+vibe_line: "A sunset dinner that turns into a night under the stars."
 ---
 Karma is a restaurant and night club at Turgut Reis Caddesi No. 160, on the shore of [ancient Side](/things-to-do/side-ancient-city/). Its own story says the idea took shape in 2011, when this was a quiet, dark corner of the peninsula, and the doors opened in 2012. It sits at one of the points closest to the sea and was designed around the sunset. We read Karma's own pages on 20 December 2026. We have not eaten here.
 

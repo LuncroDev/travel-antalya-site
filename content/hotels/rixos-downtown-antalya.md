@@ -17,8 +17,8 @@ last_checked: '2026-12-16'
 excerpt: "Rixos Downtown Antalya: an all-inclusive city resort on the Falez cliffs, with a lift to Konyaaltı Beach Park, a kids' club and free Land of Legends entry."
 booking_note: "Ask which pool is heated on your dates. The hotel page promises a heated outdoor pool all winter, but its FAQ lists two outdoor pools and says nothing about heating."
 photos_official:
-  - src: "/images/uploads/venue-rixos-downtown-antalya-p01.webp"
   - src: "/images/uploads/venue-rixos-downtown-antalya-p02.webp"
+  - src: "/images/uploads/venue-rixos-downtown-antalya-p01.webp"
   - src: "https://www.ahstatic.com/photos/b1k0_ho_00_p_2048x1536.jpg"
   - src: "https://www.ahstatic.com/photos/b1k0_ho_02_p_2048x1536.jpg"
   - src: "/images/uploads/venue-rixos-downtown-antalya-r01.jpg"
@@ -29,6 +29,7 @@ photos_official:
 photo_source: "https://all.accor.com/hotel/B1K0/index.en.shtml"
 seo_title: "Rixos Downtown Antalya: All-Inclusive City Resort"
 seo_description: "Rixos Downtown Antalya on the Falez cliffs: rooms and suites, à la carte dining, the lift to Konyaaltı Beach Park, the kids' club and the winter offer."
+vibes: ["city", "views", "winter"]
 ---
 Rixos Downtown Antalya is an all-inclusive hotel on the Falez cliffs, where the city meets the eastern end of Konyaaltı Beach. Rixos calls it an urban resort, and that's a fair description: it runs like a beach hotel, with buffets, bars, a kids' club and free theme-park entry, yet the old town is a short taxi ride away. We read the Rixos hotel page, its FAQ, the 2026–27 long-stay offer and Accor's listing on 16 December 2026. We have not stayed here.
 

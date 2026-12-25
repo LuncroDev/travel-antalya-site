@@ -24,15 +24,15 @@ seo_title: "Kale Panorama Restaurant, Alanya: Terraces, Food"
 seo_description: "Kale Panorama Restaurant at Kale Caddesi 15, Alanya: terraces on the castle road, brunch, Mediterranean food, steaks and cocktails, hours and booking."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-kale-panorama-restaurant-p01.webp"
-  - src: "https://alanyapanorama.com/upload/galeri/thump_1781622518.jpeg"
-  - src: "https://alanyapanorama.com/upload/galeri/thump_1781622529.jpeg"
-  - src: "https://alanyapanorama.com/upload/galeri/thump_1775554604.jpeg"
   - src: "/images/uploads/venue-kale-panorama-restaurant-r01.jpg"
     alt: "Evening view of a terraced garden restaurant with wooden tables, lamps and olive trees, above the floodlit Red Tower and the harbour."
     caption: "The terraces at night"
     credit: "alanyapanorama.com"
     source: "https://alanyapanorama.com/upload/galeri/thump_1624466390.jpg"
+  - src: "/images/uploads/venue-kale-panorama-restaurant-p01.webp"
+  - src: "https://alanyapanorama.com/upload/galeri/thump_1781622518.jpeg"
+  - src: "https://alanyapanorama.com/upload/galeri/thump_1781622529.jpeg"
+  - src: "https://alanyapanorama.com/upload/galeri/thump_1775554604.jpeg"
   - src: "/images/uploads/venue-kale-panorama-restaurant-r02.jpg"
     alt: "View down a hillside of terrace tables among trees and bougainvillea, overlooking the Red Tower, the harbour, moored boats and the breakwater in Alanya."
     caption: "Terrace view to the harbour"
@@ -44,6 +44,8 @@ photos_official:
     credit: "dynamic-media-cdn.tripadvisor.com"
     source: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/73/de/f4/kale-panorama-restaurant.jpg?h=-1&s=1&w=900"
 photo_source: "https://alanyapanorama.com/"
+vibes: ["sunset", "garden", "breakfast"]
+vibe_line: "Terraces on the castle road, high above Alanya."
 ---
 Kale Panorama is a terrace restaurant at Kale Caddesi No. 15, in the Tophane quarter, on the road that climbs from Alanya's harbour towards the castle. It sells itself on the outlook: its pages promise "the best panoramic view of Alanya" from several terraces. We read the restaurant's own site on 20 December 2026, the contact page as a stored copy of 25 September 2026. We have not eaten here.
 

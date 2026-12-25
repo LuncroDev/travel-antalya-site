@@ -59,6 +59,7 @@ photos_official:
     credit: "akrahotels.com"
     source: "https://www.akrahotels.com/en/hotels/akra-kemer/about-us/"
 photo_source: "https://www.akrahotels.com/en/hotels/akra-kemer/about-us/"
+vibes: ["sport", "nature", "winter", "beach"]
 ---
 Akra Kemer belongs to Akra Hotels and stands in Kemer town itself, between the Bey Mountains and the sea. It opened in 2013 as Kemer Barut Collection and now trades under the Akra name, so you will still see the old name on older reviews and maps. The hotel does not name its board basis on its website, only promising "unlimited" dining across its restaurants, so check what your rate includes. We read the hotel's official English and Turkish pages on 21 December 2026.
 

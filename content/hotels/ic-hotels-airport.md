@@ -34,12 +34,13 @@ faq:
   - q: "Can I bring my dog to IC Hotels Airport?"
     a: "No. The fact sheet states that domestic animals are not accepted."
 photos_official:
-  - src: "/images/uploads/venue-ic-hotels-airport-p01.webp"
   - src: "/images/uploads/venue-ic-hotels-airport-p02.webp"
+  - src: "/images/uploads/venue-ic-hotels-airport-p01.webp"
   - src: "/images/uploads/venue-ic-hotels-airport-r01.jpg"
     source: "https://travel-antalya.com/hotels/ic-hotels-airport/"
   - src: "https://www.ichotels.com.tr/media/5omfvloo/ic-airport-gastronomi-bristol-restoran-banner-main-card-d.jpg"
 photo_source: "https://www.ichotels.com.tr/en/our-hotels/airport/"
+vibes: ["city"]
 ---
 IC Hotels Airport is the IC Hotels group's stopover hotel beside Antalya Airport, in the Güzelyurt area of Çalkaya in Aksu district. Unlike the group's two resorts it is not all-inclusive: rates come as bed and breakfast, half board or full board. We read the hotel's official English pages and its 2026 fact sheet on 21 December 2026.
 

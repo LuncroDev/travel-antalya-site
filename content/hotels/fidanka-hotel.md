@@ -41,6 +41,7 @@ photos_official:
     source: "https://travel-antalya.com/hotels/fidanka-hotel/"
   - src: "https://fidanka.com/dacegug/2025/06/5216_4337_3296-02.jpg"
 photo_source: "https://fidanka.com/en/"
+vibes: ["adults", "small", "views"]
 ---
 Fidanka is an independent, family-run boutique hotel on the hillside above Kalkan Bay, in the Kaş district, about 200 metres from the sea. It is a small place with a restaurant and bar rather than a board package: breakfast is served, but the site does not say which rates include it. We read the hotel's official English and Turkish pages on 21 December 2026.
 

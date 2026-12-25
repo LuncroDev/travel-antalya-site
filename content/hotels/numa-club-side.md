@@ -34,6 +34,7 @@ photos_official:
     alt: "A tall spiral water slide in green and orange curling down into a pool beside the hotel buildings"
     caption: "The adults' aquapark"
 photo_source: "https://numaclubside.com/swimming-pools-and-beach/"
+vibes: ["beach", "fun"]
 ---
 Numa Club Side is a five-star all-inclusive hotel in Çolaklı, on the coast east of Side. It belongs to the Numa group, which also runs [Numa Bay Exclusive](/hotels/numa-bay-exclusive/) and [Numa Konaktepe](/hotels/numa-konaktepe/) near Alanya, and its home page places it in the allsun hotel family too. We read its website on 10 December 2026. The footer says © 2024–2026, and the pools page came back as a copy saved on 30 November.
 

@@ -129,7 +129,7 @@
       switch (f.type) {
         case 'textarea': return `<div class="field"><label for="${id}">${esc(f.label)}</label><textarea id="${id}" data-f="${f.name}" ${f.max ? `data-max="${f.max}"` : ''}>${esc(v)}</textarea>${f.max ? `<span class="counter" data-for="${id}"></span>` : ''}${hint}</div>`;
         case 'select': return `<div class="field"><label for="${id}">${esc(f.label)}</label>${f.allowCustom ? `<input type="text" id="${id}" data-f="${f.name}" list="${id}_l" value="${esc(v)}"><datalist id="${id}_l">${f.options.map(o => `<option value="${esc(o)}">`).join('')}</datalist>` : `<select id="${id}" data-f="${f.name}"><option value="">—</option>${f.options.map(o => `<option ${o === v ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select>`}${hint}</div>`;
-        case 'tags': return `<div class="field"><label>${esc(f.label)}</label><div class="addrow">${f.options.map(o => `<label class="check"><input type="checkbox" data-tag="${f.name}" value="${o}" ${(v || []).includes(o) ? 'checked' : ''}>${{ 'editors-choice': 'Editor’s choice', sponsored: 'Sponsored' }[o] || o}</label>`).join('')}</div>${hint}</div>`;
+        case 'tags': return `<div class="field"><label>${esc(f.label)}</label><div class="addrow">${f.options.map(o => `<label class="check"><input type="checkbox" data-tag="${f.name}" value="${o}" ${(v || []).includes(o) ? 'checked' : ''}>${esc((f.labels || {})[o] || { 'editors-choice': 'Editor’s choice', sponsored: 'Sponsored' }[o] || o)}</label>`).join('')}</div>${hint}</div>`;
         case 'bool': return `<div class="field"><label class="check"><input type="checkbox" id="${id}" data-f="${f.name}" data-bool ${v === true || v === 'true' ? 'checked' : ''}>${esc(f.label)}</label>${hint}</div>`;
         case 'list': return `<div class="field"><label for="${id}">${esc(f.label)}</label><textarea id="${id}" data-f="${f.name}" data-list>${esc((v || []).join('\n'))}</textarea>${hint}</div>`;
         case 'photos': return `<div class="field" id="photofield"><label>${esc(f.label)}</label><div class="photos" id="photos"></div><div class="addrow"><input type="url" id="addurl" placeholder="Paste image link (https://…)"><button type="button" class="btn small ghost" id="addbtn">Add link</button><label class="btn small orange" style="cursor:pointer">Upload photo<input type="file" id="upl" accept="image/*" multiple hidden></label><button type="button" class="btn small ghost" id="pickmedia">Media library…</button></div><p class="hint">Tip: drag photos from your computer onto this box, and drag the rows to reorder.</p>${hint}</div>`;
@@ -171,6 +171,8 @@
         out[n] = v;
       });
       const tags = {}; form.querySelectorAll('[data-tag]').forEach(el => { (tags[el.dataset.tag] = tags[el.dataset.tag] || []); if (el.checked) tags[el.dataset.tag].push(el.value); });
+      // Keep the order that was there: the first vibe is the main one.
+      for (const n of Object.keys(tags)) { const old = (fm[n] || []).filter(x => tags[n].includes(x)); tags[n] = [...old, ...tags[n].filter(x => !old.includes(x))]; }
       Object.assign(out, tags);
       if (document.getElementById('photos')) { out.photos_official = photos.map(({ preview, ...p }) => { if (!p.alt) delete p.alt; return p; }); }
       if (k === 'blog' && out.date && !out.date_display) out.date_display = new Date(out.date + 'T12:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });

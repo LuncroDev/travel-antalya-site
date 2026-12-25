@@ -16,12 +16,12 @@ seo_title: "TUI BLUE Barut Andiz: Adults-Only, Swim-Up"
 seo_description: "TUI BLUE Barut Andiz in Kumköy near Side: an adults-only (16+) all-inclusive hotel with 139 rooms, swim-up rooms and a sandy beach 200 m away."
 booking_note: "TUI lists every service from 'beginning of April' to 'mid-November' with no year, and check-in only to the end of October; confirm the hotel takes arrivals on your 2027 dates."
 photos_official:
-  - src: "/images/uploads/venue-tui-blue-barut-andiz-1.jpg"
-    alt: "A long blue pool with a round whirlpool section, lined with grey loungers and white parasols, beside a white five-storey hotel block with green balcony shades and palm trees"
-    caption: "The main pool and hotel building"
   - src: "/images/uploads/venue-tui-blue-barut-andiz-2.jpg"
     alt: "A rooftop bar terrace under cream sail shades, with wooden tables and armchairs, a white bar counter and a view over the treetops to the sea"
     caption: "The rooftop Sunset Bar"
+  - src: "/images/uploads/venue-tui-blue-barut-andiz-1.jpg"
+    alt: "A long blue pool with a round whirlpool section, lined with grey loungers and white parasols, beside a white five-storey hotel block with green balcony shades and palm trees"
+    caption: "The main pool and hotel building"
   - src: "/images/uploads/venue-tui-blue-barut-andiz-3.jpg"
     alt: "A room with a double bed, a chaise longue and a large abstract painting, its glass door open onto a terrace with loungers beside the pool"
     caption: "A Swim-Up Double room"
@@ -29,6 +29,7 @@ photos_official:
     alt: "A semi-open restaurant with wooden tables set with white chairs and napkins, a tree growing through a planter and slatted blinds"
     caption: "The Culinarium restaurant"
 photo_source: "https://www.tui-blue.com/en/en/hotels/tui-blue-barut-andiz/"
+vibes: ["adults", "beach"]
 ---
 TUI BLUE Barut Andiz is a compact adults-only hotel (16+) in Kumköy, on the coast near Side. It runs on an all-inclusive basis under TUI's TUI BLUE brand, and its building was partly renovated in 2025. We read its page on the TUI BLUE website on 3 December 2026. The footer reads © 2026.
 

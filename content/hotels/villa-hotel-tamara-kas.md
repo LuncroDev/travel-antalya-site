@@ -35,6 +35,7 @@ photos_official:
     alt: "An atrium with stone walls, wrought-iron balustrades and stairs, with a palm tree growing up the middle"
     caption: "The stone atrium and stairs"
 photo_source: "https://www.villahoteltamara.com/"
+vibes: ["small", "views"]
 ---
 Villa Hotel Tamara is a small hotel on the Çukurbağ Peninsula in Kaş, looking across the water to the Greek island of Kastellorizo (Meis). It belongs to Bozca Group, and the site says the owner's architecture firm, Bozca Architecture, designed the building in local stone for natural temperature control. The site carries a © 2026 footer, though it publishes no prices or season dates.
 

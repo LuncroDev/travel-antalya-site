@@ -23,19 +23,21 @@ seo_description: "Salonika 1881 in Kalkan old town: more than 20 meze, charcoal-
 booking_note: "No season dates or winter hours are published, and the site shows two phone numbers (+90 242 844 24 22 and +90 555 380 26 24). Call before an off-season visit and ask for the priced menu."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-salonika-1881-kalkan-3.jpg"
+    alt: "Some fifteen small plates of meze, including greens, beans, fish and dips, on a marble table at night with a candle"
+    caption: "A spread of meze"
   - src: "/images/uploads/venue-salonika-1881-kalkan-1.jpg"
     alt: "A whitewashed restaurant front with dark blue shutters, wrought-iron lanterns and a wooden Salonika sign under hanging pink bougainvillea"
     caption: "The restaurant front"
   - src: "/images/uploads/venue-salonika-1881-kalkan-2.jpg"
     alt: "A white old-town house with blue balcony shutters and bougainvillea above outdoor tables with red, blue and white chairs on a cobbled lane"
     caption: "Street tables on Süleyman Yılmaz Caddesi"
-  - src: "/images/uploads/venue-salonika-1881-kalkan-3.jpg"
-    alt: "Some fifteen small plates of meze, including greens, beans, fish and dips, on a marble table at night with a candle"
-    caption: "A spread of meze"
   - src: "/images/uploads/venue-salonika-1881-kalkan-4.jpg"
     alt: "A terrace under pink bougainvillea with string lights and framed pictures on a white wall"
     caption: "The terrace under the bougainvillea"
 photo_source: "https://www.salonika1881.com/"
+vibes: ["meyhane", "fish"]
+vibe_line: "Bougainvillea at the door and twenty-odd meze inside."
 ---
 Salonika 1881 is a meze and seafood restaurant on Süleyman Yılmaz Caddesi, in the lanes of Kalkan's old town. We read its official website on 30 November 2026. The footer reads © 2026 and the restaurant's blog has posts from July 2026.
 

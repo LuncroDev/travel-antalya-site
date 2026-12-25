@@ -26,6 +26,8 @@ photos_official:
     alt: "Wide view of the Bistro 2000 terrace from the paved square, with neon signs, planters and tables under the canopy"
     caption: "The terrace from the square"
 photo_source: "https://www.bistro2000.net/en/image-gallery"
+vibes: ["bars", "grill", "breakfast", "family"]
+vibe_line: "Steaks, big screens and neon on the Kumköy strip."
 ---
 Bistro 2000 is a steakhouse, sports bar and shisha lounge in Kumköy, the resort strip along the Ilıca coast west of ancient Side. It's a casual, holiday-style place for a fry-up in the morning, a steak or kebab at dinner and a match on the big screens afterwards. The About page says it has been open since 1999, and the home page says it has spent 26 years in the same spot. Every page carries a "© 2026" footer. The contact page gives the address as Ilıca Mahallesi, Sahil Caddesi 35. Sokak, Kumköy Caddesi No. 2, Manavgat.
 

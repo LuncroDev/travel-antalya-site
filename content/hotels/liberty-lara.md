@@ -31,6 +31,7 @@ photos_official:
     alt: "Outdoor tables beside a lit pool in front of the Myra main restaurant at dusk"
     caption: "The Myra main restaurant terrace"
 photo_source: "https://www.libertyhotels.com/?p=10073"
+vibes: ["kids", "winter"]
 ---
 Liberty Lara is the Lara-area resort of the Turkish group Liberty Hotels & Resorts. It sits on the long hotel strip east of the city, where Lara runs into Kundu, and sells an all-inclusive holiday built around pools, restaurants and a kids' club. The group's pages carry a "© 2026 Liberty Hotels" footer.
 

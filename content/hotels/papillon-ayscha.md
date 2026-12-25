@@ -38,6 +38,7 @@ photos_official:
     license_url: "https://creativecommons.org/licenses/by/3.0/"
     source: "https://commons.wikimedia.org/wiki/File:PAPILLON_AYSCHA_5_(2015)_-_panoramio_(19).jpg"
 photo_source: "https://papillon.com.tr/en/papillon-hotels-6/"
+vibes: ["lux", "kids"]
 ---
 Papillon Ayscha is the villa resort of Papillon Hotels, the Belek group that also runs Papillon Zeugma Relaxury and Papillon Belvil. Papillon presents it as its ultra all-inclusive hotel, and it is the only one of the three with a collection of large private-pool villas. We read the hotel's official English pages on 21 December 2026; its fact sheet PDF would not open for us, so some details below are marked as unpublished.
 

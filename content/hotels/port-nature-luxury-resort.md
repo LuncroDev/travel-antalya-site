@@ -46,6 +46,7 @@ photos_official:
     credit: "portnature.com.tr"
     source: "https://portnature.com.tr/"
 photo_source: "https://portnature.com.tr/"
+vibes: ["kids", "fun"]
 ---
 Port Nature Luxury Resort Hotel & Spa sits at Boğazkent, the eastern end of the Belek coast in [Serik](/destinations/serik/), where the long beach meets a river mouth. The resort calls itself a five-star, premium à la carte all-inclusive aimed at families. We read its home, rooms, beach, aquapark, restaurant, kids, pool, offers and contact pages on 23 December 2026; several came back as stored copies of 22 December. We have not stayed here.
 

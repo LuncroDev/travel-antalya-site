@@ -29,6 +29,11 @@ faq:
   - q: "Is Akra V all inclusive?"
     a: "No. Akra V sells room-only or bed-and-breakfast stays. The restaurants guests use are at Akra Antalya across the road, and the hotel does not say which are included or charged, so check when you book."
 photos_official:
+  - src: "/images/uploads/venue-akra-v-g03.webp"
+    alt: "Akra V"
+    caption: "Akra V"
+    credit: "akrahotels.com"
+    source: "https://www.akrahotels.com/ru/hotels/akra-v/gallery/"
   - src: "/images/uploads/venue-akra-v-p01.webp"
   - src: "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/y01j1eyg/akra-v-mainpage-card.jpg"
   - src: "/images/uploads/venue-akra-v-g02.webp"
@@ -36,17 +41,13 @@ photos_official:
     caption: "Akra V"
     credit: "akrahotels.com"
     source: "https://www.akrahotels.com/en/hotels/akra-v/gallery/"
-  - src: "/images/uploads/venue-akra-v-g03.webp"
-    alt: "Akra V"
-    caption: "Akra V"
-    credit: "akrahotels.com"
-    source: "https://www.akrahotels.com/ru/hotels/akra-v/gallery/"
   - src: "/images/uploads/venue-akra-v-r01.jpg"
     alt: "The white Akra V hotel building with its pink logo, set behind palm trees and a main road, surrounded by tall residential towers under a blue sky."
     caption: "The hotel among city towers"
     credit: "akrahotels.com"
     source: "https://www.akrahotels.com/en/hotels/akra-v/about-us/"
 photo_source: "https://www.akrahotels.com/en/hotels/akra-v/about-us/"
+vibes: ["city"]
 ---
 Akra V is a four-star city hotel run by Akra Hotels in central Antalya, directly across the road from its big sister, Akra Antalya. It opened in 2014 as a Barut Hotels property and took the Akra name in 2023. Rather than all inclusive, it sells room-only or bed-and-breakfast stays, and it leans on Akra Antalya for pools, spa and dining. We read the hotel's official English pages on 21 December 2026.
 

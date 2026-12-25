@@ -24,11 +24,11 @@ michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (c
 seo_title: "Pablito Bistro, Akra Antalya: Menu, Prices, Hours"
 seo_description: "Pablito Bistro at Akra Antalya on Lara Caddesi: Cuban-style all-day bistro, pizzas, grills, wraps, salads and cocktails, 08:00–23:20, menu prices."
 photos_official:
+  - src: "/images/uploads/venue-pablito-bistro-r02.jpg"
+    source: "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
   - src: "/images/uploads/venue-pablito-bistro-p01.webp"
   - src: "/images/uploads/venue-pablito-bistro-p02.webp"
   - src: "/images/uploads/venue-pablito-bistro-r01.jpg"
-    source: "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
-  - src: "/images/uploads/venue-pablito-bistro-r02.jpg"
     source: "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
   - src: "/images/uploads/venue-pablito-bistro-r03.jpg"
     alt: "Long dining room with a red patterned banquette, Matisse-style prints on the wall, green and mauve chairs, a lattice ceiling and green-tiled columns."
@@ -36,6 +36,8 @@ photos_official:
     credit: "akrahotels.com"
     source: "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
 photo_source: "https://www.akrahotels.com/en/hotels/akra-antalya/gastronomy/restaurants/pablito-bistro/"
+vibes: ["breakfast", "world", "bars"]
+vibe_line: "Cuban looks, pizza and coffee from breakfast on."
 ---
 Pablito Bistro is the casual, all-day restaurant of Akra Antalya, the big city hotel on Lara Caddesi in Şirinyalı. Akra labels it "World Cuisine": grills, pizzas with house-made sauces, fusion plates with local touches, Cuban-style coffee and cocktails. On 19 December 2026 we read Akra's restaurant pages, its contact page (a stored copy of 18 December) and Pablito's QR menu, which carries no date. We have not eaten here.
 

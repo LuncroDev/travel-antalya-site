@@ -34,15 +34,15 @@ faq:
   - q: "Do Lake Villa guests get anything extra at Paloma Oceana?"
     a: "Each Lake Villa has its own private pool, and Lake Villa guests have the Lake Villa Pool and the Villa Ocean Bar to themselves. The hotel doesn't publish villa sizes or how many people they sleep."
 photos_official:
+  - src: "/images/uploads/venue-paloma-oceana-g02.webp"
+    credit: "palomahotels.com"
+    source: "https://www.palomahotels.com/en/paloma-oceana"
+    caption: "Paloma Oceana"
+    alt: "Paloma Oceana"
   - src: "/images/uploads/venue-paloma-oceana-p01.webp"
   - src: "/images/uploads/venue-paloma-oceana-g01.webp"
     credit: "palomahotels.com"
     source: "https://www.palomahotels.com/en/paloma-oceana/stay"
-    caption: "Paloma Oceana"
-    alt: "Paloma Oceana"
-  - src: "/images/uploads/venue-paloma-oceana-g02.webp"
-    credit: "palomahotels.com"
-    source: "https://www.palomahotels.com/en/paloma-oceana"
     caption: "Paloma Oceana"
     alt: "Paloma Oceana"
   - src: "/images/uploads/venue-paloma-oceana-g03.webp"
@@ -51,6 +51,7 @@ photos_official:
     caption: "Paloma Oceana"
     alt: "Paloma Oceana"
 photo_source: "https://www.palomahotels.com/en/paloma-oceana"
+vibes: ["lux", "winter", "beach"]
 ---
 Paloma Oceana is one of the Paloma Hotels resorts in the Side area, standing directly on the sand at Kumköy, about 5 km west of Side's old town. It runs on an ultra all-inclusive plan and, unlike many resorts on this coast, the hotel says it stays open all year. We read the hotel's official English pages and the Paloma group pages on 21 December 2026.
 

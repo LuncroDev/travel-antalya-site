@@ -39,6 +39,7 @@ photos_official:
     credit: "resize.onlinetours.ru"
     source: "https://resize.onlinetours.ru/pUMb4HDh3FcKSZMGtwcr00xM7YMG_tuQobptWBnydWU/rs%3Afit%3A8192%3A800%3A0%3A0/g%3Ace/aHR0cHM6Ly9zdGF0/aWM1Lm9sdC5zdS9z/eXN0ZW0vdXBsb2Fk/cy9ob3RlbF9waG90/by9pbWFnZS8yNi84/MC84OC8xMy81ZWVi/M2I4ZTE4MjA3Lmpw/ZWc_dGltZXN0YW1w/PTE3NDA0OTUwOTY.jpg"
 photo_source: "https://www.kirmanpremium.com/sidemarin-kirman-premium"
+vibes: ["beach"]
 ---
 Sidemarin Kirman Premium is the Kirman Premium group's beachfront hotel in Ilıca, the Kumköy end of Side. It opened in 2016, was renovated over the 2023/2024 winter and runs on an ultra all-inclusive plan, with a long pier as its signature. We read the hotel's summer fact sheet and the group's official English pages on 21 December 2026.
 

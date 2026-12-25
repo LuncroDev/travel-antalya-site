@@ -20,17 +20,19 @@ seo_description: "Sade Lounge on Alanya's harbour street, opposite the Red Tower
 booking_note: "Its own site gives no opening hours; the 12:00–24:00 comes from the guest guide of Numa Port, the group's hotel. Book by WhatsApp on +90 530 596 24 14, and order the Mi-Su set ahead."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-sade-lounge-alanya-1.jpg"
-    alt: "Sade's blue neon sign and glass front on the harbour street at night, with the lit harbour, boats and hillside behind"
-    caption: "Sade on İskele Caddesi at night"
-    credit: "numaport.com"
-    source: "https://numaport.com/dine-around/"
   - src: "/images/uploads/venue-sade-lounge-alanya-2.jpg"
     alt: "A laid table for four on a terrace with wooden chairs, looking over moored boats and wooden gulets in Alanya harbour"
     caption: "A terrace table over the harbour"
     credit: "numaport.com"
     source: "https://numaport.com/dine-around/"
+  - src: "/images/uploads/venue-sade-lounge-alanya-1.jpg"
+    alt: "Sade's blue neon sign and glass front on the harbour street at night, with the lit harbour, boats and hillside behind"
+    caption: "Sade on İskele Caddesi at night"
+    credit: "numaport.com"
+    source: "https://numaport.com/dine-around/"
 photo_source: "https://numaport.com/dine-around/"
+vibes: ["sunset", "world", "bars"]
+vibe_line: "Sushi above the gulets, opposite the Red Tower."
 ---
 Sade is a sushi bar, bistro and lounge on İskele Caddesi, Alanya's harbour street, facing the [Red Tower](/things-to-do/alanya-red-tower-kizilkule/). The neon sign out front reads *Bistro · Lounge · Sushi*, which sums it up: maki and sashimi, a few grills and pastas, and a long cocktail list. It belongs to the same group as [Numa Port](/hotels/numa-port/) up the street. We read its digital menu on 10 December 2026; the footer says 2026.
 

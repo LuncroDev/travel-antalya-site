@@ -33,6 +33,7 @@ photos_official:
     credit: "casabi.com.tr"
     source: "https://casabi.com.tr/hakkimizda/"
 photo_source: "https://casabi.com.tr/"
+vibes: ["adults", "small", "views"]
 ---
 Casa Bi is a small hotel on the Çukurbağ Peninsula in Kaş. It has 16 rooms, all looking out to sea, and some come with their own pool. The owners, Işın and İsmail Erdoğmuş, say they first came to the peninsula looking for somewhere to retire. They built on the rocky slope and later opened the house to guests.
 

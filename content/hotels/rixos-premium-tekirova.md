@@ -44,6 +44,7 @@ photos_official:
     credit: "all.accor.com"
     source: "https://all.accor.com/hotel/B1J3/index.en.shtml"
 photo_source: "https://all.accor.com/hotel/B1J3/index.en.shtml"
+vibes: ["nature", "beach", "kids", "lux"]
 ---
 Rixos Premium Tekirova is a Rixos Hotels resort, part of Accor, on the coast at Tekirova in the Kemer district. It runs on an all-inclusive plan, and Rixos sells it with access to The Land of Legends theme park. We read the hotel's official English pages and FAQ on rixos.com on 21 December 2026.
 

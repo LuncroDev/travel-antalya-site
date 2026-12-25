@@ -41,7 +41,7 @@ test('venue cards keep explicit area labels and property framing',()=>{
       const slug=card.querySelector('h3 a').getAttribute('href').split('/')[2];
       const data=fs.readdirSync('content/'+kind).filter(f=>f.endsWith('.md')).map(f=>matter(fs.readFileSync(`content/${kind}/${f}`,'utf8')).data).find(p=>p.slug===slug),p=kind==='restaurants' ? matchedVenuePhoto(data) : cardPhoto(data);
       if(kind==='restaurants') {
-        assert.equal(card.querySelector('.row-card-media a').getAttribute('href'),card.querySelector('h3 a').getAttribute('href'),slug);
+        assert.equal(card.querySelector('.card-media a').getAttribute('href'),card.querySelector('h3 a').getAttribute('href'),slug);
         assert.equal(card.querySelector('img')?.getAttribute('src') || null,p ? opt(p.src) : null,slug);
         if (!p) continue;
         assert.equal(!!p.contextual,false,slug);

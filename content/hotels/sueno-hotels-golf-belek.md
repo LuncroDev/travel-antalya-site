@@ -26,16 +26,16 @@ booking_note: "Sueno publishes no 2026–27 winter dates, and its two kids' club
 seo_title: "Sueno Hotels Golf Belek: Golf-Course Hotel Guide"
 seo_description: "Sueno Hotels Golf Belek: 174 rooms on the Pines and Dunes courses, room sizes, dining, heated pool, spa, shared beach and kids' club, airport 30 km."
 photos_official:
-  - src: "/images/uploads/venue-sueno-hotels-golf-belek-1.webp"
-    alt: "A Senior Room with a desk and armchair, opening through sliding glass doors onto a balcony with wicker chairs and a view over the green golf course and pine trees."
-    caption: "A Senior Room with a golf-course view"
-    credit: "golf.sueno.com.tr"
-    source: "https://golf.sueno.com.tr/en/konaklama-en/"
   - src: "/images/uploads/venue-sueno-hotels-golf-belek-3.webp"
     alt: "The indoor section of the hotel pool under a wooden beamed ceiling lit in blue, with loungers along the far wall."
     caption: "The heated indoor pool"
     credit: "golf.sueno.com.tr"
     source: "https://golf.sueno.com.tr/en/plaj-havuz-en/"
+  - src: "/images/uploads/venue-sueno-hotels-golf-belek-1.webp"
+    alt: "A Senior Room with a desk and armchair, opening through sliding glass doors onto a balcony with wicker chairs and a view over the green golf course and pine trees."
+    caption: "A Senior Room with a golf-course view"
+    credit: "golf.sueno.com.tr"
+    source: "https://golf.sueno.com.tr/en/konaklama-en/"
   - src: "/images/uploads/venue-sueno-hotels-golf-belek-2.webp"
     alt: "A suite bedroom with a television unit and a glass balcony door looking out over trees and fairways."
     caption: "Jacuzzi Suite bedroom with a course view"
@@ -70,6 +70,7 @@ photos_official:
     credit: "golf.sueno.com.tr"
     source: "https://golf.sueno.com.tr/en/anasayfa-en/"
 photo_source: "https://golf.sueno.com.tr/en/anasayfa-en/"
+vibes: ["golf", "nature"]
 ---
 Sueno Hotels Golf Belek is the smaller, greener half of Sueno's pair of resorts in Kadriye, Belek. Sueno's 2025 golf fact sheet calls it a boutique-style golf resort with 174 rooms, built directly on the course among pine and pistachio trees. Its big sister, [Sueno Hotels Deluxe Belek](/hotels/sueno-hotels-deluxe-belek/), sits on the beach about 400 m away. We read the hotel's own pages and the fact sheet on 19 December 2026 (the beach page as a stored copy of 18 December). We have not stayed here.
 

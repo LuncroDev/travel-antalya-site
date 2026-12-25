@@ -1,0 +1,45 @@
+{# Directory with vibe tiles, filters and mixed cards, used by /restaurants/ and /hotels/.
+   Expects: dirKind ('food' or 'stay'), dirItems, dirPath, dirOne, dirPlural, dirId (id prefix), dirAsk, dirHint, dirDefault, dirDefaultLine, dirSearchHint, dirTypes #}
+{% from 'ui.njk' import icon %}
+{% from 'vibe-card.njk' import vibeCard %}
+{% set mixed = dirItems | mixOrder(dirKind, editorialPhotos, buildDate) %}
+<div class="vibe-dir" data-vibe-dir data-one="{{ dirOne }}" data-plural="{{ dirPlural }}" data-title="{{ dirDefault }}" data-line="{{ dirDefaultLine }}">
+  <form class="vibe-bar" id="{{ dirId }}-filters" hidden aria-label="Find {{ dirPlural }}">
+    <div class="search-pill">{{ icon('search') }}<label class="sr-only" for="{{ dirId }}-search">Search {{ dirPlural }}</label><input type="search" id="{{ dirId }}-search" name="q" placeholder="{{ dirSearchHint }}" autocomplete="off"></div>
+    <label class="vibe-select"><span class="sr-only">Area</span>{{ icon('pin') }}<select id="{{ dirId }}-area" name="area"><option value="">All areas</option>{% for area in dirItems | dirAreas(dirKind) %}<option value="{{ area | escape }}">{{ area }}</option>{% endfor %}</select></label>
+    {% if dirTypes %}<label class="vibe-select"><span class="sr-only">Style</span>{{ icon('bed') }}<select id="{{ dirId }}-type" name="type"><option value="">All styles</option>{% for type in dirTypes %}<option value="{{ type | escape }}">{{ type }}</option>{% endfor %}</select></label>{% endif %}
+    <button type="button" class="vibe-toggle" data-vibe-toggle aria-expanded="true" aria-controls="{{ dirId }}-vibes">{{ 'wand' | vibeIcon | safe }}<span data-vibe-now>Pick a vibe</span>{{ icon('chevron-down', 'vibe-chevron') }}</button>
+    <button type="button" class="vibe-dice" data-vibe-dice>{{ 'dice' | vibeIcon | safe }}<span>Surprise me</span></button>
+  </form>
+
+  <div class="vibe-wall" id="{{ dirId }}-vibes" data-vibe-wall>
+    <div class="vibe-ask"><h2>{{ dirAsk }}</h2><p>{{ dirHint }}</p></div>
+    <ul class="vibe-tiles">
+      {% for v in vibes[dirKind] %}
+      <li><a class="vibe-tile" href="/{{ dirPath }}/?vibe={{ v.id }}#{{ dirId }}-list" data-vibe="{{ v.id }}" data-label="{{ v.label | escape }}" data-title="{{ v.title | escape }}" data-line="{{ v.line | escape }}">
+        <img src="/images/vibes/{{ dirKind }}-{{ v.id }}.webp" alt="" width="420" height="560" {% if loop.index > 6 %}loading="lazy" {% endif %}decoding="async">
+        <span class="vibe-tile-icon">{{ v.icon | vibeIcon | safe }}</span>
+        <span class="vibe-tile-text"><strong>{{ v.label }}</strong><small>{{ dirItems | vibeCount(v.id) }} places</small></span>
+      </a></li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <div class="vibe-results-head" id="{{ dirId }}-list" tabindex="-1">
+    <div><h2 data-vibe-title>{{ dirDefault }}</h2><p data-vibe-line>{{ dirDefaultLine }}</p></div>
+    <div class="vibe-results-side">
+      <p id="{{ dirId }}-results" class="results-count" data-vibe-count role="status" aria-live="polite" aria-atomic="true">{{ dirItems.length }} {{ dirPlural }}</p>
+      <button type="button" class="vibe-clear" data-vibe-clear hidden>{{ icon('close') }}<span>Clear all</span></button>
+    </div>
+  </div>
+  <div class="card-grid cols-3 vibe-grid" data-vibe-grid>
+    {% for item in mixed %}
+    {% set d = item.data %}
+    {% if dirKind == 'food' %}{% set ph = d | matchedVenuePhoto(editorialPhotos) %}{% else %}{% set ph = d | cardPhoto(editorialPhotos) %}{% endif %}
+    {% set attrs = (' data-venue' if dirKind == 'food' else ' data-hotel') + ' data-vibes="' + ((d.vibes or []) | join(' ')) + '" data-area="' + (d | dirArea(dirKind) | escape) + '" data-type="' + (d.category | escape) + '" data-search="' + (d | searchText | escape) + '"' %}
+    {{ vibeCard('/' + dirPath + '/' + (d.slug or (d.title | slugify)) + '/', ph, d, dirKind, attrs, (' is-more' if loop.index > 12 else '')) }}
+    {% endfor %}
+  </div>
+  <div class="vibe-more"><button type="button" class="btn btn-outline" data-vibe-more hidden>Show 12 more</button></div>
+  <div id="{{ dirId }}-empty" class="empty-state" data-venue-empty hidden><h3>Nothing matches all of that</h3><p>Try another vibe or a different area, or start again with the full mix.</p><button type="button" id="{{ dirId }}-reset-empty" data-venue-reset class="btn btn-orange">Show all {{ dirPlural }}</button></div>
+</div>

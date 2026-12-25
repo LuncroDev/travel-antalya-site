@@ -42,6 +42,7 @@ photos_official:
     alt: "A formal restaurant with pale upholstered chairs, pink tablecloths, flower arrangements, chandeliers and tall windows onto the garden"
     caption: "The Deluxe restaurant"
 photo_source: "https://dobedanhotels.com/en/hotels/dobedan-exclusive-hotel-spa/beach-pools/"
+vibes: ["beach", "winter"]
 ---
 Dobedan Exclusive Hotel & Spa is a large beach resort in Boğazkent, on the Belek coast. Tour operators such as Thomas Cook still list it as "Ex Brand Alva Donna Exclusive Hotel & Spa"; the hotel's own website doesn't mention the old name. Its sisters are Dobedan World Palace in Kemer and Dobedan Beach Resort Comfort in Side. We read the official pages on 30 November 2026; the footer reads © 2026.
 

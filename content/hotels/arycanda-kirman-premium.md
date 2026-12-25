@@ -47,6 +47,7 @@ photos_official:
     credit: "tools.vakantiediscounter.nl"
     source: "https://tools.vakantiediscounter.nl/images/cache/1200/570197a6e7708918fa2356167cfac3188c66df2621c5a61b0514ea0c945c8015.jpg"
 photo_source: "https://www.kirmanpremium.com/arycanda-kirman-premium"
+vibes: ["spa", "fun"]
 ---
 Arycanda Kirman Premium is the calm, wellness-minded member of the Kirman Premium group's trio in Okurcalar, on the Alanya coast. It sits between the Taurus Mountains and the sea, runs on the group's ultra all-inclusive plan and had its spa, indoor pool and one of its restaurants renewed before the 2025 season. We read the hotel's official page and the group's comparison, Okurcalar and FAQ pages on 21 December 2026.
 

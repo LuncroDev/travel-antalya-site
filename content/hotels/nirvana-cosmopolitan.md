@@ -48,6 +48,7 @@ photos_official:
     credit: "cdn.tatildenince.com"
     source: "https://cdn.tatildenince.com/media/oteller/Nirvana-Cosmopolitan/Nirvana-Cosmopolitan-Resim-78.jpg"
 photo_source: "https://www.nirvanahotels.com.tr/oteller/nirvana-cosmopolitan"
+vibes: ["fun", "winter"]
 ---
 Nirvana Cosmopolitan is the Lara hotel of Nirvana Hotels, part of the Kilit Hospitality Group, and the only one of its resorts on the city side of Antalya. Its slogan is "Rhythm of the City": a beach holiday with shops, shows, sport and a members' club close by. The rooms page describes the rooms as all-inclusive. We read the hotel's official English and Turkish pages on 21 December 2026.
 

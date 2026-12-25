@@ -21,19 +21,21 @@ seo_description: "ZIZI Beach Club on Alanya's Cleopatra Beach: loungers and caba
 booking_note: "Reserve a table or lounger by WhatsApp or phone on +90 532 227 31 43. The site gives no season or winter hours, so check it is open before a December visit."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-zizi-beach-club-alanya-3.webp"
+    alt: "Wooden dining tables and woven chairs under a reed-shaded pergola with rattan lamps, flowering plants and a view of the sea"
+    caption: "Sea-view dining tables"
   - src: "/images/uploads/venue-zizi-beach-club-alanya-1.webp"
     alt: "Rows of striped loungers and furled parasols on golden sand in front of a timber beach-club pavilion with a ZIZI sign, palm trees and hills behind"
     caption: "Loungers on Cleopatra Beach"
   - src: "/images/uploads/venue-zizi-beach-club-alanya-2.webp"
     alt: "A wooden deck with tables, woven chairs and white curtains, looking over loungers on the beach to the sea, where two wooden tour boats are moored"
     caption: "The terrace over the beach"
-  - src: "/images/uploads/venue-zizi-beach-club-alanya-3.webp"
-    alt: "Wooden dining tables and woven chairs under a reed-shaded pergola with rattan lamps, flowering plants and a view of the sea"
-    caption: "Sea-view dining tables"
   - src: "/images/uploads/venue-zizi-beach-club-alanya-4.jpg"
     alt: "Curtained cabanas and loungers on the sand at sunset, with a tall-masted wooden tour boat on the sea beyond"
     caption: "Cabanas at sunset"
 photo_source: "https://www.zizibeach.com/"
+vibes: ["sunset", "bars", "breakfast"]
+vibe_line: "Barefoot dinner on Cleopatra Beach."
 ---
 ZIZI Beach Club & Restaurant sits on the sand of [Cleopatra Beach](/things-to-do/cleopatra-beach/), Alanya's long town beach west of the castle peninsula. On 5 December 2026 we read its official website: the home, menu and dinner pages and the imprint. The footer reads © 2026. The site names no chef or owner and gives no opening year. Its imprint gives the same street and door number but calls the premises "Occo Beach Restaurant", which the site does not explain.
 

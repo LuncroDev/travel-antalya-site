@@ -1,13 +1,38 @@
 ---
 layout: base.njk
-pageTitle: "Antalya Hotel Guide — Compare Areas & Places to Stay"
-pageDescription: "Compare hotels across Antalya city, Kaleiçi, Lara, Belek, Kemer, Side, Alanya, Kaş and Kalkan. Filter by area and stay style."
+pageTitle: "Antalya Hotels by Vibe: Luxury, Nature, Beach & More"
+pageDescription: "Pick an Antalya hotel by vibe: pure luxury, into nature, old-town houses, beach, kids, golf, spa or adults only, from Kaleiçi and Lara to Belek, Side and Kaş."
 pageUrl: "/hotels/"
 permalink: "/hotels/index.html"
 eleventyExcludeFromCollections: true
+vibe_page: true
+bodyClass: vibe-page
 ---
-{% from 'ui.njk' import icon, pic, rowCard, pageHero, sectionHead %}
-{{ pageHero(editorialPhotos | photoById('rixos-belek-2015-2'), 'Places to stay', 'Where to stay in Antalya', collections.hotels.length + ' hotels · 10 areas · resorts, boutique & city stays', [{label: 'Places to stay'}]) }}
+{% from 'ui.njk' import icon, pic, pageHero %}
+{{ pageHero(editorialPhotos | photoById('rixos-belek-2015-2'), 'Places to stay', 'Where to stay in Antalya', collections.hotels.length + ' hotels, 10 areas, one that feels like you', [{label: 'Places to stay'}]) }}
+
+<section class="directory" id="hotel-directory" aria-label="Find a hotel">
+  <div class="container">
+    {% set dirKind = 'stay' %}{% set dirItems = collections.hotels %}{% set dirPath = 'hotels' %}{% set dirOne = 'hotel' %}{% set dirPlural = 'hotels' %}{% set dirId = 'hotel' %}
+    {% set dirAsk = 'What kind of stay is it?' %}{% set dirHint = 'Tap a vibe and the hotels change with you.' %}
+    {% set dirDefault = 'A mix to get you dreaming' %}{% set dirDefaultLine = 'City, coast and mountains, shuffled on purpose.' %}
+    {% set dirSearchHint = 'Hotel, area or keyword' %}{% set dirTypes = ['City hotel', 'Boutique & heritage', 'Coastal resort', 'Golf resort'] %}
+    {% include 'vibe-directory.njk' %}
+  </div>
+</section>
+
+<section class="section-tight" aria-labelledby="quiz-title"><div class="container">
+  <div class="split split-orange">
+    <div class="split-media">{% set ph = editorialPhotos | photoById('kaleici-marina') %}{{ pic(ph.src, ph.alt, '(max-width: 860px) 100vw, 50vw', false, ph.width, ph.height) }}</div>
+    <div class="split-copy"><p class="eyebrow">Still torn?</p><h2 id="quiz-title">Let the area choose first</h2><p>Answer a few quick questions and we’ll match you with the part of the coast that fits your trip.</p><div class="button-row"><a class="btn btn-light" href="/where-to-stay/">Find my area</a></div></div>
+  </div>
+</div></section>
+<section class="section" aria-labelledby="homes-title"><div class="container">
+  <div class="split reverse">
+    <div class="split-media">{% set ph = editorialPhotos | photoById('commons-tahtali-cirali-strand') %}{{ pic(ph.src, ph.alt, '(max-width: 860px) 100vw, 50vw', false, ph.width, ph.height) }}</div>
+    <div class="split-copy"><p class="eyebrow">Rather have a kitchen?</p><h2 id="homes-title">Homes guests keep praising</h2><p>{{ homes.count }} Airbnb flats, villas and stone houses, from Kaleiçi to Kaş, each with its permit number checked.</p><div class="button-row"><a class="btn btn-light" href="/holiday-homes/">See the homes</a></div></div>
+  </div>
+</div></section>
 
 <section class="intro-band" aria-label="Choosing an area">
   <div class="container">
@@ -21,37 +46,5 @@ eleventyExcludeFromCollections: true
     </div>
   </div>
 </section>
-
-<section class="directory" id="hotel-directory" aria-labelledby="directory-heading">
-  <div class="container">
-    <div class="section-head"><div><p class="eyebrow">Find your base</p><h2 id="directory-heading">Discover Antalya hotels</h2></div></div>
-    <form id="hotel-filters" class="toolbar" hidden aria-label="Filter hotels">
-      <div class="search-pill">{{ icon('search') }}<label class="sr-only" for="hotel-search">Hotel name or keyword</label><input type="search" id="hotel-search" name="q" placeholder="I’m looking for… (try Kaleiçi, golf or Akra)" autocomplete="off"></div>
-      <div class="filter-row">
-        <label for="hotel-area">Area</label>
-        <select id="hotel-area" name="area" class="select-pill"><option value="">All areas</option>{% for area in collections.hotels | uniqueValues('neighborhood') %}<option value="{{ area | escape }}">{{ area }}</option>{% endfor %}</select>
-        <label for="hotel-type">Style</label>
-        <select id="hotel-type" name="type" class="select-pill"><option value="">All styles</option>{% for type in ["City hotel", "Boutique & heritage", "Coastal resort", "Golf resort"] %}<option value="{{ type | escape }}">{{ type }}</option>{% endfor %}</select>
-        <button type="reset" class="btn btn-sm btn-outline">Reset filters</button>
-      </div>
-    </form>
-    <noscript><p>All hotels are listed below. Use your browser’s Find command to search a name or area.</p></noscript>
-    <p id="hotel-results" class="results-count" role="status" aria-live="polite" aria-atomic="true">Showing {{ collections.hotels.length }} hotels</p>
-    <div class="row-list">
-      {% for hotel in collections.hotels %}
-      {% set hotelSlug = hotel.data.slug or (hotel.data.title | slugify) %}
-      {% set ph = hotel.data | cardPhoto(editorialPhotos) %}
-      {% set attrs = ' data-hotel data-area="' + (hotel.data.neighborhood | escape) + '" data-type="' + (hotel.data.category | escape) + '"' %}
-      {{ rowCard('/hotels/' + hotelSlug + '/', ph, hotel.data.title, hotel.data.excerpt, [{icon: 'pin', label: hotel.data.neighborhood}, {icon: 'bed', label: hotel.data.category}], ((hotel.data.sponsor_label or 'Featured') if hotel.data.sponsored else ('Golf' if hotel.data.category == 'Golf resort' else '')), attrs) }}
-      {% endfor %}
-    </div>
-    <div id="hotel-empty" class="hotel-empty" hidden><h3>No hotels match these filters</h3><p>Try a broader keyword, choose another area or reset your filters.</p><button type="button" id="hotel-reset-empty" class="btn btn-orange">Show all hotels</button></div>
-  </div>
-</section>
-<section class="section" aria-labelledby="homes-title"><div class="container">
-  <div class="split reverse">
-    <div class="split-media">{% set ph = editorialPhotos | photoById('commons-tahtali-cirali-strand') %}{{ pic(ph.src, ph.alt, '(max-width: 860px) 100vw, 50vw', false, ph.width, ph.height) }}</div>
-    <div class="split-copy"><p class="eyebrow">Rather have a kitchen?</p><h2 id="homes-title">Homes guests keep praising</h2><p>{{ homes.count }} Airbnb flats, villas and stone houses, from Kaleiçi to Kaş, each with its permit number checked.</p><div class="button-row"><a class="btn btn-light" href="/holiday-homes/">See the homes</a></div></div>
-  </div>
-</div></section>
-<script src="/js/hotels.js" defer></script>
+{% include 'vibe-index.njk' %}
+<script src="/js/vibes.js?v={{ assetVersion }}" defer></script>

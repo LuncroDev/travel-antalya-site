@@ -28,6 +28,8 @@ photos_official:
     credit: "siramezearasicak.com"
     source: "https://siramezearasicak.com/index-en.html"
 photo_source: "https://siramezearasicak.com/index-en.html"
+vibes: ["meyhane"]
+vibe_line: "Meze and hot starters made for passing around."
 ---
 Sıra Meze Arasıcak is built around two parts of a Turkish meal: meze, the small cold plates, and ara sıcak, the hot starters that come before the main course. Its website says the aim is to carry classic recipes to a new generation of diners, with modern presentation, fresh ingredients and plates made for sharing. There are two branches in Antalya, one in Gürsu in Konyaaltı and one in Çağlayan in Lara. The site carries a © 2026 footer and also advertises franchising.
 

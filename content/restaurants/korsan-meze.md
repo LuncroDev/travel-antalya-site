@@ -36,6 +36,8 @@ photos_official:
     caption: "Korsan Meze"
     alt: "Korsan Meze"
 photo_source: "https://www.korsankalkan.com/en/korsan-meze/"
+vibes: ["sunset", "meyhane"]
+vibe_line: "Meze above Kalkan’s town beach since 1979."
 ---
 Korsan Meze is a Kalkan veteran. The family-run Korsan company says it opened the restaurant in **1979**, making it one of the town's first, and it still has the view that won it the spot: it looks over Kalkan's town beach. The menu is built for sharing, with a tray of the day's meze, a long list of small hot plates, and grills, lamb and fish to follow. We read Korsan's pages and its 2026 dinner menu on 12 December 2026.
 

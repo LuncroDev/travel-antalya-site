@@ -16,16 +16,18 @@ seo_description: "Pruva on Kalkan harbour: a meyhane with cold mezes, grilled oc
 booking_note: "Reserve by phone or WhatsApp on +90 535 458 55 44. Menu prices are in Turkish lira with no service-charge note, and some dishes appear on the online menu with a price but no name — ask for the day's fish and its price before you order."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-pruva-meyhane-kalkan-1.webp"
-    alt: "Pruva's dining room seen through its glass front: wooden tables, hanging lamps and the Pruva logo, with Kalkan harbour visible through the far windows"
-    caption: "The dining room, looking out to the harbour"
   - src: "/images/uploads/venue-pruva-meyhane-kalkan-2.webp"
     alt: "A display of whole fresh fish and squid on crushed ice with lemons, tomatoes and bay leaves"
     caption: "The fresh fish display"
+  - src: "/images/uploads/venue-pruva-meyhane-kalkan-1.webp"
+    alt: "Pruva's dining room seen through its glass front: wooden tables, hanging lamps and the Pruva logo, with Kalkan harbour visible through the far windows"
+    caption: "The dining room, looking out to the harbour"
   - src: "/images/uploads/venue-pruva-meyhane-kalkan-3.jpg"
     alt: "A wooden table at Pruva laid with patterned plates, glasses and sage-green napkins"
     caption: "A table laid for dinner"
 photo_source: "https://pruvakalkan.com/en"
+vibes: ["meyhane", "sunset", "music", "fish"]
+vibe_line: "Live fasıl facing the boats in Kalkan harbour."
 ---
 Pruva is a meyhane on Kalkan's harbour, the kind of place where the evening is built around a bottle of rakı, a spread of cold mezes and fish from the grill. The restaurant describes itself as a seafront dining spot at Kalkan Harbour, with sea and sunset views and live fasıl music. Its website carries a "© 2026 Pruva Restaurant" footer and journal posts from March 2026. The address is İskele Sokak No. 13, Kalkan, in the Kaş district.
 
