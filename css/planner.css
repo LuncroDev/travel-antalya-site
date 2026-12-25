@@ -153,7 +153,10 @@ button.lg-in:hover b { color: var(--orange-deep); }
   .set-land { grid-column: span 6; } .pl-cols { gap: 32px; }
   button.pl-stop-card { grid-template-columns: 100px minmax(0, 1fr) 24px; } .pl-stop-img img, .pl-stop-img .noimg { width: 100px; height: 84px; }
 }
-@media (max-width: 960px) { .pl-side { order: 2; } }
+@media (max-width: 960px) { /* one column: the map sits between the day buttons and the day */
+  .pl-main { display: contents; } .pl-cols { gap: 0; } .pl-side { order: 2; margin-top: 18px; } #pl-day { order: 3; } .pl-fine { order: 4; }
+  .pl-side .tk-map { height: 300px; min-height: 0; }
+}
 @media (max-width: 640px) {
   .set-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 14px; } .set-grid > .f, .set-grid > .f:nth-child(3) { grid-column: span 1; } .set-grid > .set-bed, .set-grid > .set-who, .set-grid > .set-ride, .set-grid > .set-likes, .set-grid > .set-more { grid-column: 1 / -1; } .set-bed { order: -1; }
   .tiles { gap: 6px; } .tiles span { min-height: 86px; padding: 10px 2px; gap: 6px; border-radius: 14px; } .tiles b { font-size: .95rem; } .tiles .i { width: 28px; height: 28px; }

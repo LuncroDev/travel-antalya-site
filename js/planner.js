@@ -229,11 +229,11 @@
   // ---- the map -----------------------------------------------------------
   const stopSpots = d => d.stops.map(id => facts[id]);
   function drawMap() {
-    if (!ctx) return; const d = days[cur], items = [], pts = [], flag = (id, s, text) => { if (items.some(x => x.id === id)) return; pts.push([s.lng, s.lat]); items.push({ id, lng: s.lng, lat: s.lat, keep: true, anchor: 'bottom', cls: 'tk-base', label: text, html: () => esc(text.length > 26 ? text.slice(0, 25) + '…' : text), onClick() {} }); };
+    if (!ctx) return; const d = days[cur], items = [], pts = [], flag = (id, s, text) => { if (items.some(x => x.id === id)) return; pts.push([s.lng, s.lat]); items.push({ id, lng: s.lng, lat: s.lat, keep: true, anchor: 'bottom', cls: 'tk-base', label: text, html: () => esc(text.length > 22 ? text.replace(/ &.*/, '').slice(0, 22) : text.replace(/ &.*/, '')), onClick() {} }); };
     const lines = days.map(x => { let prev = lands(x.i) ? airport() : startAt(x.i), co = []; const chain = (lands(x.i) ? [endAt(x.i)] : []).concat(stopSpots(x)); if (chain.length) chain.concat(endAt(x.i)).forEach(s => { co = co.concat(C.leg(prev, s).path); prev = s; }); return { id: x.i, color: DAY[x.i], coords: co, dim: x.i !== cur }; }).filter(l => l.coords.length > 1).sort((a, b) => b.dim - a.dim);
     d.stops.forEach((id, n) => { const f = facts[id], p = byPlace[id]; pts.push([f.lng, f.lat]); items.push({ id, lng: f.lng, lat: f.lat, cls: 'tk-photo tk-num', label: 'Stop ' + (n + 1) + ': ' + p.t, photo: p.p, html: () => K.img(p.p, 96, 96, '') + '<i style="background:' + DAY[cur] + '">' + (n + 1) + '</i>', onClick: () => open('place:' + id) }); });
     if (lands(cur)) flag('air', airport(), 'Airport'); if (!lands(cur)) flag('b' + startAt(cur).name, startAt(cur), bed(Math.max(0, cur - 1)).t); flag('b' + endAt(cur).name, endAt(cur), bed(cur).t);
-    K.routes(ctx, lines); layer.set(items); const key = JSON.stringify(pts); if (key !== shown) K.fit(ctx, pts, { maxZoom: 13 }); shown = key;
+    K.routes(ctx, lines); layer.set(items); const key = JSON.stringify(pts); if (key !== shown) K.fit(ctx, pts, { maxZoom: 13, padding: { top: 80, bottom: 50, left: 80, right: 80 } }); shown = key;
   }
 
   // ---- slide-over --------------------------------------------------------
