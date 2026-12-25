@@ -2,16 +2,22 @@
 
 | Page | Script | Data |
 |---|---|---|
-| `/trip-planner/` | `js/planner.js` | attractions, restaurants and events from `/data/explore.json` |
+| `/trip-planner/` | `js/planner.js` (with `js/ta-rides.js`, `js/ta-guide.js`, `css/planner.css`) | attractions, hotels, restaurants, events, fares and paid links from `/data/explore.json` |
 | `/map/`, homepage map | `js/explorer.js` | same |
 | `/beaches/` | `js/beach-finder.js` | `_data/beaches.js` |
 | `/where-to-stay/` | `js/stay-finder.js` | `_data/stayAreas.js` |
-| `/distances/` | `js/distances.js` | road table in `js/ta-core.js` |
+| `/distances/` | `js/distances.js` (with `js/ta-rides.js`) | road table in `js/ta-core.js`, fares in `_data/fares.json` |
 | Weather strip on weather posts | `js/weather-now.js` | `netlify/functions/weather.mjs` (MET Norway, CC BY 4.0) |
 
 Shared: `js/ta-core.js` (road distances, time needed per place, plan building; runs in the browser, at build time and in functions), `js/ta-mapkit.js` (map, photo pins, saved places), `css/tools.css`.
 
 **New content appears by itself.** A new attraction, hotel, restaurant or event file shows up in the map and planner on the next build. Give attractions `map_lat` and `map_lng`. For a better plan, add one line for the slug in `FACTS` (`P` in `js/ta-core.js`): nearest road point, km and minutes from it, hours needed, tags, how it suits children, season notes. Closed places get `off`.
+
+**Rides.** `js/ta-rides.js` gives every way to make one trip (walk, bus or dolmuş, taxi, VIP driver, rental car) with minutes, a price and one line of advice. Prices only in `_data/fares.json`. Paid links and sponsors: `docs/partner-links.md`.
+
+**Food and evenings.** `js/ta-guide.js`: `EAT` has one line per restaurant (meals, tags, hours, what to order), read from the venue's own pages. A restaurant without a line is placed by its cuisine text; bars and clubs never become lunch or dinner. `EVE` lists what to do after dinner per area. A new all-inclusive hotel is recognised from its text; if the words only appear to say no, add its slug to `NOT_ALL_IN` in `lib/explore.js`.
+
+**Plan links.** The whole plan lives in the page address. Links made before 25 December 2026 (`days`, `base`, `month`, `who`, `car`, `p`...) must keep opening; there is a browser test for it.
 
 **Rules.** Exact pins only with real coordinates. Hotels, restaurants and golf clubs are grouped by area. Drive times are estimates and say so.
 

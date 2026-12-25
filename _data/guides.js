@@ -1,14 +1,15 @@
 // Practical guides: /airport-to-hotel/, /accessible-antalya/, /long-stay/.
 // Every fact comes from a page in that guide's `sources`, opened on `checked`.
 // Drive times come from the road graph in js/ta-core.js. Taxi sums are worked out from
-// the council tariff below, so change TARIFF and every area follows.
+// the council tariff in fares.json, shared with the planner, so change it there and every area follows.
 // Before editing, read "Practical guides" in CONTENT-GUIDE.md.
 const core = require('../js/ta-core');
 const checked = '2026-12-24';
 const a = (url, text) => `<a href="${url}"${/^http/.test(url) ? ' target="_blank" rel="noopener"' : ''}>${text}</a>`;
 
 // ---------- 1. Airport to hotel ----------
-const TARIFF = { city: { start: 40, km: 50 }, outer: { start: 60, km: 70 } };
+const { taxi } = require('./fares.json');
+const TARIFF = { city: { start: taxi.centre.open, km: taxi.centre.km }, outer: { start: taxi.outer.open, km: taxi.outer.km } };
 const lira = n => (Math.round(n / 50) * 50).toLocaleString('en-GB');
 const meter = (t, km) => TARIFF[t].start + TARIFF[t].km * km;
 function area(x) {
