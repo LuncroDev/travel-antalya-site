@@ -29,7 +29,7 @@ photos_official:
     alt: "Çökertme kebabı with matchstick potatoes and yoghurt in a bowl at Zula, Side"
     caption: "Çökertme kebabı"
 photo_source: "https://www.zulaside.com/"
-vibes: ["breakfast", "sunset", "fish", "green", "family"]
+vibes: ["breakfast", "sunset", "fish", "family"]
 vibe_line: "A long breakfast or grilled octopus, with the sea in view."
 ---
 Zula is a restaurant in Side, in Manavgat district, that sells itself on the view as much as the food. Its pages talk of the Mediterranean at sunset, sea breezes and moonlight, and describe a kitchen built on Mediterranean cooking with Ottoman dishes and a few world-food detours. The site carries a 2026 copyright and a long menu in Turkish.
