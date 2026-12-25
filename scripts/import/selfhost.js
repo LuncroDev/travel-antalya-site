@@ -40,6 +40,8 @@ async function main() {
     for (const [i, url] of (v.images || []).entries()) {
       const existing = fs.readdirSync(out('images/uploads')).find(f => f.startsWith(`venue-${slug}-${i + 1}.`));
       if (existing) { saved.push(`/images/uploads/${existing}`); continue; }
+      // Wikimedia answers bursts with 429, so its files are asked for one at a time, slowly.
+      if (/(^|\.)wikimedia\.org$/.test(new URL(url).hostname)) await new Promise(done => setTimeout(done, 20000));
       const got = await fetchImage(url, v.page);
       if (got.error) { errors.push(`${url}: ${got.error}`); continue; }
       const name = `venue-${slug}-${i + 1}.${got.ext}`;
