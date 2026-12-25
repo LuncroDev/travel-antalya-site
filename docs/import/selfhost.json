@@ -1083,5 +1083,23 @@
   "images": [
    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Alp_Pasa_Boutique_Hotel.jpg/1920px-Alp_Pasa_Boutique_Hotel.jpg"
   ]
+ },
+ "health/health-doctor-patient-cc": {
+  "page": "https://www.pexels.com/photo/smiling-patient-and-doctor-shaking-hands-8313224/",
+  "images": [
+   "https://images.pexels.com/photos/8313224/pexels-photo-8313224.jpeg?auto=compress&cs=tinysrgb&w=2400"
+  ]
+ },
+ "health/health-consultation-cc": {
+  "page": "https://www.pexels.com/photo/a-specialist-and-a-client-looking-at-the-tablet-7446684/",
+  "images": [
+   "https://images.pexels.com/photos/7446684/pexels-photo-7446684.jpeg?auto=compress&cs=tinysrgb&w=2400"
+  ]
+ },
+ "health/health-dentist-cc": {
+  "page": "https://www.pexels.com/photo/cheerful-stomatologist-talking-with-patient-sitting-in-dental-chair-3845983/",
+  "images": [
+   "https://images.pexels.com/photos/3845983/pexels-photo-3845983.jpeg?auto=compress&cs=tinysrgb&w=2400"
+  ]
  }
 }
