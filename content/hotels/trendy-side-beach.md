@@ -33,8 +33,10 @@ faq:
   - q: "Do Standard Rooms at Trendy Side Beach have a bath?"
     a: "Yes. The Standard Room page lists a bathtub and WC, which sets it apart from the other Trendy room pages we read, which list showers."
 photos_official:
-  - src: "/images/uploads/venue-trendy-side-beach-p02.webp"
   - src: "/images/uploads/venue-trendy-side-beach-p01.webp"
+    alt: "Bedroom with a blue headboard and a balcony at Trendy Side Beach"
+    caption: "A room"
+  - src: "/images/uploads/venue-trendy-side-beach-p02.webp"
   - src: "/images/uploads/venue-trendy-side-beach-r01.jpg"
     source: "https://travel-antalya.com/hotels/trendy-side-beach/"
   - src: "/images/uploads/venue-trendy-side-beach-r02.jpg"

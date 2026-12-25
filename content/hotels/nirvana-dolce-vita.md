@@ -46,8 +46,10 @@ faq:
   - q: "When is Nirvana Dolce Vita open?"
     a: "The hotel does not publish opening or closing dates on its website, so confirm with the hotel that it is open on your dates before you book."
 photos_official:
-  - src: "/images/uploads/venue-nirvana-dolce-vita-p01.webp"
   - src: "/images/uploads/venue-nirvana-dolce-vita-p02.webp"
+    alt: "Suite living room opening to a sea-view terrace at sunset, Nirvana Dolce Vita"
+    caption: "A suite with a sea terrace"
+  - src: "/images/uploads/venue-nirvana-dolce-vita-p01.webp"
   - src: "https://static.kilithg.net/networks/1/properties/3/galleries/7/20240812133653885_org.JPG"
   - src: "https://static.kilithg.net/networks/1/properties/3/galleries/7/20240812133656050_org.JPG"
   - src: "/images/uploads/venue-nirvana-dolce-vita-r01.jpg"

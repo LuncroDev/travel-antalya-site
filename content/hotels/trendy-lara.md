@@ -66,7 +66,7 @@ photos_official:
     credit: "trendy.com.tr"
     source: "https://trendy.com.tr/en/"
 photo_source: "https://trendy.com.tr/en/"
-vibes: ["nature", "kids", "lux"]
+vibes: ["nature", "kids"]
 ---
 Trendy Lara is one of the Trendy Hotels resorts on the Antalya coast, set in Kundu in the Aksu district, along the Lara shore close to Antalya city centre. It runs on an ultra all-inclusive plan, and the thing that sets it apart is how you reach the sea: a short catamaran ride from the gardens to a private sandy beach. We read the hotel's official English and Turkish pages on 21 December 2026.
 

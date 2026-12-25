@@ -25,9 +25,10 @@
     const words = normalize(q.value).split(/\s+/).filter(Boolean);
     const hits = entries.filter(e => (!vibe || e.vibes.includes(vibe)) && (!area.value || e.card.dataset.area === area.value)
       && (!type || !type.value || e.card.dataset.type === type.value) && words.every(w => e.text.includes(w)));
-    // With a vibe chosen, places where it is the main mood come first, in a fresh mix.
+    // With a vibe chosen, upscale places and places where it is the main mood come first, in a fresh mix.
     const hasPhoto = e => e.card.querySelector('img') ? 0 : 1;
-    return vibe ? hits.sort((a, b) => hasPhoto(a) - hasPhoto(b) || (a.vibes.indexOf(vibe) > 0) - (b.vibes.indexOf(vibe) > 0) || a.roll - b.roll) : hits;
+    const rank = e => (e.vibes.indexOf(vibe) > 0 ? 1 : 0) + ('top' in e.card.dataset ? 0 : 1);
+    return vibe ? hits.sort((a, b) => hasPhoto(a) - hasPhoto(b) || rank(a) - rank(b) || a.roll - b.roll) : hits;
   }
 
   function render({ url = true } = {}) {

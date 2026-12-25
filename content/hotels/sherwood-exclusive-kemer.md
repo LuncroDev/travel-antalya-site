@@ -48,7 +48,7 @@ photos_official:
     credit: "sherwoodhotels.com.tr"
     source: "https://www.sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-kemer/"
 photo_source: "https://www.sherwoodhotels.com.tr/en/our-hotels/sherwood-exclusive-kemer/"
-vibes: ["kids", "nature", "beach", "fun"]
+vibes: ["lux", "nature", "kids", "beach"]
 ---
 Sherwood Exclusive Kemer belongs to Sherwood Hotels. It sits at Göynük on the Kemer coast, with the Beydağları mountains and pine forest behind it, and mixes family facilities with swim-up rooms and four private beachfront villas. Sherwood does not state a board basis on its website. We read the hotel's official English pages on 21 December 2026.
 

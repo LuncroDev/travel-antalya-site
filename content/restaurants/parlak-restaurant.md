@@ -43,7 +43,7 @@ photos_official:
   - src: "/images/uploads/venue-parlak-restaurant-r01.jpg"
     source: "https://travel-antalya.com/restaurants/parlak-restaurant/"
 photo_source: "https://www.parlakrestaurant.com/"
-vibes: ["local", "grill", "special"]
+vibes: ["local", "grill"]
 vibe_line: "Charcoal chicken by the Clock Tower since 1954."
 ---
 Parlak has been cooking inside the **Zincirli Han**, an old trading inn opposite Antalya's Clock Tower, since **1954**, and charcoal-grilled chicken is its signature. Mustafa Parlak opened it, and the family is now in its third generation. At lunch it still has the feel of an esnaf lokantası, the no-fuss tradesmen's restaurant where locals eat. It stays open until midnight for dinners of grills, meze and fish. We read Parlak's own pages, Gault&Millau Türkiye's entries and Muratpaşa municipality's old-town site on 13 December 2026.

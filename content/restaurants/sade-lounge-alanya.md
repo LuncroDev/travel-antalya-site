@@ -38,14 +38,14 @@ Sade is a sushi bar, bistro and lounge on İskele Caddesi, Alanya's harbour stre
 
 ## The food
 
-The English menu has 80 dishes and about 110 drinks and wines. Prices are in Turkish lira, as shown on 10 December 2026:
+The English menu has 80 dishes. Prices are in Turkish lira, as shown on 10 December 2026:
 
 - **Rolls and maki:** salmon maki 470 TL, Philadelphia or Alanya roll 680 TL, spicy salmon 700 TL, Suzuki or Kamikaze roll 800 TL.
 - **Sashimi and nigiri:** three pieces of salmon sashimi 350 TL, eight pieces of mixed sashimi 1,350 TL, two salmon nigiri 350 TL.
 - **Sets:** the 30-piece Mini Set 2,700 TL and the 48-piece House Set 4,800 TL. The Mi-Su set is 1,900 TL a person and has to be booked ahead.
 - **Starters:** miso soup 400 TL, edamame 320 TL, calamari tempura 500 TL.
 - **Not sushi:** chicken masala 700 TL, sea bass fillet 950 TL, beef stroganoff 1,150 TL, beef tenderloin 1,550 TL, and burgers from 570 TL.
-- **Drinks:** a Negroni is 650 TL, an espresso 180 TL. There's rakı, Turkish and imported wine, and champagne up to Dom Pérignon.
+- **Coffee:** an espresso is 180 TL.
 
 The menu doesn't mention a service charge. It's available in Turkish, English and Russian.
 

@@ -45,19 +45,18 @@ Göz Balık is at Lara Caddesi 113/A and publishes one of the most detailed pric
 - Cold meze: **lakerda** (cured bonito) ₺480, muhammara ₺350, **kale biberi** (stuffed peppers in walnut butter) ₺500.
 - Hot starters: **karides mantı** (crisp shrimp parcels on yoghurt) ₺820, **Göz tava** (shrimp, spinach and sun-dried tomato in cream) ₺900, **levrek simit** ₺715 a piece, grilled octopus leg ₺1,320.
 - Mains: fish köfte ₺850, steamed sea bass ₺1,100, sea bass skewer ₺2,100, beef tenderloin (180 g) ₺1,550.
-- Drinks: Yeni Rakı ₺370 for 4 cl or ₺3,300 for 70 cl; house wine ₺550 a glass.
 
 Whole sea bass, rock bass, whiting, red mullet, grida, mercan and jumbo prawns are sold by the kilo. No hours are published, so call or WhatsApp +90 543 529 99 86. Göz Balık has one toque in the 2026 Gault&Millau guide; see our [Gault&Millau Antalya list](/blog/gault-millau-antalya-restaurants-2026/).
 
 ### Kumm Balık: the set-menu option
 
-Kumm prices whole dinners, which makes it the easiest fish night to cost in advance. Its set-menu page, last updated on 6 October 2026, lists three menus, each priced without and with alcohol:
+Kumm prices whole dinners, which makes it the easiest fish night to cost in advance. Its set-menu page, last updated on 6 October 2026, lists three menus. Prices are without alcohol:
 
-- **Menü 1, ₺2,400 / ₺2,900:** five meze including hibeş, Antalya's tahini dip; avocado and walnut salad; fried calamari or prawns; grilled sea bass; semolina halva with ice cream or fruit.
-- **Menü 2, ₺2,650 / ₺3,150:** five meze; prawns in saffron sauce; grilled sea bass; a fig dessert with ice cream.
-- **Menü 3, ₺3,400 / ₺3,900:** meze including marinated sea bass; grilled octopus with Spanish-style prawns; grida grilled or steamed.
+- **Menü 1, ₺2,400:** five meze including hibeş, Antalya's tahini dip; avocado and walnut salad; fried calamari or prawns; grilled sea bass; semolina halva with ice cream or fruit.
+- **Menü 2, ₺2,650:** five meze; prawns in saffron sauce; grilled sea bass; a fig dessert with ice cream.
+- **Menü 3, ₺3,400:** meze including marinated sea bass; grilled octopus with Spanish-style prawns; grida grilled or steamed.
 
-À la carte, Yeni Rakı is ₺340 for 4 cl. Book on 0546 242 17 17. The pages we opened gave no street address or hours. Our profile, checked on 21 November, has the address and the children's play area details.
+Book on 0546 242 17 17. The pages we opened gave no street address or hours. Our profile, checked on 21 November, has the address and the children's play area details.
 
 ### Kalamar Balık: tables on the cliffs
 
@@ -93,7 +92,7 @@ Grills come with bulgur pilaf, sumac onions, grilled tomato and pepper, and lava
 - Adana or Urfa ₺950; beyti or ali nazik ₺1,070; **küşleme**, a small tender lamb cut, ₺1,300.
 - Diyarbakır-style liver skewers ₺1,070; saç kavurma ₺1,250; lamb chops ₺1,350.
 - Etli humus ₺600, Girit ezme ₺380, içli köfte ₺320 each.
-- Rakı from ₺450 for 4 cl, plus a ₺100 cover charge (*kuver*).
+- A ₺100 cover charge (*kuver*).
 
 The site still disagrees with itself. The home page shows Adana at ₺760 and beef tenderloin at ₺800, against ₺950 and ₺1,350 on the menu, so confirm as you order. Book on 0549 242 72 72; the site's WhatsApp buttons carry no number.
 
@@ -142,4 +141,4 @@ Göz Balık and Antalya Balıkevi each hold one toque in the 2026 guide, and so 
 
 ### How much does a fish dinner in Lara cost?
 
-Kumm Balık's set menus cost ₺2,400–3,400 without drinks, or ₺2,900–3,900 with alcohol. At Göz Balık, fish köfte is ₺850 and a sea bass skewer ₺2,100, while whole fish is priced by the kilo. Prices were read on 2 December 2026.
+Kumm Balık's set menus cost ₺2,400–3,400 without drinks. At Göz Balık, fish köfte is ₺850 and a sea bass skewer ₺2,100, while whole fish is priced by the kilo. Prices were read on 2 December 2026.

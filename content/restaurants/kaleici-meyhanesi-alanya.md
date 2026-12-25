@@ -1,7 +1,7 @@
 ---
 title: "Kaleiçi Meyhanesi Alanya"
 slug: "kaleici-meyhanesi-alanya"
-tagline: "A meze-and-rakı tavern on İskele Caddesi, Alanya's harbour street, with 33 mezes, grills and fish, and a rakı list of 30 bottles and measures."
+tagline: "A meze-and-rakı tavern on İskele Caddesi, Alanya's harbour street, with 33 mezes, grills and fish."
 category: "Meyhane, meze and grills"
 neighborhood: "Alanya / Çarşı, İskele Caddesi (harbour)"
 district_slug: "alanya"
@@ -10,9 +10,9 @@ source_url: "https://menu.kaleicimeyhanesi.com/en"
 source_label: "Official venue digital menu"
 source_urls: ["https://menu.kaleicimeyhanesi.com/en","https://numaport.com/guest-guide","https://numaport.com/dine-around/"]
 last_checked: "2026-11-17"
-excerpt: "Meyhane on Alanya's harbour street: 33 mezes from 125 TL, sea bass or bream 800 TL, lamb chops 1,300 TL and 30 rakı options. Open 16:00–24:00."
+excerpt: "Meyhane on Alanya's harbour street: 33 mezes from 125 TL, sea bass or bream 800 TL and lamb chops 1,300 TL. Open 16:00–24:00."
 seo_title: "Kaleiçi Meyhanesi Alanya: Meze, Rakı, Hours"
-seo_description: "Kaleiçi Meyhanesi on İskele Caddesi, Alanya's harbour street: 33 mezes, grills and fish, and 30 rakı options on a priced menu. Listed as open 16:00–24:00."
+seo_description: "Kaleiçi Meyhanesi on İskele Caddesi, Alanya's harbour street: 33 mezes, grills and fish on a priced menu. Listed as open 16:00–24:00."
 booking_note: "The menu site gives no hours; the guest guide of Numa Port, the group's hotel on the same street, lists 16:00–24:00 (checked 10 December 2026). Call +90 546 639 42 63 in winter, and ask whether the menu prices are current."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
@@ -36,7 +36,7 @@ The English menu lists 60 dishes and 43 drinks. Prices below are in Turkish lira
 - **Mains:** 15. Sea bass and sea bream (400 g) are 800 TL each, Tekirdağ köfte 750 TL, chicken skewers 700 TL, lamb chops (200 g) 1,300 TL and sliced beef tenderloin (300 g) 2,000 TL.
 - **Salads and desserts:** an arugula salad at 370 TL and katmer, the flaky pastry, at 525 TL.
 
-Drinks are where it stands out: 30 rakı entries, from a 20 cl Efe Gold at 1,200 TL to a 35 cl Yeni Rakı at 1,330 TL and a full litre at 3,100 TL. Seven wines start with Buzbağ red at 1,200 TL a bottle. Beer runs from 295 TL for a Tuborg to 450 TL for a Guinness. No service charge is mentioned.
+Rakı, wine and beer are on the list, as at any meyhane. No service charge is mentioned.
 
 ## The setting
 

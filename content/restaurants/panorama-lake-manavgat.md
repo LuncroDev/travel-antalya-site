@@ -30,7 +30,7 @@ The menu appears in Turkish, English, German and Russian, and none of the versio
 - **Salads:** white cheese and walnut, smoked trout, chicken, tuna or a plain salad, with chips on the side.
 - **Desserts:** crêpes, a crêpe with ice cream, or vanilla ice cream with chocolate sauce and cream.
 
-To drink there's red, white and rosé wine, Efes and Tuborg beer, rakı, vodka and sangria. Hot drinks run from Turkish coffee and apple tea to a latte.
+The place serves alcohol. Hot drinks run from Turkish coffee and apple tea to a latte.
 
 ## The setting
 

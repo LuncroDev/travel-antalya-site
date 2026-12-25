@@ -41,11 +41,11 @@ Antalya nightlife isn't one strip of clubs. It's a sunset drink on the cliffs, a
 
 ### Sunset on the cliffs
 
-Begin at the edge of the old town, where the land drops to the sea and the sun sets behind the Beydağları mountains. [Castle Bistro](/restaurants/castle-bistro-kaleici/), near Hıdırlık Tower, opens from 10:00 to midnight. Its drinks list is fully priced: 50 cl of draught Efes is 185 TL, a glass of house wine 380 TL and cocktails run from 470 to 600 TL. In December that means a 17:00 drink rather than a 20:00 one, so check our [sunset times](/blog/sunrise-sunset-daylight-hours-antalya/).
+Begin at the edge of the old town, where the land drops to the sea and the sun sets behind the Beydağları mountains. [Castle Bistro](/restaurants/castle-bistro-kaleici/), near Hıdırlık Tower, opens from 10:00 to midnight. In December the sun is gone well before six, so check our [sunset times](/blog/sunrise-sunset-daylight-hours-antalya/).
 
 ### Pubs and sport
 
-[The Irishman Pub](/restaurants/the-irishman-pub-kaleici/) on Hesapçı Sokak is open from 10:00 to 01:00. It shows the Premier League, Champions League, La Liga and Formula 1 on its screens. A 50 cl Guinness was 440 TL when we read the menu on 3 December. The website mentions no live music.
+[The Irishman Pub](/restaurants/the-irishman-pub-kaleici/) on Hesapçı Sokak is open from 10:00 to 01:00. It shows the Premier League, Champions League, La Liga and Formula 1 on its screens. The website mentions no live music.
 
 ### How to bar-hop in Kaleiçi
 

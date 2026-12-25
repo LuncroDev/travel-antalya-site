@@ -40,7 +40,7 @@ The menu runs to 35 sections with full ingredient lists. Prices in Turkish lira,
 - **Sets:** the 26-piece vegetarian set costs 990 TL, the 24-piece Iva Roll Set 1,470 TL and the 70-piece Iva Big Set 5,150 TL.
 - **Starters:** edamame (350 TL), shrimp tempura (690 TL) and salmon tartare with avocado and tobiko (790 TL).
 - **Not sushi:** chicken noodles (470 TL), beef noodles (750 TL), a 280 g entrecôte in Spanish sauce (1,070 TL) and a beef fajita (1,190 TL).
-- **Desserts and drinks:** fried ice cream (350 TL), tiramisu (360 TL), Asahi beer (300 TL) and Tsingtao (360 TL).
+- **Desserts:** fried ice cream (350 TL) and tiramisu (360 TL).
 
 The site writes thousands with a dot, so "5.150 ₺" means 5,150 TL.
 

@@ -49,7 +49,7 @@ The kitchen describes itself as Mediterranean, with fresh fish, "new-style" sush
 - **Sushi:** maki rolls from ₺530 (cucumber) and ₺630 (salmon); most rolls, California and truffled salmon among them, ₺780; Philadelphia Roll Deluxe ₺980.
 - **Pizza and pasta:** Neapolitan pizzas from ₺680 to ₺950 for the Pizza ZiZi; penne with tomato ₺600, prawn fettuccine ₺840, truffle fettuccine ₺1,150.
 - **Mains:** chicken breast ₺950, sea bream fillet ₺1,100, sea bass fillet ₺1,220, octopus ₺1,250, salmon fillet ₺1,320, a 250 g entrecôte ₺1,500 and lamb chops ₺1,950.
-- **Drinks:** draught beer ₺290 small or ₺340 large, wine by the glass ₺490, cocktails such as a mojito ₺670 or negroni ₺710, still water ₺90, Coca-Cola ₺200.
+- **Drinks:** still water ₺90, Coca-Cola ₺200.
 
 The dinner page adds wood-fired pizza, grilled fish and steak, and meze to share. The second menu page shows two overlapping food lists, with some dishes in only one of them, and neither menu page carries a date, so treat the prices as a guide.
 

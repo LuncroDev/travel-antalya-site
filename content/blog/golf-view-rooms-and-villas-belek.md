@@ -70,7 +70,7 @@ Kempinski's pages don't agree on the pool. The golf-resort page says the villas 
 - **Tiara Villa:** a duplex of 1,500 m² plus 1,300 m² of garden and pool, five bedrooms for up to 12 adults, a 200 m² pool, two golf cars, and a private gym, sauna and massage room. There are two.
 - **Crown Villa:** a triplex of 3,500 m² plus 1,500 m², with "6+2" bedrooms for up to 14 adults, a 442 m² pool, a grotto, a private cinema, a private chef and bartender, and a chauffeured car. There is one.
 
-The PDF says private pools are heatable "at an additional charge". All three villas include Dom Pérignon on arrival, free in-room dining and full access to Regnum's "The Crown" services. Golf itself, buggy hire and floodlit play cost extra. A free shuttle runs to [Carya Golf Club](/golf/carya-golf-club/) and [National Golf Club](/golf/national-golf-club/). The **Emerald Villa** (600 m², 120 m² pool) is listed with a pool view, not a golf view. See our [Carya hole-by-hole guide](/blog/carya-golf-club-hole-by-hole/) for the course beside the resort.
+The PDF says private pools are heatable "at an additional charge". All three villas include free in-room dining and full access to Regnum's "The Crown" services. Golf itself, buggy hire and floodlit play cost extra. A free shuttle runs to [Carya Golf Club](/golf/carya-golf-club/) and [National Golf Club](/golf/national-golf-club/). The **Emerald Villa** (600 m², 120 m² pool) is listed with a pool view, not a golf view. See our [Carya hole-by-hole guide](/blog/carya-golf-club-hole-by-hole/) for the course beside the resort.
 
 ## Gloria Golf Resort: no golf view on paper
 

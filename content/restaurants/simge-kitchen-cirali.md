@@ -39,7 +39,7 @@ The menu reads like a modern bistro's rather than a meyhane's. Prices as listed 
 - **Pizza (₺630–1,200):** from a margherita at ₺630 to slow-cooked beef brisket with mushroom and rocket at ₺1,200. There is also a seafood pizza with shrimp and smoked salmon, a four-cheese with apricot purée, and a vegan one.
 - **Mains and fish:** grilled sea bream or sea bass for ₺700, salmon fillet for ₺950, lamb chops with saffron rice for ₺1,400, beef tenderloin for ₺1,800, and keşkek (pounded wheat) with slow-cooked brisket for ₺950. Pastas, mantı, burgers and wraps fill out the list.
 
-Vegetarian and vegan dishes are marked throughout, including a grilled oyster-mushroom "vegan steak" for ₺600. The cocktail list runs from classics, such as a dry martini for ₺490 or a negroni for ₺700, to house drinks like the bourbon-based Simge Sour for ₺600. The wines are mostly Turkish, with Paşaeli by the glass for ₺400.
+Vegetarian and vegan dishes are marked throughout, including a grilled oyster-mushroom "vegan steak" for ₺600.
 
 ## The setting
 

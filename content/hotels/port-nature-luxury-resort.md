@@ -71,7 +71,7 @@ Three room types appear on the site:
 
 All have a balcony or terrace, split air conditioning, a minibar, a safe and free Wi-Fi. No total room count is given.
 
-Dining is the selling point. Besides the main restaurant, bars and a Davidoff café, there are **seven à la carte restaurants**: All Day Dining, Far East, French, Italian, Seaside (fish), a Sushi Bar and a **Mini Club restaurant** with a children's menu. The home page also advertises 148 kinds of premium alcohol. Booking rules and any extra charges for the à la carte rooms aren't published.
+Dining is the selling point. Besides the main restaurant, bars and a Davidoff café, there are **seven à la carte restaurants**: All Day Dining, Far East, French, Italian, Seaside (fish), a Sushi Bar and a **Mini Club restaurant** with a children's menu. Booking rules and any extra charges for the à la carte rooms aren't published.
 
 ## Who it suits
 

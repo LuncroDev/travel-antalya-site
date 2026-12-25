@@ -34,12 +34,14 @@ faq:
   - q: "Is Palomaqua part of Paloma Orenda?"
     a: "Palomaqua is the group's water park, set between Paloma Orenda and Paloma Finesse a few minutes' walk from each. The Orenda pages don't say whether entry is included, so confirm before you book."
 photos_official:
+  - src: "/images/uploads/venue-paloma-orenda-p02.webp"
+    alt: "A line of sunbeds along a turquoise pool seen from above at Paloma Orenda"
+    caption: "The pool from above"
   - src: "/images/uploads/venue-paloma-orenda-r01.jpg"
     alt: "Aerial view of a sandy beach with rows of parasols and a beach restaurant, with low-rise hotel blocks and pools set in pine forest above turquoise water"
     caption: "Aerial view of the beach"
     credit: "palomahotels.com"
     source: "https://www.palomahotels.com/en/contact"
-  - src: "/images/uploads/venue-paloma-orenda-p02.webp"
   - src: "https://www.palomahotels.com/Content/imgUpload/12-20-2020-5-50-27-PM10-6-2020-1-19-55-pmorenda-index1.jpg"
 photo_source: "https://www.palomahotels.com/en/paloma-orenda"
 vibes: ["sport", "beach", "nature"]

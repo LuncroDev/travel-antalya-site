@@ -56,7 +56,7 @@ This is a holiday menu, not a regional one: the site talks of Scandinavian, Euro
 - **Steaks:** most cuts and sauces, from pepper steak to Steak Diana, cost 1,400. A 450 g T-bone is 3,000 and Chateaubriand for two 4,000, by reservation.
 - **Chicken and curries:** korma, tikka masala, Kiev and Bombay are all 650.
 - **Fish:** grilled trout 450, sea bass or black bream 700, grilled prawns 1,800 and a mixed seafood plate for two at 5,000.
-- **Breakfast and drinks:** English or Turkish breakfast 650; Efes 50 cl 200, wine by the glass 230, rakı 350, most cocktails 500.
+- **Breakfast:** English or Turkish breakfast 650.
 
 A 28 November 2026 blog post says balloon bread, lavash and two dips come free with every meal. The cakes heading has no items and the lunch burgers no prices. For the Turkish dishes, see [what food Antalya is known for](/blog/what-food-is-antalya-known-for-local-dishes-to-try/).
 
@@ -66,7 +66,7 @@ The site says little about the room. The blog mentions five or six TVs for live 
 
 ## When to go
 
-The site gives **10:00 to 02:00 every day**. Its weekly events page lists shows on Tuesday, Thursday and Saturday, an all-you-can-eat BBQ night on Friday (no price or start time published) and karaoke every night until 00:30. Happy hour is a conflict: the home page says 19:00–20:00 on selected drinks, while the events page says 18:00–19:00 and 23:00–00:00 with two-for-one cocktails.
+The site gives **10:00 to 02:00 every day**. Its weekly events page lists shows on Tuesday, Thursday and Saturday, an all-you-can-eat BBQ night on Friday (no price or start time published) and karaoke every night until 00:30.
 
 A late lunch fits a walk round [Side Ancient City](/things-to-do/side-ancient-city/) (see our [Side day trip guide](/blog/side-day-trip-from-antalya/)). For quieter dinners, read [eating in Side's old town](/blog/eating-in-sides-old-town/) or try [Zula Side](/restaurants/zula-side/).
 

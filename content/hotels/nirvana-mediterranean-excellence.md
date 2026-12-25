@@ -33,8 +33,10 @@ faq:
   - q: "Does the hotel publish its room types?"
     a: "Not in a form we could read. The rooms pages only describe the shared features, such as Sleep Well beds, a pillow menu, L'Occitane toiletries and a Nespresso corner, so ask the hotel for room names, sizes and capacities."
 photos_official:
-  - src: "/images/uploads/venue-nirvana-mediterranean-excellence-p01.webp"
   - src: "/images/uploads/venue-nirvana-mediterranean-excellence-p02.webp"
+    alt: "Water slides and pools among pine trees near the sea at Nirvana Mediterranean Excellence"
+    caption: "The slides among the pines"
+  - src: "/images/uploads/venue-nirvana-mediterranean-excellence-p01.webp"
   - src: "https://static.kilithg.net/networks/1/properties/1/galleries/1/20240812124713359_org.jpg"
   - src: "/images/uploads/venue-nirvana-mediterranean-excellence-r01.jpg"
     alt: "Aerial view of the green-roofed main building, a large pool ringed with blue umbrellas, the beach and a wooden pier with a white pavilion on the sea."

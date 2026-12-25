@@ -82,7 +82,7 @@ Two local dishes deserve a separate stop. **Şiş köfte with piyaz** is Antalya
 
 ### Közz Liman Ocakbaşı & Meze, Konyaaltı
 
-Open daily 14:00–00:00 at Liman, 27. Sokak 7A, with a menu in Turkish, English and Russian. Prices on the English menu today: most cold meze ₺285, Adana or Urfa ₺800, lamb shish ₺900, ali nazik ₺1,000, lamb liver shish ₺925, mixed grill for one ₺2,750, pumpkin dessert ₺475. A single rakı was ₺360 and a double ₺560. Book by WhatsApp or phone on +90 532 485 67 07. [Közz Liman profile](/restaurants/kozz-liman-ocakbasi-konyaalti/).
+Open daily 14:00–00:00 at Liman, 27. Sokak 7A, with a menu in Turkish, English and Russian. Prices on the English menu today: most cold meze ₺285, Adana or Urfa ₺800, lamb shish ₺900, ali nazik ₺1,000, lamb liver shish ₺925, mixed grill for one ₺2,750, pumpkin dessert ₺475. Book by WhatsApp or phone on +90 532 485 67 07. [Közz Liman profile](/restaurants/kozz-liman-ocakbasi-konyaalti/).
 
 ### Çatı Ocakbaşı, Şirinyalı
 
@@ -122,7 +122,6 @@ A meyhane with live fasıl on Uzun Çarşı Sokak No. 23. It opens daily 16:00�
 | Urfa kebab | ₺800 | ₺950 |
 | Lamb shish | ₺900 | ₺1,020 |
 | Ali nazik | ₺1,000 | ₺1,070 |
-| Yeni Rakı, 70 cl | ₺2,700 | ₺3,300 |
 
 Prices as published on each restaurant's own menu on 22 December 2026, in Turkish lira. Use them to compare, not to budget: lira prices move often.
 

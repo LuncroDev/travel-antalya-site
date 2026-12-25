@@ -5,16 +5,16 @@
 // the strongest one first. See "Vibes" in CONTENT-GUIDE.md.
 // photo = whose picture is on the tile (images/vibes/<kind>-<id>.webp, small crops of photos already on the site).
 const food = [
+  { id: 'special', label: 'Upscale dining', icon: 'gem', title: 'Dinners worth dressing up for', line: 'Fine dining, chef’s tables and rooms with a dress code.', photo: 'The Rabbit Hole, Beycik' },
   { id: 'sunset', label: 'Sea & sunset', icon: 'sunset', title: 'Tables with sea and sunset', line: 'Harbours, cliffs and beach decks. Come an hour before the sun goes.', photo: 'Panorama Restaurant, Kalkan' },
   { id: 'meyhane', label: 'Long meze table', icon: 'plates', title: 'Long, shared meze tables', line: 'Small plates in the middle, everyone reaching over, nobody checking the time.', photo: 'Sıra Meze Arasıcak' },
   { id: 'bars', label: 'Bars & night out', icon: 'glass', title: 'Bars and a night out', line: 'Beach lounges, rooms with a DJ and pubs with a proper stage.', photo: 'Bistro 2000, Kumköy' },
   { id: 'grill', label: 'Smoke & fire', icon: 'flame', title: 'Smoke, charcoal and fire', line: 'Ocakbaşı counters, spit-roasted cağ kebab and wood ovens.', photo: 'Halis Erzurum Cağ Kebap' },
   { id: 'datenight', label: 'Date night', icon: 'heart', title: 'Date-night tables', line: 'Low lights, good corners and somewhere to walk afterwards.', photo: 'Çi Neo Cucina, Kaş' },
   { id: 'local', label: 'Eat like a local', icon: 'pot', title: 'Where locals actually eat', line: 'Piyaz, şiş köfte, slow stews and places that care more about lunch than looks.', photo: 'Şişçi İbo' },
-  { id: 'breakfast', label: 'Slow breakfast', icon: 'cup', title: 'Slow Turkish breakfasts', line: 'A table you can’t see for plates, and tea that keeps coming.', photo: 'Zula, Side' },
+  { id: 'breakfast', label: 'Slow breakfast', icon: 'cup', title: 'Slow Turkish breakfasts', line: 'A table you can’t see for plates, and tea that keeps coming.', photo: 'Kale Muhtarın Yeri, Alanya' },
   { id: 'garden', label: 'Garden & courtyard', icon: 'tree', title: 'Gardens and hidden courtyards', line: 'Vines, orange trees and stone walls instead of traffic.', photo: 'Ehl-i Keyf Meyhane, Kaş' },
   { id: 'fish', label: 'Catch of the day', icon: 'fish', title: 'Catch of the day', line: 'Pick it from the ice, ask the price by weight, wait for the grill.', photo: 'Etna Fish House, Kaş' },
-  { id: 'special', label: 'Make it special', icon: 'award', title: 'Dinners worth dressing up for', line: 'Tasting menus, chef’s tables and the big birthday.', photo: 'The Rabbit Hole, Beycik' },
   { id: 'music', label: 'Live music', icon: 'music', title: 'Dinner with live music', line: 'Bands, fasıl and singers. Check the night before you go.', photo: 'Taşkapı, Lara' },
   { id: 'world', label: 'Around the world', icon: 'globe', title: 'Around the world without leaving', line: 'Sushi, pasta, steak and burgers for the night you want something else.', photo: 'Kushimoto, Regnum Carya' },
   { id: 'green', label: 'Veggie & vegan', icon: 'leaf', title: 'Good for veggies and vegans', line: 'Fully vegan kitchens, and places where the meat-free choices are more than a salad.', photo: 'Level, Kaleiçi' },
@@ -25,7 +25,7 @@ const stay = [
   { id: 'nature', label: 'Into nature', icon: 'pine', title: 'Into nature', line: 'Pine forest, orange groves and mountains right behind the beach.', photo: 'Olympos Lodge, Çıralı' },
   { id: 'beach', label: 'Toes in the sand', icon: 'umbrella', title: 'Toes in the sand', line: 'The beach is the front door.', photo: 'Side Star Park' },
   { id: 'oldtown', label: 'Old-town stories', icon: 'arch', title: 'Sleep inside the old walls', line: 'Ottoman houses and hidden courtyards in Kaleiçi.', photo: 'Tuvana Hotel' },
-  { id: 'fun', label: 'Slides & shows', icon: 'slide', title: 'Slides, shows and never a dull hour', line: 'Aquaparks, theme parks and something on stage most nights.', photo: 'Akka Antedon' },
+  { id: 'fun', label: 'Slides & shows', icon: 'slide', title: 'Slides, shows and never a dull hour', line: 'Aquaparks, theme parks and something on stage most nights.', photo: 'Nirvana Mediterranean Excellence' },
   { id: 'kids', label: 'Kids run the show', icon: 'family', title: 'Kids run the show', line: 'Kids’ clubs, shallow pools and plenty to do before lunch.', photo: 'NG Phaselis Bay' },
   { id: 'small', label: 'Small & charming', icon: 'home', title: 'Small and charming', line: 'Fewer rooms, more character.', photo: 'Casa Sur Antalya' },
   { id: 'adults', label: 'Grown-ups only', icon: 'moon', title: 'Grown-ups only', line: 'Quiet pools and long evenings, no splashing contests.', photo: 'Lures Hotel, Kalkan' },
@@ -36,6 +36,8 @@ const stay = [
   { id: 'sport', label: 'Rackets & sails', icon: 'sail', title: 'Rackets, sails and trails', line: 'For people who get bored on a sunbed.', photo: 'Lukka Exclusive Hotel, Kaş' },
   { id: 'winter', label: 'Winter sun', icon: 'sun', title: 'Good in winter too', line: 'Heated pools or year-round opening, by the hotels’ own word.', photo: 'Akka Alinda' }
 ];
+// The vibe that marks the most upscale places: they lead the mix on both pages.
+const top = { food: { id: 'special', badge: 'Upscale' }, stay: { id: 'lux', badge: 'Luxury' } };
 const icons = {
   sunset: '<path d="M12 10V3M8.500 6.500 12 10l3.500-3.500M4.900 11l1.400 1.400M19.100 11l-1.400 1.400M2 18h2.500M19.500 18H22M22 22H2M16.500 18a4.500 4.500 0 0 0-9 0"/>',
   plates: '<circle cx="7" cy="7.500" r="4.500"/><circle cx="7" cy="7.500" r="1.500"/><circle cx="17.500" cy="8.500" r="4"/><circle cx="17.500" cy="8.500" r="1.200"/><circle cx="12" cy="17.500" r="4.500"/><circle cx="12" cy="17.500" r="1.500"/>',
@@ -67,4 +69,4 @@ const icons = {
   dice: '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8.300 8.300h.01M15.700 8.300h.01M12 12h.01M8.300 15.700h.01M15.700 15.700h.01" stroke-width="2.800"/>',
   wand: '<path d="M9.900 15.500 8.500 21l-1.400-5.500a2 2 0 0 0-1.400-1.400L.500 12.700l5.200-1.400a2 2 0 0 0 1.400-1.400l1.400-5.200 1.400 5.200a2 2 0 0 0 1.400 1.400l5.200 1.400-5.200 1.400a2 2 0 0 0-1.400 1.400ZM19 2.500v5M16.500 5h5M20 17v4M18 19h4"/>'
 };
-module.exports = { food, stay, icons, all: { food, stay } };
+module.exports = { food, stay, icons, top, all: { food, stay } };

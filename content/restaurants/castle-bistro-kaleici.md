@@ -15,7 +15,7 @@ source_urls:
   - "https://castlecafebistro.com/icecek-menusu/"
   - "https://castlecafebistro.com/menu-i/"
 last_checked: "2026-12-08"
-excerpt: "Castle Bistro in Kaleiçi: a clifftop terrace by Hıdırlık Tower. Breakfast for two ₺1,450, Adana kebab ₺820, sea bass ₺820, draught beer from ₺170."
+excerpt: "Castle Bistro in Kaleiçi: a clifftop terrace by Hıdırlık Tower. Breakfast for two ₺1,450, Adana kebab ₺820, sea bass ₺820. Open 10:00 to midnight."
 seo_title: "Castle Bistro Kaleiçi: Menu, Sunset Terrace"
 seo_description: "Castle Bistro in Kaleiçi: a clifftop terrace by Hıdırlık Tower with breakfast, grills, seafood and cocktails over the Gulf of Antalya, open 10:00–00:00."
 booking_note: "No booking system is listed. For a sunset table, call 0242 248 65 94; the site's second number shows one thing and dials another, so use the landline."
@@ -36,7 +36,7 @@ It's a long, please-everyone menu, and every dish has a price. In Turkish lira:
 - **Lighter plates:** chicken from 490, pasta from 430, pizza from 515, burgers from 590, salads from 490, wraps from 425.
 - **Dessert:** *katmer* (thin, crisp pastry) with ice cream 375, cheesecake 340.
 
-On the drinks list, draught Efes is 170 for 30 cl or 185 for 50 cl, so order the big one. House wine is 380 a glass, a single Yeni Rakı 340, and most cocktails 530 to 600. Turkish coffee is 175 and a glass of tea 50. The prices carry no date.
+Turkish coffee is 175 and a glass of tea 50. The prices carry no date.
 
 ## The setting
 
