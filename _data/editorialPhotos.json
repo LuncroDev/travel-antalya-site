@@ -3251,7 +3251,7 @@
   ],
   "historical": true,
   "notPropertyPhotography": false,
-  "gallery_enabled": true,
+  "gallery_enabled": false,
   "gallery_order": 4,
   "preserve_framing": true,
   "width": 1280,

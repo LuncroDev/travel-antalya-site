@@ -31,7 +31,7 @@ booking_note: "The suite pages list the same 14 m² as standard rooms, and rooms
 photos_official:
   - src: "/images/uploads/venue-alp-pasa-hotel-cc-1.jpg"
     alt: "Stone and timber mansion of Alp Paşa Hotel lit up at night, with palm trees above the entrance wall"
-    caption: "The hotel at night (2006)"
+    caption: "The hotel at night (2005 or 2006)"
     credit: "Ali Akçakaya / Wikimedia Commons"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
