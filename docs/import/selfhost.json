@@ -1029,5 +1029,59 @@
    "https://casasurantalya.com/wp-content/uploads/2023/03/IMGM9157.jpg",
    "https://casasurantalya.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-04-at-23.01.17-768x1024.jpeg"
   ]
+ },
+ "restaurants/hasanaga-restaurant-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Antalya_Restaurant_Hasana%C4%9Fa.JPG",
+  "images": [
+   "https://upload.wikimedia.org/wikipedia/commons/7/70/Antalya_Restaurant_Hasana%C4%9Fa.JPG"
+  ]
+ },
+ "restaurants/ayar-meyhanesi-cc": {
+  "page": "https://www.flickr.com/photos/9508280@N07/54571448360/",
+  "images": [
+   "https://live.staticflickr.com/65535/54571448360_a21a90ba22_6k.jpg"
+  ]
+ },
+ "hotels/ali-bey-resort-sorgun-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Alibey_Resort_Side_5_-_panoramio_%288%29.jpg",
+  "images": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Alibey_Resort_Side_5_-_panoramio_%288%29.jpg/1920px-Alibey_Resort_Side_5_-_panoramio_%288%29.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Alibey_Resort_Side_5_-_panoramio_%287%29.jpg/1920px-Alibey_Resort_Side_5_-_panoramio_%287%29.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Alibey_Resort_Side_5_-_panoramio_%2817%29.jpg/1920px-Alibey_Resort_Side_5_-_panoramio_%2817%29.jpg"
+  ]
+ },
+ "hotels/papillon-belvil-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Papillon_Belvil_5%5E_%5E_HV-1_-_panoramio_%281%29.jpg",
+  "images": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Papillon_Belvil_5%5E_%5E_HV-1_-_panoramio_%281%29.jpg/1920px-Papillon_Belvil_5%5E_%5E_HV-1_-_panoramio_%281%29.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Papillon_Belvil_5%5E_%5E_HV-1_-_panoramio_%2813%29.jpg/1920px-Papillon_Belvil_5%5E_%5E_HV-1_-_panoramio_%2813%29.jpg"
+  ]
+ },
+ "hotels/mardan-palace-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Mardan_Palace.JPG",
+  "images": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Mardan_Palace.JPG/1920px-Mardan_Palace.JPG",
+   "https://live.staticflickr.com/5170/5284382675_3ea19e1774_k.jpg"
+  ]
+ },
+ "hotels/voyage-belek-golf-spa-cc": {
+  "page": "https://www.flickr.com/photos/22075467@N04/8988460847/",
+  "images": [
+   "https://live.staticflickr.com/2889/8988460847_40b4b20831_b.jpg",
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Breads_of_Turkish_hotel_%2801%29.jpg/1920px-Breads_of_Turkish_hotel_%2801%29.jpg"
+  ]
+ },
+ "hotels/xanadu-resort-belek-cc": {
+  "page": "https://www.flickr.com/photos/davidcjones/48456044287/",
+  "images": [
+   "https://live.staticflickr.com/65535/48456044287_12442cb631_k.jpg",
+   "https://live.staticflickr.com/65535/48456045482_32ece55301_b.jpg"
+  ]
+ },
+ "hotels/alp-pasa-hotel-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Alp_Pasa_Boutique_Hotel.jpg",
+  "images": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Alp_Pasa_Boutique_Hotel.jpg/1920px-Alp_Pasa_Boutique_Hotel.jpg"
+  ]
  }
 }
