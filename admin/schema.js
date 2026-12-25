@@ -19,7 +19,7 @@
     { name: 'map_lat', label: 'Map latitude', type: 'number', hint: 'Exact pin on /map/. Right-click the place in Google Maps and copy the first number.' },
     { name: 'map_lng', label: 'Map longitude', type: 'number', hint: 'Second number from Google Maps.' }
   ];
-  // Moods on /restaurants/ and /hotels/. Keep the ids in step with _data/vibes.js.
+  // Moods on /restaurants/ and /hotels/. Keep the ids in step with _data/vibeSet.js.
   const FOOD_VIBES = { sunset: 'Sea & sunset', meyhane: 'Long meze table', bars: 'Bars & night out', grill: 'Smoke & fire', datenight: 'Date night', local: 'Eat like a local', breakfast: 'Slow breakfast', garden: 'Garden & courtyard', fish: 'Catch of the day', special: 'Make it special', music: 'Live music', world: 'Around the world', green: 'Veggie & vegan', family: 'Easy with kids' };
   const STAY_VIBES = { lux: 'Pure luxury', nature: 'Into nature', beach: 'Toes in the sand', oldtown: 'Old-town stories', fun: 'Slides & shows', kids: 'Kids run the show', small: 'Small & charming', adults: 'Grown-ups only', views: 'Wow views', spa: 'Slow & spa', golf: 'Golf mornings', city: 'City buzz', sport: 'Rackets & sails', winter: 'Winter sun' };
   const vibeField = labels => ({ name: 'vibes', label: 'Vibes (1 to 4)', type: 'tags', options: Object.keys(labels), labels, hint: 'Pick what the place is really about. Visitors choose by these.' });

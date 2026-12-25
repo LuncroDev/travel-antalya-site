@@ -1,4 +1,5 @@
 'use strict';
+// The file is not called vibes.js: Eleventy would merge it into each entry's own `vibes` list.
 // Moods visitors can pick on /restaurants/ (food) and /hotels/ (stay).
 // Each restaurant and hotel lists 1-4 of these ids under `vibes` in its front matter,
 // the strongest one first. See "Vibes" in CONTENT-GUIDE.md.

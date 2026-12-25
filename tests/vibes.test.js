@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),matter=require('gray-matter');
-const vibes=require('../_data/vibes'),lib=require('../lib/vibes');
+const vibes=require('../_data/vibeSet'),lib=require('../lib/vibes');
 const items=kind=>fs.readdirSync(`content/${kind}`).filter(f=>f.endsWith('.md')).map(f=>({data:matter(fs.readFileSync(`content/${kind}/${f}`,'utf8')).data}));
 test('every restaurant, bar and hotel has one to four known vibes',()=>{
  for(const [dir,kind] of [['restaurants','food'],['hotels','stay']]){const ids=new Set(vibes[kind].map(v=>v.id));

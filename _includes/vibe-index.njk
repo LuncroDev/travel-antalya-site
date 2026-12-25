@@ -8,5 +8,5 @@
       {% endfor %}
     </div>
   </details>
-  <p class="small muted">Photos on the vibe tiles: {% for v in vibes[dirKind] %}{{ v.photo }}{{ '; ' if not loop.last else '.' }}{% endfor %} <a href="/photography/">Photo sources</a></p>
+  <p class="small muted">Photos on the vibe tiles: {% for v in vibeSet[dirKind] %}{{ v.photo }}{{ '; ' if not loop.last else '.' }}{% endfor %} <a href="/photography/">Photo sources</a></p>
 </div></section>

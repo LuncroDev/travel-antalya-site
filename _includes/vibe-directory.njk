@@ -15,7 +15,7 @@
   <div class="vibe-wall" id="{{ dirId }}-vibes" data-vibe-wall>
     <div class="vibe-ask"><h2>{{ dirAsk }}</h2><p>{{ dirHint }}</p></div>
     <ul class="vibe-tiles">
-      {% for v in vibes[dirKind] %}
+      {% for v in vibeSet[dirKind] %}
       <li><a class="vibe-tile" href="/{{ dirPath }}/?vibe={{ v.id }}#{{ dirId }}-list" data-vibe="{{ v.id }}" data-label="{{ v.label | escape }}" data-title="{{ v.title | escape }}" data-line="{{ v.line | escape }}">
         <img src="/images/vibes/{{ dirKind }}-{{ v.id }}.webp" alt="" width="420" height="560" {% if loop.index > 6 %}loading="lazy" {% endif %}decoding="async">
         <span class="vibe-tile-icon">{{ v.icon | vibeIcon | safe }}</span>
