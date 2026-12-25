@@ -7,15 +7,10 @@ permalink: "/events/{{ event.data.slug or (event.data.title | slugify) }}/index.
 layout: base.njk
 eleventyExcludeFromCollections: true
 ---
-{% from 'ui.njk' import icon, pic, credit, card, wave %}
+{% from 'ui.njk' import icon %}{% from 'event-cover.njk' import eventMedia, eventHero %}
 {% set ev = event.data %}{% set hero = ev | eventPhoto(editorialPhotos) %}{% set md = ev.start_date | monthDay %}
 <section class="page-hero">
-  {% if hero %}<div class="page-hero-media">
-    {{ pic(hero.src, hero.alt, '100vw', true, hero.width, hero.height) }}
-    {% if hero.label %}<span class="card-area" style="top:16px;bottom:auto;left:16px">{{ icon('camera') }} {{ hero.label }}</span>{% elif hero.contextual %}<span class="card-area" style="top:16px;bottom:auto;left:16px">{{ icon('camera') }} Area photo{% if ev.neighborhood %} · {{ ev.neighborhood }}{% endif %}</span>{% endif %}
-    {{ credit(hero) }}
-    {{ wave('var(--bg)') }}
-  </div>{% endif %}
+  {{ eventHero(ev, hero) }}
   <div class="container page-hero-copy">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/events/">Events</a> <span aria-hidden="true">/</span> <a href="/events/category/{{ ev.category | slugify }}/">{{ ev.category }}</a></nav>
     <p class="eyebrow">{{ ev.category }}</p>
@@ -34,7 +29,7 @@ eleventyExcludeFromCollections: true
       </ul>
       <div class="prose">{{ event.templateContent | safe }}</div>
       {% set evGallery = ev | eventGallery(editorialPhotos) %}{% if evGallery.length %}<section class="editorial-gallery" aria-label="Photos"><h2>Photos</h2><div class="editorial-photo-grid">{% for p in evGallery %}<figure class="editorial-photo"><img src="{{ p.src | opt(640) }}" alt="{{ p.alt | escape }}" width="{{ p.width or 1200 }}" height="{{ p.height or 800 }}" loading="lazy" decoding="async"><figcaption>{{ p.label }}</figcaption></figure>{% endfor %}</div></section>{% endif %}
-      <div class="good-to-know"><details><summary>How we checked this date</summary><p>{{ ev.verification_note }}</p><p>Source reviewed <time datetime="{{ ev.last_checked | eventDate }}">{{ ev.last_checked | eventDate }}</time>. Past editions don’t confirm next year’s dates.</p></details></div>
+      <div class="good-to-know"><details><summary>How we checked this date</summary><p>{{ ev.verification_note }}</p><p>Source reviewed <time datetime="{{ ev.last_checked | eventDate }}">{{ ev.last_checked | eventDate }}</time>. Past editions don’t confirm next year’s dates.</p></details>{% if hero and hero.label %}<details><summary>About the photo</summary><p>{{ hero.label }}. Photo: {% if hero.source_url %}<a href="{{ hero.source_url | escape }}" target="_blank" rel="noopener noreferrer">{{ hero.author }}</a>{% else %}{{ hero.author }}{% endif %}{% if hero.license_url %}, <a href="{{ hero.license_url | escape }}" target="_blank" rel="license noopener noreferrer">{{ hero.license }}</a>{% if hero.changes %}. {{ hero.changes }}{% endif %}{% endif %}</p></details>{% endif %}</div>
     </article>
     <aside class="side-card detail-side" aria-label="Tickets and details">
       {% if md.day and ev.date_verified %}<div style="display:flex;align-items:center;gap:16px"><span class="date-badge" style="position:static"><small>{{ md.month }}</small><strong>{{ md.day }}</strong></span><div><strong style="color:var(--blue-deep)">{{ ev | eventDateLabel }}</strong>{% if ev.time_display %}<br><span class="muted">{{ ev.time_display }}</span>{% endif %}</div></div>{% endif %}
@@ -50,9 +45,13 @@ eleventyExcludeFromCollections: true
   <div class="container">
     <div class="section-head"><div><p class="eyebrow">Also on</p><h2 id="more-ev">More events</h2></div><a class="btn btn-sm" href="/events/">All events</a></div>
     <div class="card-grid cols-3">
-      {% for o in collections.events | activeEvents(12) | except(ev.title, 3) %}{% if true %}{% set ph = o.data | eventPhoto(editorialPhotos) %}
-      {{ card('/events/' + (o.data.slug or (o.data.title | slugify)) + '/', ph, o.data.title, '', o.data.category + ' · ' + (o.data | eventDateLabel), '', '', '(max-width: 700px) 92vw, 32vw') }}
-      {% endif %}{% endfor %}
+      {% for o in collections.events | activeEvents(12) | except(ev.title, 3) %}{% set oh = '/events/' + (o.data.slug or (o.data.title | slugify)) + '/' %}
+      <article class="card">
+        {{ eventMedia(o.data, o.data | eventPhoto(editorialPhotos), oh, '(max-width: 700px) 92vw, 32vw') }}
+        <p class="card-eyebrow">{{ o.data.category }} · {{ o.data | eventDateLabel }}</p>
+        <h3 class="card-title"><a href="{{ oh }}">{{ o.data.title }}</a>{{ icon('arrow-up-right', 'card-arrow') }}</h3>
+      </article>
+      {% endfor %}
     </div>
   </div>
 </section>

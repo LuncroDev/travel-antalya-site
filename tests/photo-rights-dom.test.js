@@ -68,7 +68,9 @@ test('event cards show a documented topic match or no image, never a generic fal
     const exact = eventPhoto(d);
     assert.equal(card.querySelector('.card-media a').getAttribute('href'), href);
     assert.equal(card.querySelector('.card-media img')?.getAttribute('src') || null, exact ? opt(exact.src) : null, href);
-    if (exact) assert.ok(card.querySelector('.card-area')?.textContent.includes(exact.label), href);
+    // No label on the photo. The drawn cover is always there, for events without a photo and for photos that fail to load.
+    assert.equal(card.querySelector('.card-area'), null, href);
+    assert.ok(card.querySelector('.card-media .ev-cover b')?.textContent, href);
   }
   for (const [slug, hasPhoto] of [['cop31-city-events-2026', true], ['altin-gun-konseri-2026-11-18-muratpasa', true], ['efkan-sesen-2026-12-08-muratpasa', true]]) {
     const doc = new JSDOM(fs.readFileSync('_site/events/' + slug + '/index.html', 'utf8')).window.document;

@@ -1,0 +1,15 @@
+const { test } = require('@playwright/test');
+test('shots', async ({ page }, info) => {
+  test.skip(info.project.name !== 'desktop'); test.setTimeout(120000);
+  await page.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
+  const shot = async (name, sel) => { await page.waitForTimeout(700); const o = { path: info.outputPath(name + '.png') }; sel ? await page.locator(sel).first().screenshot(o) : await page.screenshot(o); };
+  for (const [w, h] of [[1440, 1000], [390, 844]]) {
+    await page.setViewportSize({ width: w, height: h });
+    await page.goto('/'); await page.locator('section[aria-labelledby="events-title"]').scrollIntoViewIfNeeded(); await shot('home-' + w, 'section[aria-labelledby="events-title"]');
+    await page.goto('/events/'); await page.evaluate(() => document.querySelectorAll('[data-event]').forEach(e => { if (e.querySelector('img')) e.remove(); })); await shot('grid-' + w, '.card-grid');
+    await page.goto('/events/buyuk-afrika-sirki-2026-12-27-konyaalti/'); await shot('circus-' + w);
+    await page.locator('section[aria-labelledby="more-ev"]').scrollIntoViewIfNeeded(); await shot('more-' + w, 'section[aria-labelledby="more-ev"]');
+    await page.goto('/events/world-ballet-gala-2027-03-13-muratpasa/'); await shot('ballet-' + w);
+    await page.goto('/map/?type=event'); await page.waitForTimeout(1500); await page.locator('.xp-card').first().scrollIntoViewIfNeeded().catch(() => {}); await shot('map-' + w);
+  }
+});

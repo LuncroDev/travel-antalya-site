@@ -73,6 +73,8 @@ This is ≈1.25× the previous site, as requested.
 6. **Never pass off an area photo as the venue.** If an item has no photo of its own, `cardPhoto` uses
    a photo of the surrounding district and the card shows the *Area photo* chip. Property photos are
    dated archive photos and say so.
+   Events are different: a photo carries no label, and an event without its own photo shows a drawn cover (`eventMedia` in
+   `_includes/event-cover.njk`).
 7. **Credit every Creative Commons photo** with `credit()` (the © button) and in the gallery.
 8. **Icons**: line icons from `icon()` in `ui.njk` (24 px grid, 1.8 stroke). Add new ones there.
 

@@ -1,0 +1,23 @@
+{# Event photo with a drawn cover behind it. Import with: {% from 'event-cover.njk' import eventMedia, eventHero %}
+   The cover shows when the event has no photo, and when its photo fails to load. #}
+{% from 'ui.njk' import pic, wave %}
+{% macro artwork(cover) -%}<svg aria-hidden="true" focusable="false"><use href="{{ cover.art | coverArt }}"/></svg>{%- endmacro %}
+
+{# Top of an event card. #}
+{% macro eventMedia(d, photo, href, sizes='(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 24vw') -%}
+{% set cover = d | eventCover %}{% set md = d.start_date | monthDay %}
+<div class="card-media">
+  <a href="{{ href }}" tabindex="-1" aria-hidden="true">{% if photo %}{{ pic(photo.src, photo.alt, sizes, false, photo.width, photo.height, 'ev-photo', false, true) }}{% endif %}<span class="ev-cover{% if cover.long %} is-long{% endif %}" data-tone="{{ cover.tone }}" data-kind="{{ cover.kind }}" style="--fs:{{ cover.size }}">{{ artwork(cover) }}<span class="ev-cover-text"><b>{{ cover.main }}</b>{% if cover.sub %}<small>{{ cover.sub }}</small>{% endif %}</span></span></a>
+  {% if md.day and d.date_verified %}<span class="date-badge"><small>{{ md.month }}</small><strong>{{ md.day }}</strong></span>{% endif %}
+</div>
+{%- endmacro %}
+
+{# Top of the event's own page. The title stands right below, so the cover shows the date instead. #}
+{% macro eventHero(d, photo) -%}
+{% set cover = d | eventCover %}{% set when = d | coverDate %}
+<div class="page-hero-media">
+  {% if photo %}{{ pic(photo.src, photo.alt, '100vw', true, photo.width, photo.height, 'ev-photo', false, true) }}{% endif %}
+  <div class="ev-cover ev-cover-hero" data-tone="{{ cover.tone }}" data-kind="{{ cover.kind }}" aria-hidden="true">{{ artwork(cover) }}{% if when.day %}<div class="container"><p class="ev-cover-date"><b>{{ when.day }}</b><span>{{ when.month }}<small>{{ when.year }}</small></span></p></div>{% endif %}</div>
+  {{ wave('var(--bg)') }}
+</div>
+{%- endmacro %}

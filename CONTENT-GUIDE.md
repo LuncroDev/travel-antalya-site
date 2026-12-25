@@ -88,6 +88,12 @@ Body 300–500 words: *The food*, *The setting*, *When to go*, *Booking*.
 `source_name`, `verification_note`). Categories: Concerts, Theatre, Comedy, Festivals, Family,
 Sports, Cultural, Nightlife, Conferences, Ballet & music. Body 200–350 words.
 
+An event without a photo of its own gets a drawn cover by itself: the event's name on a coloured ground with a drawing that
+fits the category (`lib/event-covers.js`, drawings in `images/covers/event-art.svg`). So do not add a venue, stock or AI photo
+to fill the space. The same cover appears when a photo fails to load. Keep `title` short and put a translation in brackets at
+the end, `Dantel (Lace)`: the cover shows it as a second line. Photo labels (`label`) are not printed on the photos; they show
+on the event's own page under *About the photo*, with the photographer and licence.
+
 **Things to do**
 ```yaml
 ---
