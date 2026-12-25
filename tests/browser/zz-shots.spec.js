@@ -11,6 +11,7 @@ test('shots', async ({ page }, info) => {
     await page.goto('/events/buyuk-afrika-sirki-2026-12-27-konyaalti/'); await shot('circus-' + w);
     await page.locator('section[aria-labelledby="more-ev"]').scrollIntoViewIfNeeded(); await shot('more-' + w, 'section[aria-labelledby="more-ev"]');
     await page.goto('/events/world-ballet-gala-2027-03-13-muratpasa/'); await shot('ballet-' + w);
+    await page.goto('/events/anfas-food-product-2027/'); await page.evaluate(() => document.querySelector('.ev-photo').remove()); await shot('range-' + w);
     await page.goto('/map/?type=event'); await page.waitForTimeout(1500); await page.locator('.xp-card').first().scrollIntoViewIfNeeded().catch(() => {}); await shot('map-' + w);
   }
 });

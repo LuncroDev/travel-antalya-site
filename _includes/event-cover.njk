@@ -7,7 +7,7 @@
 {% macro eventMedia(d, photo, href, sizes='(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 24vw') -%}
 {% set cover = d | eventCover %}{% set md = d.start_date | monthDay %}
 <div class="card-media">
-  <a href="{{ href }}" tabindex="-1" aria-hidden="true">{% if photo %}{{ pic(photo.src, photo.alt, sizes, false, photo.width, photo.height, 'ev-photo', false, true) }}{% endif %}<span class="ev-cover{% if cover.long %} is-long{% endif %}" data-tone="{{ cover.tone }}" data-kind="{{ cover.kind }}" style="--fs:{{ cover.size }}">{{ artwork(cover) }}<span class="ev-cover-text"><b>{{ cover.main }}</b>{% if cover.sub %}<small>{{ cover.sub }}</small>{% endif %}</span></span></a>
+  <a href="{{ href }}" tabindex="-1" aria-hidden="true">{% if photo %}{{ pic(photo.src, photo.alt, sizes, false, photo.width, photo.height, 'ev-photo', false, true) }}{% endif %}<span class="ev-cover" data-tone="{{ cover.tone }}" data-kind="{{ cover.kind }}" style="--fs:{{ cover.size }};--art:{{ cover.scale }}">{{ artwork(cover) }}<span class="ev-cover-text"><b>{{ cover.main }}</b>{% if cover.sub %}<small>{{ cover.sub }}</small>{% endif %}</span></span></a>
   {% if md.day and d.date_verified %}<span class="date-badge"><small>{{ md.month }}</small><strong>{{ md.day }}</strong></span>{% endif %}
 </div>
 {%- endmacro %}
