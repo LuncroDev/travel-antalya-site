@@ -1196,37 +1196,34 @@
   "page": "https://commons.wikimedia.org/wiki/File:Alibey_Resort_Side_5_-_panoramio_%288%29.jpg",
   "saved": [
    "/images/uploads/venue-ali-bey-resort-sorgun-cc-1.jpg",
-   "/images/uploads/venue-ali-bey-resort-sorgun-cc-2.jpg"
+   "/images/uploads/venue-ali-bey-resort-sorgun-cc-2.jpg",
+   "/images/uploads/venue-ali-bey-resort-sorgun-cc-3.jpg"
   ],
-  "errors": [
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Alibey_Resort_Side_5_-_panoramio_%2817%29.jpg/1920px-Alibey_Resort_Side_5_-_panoramio_%2817%29.jpg: 429 text/html"
-  ]
+  "errors": []
  },
  "hotels/papillon-belvil-cc": {
   "page": "https://commons.wikimedia.org/wiki/File:Papillon_Belvil_5%5E_%5E_HV-1_-_panoramio_%281%29.jpg",
-  "saved": [],
-  "errors": [
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Papillon_Belvil_5%5E_%5E_HV-1_-_panoramio_%281%29.jpg/1920px-Papillon_Belvil_5%5E_%5E_HV-1_-_panoramio_%281%29.jpg: 429 text/html",
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Papillon_Belvil_5%5E_%5E_HV-1_-_panoramio_%2813%29.jpg/1920px-Papillon_Belvil_5%5E_%5E_HV-1_-_panoramio_%2813%29.jpg: 429 text/html"
-  ]
+  "saved": [
+   "/images/uploads/venue-papillon-belvil-cc-1.jpg",
+   "/images/uploads/venue-papillon-belvil-cc-2.jpg"
+  ],
+  "errors": []
  },
  "hotels/mardan-palace-cc": {
   "page": "https://commons.wikimedia.org/wiki/File:Mardan_Palace.JPG",
   "saved": [
+   "/images/uploads/venue-mardan-palace-cc-1.jpg",
    "/images/uploads/venue-mardan-palace-cc-2.jpg"
   ],
-  "errors": [
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Mardan_Palace.JPG/1920px-Mardan_Palace.JPG: 429 text/html"
-  ]
+  "errors": []
  },
  "hotels/voyage-belek-golf-spa-cc": {
   "page": "https://www.flickr.com/photos/22075467@N04/8988460847/",
   "saved": [
-   "/images/uploads/venue-voyage-belek-golf-spa-cc-1.jpg"
+   "/images/uploads/venue-voyage-belek-golf-spa-cc-1.jpg",
+   "/images/uploads/venue-voyage-belek-golf-spa-cc-2.jpg"
   ],
-  "errors": [
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Breads_of_Turkish_hotel_%2801%29.jpg/1920px-Breads_of_Turkish_hotel_%2801%29.jpg: 429 text/html"
-  ]
+  "errors": []
  },
  "hotels/xanadu-resort-belek-cc": {
   "page": "https://www.flickr.com/photos/davidcjones/48456044287/",
@@ -1238,9 +1235,9 @@
  },
  "hotels/alp-pasa-hotel-cc": {
   "page": "https://commons.wikimedia.org/wiki/File:Alp_Pasa_Boutique_Hotel.jpg",
-  "saved": [],
-  "errors": [
-   "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Alp_Pasa_Boutique_Hotel.jpg/1920px-Alp_Pasa_Boutique_Hotel.jpg: 429 text/html"
-  ]
+  "saved": [
+   "/images/uploads/venue-alp-pasa-hotel-cc-1.jpg"
+  ],
+  "errors": []
  }
 }
