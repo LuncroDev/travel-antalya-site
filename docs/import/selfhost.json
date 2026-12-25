@@ -996,5 +996,49 @@
    "https://ahurarestaurant.net/wp-content/uploads/2024/04/KUZU-INCIK-scaled-e1745858246780.jpg",
    "https://ahurarestaurant.net/wp-content/uploads/2024/04/18-1024x576.jpg"
   ]
+ },
+ "hotels/justiniano-deluxe-resort": {
+  "page": "https://www.justinianohotels.com/deluxe-resort/sayfa/plaj-havuz",
+  "images": [
+   "https://www.justinianohotels.com/deluxe-resort/uploads/pageGallery/dji-0347_26_11_2025.webp",
+   "https://www.justinianohotels.com/deluxe-resort/uploads/pageGallery/dji-0421_26_11_2025.webp",
+   "https://www.justinianohotels.com/deluxe-resort/uploads/pageGallery/dsc4531-hdr-copy_26_11_2025.webp",
+   "https://www.justinianohotels.com/deluxe-resort/uploads/galleries/aboutGalleries/main-building-exterior_20261119070920_2vaxfo.webp",
+   "https://www.justinianohotels.com/deluxe-resort/uploads/accommodation/aile_odasi_image_1763634052.webp"
+  ]
+ },
+ "hotels/kaila-beach-hotel": {
+  "page": "https://kailabeachhotel.com/activities/pools-water-fun/",
+  "images": [
+   "https://kailabeachhotel.com/wp-content/uploads/2025/12/DJI_0161-HDR-1ex-scaled.webp",
+   "https://kailabeachhotel.com/wp-content/uploads/2026/12/DSC03078ex-edited.webp",
+   "https://kailabeachhotel.com/wp-content/uploads/2025/11/aquapark-pool.webp",
+   "https://kailabeachhotel.com/wp-content/uploads/2025/11/indoor-pool.webp",
+   "https://kailabeachhotel.com/wp-content/uploads/2025/12/deluxe-standard-1.webp"
+  ]
+ },
+ "restaurants/level-kaleici": {
+  "page": "https://levelkaleici.com/",
+  "images": [
+   "https://img1.wsimg.com/isteam/ip/9744cc89-feb2-4b21-aee6-51d421bdfa88/IMG-20220707-WA0057.jpg",
+   "https://img1.wsimg.com/isteam/ip/9744cc89-feb2-4b21-aee6-51d421bdfa88/blob-ff7c77f.png"
+  ]
+ },
+ "restaurants/cava-restaurant-kaleici": {
+  "page": "https://casasurantalya.com/cava-restaurant/",
+  "images": [
+   "https://casasurantalya.com/wp-content/uploads/2023/03/IMGM8945-1024x683.jpg",
+   "https://casasurantalya.com/wp-content/uploads/2024/11/Surtable-Oldtown-1-2.jpg",
+   "https://casasurantalya.com/wp-content/uploads/2023/03/IMGM9157.jpg",
+   "https://casasurantalya.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-03-at-19.12.20-768x1024.jpeg",
+   "https://casasurantalya.com/wp-content/uploads/2024/04/WhatsApp-Image-2023-06-12-at-20.31.58.jpeg",
+   "https://casasurantalya.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-04-at-23.01.17-768x1024.jpeg"
+  ]
+ },
+ "things-to-do/iotape-ancient-city": {
+  "page": "https://commons.wikimedia.org/wiki/File:Iotape_(Aytap),_Turkey.jpg",
+  "images": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Iotape_(Aytap),_Turkey.jpg/1920px-Iotape_(Aytap),_Turkey.jpg"
+  ]
  }
 }
