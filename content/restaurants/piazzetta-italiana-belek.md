@@ -10,18 +10,18 @@ source_url: "https://piazzettaitaliana.com/"
 source_label: "Official venue information"
 source_urls: ["https://piazzettaitaliana.com/","https://piazzettaitaliana.com/downloads/piazzetta-turkish-menu.pdf?v=1.0.1","https://piazzettaitaliana.com/downloads/piazzetta_beverages_list.pdf","https://piazzettaitaliana.com/downloads/piazzetta_desert_menu.pdf"]
 last_checked: "2026-11-15"
-excerpt: "An Italian restaurant in Kadriye, Belek: nine pizzas, pasta, risotto and ossobuco, cocktails at 850 TL, menus dated October 2026. Open daily from 12:30."
+excerpt: "An Italian restaurant in Kadriye, Belek: nine pizzas, pasta, risotto and ossobuco, menus dated October 2026. Open daily from 12:30."
 seo_title: "Piazzetta Italiana Belek: Pizza and Pasta"
 seo_description: "Piazzetta Italiana in Kadriye, Belek: nine pizzas, pasta, risotto, ossobuco, seafood and Italian cocktails, plus a kids' menu. Open daily 12:30–23:00."
 booking_note: "Open daily 12:30–23:00 per the site. Book by phone or WhatsApp on +90 507 634 08 34, or through the online booking link on the home page."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-piazzetta-italiana-belek-3.jpg"
-    alt: "Outdoor tables set for a meal beside flower beds and red umbrellas"
-    caption: "Tables outside among the flower beds"
   - src: "/images/uploads/venue-piazzetta-italiana-belek-1.jpg"
     alt: "Dining room at Piazzetta Italiana with teal velvet chairs, marble pillars and a painted ceiling"
     caption: "The dining room"
+  - src: "/images/uploads/venue-piazzetta-italiana-belek-3.jpg"
+    alt: "Outdoor tables set for a meal beside flower beds and red umbrellas"
+    caption: "Tables outside among the flower beds"
   - src: "/images/uploads/venue-piazzetta-italiana-belek-2.jpg"
     alt: "Outdoor tables under an orange-striped umbrella by the Piazzetta sign"
     caption: "The outdoor seating"
@@ -41,7 +41,7 @@ The à la carte menu is in Italian with Turkish translations. It runs through:
 - **Mains**: Mediterranean-style sea bass, salmon meunière, king prawns, a seafood platter for two, ossobuco, beef fillet and chicken Milanese.
 - **Desserts**: tiramisu, chocolate fondant, panna cotta, cheesecake, affogato and homemade ice cream.
 
-All prices are in Turkish lira with VAT included. On the PDF the prices sit apart from the dish names, so ask the price of a dish when you order rather than relying on what we could read. The drinks list is clearer: every cocktail, from a Negroni to the house Sicilian Sunset, is 850 TL, and the three mocktails are 650 TL each. There is a separate kids' menu, and the site says group menus exist too. No service charge is mentioned.
+All prices are in Turkish lira with VAT included. On the PDF the prices sit apart from the dish names, so ask the price of a dish when you order rather than relying on what we could read. The three alcohol-free cocktails are 650 TL each. There is a separate kids' menu, and the site says group menus exist too. No service charge is mentioned.
 
 ## The setting
 

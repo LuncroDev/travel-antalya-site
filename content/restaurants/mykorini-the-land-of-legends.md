@@ -22,7 +22,7 @@ photos_official:
     credit: "mykorini.com"
     source: "https://www.mykorini.com/antalya/home"
 photo_source: "https://www.mykorini.com/antalya/events"
-vibes: ["music", "world", "meyhane"]
+vibes: ["special", "music", "meyhane", "world"]
 vibe_line: "Greek meze, sirtaki and plates that end up on the floor."
 ---
 MykOrini is a Greek island-themed restaurant at The Land of Legends, the theme-park complex in Kadriye, Belek. The address is Kadriye Mahallesi, Atatürk Caddesi No. 515/1. SWOT Hospitality runs it, and its menus are dated October 2026. Some page titles on the site still mention Istanbul, so make sure you are reading the Antalya pages.

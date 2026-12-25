@@ -36,8 +36,10 @@ faq:
   - q: "Can I swim in a heated pool in winter?"
     a: "The hotel says its pools use heated seawater and that it has indoor pools and a heated spa pool, depending on the season. Check which are open and heated on your dates before you book."
 photos_official:
-  - src: "/images/uploads/venue-pine-beach-belek-p01.webp"
   - src: "/images/uploads/venue-pine-beach-belek-p02.webp"
+    alt: "A couple walking along the beach with the wooden pier behind them at Pine Beach Belek"
+    caption: "The beach and pier"
+  - src: "/images/uploads/venue-pine-beach-belek-p01.webp"
   - src: "https://www.pinebeach.com.tr/media/images/tesis-ve-imkanlar/ala-carte.jpg"
   - src: "https://www.pinebeach.com.tr/media/images/tesis-ve-imkanlar/spa-havuz.jpg"
 photo_source: "https://www.pinebeach.com.tr/en"

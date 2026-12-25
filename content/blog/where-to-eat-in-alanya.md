@@ -75,7 +75,6 @@ Not to be confused with Antalya's old town, Kaleiçi Meyhanesi is a meyhane at �
 - **Meze:** 33, including haydari ₺290 and humus ₺310.
 - **Hot starters:** fried calamari ₺725, Spanish-style shrimp ₺800.
 - **Mains:** sea bass or bream ₺800, Tekirdağ köfte ₺750, lamb chops ₺1,300, a 300 g "Redtower Steak" ₺2,000 and chicken fajitas ₺800.
-- **Drinks:** 30 rakı options, from Efe Gold 20 cl at ₺1,200 to a litre of Yeni Rakı at ₺3,100; Buzbağ red ₺1,200 a bottle.
 
 No hours are published anywhere official. Call **+90 242 513 66 64** or **+90 546 639 42 63**, or use the reservation link on its main website. New to the format? Read our guide to [ocakbaşı and meyhane nights](/blog/ocakbasi-and-meyhane-nights-in-antalya/).
 
@@ -111,7 +110,6 @@ The main menu page prices only breakfast, but a second, fuller menu page on the 
 - **Breakfast:** spread for two ₺1,700; Big Healthy Breakfast ₺550; avocado smash toast ₺530.
 - **Sushi:** maki from ₺530, most rolls ₺780, and a "ZiZi at the Ocean" sharing selection ₺2,250.
 - **Mains:** Neapolitan pizzas ₺680–950; sea bass fillet ₺1,220; octopus ₺1,250; lamb chops ₺1,950.
-- **Drinks:** wine by the glass ₺490, Aperol Spritz ₺650, cocktails such as a negroni ₺710.
 
 Neither menu page is dated. The site states no season or winter hours, so WhatsApp or call **+90 532 227 31 43** before a winter visit.
 

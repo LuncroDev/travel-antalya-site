@@ -40,7 +40,6 @@ The menu lists every price in euros, pounds and lira. Here are the euro prices, 
 - **Turkish grills:** Adana, Urfa or shish kebab at €18.00 each (₺1,035.00); testi kebab for two €50.00 (₺2,875.00); mixed grill for two €56.00 (₺3,220.00).
 - **Fish and others:** grilled sea bass or sea bream €18.00 (₺1,035.00), fajitas €28.00 (₺1,610.00) and vegetable casserole €13.00 (₺747.50).
 - **Children:** a kids' menu runs from chicken nuggets at €6.00 (₺345.00) to a 100 g fillet steak with chips at €13.00 (₺747.50).
-- **Drinks:** draught Efes, 50 cl, €5.00 (₺287.50); rakı or a glass of wine, €6.00 each (₺345.00); shisha €10.00 (₺575.00).
 
 The restaurant says its beef cuts are carefully chosen and cooked to the doneness you ask for. It doesn't say where the beef comes from or whether it's aged.
 
@@ -50,7 +49,7 @@ The sports-bar page describes an indoor room and a large outdoor terrace, with b
 
 ## When to go
 
-The published hours are breakfast 08:00–12:00, lunch 12:00–15:00, happy hour 15:00–17:30, dinner 17:30–22:00 and the bar 15:00–02:00. The site recommends booking, especially on summer evenings. Come for breakfast before a walk round [Side Ancient City](/things-to-do/side-ancient-city/), or for dinner after a [Manavgat river boat trip](/blog/manavgat-river-boat-trip/).
+The published hours are breakfast 08:00–12:00, lunch 12:00–15:00, dinner 17:30–22:00 and the bar 15:00–02:00. The site recommends booking, especially on summer evenings. Come for breakfast before a walk round [Side Ancient City](/things-to-do/side-ancient-city/), or for dinner after a [Manavgat river boat trip](/blog/manavgat-river-boat-trip/).
 
 ## Booking
 

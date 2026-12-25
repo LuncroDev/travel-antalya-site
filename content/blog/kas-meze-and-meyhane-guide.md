@@ -5,15 +5,15 @@ date: 2026-11-26T09:00:00+03:00
 date_display: "November 26, 2026"
 category: "Food"
 seo_title: "Kaş Meyhane and Meze Guide: 7 Restaurants and Prices"
-seo_description: "Seven Kaş meze restaurants and meyhanes compared: meze, fish and rakı prices in lira, opening hours, fasıl nights and a sample dinner for two."
-excerpt: "Kaş meze and meyhane guide: seven restaurants compared, with menu prices for meze, fish and rakı, opening hours, fasıl nights and booking tips."
+seo_description: "Seven Kaş meze restaurants and meyhanes compared: meze and fish prices in lira, opening hours, fasıl nights and a sample dinner for two."
+excerpt: "Kaş meze and meyhane guide: seven restaurants compared, with menu prices for meze and fish, opening hours, fasıl nights and booking tips."
 photo_id: "commons-kas-ta-gece-kas-at-night"
 featured: false
 last_checked: "2026-11-26"
 source_url: "https://ehlikeyfkas.com/en/menu/food-menu"
 source_urls: ["https://bahcerestaurantkas.com/","https://bahcerestaurantkas.com/home-english/","https://bahcerestaurantkas.com/mezeler/","https://bahcerestaurantkas.com/ara-sicaklar/","https://bahcerestaurantkas.com/deniz-urunleri/","https://eliakas.com.tr/en","https://eliakas.com.tr/en/menu/food-menu","https://eliakas.com.tr/en/menu/drink-menu","https://ehlikeyfkas.com/en/menu/food-menu","https://ehlikeyfkas.com/en/menu/meze-menu","https://ehlikeyfkas.com/en/menu/drink-menu","https://etnafishhouse.com/en/","https://etnafishhouse.com/en/iletisim/","https://etnafishhouse.com/en/sss/","https://etnafishhouse.com/en/menu/","https://www.incedenbirmeyhane.com/en/","https://www.incedenbirmeyhane.com/en/best-meyhane-in-kas.html","https://www.naturelrestoran.com/en/","https://www.redboxkas.com/en","https://www.redboxkas.com/menuler"]
 ---
-This Kaş meze and meyhane guide compares seven places to eat in town, using the menus, hours and contact details each restaurant publishes itself, all read on 26 November 2026. A meyhane night here means a table of cold meze, a few hot starters, grilled fish and a bottle of rakı, ideally within sight of the harbour. Prices below are in Turkish lira exactly as the restaurants print them; none of the menus carries a date, so treat them as a guide.
+This Kaş meze and meyhane guide compares seven places to eat in town, using the menus, hours and contact details each restaurant publishes itself, all read on 26 November 2026. A meyhane night here means a table of cold meze, a few hot starters, and grilled fish, often with rakı, ideally within sight of the harbour. Prices below are in Turkish lira exactly as the restaurants print them; none of the menus carries a date, so treat them as a guide.
 
 ## How a meyhane evening works
 
@@ -23,12 +23,11 @@ A meyhane is a Turkish tavern built around food that is shared and drink that is
 
 ### Ehl-i Keyf: the long meze list
 
-[Ehl-i Keyf](/restaurants/ehl-i-keyf-meyhane-kas/) is on Hükümet Caddesi No:3 in Andifli, "under olive trees" in the heart of Kaş, and opens **every day 11:00–02:00**, the longest hours in this guide. It prints the most detailed menu and rakı list.
+[Ehl-i Keyf](/restaurants/ehl-i-keyf-meyhane-kas/) is on Hükümet Caddesi No:3 in Andifli, "under olive trees" in the heart of Kaş, and opens **every day 11:00–02:00**, the longest hours in this guide. It prints the most detailed menu.
 
 - **Cold meze:** mostly ₺425–445, such as babagannuş, beetroot, Greek-style cacık and the house meze; octopus salad ₺650, marinated sea bass ₺600.
 - **Hot dishes:** fried calamari ₺985, garlic-butter shrimp ₺995, grilled octopus ₺1,350.
 - **Fish:** grilled sea bream ₺985, sea bass ₺1,025, swordfish ₺1,250. The daily sea fish is sold by the kilo, with no price printed. A seafood platter for two is ₺5,750.
-- **Rakı:** a single ₺450, a double ₺600; 35 cl bottles ₺1,700–2,300 and 70 cl ₺2,750–3,600, depending on the brand.
 
 The paçanga pastry costs ₺600 on the meze menu and ₺650 on the food menu. Phone +90 536 729 22 18 (also WhatsApp) or +90 553 701 46 69.
 
@@ -51,7 +50,6 @@ Bahçe's drinks page lists wine, rakı and beer but prints no prices. Call +90 2
 - **Meze:** a yoghurt meze selection ₺300, olive-oil selection ₺350, seafood selection ₺500 — the closest thing to a set meze plate in town.
 - **Hot starters:** fried calamari ₺850, butter shrimp ₺800, octopus with Elia's sauce ₺1,298, grilled octopus ₺1,789.
 - **Fish:** grilled bream, sea bass or salmon ₺1,000 each; jumbo shrimp ₺1,200.
-- **Drinks:** rakı by the bottle only — 35 cl ₺2,100, 70 cl ₺3,500 — local Likya Patara wine ₺450 a glass or ₺2,000 a bottle, beer ₺400.
 
 Book by phone or WhatsApp on +90 505 987 89 00.
 
@@ -61,7 +59,6 @@ Book by phone or WhatsApp on +90 505 987 89 00.
 
 - **Meze:** hummus and Cretan herb paste ₺350, samphire ₺390, lakerda ₺840.
 - **Fish:** mackerel ₺740, grilled sole ₺890, bream ₺1,150, sea bass or fried red mullet ₺1,200. A fish wrap is ₺590.
-- **Drinks:** the cheapest rakı in this guide — Yeni Rakı ₺350 a single, ₺450 a double; draught beer ₺240.
 
 The menu notes that prices can change with the season and the catch. Call +90 531 402 04 04 to book.
 
@@ -86,10 +83,8 @@ The same dishes, as each restaurant prints them:
 | Sea bass (grill or portion) | ₺850 | ₺1,025 | ₺1,000 | ₺1,200 | ₺850 |
 | Calamari (fried or portion) | ₺880 | ₺985 | ₺850 | ₺980 | ₺800 |
 | Grilled octopus | ₺1,200 | ₺1,350 | ₺1,789 | — | — |
-| Rakı, single | — | ₺450 | — | ₺350 | — |
-| Rakı, 35 cl | — | ₺1,700–2,300 | ₺2,100 | — | — |
 
-As a rough guide, our own sum for two at Ehl-i Keyf — four cold meze, one plate of calamari, two grilled sea bass and a 35 cl bottle of rakı — comes to about ₺6,400–7,100 before any service charge.
+As a rough guide, our own sum for two at Ehl-i Keyf — four cold meze, one plate of calamari and two grilled sea bass — comes to about ₺4,700–4,800 before drinks and any service charge.
 
 ## When to go
 
@@ -105,7 +100,7 @@ Andifli and Uzunçarşı are walkable from most town hotels. The Çukurbağ Peni
 
 ### How much does a meze dinner in Kaş cost?
 
-Cold meze cost about ₺250–650 a plate on the menus we read, grilled fish ₺850–1,200 a portion, and rakı ₺350–600 a glass. Our sample dinner for two with a small bottle of rakı came to about ₺6,400–7,100.
+Cold meze cost about ₺250–650 a plate on the menus we read, and grilled fish ₺850–1,200 a portion. Our sample dinner for two came to about ₺4,700–4,800 before drinks.
 
 ### Which Kaş meyhane has live music?
 

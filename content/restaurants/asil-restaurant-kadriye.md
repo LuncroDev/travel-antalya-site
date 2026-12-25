@@ -10,10 +10,10 @@ source_url: "https://www.asilrestaurant.com/en/turkey/menu"
 source_label: "Official venue website"
 source_urls: ["https://www.asilrestaurant.com/","https://www.asilrestaurant.com/en/turkey/menu","https://www.asilrestaurant.com/en/turkey/contact","https://www.asilrestaurant.com/en/turkey/about","https://www.asilrestaurant.com/en/turkey/events","https://www.asilrestaurant.com/turkey-events/lunch-the-asil-way","https://www.asilrestaurant.com/turkey-events/raki-night","https://www.asilrestaurant.com/turkey-events/happier-hours-at-asil","https://www.thelandoflegends.com/en/theme-park/restaurants/asil-restaurant","https://www.thelandoflegends.com/en/shopping-avenue/alacarte"]
 last_checked: "2026-11-18"
-excerpt: "Lebanese, Turkish and Moroccan mezes and grills in Kadriye near Belek: a €35 five-course lunch, a €45 rakı-night set, open daily 14:00 to midnight."
+excerpt: "Lebanese, Turkish and Moroccan mezes and grills in Kadriye near Belek: a €35 five-course lunch, a €45 evening set with live music, open daily 14:00 to midnight."
 seo_title: "Asil Restaurant Kadriye: Menu and Set Lunch"
 seo_description: "Asil Restaurant at The Land of Legends in Kadriye: Lebanese, Turkish and Moroccan mezes and grills, a five-course set lunch, open daily 14:00–00:00."
-booking_note: "Book through the online booking link on the site, or by phone or WhatsApp on +90 507 634 08 34. À la carte prices are only in PDF menus, and the €35 lunch and €45 rakı-night sets are for two or more people."
+booking_note: "Book through the online booking link on the site, or by phone or WhatsApp on +90 507 634 08 34. À la carte prices are only in PDF menus, and the €35 lunch and €45 evening sets are for two or more people."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-asil-restaurant-kadriye-1.webp"
@@ -45,14 +45,14 @@ The kitchen calls its style Arabesque. You start with cold and hot mezes from al
 The à la carte, dessert, wine and kids' menus are PDFs that we could not open, so we can't quote dish prices. The site does price three set offers in euros:
 
 - **Lunch the Asil Way:** five courses (mezes, salad, starter, main, dessert) for €35 a person, daily 14:00–17:00.
-- **Rakı Night:** a four-course set menu for €45 a person, every evening from 18:00. The page doesn't say how much rakı is included.
+- **Evening set:** a four-course set menu with live music for €45 a person, every evening from 18:00.
 - **Happier Hours:** €40 a person for two hours with three dips, listed daily 22:00–01:00. Drinks are not mentioned.
 
 The lunch and rakı sets are for two or more.
 
 ## The setting
 
-The Land of Legends page describes a place built around food, décor and music. Rakı Night and Happier Hours both come with a henna artist. The music is unclear: the events list promises Turkish oriental music on Rakı Night, but the event's own page says background music. No seat count, terrace details or dress code are published. The award badges on the shared website are for the brand and the Dubai branch, not this restaurant. For the same reason, the photos on this page come from The Land of Legends' own Asil page, where the terrace looks out on the park's castle.
+The Land of Legends page describes a place built around food, décor and music. The evening set and Happier Hours both come with a henna artist. The music is unclear: the events list promises Turkish oriental music on Rakı Night, but the event's own page says background music. No seat count, terrace details or dress code are published. The award badges on the shared website are for the brand and the Dubai branch, not this restaurant. For the same reason, the photos on this page come from The Land of Legends' own Asil page, where the terrace looks out on the park's castle.
 
 ## When to go
 

@@ -63,7 +63,7 @@ More in [eating in Side's old town](/blog/eating-in-sides-old-town/).
 ## Alanya
 
 - **[Güverte](/restaurants/guverte-restaurant-alanya/)**, İskele Caddesi: on the harbour since 2009, facing the castle and Red Tower, with samphire, Aegean-style octopus and sea bass in paper.
-- **[Kaleiçi Meyhanesi Alanya](/restaurants/kaleici-meyhanesi-alanya/)**, also on the harbour street: 33 meze from 125 TL and sea bass or bream at 800 TL on its menu, with 30 kinds of rakı.
+- **[Kaleiçi Meyhanesi Alanya](/restaurants/kaleici-meyhanesi-alanya/)**, also on the harbour street: 33 meze from 125 TL and sea bass or bream at 800 TL on its menu.
 
 See [where to eat in Alanya](/blog/where-to-eat-in-alanya/) for the rest of the town.
 

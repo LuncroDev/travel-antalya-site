@@ -67,6 +67,8 @@
 @keyframes vibe-roll { from { opacity: 0; transform: translateY(18px) rotate(-1.5deg); } to { opacity: 1; transform: none; } }
 .vibe-more { text-align: center; margin-top: clamp(32px, 4vw, 52px); }
 .vibe-badge { background: var(--navy); }
+.vibe-top { display: inline-flex; align-items: center; gap: 6px; }
+.vibe-top .i { width: 16px; height: 16px; color: #f6cf7d; }
 .vibe-where { display: flex; align-items: center; gap: 7px; margin: 12px 0 0; font-size: 1rem; font-weight: 500; color: var(--muted); }
 .vibe-where .i { width: 18px; height: 18px; color: var(--orange); }
 .vibe-card .card-text { margin-top: 6px; }

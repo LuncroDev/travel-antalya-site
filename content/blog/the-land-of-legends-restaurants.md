@@ -29,7 +29,7 @@ The Land of Legends restaurants are the main reason many Belek and Lara hotel gu
 Asil calls its style "Arabesque": Lebanese, Turkish and Moroccan dishes under one roof. The menu page names a grill platter, lobster thermidor, a fish tagine, a prawn casserole, Adana kebab, grilled octopus, truffle hummus and Gavurdağı salad.
 
 - **Hours:** 14:00 to midnight, last food order 23:00, last drinks and desserts 23:15.
-- **Set menus (in euros):** "Lunch the Asil Way", five courses, €35 a person, daily 14:00–17:00; "Rakı Night", four courses with Turkish music and a henna artist, €45 a person every night from 18:00. Both are for two or more people.
+- **Set menus (in euros):** "Lunch the Asil Way", five courses, €35 a person, daily 14:00–17:00; an evening set of four courses with Turkish music and a henna artist, €45 a person every night from 18:00. Both are for two or more people.
 - **Happier Hours:** €40 a person, advertised as daily 22:00–01:00 — later than the restaurant's own closing time, so ask before you plan on it.
 
 Book online through the link on Asil's contact page, or call +90 507 634 08 34. The site shares its menus and navigation with Asil's Dubai branch, so make sure you're on the Turkey pages. Full details are in our [Asil Restaurant profile](/restaurants/asil-restaurant-kadriye/).

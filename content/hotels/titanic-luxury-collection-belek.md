@@ -33,10 +33,12 @@ faq:
   - q: "Are the private pools in the villas heated?"
     a: "No. The hotel says private and semi-private pools in rooms and villas are not heated and are not used in winter. The indoor pools and the seawater outdoor pool are heated."
 photos_official:
+  - src: "https://image-tc.galaxy.tf/wijpeg-1qo6whhkimcvtfxfj7uo724fk/241-titanic-deluxe-golf-belek-asian-restaurant.jpg"
+    alt: "Asian restaurant terrace with lamps and laid tables beside the river at dusk, Titanic Luxury Collection Belek"
+    caption: "The Asian restaurant by the river"
   - src: "/images/uploads/venue-titanic-luxury-collection-belek-p01.webp"
   - src: "/images/uploads/venue-titanic-luxury-collection-belek-p02.webp"
-  - src: "https://image-tc.galaxy.tf/wijpeg-1w4n5u8vg33n43foq2xkob79b/titanic-deluxe-golf-belek-bali-house-swim-up-1.jpg?width=668&height=400"
-  - src: "https://image-tc.galaxy.tf/wijpeg-1qo6whhkimcvtfxfj7uo724fk/241-titanic-deluxe-golf-belek-asian-restaurant.jpg?width=668&height=400"
+  - src: "https://image-tc.galaxy.tf/wijpeg-1w4n5u8vg33n43foq2xkob79b/titanic-deluxe-golf-belek-bali-house-swim-up-1.jpg"
 photo_source: "https://www.titanic.com.tr/titanic-luxury-collection-belek"
 vibes: ["lux", "nature", "golf", "fun"]
 ---

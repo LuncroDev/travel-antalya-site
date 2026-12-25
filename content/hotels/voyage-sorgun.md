@@ -40,14 +40,14 @@ faq:
   - q: "Are the à la carte restaurants at Voyage Sorgun free?"
     a: "Voyage doesn't publish this. Its honeymoon package includes a free booking at one à la carte restaurant that normally charges, so ask which ones cost extra on your dates."
 photos_official:
-  - src: "https://voyagecdn.blob.core.windows.net/mediafiles/voyage_sorgun/VSO_main_375x375.jpg"
-  - src: "https://voyagecdn.blob.core.windows.net/mediafiles/uploads/Voyage-Sorgun-Standard-Room-Bungalow-2637217924229477665.jpg"
-  - src: "https://voyagecdn.blob.core.windows.net/mediafiles/voyage_sorgun/VSO_MainPool_419x608.jpg"
   - src: "/images/uploads/venue-voyage-sorgun-r01.jpg"
     alt: "Fitness centre with a row of treadmills and cross-trainers along a glass wall overlooking an indoor pool with loungers, under a dark slatted ceiling."
     caption: "The fitness centre"
     credit: "voyagehotel.com"
     source: "https://www.voyagehotel.com/en/voyage-sorgun"
+  - src: "https://voyagecdn.blob.core.windows.net/mediafiles/voyage_sorgun/VSO_main_375x375.jpg"
+  - src: "https://voyagecdn.blob.core.windows.net/mediafiles/uploads/Voyage-Sorgun-Standard-Room-Bungalow-2637217924229477665.jpg"
+  - src: "https://voyagecdn.blob.core.windows.net/mediafiles/voyage_sorgun/VSO_MainPool_419x608.jpg"
 photo_source: "https://www.voyagehotel.com/en/voyage-sorgun"
 vibes: ["nature", "kids", "beach"]
 ---

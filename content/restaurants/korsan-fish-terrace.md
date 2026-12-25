@@ -65,7 +65,7 @@ The menu says Korsan has added no service charge since 2026. Tell your waiter ab
 
 Desserts run from ₺590 for fresh fruit to ₺750 for a plate with a little of everything; baklava is ₺700.
 
-The wine list runs to roughly 60 bottles, with Turkish producers such as Kavaklıdere, Doluca, Kayra, Sevilen and Suvla. Bottles start at ₺1,750, and most wines by the glass cost ₺350–360.
+The restaurant also has a wine list.
 
 ## Hours, season and reservations
 

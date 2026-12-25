@@ -52,7 +52,6 @@ Prices are printed without a currency sign; they read as Turkish lira:
 - **Starters:** 360 (tom yum) to 520 (gnocchi with blue cheese).
 - **Mains:** 700 (saag) to 950 (wild mushroom pasta); most sit at 760–840.
 - **Desserts:** 340–390, including a vegan chocolate tart.
-- **Drinks:** cocktails mostly 780–860, wine 440–480 a glass and 1,850–2,200 a bottle, beer 250–360.
 
 The menu carries no date.
 

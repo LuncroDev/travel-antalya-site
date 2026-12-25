@@ -44,7 +44,7 @@ The family says it buys fish daily and cooks it grilled or pan-fried. The menu, 
 - **Fish:** sea bream (1,150 TL) or sea bass (1,200 TL) by the portion, and fried red mullet (1,200 TL).
 - **Seafood:** mussel skewers (840 TL), octopus casserole or octopus salad (1,290 TL each), and mixed seafood platters at 3,100 TL (small) or 5,900 TL.
 - **Starters:** fish soup (440 TL), stuffed mussels, ten for 500 TL, Cretan herb paste (350 TL) and lakerda, salted bonito (840 TL).
-- **Desserts and drinks:** baked rice pudding (390 TL), baklava (490 TL), a single Yeni Rakı (350 TL) and draught beer (240 TL).
+- **Desserts:** baked rice pudding (390 TL) and baklava (490 TL).
 
 The menu warns that prices vary with the season and the day's catch. The About page says tea and a few desserts are on the house after dinner, yet the menu prices the desserts, so check what's included.
 

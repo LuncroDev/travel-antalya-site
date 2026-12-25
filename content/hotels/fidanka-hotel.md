@@ -35,10 +35,12 @@ faq:
   - q: "Do I need a car to stay at Fidanka?"
     a: "The hotel recommends one, because Kalkan has no public transport. The town centre and bus station are 2 km away, and the hotel has a car park and can arrange car hire."
 photos_official:
-  - src: "/images/uploads/venue-fidanka-hotel-p01.webp"
-  - src: "/images/uploads/venue-fidanka-hotel-p02.webp"
   - src: "/images/uploads/venue-fidanka-hotel-r01.jpg"
     source: "https://travel-antalya.com/hotels/fidanka-hotel/"
+    alt: "Timber-roofed bedroom with a red striped bedspread and a window over the bay at Fidanka Hotel"
+    caption: "A room with a sea view"
+  - src: "/images/uploads/venue-fidanka-hotel-p01.webp"
+  - src: "/images/uploads/venue-fidanka-hotel-p02.webp"
   - src: "https://fidanka.com/dacegug/2025/06/5216_4337_3296-02.jpg"
 photo_source: "https://fidanka.com/en/"
 vibes: ["adults", "small", "views"]

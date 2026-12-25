@@ -32,7 +32,7 @@ faq:
 photos_official:
   - src: "/images/uploads/venue-eftalia-ocean-hotel-p01.webp"
   - src: "/images/uploads/venue-eftalia-ocean-hotel-p02.webp"
-  - src: "https://eftaliahotels.com/wp-content/uploads/2021/03/ocean-swim-up-2048-500x230.jpg"
+  - src: "https://eftaliahotels.com/wp-content/uploads/2021/03/ocean-swim-up-2048.jpg"
   - src: "https://eftaliahotels.com/wp-content/uploads/2021/03/ocean-swimup-balkon-2048-500x230.jpg"
   - src: "/images/uploads/venue-eftalia-ocean-hotel-r01.jpg"
     alt: "Large curved pool lined with blue sunloungers and striped umbrellas in front of a long curving multi-storey hotel with pointed towers at sunset."

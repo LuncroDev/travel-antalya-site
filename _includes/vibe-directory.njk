@@ -17,7 +17,7 @@
     <ul class="vibe-tiles">
       {% for v in vibeSet[dirKind] %}
       <li><a class="vibe-tile" href="/{{ dirPath }}/?vibe={{ v.id }}#{{ dirId }}-list" data-vibe="{{ v.id }}" data-label="{{ v.label | escape }}" data-title="{{ v.title | escape }}" data-line="{{ v.line | escape }}">
-        <img src="/images/vibes/{{ dirKind }}-{{ v.id }}.webp" alt="" width="420" height="560" {% if loop.index > 6 %}loading="lazy" {% endif %}decoding="async">
+        <img src="/images/vibes/{{ dirKind }}-{{ v.id }}.webp" alt="" width="480" height="640" {% if loop.index > 6 %}loading="lazy" {% endif %}decoding="async">
         <span class="vibe-tile-icon">{{ v.icon | vibeIcon | safe }}</span>
         <span class="vibe-tile-text"><strong>{{ v.label }}</strong><small>{{ dirItems | vibeCount(v.id) }} {{ dirPlural }}</small></span>
       </a></li>
@@ -36,7 +36,7 @@
     {% for item in mixed %}
     {% set d = item.data %}
     {% if dirKind == 'food' %}{% set ph = d | matchedVenuePhoto(editorialPhotos) %}{% else %}{% set ph = d | cardPhoto(editorialPhotos) %}{% endif %}
-    {% set attrs = (' data-venue' if dirKind == 'food' else ' data-hotel') + ' data-vibes="' + ((d.vibes or []) | join(' ')) + '" data-area="' + (d | dirArea(dirKind) | escape) + '" data-type="' + (d.category | escape) + '" data-search="' + (d | searchText | escape) + '"' %}
+    {% set attrs = (' data-venue' if dirKind == 'food' else ' data-hotel') + ' data-vibes="' + ((d.vibes or []) | join(' ')) + '"' + (' data-top' if d | isUpscale(dirKind) else '') + ' data-area="' + (d | dirArea(dirKind) | escape) + '" data-type="' + (d.category | escape) + '" data-search="' + (d | searchText | escape) + '"' %}
     {{ vibeCard('/' + dirPath + '/' + (d.slug or (d.title | slugify)) + '/', ph, d, dirKind, attrs, (' is-more' if loop.index > 12 else '')) }}
     {% endfor %}
   </div>

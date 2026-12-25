@@ -46,7 +46,7 @@ The menu runs to about 45 mains, some 90 cold meze, 15 hot starters, salads, des
 - A little fish: sea bream at ₺1,200, sea bass at ₺1,300, plus squid and jumbo prawns.
 - Desserts such as **ananaslı tahin helvası** (tahini halva with pineapple and green apple, ₺470) and **incir tatlısı** (fig with apricot, walnut and honey, ₺490).
 
-Rakı by the 4 cl glass starts at ₺450, and a ₺100 cover plate (kuver) is listed. The site contradicts itself on some prices: the home page shows Adana at ₺760 and beef tenderloin at ₺800, while the menu page lists ₺950 and ₺1,350. Ask before you order.
+A ₺100 cover plate (kuver) is listed. The site contradicts itself on some prices: the home page shows Adana at ₺760 and beef tenderloin at ₺800, while the menu page lists ₺950 and ₺1,350. Ask before you order.
 
 ## The setting
 

@@ -10,7 +10,7 @@ source_url: "https://www.balamircafe.com/"
 source_label: "Official venue website"
 source_urls: ["https://www.balamircafe.com/","https://www.balamircafe.com/menu/","https://www.balamircafe.com/menu?parent=yiyecek","https://www.balamircafe.com/menu?parent=yiyecek&category=kahvalti","https://www.balamircafe.com/menu?parent=yiyecek&category=ana-yemekler","https://www.balamircafe.com/menu?parent=yiyecek&category=pizza","https://www.balamircafe.com/menu?parent=yiyecek&category=hamburgerler","https://www.balamircafe.com/menu?parent=yiyecek&category=makarnalar","https://www.balamircafe.com/menu?parent=yiyecek&category=manti","https://www.balamircafe.com/menu?parent=yiyecek&category=salatalar","https://www.balamircafe.com/menu?parent=yiyecek&category=tost","https://www.balamircafe.com/menu?parent=tatli&category=tatlilar","https://www.balamircafe.com/menu?parent=icecek","https://www.balamircafe.com/menu?parent=icecek&category=sicak-icecekler","https://www.balamircafe.com/menu?parent=icecek&category=alkolllu-icecekler","https://balamircafe.com/contact?locale=en","https://balamircafe.com/reservation","https://www.balamircafe.com/about","https://www.balamircafe.com/gallery","https://www.balamircafe.com/blog","https://www.balamircafe.com/blog/kemer-plaj-sonrasi-yeme-icme","https://www.balamircafe.com/blog/kemer-gunluk-lezzet-rotasi?locale=tr"]
 last_checked: "2026-11-24"
-excerpt: "Balamir Cafe in Beldibi, Kemer: pool and sunbeds, menemen from ₺220, Adana kebab ₺550, pizzas from ₺390 and ₺500 cocktails. Listed hours 10:00–00:00."
+excerpt: "Balamir Cafe in Beldibi, Kemer: pool and sunbeds, menemen from ₺220, Adana kebab ₺550, and pizzas from ₺390. Listed hours 10:00–00:00."
 seo_title: "Balamir Cafe Beldibi: Menu, Pool, Cocktails"
 seo_description: "Balamir Cafe in Beldibi, Kemer: an all-day café with a pool and sunbeds, egg breakfasts, döner, pizzas and burgers, cheesecakes and a long cocktail list."
 booking_note: "The online booking form is still marked 'coming soon' and the site gives two sets of hours, so message or call +90 506 193 43 45 before you go."
@@ -39,7 +39,7 @@ Think beach-café menu with a grill section, not a fish house. Prices as listed 
 
 One clash to note: the blog prices the house burger at ₺540, the August menu at ₺755. Go by the menu.
 
-Drinks fill most of the list. Turkish coffee is ₺100 and a cappuccino ₺155, with smoothies, milkshakes, frozen drinks and mocktails besides. Cocktails such as a mojito or piña colada cost ₺500, a pineapple margarita ₺600, and local beers start at ₺200. The menu also has vegan, vegetarian and gluten-free filters.
+Drinks fill most of the list. Turkish coffee is ₺100 and a cappuccino ₺155, with smoothies, milkshakes, frozen drinks and mocktails besides. The menu also has vegan, vegetarian and gluten-free filters.
 
 ## The setting
 
@@ -47,7 +47,7 @@ The site lists an air-conditioned indoor room, an open-air area, a pool, sunbeds
 
 ## When to go
 
-The footer and contact page give 10:00 to midnight, with a note that hours change with the season. The blog posts say 08:00 to 23:00 every day instead, so check before you come for breakfast. The home page advertises a happy hour with 25% off all drinks and a weekend brunch, but gives no times for either. With a pool and sunbeds, this is a summer daytime stop first. In winter, ring ahead.
+The footer and contact page give 10:00 to midnight, with a note that hours change with the season. The blog posts say 08:00 to 23:00 every day instead, so check before you come for breakfast. The home page advertises a weekend brunch, but gives no times for it. With a pool and sunbeds, this is a summer daytime stop first. In winter, ring ahead.
 
 ## Booking
 

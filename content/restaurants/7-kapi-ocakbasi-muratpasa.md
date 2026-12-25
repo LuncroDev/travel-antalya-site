@@ -49,7 +49,7 @@ The Turkish-only menu PDF lists prices in lira:
 - **Hot starters:** sliced tongue and brain (₺590), aubergine with kaşar (₺450), plus paçanga böreği with no price printed.
 - **Grills:** Adana, Urfa, lamb shish, liver shish, köfte, lamb ribs, kuzu lokum, lamb chops, chicken wings, kidney, kokoreç and a "7 Kapı Spesiyal". Full portions run from about ₺640 to ₺1,280 and many come as halves from ₺350. The price column does not line up neatly with the names, so we do not pair them here.
 - **Salads and sweets:** Gavurdağı, kaşık and tablacı salads at ₺300–370; pumpkin halva and Hatay künefe at ₺400 each.
-- **Drinks:** eight rakı labels from 20 cl to 100 cl, whisky, Efes or Tuborg at ₺280 for 50 cl, wine by the glass at ₺450 and şalgam from ₺120.
+- **Drinks:** şalgam from ₺120. Alcohol is served too.
 
 Our [ocakbaşı and meyhane guide](/blog/ocakbasi-and-meyhane-nights-in-antalya/) explains how a grill-and-rakı evening runs.
 

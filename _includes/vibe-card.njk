@@ -5,7 +5,7 @@
 <article class="card vibe-card{{ extraClass }}"{{ attrs | safe }}>
   <div class="card-media">
     <a href="{{ href }}" tabindex="-1" aria-hidden="true">{% if photo %}{{ pic(photo.src, photo.alt or d.title, '(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 30vw', false, photo.width, photo.height, '', photo.preserve_framing) }}{% else %}<span class="vibe-blank" data-tone="{{ (d.title | length) % 4 }}">{{ (tags[0].icon if tags[0] else 'plates') | vibeIcon | safe }}<span>Photo coming soon</span></span>{% endif %}</a>
-    {% if d.sponsored %}<span class="card-badge">{{ d.sponsor_label or 'Featured' }}</span>{% elif d.kind == 'bar' %}<span class="card-badge vibe-badge">Bar</span>{% endif %}
+    {% if d.sponsored %}<span class="card-badge">{{ d.sponsor_label or 'Featured' }}</span>{% elif d | isUpscale(kind) %}<span class="card-badge vibe-badge vibe-top">{{ 'gem' | vibeIcon | safe }}{{ kind | topBadge }}</span>{% elif d.kind == 'bar' %}<span class="card-badge vibe-badge">Bar</span>{% endif %}
     {% if photo and photo.label %}<span class="card-area">{{ icon('camera') }} {{ photo.label }}</span>{% elif photo and photo.contextual %}<span class="card-area">{{ icon('camera') }} Area photo · {{ photo.areaLabel or photo.caption }} · not the venue</span>{% endif %}
   </div>
   <h3 class="card-title"><a href="{{ href }}">{{ d.title }}</a>{{ icon('arrow-up-right', 'card-arrow') }}</h3>

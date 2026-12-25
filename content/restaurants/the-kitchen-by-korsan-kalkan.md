@@ -31,7 +31,7 @@ The menu reads like a modern European bistro's, with a few Turkish and Greek tou
 
 Most mains cost ₺1,230 to ₺1,750. There's braised lamb shank with potato purée (₺1,490), and the same lamb inside handmade ravioli (₺1,450). From the sea come roast rock bass (₺1,430), seafood linguine (₺1,430) and a Mediterranean sea bass with Sicilian chilli and tomato sauce (₺1,380). The fillet steak is the top price at ₺1,750. There's also mahmudiye, a Turkish chicken dish, made here with chicken thigh, almonds, dried fruit and honey (₺1,280). The Kitchen Burger with chips is ₺880.
 
-Desserts run from ₺450 for homemade ice cream to ₺600 for pistachio baklava. In between are olive-oil chocolate mousse and cannoli with sour cherry and white chocolate. Signature cocktails such as the Figroni are ₺650 each, and beer is ₺220–350. Korsan also links a children's menu. The wine list is from 2025 and marked "update pending".
+Desserts run from ₺450 for homemade ice cream to ₺600 for pistachio baklava. In between are olive-oil chocolate mousse and cannoli with sour cherry and white chocolate. Korsan also links a children's menu.
 
 ## The setting
 

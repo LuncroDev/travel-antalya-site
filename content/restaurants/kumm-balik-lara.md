@@ -1,7 +1,7 @@
 ---
 title: "Kumm Balık"
 slug: "kumm-balik-lara"
-tagline: "A sea-view fish restaurant on Lara Caddesi with priced set menus, a long rakı list and a supervised play area for children."
+tagline: "A sea-view fish restaurant on Lara Caddesi with priced set menus and a supervised play area for children."
 category: "Seafood and meze"
 neighborhood: "Lara / Çağlayan (Lara Caddesi)"
 district_slug: "muratpasa"
@@ -40,13 +40,13 @@ The menu is classic Turkish fish-house fare: cold meze, seafood starters, fish f
 - **Seafood starters:** marinated sea bass 460 TL, smoked salmon 480 TL, shrimp 720 TL, octopus carpaccio 1,280 TL and a mixed seafood plate 1,320 TL.
 - **Not fish:** grilled köfte or chicken 820 TL each, and lamb chops 1,280 TL.
 
-The **set menus** are the clearest deal, each priced without and with alcohol:
+The **set menus** are the clearest deal. Prices are without alcohol:
 
-- **Menü 1 (2,400 / 2,900 TL):** five meze, including hibeş (Antalya's tahini dip), an avocado and walnut salad, fried calamari or shrimp, grilled sea bass, then semolina halva with ice cream or fruit.
-- **Menü 2 (2,650 / 3,150 TL):** five meze, shrimp in saffron sauce and grilled sea bass, then a fig dessert with ice cream or fruit.
-- **Menü 3 (3,400 / 3,900 TL):** meze including marinated sea bass, grilled octopus with Spanish-style shrimp, and grouper grilled or poached, then a dessert or fruit.
+- **Menü 1 (2,400 TL):** five meze, including hibeş (Antalya's tahini dip), an avocado and walnut salad, fried calamari or shrimp, grilled sea bass, then semolina halva with ice cream or fruit.
+- **Menü 2 (2,650 TL):** five meze, shrimp in saffron sauce and grilled sea bass, then a fig dessert with ice cream or fruit.
+- **Menü 3 (3,400 TL):** meze including marinated sea bass, grilled octopus with Spanish-style shrimp, and grouper grilled or poached, then a dessert or fruit.
 
-Drinks: Yeni Rakı is 340 TL for 4 cl or 3,520 TL a bottle, Efes beer 380 TL and a glass of red or white wine 550 TL. Some page summaries on the site still show lower, older prices, so treat these as a guide.
+Some page summaries on the site still show lower, older prices, so treat these as a guide.
 
 ## The setting
 

@@ -10,9 +10,9 @@ source_url: "https://gozbalik.com/menu"
 source_label: "Official venue information"
 source_urls: ["https://gozbalik.com/","https://gozbalik.com/menu", "https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/goz-bal%C4%B1k"]
 last_checked: "2026-11-14"
-excerpt: "Seafood on Lara Caddesi, Şirinyalı: lakerda, shrimp mantı, sea bass simit, fish by the kilo and a long rakı list. Opening hours are not published."
+excerpt: "Seafood on Lara Caddesi, Şirinyalı: lakerda, shrimp mantı, sea bass simit, fish by the kilo and dozens of meze. Opening hours are not published."
 seo_title: "Göz Balık Lara: Seafood Meze and Rakı"
-seo_description: "Göz Balık on Lara Caddesi, Şirinyalı: nearly 40 cold meze, around 30 hot starters, fish by the kilo and a long rakı list. No hours published; call first."
+seo_description: "Göz Balık on Lara Caddesi, Şirinyalı: nearly 40 cold meze, around 30 hot starters and fish by the kilo. No hours published; call first."
 booking_note: "No opening hours on the site; call or WhatsApp +90 543 529 99 86. Most whole fish is priced by the kilo, so ask the price before it goes on the grill."
 michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 22 December 2026)."
 photos_official:
@@ -43,7 +43,7 @@ Prices below are from the menu as we saw it on 14 November 2026. They change, so
 - **Fish and mains**: sea bass, rock bass, whiting, red mullet, grida, mercan and jumbo prawns are sold by the kilo. Fixed prices include fish köfte (₺850), steamed sea bass (₺1,100) and a sea bass skewer with tomato, pepper and bay leaf (₺2,100). For non-fish eaters: köfte (₺850), lamb chops (₺1,600) and a 180 g beef tenderloin (₺1,550).
 - **Desserts**: candied pumpkin or kadayıf with kaymak, and a fig dessert, each ₺480.
 
-Drinks lean towards rakı. Yeni Rakı starts at ₺370 for 4 cl and runs to ₺3,300 for 70 cl. House wine is ₺550 a glass, and Turkish coffee ₺110. The menu lists no cover or service charge.
+Turkish coffee is ₺110. The menu lists no cover or service charge.
 
 ## The setting
 

@@ -50,7 +50,7 @@ The site says meat is grilled over embers and the meze are made fresh each day. 
 - **Köz karışık**, a mixed grill for one with Adana or Urfa, half portions of chicken, liver and lamb shish, and a lamb chop, at ₺2,750.
 - **Kabak tatlısı**, pumpkin with tahini and walnuts, at ₺475.
 
-A single rakı starts at ₺360 and wine is ₺530 a glass. Roasted white chickpeas come free. The menu says prices include VAT and there is no service charge. Prices change, so check on the night.
+Roasted white chickpeas come free. The menu says prices include VAT and there is no service charge. Prices change, so check on the night.
 
 ## The setting
 

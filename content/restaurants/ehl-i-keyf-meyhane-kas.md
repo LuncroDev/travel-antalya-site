@@ -55,7 +55,7 @@ The menu has three parts: meze, food and drinks. The cold meze list alone runs t
 - **A seafood platter for two** with calamari, shrimp, sea bass, swordfish, octopus and sole.
 - **Fırında helva** (baked halva) and **roasted fig with ice cream** for dessert.
 
-Grills such as köfte and lamb chops, pasta and chicken dishes are also listed, and the daily fish is sold by the kilo. Prices are shown in Turkish lira. The drinks list is meyhane-strong: several rakı brands by the glass or bottle, mostly Turkish Kayra wines (some by the glass), beer, şalgam (fermented turnip juice), Turkish coffee and tea.
+Grills such as köfte and lamb chops, pasta and chicken dishes are also listed, and the daily fish is sold by the kilo. Prices are shown in Turkish lira. The drinks list has rakı, wine and beer, plus şalgam (fermented turnip juice), Turkish coffee and tea.
 
 ## The setting
 

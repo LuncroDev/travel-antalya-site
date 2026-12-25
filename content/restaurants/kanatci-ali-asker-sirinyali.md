@@ -48,7 +48,7 @@ The site says the wings are marinated the day before and cooked over oak charcoa
 - **Pide:** lahmacun 300, minced-meat pide 525 and diced-meat pide 600.
 - **Salads:** ten, from 360 to 525; Gavurdağı is 410.
 - **Desserts:** kabak tatlısı 400, apple dessert and künefe 350, kazandibi 300.
-- **Drinks:** ayran 130 and şalgam 140. Rakı starts at 370 for 4 cl of Yeni Rakı 1937, beer runs from 280 to 420, and wine is mostly Likya labels, at 650 a glass.
+- **Drinks:** ayran 130 and şalgam 140. Alcohol is served too.
 
 For the dishes behind these names, see [what food Antalya is known for](/blog/what-food-is-antalya-known-for-local-dishes-to-try/).
 

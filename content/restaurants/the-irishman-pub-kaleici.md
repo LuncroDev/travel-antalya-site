@@ -1,7 +1,7 @@
 ---
 title: "The Irishman Pub"
 slug: "the-irishman-pub-kaleici"
-tagline: "An Irish pub on Hesapçı Sokak in Kaleiçi with live sport on screens, darts, draught Guinness and a priced menu that runs from English breakfast to Chateaubriand."
+tagline: "An Irish pub on Hesapçı Sokak in Kaleiçi with live sport on screens, darts and a priced menu that runs from English breakfast to Chateaubriand."
 category: "Irish pub, grill and sports bar"
 neighborhood: "Kaleiçi / Hesapçı Sokak"
 district_slug: "muratpasa"
@@ -15,9 +15,9 @@ source_urls:
   - "https://www.theirishmanpub.com.tr/contact/"
   - "https://www.theirishmanpub.com.tr/restaurant-reservations/"
 last_checked: "2026-12-03"
-excerpt: "Kaleiçi Irish pub with live football and darts: English breakfast ₺750, fish and chips ₺680, steaks from ₺1,600, Guinness ₺440. Open 10:00 to 01:00."
+excerpt: "Kaleiçi Irish pub with live football and darts: English breakfast ₺750, fish and chips ₺680, steaks from ₺1,600. Open 10:00 to 01:00."
 seo_title: "The Irishman Pub Kaleiçi: Menu, Sport, Darts"
-seo_description: "The Irishman Pub on Hesapçı Sokak, Kaleiçi: live football and F1 on screens, darts, draught Guinness and a menu from English breakfast to steaks."
+seo_description: "The Irishman Pub on Hesapçı Sokak, Kaleiçi: live football and F1 on screens, darts and a menu from English breakfast to steaks."
 booking_note: "Book with the site's form, by phone on +90 553 981 13 93 or by email. The form only offers times from 11:00 to 23:30, and the contact page's map gives a different door number, so check both."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
@@ -38,12 +38,12 @@ The Irishman Pub is an Irish-style pub and grill on Hesapçı Sokak in Kaleiçi,
 The site promises an Irish breakfast and food from world cuisines. The menu page is long and fully priced, in Turkish lira, with no date:
 
 - **Breakfast and lunch:** English breakfast 750, eggs Benedict 475, roast beef sandwich 580, chicken sando 575.
-- **Starters:** seafood soup 575, fish and chips 680, crispy calamari 600, tempura shrimp 725, and a beer tasting plate at 650.
+- **Starters:** seafood soup 575, fish and chips 680, crispy calamari 600 and tempura shrimp 725.
 - **Burgers, pizza and pasta:** hamburger 560 to brisket burger 850; pizzas from a 575 margherita to a 950 truffle pizza; seafood paccheri 675, rigatoni ragù 575.
 - **Grills and fish:** oven-roasted half chicken 650, brisket 1,250, lamb shoulder 1,425, tenderloin 1,600, Dallas steak 2,200 and a 500 g Chateaubriand at 3,300; grilled salmon 1,050, sea bass 1,175.
-- **Desserts:** Guinness cake 500, tiramisu 475, orange sorbet 450.
+- **Desserts:** stout cake 500, tiramisu 475, orange sorbet 450.
 
-Drinks fill most of the list. Draught Guinness is 390 for 25 cl or 440 for 50 cl, Kilkenny 385 or 435, and a 50 cl Tuborg 290. Irish whiskeys start at 440 for a single Jameson, house wine is 390 a glass, a single Yeni Rakı 420 and signature cocktails 750 to 850. Mulled wine (450) is marked as seasonal.
+Drinks fill most of the list, as you would expect of a pub.
 
 ## The setting
 

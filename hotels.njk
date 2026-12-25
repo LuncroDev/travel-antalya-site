@@ -9,13 +9,14 @@ vibe_page: true
 bodyClass: vibe-page
 ---
 {% from 'ui.njk' import icon, pic, pageHero %}
-{{ pageHero(editorialPhotos | photoById('rixos-belek-2015-2'), 'Places to stay', 'Where to stay in Antalya', collections.hotels.length + ' hotels, 10 areas, one that feels like you', [{label: 'Places to stay'}]) }}
+{{ pageHero({src: 'https://www.maxxroyal.com/media/3crgj0my/maxx-royal-kemer-3-5-yatak-odali-villalar.jpeg', alt: 'Timber-clad villas with private pools on a lawn beside sea cliffs in Kemer', width: 1920, height: 1080}, 'Places to stay', 'Where to stay in Antalya', collections.hotels.length + ' hotels, 10 areas, one that feels like you', [{label: 'Places to stay'}]) }}
+<a class="vibe-hero-tag" href="/hotels/maxx-royal-kemer-resort/">{{ icon('camera') }}Maxx Royal Kemer Resort</a>
 
 <section class="directory" id="hotel-directory" aria-label="Find a hotel">
   <div class="container">
     {% set dirKind = 'stay' %}{% set dirItems = collections.hotels %}{% set dirPath = 'hotels' %}{% set dirOne = 'hotel' %}{% set dirPlural = 'hotels' %}{% set dirId = 'hotel' %}
     {% set dirAsk = 'What kind of stay is it?' %}{% set dirHint = 'Tap a vibe and the hotels change with you.' %}
-    {% set dirDefault = 'A mix to get you dreaming' %}{% set dirDefaultLine = 'City, coast and mountains, shuffled on purpose.' %}
+    {% set dirDefault = 'The finest stays lead' %}{% set dirDefaultLine = 'Luxury resorts first, then a good mix of city, coast and mountains.' %}
     {% set dirSearchHint = 'Hotel, area or keyword' %}{% set dirTypes = ['City hotel', 'Boutique & heritage', 'Coastal resort', 'Golf resort'] %}
     {% include 'vibe-directory.njk' %}
   </div>
