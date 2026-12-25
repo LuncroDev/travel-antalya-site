@@ -2,9 +2,9 @@
 {% from 'ui.njk' import icon, pic, pageHero, card, sectionHead %}
 {% from 'health-kit.njk' import faqList, sourceList, asideNote %}
 {{ pageHero(editorialPhotos | photoById('commons-antalya-cliff-june-15-2022') | localPhoto(T.photos), '', T.hub.h1, T.hub.sub, [{label: T.crumb}], T.home) }}
-{% set hosp = editorialPhotos | photoById('commons-emergency-ambulance-turkiye') | localPhoto(T.photos) %}
+{% set hosp = editorialPhotos | photoById('pexels-doctor-patient-example') | localPhoto(T.photos) %}
 <section class="hl-hub-now"><div class="container"><div class="split split-orange">
-  <div class="split-media">{{ pic(hosp.src, hosp.alt, '(max-width: 860px) 100vw, 55vw', false, hosp.width, hosp.height) }}</div>
+  <div class="split-media">{{ pic(hosp.src, hosp.alt, '(max-width: 860px) 100vw, 55vw', false, hosp.width, hosp.height) }}{% if hosp.label %}<span class="card-area">{{ icon('camera') }} {{ hosp.label }}</span>{% endif %}</div>
   <div class="split-copy"><h2>{{ T.hub.now.h }}</h2><p>{{ T.hub.now.html | safe }}</p><div class="button-row"><a class="btn btn-light" href="{{ T.base }}hospitals/">{{ T.hub.now.btn }}</a></div></div>
 </div></div></section>
 <section class="section" aria-labelledby="treat-title"><div class="container">

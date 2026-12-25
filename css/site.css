@@ -739,6 +739,8 @@ html.lb-open{overflow:hidden}
   .hl-scroll tr { border-bottom: 1px solid var(--line); padding: 14px 0 10px; }
   .hl-scroll td::before { content: attr(data-l) ': '; font-weight: 700; color: var(--muted); font-size: 1rem; }
 }
+/* Faces sit near the top of this photo, so a wide crop keeps the top. */
+.page-hero-media > img[src*="pexels-consultation-example"] { object-position: 50% 12%; }
 .hl-example { display: flex; align-items: center; gap: 8px; font-size: 1rem; color: var(--muted); margin-top: -8px; margin-bottom: 20px; }
 .hl-example .i { width: 18px; height: 18px; }
 
