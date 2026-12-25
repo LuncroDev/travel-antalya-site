@@ -16,7 +16,7 @@ schema:
     target: https://travel-antalya.com/search/?q={search_term_string}
     query-input: required name=search_term_string
 ---
-{% from 'ui.njk' import icon, pic, credit, card, sectionHead, wave %}
+{% from 'ui.njk' import icon, pic, credit, card, sectionHead, wave %}{% from 'event-cover.njk' import eventMedia %}
 {% set hero = editorialPhotos | photoById('kaleici-marina') %}
 
 <section class="home-hero" aria-labelledby="hero-title">
