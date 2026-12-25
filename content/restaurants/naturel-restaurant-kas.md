@@ -16,15 +16,17 @@ tagline: "Fresh pasta, grilled fish and steaks at outdoor tables on Kaş's old m
 source_label: "Official venue information"
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-naturel-restaurant-kas-p01.webp"
-  - src: "/images/uploads/venue-naturel-restaurant-kas-p02.webp"
-  - src: "https://www.naturelrestoran.com/wp-content/uploads/2020/09/nt-y2-1.jpg"
   - src: "/images/uploads/venue-naturel-restaurant-kas-r01.jpg"
     alt: "Outdoor tables with white wooden chairs on a stone-paved lane outside a whitewashed building with an awning, potted olive trees and diners in the evening."
     caption: "Tables in the lane"
     credit: "naturelrestoran.com"
     source: "https://www.naturelrestoran.com/en/"
+  - src: "/images/uploads/venue-naturel-restaurant-kas-p01.webp"
+  - src: "/images/uploads/venue-naturel-restaurant-kas-p02.webp"
+  - src: "https://www.naturelrestoran.com/wp-content/uploads/2020/09/nt-y2-1.jpg"
 photo_source: "https://www.naturelrestoran.com/en/"
+vibes: ["world"]
+vibe_line: "Fresh pasta outdoors among Kaş’s old stone houses."
 ---
 Naturel is on Uzun Çarşı, the old market street in central Kaş, and its tables are outside among the historic houses. Its website calls the cooking "Mediterranean and World cuisine". In practice that means a broad menu for groups who don't all want the same thing.
 

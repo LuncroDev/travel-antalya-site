@@ -29,6 +29,7 @@
     {% if v.category %}<li>{{ icon(kindIcon) }}{{ v.category }}</li>{% endif %}
     {% if v.official_url %}<li>{{ icon('globe') }}<a href="{{ v.official_url | escape }}" target="_blank" rel="noopener">{{ officialLabel }}</a></li>{% endif %}
   </ul>
+  {% if kind != 'golf' and v.vibes %}<ul class="vibe-tags" aria-label="Good for">{% for t in v | vibeTags('food' if kind == 'restaurant' else 'stay') %}<li><a href="{{ listHref }}?vibe={{ t.id }}">{{ t.icon | vibeIcon | safe }}<span>{{ t.label }}</span></a></li>{% endfor %}</ul>{% endif %}
 </div>
 
 <div class="container detail-layout">

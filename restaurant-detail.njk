@@ -7,6 +7,6 @@ permalink: "/restaurants/{{ r.data.slug or (r.data.title | slugify) }}/index.htm
 layout: base.njk
 eleventyExcludeFromCollections: true
 ---
-{% set v = r.data %}{% set body = r.templateContent %}{% set kind = 'restaurant' %}{% set listHref = '/restaurants/' %}{% set listLabel = 'Restaurants' %}{% set kindIcon = 'food' %}{% set officialLabel = 'Restaurant website' %}
+{% set v = r.data %}{% set body = r.templateContent %}{% set kind = 'restaurant' %}{% set listHref = '/restaurants/' %}{% set listLabel = 'Restaurants' %}{% set kindIcon = 'food' %}{% set officialLabel = 'Bar website' if r.data.kind == 'bar' else 'Restaurant website' %}
 {% set related = collections.restaurants | relatedItems(r.data, 3) %}
 {% include 'venue-detail.njk' %}

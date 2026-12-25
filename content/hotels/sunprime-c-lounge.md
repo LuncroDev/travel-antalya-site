@@ -46,6 +46,7 @@ photos_official:
     credit: "c-loungehotel.com"
     source: "https://www.c-loungehotel.com/sunprime_clounge_hotel_gallery"
 photo_source: "https://www.c-loungehotel.com/"
+vibes: ["adults", "beach"]
 ---
 Sunprime C-Lounge, which the hotel also calls Sunprime C-Lounge Beach & Spa Hotel, is a beachfront hotel in the Oba area east of central Alanya. The website doesn't name a parent group. It opened in 2015 and switched to an adults-only, non-smoking concept for guests aged 16 and over in summer 2023. The hotel sells all-inclusive packages but doesn't set out a single board basis, so check what your rate includes. We read the hotel's official English pages on 21 December 2026.
 

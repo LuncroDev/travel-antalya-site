@@ -34,6 +34,7 @@ photos_official:
     alt: "The red-pillared entrance of the Zhen Guen Chinese restaurant at dusk, with lanterns and two laid tables outside"
     caption: "Zhen Guen, the Chinese à la carte restaurant"
 photo_source: "https://www.adalyahotels.com/en/our-hotels/adalya-art-side/"
+vibes: ["kids", "fun", "beach"]
 ---
 Adalya Art Side is a five-star all-inclusive resort in Evrenseki, on the long sandy coast east of Side. It opened in 2005, was last renovated in 2019 according to its fact sheet, and is aimed squarely at families, with slides, a mini club and a new outdoor play park. We read the official Adalya pages and the hotel's English fact sheet on 28 November 2026; the footer reads © 2026.
 

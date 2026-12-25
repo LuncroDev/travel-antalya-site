@@ -20,12 +20,12 @@ seo_description: "Semus in Döşemealtı, near Termessos: Adana kebab, pide, lah
 booking_note: "The website gives three different sets of opening hours (07:00–00:00, 08:00–02:00 and 24 hours), so call +90 242 421 37 00 before an early breakfast or a late visit."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-semus-restaurant-dosemealti-1.jpg"
-    alt: "A glass-fronted single-storey restaurant with a large yellow SEMUS RESTAURANT sign on the roof, reached by stone steps and a green carpet between low hedges"
-    caption: "The restaurant entrance"
   - src: "/images/uploads/venue-semus-restaurant-dosemealti-2.jpg"
     alt: "A round metal tray of grilled kebabs, lamb chops and chicken with charred tomatoes, peppers and onions on flatbread"
     caption: "A mixed grill platter"
+  - src: "/images/uploads/venue-semus-restaurant-dosemealti-1.jpg"
+    alt: "A glass-fronted single-storey restaurant with a large yellow SEMUS RESTAURANT sign on the roof, reached by stone steps and a green carpet between low hedges"
+    caption: "The restaurant entrance"
   - src: "/images/uploads/venue-semus-restaurant-dosemealti-3.jpg"
     alt: "A thin lahmacun on a wooden peel in front of a glowing wood-fired oven"
     caption: "Lahmacun from the oven"
@@ -33,6 +33,8 @@ photos_official:
     alt: "A bowl of soup topped with melted chilli butter, with radishes, green peppers and chilli flakes on the side"
     caption: "Soup with chilli butter"
 photo_source: "https://www.semusrestaurant.com/tr/galeri"
+vibes: ["grill", "breakfast", "family", "local"]
+vibe_line: "Kebabs, pide and a play corner in Döşemealtı."
 ---
 Semus Restaurant is a large Turkish grill and breakfast house in Döşemealtı, the district north of the city that also holds [Termessos](/things-to-do/termessos/) and Karain Cave. Its menu covers a weekend serpme kahvaltı, a kebab dinner for the family or a bowl of soup. We read its official website on 29 November 2026; the footer reads © 2026, and the home page carries a menu with prices.
 

@@ -41,6 +41,7 @@ photos_official:
     credit: "justinianohotels.com"
     source: "https://www.justinianohotels.com/deluxe-resort/odalar"
 photo_source: "https://www.justinianohotels.com/deluxe-resort/"
+vibes: ["beach", "winter"]
 ---
 Justiniano Deluxe Resort is a beachfront all-inclusive hotel in Okurcalar, the resort village on the coast road about 35 km west of Alanya town in [Alanya district](/destinations/alanya/). It belongs to Justiniano Hotels, a local group with five hotels in Okurcalar (Deluxe Resort, Park Conti, Club Alanya, Moonlight and Theodora). We read the hotel's home, about, rooms and beach-and-pool pages and its 2026 summer fact sheet on 25 December 2026; the beach-and-pool page came back as a stored copy from 21 October 2026. We have not stayed here.
 

@@ -19,12 +19,12 @@ seo_title: "Ramada Plaza Antalya: Sea Deck and Pools"
 seo_description: "Ramada Plaza by Wyndham Antalya: a 315-room clifftop city hotel 500 m from the old town, open all year, with a sea deck and indoor and outdoor pools."
 booking_note: "There is no sand beach: sea access is a wooden platform on the rocks. Ask which pools are heated on your dates, and whether your board (BB, HB or ultra all-inclusive) covers the Verona restaurant."
 photos_official:
-  - src: "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-1.avif"
-    alt: "The stone-clad Ramada Plaza tower with its glass centre and stepped white balconies, against a blue sky, with the sea and the Beydağları mountains behind"
-    caption: "The hotel tower above the bay"
   - src: "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-2.avif"
     alt: "Aerial view of wooden sun decks built over the rocks, rows of white and blue sunloungers, a thatched hut, ladders into clear blue water and a floating platform"
     caption: "The wooden sea platform on the cliffs"
+  - src: "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-1.avif"
+    alt: "The stone-clad Ramada Plaza tower with its glass centre and stepped white balconies, against a blue sky, with the sea and the Beydağları mountains behind"
+    caption: "The hotel tower above the bay"
   - src: "/images/uploads/venue-ramada-plaza-by-wyndham-antalya-3.avif"
     alt: "An outdoor pool reflecting a cloudy sunset sky, with the bay of Antalya and the mountains on the horizon"
     caption: "The outdoor pool at sunset"
@@ -32,6 +32,7 @@ photos_official:
     alt: "An indoor pool with a curved metal water spout, steps, sunloungers along the wall and a domed blue ceiling"
     caption: "The indoor pool"
 photo_source: "https://www.wyndhamhotels.com/ramada/antalya-turkiye/ramada-plaza-antalya/overview"
+vibes: ["city", "views", "winter", "spa"]
 ---
 Ramada Plaza by Wyndham Antalya is a large five-star city hotel on the cliffs west of the old town. It suits travellers who want sea views and a pool without leaving the city, in any month. We read the Wyndham overview page (footer © 2026), the hotel's English fact sheet and Wyndham's 2025 meetings brochure on 29 November 2026.
 

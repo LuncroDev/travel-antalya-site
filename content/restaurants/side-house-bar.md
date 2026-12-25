@@ -39,6 +39,8 @@ photos_official:
     alt: "A layered cocktail in a short glass, topped with white foam and dried petals"
     caption: "A house cocktail"
 photo_source: "https://sidehousebar.com/galeri.php?lang=en"
+vibes: ["bars", "sunset", "music"]
+vibe_line: "A stone house, a harbour sunset, then live music."
 ---
 Side House Bar is a restaurant and cocktail bar near the harbour in Side's old town. It occupies an old stone house that, according to the bar's own story, was a family home before tourism arrived. We read its website on 7 December 2026. The footer is © 2026, and the two blog posts date from April and July 2026.
 

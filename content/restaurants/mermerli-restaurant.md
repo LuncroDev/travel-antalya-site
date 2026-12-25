@@ -39,6 +39,8 @@ photos_official:
   - src: "https://www.mermerli.com.tr/uploads/products/d6b6d6876b4b86c3_1785754956.jpg"
   - src: "https://www.mermerli.com.tr/uploads/products/1ad36281839462ed_1785926197.jpg"
 photo_source: "https://www.mermerli.com.tr/"
+vibes: ["local", "breakfast", "sunset"]
+vibe_line: "Antalya sweets and Turkish coffee above Mermerli beach."
 ---
 Mermerli is a café-restaurant in Kaleiçi, set above Mermerli beach at the old yacht harbour. It is run by AYDAŞ, a company of the Antalya Governorship, and reopened in spring 2026 after a renovation, with a menu built around Antalya's regional sweets and protected local products rather than the licensed restaurant that ran here for decades. We read its website and local press reports on 16 December 2026.
 

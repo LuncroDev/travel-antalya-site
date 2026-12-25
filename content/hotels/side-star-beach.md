@@ -36,6 +36,7 @@ photos_official:
     source: "https://travel-antalya.com/hotels/side-star-beach/"
   - src: "https://www.sidestarhotels.com/storage/dinings/July2026/u9cI9csQJEoxVzEMIAL5-medium.webp"
 photo_source: "https://www.sidestarhotels.com/beach/en/activity/beach-and-pools"
+vibes: ["beach", "winter"]
 ---
 Side Star Beach is the Side Star Hotels group's five-star, ultra all-inclusive hotel in Selimiye, Side. It stands on the sand about 1 km from Side centre and stays open all year. We read the hotel's official website pages and its August 2026 concept fact sheet on 21 December 2026.
 

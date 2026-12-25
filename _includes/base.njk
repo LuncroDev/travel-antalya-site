@@ -25,6 +25,7 @@
 <script src="/js/site.js?v={{ assetVersion }}" defer></script>
 <script src="/js/lightbox.js?v={{ assetVersion }}" defer></script>
 {% if tools_js %}<link rel="stylesheet" href="/css/tools.css?v={{ assetVersion }}">{% if tools_css %}<link rel="stylesheet" href="/css/{{ tools_css }}.css?v={{ assetVersion }}">{% endif %}{% for s in tools_js %}<script src="/js/{{ s }}.js?v={{ assetVersion }}" defer></script>{% endfor %}{% endif %}
+{% if vibe_page or hotel or r %}<link rel="stylesheet" href="/css/vibes.css?v={{ assetVersion }}">{% endif %}
 {% if resolvedSchema %}
 <script type="application/ld+json">{{ resolvedSchema | jsonForHtml | safe }}</script>
 {% endif %}

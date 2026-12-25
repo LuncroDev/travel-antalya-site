@@ -49,6 +49,7 @@ photos_official:
     caption: "Delphin Botanik Hotel & Resort"
     alt: "Delphin Botanik Hotel & Resort"
 photo_source: "https://www.delphinhotel.com/en/botanik-hotel-resort"
+vibes: ["fun", "kids"]
 ---
 Delphin Botanik Hotel & Resort is the older of the two Botanik hotels run by Delphin Hotels & Resorts at the Alara tourism centre in Okurcalar, in the Alanya district. It works on an all-inclusive plan and opens for the summer season only. We read the hotel's official English pages, Delphin's contact page and the 2027 summer fact sheets for both Botanik hotels on 21 December 2026.
 

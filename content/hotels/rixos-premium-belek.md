@@ -17,6 +17,11 @@ last_checked: '2026-12-16'
 excerpt: "Rixos Premium Belek: an all-inclusive resort with a long private beach, swim-up suites, villas, indoor and heated pools and free Land of Legends entry."
 booking_note: "In winter, ask what will be open: Mykorini, the Food Court, the Rixy Restaurant, the outdoor bars and the restaurant terraces close from 1 November to 1 April."
 photos_official:
+  - src: "/images/uploads/venue-rixos-premium-belek-r02.jpg"
+    alt: "Long lane-striped pool at dusk reflecting a lone pine tree, with a lit restaurant pavilion and sunloungers along the far edge."
+    caption: "The pool at dusk"
+    credit: "all.accor.com"
+    source: "https://all.accor.com/hotel/B1J5/index.en.shtml"
   - src: "/images/uploads/venue-rixos-premium-belek-p01.webp"
   - src: "/images/uploads/venue-rixos-premium-belek-p02.webp"
   - src: "https://www.ahstatic.com/photos/b1j5_ho_00_p_2048x1536.jpg"
@@ -26,14 +31,10 @@ photos_official:
     caption: "The beach and cabanas"
     credit: "all.accor.com"
     source: "https://all.accor.com/hotel/B1J5/index.en.shtml"
-  - src: "/images/uploads/venue-rixos-premium-belek-r02.jpg"
-    alt: "Long lane-striped pool at dusk reflecting a lone pine tree, with a lit restaurant pavilion and sunloungers along the far edge."
-    caption: "The pool at dusk"
-    credit: "all.accor.com"
-    source: "https://all.accor.com/hotel/B1J5/index.en.shtml"
 photo_source: "https://all.accor.com/hotel/B1J5/index.en.shtml"
 seo_title: "Rixos Premium Belek: All-Inclusive Resort Guide"
 seo_description: "Rixos Premium Belek: rooms, swim-up suites and villas, its restaurants, indoor and heated pools, the beach, kids' club and the 2026–27 winter package."
+vibes: ["lux", "beach", "nature"]
 ---
 Rixos Premium Belek is a large all-inclusive resort in a pine and walnut wood on the Belek coast. It suits families, and guests who want a swim-up suite or a villa with its own pool. Its big draw for children is free entry to The Land of Legends theme park, with a shuttle. We read the Rixos hotel page, its FAQ, the 2026–27 long-stay offer and Accor's listing on 16 December 2026. We have not stayed here.
 

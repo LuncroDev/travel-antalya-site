@@ -30,12 +30,12 @@ seo_title: "Megasaray Westbeach Antalya: Beach and Pools"
 seo_description: "Megasaray Westbeach on Konyaaltı's seafront: 334 rooms, ultra all-inclusive, a 68 m private beach, two indoor pools heated in winter and rooms from 34 m²."
 booking_note: "Both à la carte restaurants cost extra, and in winter Lagos Seafood, the Pool Bar, the Food Court and the beach bistro close. Check what runs on your dates."
 photos_official:
-  - src: "/images/uploads/venue-megasaray-westbeach-antalya-1.webp"
-    alt: "Aerial view of Megasaray Westbeach Antalya: a tall hotel block behind the seafront road and Konyaaltı Beach, with red sunshades on the sand and mountains behind"
-    caption: "The hotel and Konyaaltı Beach from the air"
   - src: "/images/uploads/venue-megasaray-westbeach-antalya-2.webp"
     alt: "A giant red sculpture of a head blowing a bubble on a wooden deck, with red parasols and sunbeds along a pebble beach at sunset"
     caption: "Allatra Beach & Bistro, the hotel's 68 m beach"
+  - src: "/images/uploads/venue-megasaray-westbeach-antalya-1.webp"
+    alt: "Aerial view of Megasaray Westbeach Antalya: a tall hotel block behind the seafront road and Konyaaltı Beach, with red sunshades on the sand and mountains behind"
+    caption: "The hotel and Konyaaltı Beach from the air"
   - src: "/images/uploads/venue-megasaray-westbeach-antalya-3.webp"
     alt: "A hotel room with a double bed, a mural of rainbow arches, a desk and a balcony door looking out to sea"
     caption: "A Deluxe sea-view room"
@@ -43,6 +43,7 @@ photos_official:
     alt: "A restaurant with red chairs, white tablecloths, hanging plants and arched windows"
     caption: "The main restaurant"
 photo_source: "https://www.megasarayhotels.com/megasaray-westbeach-antalya"
+vibes: ["city", "winter", "beach"]
 ---
 Megasaray Westbeach Antalya is a 334-room ultra-all-inclusive hotel on Konyaaltı Beach, on the city's western seafront. It joined the Megasaray Hotels group in 2022, alongside [Megasaray Club Belek](/hotels/megasaray-club-belek/), and bills itself as a city resort. Its pages carry a © 2026 footer and list winter opening hours.
 

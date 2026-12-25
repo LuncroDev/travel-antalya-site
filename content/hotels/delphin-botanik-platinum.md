@@ -31,6 +31,11 @@ faq:
   - q: "Is the hotel called Delphin Platinum or Botanik Platinum?"
     a: "Both appear. Delphin's website now heads the page Delphin Platinum, while its 2027 fact sheet and the hotel's email address still use Botanik Platinum. Use either name with the address Alara Turizm Merkezi, Okurcalar, Alanya when booking transfers."
 photos_official:
+  - src: "/images/uploads/venue-delphin-botanik-platinum-g03.webp"
+    alt: "Delphin Botanik Platinum"
+    caption: "Delphin Botanik Platinum"
+    credit: "delphinhotel.com"
+    source: "https://www.delphinhotel.com/en/botanik-platinum"
   - src: "/images/uploads/venue-delphin-botanik-platinum-p01.webp"
   - src: "/images/uploads/venue-delphin-botanik-platinum-g01.webp"
     alt: "Delphin Botanik Platinum"
@@ -38,11 +43,6 @@ photos_official:
     credit: "soleazur.rs"
     source: "https://soleazur.rs/public/hoteli/delphin-botanik-platinum-hotel-5"
   - src: "/images/uploads/venue-delphin-botanik-platinum-g02.webp"
-    alt: "Delphin Botanik Platinum"
-    caption: "Delphin Botanik Platinum"
-    credit: "delphinhotel.com"
-    source: "https://www.delphinhotel.com/en/botanik-platinum"
-  - src: "/images/uploads/venue-delphin-botanik-platinum-g03.webp"
     alt: "Delphin Botanik Platinum"
     caption: "Delphin Botanik Platinum"
     credit: "delphinhotel.com"
@@ -63,6 +63,7 @@ photos_official:
     credit: "i.wakacje.pl"
     source: "https://i.wakacje.pl/no-index/hotel/turcja/botanik-platinum-pokoj-826131730-955-716.jpg"
 photo_source: "https://www.delphinhotel.com/en/botanik-platinum"
+vibes: ["views", "kids"]
 ---
 Delphin Botanik Platinum is a Delphin Hotels & Resorts hotel at the Alara tourism centre in Okurcalar, in the Alanya district, built beside the older Delphin Botanik Hotel & Resort. It runs an all-inclusive plan in the summer season and closes in winter. We read the hotel's official English pages, its room list and the 2027 summer fact sheets for both Botanik hotels on 21 December 2026.
 

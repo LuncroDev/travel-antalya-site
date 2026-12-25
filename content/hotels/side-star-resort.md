@@ -37,6 +37,7 @@ photos_official:
 photo_source: "https://www.sidestarhotels.com/resort/en/activity/beach-and-pools"
 seo_title: "Side Star Resort, Gündoğdu: Kids, Slides and Bikes"
 seo_description: "Side Star Resort in Gündoğdu, Manavgat: family resort 15 km from Side, Blue Flag beach 200 m away, seven room types, slides, Mini Club, cycling."
+vibes: ["sport", "kids", "fun", "winter"]
 ---
 Side Star Resort is the Side Star Hotels group's 462-room family resort at Gündoğdu in Manavgat, about 15 km east of Side centre. Its fact sheet describes the board as ultra all-inclusive, and the hotel stays open all year. We read the resort's website and its August 2026 concept fact sheet on 21 December 2026.
 

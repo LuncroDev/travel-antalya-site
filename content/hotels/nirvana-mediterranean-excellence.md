@@ -52,6 +52,7 @@ photos_official:
     credit: "images.trvl-media.com"
     source: "https://images.trvl-media.com/lodging/9000000/8310000/8309500/8309490/6df0be29.jpg?h=800&impolicy=fcrop&w=1200"
 photo_source: "https://www.nirvanahotels.com.tr/oteller/nirvana-mediterranean-excellence/galeri"
+vibes: ["nature", "beach", "lux"]
 ---
 Nirvana Mediterranean Excellence is the forest resort of Nirvana Hotels, the Kilit Hospitality Group brand, and sits in Beldibi, in Kemer district. The group sells it as all-inclusive and builds its image around cedar houses set among red pine trees rather than a big resort block. Unlike its year-round sister in Tekirova, it is a summer resort. We read the hotel's official English and Turkish pages and Nirvana's villa site on 21 December 2026.
 

@@ -16,16 +16,18 @@ seo_description: "Iva Sushi Bar in Gürsu, Konyaaltı, near the beach: 23 specia
 booking_note: "Call or WhatsApp +90 531 782 60 70. The site shows Gürsu Mahallesi 355. Sokak, N Blok No. 15/NG, but some pages say Boğaçay Caddesi No. 65/A, so check the map pin when you book."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-iva-sushi-bar-konyaalti-1.webp"
-    alt: "Warm-lit dining room at Iva Sushi Bar with cream chairs, bamboo planters and a wooden lattice screen"
-    caption: "The dining room"
   - src: "/images/uploads/venue-iva-sushi-bar-konyaalti-2.webp"
     alt: "A long cream banquette and white chairs at set tables in front of a wooden lattice wall with a round hand-shaped motif"
     caption: "Banquette seating"
+  - src: "/images/uploads/venue-iva-sushi-bar-konyaalti-1.webp"
+    alt: "Warm-lit dining room at Iva Sushi Bar with cream chairs, bamboo planters and a wooden lattice screen"
+    caption: "The dining room"
   - src: "/images/uploads/venue-iva-sushi-bar-konyaalti-3.webp"
     alt: "A wood-panelled room with hanging spotlights, a large copper lamp and a long bar counter lined with white stools"
     caption: "The bar counter"
 photo_source: "https://www.ivasushiantalya.com/en/galeri"
+vibes: ["world"]
+vibe_line: "Two dozen special rolls near Konyaaltı’s beach."
 ---
 Iva Sushi Bar & World Cuisine is a sushi restaurant in the Gürsu quarter of Konyaaltı, and the website says it's a short distance from the beach, with plenty of parking. It opened in 2014 and once had a branch in Kaleiçi. That branch has moved, and the site now says all its service is in Konyaaltı. Next to the sushi there are more than 80 cooked dishes, from noodles to steak, so it works for a mixed group. The website carries a "© 2026" footer. The contact page gives the address as Gürsu Mahallesi 355. Sokak, N Blok No. 15/NG.
 

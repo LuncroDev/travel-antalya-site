@@ -34,6 +34,7 @@ photos_official:
     source: "https://www.corendonhotels.com.tr/corendon-hydros-club-kemer/en/gallery"
     caption: "Corendon Hydros Club Kemer"
     alt: "Corendon Hydros Club Kemer"
+vibes: ["kids", "fun"]
 ---
 Corendon Hydros Club Kemer is a club-style resort on the beach in Kemer town. It opened in 1989 and reopened under the Corendon name on 1 May 2026 after a renovation, with an "Ultra All Inclusive" concept. Its April 2026 factsheet covers May to November 2026.
 

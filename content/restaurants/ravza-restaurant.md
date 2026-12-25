@@ -16,12 +16,14 @@ tagline: A family-founded Alanya restaurant dating to 1955, with a broad Turkish
 source_label: Official venue information
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-ravza-restaurant-p01.webp"
-  - src: "/images/uploads/venue-ravza-restaurant-p02.webp"
   - src: "/images/uploads/venue-ravza-restaurant-r01.jpg"
     source: "https://www.ravzarestaurant.com/"
+  - src: "/images/uploads/venue-ravza-restaurant-p01.webp"
+  - src: "/images/uploads/venue-ravza-restaurant-p02.webp"
   - src: "https://www.ravzarestaurant.com/wp-content/uploads/2021/05/alanya-sealight-950x633.webp"
 photo_source: "https://www.ravzarestaurant.com/"
+vibes: ["local"]
+vibe_line: "Alanya kebap in a family house that began in 1955."
 ---
 Ravza began as a small three-table business in 1955 and grew into a multi-floor restaurant in central Alanya. Its official menu covers Turkish meat dishes, salads, starters and regional specialities.
 

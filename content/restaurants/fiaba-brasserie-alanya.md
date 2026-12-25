@@ -29,12 +29,12 @@ seo_description: "Fiaba Brasserie below Alanya Castle: breakfast until 13:00, th
 booking_note: "Book with the site's form, by phone or by WhatsApp on +90 539 382 88 58; a request only stands once the team replies. Main-course prices in the PDF menu are hard to match to dishes, so ask."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-fiaba-brasserie-alanya-1.jpg"
-    alt: "Grilled octopus on a creamy purée with a red sauce, served on a grey plate beside a glass of white wine and a salad, on a table with a patterned placemat"
-    caption: "Grilled octopus"
   - src: "/images/uploads/venue-fiaba-brasserie-alanya-2.jpg"
     alt: "A grilled bone-in steak with potatoes and a small pot of sauce on a wooden board, a wine glass behind it and a fire glowing in the background"
     caption: "A steak by the fireplace"
+  - src: "/images/uploads/venue-fiaba-brasserie-alanya-1.jpg"
+    alt: "Grilled octopus on a creamy purée with a red sauce, served on a grey plate beside a glass of white wine and a salad, on a table with a patterned placemat"
+    caption: "Grilled octopus"
   - src: "/images/uploads/venue-fiaba-brasserie-alanya-3.jpg"
     alt: "A bowl of seafood risotto with shrimp and clams, a fork lifting a bite, next to a glass of white wine on a marble table"
     caption: "Seafood risotto"
@@ -42,6 +42,8 @@ photos_official:
     alt: "Spaghetti in tomato sauce with meatballs on a grey plate, with a glass of red wine and a salad behind it"
     caption: "Spaghetti with meatballs"
 photo_source: "https://fiababrasserie.com.tr/foto/fiaba.html"
+vibes: ["world", "datenight", "breakfast"]
+vibe_line: "Risotto, steak and a fireplace below Alanya Castle."
 ---
 Fiaba Brasserie is an Italian restaurant in Alanya's Çarşı neighbourhood, on Kale Yolu Caddesi. Its website places it on the hillside below [Alanya Castle](/things-to-do/alanya-castle/), with views over the town and the coast. We read the official site and its PDF menu on 3 December 2026. The footer still says © 2024, but the menu, breakfast and dinner pages were updated, or their prices checked, on 16 September 2026. The site names no chef or owner and gives no opening year.
 

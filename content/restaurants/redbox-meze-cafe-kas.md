@@ -16,19 +16,21 @@ seo_description: "Redbox Meze & Cafe in Andifli, Kaş: cold meze, shrimp saganak
 booking_note: "Hours appear only on the home page and no season is given, so call or WhatsApp +90 552 508 26 95 before you walk over, especially in winter."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-redbox-meze-cafe-kas-3.jpg"
+    alt: "A wooden table set with small meze plates and a whole grilled fish on a blue-patterned platter"
+    caption: "Meze and grilled fish"
   - src: "/images/uploads/venue-redbox-meze-cafe-kas-1.jpg"
     alt: "A courtyard shaded by a vine pergola, with red tables and chairs against a stone wall, potted plants and a chalkboard menu"
     caption: "The vine-shaded courtyard"
   - src: "/images/uploads/venue-redbox-meze-cafe-kas-2.jpg"
     alt: "A blue wooden table seen from above, covered with blue-patterned plates of meze, bread and a cheese pastry"
     caption: "A meze spread"
-  - src: "/images/uploads/venue-redbox-meze-cafe-kas-3.jpg"
-    alt: "A wooden table set with small meze plates and a whole grilled fish on a blue-patterned platter"
-    caption: "Meze and grilled fish"
   - src: "/images/uploads/venue-redbox-meze-cafe-kas-4.jpg"
     alt: "Three blue-patterned platters of whole grilled fish with lemon slices and chopped salad on a wooden table"
     caption: "Grilled fish platters"
 photo_source: "https://www.redboxkas.com/galeri"
+vibes: ["meyhane", "garden", "fish"]
+vibe_line: "Red tables under a vine and a board full of meze."
 ---
 Redbox Meze & Cafe is a small meze place in Kaş's Andifli quarter. Its About page says the team started as Butik Catering in 2017 and opened the restaurant in 2022, mixing Istanbul meyhane dishes with Mediterranean ones. The site's footer still reads ©2022, but its menu photos were uploaded in 2026, and the prices below are what it showed on 26 November 2026.
 

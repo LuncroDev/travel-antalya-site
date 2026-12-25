@@ -55,6 +55,7 @@ photos_official:
     credit: "cdn.tui.be"
     source: "https://cdn.tui.be/img/static/im1000/15400/15470/15470A.JPG"
 photo_source: "https://www.palomahotels.com/en/finesse-side"
+vibes: ["beach"]
 ---
 Paloma Finesse is the Paloma Hotels resort built around food and design, in the Sorgun and Titreyengöl area of Manavgat, about 6 km from Side. Paloma describes its dining as ultra-luxury all-inclusive. Its neighbour at No:22 is Paloma Orenda, and the group's Palomaqua water park sits between the two. We read the hotel's official English pages and the Paloma group pages on 21 December 2026.
 

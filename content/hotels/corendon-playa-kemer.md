@@ -33,6 +33,7 @@ photos_official:
     alt: "A bright room with a double bed and a single bed, a padded headboard wall, a light wooden floor and a white desk with a mirror"
     caption: "A Superior Sea View room"
 photo_source: "https://www.corendonhotels.com.tr/corendon-playa-kemer/en"
+vibes: ["beach", "fun"]
 ---
 Corendon Playa Kemer is a mid-sized beach resort in Beldibi, on the coast road north of Kemer town. It belongs to Corendon Hotels & Resorts and runs an Ultra All Inclusive concept. We read the hotel's pages on the group's Turkish website and its 2026 summer factsheet on 1 December 2026. The website footer reads © 2026.
 

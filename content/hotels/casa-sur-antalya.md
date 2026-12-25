@@ -22,6 +22,11 @@ booking_note: "Casa Sur's own pages give 6 and 14 rooms, so ask which building y
 seo_title: "Casa Sur Antalya: Boutique Hotel by Hadrian's Gate"
 seo_description: "Casa Sur Antalya in Kaleiçi: a restored 1850s mansion by Hadrian's Gate with garden rooms, Cava restaurant, a terrace bar and an orange-tree garden."
 photos_official:
+  - src: "/images/uploads/venue-casa-sur-antalya-4.jpg"
+    alt: "A room in the old mansion with exposed stone walls, a painted timber ceiling, a low wooden platform bed and a patchwork kilim rug."
+    caption: "Natura, in the historic house"
+    credit: "casasurantalya.com"
+    source: "https://casasurantalya.com/about-casa-sur/architecture-design/"
   - src: "/images/uploads/venue-casa-sur-antalya-1.jpg"
     alt: "A canopied wooden daybed with white drapes on the lawn of Casa Sur's garden, under fruit trees, against the stone blocks and arch of Antalya's ancient city wall."
     caption: "The garden along the old city wall"
@@ -37,11 +42,6 @@ photos_official:
     caption: "Verde, one of the Garden Rooms"
     credit: "casasurantalya.com"
     source: "https://casasurantalya.com/about-casa-sur/architecture-design/"
-  - src: "/images/uploads/venue-casa-sur-antalya-4.jpg"
-    alt: "A room in the old mansion with exposed stone walls, a painted timber ceiling, a low wooden platform bed and a patchwork kilim rug."
-    caption: "Natura, in the historic house"
-    credit: "casasurantalya.com"
-    source: "https://casasurantalya.com/about-casa-sur/architecture-design/"
   - src: "/images/uploads/venue-casa-sur-antalya-p02.webp"
     alt: "Plates of salad, calamari, salmon, pasta and lamb shank on a round table, with napkins printed with the Casa Sur name."
     caption: "Dishes at Cava restaurant"
@@ -49,6 +49,7 @@ photos_official:
     source: "https://casasurantalya.com/cava-restaurant/"
   - src: "/images/uploads/venue-casa-sur-antalya-p01.webp"
 photo_source: "https://casasurantalya.com/"
+vibes: ["oldtown", "small", "nature"]
 ---
 Casa Sur Antalya is a small hotel in a stone Ottoman mansion inside Kaleiçi's walls, a few steps from [Hadrian's Gate](/things-to-do/gate-of-hadrian/). Its garden runs along the ancient city wall, and *sur* is Turkish for wall: the hotel takes its name from it. We read Casa Sur's own pages and its December 2024 brochure on 19 December 2026 (the brochure as a stored copy of 18 December). We have not stayed here.
 

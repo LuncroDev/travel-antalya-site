@@ -49,6 +49,7 @@ photos_official:
     caption: "AKKA Alinda"
     alt: "AKKA Alinda"
 photo_source: "https://www.akkahotels.com/en/hotels-contact"
+vibes: ["kids", "fun", "winter"]
 ---
 AKKA Alinda is a five-star family hotel run by AKKA Hotels in Kiriş, Kemer, sitting directly on the sea with its own pebble beach. AKKA sells it on a Premium All-Inclusive plan, and it keeps heated pools and a heated aquapark for the cooler months. We read the hotel's official English pages on 21 December 2026.
 

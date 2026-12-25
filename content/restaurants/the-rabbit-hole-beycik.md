@@ -16,19 +16,21 @@ seo_description: "The Rabbit Hole at Olympos Mountain Lodge, 900 m up in Beycik 
 booking_note: "There is no à la carte at dinner and non-residents must book at least a day ahead. WhatsApp or call +90 533 042 20 62; the last sitting is 20:30."
 michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 22 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-the-rabbit-hole-beycik-3.jpg"
+    alt: "Asparagus, potato slices and a charred blood orange on a grey plate set on a round wooden board"
+    caption: "A course with asparagus and blood orange"
   - src: "/images/uploads/venue-the-rabbit-hole-beycik-1.jpg"
     alt: "A place setting with a stoneware plate, linen napkin and cutlery on a wooden table, with cooks working in an open kitchen behind"
     caption: "A table set in front of the open kitchen"
   - src: "/images/uploads/venue-the-rabbit-hole-beycik-2.jpg"
     alt: "A plated dish of artichoke, sliced vegetables and orange sauce dots on a speckled stoneware plate"
     caption: "A course from the tasting menu"
-  - src: "/images/uploads/venue-the-rabbit-hole-beycik-3.jpg"
-    alt: "Asparagus, potato slices and a charred blood orange on a grey plate set on a round wooden board"
-    caption: "A course with asparagus and blood orange"
   - src: "/images/uploads/venue-the-rabbit-hole-beycik-4.jpg"
     alt: "Red wine being poured into a large glass at the table"
     caption: "Wine poured at the table"
 photo_source: "https://www.olymposmountainlodge.com/en/paketlerimiz/"
+vibes: ["special", "garden"]
+vibe_line: "A menu that changes nightly, 900 metres up the mountain."
 ---
 The Rabbit Hole is the restaurant of Olympos Mountain Lodge, a small country hotel in Beycik village, 900 m up at the foot of Mount Tahtalı above Kemer. Dinner is a single tasting menu that changes every evening. Chef Mehmet Ali Börtücene and his team cook it, and the lodge describes a sustainable, low-waste kitchen built on local, seasonal produce from the land and the sea. Gault&Millau Türkiye gave it two toques (13/20) in its 2026 guide, in its "Chefs' Tables" band.
 

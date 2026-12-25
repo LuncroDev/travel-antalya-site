@@ -30,6 +30,8 @@ photos_official:
     credit: "mekanlar.com"
     source: "https://mekanlar.com/mekan/hasanaga-restaurant-barbaros-antalya"
 photo_source: "https://www.antalyabarosu.org.tr/Detay/karma-kalec-restoran-309000"
+vibes: ["garden"]
+vibe_line: "An old Kaleiçi address on Mescit Sokak."
 ---
 Hasanağa’s restaurant-hosted Eatbu page identifies a Turkish restaurant at Mescit Sokak No:15 in Kaleiçi, serving fish and grills. A more recent Antalya Bar Association listing dated 23 July 2025 names the same address Karma Kaleiçi Restoran and refers to it as Hasanağa Karma. These sources establish the location but leave the current operating name and continuity unresolved.
 

@@ -33,6 +33,7 @@ photos_official:
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
     source: "https://commons.wikimedia.org/wiki/File:Hotel_Kaya_Belek,_2014_(41084).jpg"
 photo_source: "https://www.kayahotels.com/en/oteller/kaya-belek"
+vibes: ["golf", "fun"]
 ---
 Kaya Belek is closed for now. Kaya Hotels is rebuilding it from the ground up and says it will reopen in **May 2027** under a new name, Kaya Signature Belek, still on an ultra all-inclusive plan. We read Kaya's pages for the hotel on 13 December 2026. Most of them describe plans for 2027 rather than a finished hotel, so details may still change.
 

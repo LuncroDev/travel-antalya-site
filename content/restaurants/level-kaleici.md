@@ -27,6 +27,8 @@ photos_official:
     credit: "levelkaleici.com"
     source: "https://levelkaleici.com/"
 photo_source: "https://levelkaleici.com/"
+vibes: ["green"]
+vibe_line: "All vegan, all gluten-free, all in the old town."
 ---
 Level is a small restaurant in the Barbaros quarter of [Kaleiçi](/things-to-do/kaleici-old-town/), Antalya's walled old town, and everything on its menu is vegan and gluten-free. It describes itself as the city's first restaurant that is fully vegan, gluten-free and free of refined sugar, and says it has been cooking since 2022. We read its home, menu, contact and FAQ pages, and checked the MICHELIN Guide's Antalya list, on 25 December 2026. We have not eaten here.
 

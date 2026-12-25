@@ -36,6 +36,7 @@ photos_official:
     source: "https://www.alaiyeresorthotel.com/en"
   - src: "https://www.alaiyeresorthotel.com/content/files/eg-lence-1-386176a3285e0b8bdb3.61423927.jpg"
 photo_source: "https://www.alaiyeresorthotel.com/en"
+vibes: ["kids", "fun"]
 ---
 Alaiye Resort & Spa is a five-star hotel at İncekum, near Avsallar on the Alanya coast, and it runs an ultra all-inclusive plan. The hotel names no parent group on its site. It has welcomed guests since 2007 and has 443 rooms with 886 beds in seven blocks on a 55,800 m² plot. We read the hotel's official English pages on 21 December 2026.
 

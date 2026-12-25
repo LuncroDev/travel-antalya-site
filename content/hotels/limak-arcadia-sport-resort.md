@@ -58,6 +58,7 @@ photos_official:
     credit: "limakhotels.com"
     source: "https://www.limakhotels.com/arcadia"
 photo_source: "https://www.limakhotels.com/arcadia"
+vibes: ["sport", "nature"]
 ---
 Limak Arcadia Sport Resort is where Limak Hotels began: the group's first hotel, welcoming guests in Belek, in the Serik district, since September 1995. It runs on an all-inclusive plan, which the spa page calls ultra all-inclusive, and leans hard into sport. We read the hotel's official English pages and the Limak group's page on the resort on 21 December 2026.
 

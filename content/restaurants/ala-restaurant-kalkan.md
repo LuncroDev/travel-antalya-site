@@ -30,6 +30,8 @@ photos_official:
     alt: "A chef in a tall white hat cracks the crust of a large salt-baked fish with a knife and wooden mallet"
     caption: "Opening a salt-baked fish"
 photo_source: "https://www.alakalkan.com/"
+vibes: ["datenight", "garden", "fish", "green"]
+vibe_line: "A lantern-lit courtyard in Kalkan’s old town."
 ---
 Alâ is a Mediterranean restaurant on Hasan Altan Caddesi in Kalkan's old town. You eat outside, on two levels of a stone-paved courtyard under woven lanterns. We read its website on 8 December 2026 (© 2026), including the ten menu pages, which are published as pictures.
 

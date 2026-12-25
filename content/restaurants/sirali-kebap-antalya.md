@@ -24,14 +24,16 @@ tagline: "A modern kebab house on Eski Lara Caddesi in Çağlayan, reworking Tur
 source_label: Official venue information
 michelin_note: "Bib Gourmand in the 2027 MICHELIN Guide Türkiye (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-sirali-kebap-antalya-p01.webp"
-  - src: "https://www.siralikebap.com/wp-content/uploads/2022/10/slider_1-1500x550.jpg"
   - src: "/images/uploads/venue-sirali-kebap-antalya-r01.jpg"
     alt: "Overhead view of meze bowls on a marble table, including a white dip topped with pomegranate, a herb salad, flatbread, cashews and fresh carrots"
     caption: "A spread of meze"
     credit: "siralikebap.com"
     source: "https://www.siralikebap.com/"
+  - src: "/images/uploads/venue-sirali-kebap-antalya-p01.webp"
+  - src: "https://www.siralikebap.com/wp-content/uploads/2022/10/slider_1-1500x550.jpg"
 photo_source: "https://www.siralikebap.com/"
+vibes: ["grill", "special"]
+vibe_line: "Ottoman classics replated, with a first toque."
 ---
 Sıralı Kebap Antalya is the city branch of a Turkish grill brand that takes kebab-house classics and plates them with a designer's eye. It stands on Eski Lara Caddesi in Çağlayan, on the Lara side of Muratpaşa, and this month it won its first Gault&Millau toque. We read Sıralı's own site and the guide's results on 17 December 2026; both came to us as copies saved on 16 December.
 

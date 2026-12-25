@@ -37,6 +37,7 @@ photos_official:
     alt: "A modern twin room with two beds, a padded headboard wall, pendant lamps, an armchair and floor-to-ceiling curtains"
     caption: "A Park Building Deluxe room"
 photo_source: "https://www.mirageparkresort.com.tr/en/pool-beach"
+vibes: ["beach", "fun"]
 ---
 Mirage Park Resort is a large beach resort in Göynük, on the Kemer coast south-west of Antalya. It opened in 1996 as Güriş Holding's only hotel, and its corporate page lists renovations in 2016–18 and again in 2026. We read the official site on 30 November 2026; the footer carries © 2026.
 

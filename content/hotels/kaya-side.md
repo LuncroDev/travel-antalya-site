@@ -49,6 +49,7 @@ photos_official:
     credit: "kayahotels.com"
     source: "https://www.kayahotels.com/en/oteller/kaya-side"
 photo_source: "https://www.kayahotels.com/en/oteller/kaya-side"
+vibes: ["nature", "kids"]
 ---
 Kaya Side is the Kaya Hotels & Resorts property on the Side coast, and it runs on an ultra all-inclusive plan. The hotel says it was among Turkey's first five-star hotels. We read the hotel's official English pages on 21 December 2026.
 

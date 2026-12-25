@@ -30,12 +30,13 @@ booking_note: "Most villas share a pool; only the Deluxe, Queen & King, VIP and 
 seo_title: "Gloria Serenity Resort Belek: Villas, Spa & Golf"
 seo_description: "Gloria Serenity Resort, Belek: 367 rooms and villas, seven à la carte restaurants, a float-tank spa, piers and a winter golf deal, 1.5 km from the course."
 photos_official:
-  - src: "/images/uploads/venue-gloria-serenity-resort-p01.webp"
-  - src: "/images/uploads/venue-gloria-serenity-resort-p02.webp"
   - src: "/images/uploads/venue-gloria-serenity-resort-r01.jpg"
     source: "https://travel-antalya.com/hotels/gloria-serenity-resort/"
+  - src: "/images/uploads/venue-gloria-serenity-resort-p01.webp"
+  - src: "/images/uploads/venue-gloria-serenity-resort-p02.webp"
   - src: "https://www.gloria.com.tr/media/3rykpplz/serenity-list-photo.jpg"
 photo_source: "https://www.gloria.com.tr/en/hotels/gloria-serenity-resort/"
+vibes: ["lux", "golf", "spa", "winter"]
 ---
 Gloria Serenity Resort is the villa side of the Gloria group in Belek. Gloria's factsheet counts 250 superior rooms, 20 suites and 97 villas, opened in 2007 and open all year. Its home page pitches it at families and honeymooners. [Gloria Golf Resort](/hotels/gloria-golf-resort/) is its next-door neighbour, 265 m away on the resort map, and the two share some facilities. We read the hotel pages, the factsheet, the 2026 concept sheet and the winter offers on 11 December 2026.
 

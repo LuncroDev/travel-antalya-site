@@ -28,12 +28,13 @@ faq:
   - q: "Can I bring my dog to Papillon Zeugma?"
     a: "No. The official fact sheet states that pets are not allowed."
 photos_official:
-  - src: "/images/uploads/venue-papillon-zeugma-relaxury-p01.webp"
   - src: "/images/uploads/venue-papillon-zeugma-relaxury-p02.webp"
+  - src: "/images/uploads/venue-papillon-zeugma-relaxury-p01.webp"
   - src: "/images/uploads/venue-papillon-zeugma-relaxury-r01.jpg"
     source: "https://travel-antalya.com/hotels/papillon-zeugma-relaxury/"
   - src: "https://papillon.com.tr/wp-content/uploads/2025/12/Papillon-Zeugma-Oda-Luxury-Pool-Suite-3217-01-min-scaled.jpg"
 photo_source: "https://papillon.com.tr/zeugma/"
+vibes: ["beach", "spa"]
 ---
 Papillon Zeugma Relaxury is one of three Papillon Hotels resorts in the İleribaşı area of Belek, alongside Papillon Ayscha and Papillon Belvil. The group runs it on what its fact sheet calls a high-class all-inclusive concept, and the hotel brands its approach "Relaxury", which it frames as much about rest and balance as about luxury. We read the hotel's official website and its winter 2026 to 2027 fact sheet on 21 December 2026.
 

@@ -35,6 +35,8 @@ photos_official:
     alt: "A diner holding an escargot shell in tongs and lifting the snail out with a small fork, over a table with wine glasses"
     caption: "Escargots"
 photo_source: "https://laperokas.com/en/"
+vibes: ["datenight", "world", "bars", "music"]
+vibe_line: "French plates under a bougainvillea arch."
 ---
 L'apéro is a restaurant and cocktail bar in the centre of Kaş, serving French and Mediterranean classics with a long drinks list. On 6 December 2026 we read its official website in English and Turkish. Every footer reads © 2026, and the site counts ten years since opening.
 

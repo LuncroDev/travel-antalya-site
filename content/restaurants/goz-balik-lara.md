@@ -29,6 +29,8 @@ photos_official:
     alt: "Large-leaved plants and woven baskets on the walls in the Göz Balık dining room"
     caption: "Plants and woven baskets in the dining room"
 photo_source: "https://gozbalik.com/"
+vibes: ["fish", "meyhane", "special"]
+vibe_line: "Fish by the kilo and a long seafood meze list."
 ---
 Göz Balık calls itself a seafood restaurant in Lara, and its address, Lara Caddesi 113/A, sits in Şirinyalı, Muratpaşa. The story on its home page is about looking after the fish rather than simply cooking it, with produce chosen fresh each day and music in the background. The site carries a 2026 copyright and a long priced menu in Turkish.
 

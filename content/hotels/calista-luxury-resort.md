@@ -35,17 +35,18 @@ faq:
   - q: "Is room service free at Calista?"
     a: "Food around the clock is included for VIP-concept rooms and villas, but costs extra in standard room categories, so check which group your room falls into."
 photos_official:
-  - src: "/images/uploads/venue-calista-luxury-resort-p01.webp"
-  - src: "/images/uploads/venue-calista-luxury-resort-p02.webp"
-  - src: "/images/uploads/venue-calista-luxury-resort-r01.jpg"
-    source: "https://www.calista.com.tr/en"
-  - src: "https://www.calista.com.tr/media/2fvjxbvf/calista-luxury-resort-villa-leo-galeri4.jpg"
   - src: "/images/uploads/venue-calista-luxury-resort-r02.jpg"
     alt: "A curved two-storey villa with glass walls and balconies lit at dusk, beside a lit swimming pool with sunloungers and white umbrellas under trees."
     caption: "Villa Leo at dusk"
     credit: "calista.com.tr"
     source: "https://www.calista.com.tr/en"
+  - src: "/images/uploads/venue-calista-luxury-resort-p01.webp"
+  - src: "/images/uploads/venue-calista-luxury-resort-p02.webp"
+  - src: "/images/uploads/venue-calista-luxury-resort-r01.jpg"
+    source: "https://www.calista.com.tr/en"
+  - src: "https://www.calista.com.tr/media/2fvjxbvf/calista-luxury-resort-villa-leo-galeri4.jpg"
 photo_source: "https://www.calista.com.tr/en"
+vibes: ["lux", "nature", "kids", "winter"]
 ---
 Calista Luxury Resort sits in pine forest on the Belek coast, and its website names no wider hotel group behind it. It runs on what it calls an Ultra All-Inclusive concept, with a separate VIP level for suites and villas. We read the resort's official English pages on 21 December 2026.
 

@@ -39,6 +39,11 @@ faq:
   - q: "Is there a heated pool at Trendy Aspendos Beach?"
     a: "There is an indoor pool, and the Turkish pool page mentions heated pools without saying which. Ask which pools are heated on your dates."
 photos_official:
+  - src: "/images/uploads/venue-trendy-aspendos-beach-r01.jpg"
+    alt: "Elevated view of the white hotel with red roofs above a large pool with a columned fountain, a footbridge, rows of parasols and palms leading to the sea"
+    caption: "The main pool and hotel"
+    credit: "trendy.com.tr"
+    source: "https://trendy.com.tr/en/trendy-aspendos-beach/"
   - src: "/images/uploads/venue-trendy-aspendos-beach-p01.webp"
   - src: "/images/uploads/venue-trendy-aspendos-beach-p02.webp"
   - src: "/images/uploads/venue-trendy-aspendos-beach-g02.webp"
@@ -51,12 +56,8 @@ photos_official:
     caption: "Trendy Aspendos Beach"
     credit: "trendy.com.tr"
     source: "https://trendy.com.tr/en/trendy-aspendos-beach/"
-  - src: "/images/uploads/venue-trendy-aspendos-beach-r01.jpg"
-    alt: "Elevated view of the white hotel with red roofs above a large pool with a columned fountain, a footbridge, rows of parasols and palms leading to the sea"
-    caption: "The main pool and hotel"
-    credit: "trendy.com.tr"
-    source: "https://trendy.com.tr/en/trendy-aspendos-beach/"
 photo_source: "https://trendy.com.tr/en/trendy-aspendos-beach/"
+vibes: ["kids", "fun"]
 ---
 Trendy Aspendos Beach is the Trendy Hotels family resort in Gündoğdu, in the Manavgat and Side area of Antalya province. It works on an all-inclusive plan built around open-buffet restaurants, with two aquaparks and a private sandy beach in front of the hotel. We read the hotel's official English and Turkish pages, and its individual room pages, on 21 December 2026.
 

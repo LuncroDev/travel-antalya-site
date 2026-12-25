@@ -56,6 +56,7 @@ photos_official:
     credit: "bayouacanthus.com"
     source: "https://bayouacanthus.com/"
 photo_source: "https://barutacanthuscennet.com/en"
+vibes: ["beach", "spa", "kids"]
 ---
 BAYOU Acanthus is a beachfront resort on the edge of Side, run under the BAYOU Luxury Resorts & Villas brand of Barut Hotels Group. The old Barut Acanthus Cennet website now redirects to BAYOU Acanthus, which is why this page sits at its old address. The hotel sells its stays under BAYOU Seamless Inclusive, the group's own all-inclusive package. We read the hotel's official English and Turkish pages, and the BAYOU and Barut Hotels Group sites, on 21 December 2026.
 

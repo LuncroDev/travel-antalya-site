@@ -42,6 +42,7 @@ photos_official:
   - src: "https://framerusercontent.com/images/l91JrFasdcfOy7ib5sB1vtCBxtg.webp?width=1920&height=1610"
   - src: "https://framerusercontent.com/images/QlTESINViUTxXeOeBzX79Ev11A.webp?width=2560&height=1600"
 photo_source: "https://www.mardanpalace.com/"
+vibes: ["lux", "spa", "beach"]
 ---
 Mardan Palace is a palace-style resort on the Kundu coast, east of Antalya, sold on what it calls a Palace All Inclusive plan. Its website doesn't name an operating group. We read the hotel's official English pages on mardanpalace.com on 21 December 2026.
 

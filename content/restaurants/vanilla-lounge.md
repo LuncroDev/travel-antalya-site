@@ -21,10 +21,12 @@ michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (c
 seo_title: "Vanilla Restaurant Kaleiçi, Antalya: Hours & Booking"
 seo_description: "Vanilla in Kaleiçi, Antalya: a candlelit stone-house restaurant since 2007 for Mediterranean, Thai and grilled dishes. Opening hours and how to book."
 photos_official:
-  - src: "https://vanillaantalya.com/uploads/0a6f745227bb5c5f.webp"
   - src: "/images/uploads/venue-vanilla-lounge-r01.jpg"
     source: "https://vanillaantalya.com/"
+  - src: "https://vanillaantalya.com/uploads/0a6f745227bb5c5f.webp"
 photo_source: "https://vanillaantalya.com/"
+vibes: ["datenight", "world"]
+vibe_line: "Candlelight, Thai plates and a wood-fired grill."
 ---
 Vanilla is the old-town place to go when you've had your fill of kebab and meze. It opened in 2007 on Hesapçı Sokak, the long lane that runs down through [Kaleiçi](/things-to-do/kaleici-old-town/), and its kitchen mixes Mediterranean and Turkish cooking with Thai dishes and grills. We read Vanilla's about, menu, gallery and booking pages on 11 December 2026.
 

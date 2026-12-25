@@ -17,19 +17,20 @@ seo_title: "TUI BLUE Belek: Adults-Only, Beach and Spa"
 seo_description: "TUI BLUE Belek on Boğazkent beach: an adults-only (16+) hotel with 230 rooms, swim-up rooms, indoor and outdoor pools and a 2,000 m² spa."
 booking_note: "You can book this hotel with breakfast only or all-inclusive, so check which board your price covers. The page gives no season dates and doesn't say whether the pools are heated."
 photos_official:
+  - src: "/images/uploads/venue-tui-blue-belek-3.jpg"
+    alt: "A shaded restaurant terrace with chairs and tables at the edge of a blue chequered pool, with the white hotel building behind"
+    caption: "A terrace beside the outdoor pool"
   - src: "/images/uploads/venue-tui-blue-belek-1.jpg"
     alt: "Aerial view of a large curving pool with white pavilions beside the hotel blocks, a strip of trees, a beach with rows of parasols and a square pier in turquoise water"
     caption: "The hotel, pool and beach from above"
   - src: "/images/uploads/venue-tui-blue-belek-2.jpg"
     alt: "Looking straight down on a wooden pier with a square deck of white parasols, beside a beach lined with straw parasols"
     caption: "The pier and beach"
-  - src: "/images/uploads/venue-tui-blue-belek-3.jpg"
-    alt: "A shaded restaurant terrace with chairs and tables at the edge of a blue chequered pool, with the white hotel building behind"
-    caption: "A terrace beside the outdoor pool"
   - src: "/images/uploads/venue-tui-blue-belek-4.jpg"
     alt: "An indoor pool with blue chequered tiles under a glazed roof, lined with white loungers and rolled blue towels"
     caption: "The indoor pool"
 photo_source: "https://www.tui-blue.com/en/en/hotels/tui-blue-belek/"
+vibes: ["adults", "beach", "spa"]
 ---
 TUI BLUE Belek is an adults-only hotel right on the beach at Boğazkent, the quieter eastern end of the Belek coast. The minimum age is 16. On 7 December 2026 we read its page on the TUI BLUE website (footer © 2026). The contact email is a Sherwood Hotels address, so TUI appears to run it with that Turkish group.
 

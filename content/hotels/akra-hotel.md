@@ -40,6 +40,7 @@ photos_official:
     credit: "akrahotels.com"
     source: "https://www.akrahotels.com/en/hotels/akra-antalya/contact/"
 photo_source: "https://www.akrahotels.com/en/hotels/akra-antalya/"
+vibes: ["city", "winter", "spa", "views"]
 ---
 Akra Antalya is a large city hotel on Lara Caddesi in Şirinyalı, east of the old town, with its own lift down to a platform beach on the sea. It opened in 2014 as Akra Barut and left the Barut group in 2023. We read Akra's own pages on 20 December 2026, several of them as stored copies from November and December. We have not stayed here.
 

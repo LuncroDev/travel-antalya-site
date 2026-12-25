@@ -61,6 +61,7 @@ photos_official:
     credit: "amara-dolce-vita-luxury-tekirova.flagman.travel"
     source: "https://amara-dolce-vita-luxury-tekirova.flagman.travel/upload/resize_cache/iblock/f14/800_600_1a1fde8d5e7dcaa11be442336c9d37f5e/f14210a18bfccd0968c987d00df457b6.jpg"
 photo_source: "https://www.nirvanahotels.com.tr/oteller/nirvana-dolce-vita/galeri"
+vibes: ["lux", "beach", "kids", "nature"]
 ---
 Nirvana Dolce Vita is one of the three Nirvana Hotels resorts on the Antalya coast, part of the Kilit Hospitality Group. It sits in Tekirova, at the southern end of the Kemer resort strip, and runs on an ultra all-inclusive plan. We read the hotel's official Turkish and English pages on 21 December 2026.
 

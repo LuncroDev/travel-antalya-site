@@ -38,6 +38,7 @@ photos_official:
     alt: "A hotel room with a double bed and a single bed in brown and white linen, a padded headboard wall, a wall-mounted TV and a desk by the curtained balcony door"
     caption: "A Deluxe Room"
 photo_source: "https://www.swandorhotels.com/swandor-topkapi-palace/home"
+vibes: ["fun", "kids", "nature"]
 ---
 Swandor Topkapı Palace is a large themed resort in Kundu, the hotel strip east of Lara. Its look borrows from Istanbul's Topkapı Palace and the age of Süleyman the Magnificent, and it sells an Ultra All Inclusive concept. We read the hotel's pages on the Swandor Hotels & Resorts website on 2 December 2026. The footer reads © 2026 Swandor Group.
 

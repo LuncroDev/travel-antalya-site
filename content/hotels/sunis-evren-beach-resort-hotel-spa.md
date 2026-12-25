@@ -39,6 +39,7 @@ photos_official:
   - src: "/images/uploads/venue-sunis-evren-beach-resort-hotel-spa-r01.jpg"
     source: "https://evrenbeachresort.com/"
 photo_source: "https://evrenbeachresort.com/"
+vibes: ["spa"]
 ---
 Sunis Evren Beach Resort Hotel & Spa is the newest of the Sunis Hotels resorts, set in Evrenseki in the Manavgat district rather than in Kumköy, where its sister hotel stands. Sunis pitches it at both families and travellers wanting a more upmarket stay. Its official website is short on detail and does not say which board plan it runs, so this guide sticks to what is published and flags the rest. We read the hotel's official Turkish pages and the Sunis group pages on 21 December 2026.
 

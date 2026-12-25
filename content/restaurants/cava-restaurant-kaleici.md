@@ -40,6 +40,8 @@ photos_official:
     credit: "casasurantalya.com"
     source: "https://casasurantalya.com/cava-restaurant/"
 photo_source: "https://casasurantalya.com/cava-restaurant/"
+vibes: ["garden", "datenight", "breakfast", "special"]
+vibe_line: "A garden table beside the old city walls."
 ---
 Cava is the restaurant of [Casa Sur](/hotels/casa-sur-antalya/), a boutique hotel in [Kaleiçi](/things-to-do/kaleici-old-town/), and you don't have to stay there to eat. Its garden runs along the old city walls. The 2027 MICHELIN Guide Türkiye lists it among Antalya's 14 selected restaurants, without a star or Bib Gourmand, and files it under modern cuisine at the ₺₺₺ price level. We read the restaurant's page on Casa Sur's website, its MICHELIN page (a stored copy from 19 December 2026) and MICHELIN's Antalya list on 25 December 2026. We have not eaten here.
 

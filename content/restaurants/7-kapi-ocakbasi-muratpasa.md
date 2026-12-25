@@ -21,12 +21,12 @@ seo_description: "7 Kapı Ocakbaşı in Haşim İşcan, a walk from Kaleiçi: 22
 booking_note: "Reserve by WhatsApp or phone on +90 533 580 07 62. The menu PDF is in Turkish, carries no date, and its grill prices do not line up cleanly with the dish names, so confirm prices as you order."
 michelin_note: "Bib Gourmand in the 2027 MICHELIN Guide Türkiye (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-1.jpg"
-    alt: "A dining room with white tablecloths, wooden chairs and booths, decorative plates on cream walls and a slatted roof with lights"
-    caption: "The dining room"
   - src: "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-2.jpg"
     alt: "Oval plates of meze and dips beside an Adana kebab on flatbread and glasses of water on a white tablecloth"
     caption: "Meze and an Adana kebab"
+  - src: "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-1.jpg"
+    alt: "A dining room with white tablecloths, wooden chairs and booths, decorative plates on cream walls and a slatted roof with lights"
+    caption: "The dining room"
   - src: "/images/uploads/venue-7-kapi-ocakbasi-muratpasa-3.jpg"
     alt: "Minced-meat kebabs on flat skewers cooking over glowing charcoal, with smoke rising"
     caption: "Kebabs on the charcoal grill"
@@ -34,6 +34,8 @@ photos_official:
     alt: "A wooden platter with a long bone, cubes of grilled meat, lamb chops and an Adana kebab, beside lavash bread"
     caption: "A mixed grill platter"
 photo_source: "https://7kapiocakbasi.com/"
+vibes: ["grill", "meyhane"]
+vibe_line: "Twenty-two cold meze, then Adana straight off the coals."
 ---
 7 Kapı Ocakbaşı is a charcoal-grill restaurant in Haşim İşcan, a central Muratpaşa neighbourhood that its story page places within walking distance of Kaleiçi. We read its official website and menu PDF on 1 December 2026. The footer reads © 2026, and the menu and photos sit in a September 2026 upload folder. The site names no founder and gives no opening year.
 

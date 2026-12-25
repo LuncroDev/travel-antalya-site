@@ -47,6 +47,8 @@ photos_official:
     credit: "yandex.com.tr"
     source: "https://yandex.com.tr/maps/org/lara_balik/1228145546/"
 photo_source: "https://larabalik.com/"
+vibes: ["fish", "sunset"]
+vibe_line: "Close to a hundred meze above the cliffs and the bay."
 ---
 Lara Balık Işıklar is a fish-and-meze restaurant whose name points to Lara but whose address is Tevfik Işık Caddesi in Gençlik, Muratpaşa. The kitchen is built on seasonal fish and close to a hundred meze. Oggusto, the Turkish food magazine, calls it Antalya's biggest fish restaurant and praises its views of the cliffs and the bay. We read the brand's site, its Gault&Millau profile and two Oggusto reports on 18 December 2026; the home page came to us as a copy saved on 17 December.
 

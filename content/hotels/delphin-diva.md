@@ -58,6 +58,7 @@ photos_official:
     credit: "dynamic-media-cdn.tripadvisor.com"
     source: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/73/e8/30/caption.jpg?h=1200&s=1&w=1200"
 photo_source: "https://www.delphinhotel.com/en/delphin-diva"
+vibes: ["kids", "fun"]
 ---
 Delphin Diva belongs to Delphin Hotels & Resorts and sits on the beach at Kemerağzı, in the Aksu district of the Lara coast. With 481 rooms on 28,000 m², it is the smallest of the group's four Lara hotels, and it runs ultra all-inclusive in the summer season. We read the hotel's official English pages and the group's FAQ on 21 December 2026.
 

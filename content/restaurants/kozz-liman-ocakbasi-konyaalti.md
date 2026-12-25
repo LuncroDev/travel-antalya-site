@@ -35,6 +35,8 @@ photos_official:
     caption: "Közz Liman Ocakbaşı & Meze"
     alt: "Közz Liman Ocakbaşı & Meze"
 photo_source: "https://kozzliman.com/"
+vibes: ["grill", "meyhane"]
+vibe_line: "Adana, hibeş and atom in the harbour quarter."
 ---
 Közz Liman is an ocakbaşı, a grill house where meat cooks over charcoal, run with a meyhane's love of meze and rakı. Its site places it in Liman Mahallesi, Konyaaltı (liman means harbour), carries a 2026 copyright and has a full priced menu in Turkish, English and Russian.
 

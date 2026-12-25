@@ -37,6 +37,7 @@ photos_official:
     alt: "A room with a double bed, blue cushions, a desk, a mirror, a turquoise armchair and a curtained balcony door"
     caption: "A Standard Room"
 photo_source: "https://numabay.com/swimming-pools-beach/"
+vibes: ["beach", "fun"]
 ---
 Numa Bay Exclusive is a five-star, ultra all-inclusive hotel in Türkler, on the resort coast west of Alanya. It belongs to the small Numa Hotels group, which also runs two other hotels in Alanya and one near Side. We read its website on 8 December 2026; the footer says 2024–2026.
 

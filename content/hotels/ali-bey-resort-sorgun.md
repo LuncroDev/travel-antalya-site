@@ -77,6 +77,7 @@ photos_official:
     credit: "alibey-resort.side-hotels.com"
     source: "https://alibey-resort.side-hotels.com/data/Pics/OriginalPhoto/17468/1746853/1746853321/pic-ali-bey-resort-sorgun-side-40.JPEG"
 photo_source: "https://www.alibey.com/en/resort"
+vibes: ["sport", "nature", "kids", "fun"]
 ---
 Ali Bey Resort Sorgun is the Sorgun hotel of Ali Bey Hotels & Resorts, a small group whose other two properties are in Kızılağaç, Manavgat. The resort is on the coast at Sorgun, which the group lists under Side, and sells itself on a family concept. Ali Bey does not name a board basis on its website, saying only that breakfast and dinner are open buffets with à la carte dinners in the evening. We read the hotel's official English and Turkish pages on 21 December 2026.
 

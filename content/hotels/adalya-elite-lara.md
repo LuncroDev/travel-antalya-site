@@ -34,6 +34,7 @@ photos_official:
     alt: "A marble-floored corridor with black and white chequered tiles, twisted white columns and oversized white sculpted heads, with an adults-only sign on the left"
     caption: "A sculpture-lined corridor inside the hotel"
 photo_source: "https://www.adalyahotels.com/en/our-hotels/adalya-elite-lara/"
+vibes: ["kids", "winter", "beach"]
 ---
 Adalya Elite Lara is a large ultra all-inclusive resort at the Kundu end of Antalya's Lara coast, opened in 2016. It is close to the airport, has its own sand-and-pebble beach with a pier, and keeps several pools heated through the winter. We read the hotel's official pages and its English fact sheet on 28 November 2026; the website footer reads © 2026.
 

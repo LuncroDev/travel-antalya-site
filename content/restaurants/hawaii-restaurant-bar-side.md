@@ -22,12 +22,12 @@ seo_description: "Hawaii Restaurant & Bar on 512. Sokak, Side: steaks, kebabs, c
 booking_note: "Book by WhatsApp on +90 533 930 12 83, by phone or with the site's form, which asks for your hotel if you want the free pick-up. The happy-hour times differ between pages, so ask."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-hawaii-restaurant-bar-side-1.jpg"
-    alt: "A white platter of grilled meats with lamb chops, köfte, chicken, chips, rice and orange slices, with a Hawaii Restaurant Cafe & Bar menu held up behind it"
-    caption: "A mixed grill platter"
   - src: "/images/uploads/venue-hawaii-restaurant-bar-side-2.jpg"
     alt: "A large grilled steak on the bone on a wooden board with asparagus, tomato and orange, with chips, rice and two dips behind"
     caption: "A steak from the grill menu"
+  - src: "/images/uploads/venue-hawaii-restaurant-bar-side-1.jpg"
+    alt: "A white platter of grilled meats with lamb chops, köfte, chicken, chips, rice and orange slices, with a Hawaii Restaurant Cafe & Bar menu held up behind it"
+    caption: "A mixed grill platter"
   - src: "/images/uploads/venue-hawaii-restaurant-bar-side-4.jpg"
     alt: "An indoor room with an air-hockey table, a fenced children's play corner with plastic play houses and coloured disco lights on a tiled floor"
     caption: "The children's play corner and games area"
@@ -42,6 +42,8 @@ photos_official:
     credit: "hawaiirestaurantbar.com"
     source: "https://hawaiirestaurantbar.com/"
 photo_source: "https://hawaiirestaurantbar.com/"
+vibes: ["music", "bars", "family", "grill"]
+vibe_line: "Steaks, nightly karaoke and a kids’ play area."
 ---
 Hawaii Restaurant & Bar is a restaurant, sports bar and karaoke venue in Side, on 512. Sokak in Manavgat district. We read its official website on 2 December 2026. The footer reads © 2026, and the blog carries posts dated July and November 2026. The site says it has served guests since 2000, and its blog places it in Side's old town.
 

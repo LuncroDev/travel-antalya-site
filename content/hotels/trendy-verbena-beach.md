@@ -33,15 +33,15 @@ faq:
   - q: "What ages does the Verbena kids' club take?"
     a: "Trendy Hotels lists the Alcedo Kids Club for ages 4 to 12 at Trendy Verbena Beach. Opening hours are not published."
 photos_official:
-  - src: "/images/uploads/venue-trendy-verbena-beach-p01.webp"
-  - src: "/images/uploads/venue-trendy-verbena-beach-p02.webp"
-  - src: "https://trendy.com.tr/wp-content/uploads/2023/04/trendy-verbena-family-room-bunkbed-1-scaled-1-2048x878.webp"
-  - src: "https://trendy.com.tr/wp-content/uploads/2023/04/trendy-verbena-family-room-2-scaled-1-2048x878.webp"
   - src: "/images/uploads/venue-trendy-verbena-beach-r01.jpg"
     alt: "Aerial view of the main hotel building with a curved roof, several blue pools, palm trees and rows of blue parasols under a bright sky."
     caption: "Pools and main building"
     credit: "trendy.com.tr"
     source: "https://trendy.com.tr/en/trendy-verbena-beach/"
+  - src: "/images/uploads/venue-trendy-verbena-beach-p01.webp"
+  - src: "/images/uploads/venue-trendy-verbena-beach-p02.webp"
+  - src: "https://trendy.com.tr/wp-content/uploads/2023/04/trendy-verbena-family-room-bunkbed-1-scaled-1-2048x878.webp"
+  - src: "https://trendy.com.tr/wp-content/uploads/2023/04/trendy-verbena-family-room-2-scaled-1-2048x878.webp"
   - src: "/images/uploads/venue-trendy-verbena-beach-r02.jpg"
     alt: "Elevated view at dusk of a long white hotel building with a curved brown roof, pools, sunbeds and landscaped gardens in the foreground."
     caption: "The hotel at dusk"
@@ -53,6 +53,7 @@ photos_official:
     credit: "trendy.com.tr"
     source: "https://trendy.com.tr/en/trendy-verbena-beach/"
 photo_source: "https://trendy.com.tr/en/trendy-verbena-beach/"
+vibes: ["kids"]
 ---
 Trendy Verbena Beach is a Trendy Hotels family resort in Evrenseki, Manavgat, set on what the hotel calls the Side promenade. It runs on an ultra all-inclusive plan, with a private sandy beach in front of the hotel and a kids' club for 4 to 12 year olds. We read the hotel's official English and Turkish pages, and its room pages, on 21 December 2026.
 

@@ -41,6 +41,7 @@ photos_official:
   - src: "https://www.palomahotels.com/Content/imgUpload/image-27-12-2024-16-39-19palomasencia_discover_1.jpg"
   - src: "https://www.palomahotels.com/Content/imgUpload/image-30-12-2024-14-44-41palomasencia_discover_2.jpg"
 photo_source: "https://www.palomahotels.com/en/paloma-sencia"
+vibes: ["kids", "winter"]
 ---
 Paloma Sencia is the newest member of the Paloma Hotels family, whose Antalya resorts sit in Side and Belek. The group bills it as ultra luxurious all inclusive and as a year-round resort aimed at adults and young families. We read the hotel's official English, Turkish and German pages on 21 December 2026.
 

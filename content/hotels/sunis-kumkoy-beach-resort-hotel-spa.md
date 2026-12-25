@@ -45,6 +45,7 @@ photos_official:
     credit: "kumkoybeachresort.com"
     source: "https://www.kumkoybeachresort.com/"
 photo_source: "https://www.kumkoybeachresort.com/"
+vibes: ["fun", "kids"]
 ---
 Sunis Kumköy Beach Resort Hotel & Spa belongs to Sunis Hotels, the Antalya group that also runs Hotel SU in Antalya city and Sunis Evren Beach in Evrenseki. It sits on the coast road in Kumköy, west of Side, and presents itself as a five-star resort. Unusually, its own pages never name the board plan, so treat "all inclusive" as something to confirm rather than assume. We read the hotel's official Turkish pages and the Sunis group pages on 21 December 2026.
 

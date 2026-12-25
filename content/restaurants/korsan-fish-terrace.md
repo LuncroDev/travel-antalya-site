@@ -39,6 +39,8 @@ photos_official:
     caption: "Korsan Fish Terrace"
     alt: "Korsan Fish Terrace"
 photo_source: "https://www.korsankalkan.com/en/korsan-fish-terrace/"
+vibes: ["sunset", "fish", "datenight"]
+vibe_line: "A rooftop with nothing between you and the bay."
 ---
 Korsan Fish Terrace is the rooftop restaurant above Korsan Meze in Kalkan, looking out over the bay and the town beach. The kitchen cooks Mediterranean-style fish, served off the bone, with a short meat list too. We read the restaurant's own website and its 2026 menus on 15 December 2026.
 

@@ -21,17 +21,19 @@ seo_description: "Halis Erzurum Cağ Kebap in Uncalı, Konyaaltı: wood-fired la
 booking_note: "Neither Halis nor MICHELIN prints prices or a menu. Call +90 242 425 25 25 to check the price per skewer and whether you need to book for a group."
 michelin_note: "Bib Gourmand in the 2027 MICHELIN Guide Türkiye (checked 23 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-halis-erzurum-cag-kebap-konyaalti-1.jpg"
-    alt: "The Uncalı branch of Halis: a corner restaurant with a glass-walled terrace, wood-framed windows and an 'Erzurum Cağ Kebabı' sign above the door."
-    caption: "The Uncalı branch from the street"
-    credit: "haliserzurumcagkebap.com"
-    source: "https://haliserzurumcagkebap.com/tr/subeler"
   - src: "/images/uploads/venue-halis-erzurum-cag-kebap-konyaalti-2.jpg"
     alt: "A thick cylinder of seasoned lamb turning on a horizontal spit in front of glowing wood embers."
     caption: "Cağ kebabı on the horizontal spit over the wood fire"
     credit: "haliserzurumcagkebap.com"
     source: "https://haliserzurumcagkebap.com/tr/subeler"
+  - src: "/images/uploads/venue-halis-erzurum-cag-kebap-konyaalti-1.jpg"
+    alt: "The Uncalı branch of Halis: a corner restaurant with a glass-walled terrace, wood-framed windows and an 'Erzurum Cağ Kebabı' sign above the door."
+    caption: "The Uncalı branch from the street"
+    credit: "haliserzurumcagkebap.com"
+    source: "https://haliserzurumcagkebap.com/tr/subeler"
 photo_source: "https://haliserzurumcagkebap.com/tr/subeler"
+vibes: ["grill", "local"]
+vibe_line: "Wood-fired lamb on skewers until you say stop."
 ---
 Halis Erzurum Cağ Kebap serves one dish, and serves it well: **cağ kebabı**, the lamb kebab of Oltu in Erzurum province, cooked over wood on a horizontal spit. The restaurant says it has been in Antalya since 2008. Its main branch is in Uncalı, a residential part of [Konyaaltı](/destinations/konyaalti/), and it holds a **Bib Gourmand** in the 2027 MICHELIN Guide Türkiye. We read the restaurant's own pages and its MICHELIN page on 23 December 2026. We have not eaten here.
 

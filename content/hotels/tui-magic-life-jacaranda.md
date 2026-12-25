@@ -30,6 +30,7 @@ photos_official:
     alt: "Overhead view of the aqua park: a lane pool with blue and orange water slides, parasols and palms"
     caption: "The aqua park, open April to October"
 photo_source: "https://www.magiclife.com/en/en/resort-holiday/turkey/jacaranda/resort-details/"
+vibes: ["sport", "winter", "beach"]
 ---
 TUI MAGIC LIFE Jacaranda is an all-inclusive club resort on the coast east of Side, close to the village of Çolaklı. Unlike most clubs on this stretch, it stays open through the winter: TUI lists a winter season from **8 November 2026 to 1 May 2027**, then a summer season from 1 May to 7 November 2027. It suits families and couples who want a sandy beach, lots of included sport and a winter break without a closed hotel around them. The page we used carries a 2026 TUI MAGIC LIFE footer.
 

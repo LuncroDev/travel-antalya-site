@@ -26,6 +26,9 @@ seo_title: "SeaLife Family Resort Konyaaltı: Pools, Kids"
 seo_description: "SeaLife Family Resort Hotel on Konyaaltı's seafront: about 240 rooms, a heated indoor pool, a slide pool and a kids' club, 20 km from the airport."
 booking_note: "The site never names the board basis, and it gives 239 and 240 rooms on the same page. Ask what your rate includes before you pay."
 photos_official:
+  - src: "/images/uploads/venue-sealife-family-resort-konyaalti-4.jpg"
+    alt: "Balcony with a table and chairs looking over Konyaaltı beach and the sea"
+    caption: "A sea-view balcony"
   - src: "/images/uploads/venue-sealife-family-resort-konyaalti-1.jpg"
     alt: "Aerial view of the SeaLife Family Resort Hotel on Konyaaltı's seafront, with the beach and mountains behind"
     caption: "The hotel on Konyaaltı's seafront"
@@ -35,10 +38,8 @@ photos_official:
   - src: "/images/uploads/venue-sealife-family-resort-konyaalti-3.jpg"
     alt: "Indoor pool with dolphin murals and blue loungers at SeaLife Family Resort Hotel"
     caption: "The heated indoor pool"
-  - src: "/images/uploads/venue-sealife-family-resort-konyaalti-4.jpg"
-    alt: "Balcony with a table and chairs looking over Konyaaltı beach and the sea"
-    caption: "A sea-view balcony"
 photo_source: "https://www.sealifehotel.com/en/gallery"
+vibes: ["kids", "city", "winter"]
 ---
 SeaLife Family Resort Hotel is a five-star family hotel in Konyaaltı, Antalya's long western beach. It sits on GMK Bulvarı in the Gürsu neighbourhood. On 15 November 2026 its offers page listed early-booking discounts for stays from 14 November 2026 to 31 October 2027, so it takes winter bookings, although the site never says it is open all year. The site's header lists [Porto Bello](/hotels/porto-bello-hotel-resort-spa-konyaalti/) among its group's hotels.
 

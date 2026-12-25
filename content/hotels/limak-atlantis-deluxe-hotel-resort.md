@@ -56,6 +56,7 @@ photos_official:
     credit: "limakhotels.com"
     source: "https://www.limakhotels.com/atlantis"
 photo_source: "https://www.limakhotels.com/atlantis"
+vibes: ["fun", "kids", "nature"]
 ---
 Limak Atlantis Deluxe Hotel & Resort is the newest of Limak Hotels' resorts in Belek, in the Serik district east of Antalya. Limak calls it an all-inclusive family resort, and its spa page uses the phrase ultra all-inclusive. We read the hotel's official English pages and the Limak group's page on the hotel on 21 December 2026.
 

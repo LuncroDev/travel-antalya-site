@@ -33,6 +33,7 @@ photos_official:
     credit: "clubmed.us"
     source: "https://www.clubmed.us/r/palmiye/y"
 photo_source: "https://www.clubmed.us/r/palmiye/y"
+vibes: ["sport", "nature"]
 ---
 Club Med Palmiye is a large all-inclusive resort on the coast of Kemer, south-west of Antalya. Club Med's Turkish page places it in Kemer, and the English page describes a long, pearl-grey beach with the Taurus Mountains rising behind it. It is built for active holidays: most sport is included, and there are kids' clubs for every age from babies to teenagers.
 

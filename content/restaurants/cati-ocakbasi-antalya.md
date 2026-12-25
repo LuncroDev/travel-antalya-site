@@ -29,6 +29,8 @@ photos_official:
     alt: "A waiter serving a kebab plate at Çatı Ocakbaşı"
     caption: "A kebab plate at the table"
 photo_source: "https://catiocakbasiantalya.com/en/galeri"
+vibes: ["grill", "meyhane", "sunset"]
+vibe_line: "Ninety cold meze, charcoal kebabs and a sea view."
 ---
 Çatı means "roof", and Çatı Ocakbaşı's slogan plays on it: let's meet under the same roof. It is an ocakbaşı, a grill house where kebabs cook over charcoal, in Şirinyalı, Muratpaşa. The site promises traditional dishes with modern touches, carries a 2026 copyright and has a very long priced menu in Turkish.
 

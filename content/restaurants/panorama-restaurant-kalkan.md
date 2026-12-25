@@ -19,12 +19,12 @@ seo_description: "Panorama in Kalkan's old town, moved from Kaş: a view terrace
 booking_note: "The official site gives no street address, hours or prices, and takes bookings only by WhatsApp (+90 533 466 81 05). Message before a winter visit and ask for the priced menu."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-panorama-restaurant-kalkan-1.jpg"
-    alt: "A rooftop terrace with wooden tables, upholstered chairs and wicker lampshades strung on wires, looking out over a bay with islands in late-afternoon light"
-    caption: "The terrace by day"
   - src: "/images/uploads/venue-panorama-restaurant-kalkan-2.jpg"
     alt: "The terrace at sunset under glowing wicker lamps, with diners at wooden tables, a stone wall with lit arches and a hillside of white houses behind"
     caption: "The terrace in the evening"
+  - src: "/images/uploads/venue-panorama-restaurant-kalkan-1.jpg"
+    alt: "A rooftop terrace with wooden tables, upholstered chairs and wicker lampshades strung on wires, looking out over a bay with islands in late-afternoon light"
+    caption: "The terrace by day"
   - src: "/images/uploads/venue-panorama-restaurant-kalkan-3.jpg"
     alt: "Two orange armchairs and a white pouffe in front of a wall mural of a large orange octopus on a deep blue background"
     caption: "The octopus mural indoors"
@@ -32,6 +32,8 @@ photos_official:
     alt: "A fillet steak topped with grilled king prawns and a sprig of rosemary, with sauce being poured over it and carrots and broccoli on a coral plate"
     caption: "Fillet with jumbo prawns"
 photo_source: "https://panoramakalkan.com/"
+vibes: ["sunset", "grill"]
+vibe_line: "An old-town terrace with a wide Kalkan view."
 ---
 Panorama is a restaurant, café and bar in Kalkan's old town that started in Kaş about 20 years ago. On 4 December 2026 we read its official website, which has a © 2026 footer and gallery photos uploaded in June and September 2026. The site gives no street address, only "central Kalkan" and a map pin. A Kalkan villa owner's blog, updated in September 2026, places it at **Hasan Altan Caddesi No. 31**, in the building Gironda used to occupy, and says it opened there in spring 2026.
 

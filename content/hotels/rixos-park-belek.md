@@ -37,6 +37,7 @@ photos_official:
 photo_source: "https://all.accor.com/hotel/C1D1/index.en.shtml"
 seo_title: "Rixos Park Belek: All-Inclusive Family Resort"
 seo_description: "Rixos Park Belek: rooms and pool villas, restaurants, heated winter pools, the kids' club, Land of Legends access and the 2026–27 winter offer."
+vibes: ["kids", "winter", "nature"]
 ---
 Rixos Park Belek is an all-inclusive family resort on the Belek seafront. Its big draw is free entry to [The Land of Legends](/things-to-do/the-land-of-legends-theme-park/) theme park, with a daily shuttle. It is not [Rixos Premium Belek](/hotels/rixos-premium-belek/), a separate hotel about 1 km away on Accor's map. We read the Rixos and Accor pages on 17 December 2026, several as stored copies dated 10 to 16 December. Rixos runs two FAQ pages, which differ in places. We have not stayed here.
 

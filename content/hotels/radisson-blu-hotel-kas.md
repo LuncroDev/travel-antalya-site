@@ -22,13 +22,14 @@ seo_title: "Radisson Blu Kaş: Adults-Only, Pool Suites"
 seo_description: "Radisson Blu Hotel, Kaş on the Çukurbağ Peninsula: 50 adults-only rooms and suites, some with private pools, and a free shuttle to a nearby beach."
 booking_note: "Radisson gives the minimum age as both 12 and over 13, and publishes no season dates. Confirm both, and the beach shuttle times, before you book."
 photos_official:
-  - src: "/images/uploads/venue-radisson-blu-hotel-kas-1.avif"
-    alt: "The stone-clad Radisson Blu building in Kaş with balconies, low terraces in front and mountains behind"
-    caption: "The hotel on the Çukurbağ Peninsula"
   - src: "/images/uploads/venue-radisson-blu-hotel-kas-2.avif"
     alt: "An outdoor pool lined with white loungers and parasols in front of the stone hotel building"
     caption: "The outdoor pool"
+  - src: "/images/uploads/venue-radisson-blu-hotel-kas-1.avif"
+    alt: "The stone-clad Radisson Blu building in Kaş with balconies, low terraces in front and mountains behind"
+    caption: "The hotel on the Çukurbağ Peninsula"
 photo_source: "https://www.radissonhotels.com/en-us/hotels/radisson-blu-kas"
+vibes: ["adults", "small"]
 ---
 Radisson Blu Hotel, Kaş is a small, adults-only hotel on the Çukurbağ Peninsula. It has 50 rooms and suites in pastel Mediterranean colours, and several suites come with their own pool. Radisson announced the opening on 7 June 2023, calling it the group's first hotel in the Antalya region. The hotel pages we used carry a "© 2026 Radisson Hotel Group" footer.
 

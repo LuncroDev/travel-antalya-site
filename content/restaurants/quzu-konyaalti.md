@@ -22,6 +22,8 @@ photos_official:
     alt: "Wooden tables laid with red napkins and glasses, a shelf with small sheep ornaments, and palms and the blue sea across the road"
     caption: "Tables facing the sea (cropped)"
 photo_source: "https://quzurestaurantlounge.eatbu.com/?lang=en"
+vibes: ["world", "grill", "sunset", "family"]
+vibe_line: "Azerbaijani kebabs with the sea across the road."
 ---
 QUZU is an Azerbaijani restaurant on Akdeniz Bulvarı, the road that runs behind Konyaaltı Beach. The name means "lamb" in Azerbaijani, which tells you what to order, and there are little sheep on the shelves in case you forget. We read the restaurant's own web page on 9 December 2026.
 

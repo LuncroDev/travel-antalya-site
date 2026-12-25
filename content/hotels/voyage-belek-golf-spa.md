@@ -66,6 +66,7 @@ photos_official:
     credit: "haystravel.co.uk"
     source: "https://www.haystravel.co.uk/mediaLocal/gtah4rt2/image-7-min.jpg"
 photo_source: "https://www.voyagehotel.com/en/voyage-belek-spa"
+vibes: ["golf", "kids", "fun"]
 ---
 Voyage Belek Golf & Spa is a family resort on the Belek shore, in the Serik district, with an aquapark, lagoon pools and a few adults-only corners. We read Voyage's Belek pages and Türkiye's Blue Flag register on 15 December 2026; nothing here comes from Voyage's other hotels.
 

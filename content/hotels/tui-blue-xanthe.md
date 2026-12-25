@@ -16,12 +16,12 @@ seo_title: "TUI BLUE Xanthe Side: Pools, Aqua Park, Kids"
 seo_description: "TUI BLUE Xanthe near Side: 243 rooms renovated in 2025, a fine-sand beach, a heated 50 m pool open all year, an aqua park and kids' clubs for ages 3–17."
 booking_note: "The page gives the beach as 10 m away in one place and 500 m in another, and no 2027 season dates; ask how far the sand is from your block and which pools are open on your dates."
 photos_official:
-  - src: "/images/uploads/venue-tui-blue-xanthe-1.jpg"
-    alt: "A long terracotta-roofed hotel building of four and five storeys above landscaped gardens, with the sea on the horizon"
-    caption: "The main building"
   - src: "/images/uploads/venue-tui-blue-xanthe-2.jpg"
     alt: "Aerial view of a wide sandy beach with rows of parasols and shade structures, palm gardens and a long lane pool in the foreground"
     caption: "The beach and a lane pool"
+  - src: "/images/uploads/venue-tui-blue-xanthe-1.jpg"
+    alt: "A long terracotta-roofed hotel building of four and five storeys above landscaped gardens, with the sea on the horizon"
+    caption: "The main building"
   - src: "/images/uploads/venue-tui-blue-xanthe-3.jpg"
     alt: "A children's aqua park with a spiral slide, a castle-style tower with blue and orange roofs and mosaic-tiled shallow pools"
     caption: "The aqua park"
@@ -29,6 +29,7 @@ photos_official:
     alt: "A bright hotel room with a double bed, a teal armchair at a desk, a round mirror and a glass door to a balcony over trees"
     caption: "A Standard Double Room"
 photo_source: "https://www.tui-blue.com/en/en/hotels/tui-blue-xanthe/"
+vibes: ["winter", "kids", "beach"]
 ---
 TUI BLUE Xanthe is a TUI-branded resort at Evrenseki, on the sandy coast near Kumköy; its postal address reads Side-Kumköy. On 6 December 2026 we read its page on the TUI BLUE website (footer © 2026). The contact email on that page is an Emir Hotels address, so TUI appears to run it with a local partner. It is a different hotel from the adults-only [TUI BLUE Side](/hotels/tui-blue-side/).
 

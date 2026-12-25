@@ -49,6 +49,7 @@ photos_official:
     credit: "akkahotels.com"
     source: "https://www.akkahotels.com/antedon/en"
 photo_source: "https://www.akkahotels.com/antedon/en"
+vibes: ["fun", "kids", "winter", "nature"]
 ---
 AKKA Antedon is AKKA Hotels' five-star resort in Beldibi, Kemer, set on a slope of the Bey Mountains with views over the sea. It runs on what AKKA calls Premium All-Inclusive and stays open all year, with heated pools and an aquapark in winter. We read the hotel's official English pages on 21 December 2026.
 

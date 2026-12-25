@@ -46,6 +46,7 @@ photos_official:
     alt: "A hotel room with a double bed against an upholstered headboard, a desk under a wall-mounted TV and a glass door to a balcony"
     caption: "A Standard Room"
 photo_source: "https://www.dobedanhotels.com/en/hotels/dobedan-beach-resort-comfort-side/beach-pools/"
+vibes: ["beach"]
 ---
 Dobedan Beach Resort Comfort is a beach resort at Çolaklı, in Manavgat district near Side. Thomas Cook lists it as "Ex Brand Alva Donna Beach Resort Comfort", and the old name hasn't quite gone from the hotel's own site: the Royal Suite blurb on the rooms page still promises "Alva comfort". Its sisters are [Dobedan World Palace](/hotels/dobedan-world-palace/) in Kemer and [Dobedan Exclusive Hotel & Spa](/hotels/dobedan-exclusive-hotel-spa/) in Belek. On 5 December 2026 we read the hotel's pages on the group website; the footer reads © 2026.
 

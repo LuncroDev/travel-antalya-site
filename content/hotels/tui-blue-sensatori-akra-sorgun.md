@@ -37,6 +37,7 @@ photos_official:
     alt: "A room with a double bed against a textured plaster wall and a sliding door onto a terrace with loungers beside a pool and pine trees"
     caption: "A Family Sea View Swim Up room"
 photo_source: "https://www.akrahotels.com/en/hotels/akra-sorgun/beach-and-pools/"
+vibes: ["beach", "nature"]
 ---
 TUI BLUE Sensatori Akra Sorgun is a large all-inclusive beach resort at Sorgun, near Side. Akra says it opened in 2013 as Barut Sorgun and joined Akra Hotels in 2023; TUI's page still says "Barut Sorgun" in places. On 4 December 2026 we read the hotel's pages on Akra's website and on TUI BLUE; both footers read © 2026.
 

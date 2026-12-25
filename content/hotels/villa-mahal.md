@@ -37,14 +37,14 @@ booking_note: "Ask how many steps lie between your room, the pool and the beach 
 seo_title: "Villa Mahal, Kalkan: Boutique Hotel on Kalkan Bay"
 seo_description: "Villa Mahal in Kalkan: a B&B boutique hotel on the far shore of Kalkan Bay, with a spring-fed beach club, pool rooms, villas and 2027 rates from €360."
 photos_official:
-  - src: "/images/uploads/venue-villa-mahal-p01.webp"
-  - src: "/images/uploads/venue-villa-mahal-p02.webp"
-  - src: "/images/uploads/venue-villa-mahal-r01.jpg"
-    source: "https://villamahal.com/overview/"
   - src: "/images/uploads/venue-villa-mahal-r02.jpg"
     alt: "Infinity pool at sunset reflecting the sky, with a glass-fronted building and bougainvillea on the left and a hilly headland across the calm sea."
     caption: "The infinity pool at sunset"
     credit: "villamahal.com"
+    source: "https://villamahal.com/overview/"
+  - src: "/images/uploads/venue-villa-mahal-p01.webp"
+  - src: "/images/uploads/venue-villa-mahal-p02.webp"
+  - src: "/images/uploads/venue-villa-mahal-r01.jpg"
     source: "https://villamahal.com/overview/"
   - src: "/images/uploads/venue-villa-mahal-r03.jpg"
     alt: "Overhead view of a wooden sea deck on a rocky shore with white parasols, sunloungers and a thatched shade, above clear turquoise water."
@@ -52,6 +52,7 @@ photos_official:
     credit: "villamahal.com"
     source: "https://villamahal.com/overview/"
 photo_source: "https://villamahal.com/overview/"
+vibes: ["small", "views", "lux"]
 ---
 Villa Mahal is a small, white-walled boutique hotel on a pine-covered slope on the far shore of Kalkan Bay, designed by İpek Tolbaş. We read Villa Mahal's own pages, including its 2027 rate tables, on 15 December 2026.
 

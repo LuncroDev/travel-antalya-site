@@ -37,6 +37,7 @@ photos_official:
     alt: "Sunbeds, umbrellas and cabanas on the seafront deck at Lures Hotel"
     caption: "The private beach deck"
 photo_source: "https://lureshotel.com/en"
+vibes: ["adults", "small", "lux", "views"]
 ---
 Lures Hotel is an adults-only boutique hotel in Kalkan, on Kalamar Bay, in the Kaş district. Guests must be 16 or over, and stays are bed and breakfast. The site's footer carries a 2026 date, and the rooms, dining and spa pages were all live when we checked on 14 November 2026.
 

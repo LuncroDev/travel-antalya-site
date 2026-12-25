@@ -29,6 +29,7 @@ photos_official:
     alt: "A curved indoor pool under a white stepped ceiling, with floor-to-ceiling windows and loungers along the wall"
     caption: "The heated indoor pool"
 photo_source: "https://www.tui-blue.com/en/en/hotels/tui-blue-side/"
+vibes: ["adults", "spa", "beach"]
 ---
 TUI BLUE Side is an adults-only hotel in the Kumköy area west of Side, run by TUI's own hotel brand. TUI says it "is for guests aged 16+ only", and every room type on its page shows a minimum age of 16. It is all-inclusive, aimed at couples, and leans on food, fitness and a large spa rather than shows and slides. The TUI BLUE page we used carries a "© 2026" footer.
 

@@ -50,6 +50,7 @@ photos_official:
     credit: "reservation.eftaliahotels.com"
     source: "https://reservation.eftaliahotels.com/en/hotels/"
 photo_source: "https://eftaliahotels.com/en/eftalia-ocean-hotel-2/"
+vibes: ["fun", "kids"]
 ---
 Eftalia Ocean Hotel is one of eight hotels listed by the Eftalia Hotels group. It opened in 2017 on the seafront in Türkler, 18 km from Alanya, and runs an ultra all-inclusive plan from dinner on the day you arrive to lunch on the day you leave. We read the hotel's official English and Turkish pages and the group's booking site on 21 December 2026.
 

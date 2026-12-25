@@ -23,16 +23,18 @@ seo_description: "Sofraya Buyurun on Atatürk Bulvarı, Konyaaltı: home-style s
 booking_note: "There is no online booking. Call +90 242 229 29 00, especially for groups. The site gives 21:30 as closing time in most places but 22:00 in its meta description, so arrive well before 21:30."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-sofraya-buyurun-konyaalti-3.webp"
+    alt: "Braised beef kavurma piled on a round of white rice on a white plate, garnished with a sprig of parsley"
+    caption: "Pilav üstü kavurma, braised beef on rice"
   - src: "/images/uploads/venue-sofraya-buyurun-konyaalti-1.webp"
     alt: "A dining room with wooden chairs, light-blue table runners and a retractable awning roof, glass walls onto the street and a serving counter at the back"
     caption: "The dining room"
   - src: "/images/uploads/venue-sofraya-buyurun-konyaalti-2.webp"
     alt: "A glass-fronted hot counter with trays of stews and vegetables under copper pendant lamps, with a lit menu board behind"
     caption: "The hot counter"
-  - src: "/images/uploads/venue-sofraya-buyurun-konyaalti-3.webp"
-    alt: "Braised beef kavurma piled on a round of white rice on a white plate, garnished with a sprig of parsley"
-    caption: "Pilav üstü kavurma, braised beef on rice"
 photo_source: "https://sofrayabuyurun.com/"
+vibes: ["local"]
+vibe_line: "Soup, stews and stone-oven pide at everyday prices."
 ---
 Sofraya Buyurun is a home-cooking restaurant on Atatürk Bulvarı in Altınkum, Konyaaltı, which its website places a few steps from [Konyaaltı Beach](/things-to-do/konyaalti-beach/). On 4 December 2026 we read its official website, menu and contact pages. The footer reads © 2026, and the dish photo files are dated 21 and 23 November 2026. The site names no owner or chef and gives no opening year.
 

@@ -49,6 +49,7 @@ photos_official:
     credit: "voyagehotel.com"
     source: "https://www.voyagehotel.com/en/voyage-sorgun"
 photo_source: "https://www.voyagehotel.com/en/voyage-sorgun"
+vibes: ["nature", "kids", "beach"]
 ---
 Voyage Sorgun is one of five resorts run by Voyage Hotels, alongside Voyage Belek Golf & Spa, Voyage Kundu, Voyage Torba and Voyage Torba Private. It sits among pine trees at Sorgun in Manavgat and is aimed at families and couples. Voyage's English pages don't name the board plan, so check what your rate includes. We read the hotel's official English pages on 21 December 2026.
 

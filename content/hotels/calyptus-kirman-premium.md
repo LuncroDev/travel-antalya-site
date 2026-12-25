@@ -56,6 +56,7 @@ photos_official:
     credit: "kirmanpremium.com"
     source: "https://www.kirmanpremium.com/image/icerik/_675d46a75d829.jpg"
 photo_source: "https://www.kirmanpremium.com/calyptus-kirman-premium"
+vibes: ["fun", "kids"]
 ---
 Calyptus Kirman Premium is the newest of the five Kirman Premium hotels on the Antalya coast, opened in 2021 in the Kumköy part of Side and refreshed over the 2023/2024 winter. It runs on an ultra all-inclusive plan and leans hard into entertainment, with a cinema, a nine-slide aquapark and shows most nights. We read the hotel's official English pages and its summer fact sheet on 21 December 2026.
 

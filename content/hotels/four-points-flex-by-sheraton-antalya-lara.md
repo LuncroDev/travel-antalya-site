@@ -26,6 +26,7 @@ photos_official:
     alt: "A guest room with a large bed and grey upholstered headboard, patterned wallpaper, an armchair, a small desk with a phone and a balcony door"
     caption: "A Superior King guest room"
 photo_source: "https://www.marriott.com/en-us/hotels/aytcf-four-points-flex-antalya-lara/overview/"
+vibes: ["city"]
 ---
 Four Points Flex by Sheraton Antalya Lara is a small, no-frills Marriott hotel on the airport side of the city. It has 52 rooms, a 24-hour gym and one restaurant, and it suits a night before or after a flight better than a beach week. We built this profile from Marriott's own hotel pages, read on 26 November 2026; the footer reads © 1996–2026.
 

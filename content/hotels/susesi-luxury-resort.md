@@ -31,11 +31,12 @@ faq:
   - q: "How far is Susesi from Antalya Airport?"
     a: "Susesi gives the distance as 35 km to Antalya Airport and 2 km to Belek town centre."
 photos_official:
+  - src: "/images/uploads/venue-susesi-luxury-resort-3.jpg"
   - src: "/images/uploads/venue-susesi-luxury-resort-1.jpg"
   - src: "/images/uploads/venue-susesi-luxury-resort-2.jpg"
-  - src: "/images/uploads/venue-susesi-luxury-resort-3.jpg"
   - src: "/images/uploads/venue-susesi-luxury-resort-4.jpg"
 photo_source: "https://www.susesihotel.com/en/"
+vibes: ["lux", "spa", "winter", "beach"]
 ---
 Susesi Luxury Resort is an independently branded beachfront resort in Belek; its website names no wider hotel group. It runs on an Ultra All Inclusive concept, and its winter fact sheet lists the hotel as open all year. We read the resort's official English pages and its Winter 2026 to 2027 fact sheet on 21 December 2026.
 

@@ -29,6 +29,7 @@ photos_official:
     alt: "A double room with two beds under blue and gold throws, a sofa and a glass door to the balcony"
     caption: "A Superior Lagoon double room"
 photo_source: "https://www.magiclife.com/en/en/resort-holiday/turkey/masmavi/resort-details/"
+vibes: ["beach", "kids", "winter"]
 ---
 TUI MAGIC LIFE Masmavi is an all-inclusive club on the beach at Kadriye, in the Belek resort area. It is built for active families: 13 pools, a five-slide water park, kids' clubs from age three and plenty of sport. The club page carries a "© 2026 TUI MAGIC LIFE" footer and already lists the 2027 seasons.
 

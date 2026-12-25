@@ -30,6 +30,7 @@ photos_official:
     alt: "A Double Room Classic at Robinson Pamfilya with two beds under teal-striped covers, a wall-mounted TV and a door to the balcony"
     caption: "A Double Room Classic"
 photo_source: "https://www.robinson.com/en/en/resort-holiday/turkey/pamfilya/club-details/"
+vibes: ["sport", "kids", "nature"]
 ---
 Robinson Pamfilya is a ROBINSON club on the open sandy coast east of Side, run by the German club-holiday brand since 1987. It is built for families: kids' clubs start at one year old, the pool has a 55 m waterslide, and the programme mixes tennis, sailing and a nightly club. The club page carries a "© 2026 Robinson Club GmbH" footer and already sells the 2027 season.
 

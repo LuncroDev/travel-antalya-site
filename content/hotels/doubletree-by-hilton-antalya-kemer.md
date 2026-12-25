@@ -17,19 +17,20 @@ seo_title: "DoubleTree Antalya-Kemer: Beach, Pools, Kids"
 seo_description: "DoubleTree by Hilton Antalya-Kemer, all-inclusive on Kemer's north side: a private beach club, a heated indoor pool, five restaurants and a kids' club."
 booking_note: "Hilton publishes no season dates or room sizes, and there is no airport shuttle — confirm the hotel is open on your dates and book a transfer."
 photos_official:
+  - src: "/images/uploads/venue-doubletree-by-hilton-antalya-kemer-3.webp"
+    alt: "Heated indoor pool under a glass roof, with floor-to-ceiling windows onto the garden"
+    caption: "The heated indoor pool"
   - src: "/images/uploads/venue-doubletree-by-hilton-antalya-kemer-1.webp"
     alt: "White sunloungers and furled parasols at the DoubleTree Antalya-Kemer beach club, under a wooden pergola at sunset"
     caption: "The beach club"
   - src: "/images/uploads/venue-doubletree-by-hilton-antalya-kemer-2.webp"
     alt: "Spiral and straight water slides above a turquoise outdoor pool, with palm trees behind"
     caption: "Water slides over the outdoor pool"
-  - src: "/images/uploads/venue-doubletree-by-hilton-antalya-kemer-3.webp"
-    alt: "Heated indoor pool under a glass roof, with floor-to-ceiling windows onto the garden"
-    caption: "The heated indoor pool"
   - src: "/images/uploads/venue-doubletree-by-hilton-antalya-kemer-4.webp"
     alt: "Guest room with a bed, a wooden desk and TV wall, and a balcony door open to palm trees"
     caption: "A room with a balcony"
 photo_source: "https://www.hilton.com/nl/hotels/aytakdi-doubletree-antalya-kemer-all-inclusive-resort/"
+vibes: ["beach", "kids"]
 ---
 DoubleTree by Hilton Antalya-Kemer is an all-inclusive beach resort on the northern side of Kemer, run under Hilton's DoubleTree brand. It suits a week of beach, pool and food without leaving the grounds, with Kemer's marina and old-town streets a short taxi ride away. The Hilton pages we used carry a "© 2026 Hilton" footer.
 

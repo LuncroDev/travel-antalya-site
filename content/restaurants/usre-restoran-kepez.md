@@ -16,12 +16,12 @@ seo_description: "Usre Restoran beside Kepez City Forest: kebabs, köfte, Antaly
 booking_note: "Book ahead for the weekend breakfast buffet (Sat–Sun 08:00–14:00), as the restaurant itself advises. Phone (0242) 251 04 44; there is no online booking form."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-usre-restoran-kepez-1.webp"
-    alt: "Arched entrance of Usre Restoran with the restaurant's name above the doors"
-    caption: "The entrance"
   - src: "/images/uploads/venue-usre-restoran-kepez-2.webp"
     alt: "Large dining hall at Usre Restoran with long marble tables and a ceiling of round lights"
     caption: "The main dining hall"
+  - src: "/images/uploads/venue-usre-restoran-kepez-1.webp"
+    alt: "Arched entrance of Usre Restoran with the restaurant's name above the doors"
+    caption: "The entrance"
   - src: "/images/uploads/venue-usre-restoran-kepez-3.webp"
     alt: "Usre Restoran's long building with a covered terrace, next to pine trees"
     caption: "The building beside the pines"
@@ -29,6 +29,8 @@ photos_official:
     alt: "Sizzling meat with vegetables in an iron pan, served with flatbread on a Usre placemat"
     caption: "A sizzling meat dish"
 photo_source: "https://usrerestoran.com/"
+vibes: ["breakfast", "grill", "local"]
+vibe_line: "A weekend breakfast buffet beside the forest."
 ---
 Usre Restoran is a large Turkish restaurant in Kepez, Antalya's northern district, on the road beside Kepez City Forest (Kepez Kent Ormanı). It serves from breakfast to late dinner: kebabs and köfte from the grill, pide and lahmacun from the oven, and a weekend open-buffet breakfast. The restaurant says it has been running for 16 years and is part of the Seçen group. Its site posted news as recently as August 2026, and the menu below is from its own QR menu page.
 

@@ -66,6 +66,7 @@ photos_official:
 photo_source: "https://deluxe.sueno.com.tr/en/anasayfa-en/"
 seo_title: "Sueno Hotels Deluxe Belek: Beach and Golf Resort"
 seo_description: "Sueno Hotels Deluxe Belek: rooms and villas, à la carte dining, beach and pools, aquaparks, spa, kids' club, golf next door and 2027 concerts."
+vibes: ["golf", "spa", "fun"]
 ---
 Sueno Hotels Deluxe Belek is a large all-inclusive resort on the sand at Kadriye, Belek, with Sueno Golf Club's two courses on its doorstep. Sueno counts 426 rooms over six floors and says 86% face the sea. It is the bigger of two Sueno hotels side by side; [Sueno Hotels Golf Belek](/hotels/sueno-hotels-golf-belek/), with 174 rooms, sits on the course. We read Sueno's own pages and a 2025 golf fact sheet on 18 December 2026, several as stored copies from 3 to 17 December. We have not stayed here.
 

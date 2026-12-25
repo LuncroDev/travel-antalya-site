@@ -27,6 +27,8 @@ photos_official:
     credit: "suelteknik.com"
     source: "https://www.suelteknik.com/assets/front/images/haber/e2ebaac79711bdb8068501a26c036ce6.jpg"
 photo_source: "https://tonzo.com.tr/isletme/kumm-balik-restoran"
+vibes: ["fish", "family", "sunset"]
+vibe_line: "Sea-view fish, with a supervised play area for the kids."
 ---
 Kumm Balık is a fish restaurant at Lara Caddesi No. 321 in Çağlayan, on the Lara side of Antalya. The website calls it a sea-view fish restaurant and makes a point of its play area, which makes it one of the easier seafood dinners in Lara for families. Its set-menu page was last updated on 6 October 2026.
 

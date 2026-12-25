@@ -30,6 +30,7 @@ photos_official:
     alt: "A terrace table laid with waffles, an egg, juice and Turkish tea, among shaded tables and palms"
     caption: "Breakfast on a restaurant terrace"
 photo_source: "https://www.magiclife.com/en/en/resort-holiday/turkey/belek/resort-details/"
+vibes: ["nature", "sport"]
 ---
 TUI MAGIC LIFE Belek is an all-inclusive club on the beach between Kadriye and Belek, built around a large pool and slide area. It runs as a summer club: TUI lists seasons from 11 April to 8 November 2026 and from **17 April to 14 November 2027**, and no winter season, so it is closed now. It suits families who want slides and kids' clubs, and couples who like a 16+ pool of their own. The page we used carries a 2026 TUI MAGIC LIFE footer.
 

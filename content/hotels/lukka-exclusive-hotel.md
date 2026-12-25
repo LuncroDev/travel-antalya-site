@@ -40,6 +40,7 @@ faq:
     a: "The hotel talks about a rich breakfast but doesn't state a board basis on its website, so check whether breakfast or any other meals are included in your rate."
   - q: "Can vegetarians and vegans eat well at the restaurant?"
     a: "The hotel says its restaurant offers vegan and vegetarian options and asks diners to mention dietary needs before ordering. Opening hours and prices are not published."
+vibes: ["adults", "small", "views", "lux"]
 ---
 Lukka Exclusive Hotel is an independent boutique hotel on Kaş's Çukurbağ Peninsula, and its website names no hotel group. It is adults-only and sits right on the water with its own stretch of shore. The website doesn't state a board basis, though it promises a rich breakfast, so check what your rate covers. We read the hotel's official English and Turkish pages on 21 December 2026.
 

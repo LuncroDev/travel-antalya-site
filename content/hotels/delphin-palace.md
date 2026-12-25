@@ -53,6 +53,7 @@ photos_official:
     credit: "img.fischer.cz"
     source: "https://img.fischer.cz/hotels/turecko/turecka-riviera/lara/hotel-delphin-palace-lara/35-Recepce.jpg"
 photo_source: "https://www.delphinhotel.com/en/delphin-palace"
+vibes: ["fun", "kids"]
 ---
 Delphin Palace is a Delphin Hotels & Resorts property on the beach at Kemerağzı, in the Aksu district of the Lara coast. It runs ultra all-inclusive, but only in summer: the hotel says it closes for the winter. We read the hotel's official English pages and the Delphin group's FAQ on 21 December 2026.
 

@@ -22,6 +22,8 @@ photos_official:
     caption: "Four Hills Hotel exterior, not the restaurant dining room"
     label: "Host building exterior"
 photo_source: "https://4koserestaurant.com/"
+vibes: ["meyhane"]
+vibe_line: "Long tables, shared meze and sunset over the Bey Mountains."
 ---
 4 Köşe is an evening restaurant in Konyaaltı built around long shared tables. Its own pages say it sits inside the Four Hills Hotel and describe its food as modern Mediterranean, served with signature cocktails. The motto on the site is "long tables, endless conversations", and the place is set up for groups as much as couples.
 

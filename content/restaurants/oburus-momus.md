@@ -38,6 +38,8 @@ photos_official:
     caption: "Oburus Momus"
     alt: "Oburus Momus"
 photo_source: "https://www.oburus.com/momus/"
+vibes: ["green", "sunset", "world"]
+vibe_line: "Laksa, pad thai and a peninsula sunset."
 ---
 Oburus Momus is a vegan and vegetarian restaurant on the peninsula west of Kaş town, open in the evening for dinner, cocktails and the sunset. It is part of Oburus, a Kaş business that its story page says started in 2016 with two people and now has about 60 staff across several places. On 19 December 2026 we read Momus's home page, its menu and its story page. We have not eaten here.
 

@@ -41,6 +41,7 @@ photos_official:
     alt: "A room panelled in bright green with gilded trim, a coral sofa, red curtains and a bed with a coral patterned runner"
     caption: "A Club building Standard room"
 photo_source: "https://clubhotelsera.com.tr/en/accommodation/elegance-building/"
+vibes: ["winter", "beach"]
 ---
 Club Hotel Sera is a beach hotel on Lara Caddesi in Güzeloba, on the Lara side of Antalya. It sells itself as a five-star Ultra All Inclusive hotel. We read its official website on 1 December 2026; its pages carry August and September 2026 dates, and the footer reads © Club Hotel Sera 2026.
 

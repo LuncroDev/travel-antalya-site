@@ -16,12 +16,12 @@ seo_description: "Q Beach Side on the beach at Evrenseki, east of Side: breakfas
 booking_note: "The site says it is closed during the winter season and gives no reopening date, so message +90 532 304 34 53 on WhatsApp before you go."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-q-beach-side-1.webp"
-    alt: "A green lawn at Q Beach Side running down to rows of white beach umbrellas and the sea"
-    caption: "The lawn above the beach"
   - src: "/images/uploads/venue-q-beach-side-2.webp"
     alt: "White tables and blue chairs on the lawn at sunset, with tilted parasols and diners"
     caption: "Dinner on the lawn at sunset"
+  - src: "/images/uploads/venue-q-beach-side-1.webp"
+    alt: "A green lawn at Q Beach Side running down to rows of white beach umbrellas and the sea"
+    caption: "The lawn above the beach"
   - src: "/images/uploads/venue-q-beach-side-3.webp"
     alt: "Wicker lounge sofas with cushions on the lawn under red and yellow parasols, the beach behind"
     caption: "The lounge area"
@@ -29,6 +29,8 @@ photos_official:
     alt: "Parasols, lounge cubes and a fire bowl on the lawn as the sun sets behind the trees"
     caption: "The lawn at dusk"
 photo_source: "https://qbeachside.com/en/"
+vibes: ["sunset", "breakfast", "grill"]
+vibe_line: "A lawn that runs down to the sand, in season."
 ---
 Q Beach Side is a restaurant and lounge on the beach at Evrenseki, the resort strip east of Side. Its tables stand on a lawn facing the sea, and the site sells it as a place to stay all day, from Turkish breakfast to a cocktail at midnight. It is a seasonal venue: the site says it is **closed during the winter season**, so plan it for spring to autumn. The address is Evrenseki Mah., Beach Park No. 43, Side – Manavgat, and the website carries a "© 2026" footer.
 

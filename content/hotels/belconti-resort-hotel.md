@@ -32,16 +32,17 @@ faq:
   - q: "Which room should a family of four book?"
     a: "The 50 m² Family Room is listed for four guests plus one, with separate sleeping areas. For self-catering space, the 84 m² Deluxe Villa Apart A takes four and has a kitchen with a dishwasher and washing machine."
 photos_official:
-  - src: "/images/uploads/venue-belconti-resort-hotel-p01.webp"
-  - src: "/images/uploads/venue-belconti-resort-hotel-p02.webp"
-  - src: "https://www.belconti.com/uploads/belconti/2026/alacarte/SRF_2373.jpg"
-  - src: "https://www.belconti.com/uploads/belconti/2026/anarestorant/SRF_3049.jpg"
   - src: "/images/uploads/venue-belconti-resort-hotel-r01.jpg"
     alt: "Aerial view of a large curved pool with a small round whirlpool, sunloungers under umbrellas, water slides and palm trees, with the sea and mountains beyond."
     caption: "The main pool"
     credit: "belconti.com"
     source: "https://www.belconti.com/en/about-us"
+  - src: "/images/uploads/venue-belconti-resort-hotel-p01.webp"
+  - src: "/images/uploads/venue-belconti-resort-hotel-p02.webp"
+  - src: "https://www.belconti.com/uploads/belconti/2026/alacarte/SRF_2373.jpg"
+  - src: "https://www.belconti.com/uploads/belconti/2026/anarestorant/SRF_3049.jpg"
 photo_source: "https://www.belconti.com/en"
+vibes: ["sport", "beach"]
 ---
 Belconti Resort Hotel is a five-star resort on the Belek seafront that has been taking guests since 1997 and was renovated in 2024 and 2025. It runs on an ultra all-inclusive plan and has 596 rooms on a 100,000 m² plot. We read the hotel's official English pages and its online fact sheet on 21 December 2026.
 

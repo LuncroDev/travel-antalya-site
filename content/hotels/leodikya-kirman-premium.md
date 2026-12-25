@@ -48,6 +48,7 @@ photos_official:
     credit: "kirmanpremium.com"
     source: "https://www.kirmanpremium.com/image/icerik/_67a21ee36548a.jpg"
 photo_source: "https://www.kirmanpremium.com/leodikya-kirman-premium"
+vibes: ["fun", "kids"]
 ---
 Leodikya Kirman Premium is the family pick among the Kirman Premium group's three hotels in Okurcalar, on the Alanya coast. It sits on the beach, runs on the group's ultra all-inclusive plan and shares a large aquapark with its sister hotel Arycanda. We read the hotel's official English page and the group's comparison, family and FAQ pages on 21 December 2026.
 

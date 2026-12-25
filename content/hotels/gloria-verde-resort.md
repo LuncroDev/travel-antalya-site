@@ -49,6 +49,7 @@ photos_official:
     credit: "gloria.com.tr"
     source: "https://www.gloria.com.tr/en/hotels/gloria-verde-resort/"
 photo_source: "https://www.gloria.com.tr/en/hotels/gloria-verde-resort/"
+vibes: ["golf", "spa", "nature", "winter"]
 ---
 Gloria Verde Resort is the golfer's pick of the three Gloria hotels in Belek. It's the smallest, with 293 rooms and villas, and the closest to [Gloria Golf Club](/golf/gloria-golf-club/). Gloria's factsheet says it opened in 2001 and stays open all year. Its own address is Belek Mah. 20. Sok. No:7, Serik, so it isn't on the same site as its sisters. We read the hotel pages, the factsheet, the winter offers and the resort map on 11 December 2026.
 

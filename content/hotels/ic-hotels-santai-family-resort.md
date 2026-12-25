@@ -42,6 +42,7 @@ photos_official:
     source: "https://travel-antalya.com/hotels/ic-hotels-santai-family-resort/"
   - src: "https://www.ichotels.com.tr/media/sosjcsah/ic-hotels-santai-family-resort-konaklama-kids-suite-card.jpg"
 photo_source: "https://www.ichotels.com.tr/en/our-hotels/santai-family-resort/"
+vibes: ["kids", "sport", "winter"]
 ---
 IC Hotels Santai Family Resort is one of IC Hotels' three Antalya properties, pitched at families who like a busy, sociable holiday. It stands in the Üçkum Tepesi area of Belek, in Serik district. The website names no board plan, so confirm the meal concept with the hotel. We read the hotel's official English pages, including the contact, fact sheet and FAQ pages, on 21 December 2026.
 

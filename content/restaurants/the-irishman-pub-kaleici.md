@@ -28,6 +28,8 @@ photos_official:
     alt: "Three battered tempura shrimp on a bed of diced vegetables in a green sauce, in a dark stoneware bowl"
     caption: "Tempura shrimp"
 photo_source: "https://www.theirishmanpub.com.tr/"
+vibes: ["bars", "breakfast"]
+vibe_line: "Match nights, darts and a long wooden bar."
 ---
 The Irishman Pub is an Irish-style pub and grill on Hesapçı Sokak in Kaleiçi, Antalya's old town, in Muratpaşa district. We read its official website on 3 December 2026. The footer reads © 2026, the menu page was updated in September 2026, and its images sit in upload folders dated up to November 2026. The site names no owner and gives no opening year.
 

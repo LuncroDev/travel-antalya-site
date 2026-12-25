@@ -15,6 +15,8 @@ seo_title: "Panorama Lake Manavgat: Smoked Fish, Boats"
 seo_description: "Panorama Lake in Değirmenli, Manavgat: lake views, smoked eel and trout, grilled sea bass, sac kavurma and boat trips. Open daily 09:00–21:00."
 booking_note: "No prices or season dates are published, so call or WhatsApp +90 532 610 39 66 before you drive out to Değirmenli, especially outside summer."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
+vibes: ["fish", "family"]
+vibe_line: "Smoked trout, a lake view and a boat trip."
 ---
 Panorama Lake Restaurant is a fish and grill restaurant on a lake shore at Selimli Mevkii 5/2, in Değirmenli village in Manavgat district. The site says it has served guests looking for quiet and a lake view for more than 25 years, and smoked fish is the dish it pushes hardest. The footer is dated 2026, though the photos on the site were uploaded in 2024 and the social posts it embeds carry no dates.
 

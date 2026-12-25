@@ -17,19 +17,20 @@ seo_title: "Ramada Resort Lara: Water Park, All-Inclusive"
 seo_description: "Ramada Resort by Wyndham Lara in Kemerağzı: all-inclusive, with a beachfront water park, a 24-hour lobby bar and a late-night buffet, 17 km from downtown."
 booking_note: "Wyndham's page gives no room count, room sizes, check-in times, parking or season dates, and does not say whether the beach and pier in its photos belong to the hotel. Ask before you book, especially for a winter stay."
 photos_official:
+  - src: "/images/uploads/venue-ramada-resort-by-wyndham-lara-3.jpg"
+    alt: "A children's splash pool with a green frog figure, colourful slides and a tipping bucket pouring water"
+    caption: "The children's water park"
   - src: "/images/uploads/venue-ramada-resort-by-wyndham-lara-1.webp"
     alt: "The lit Ramada entrance at dusk, with a curved driveway, palm trees and red-trimmed hotel blocks behind"
     caption: "The entrance at dusk"
   - src: "/images/uploads/venue-ramada-resort-by-wyndham-lara-2.webp"
     alt: "Aerial view of two large outdoor pools, one with water slides, ringed by white parasols, with tennis courts beside them and a sandy beach and pier beyond"
     caption: "The pools, with the beach and a pier behind"
-  - src: "/images/uploads/venue-ramada-resort-by-wyndham-lara-3.jpg"
-    alt: "A children's splash pool with a green frog figure, colourful slides and a tipping bucket pouring water"
-    caption: "The children's water park"
   - src: "/images/uploads/venue-ramada-resort-by-wyndham-lara-4.jpg"
     alt: "A cluster of twisting blue, orange and white water slides above a pool with a star-shaped inflatable"
     caption: "The water slides"
 photo_source: "https://www.wyndhamhotels.com/ramada/antalya-turkiye/ramada-resort-lara/overview"
+vibes: ["fun", "beach"]
 ---
 Ramada Resort by Wyndham Lara is an all-inclusive resort in Kemerağzı, the eastern, Kundu end of Antalya's Lara hotel strip. Wyndham sells it on its beachfront water park, a lobby bar that never closes and a buffet that keeps serving after midnight. We read the hotel's official Wyndham page on 27 November 2026; its footer reads ©2026. It is thin on numbers, so this profile sticks to what Wyndham actually says.
 

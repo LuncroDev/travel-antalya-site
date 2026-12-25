@@ -45,6 +45,7 @@ photos_official:
     alt: "Miracle Resort Hotel"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+vibes: ["beach"]
 ---
 Miracle Resort Hotel is a beachfront resort on Antalya’s Lara coast. Its published ultra all-inclusive concept combines accommodation, dining and family activities on one site. Compare the precise room category and seasonal inclusions rather than assuming every advertised feature comes with every booking.
 

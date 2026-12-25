@@ -18,19 +18,20 @@ seo_title: "Kayahan Hotel Kaş: Rooms, Rooftop and Pool"
 seo_description: "Kayahan Hotel in central Kaş: a family-run B&B open all year, with 13–14 m² rooms, a rooftop breakfast terrace facing Meis and a pool open May to October."
 booking_note: "Every room is only about 13–14 m², and agency bookings come with a fixed room type. Book direct if you want a particular sea-view room, and note the pool is open May to October only."
 photos_official:
+  - src: "/images/uploads/venue-kayahan-hotel-kas-3.webp"
+    alt: "A small courtyard pool seen from above, lined with blue sunloungers"
+    caption: "The courtyard pool, open May to October"
   - src: "/images/uploads/venue-kayahan-hotel-kas-1.webp"
     alt: "The white four-storey front of Kayahan Hotel lit up at dusk, with balconies, tall pines and a glazed rooftop terrace"
     caption: "The hotel at dusk"
   - src: "/images/uploads/venue-kayahan-hotel-kas-2.webp"
     alt: "A double room with a patterned bedspread and an open balcony door looking out to sea"
     caption: "Double room, sea view"
-  - src: "/images/uploads/venue-kayahan-hotel-kas-3.webp"
-    alt: "A small courtyard pool seen from above, lined with blue sunloungers"
-    caption: "The courtyard pool, open May to October"
   - src: "/images/uploads/venue-kayahan-hotel-kas-4.webp"
     alt: "A twin room with two single beds and a balcony looking out to sea"
     caption: "Twin room, sea view"
 photo_source: "https://hotelkayahan.com/"
+vibes: ["small", "winter", "views"]
 ---
 Kayahan Hotel Kaş is a small, family-run bed-and-breakfast on a quiet side street in the middle of town. It has taken guests since 1988 and stays open all year. Breakfast comes with every rate, and the rooftop terrace, with the sea and the Greek island of Meis in front of it, is the centre of the stay. The hotel's site carries a © 2026 footer.
 

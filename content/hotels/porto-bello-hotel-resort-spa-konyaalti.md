@@ -43,6 +43,7 @@ photos_official:
     alt: "Buffet counters and set tables in the Main Restaurant at Porto Bello Hotel Resort & Spa"
     caption: "The Main Restaurant"
 photo_source: "https://www.portobello.com.tr/en"
+vibes: ["city", "beach"]
 ---
 Porto Bello Hotel Resort & Spa is a large beach hotel on the Konyaaltı seafront. Its about page says it was built in 2002 and last restored in 2019. The site is current: its campaigns page offers early-booking discounts on stays from November 2026 to the end of October 2027.
 

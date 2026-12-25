@@ -34,6 +34,7 @@ photos_official:
     alt: "A white table and chairs on a balcony above red-tiled roofs and the Kaş marina, with the sea and the island of Meis behind"
     caption: "The view over Kaş harbour from a terrace"
 photo_source: "https://www.lunakas.com/"
+vibes: ["small", "views", "winter"]
 ---
 Luna Hotel Kaş is a small, family-run hotel on the slope above the centre of Kaş. It also trades as Luna Apart Hotel. We read the hotel's official website on 2 December 2026. The footer reads © 2026 Luna Apart Hotel, its photos date from 2025 and 2026, and it says it welcomes guests all year.
 

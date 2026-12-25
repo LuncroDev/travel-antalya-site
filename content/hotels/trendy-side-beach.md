@@ -33,8 +33,8 @@ faq:
   - q: "Do Standard Rooms at Trendy Side Beach have a bath?"
     a: "Yes. The Standard Room page lists a bathtub and WC, which sets it apart from the other Trendy room pages we read, which list showers."
 photos_official:
-  - src: "/images/uploads/venue-trendy-side-beach-p01.webp"
   - src: "/images/uploads/venue-trendy-side-beach-p02.webp"
+  - src: "/images/uploads/venue-trendy-side-beach-p01.webp"
   - src: "/images/uploads/venue-trendy-side-beach-r01.jpg"
     source: "https://travel-antalya.com/hotels/trendy-side-beach/"
   - src: "/images/uploads/venue-trendy-side-beach-r02.jpg"
@@ -48,6 +48,7 @@ photos_official:
     credit: "trendy.com.tr"
     source: "https://trendy.com.tr/en/trendy-side-beach/"
 photo_source: "https://trendy.com.tr/en/trendy-side-beach/"
+vibes: ["adults", "beach"]
 ---
 Trendy Side Beach is one of two adults-only Trendy Hotels properties near Side, and the one closest to the ancient town: the hotel places itself in Side's centre, within walking distance of the Temple of Apollo. Guests must be 16 or older. Its pages describe an open buffet, à la carte dinners and snacks through the day without naming a board plan. We read the hotel's official English and Turkish pages on 21 December 2026.
 

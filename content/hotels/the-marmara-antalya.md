@@ -47,6 +47,7 @@ photos_official:
     credit: "themarmarahotels.com"
     source: "https://www.themarmarahotels.com/en/hotels/the-marmara-antalya"
 photo_source: "https://www.themarmarahotels.com/en/hotels/the-marmara-antalya"
+vibes: ["city", "views"]
 ---
 The Marmara Antalya is a city hotel on the cliffs of Şirinyalı, in the Lara part of Antalya. Its party piece is a block of rooms that slowly turns. We read the hotel's own pages on 21 December 2026, several of them as stored copies from early and mid-December. We have not stayed here.
 

@@ -36,6 +36,7 @@ photos_official:
     source: "https://travel-antalya.com/hotels/side-star-park/"
   - src: "https://www.sidestarhotels.com/storage/activities/January2026/XuRYxye9hOPVwIKw6vBF-medium.webp"
 photo_source: "https://www.sidestarhotels.com/park/en/activity/beach-and-pools"
+vibes: ["kids", "winter"]
 ---
 Side Star Park belongs to the family-owned Side Star Hotels group and runs on a standard all-inclusive plan, a step below the ultra all-inclusive of its sister hotels. It sits on Turgut Özal Caddesi in Selimiye, Side, set back from the sea with its own beach area facing the ancient town. We read the group's website and the hotel's October 2026 fact sheet on 21 December 2026.
 

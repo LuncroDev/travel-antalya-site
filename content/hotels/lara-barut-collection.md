@@ -42,6 +42,7 @@ photos_official:
   - src: "https://api.baruthotelsgroup.com/uploads/menu_items/e226fabe-a1f4-e6a5-3fc0-27cadc97e361/4578213346f123a5f9ce3b64a04d0713.jpg"
   - src: "https://api.baruthotelsgroup.com/uploads/menu_items/b94259a2-23ea-cb2c-c75e-a00ad6849423/a7839bececdd23f40650bb3e98207ad0.jpg"
 photo_source: "https://bayoulara.com/en"
+vibes: ["lux", "beach", "spa", "kids"]
 ---
 BAYOU Lara is the resort that used to trade as Lara Barut Collection. It now sits in BAYOU Luxury Resorts & Villas, a brand within Barut Hotels Group, and runs on what BAYOU calls Seamless Inclusive, its own take on all-inclusive. We kept this page at its old address so older links still work. We read the hotel's official English pages and the BAYOU group's concept page on 21 December 2026.
 

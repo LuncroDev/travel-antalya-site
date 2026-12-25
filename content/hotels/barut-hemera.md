@@ -38,6 +38,7 @@ photos_official:
   - src: "https://api.baruthotelsgroup.com/uploads/pages/d11a190e-6f1a-7d61-05c0-8cf5be0e3c90/764663bb36d30bef101f6abdfd319419.webp"
   - src: "https://api.baruthotelsgroup.com/uploads/pages/d11a190e-6f1a-7d61-05c0-8cf5be0e3c90/cb981b1d6663cc32e677b059f02aeac0.webp"
 photo_source: "https://baruthemera.com/en"
+vibes: ["beach", "winter"]
 ---
 Barut Hemera belongs to Barut Hotels Group and sits on the beach in Side, on the Manavgat coast. Its board is all-inclusive, which the hotel's dining pages call Unlimited-All. What sets it apart from its Barut neighbours is the water: seven pools, four slides, swim-up rooms and a pool kept for over-16s. We read the hotel's official English pages on 21 December 2026.
 

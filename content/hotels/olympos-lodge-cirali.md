@@ -40,6 +40,7 @@ photos_official:
     source: "https://www.olymposlodge.com.tr/en/home/"
     caption: "Olympos Lodge"
     alt: "Olympos Lodge"
+vibes: ["nature", "small", "beach"]
 ---
 Olympos Lodge is a small hotel in Çıralı, the quiet beach village south of Kemer where the Olympos valley meets the sea. Its own pages describe a garden that starts at the foot of Mount Olympos and follows a river down to the beach, with the rooms set among the greenery. The lodge says everything in it was designed by artists, and that its staff numbers are almost equal to its guest numbers.
 

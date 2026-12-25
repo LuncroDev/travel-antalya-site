@@ -18,16 +18,18 @@ seo_description: "La Spezia on Fatih Sultan Mehmet Bulvarı, Side: pizza, pasta,
 booking_note: "We couldn't read any prices: the 36-page menu is a scanned PDF. Message Murat on WhatsApp, +90 537 495 60 85, and confirm winter opening before you go."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-la-spezia-side-3.jpg"
+    alt: "A gloved hand lifts a slice from a pizza topped with beef, peppers, cheese and basil on a wooden board"
+    caption: "Pizza from the kitchen"
   - src: "/images/uploads/venue-la-spezia-side-1.jpg"
     alt: "The front of La Spezia at dusk, with neon signs for steak and burgers, a black awning, steps and a suit of armour by the door"
     caption: "La Spezia from the street"
   - src: "/images/uploads/venue-la-spezia-side-2.jpg"
     alt: "A waiter sets down a slate with steak, mixed vegetables, a basket of chips and a pot of sauce beside a glass of red wine"
     caption: "Steak with vegetables and chips"
-  - src: "/images/uploads/venue-la-spezia-side-3.jpg"
-    alt: "A gloved hand lifts a slice from a pizza topped with beef, peppers, cheese and basil on a wooden board"
-    caption: "Pizza from the kitchen"
 photo_source: "https://laspeziaside.vercel.app/"
+vibes: ["world", "bars", "music"]
+vibe_line: "Pizza, sushi and a cappella Fridays."
 ---
 La Spezia is a bistro, bar and restaurant on Fatih Sultan Mehmet Bulvarı in Side. It's the place for a group that can't agree on dinner: one wants pizza, one wants sushi, and somebody always wants a kebab. You'll know it by the neon and the suit of armour at the door. We read its website on 9 December 2026.
 

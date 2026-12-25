@@ -20,6 +20,8 @@ photos_official:
     alt: "A whitewashed arched gateway hung with bougainvillea and a Turkish flag, with a BAHÇE sign and a path leading into a garden with tables"
     caption: "The garden gateway on Uzunçarşı"
 photo_source: "https://bahcerestaurantkas.com/home-english/"
+vibes: ["meyhane", "garden"]
+vibe_line: "Olive-oil meze behind a bougainvillea gate."
 ---
 Bahçe Restaurant is a meze restaurant on Uzunçarşı in the centre of Kaş. Its menu is the reason to look it up: dozens of cold starters, each with a price in lira, plus hot starters, kebabs and grills. The site was updated through 2026: its menu pages carry 2026 modification dates, the latest in October. It gives no opening hours or history, so treat it as a place to check by phone first.
 

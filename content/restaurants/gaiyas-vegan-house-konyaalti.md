@@ -16,17 +16,19 @@ seo_title: "Gaiya's Vegan House, Konyaaltı: Plant-Based Food"
 seo_description: "Gaiya's Vegan House in Altınkum, Konyaaltı: vegan lahmacun, mantı, burgers and pizza at ₺490–745, a carbon figure per plate, phone and WhatsApp."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
-  - src: "/images/uploads/venue-gaiyas-vegan-house-konyaalti-1.webp"
-    alt: "Gaiya's Vegan House at night: a lit wooden sign above glass doors, a paved garden path with small tables and leafy plants inside an iron gate."
-    caption: "The garden entrance at night"
-    credit: "gaiyasvegan.com"
-    source: "https://gaiyasvegan.com/hikayemiz"
   - src: "/images/uploads/venue-gaiyas-vegan-house-konyaalti-2.webp"
     alt: "The same garden entrance by day, with the wooden Gaiya's Vegan House sign, blue shutters on the balcony above and tables under the trees."
     caption: "The garden entrance by day"
     credit: "gaiyasvegan.com"
     source: "https://gaiyasvegan.com/ziyaret"
+  - src: "/images/uploads/venue-gaiyas-vegan-house-konyaalti-1.webp"
+    alt: "Gaiya's Vegan House at night: a lit wooden sign above glass doors, a paved garden path with small tables and leafy plants inside an iron gate."
+    caption: "The garden entrance at night"
+    credit: "gaiyasvegan.com"
+    source: "https://gaiyasvegan.com/hikayemiz"
 photo_source: "https://gaiyasvegan.com/ziyaret"
+vibes: ["green", "garden"]
+vibe_line: "Twelve vegan plates in a small jasmine garden."
 ---
 Gaiya's Vegan House is a plant-based restaurant in a small garden in Altınkum, on the [Konyaaltı](/destinations/konyaalti/) side of Antalya. Its story page calls it a family table that keeps favourite dishes but makes them lighter, and is open about what goes into each plate. We read Gaiya's menu, visit, story and impact pages on 22 December 2026. We have not eaten here.
 

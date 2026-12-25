@@ -16,19 +16,21 @@ seo_description: "Alanya Kale Muhtarın Yeri on the road up Alanya Castle: serpm
 booking_note: "The website shows no prices (every dish reads \"….₺\"), so ask for the menu before you order. Book on +90 242 513 51 88 or through the site's contact form."
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
+  - src: "/images/uploads/venue-alanya-kale-muhtarin-yeri-3.jpg"
+    alt: "A serpme breakfast of small dishes, eggs and tea on a table with the sea far below"
+    caption: "Serpme breakfast with a sea view"
   - src: "/images/uploads/venue-alanya-kale-muhtarin-yeri-1.jpg"
     alt: "Wooden deck terrace with tables and chairs among plants and vines at Muhtarın Yeri on the castle road in Alanya"
     caption: "The garden terrace"
   - src: "/images/uploads/venue-alanya-kale-muhtarin-yeri-2.jpg"
     alt: "Covered dining terrace with orange tablecloths, string lights and a bar at the back"
     caption: "The covered dining terrace"
-  - src: "/images/uploads/venue-alanya-kale-muhtarin-yeri-3.jpg"
-    alt: "A serpme breakfast of small dishes, eggs and tea on a table with the sea far below"
-    caption: "Serpme breakfast with a sea view"
   - src: "/images/uploads/venue-alanya-kale-muhtarin-yeri-4.jpg"
     alt: "Open-sided terrace with a turquoise bar counter and laid tables under a canopy"
     caption: "The bar terrace"
 photo_source: "https://www.alanyakalemuhtarinyeri.com/galeri/"
+vibes: ["breakfast", "sunset", "grill"]
+vibe_line: "Breakfast on the castle road, with the sea far below."
 ---
 Alanya Kale Muhtarın Yeri is a restaurant on Kale Caddesi, the road that winds up to [Alanya Castle](/things-to-do/alanya-castle/) through the Hisariçi quarter. It says it opened in 1984 as a small business serving castle visitors, and it now runs from breakfast to midnight every day. Its photos show wooden terraces among the greenery and a sea view from the breakfast tables.
 
