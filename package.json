@@ -4,11 +4,7 @@
   "scripts": {
     "build": "node scripts/clean.js && node scripts/thin-pages.js && eleventy",
     "serve": "node scripts/thin-pages.js && eleventy --serve",
-<<<<<<< HEAD
-    "test": "node --test tests/content.test.js tests/events.test.js tests/discovery.test.js tests/photo-rights.test.js tests/tools.test.js tests/health.test.js tests/guides.test.js tests/stays.test.js tests/vibes.test.js",
-=======
-    "test": "node --test tests/content.test.js tests/events.test.js tests/discovery.test.js tests/photo-rights.test.js tests/tools.test.js tests/health.test.js tests/guides.test.js tests/stays.test.js tests/rides.test.js",
->>>>>>> origin/main
+    "test": "node --test tests/content.test.js tests/events.test.js tests/discovery.test.js tests/photo-rights.test.js tests/tools.test.js tests/health.test.js tests/guides.test.js tests/stays.test.js tests/rides.test.js tests/vibes.test.js",
     "validate": "npm test && npm run build && node scripts/validate-build.js && npm run test:dom",
     "test:e2e": "playwright test",
     "content:audit": "node scripts/audit-content.js",
