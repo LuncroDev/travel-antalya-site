@@ -31,6 +31,7 @@ April and May are when Antalya wakes up. The resorts reopen, the ruins switch to
 | Sat 3 Apr | [Lady Macbeth](/events/lady-macbeth-2027-04-03-konyaalti/), a one-woman play, and *Ağustos Böceği ile Karınca* | Nazım Hikmet centre, Konyaaltı |
 | 8–11 Apr | [Auto World Expo Antalya](/events/auto-world-expo-antalya-2027/) | ANFAŞ Expo Center, Aksu |
 | Sat 10 Apr | [Emir Can İğrek](/events/emir-can-igrek-konseri-2027-04-10-konyaalti/) in concert | Nazım Hikmet centre |
+| Mon 12 Apr | [Sefa Doğanay – Tek mi Sandınız?](/events/sefa-doganay-tek-mi-sandiniz-2027-04-12-muratpasa/), stand-up and impressions (20:30) | Türkan Şoray Kültür Merkezi |
 | Fri 23 Apr | National Sovereignty and Children's Day, a public holiday | Nationwide |
 | Tue 27 Apr | [Dönüşüm – Franz Kafka](/events/donusum-franz-kafka-2027-04-27-konyaalti/), a one-actor *Metamorphosis* (20:00) | Nazım Hikmet centre |
 | 29 Apr – 2 May | Turkish Airlines Open, DP World Tour golf | National Golf Club, Belek |
@@ -49,7 +50,9 @@ Most of Antalya's spring stage programme isn't on sale yet. The Konyaaltı Munic
 - **27 April:** Onur Gözeten alone on stage in *Dönüşüm*, Atakan Yılmaz's version of Kafka's *Metamorphosis*, 20:00, 10+, from 750 TL. See the [event page](/events/donusum-franz-kafka-2027-04-27-konyaalti/).
 - **30 April:** *Bremen Mızıkacıları* (*The Town Musicians of Bremen*) from 450 TL, and [*Ayı*](/events/ayi-2027-04-30-konyaalti/) (Chekhov's *The Bear*, 20:00) from 750 TL on the venue list, 840 TL on the event page.
 - **11 May:** Oğuz Öztaş in *Bir İdam Mahkumunun Son Günü*, 20:00, 16+, 1,344 TL on the event page.
-- **5 June:** a **Turan Şengül** concert, from 1,000 TL, if you're staying into early summer.
+- **5 June:** a two-hour **Turan Şengül** folk concert at 20:30, from 1,100 TL, if you're staying into early summer. See the [event page](/events/turan-sengul-konseri-2027-06-05-konyaalti/).
+
+At the **Türkan Şoray Kültür Merkezi** in Muratpaşa, comedian **Sefa Doğanay** brings *Tek mi Sandınız?* back on **Monday 12 April** at 20:30 (10+, from 950 TL). See the [event page](/events/sefa-doganay-tek-mi-sandiniz-2027-04-12-muratpasa/).
 
 These are in Turkish. If you don't speak it, our guide to [theatre and comedy for non-Turkish speakers](/blog/antalya-theatre-comedy-non-turkish-speakers/) explains what works without the words. For March, see our [February–March 2027 guide](/blog/antalya-february-march-2027-whats-on/).
 

@@ -97,6 +97,8 @@ A few streets away, the **Atatürk House** is free. Atatürk stayed there on 18 
 
 Alanya's best ruins are the ones with the fewest visitors. [Syedra](/things-to-do/syedra-ancient-city/) stands about 400 metres up a hillside, 20 km south-east of town: a colonnaded street, baths, a church and a long view over the sea. Some 4,000 to 5,000 people lived here at its height. The ticket is **€7**, and there's parking, a café and toilets. The ministry's page says only lira are accepted, even though the price is in euros. Go in the morning, and wear shoes you trust.
 
+Further along the same coast, about 33 km from Alanya on the old Gazipaşa road, [Iotape](/things-to-do/iotape-ancient-city/) is wilder still: an unfenced Roman harbour town on a headland, with statue bases, a bath and a basilica, and a cove where you can swim over the ancient harbour remains.
+
 ## 10. Eat by the harbour, then choose your evening
 
 - [Kale Panorama](/restaurants/kale-panorama-restaurant/) on the castle road for the view;

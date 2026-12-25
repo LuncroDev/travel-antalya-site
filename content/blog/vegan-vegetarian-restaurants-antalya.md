@@ -19,7 +19,7 @@ Antalya is easier for meat-free eaters than its kebab reputation suggests. This 
 
 | Restaurant | Area | What it is | Hours on its own site |
 |---|---|---|---|
-| Level | Barbaros, Kaleiçi | Vegan and gluten-free | Tue–Sun 12:30–23:00 |
+| [Level](/restaurants/level-kaleici/) | Barbaros, Kaleiçi | Vegan and gluten-free | Tue–Sun 12:30–23:00 |
 | [Sisu Vegan Kitchen](/restaurants/sisu-vegan-kitchen-meltem/) | Meltem | Fully plant-based | Two versions, see below |
 | [Gaiya's Vegan House](/restaurants/gaiyas-vegan-house-konyaalti/) | Altınkum, Konyaaltı | 100% plant-based | Not published |
 | Fatma Sultan | Haşimişcan | Turkish, with a vegan menu | Mon–Sat 09:00–22:30, Sun 12:00–22:30 |
@@ -35,7 +35,7 @@ Coastal kitchens often shorten their hours in winter. None of these sites mentio
 
 These three cook with no animal products at all, so there are no questions about butter, stock or yoghurt.
 
-### Level, Kaleiçi
+### [Level](/restaurants/level-kaleici/), Kaleiçi
 
 Level sits at Civelek Sokak No:12 in Barbaros, and its web address places it in Kaleiçi. It calls itself a vegan and gluten-free restaurant. The menu runs from breakfast plates and pancakes to soups, a raw vegan section, bowls, burgers, wraps, smoothie bowls and cold-pressed juices.
 

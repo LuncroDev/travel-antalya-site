@@ -1147,8 +1147,7 @@
    "/images/uploads/venue-justiniano-deluxe-resort-1.webp",
    "/images/uploads/venue-justiniano-deluxe-resort-2.webp",
    "/images/uploads/venue-justiniano-deluxe-resort-3.webp",
-   "/images/uploads/venue-justiniano-deluxe-resort-4.webp",
-   "/images/uploads/venue-justiniano-deluxe-resort-5.webp"
+   "/images/uploads/venue-justiniano-deluxe-resort-4.webp"
   ],
   "errors": []
  },
@@ -1158,16 +1157,14 @@
    "/images/uploads/venue-kaila-beach-hotel-1.webp",
    "/images/uploads/venue-kaila-beach-hotel-2.webp",
    "/images/uploads/venue-kaila-beach-hotel-3.webp",
-   "/images/uploads/venue-kaila-beach-hotel-4.webp",
-   "/images/uploads/venue-kaila-beach-hotel-5.webp"
+   "/images/uploads/venue-kaila-beach-hotel-4.webp"
   ],
   "errors": []
  },
  "restaurants/level-kaleici": {
   "page": "https://levelkaleici.com/",
   "saved": [
-   "/images/uploads/venue-level-kaleici-1.webp",
-   "/images/uploads/venue-level-kaleici-2.webp"
+   "/images/uploads/venue-level-kaleici-1.webp"
   ],
   "errors": []
  },
@@ -1177,16 +1174,7 @@
    "/images/uploads/venue-cava-restaurant-kaleici-1.jpg",
    "/images/uploads/venue-cava-restaurant-kaleici-2.jpg",
    "/images/uploads/venue-cava-restaurant-kaleici-3.jpg",
-   "/images/uploads/venue-cava-restaurant-kaleici-4.jpg",
-   "/images/uploads/venue-cava-restaurant-kaleici-5.jpg",
-   "/images/uploads/venue-cava-restaurant-kaleici-6.jpg"
-  ],
-  "errors": []
- },
- "things-to-do/iotape-ancient-city": {
-  "page": "https://commons.wikimedia.org/wiki/File:Iotape_(Aytap),_Turkey.jpg",
-  "saved": [
-   "/images/uploads/venue-iotape-ancient-city-1.jpg"
+   "/images/uploads/venue-cava-restaurant-kaleici-4.jpg"
   ],
   "errors": []
  }

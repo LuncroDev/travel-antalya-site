@@ -7239,5 +7239,32 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Laparoscopic_operating_theatre.jpg",
   "usage_note": "Used on the health pages only. Not taken in Antalya and does not show any clinic we list.",
   "label": "Example photo, not Antalya"
+ },
+ {
+  "id": "commons-iotape-aytap-htkava",
+  "src": "/images/editorial/commons-iotape-aytap-htkava.jpg",
+  "alt": "Ruined stone walls of Iotape on a pine-covered headland, with grey rocks dropping into a clear turquoise cove and the open sea behind",
+  "caption": "The ruins of Iotape (Aytap) on their headland above the sea, between Alanya and Gazipaşa",
+  "region": "alanya",
+  "kind": "destination",
+  "author": "Htkava",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iotape_(Aytap),_Turkey.jpg",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Iotape_(Aytap),_Turkey.jpg",
+  "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Iotape_(Aytap),_Turkey.jpg/1920px-Iotape_(Aytap),_Turkey.jpg",
+  "attribution": "The ruins of Iotape (Aytap) on their headland above the sea, between Alanya and Gazipaşa. Photo: Htkava / Wikimedia Commons / CC BY-SA 4.0.",
+  "width": 1920,
+  "height": 1440,
+  "changes": "Downloaded as the 1920-pixel Commons thumbnail; no compositional alteration.",
+  "verifiedOn": "2026-12-25",
+  "notPropertyPhotography": true,
+  "area": "alanya",
+  "district_slug": "alanya",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Iotape_(Aytap),_Turkey.jpg",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Iotape_(Aytap),_Turkey.jpg",
+  "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Iotape_(Aytap),_Turkey.jpg/1920px-Iotape_(Aytap),_Turkey.jpg",
+  "usage_note": "Commons file and category pages returned url_not_found on 2026-12-25. Author and licence read from World History Encyclopedia's republication of the same file (worldhistory.org/image/5139, 'Ruins of Aytap', published 19 May 2016), which names the original as Wikimedia Commons 'Iotape_(Aytap),_Turkey.jpg' by Htkava under CC BY-SA 4.0. Downloaded by the selfhost Action and checked by eye: ruined walls on the Iotape headland above the sea. Not a property photograph."
  }
 ]

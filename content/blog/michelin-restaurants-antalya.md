@@ -67,7 +67,7 @@ A few notes from the guide's pages:
 
 ### Kaleiçi and the old centre
 
-- **Cava** — the garden restaurant of the [Casa Sur](/hotels/casa-sur-antalya/) boutique hotel, beside the Roman walls on Kandiller Sokak. Modern and seasonal: pasta and burgers alongside Turkish sharing plates, grilled fish and wood-fired dishes. Open daily 08:00–00:00. ₺₺₺.
+- **[Cava](/restaurants/cava-restaurant-kaleici/)** — the garden restaurant of the [Casa Sur](/hotels/casa-sur-antalya/) boutique hotel, beside the Roman walls on Kandiller Sokak. Modern and seasonal: pasta and burgers alongside Turkish sharing plates, grilled fish and wood-fired dishes. Open daily 08:00–00:00. ₺₺₺.
 - **[Seraser Fine Dining](/restaurants/seraser-fine-dining/)** — Anatolian dishes reworked over fire, in a historic house in Tuzcular. ₺₺₺.
 - **[Parlak](/restaurants/parlak-restaurant/)** — charcoal chicken and Turkish classics in the Zincirli Han by the Clock Tower. ₺₺.
 - **[Fatma Sultan](/restaurants/fatma-sultan-turk-mutfagi/)** — traditional dishes such as mantı and hünkar beğendi in a restored house in Haşimişcan. ₺₺.

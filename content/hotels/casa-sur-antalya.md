@@ -68,7 +68,7 @@ The few room pages that give details list a double bed, a private shower, air co
 
 ## Cava restaurant and the terrace bar
 
-Cava is the hotel's own restaurant, run by a private chef. Its page describes Mediterranean and Anatolian cooking built on local produce and herbs from the garden, with seasonal menus. Breakfast and brunch are served in the garden, from a Turkish breakfast to homemade dishes, and the brochure says breakfast can be made to order. The bar mixes cocktails with fruit from the garden, and the brochure says the wines come from small Turkish producers. Cava's page gives no hours or prices; you book with a form or on WhatsApp. For other places nearby, see [where to eat in Kaleiçi](/blog/where-to-eat-in-kaleici/).
+Cava is the hotel's own restaurant, run by a private chef; it now has [its own page](/restaurants/cava-restaurant-kaleici/). Its page describes Mediterranean and Anatolian cooking built on local produce and herbs from the garden, with seasonal menus. Breakfast and brunch are served in the garden, from a Turkish breakfast to homemade dishes, and the brochure says breakfast can be made to order. The bar mixes cocktails with fruit from the garden, and the brochure says the wines come from small Turkish producers. Cava's page gives no hours or prices; you book with a form or on WhatsApp. For other places nearby, see [where to eat in Kaleiçi](/blog/where-to-eat-in-kaleici/).
 
 ## A garden that fruits in winter
 
