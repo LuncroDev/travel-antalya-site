@@ -27,6 +27,10 @@ module.exports = function (eleventyConfig) {
   for (const [name, fn] of Object.entries(require('./lib/discovery'))) eleventyConfig.addFilter(name, fn);
   for (const [name, fn] of Object.entries(require('./lib/ui'))) eleventyConfig.addFilter(name, fn);
   for (const [name, fn] of Object.entries(require('./lib/vibes'))) eleventyConfig.addFilter(name, fn);
+  const covers = require('./lib/event-covers'), { eventPhoto } = require('./lib/ui');
+  eleventyConfig.addFilter('eventCover', covers.eventCover);
+  eleventyConfig.addFilter('coverArt', covers.coverArt);
+  eleventyConfig.addFilter('coverDate', covers.coverDate);
   const eventUtils = require('./lib/events');
   for (const name of ['eventDate', 'eventStatus', 'eventStatusLabel', 'eventDateLabel']) eleventyConfig.addFilter(name, eventUtils[name]);
   eleventyConfig.on('eleventy.after', () => { require('./scripts/sitemap')(); require('./scripts/validate-built-photo-rights')(); });
@@ -72,9 +76,11 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addCollection("events", function (collectionApi) {
     const matched = collectionApi.getFilteredByGlob("content/events/*.md");
-    return matched.sort((a, b) => {
+    const sorted = matched.sort((a, b) => {
       return (eventUtils.eventDate(a.data.start_date) || '9999').localeCompare(eventUtils.eventDate(b.data.start_date) || '9999');
     });
+    covers.assignCovers(sorted.map(e => e.data), d => !!eventPhoto(d));
+    return sorted;
   });
 
   eleventyConfig.addCollection("eventCategories", function (collectionApi) {

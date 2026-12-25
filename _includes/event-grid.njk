@@ -1,5 +1,5 @@
 {# Event directory with filters. Expects eventItems; showCategory (bool). #}
-{% from 'ui.njk' import icon, pic, credit %}
+{% from 'ui.njk' import icon %}{% from 'event-cover.njk' import eventMedia %}
 <div data-event-directory>
   <form data-event-filters class="toolbar" hidden aria-label="Filter events">
     <div class="search-pill">{{ icon('search') }}<label class="sr-only" for="ev-q">Search events</label><input id="ev-q" type="search" name="query" placeholder="Event, venue or category" autocomplete="off"></div>
@@ -15,14 +15,9 @@
   <p data-event-count role="status" aria-live="polite"></p>
   <div class="card-grid">
     {% for e in eventItems %}
-    {% set status = e.data | eventStatus %}{% set ph = e.data | eventPhoto(editorialPhotos) %}{% set md = e.data.start_date | monthDay %}{% set href = '/events/' + (e.data.slug or (e.data.title | slugify)) + '/' %}
+    {% set status = e.data | eventStatus %}{% set ph = e.data | eventPhoto(editorialPhotos) %}{% set href = '/events/' + (e.data.slug or (e.data.title | slugify)) + '/' %}
     <article class="card" data-event data-title="{{ e.data.title | escape }}" data-venue="{{ e.data.venue | escape }}" data-category="{{ e.data.category | escape }}" data-start="{{ e.data.start_date | eventDate }}" data-end="{{ e.data.end_date | eventDate }}" data-verified="{{ e.data.date_verified }}" data-uncertain="{{ e.data.status_uncertain }}" data-status="{{ status }}">
-      <div class="card-media">
-        <a href="{{ href }}" tabindex="-1" aria-hidden="true">{% if ph %}{{ pic(ph.src, ph.alt, '(max-width: 700px) 92vw, 24vw', false, ph.width, ph.height) }}{% else %}<span class="card-blank"></span>{% endif %}</a>
-        {% if md.day and e.data.date_verified %}<span class="date-badge"><small>{{ md.month }}</small><strong>{{ md.day }}</strong></span>{% endif %}
-        {% if ph.label %}<span class="card-area">{{ icon('camera') }} {{ ph.label }}</span>{% elif ph.contextual %}<span class="card-area">{{ icon('camera') }} Area photo{% if e.data.neighborhood %} · {{ e.data.neighborhood }}{% endif %}</span>{% endif %}
-        {{ credit(ph) }}
-      </div>
+      {{ eventMedia(e.data, ph, href, '(max-width: 700px) 92vw, 24vw') }}
       <p class="card-eyebrow">{{ e.data.category }} · <span data-event-status>{{ status | eventStatusLabel }}</span></p>
       <h3 class="card-title"><a href="{{ href }}">{{ e.data.title }}</a>{{ icon('arrow-up-right', 'card-arrow') }}</h3>
       {% if e.data.admission_note %}<p class="event-admission-note"><strong>Entry:</strong> {{ e.data.admission_note }}</p>{% endif %}

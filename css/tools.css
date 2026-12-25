@@ -85,6 +85,8 @@
 .xp-card.is-on { background: var(--orange-soft); border-radius: 14px; padding-left: 8px; }
 .xp-card-img { position: relative; display: block; height: 100px; }
 .xp-card-img img, .xp-card-img .tk-noimg { width: 116px; height: 100px; object-fit: cover; border-radius: 12px; background: var(--sky); display: block; }
+.xp-card-img .ev-cover { width: 116px; border-radius: 12px; }
+.xp-card-img .ev-cover svg { width: 178px; max-width: none; height: 134px; top: 8px; left: -67px; right: auto; }
 .xp-card-img small { position: absolute; left: 6px; bottom: 6px; background: rgba(7, 43, 68, .8); color: #fff; font-size: .75rem; line-height: 1; padding: 4px 7px; border-radius: 999px; }
 .xp-kick { font-size: .95rem; color: var(--muted); margin: 0 0 3px; line-height: 1.35; }
 .xp-card h3 { font-size: 1.25rem; line-height: 1.2; margin: 0 0 4px; }
