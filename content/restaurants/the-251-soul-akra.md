@@ -25,7 +25,7 @@ michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (c
 vibes: ["bars", "music"]
 vibe_line: "Jazz, blues and soul at Akra on winter nights."
 ---
-The 251 Soul is the jazz club of the [Akra Antalya](/hotels/akra-hotel/) hotel, on Lara Caddesi, east of the old town. If you'd rather listen to a saxophone than shout over a DJ, start here. We read Akra's own pages on 25 December 2026. Some of them reached us as stored copies from November and December.
+The 251 Soul is the jazz club of the [Akra Antalya](/hotels/akra-hotel/) hotel, on Lara Caddesi, east of the old town. If you'd rather listen to a saxophone than shout over a DJ, start here. We read Akra's own pages on 25 December 2026.
 
 ## Why it's called 251
 
