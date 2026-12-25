@@ -17,6 +17,14 @@ identity_unverified: true
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 status_note: 'Identity requires confirmation: older Hasanağa page remains live; a 2025 institutional listing uses Karma Kaleiçi / Hasanağa Karma.'
 photos_official:
+  - src: "/images/uploads/venue-hasanaga-restaurant-cc-1.jpg"
+    alt: "Garden of Hasanağa Restaurant with green tablecloths on long rows of tables, under a roof of vines beside an old stone wall"
+    caption: "The garden under the vines (2012)"
+    label: "The garden in 2012"
+    credit: "Elelicht / Wikimedia Commons"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+    source: "https://commons.wikimedia.org/wiki/File:Antalya_Restaurant_Hasana%C4%9Fa.JPG"
   - src: "/images/uploads/venue-hasanaga-restaurant-p01.webp"
     credit: "mekanlar.com"
     source: "https://mekanlar.com/mekan/hasanaga-restaurant-barbaros-antalya"
