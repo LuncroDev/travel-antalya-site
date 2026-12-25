@@ -11,6 +11,7 @@ test('event covers stay inside the card, clear of the date, at phone and desktop
       const b = m.querySelector('.ev-cover b');
       return { name: b.textContent, ok: text.top >= (badge ? badge.bottom : box.top) && text.bottom <= box.bottom && b.scrollWidth <= b.clientWidth + 1 };
     }).filter(x => !x.ok));
+    await expect.poll(() => page.evaluate(() => [...document.querySelectorAll('[data-event]:not([hidden]) .ev-cover')].filter(c => c.offsetWidth && !c.querySelector('use').getBBox().width).length), 'drawing missing').toBe(0);
     expect(bad, `at ${width}px`).toEqual([]);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBeTruthy();
   }
