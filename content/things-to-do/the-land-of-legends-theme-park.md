@@ -82,4 +82,4 @@ The address is Kadriye Mahallesi, Atatürk Caddesi 104/1-2, 07525 Serik. The par
 
 ## Nearby
 
-For dinner, see our [Land of Legends restaurants](/blog/the-land-of-legends-restaurants/) guide; [NEMO](/restaurants/nemo-restaurant-lounge/) and [Asil](/restaurants/asil-restaurant-kadriye/) are close by. The Roman [Aspendos Theatre](/things-to-do/aspendos-theatre/) makes a good second day out. More ideas: [things to do in Belek](/blog/things-to-do-in-belek/), [Antalya with kids in winter](/blog/antalya-with-kids-in-winter-2026-27/) and our [Serik guide](/destinations/serik/).
+For dinner, see our [Land of Legends restaurants](/blog/the-land-of-legends-restaurants/) guide; [NEMO](/restaurants/nemo-restaurant-lounge/) and [Asil](/restaurants/asil-restaurant-kadriye/) are close by. The Roman [Aspendos Theatre](/things-to-do/aspendos-theatre/) makes a good second day out. More ideas: [things to do in Belek](/blog/things-to-do-in-belek/), [Antalya with kids in winter](/blog/antalya-with-kids-in-winter-2026-27/) and our [Belek guide](/destinations/belek/).

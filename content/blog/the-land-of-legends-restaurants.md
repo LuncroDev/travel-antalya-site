@@ -88,7 +88,7 @@ For a family day in winter, see our [Antalya with kids in winter](/blog/antalya-
 
 ## Getting there
 
-The Land of Legends is in Kadriye, in the Belek resort area. Guests at the [Kingdom Hotel](/hotels/the-land-of-legends-kingdom-hotel/) are a short walk away, and many [Belek hotels](/hotels/?area=Belek) sit within a short taxi ride. Our [Serik district guide](/destinations/serik/) covers the area.
+The Land of Legends is in Kadriye, in the Belek resort area. Guests at the [Kingdom Hotel](/hotels/the-land-of-legends-kingdom-hotel/) are a short walk away, and many [Belek hotels](/hotels/?area=Belek) sit within a short taxi ride. Our [Belek guide](/destinations/belek/) covers the area.
 
 ## FAQ
 

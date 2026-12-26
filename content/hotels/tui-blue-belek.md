@@ -36,7 +36,7 @@ TUI BLUE Belek is an adults-only hotel right on the beach at Boğazkent, the qui
 
 ## Where it is
 
-The address is Boğazkent Mahallesi, Mehmet Akif Caddesi, 29. Sokak No. 9, 07552 Belek-Boğazkent (+90 242 731 09 00). Belek town is about 5 km away, and a shopping centre is 600 m from the door. The courses at Belek and Kadriye are "a short drive"; our [golf pages](/golf/) cover each club. [Aspendos theatre](/things-to-do/aspendos-theatre/) is also in this district. See the [Serik district guide](/destinations/serik/) for the area.
+The address is Boğazkent Mahallesi, Mehmet Akif Caddesi, 29. Sokak No. 9, 07552 Belek-Boğazkent (+90 242 731 09 00). Belek town is about 5 km away, and a shopping centre is 600 m from the door. The courses at Belek and Kadriye are "a short drive"; our [golf pages](/golf/) cover each club. [Aspendos theatre](/things-to-do/aspendos-theatre/) is also in this district. See the [Belek guide](/destinations/belek/) for the area.
 
 ## The setting
 

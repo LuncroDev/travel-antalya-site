@@ -21,6 +21,11 @@ module.exports = function () {
   const custom = {
     '/blog/antalya-weather-by-months-what-to-expect-before-you-visit/': { de: '/de/wetter-antalya/', ru: '/ru/pogoda-v-antalii/' }
   };
+  const weather = path.join(__dirname, '..', 'content', 'weather', 'de');
+  for (const file of fs.existsSync(weather) ? fs.readdirSync(weather).filter(f => f.endsWith('.md')) : []) {
+    const m = fs.readFileSync(path.join(weather, file), 'utf8').match(/^translationOf:\s*["']?([^"'\n]+?)["']?\s*$/m);
+    if (m) custom[m[1]] = { de: `/de/${file.replace('.md', '')}/` };
+  }
   for (const [en, langs] of Object.entries(custom)) map[en] = { ...(map[en] || { en }), ...langs };
   return map;
 };

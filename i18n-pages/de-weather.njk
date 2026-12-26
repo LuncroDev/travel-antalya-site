@@ -3,8 +3,8 @@ layout: base.njk
 lang: de
 translationOf: "/blog/antalya-weather-by-months-what-to-expect-before-you-visit/"
 permalink: /de/wetter-antalya/index.html
-pageTitle: "Wetter Antalya: Klima, Temperaturen und Meer nach Monaten"
-pageDescription: "Wetter in Antalya Monat für Monat: Temperaturen, Regentage, Sonnenstunden und Meerestemperatur nach Daten des MGM, plus der beste Monat für Ihre Reise."
+pageTitle: "Wetter Antalya: 9-Tage-Vorhersage und Klima pro Monat"
+pageDescription: "Wetter Antalya aktuell: Temperatur und 9-Tage-Vorhersage mit Regen, dazu Klimatabelle, Meerestemperatur und die beste Reisezeit für jeden Monat."
 ogImage: "/images/photos/coastal-extra-1.jpg"
 eleventyExcludeFromCollections: true
 schema:
@@ -16,7 +16,7 @@ schema:
   url: "https://travel-antalya.com/de/wetter-antalya/"
   image: "https://travel-antalya.com/images/photos/coastal-extra-1.jpg"
   datePublished: "2026-12-18"
-  dateModified: "2026-12-18"
+  dateModified: "2026-12-26"
   author:
     "@type": "Organization"
     name: "Travel Antalya"
@@ -48,7 +48,7 @@ schema:
     <div class="intro-card">
       <div class="intro-text">
         <p>Das Wetter in Antalya folgt einem einfachen Mittelmeermuster: lange, heiße, fast regenlose Sommer und milde, nasse Winter. Im Juli scheint die Sonne in der Stadt mehr als 11 Stunden am Tag, im Januar immer noch rund 5. Am stärksten ändern sich im Lauf des Jahres Regen, Meerestemperatur und Hitze – und davon hängt ab, ob ein Monat zu einem Badeurlaub, einer Reise zu Ruinen und Altstadt oder einer ruhigen Winterpause passt.</p>
-        <p>Dieser Ratgeber zeigt das Wetter in Antalya Monat für Monat. Grundlage sind die offiziellen Klimastatistiken des Türkischen Staatlichen Wetterdienstes (MGM) für die Station Antalya sowie die durchschnittlichen Meerestemperaturen des MGM für die türkische Mittelmeerküste. Ausführlichere Artikel zu jedem einzelnen Monat finden Sie über die <a href="/blog/antalya-weather-by-months-what-to-expect-before-you-visit/">englische Fassung dieses Ratgebers</a> (auf Englisch). Wenn Sie stattdessen die aktuelle Temperatur suchen, lesen Sie <a href="/blog/current-antalya-weather-in-turkey/">Antalya weather today</a> (auf Englisch).</p>
+        <p>Dieser Ratgeber zeigt das Wetter in Antalya Monat für Monat. Grundlage sind die offiziellen Klimastatistiken des Türkischen Staatlichen Wetterdienstes (MGM) für die Station Antalya sowie die durchschnittlichen Meerestemperaturen des MGM für die türkische Mittelmeerküste. Ausführlichere Artikel zu jedem einzelnen Monat finden Sie über die <a href="/blog/antalya-weather-by-months-what-to-expect-before-you-visit/">englische Fassung dieses Ratgebers</a> (auf Englisch). Die aktuelle Temperatur und die Vorhersage für die nächsten neun Tage stehen gleich unter dieser Einleitung.</p>
       </div>
     </div>
   </div>
@@ -57,6 +57,11 @@ schema:
 <section class="section">
   <div class="container">
     <article class="prose">
+      {% set wxBig = true %}{% set wxPlace = 'city' %}{% include 'weather-now.njk' %}
+      <h2 id="vorhersage">Wetter Antalya aktuell und in den nächsten 9 Tagen</h2>
+      <p>Oben sehen Sie die aktuelle Temperatur und die Vorhersage für neun Tage mit Regenmenge und Wind. In der Auswahl können Sie zu Side, Belek, Lara, Alanya, Kemer, Kaş oder Kalkan wechseln. Die Daten stammen vom norwegischen Wetterdienst MET Norway und werden etwa jede halbe Stunde aktualisiert.</p>
+      <p>Viele Seiten zeigen ein <strong>14-, 16- oder 30-Tage-Wetter für Antalya</strong>. Verlässlich sind davon meist nur die ersten vier bis fünf Tage, bis zu neun Tage zeigen den Trend. Für alles, was weiter weg liegt, sagen Ihnen die Monatswerte in der Tabelle mehr als eine Tagesvorhersage.</p>
+      <p>Eigene Seiten mit Vorhersage und Klimatabelle gibt es für <a href="/de/wetter-side/">Side</a>, <a href="/de/wetter-alanya/">Alanya</a>, <a href="/de/wetter-belek/">Belek</a>, <a href="/de/wetter-lara/">Lara</a> und <a href="/de/wetter-kemer/">Kemer</a>.</p>
       <h2 id="auf-einen-blick">Wetter in Antalya auf einen Blick</h2>
       <p>Durchschnittlicher Tageshöchstwert, Nachttiefstwert, Regentage, Niederschlagsmenge, Sonnenscheindauer und Meerestemperatur, Monat für Monat.</p>
       <div style="overflow-x: auto;">

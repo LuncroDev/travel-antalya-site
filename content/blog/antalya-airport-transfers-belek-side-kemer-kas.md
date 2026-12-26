@@ -56,7 +56,7 @@ The airport operator's Turkish transport page says the **AntRay tram** runs on t
 
 ## Antalya Airport to Belek
 
-Belek is the closest resort area. Ela Excellence Resort's factsheet puts the airport 35 km away, and GoTürkiye's golf page lists Sueno Golf Belek at "30 minutes to airport". A taxi or hotel transfer is the practical way to go. No bus runs straight from the airport to Belek, and Havaş does not serve it. The city's timetable lists line BA22 from Meydan to Belek, about an hour, so by public transport you take the tram to Meydan and change. Browse [Belek hotels](/hotels/?area=Belek) or read our [Serik and Belek guide](/destinations/serik/). Golfers should check whether their package includes the transfer; our [Belek golf season guide](/blog/belek-golf-season-when-to-play/) covers the rest.
+Belek is the closest resort area. Ela Excellence Resort's factsheet puts the airport 35 km away, and GoTürkiye's golf page lists Sueno Golf Belek at "30 minutes to airport". A taxi or hotel transfer is the practical way to go. No bus runs straight from the airport to Belek, and Havaş does not serve it. The city's timetable lists line BA22 from Meydan to Belek, about an hour, so by public transport you take the tram to Meydan and change. Browse [Belek hotels](/hotels/?area=Belek) or read our [Belek guide](/destinations/belek/). Golfers should check whether their package includes the transfer; our [Belek golf season guide](/blog/belek-golf-season-when-to-play/) covers the rest.
 
 ## Antalya Airport to Side
 

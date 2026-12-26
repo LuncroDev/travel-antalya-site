@@ -1,10 +1,11 @@
 const { absoluteUrl, publicUrl, slugify } = require('../lib/content');
 const { eventStatus, eventDateLabel } = require('../lib/events');
 const { healthSchema } = require('../lib/health');
-const { guideSchema } = require('../lib/guides');
+const { guideSchema, weatherSchema } = require('../lib/guides');
+const { placeSchema } = require('../lib/places');
 // Practical guide shown on this page (front matter `guide_page`, text in _data/guides.js).
 const guide = data => data.guide_page && data.guides[data.guide_page];
-const entity = data => data.hotel || data.event || data.thing || data.restaurant || data.r || data.golf || data.post;
+const entity = data => data.wp || data.dg || data.hotel || data.event || data.thing || data.restaurant || data.r || data.golf || data.post;
 const kindOf = data => data.hotel ? 'hotels' : (data.restaurant || data.r) ? 'restaurants' : data.golf ? 'golf' : data.thing ? 'things-to-do' : data.event ? 'events' : data.post ? 'blog' : '';
 const SECTION = { hotels: ['Places to stay', '/hotels/'], restaurants: ['Eat & drink', '/restaurants/'], golf: ['Golf', '/golf/'], 'things-to-do': ['Things to do', '/things-to-do/'], events: ['Events', '/events/'], blog: ['Blog', '/blog/'] };
 // First part of a neighbourhood such as "Konyaaltı / Four Hills Hotel" or "Kadriye / Üçkum Tepesi".
@@ -28,14 +29,14 @@ function listingTitle(data) {
 
 const LOCAL_SECTION = { de: ['Sehenswürdigkeiten', '/de/things-to-do/'], ru: ['Достопримечательности', '/ru/things-to-do/'] };
 // hp: one health guide (any language). hl: the German or Russian health front page or hospital finder.
-const localeOf = data => data.thing?.data.lang || data.hp?.lang || data.hl?.lang || data.lang || 'en';
+const localeOf = data => data.wp?.data.lang || data.thing?.data.lang || data.hp?.lang || data.hl?.lang || data.lang || 'en';
 
 module.exports = {
   // Language of the page ('en', 'de' or 'ru') and the English URL it translates.
   locale: localeOf,
-  altKey: data => data.thing?.data.translationOf || data.hp?.translationOf || data.hl?.translationOf || data.translationOf || publicUrl(data.page.url),
-  pageTitle: data => entity(data)?.data.seo_title || data.hp?.seo_title || data.hl?.seo_title || guide(data)?.seo_title || listingTitle(data) || entity(data)?.data.title || data.cat?.name && `${data.cat.name} events in Antalya` || data.destination?.name && `${data.destination.name} travel guide` || data.pageTitle || 'Travel Antalya',
-  pageDescription: data => entity(data)?.data.seo_description || data.hp?.seo_description || data.hl?.seo_description || guide(data)?.seo_description || entity(data)?.data.excerpt || data.cat?.name && `Explore sourced ${data.cat.name.toLowerCase()} listings, upcoming dates and past editions in Antalya.` || data.destination?.description || data.pageDescription || 'An independent guide to Antalya and its coast.',
+  altKey: data => data.wp?.data.translationOf || data.thing?.data.translationOf || data.hp?.translationOf || data.hl?.translationOf || data.translationOf || publicUrl(data.page.url),
+  pageTitle: data => entity(data)?.data.seo_title || data.hp?.seo_title || data.hl?.seo_title || guide(data)?.seo_title || listingTitle(data) || entity(data)?.data.title || data.cat?.name && `${data.cat.name} events in Antalya` || data.pageTitle || 'Travel Antalya',
+  pageDescription: data => entity(data)?.data.seo_description || data.hp?.seo_description || data.hl?.seo_description || guide(data)?.seo_description || entity(data)?.data.excerpt || data.cat?.name && `Explore sourced ${data.cat.name.toLowerCase()} listings, upcoming dates and past editions in Antalya.` || data.pageDescription || 'An independent guide to Antalya and its coast.',
   pageUrl: data => publicUrl(data.page.url),
   ogImage: data => absoluteUrl(entity(data)?.data.cover || data.cat?.events?.[0]?.data.cover || ((data.hp || data.hl) && `/images/editorial/${(data.hp || data.hl).photo}.jpg`) || data.ogImage),
   // Last time the page's facts were checked; used for the sitemap's <lastmod>.
@@ -58,6 +59,8 @@ module.exports = {
     if (data.hl) return healthSchema(absoluteUrl(publicUrl(data.page.url)), { ...data.hl, title: data.hl.seo_title, description: data.hl.seo_description });
     if (data.health_page) return healthSchema(absoluteUrl(publicUrl(data.page.url)), { ...data.health[data.health_page], title: data.pageTitle, description: data.pageDescription });
     if (!item) return data.schema ? JSON.parse(JSON.stringify(data.schema)) : null;
+    if (data.dg) return placeSchema(absoluteUrl(publicUrl(data.page.url)), item);
+    if (data.wp) return weatherSchema(absoluteUrl(publicUrl(data.page.url)), item, localeOf(data));
     // Omit Event rich results until time, admission and structured venue fields are fully maintained.
     if (data.event) return null;
     const url = absoluteUrl(publicUrl(data.page.url));

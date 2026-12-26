@@ -45,7 +45,7 @@ All prices are in Turkish lira with VAT included. On the PDF the prices sit apar
 
 ## The setting
 
-The address is Kadriye Mahallesi, Atatürk 3 Caddesi No. 1/11, Serik. The site describes a spacious dining room with a pizza counter and a bar, plus what it calls a "panoramic alfresco" area for eating outside. It does not say what the outdoor area looks over, and it mentions no sea view. Our [Serik district guide](/destinations/serik/) covers Kadriye and Belek.
+The address is Kadriye Mahallesi, Atatürk 3 Caddesi No. 1/11, Serik. The site describes a spacious dining room with a pizza counter and a bar, plus what it calls a "panoramic alfresco" area for eating outside. It does not say what the outdoor area looks over, and it mentions no sea view. Our [Belek guide](/destinations/belek/) covers Kadriye and Belek.
 
 ## When to go
 

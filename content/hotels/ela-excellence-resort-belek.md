@@ -71,7 +71,7 @@ Ela Excellence Resort Belek is a big all-inclusive resort on the Belek coast. Th
 
 ## Where it is
 
-The address is İskele Mevkii, Belek, in Serik district. The factsheet gives Antalya Airport as 35 km away, Antalya city centre 45 km and Belek centre 2 km. Our [Serik and Belek district guide](/destinations/serik/) covers the area, and the [Aspendos theatre](/things-to-do/aspendos-theatre/) is the classic half-day trip from here.
+The address is İskele Mevkii, Belek, in Serik district. The factsheet gives Antalya Airport as 35 km away, Antalya city centre 45 km and Belek centre 2 km. Our [Belek guide](/destinations/belek/) covers the area, and the [Aspendos theatre](/things-to-do/aspendos-theatre/) is the classic half-day trip from here.
 
 ## The setting
 

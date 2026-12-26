@@ -58,7 +58,7 @@ Limak Lara Deluxe Hotel & Resort belongs to Limak Hotels, the hotel arm of Turke
 
 ## Kemerağzı, close to the airport
 
-The official address is Kemerağzı Mahallesi, Yaşar Sobutay Bulvarı No: 46, Aksu, Antalya. The group's page dates the opening to June 2006. The hotel's site gives about 20 minutes to Antalya Airport and the group's page about 10, so either way this is one of the easier transfers on the coast, which suits short breaks and families wary of long drives. The beach in front is sandy, with a beach bar and water sports. For more on this stretch, see our [Kundu hotels compared](/blog/kundu-hotels-compared/) and the [Aksu district guide](/destinations/aksu/).
+The official address is Kemerağzı Mahallesi, Yaşar Sobutay Bulvarı No: 46, Aksu, Antalya. The group's page dates the opening to June 2006. The hotel's site gives about 20 minutes to Antalya Airport and the group's page about 10, so either way this is one of the easier transfers on the coast, which suits short breaks and families wary of long drives. The beach in front is sandy, with a beach bar and water sports. For more on this stretch, see our [Kundu hotels compared](/blog/kundu-hotels-compared/) and the [Lara guide](/destinations/lara/).
 
 ## The Asian look
 

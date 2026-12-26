@@ -49,7 +49,7 @@ Pine Beach Belek is a big seafront resort in Belek, in the Serik district east o
 
 ## Pines down to the sea on Kongre Caddesi
 
-The official address is Belek Mahallesi, Kongre Caddesi No:122/1, Serik, Antalya. The hotel says it sits right on the seafront with a wide stretch of beach, about 3 km from Belek town centre, 33 km from Antalya Airport and 45 km from Antalya city centre. The pages don't say whether the beach is sand or shingle, or whether there's a pier. For days out from here, our guide to [things to do in Belek](/blog/things-to-do-in-belek/) covers the beaches, ruins and golf nearby, and the [Serik district page](/destinations/serik/) sets the area in context.
+The official address is Belek Mahallesi, Kongre Caddesi No:122/1, Serik, Antalya. The hotel says it sits right on the seafront with a wide stretch of beach, about 3 km from Belek town centre, 33 km from Antalya Airport and 45 km from Antalya city centre. The pages don't say whether the beach is sand or shingle, or whether there's a pier. For days out from here, our guide to [things to do in Belek](/blog/things-to-do-in-belek/) covers the beaches, ruins and golf nearby, and the [Belek guide](/destinations/belek/) sets the area in context.
 
 ## A big resort that also hosts congresses
 

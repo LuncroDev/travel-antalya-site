@@ -47,7 +47,7 @@ Megasaray Club Belek was the Megasaray group's first hotel, open since 1992 on t
 
 ## Where it is
 
-The address is Kadriye Mahallesi, Üçkum Tepesi Caddesi No: 8, Belek. The hotel pages give the grounds as 130,000 m²; the group's About page says 121 decares. The Megasaray Football Center is within walking distance. Our [Serik district guide](/destinations/serik/) covers the area, and [Aspendos](/things-to-do/aspendos-theatre/) and the [Köprülü Canyon](/things-to-do/koprulu-canyon/) make good days out.
+The address is Kadriye Mahallesi, Üçkum Tepesi Caddesi No: 8, Belek. The hotel pages give the grounds as 130,000 m²; the group's About page says 121 decares. The Megasaray Football Center is within walking distance. Our [Belek guide](/destinations/belek/) covers the area, and [Aspendos](/things-to-do/aspendos-theatre/) and the [Köprülü Canyon](/things-to-do/koprulu-canyon/) make good days out.
 
 ## The setting
 

@@ -94,7 +94,7 @@ The club is open all year. Its 2026 and 2027 overseeding calendars mark days as 
 
 ## Staying on the course
 
-[Sueno Hotels Golf Belek](/hotels/sueno-hotels-golf-belek/) has 174 rooms, and the course page puts both courses 50 m from it. The Deluxe, with 426 rooms and a private beach, is about 300 m away, or a six-minute walk or free buggy ride. Guests of either hotel can use both. Antalya Airport is 30 km, about 30 minutes, away. More in our [Belek (Serik) guide](/destinations/serik/).
+[Sueno Hotels Golf Belek](/hotels/sueno-hotels-golf-belek/) has 174 rooms, and the course page puts both courses 50 m from it. The Deluxe, with 426 rooms and a private beach, is about 300 m away, or a six-minute walk or free buggy ride. Guests of either hotel can use both. Antalya Airport is 30 km, about 30 minutes, away. More in our [Belek guide](/destinations/belek/).
 
 ## Requesting a tee time
 

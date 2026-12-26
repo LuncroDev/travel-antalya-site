@@ -35,7 +35,7 @@ TUI BLUE Side is an adults-only hotel in the Kumköy area west of Side, run by T
 
 ## Where it is
 
-The contact address is Evrenseki Mahallesi, 07330 Manavgat, and the FAQ places the hotel in Kumköy, on a long sandy beach. TUI gives Side Old Town as 7 km away (the FAQ says 7–8 km), which puts [Side's ancient city](/things-to-do/side-ancient-city/) and the [Temple of Apollo](/blog/side-day-trip-from-antalya/) within an easy taxi ride. See our [Manavgat district guide](/destinations/manavgat/) for the area.
+The contact address is Evrenseki Mahallesi, 07330 Manavgat, and the FAQ places the hotel in Kumköy, on a long sandy beach. TUI gives Side Old Town as 7 km away (the FAQ says 7–8 km), which puts [Side's ancient city](/things-to-do/side-ancient-city/) and the [Temple of Apollo](/blog/side-day-trip-from-antalya/) within an easy taxi ride. See our [Side guide](/destinations/side/) for the area.
 
 ## The setting
 

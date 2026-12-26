@@ -47,7 +47,7 @@ Kempinski Hotel The Dome sits on the Belek coast east of Antalya, and golf shape
 
 ## Where it is
 
-The resort is in Belek, the golf and resort strip in Serik district. Kempinski's location page lists only "Belek, Türkiye" rather than a street address, so use the hotel name and the map link from the official site when you book a transfer. See our [Serik district guide](/destinations/serik/) for what else is nearby, including the Roman theatre at [Aspendos](/things-to-do/aspendos-theatre/).
+The resort is in Belek, the golf and resort strip in Serik district. Kempinski's location page lists only "Belek, Türkiye" rather than a street address, so use the hotel name and the map link from the official site when you book a transfer. See our [Belek guide](/destinations/belek/) for what else is nearby, including the Roman theatre at [Aspendos](/things-to-do/aspendos-theatre/).
 
 ## The setting
 

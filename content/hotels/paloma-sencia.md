@@ -47,7 +47,7 @@ Paloma Sencia is the newest member of the Paloma Hotels family, whose Antalya re
 
 ## The newest Paloma, on Kongre Caddesi
 
-The official address is Belek Mahallesi, Kongre Caddesi, Paloma Hotels Sencia No:24/Z1, Serik. The site's metadata points to 2025 as its first season. Paloma gives 8.5 km to the town of Serik, 35 km to Antalya Airport and 45 km to Antalya city centre. The beach is described in glowing terms, with water sports and private cabanas, but the hotel does not say whether it is sand or shingle or how long it is. For what lies around it, see our [Serik district page](/destinations/serik/) and the [airport transfers guide](/blog/antalya-airport-transfers-belek-side-kemer-kas/).
+The official address is Belek Mahallesi, Kongre Caddesi, Paloma Hotels Sencia No:24/Z1, Serik. The site's metadata points to 2025 as its first season. Paloma gives 8.5 km to the town of Serik, 35 km to Antalya Airport and 45 km to Antalya city centre. The beach is described in glowing terms, with water sports and private cabanas, but the hotel does not say whether it is sand or shingle or how long it is. For what lies around it, see our [Belek guide](/destinations/belek/) and the [airport transfers guide](/blog/antalya-airport-transfers-belek-side-kemer-kas/).
 
 ## A resort built for meetings as well as holidays
 

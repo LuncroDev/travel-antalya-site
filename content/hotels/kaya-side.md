@@ -55,7 +55,7 @@ Kaya Side is the Kaya Hotels & Resorts property on the Side coast, and it runs o
 
 ## Forest, a lake and the sea at Titreyengöl
 
-The official address is Titreyengöl Mevkii, Sorgun, Manavgat. Kaya makes the most of the setting, describing a resort where forest, lake and sea views meet. The hotel does not publish its distance from Antalya Airport, from the ruins of [ancient Side](/things-to-do/side-ancient-city/) or from Manavgat town, and it does not say whether its beach is sand or shingle. Our [Sorgun hotels compared](/blog/sorgun-hotels-compared/) guide and the [Manavgat district page](/destinations/manavgat/) cover the area.
+The official address is Titreyengöl Mevkii, Sorgun, Manavgat. Kaya makes the most of the setting, describing a resort where forest, lake and sea views meet. The hotel does not publish its distance from Antalya Airport, from the ruins of [ancient Side](/things-to-do/side-ancient-city/) or from Manavgat town, and it does not say whether its beach is sand or shingle. Our [Sorgun hotels compared](/blog/sorgun-hotels-compared/) guide and the [Side guide](/destinations/side/) cover the area.
 
 ## Choosing your view
 

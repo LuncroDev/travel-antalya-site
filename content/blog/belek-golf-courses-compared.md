@@ -101,7 +101,7 @@ Gloria's and ROBINSON's course pages name no designer. Our Gloria profile credit
 - **After dark:** National's back nine, Maxx Royal's holes 10–18 and Carya are lit. See [night golf in Belek](/blog/night-golf-in-belek/).
 - **In autumn:** several courses close for about two weeks in September or October to overseed. Gloria's three courses close in turn from 10 September to 14 October 2026, and Carya (15–30 September) and National (10–24 September) have already published 2027 dates. Our [Belek golf season guide](/blog/belek-golf-season-when-to-play/) covers the rest.
 
-To stay near the courses, browse [Belek hotels](/hotels/?area=Belek) or read our [Serik district guide](/destinations/serik/).
+To stay near the courses, browse [Belek hotels](/hotels/?area=Belek) or read our [Belek guide](/destinations/belek/).
 
 ## FAQ
 

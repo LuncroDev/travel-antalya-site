@@ -55,4 +55,4 @@ Sunset is the obvious time, after an afternoon at [Side Ancient City](/things-to
 
 ## Booking
 
-Call +90 533 918 76 01, the reservations number on the contact page, or use the booking page on the website; the footer also lists +90 506 602 28 26 and info@kamerrestoran.com. Ask for a table at the terrace edge if you want the view. To stay nearby, browse [Side hotels](/hotels/?area=Side) or see our [Manavgat district guide](/destinations/manavgat/).
+Call +90 533 918 76 01, the reservations number on the contact page, or use the booking page on the website; the footer also lists +90 506 602 28 26 and info@kamerrestoran.com. Ask for a table at the terrace edge if you want the view. To stay nearby, browse [Side hotels](/hotels/?area=Side) or see our [Side guide](/destinations/side/).

@@ -36,7 +36,7 @@ Robinson Pamfilya is a ROBINSON club on the open sandy coast east of Side, run b
 
 ## Where it is
 
-ROBINSON gives a postal address only: P.O. Box 41, 07601 Manavgat, Side. The club says Side's centre is 5 km away, or about 30 minutes on foot along the beach, and that the nearest supermarket is in Manavgat, about 6 km and five minutes by dolmuş or taxi. That puts the ancient city of [Side](/things-to-do/side-ancient-city/) within a beach walk, and the [Manavgat Waterfall](/things-to-do/manavgat-waterfall/) a short drive inland. Our [Manavgat district guide](/destinations/manavgat/) covers the area, and the [Side day trip guide](/blog/side-day-trip-from-antalya/) plans a day in the old town.
+ROBINSON gives a postal address only: P.O. Box 41, 07601 Manavgat, Side. The club says Side's centre is 5 km away, or about 30 minutes on foot along the beach, and that the nearest supermarket is in Manavgat, about 6 km and five minutes by dolmuş or taxi. That puts the ancient city of [Side](/things-to-do/side-ancient-city/) within a beach walk, and the [Manavgat Waterfall](/things-to-do/manavgat-waterfall/) a short drive inland. Our [Side guide](/destinations/side/) covers the area, and the [Side day trip guide](/blog/side-day-trip-from-antalya/) plans a day in the old town.
 
 ## The setting
 

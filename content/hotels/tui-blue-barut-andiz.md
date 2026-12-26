@@ -35,7 +35,7 @@ TUI BLUE Barut Andiz is a compact adults-only hotel (16+) in Kumköy, on the coa
 
 ## Where it is
 
-The address is Özal Caddesi, Side Mahallesi, 07330 Manavgat (+90 242 753 48 00); the FAQ places it in Kumköy. Side's old town and its [ancient ruins](/things-to-do/side-ancient-city/) are about 3 km away by taxi, dolmuş or a walk along the coast. Shops, cafés and a promenade are close by. Our [Manavgat district guide](/destinations/manavgat/) and [eating in Side's old town](/blog/eating-in-sides-old-town/) cover the area.
+The address is Özal Caddesi, Side Mahallesi, 07330 Manavgat (+90 242 753 48 00); the FAQ places it in Kumköy. Side's old town and its [ancient ruins](/things-to-do/side-ancient-city/) are about 3 km away by taxi, dolmuş or a walk along the coast. Shops, cafés and a promenade are close by. Our [Side guide](/destinations/side/) and [eating in Side's old town](/blog/eating-in-sides-old-town/) cover the area.
 
 ## The setting
 

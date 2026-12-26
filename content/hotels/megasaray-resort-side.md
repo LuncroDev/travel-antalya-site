@@ -51,7 +51,7 @@ Megasaray Resort Side is a five-star, all-inclusive family resort in the Titreye
 
 ## Where it is
 
-The address is Titreyengöl Caddesi, 07600 Manavgat. The hotel says it sits in a forest beside the inland lake of Titreyengöl. It publishes no distance to Antalya Airport or to Side's old town. The ruins of [Side Ancient City](/things-to-do/side-ancient-city/) and the [Manavgat Waterfall](/things-to-do/manavgat-waterfall/) make the obvious days out. Our [Manavgat district guide](/destinations/manavgat/) covers the area.
+The address is Titreyengöl Caddesi, 07600 Manavgat. The hotel says it sits in a forest beside the inland lake of Titreyengöl. It publishes no distance to Antalya Airport or to Side's old town. The ruins of [Side Ancient City](/things-to-do/side-ancient-city/) and the [Manavgat Waterfall](/things-to-do/manavgat-waterfall/) make the obvious days out. Our [Side guide](/destinations/side/) covers the area.
 
 ## The setting
 

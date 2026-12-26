@@ -56,4 +56,4 @@ The site gives the hours as every day 09:30–23:55 and says it closes for winte
 
 ## Booking
 
-Book through the form on the website, which opens a WhatsApp message, or call +90 532 304 34 53 (also WhatsApp) or +90 242 763 04 53; the email is info@qbeachside.com. To stay nearby, browse [Side hotels](/hotels/?area=Side) or our [Manavgat district guide](/destinations/manavgat/).
+Book through the form on the website, which opens a WhatsApp message, or call +90 532 304 34 53 (also WhatsApp) or +90 242 763 04 53; the email is info@qbeachside.com. To stay nearby, browse [Side hotels](/hotels/?area=Side) or our [Side guide](/destinations/side/).

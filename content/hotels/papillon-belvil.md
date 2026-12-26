@@ -122,7 +122,7 @@ Reborn Spa has a Turkish bath with Morjana hamam treatments, massages, rituals, 
 
 ## Before you book
 
-Belvil does not publish its board, its season dates, a distance from Antalya Airport or a street address beyond Papillon's shared İleribaşı listing in the Belek Tourism Centre. Ask about all of them, and check the [Serik district page](/destinations/serik/) for the area. For villas, look at [Papillon Ayscha](/hotels/papillon-ayscha/) instead.
+Belvil does not publish its board, its season dates, a distance from Antalya Airport or a street address beyond Papillon's shared İleribaşı listing in the Belek Tourism Centre. Ask about all of them, and check the [Belek guide](/destinations/belek/) for the area. For villas, look at [Papillon Ayscha](/hotels/papillon-ayscha/) instead.
 
 ## Questions before you book
 

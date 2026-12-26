@@ -15,6 +15,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter('absoluteUrl', absoluteUrl);
   eleventyConfig.addFilter('mapPoints', require('./lib/map').mapPoints);
   for (const [name, fn] of Object.entries(require('./lib/explore'))) eleventyConfig.addFilter(name, fn);
+  for (const [name, fn] of Object.entries(require('./lib/places'))) eleventyConfig.addFilter(name, fn);
   const { healthRows, localPhoto, jsonText } = require('./lib/health');
   eleventyConfig.addFilter('healthRows', healthRows);
   eleventyConfig.addFilter('localPhoto', localPhoto);
@@ -73,6 +74,11 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addCollection("thingsDe", api => api.getFilteredByGlob("content/i18n/de/things-to-do/*.md").sort(byTitle));
   eleventyConfig.addCollection("thingsRu", api => api.getFilteredByGlob("content/i18n/ru/things-to-do/*.md").sort(byTitle));
   eleventyConfig.addCollection("translatedThings", api => api.getFilteredByGlob("content/i18n/*/things-to-do/*.md"));
+
+  // Destination guides: 19 districts plus the resorts Side, Belek, Lara and Kalkan.
+  eleventyConfig.addCollection("destinationGuides", api => api.getFilteredByGlob("content/destinations/*.md").sort((a, b) => a.data.name.localeCompare(b.data.name, 'tr')));
+  // Weather by resort, English and German (content/weather/<lang>/).
+  eleventyConfig.addCollection("weatherPlaces", api => api.getFilteredByGlob("content/weather/*/*.md").sort(byTitle));
 
   eleventyConfig.addCollection("events", function (collectionApi) {
     const matched = collectionApi.getFilteredByGlob("content/events/*.md");

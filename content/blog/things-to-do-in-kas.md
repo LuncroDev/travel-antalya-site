@@ -25,7 +25,7 @@ source_urls:
   - "https://www.timeout.com/turkiye/best-things-to-do-in-kas"
   - "https://blog.medgulets.com/turkey/kas/kas-local-market"
 ---
-Kaş is small, steep and hard to leave. There's a harbour full of wooden boats, a shopping street with a Lycian tomb in it, and a Greek island so close you can see the houses. What it doesn't have is a long sandy beach or a strip of giant hotels, and that's why people love it. This guide to **things to do in Kaş** covers the swimming, the boats, the history and the evenings, with day trips at the end. We checked the sources on 9 December 2026. Details on diving and the old town come from our own Kaş guides, checked in November.
+Kaş is small, steep and hard to leave. There's a harbour full of wooden boats, a shopping street with a Lycian tomb in it, and a Greek island so close you can see the houses. What it doesn't have is a long sandy beach or a strip of giant hotels, and that's why people love it. This guide to **things to do in Kaş** covers the swimming, the boats, the history and the evenings, with day trips at the end. We checked the sources on 9 December 2026. Details on diving and the old town come from our own Kaş guides, checked in November. For the nearest airport and how to get here, see our [Kaş guide](/destinations/kas/).
 
 ## Kaş at a glance
 

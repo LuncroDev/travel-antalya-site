@@ -27,7 +27,7 @@ source_urls:
   - "https://www.terracity.com.tr/hakkimizda/acilis-saatleri/"
   - "https://www.terracity.com.tr/"
 ---
-Lara is the beach on Antalya's doorstep. Head east from the centre and the road runs along the cliffs, past a river that pours straight into the sea, then reaches a long sandy shore lined with big resort hotels. This guide to **things to do in Lara** covers the public sand, the cliff platforms, the Düden falls, Sandland, dinner on Lara Caddesi and a short trip to Perge. We checked the official pages on 12 December 2026. Details on the cliff beaches, restaurants and hotels come from our own Lara guides.
+Lara is the beach on Antalya's doorstep. Head east from the centre and the road runs along the cliffs, past a river that pours straight into the sea, then reaches a long sandy shore lined with big resort hotels. This guide to **things to do in Lara** covers the public sand, the cliff platforms, the Düden falls, Sandland, dinner on Lara Caddesi and a short trip to Perge. We checked the official pages on 12 December 2026. Details on the cliff beaches, restaurants and hotels come from our own Lara guides. For distances, the two halves of Lara and the beach itself, see our [Lara Beach guide](/destinations/lara/).
 
 ## Lara at a glance
 

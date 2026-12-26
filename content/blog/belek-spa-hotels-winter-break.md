@@ -105,7 +105,7 @@ No hotel here prints treatment prices online. The only money figures we found we
 5. **Ask which pools are heated on your dates.** Regnum, Ela and Cullinan all say heating depends on the weather. Our [heated pools guide](/blog/antalya-hotels-with-heated-pools-winter/) covers more hotels.
 6. **Look for packages and member discounts.** Ela's late-January package includes a massage, Kaya Club members get up to 20% off spa treatments, and Regnum Health Club members get spa discounts.
 
-For the area, see our [Serik and Belek guide](/destinations/serik/) and all [Belek hotels](/hotels/?area=Belek). Golfing with a partner who doesn't play? Read [a Belek golf holiday with a non-golfer](/blog/belek-golf-holiday-with-a-non-golfer/). Also useful: [Kemer and Belek hotels open in winter](/blog/kemer-belek-hotels-open-winter-2026-27/) and [Antalya in winter](/blog/antalya-in-winter/).
+For the area, see our [Belek guide](/destinations/belek/) and all [Belek hotels](/hotels/?area=Belek). Golfing with a partner who doesn't play? Read [a Belek golf holiday with a non-golfer](/blog/belek-golf-holiday-with-a-non-golfer/). Also useful: [Kemer and Belek hotels open in winter](/blog/kemer-belek-hotels-open-winter-2026-27/) and [Antalya in winter](/blog/antalya-in-winter/).
 
 ## FAQ
 

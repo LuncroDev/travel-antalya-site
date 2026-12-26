@@ -41,7 +41,7 @@ True Blue Boutique Hotel is a small hotel in Kalkan, in the Kaş district. It de
 
 ## Where it is
 
-The address is Begonvil Sokak No. 25, Kalkan, Kaş. The hotel gives these distances: 250 m to the nearest beach, 300 m to a Carrefour supermarket, 1 km to a pharmacy and health centre, and 1.5 km to Kalkan town. By car, it says [Kaputaş Beach](/blog/kaputas-beach-travel-antalya/) is 8 km (13 minutes) and [Patara](/blog/patara-beach-and-ancient-city/) 17 km (26 minutes). Our [Kaş district guide](/destinations/kas/) covers the wider coast.
+The address is Begonvil Sokak No. 25, Kalkan, Kaş. The hotel gives these distances: 250 m to the nearest beach, 300 m to a Carrefour supermarket, 1 km to a pharmacy and health centre, and 1.5 km to Kalkan town. By car, it says [Kaputaş Beach](/blog/kaputas-beach-travel-antalya/) is 8 km (13 minutes) and [Patara](/blog/patara-beach-and-ancient-city/) 17 km (26 minutes). Our [Kalkan guide](/destinations/kalkan/) covers the wider coast.
 
 ## The setting
 

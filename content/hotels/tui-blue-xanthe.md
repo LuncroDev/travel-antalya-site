@@ -35,7 +35,7 @@ TUI BLUE Xanthe is a TUI-branded resort at Evrenseki, on the sandy coast near Ku
 
 ## Where it is
 
-The address is Evrenseki Mevkii, 07330 Side-Kumköy (+90 242 763 86 00). The page puts Antalya Airport 60 km away, Manavgat 10 km, and the ancient city of Side 7 km, though its FAQ says "around 5–6 km". Either way you are a short taxi ride from [Side's ruins](/things-to-do/side-ancient-city/) and the [Side Museum](/things-to-do/side-museum/). See our [Manavgat district guide](/destinations/manavgat/) for the area.
+The address is Evrenseki Mevkii, 07330 Side-Kumköy (+90 242 763 86 00). The page puts Antalya Airport 60 km away, Manavgat 10 km, and the ancient city of Side 7 km, though its FAQ says "around 5–6 km". Either way you are a short taxi ride from [Side's ruins](/things-to-do/side-ancient-city/) and the [Side Museum](/things-to-do/side-museum/). See our [Side guide](/destinations/side/) for the area.
 
 ## The setting
 

@@ -47,7 +47,7 @@ Turkish coffee is ₺110. The menu lists no cover or service charge.
 
 ## The setting
 
-The full address is Şirinyalı Mahallesi, Lara Caddesi 113/A, 07160 Muratpaşa. The site promises a warm, friendly atmosphere with background music. It does not mention a sea view, a terrace, the number of tables or parking, so do not count on any of them. Our [Muratpaşa district guide](/destinations/muratpasa/) covers this stretch of the city.
+The full address is Şirinyalı Mahallesi, Lara Caddesi 113/A, 07160 Muratpaşa. The site promises a warm, friendly atmosphere with background music. It does not mention a sea view, a terrace, the number of tables or parking, so do not count on any of them. Our [Lara guide](/destinations/lara/) covers this stretch of the city.
 
 ## When to go
 

@@ -17,7 +17,7 @@ source_urls: ["https://www.swandorhotels.com/swandor-topkapi-palace/home","https
 ---
 Kundu hotels line the coast road east of Lara, where Antalya's long sandy shore runs into Aksu district. Many carry "Lara" in their names, and some give Kemerağzı, the neighbouring quarter, as their address. This guide compares nine hotels in Kundu, Antalya, that we profile, using only what their own websites said on 3 December 2026. We have not stayed at any of them. "Not published" means we couldn't find it on the hotel's pages that day.
 
-For the free municipal beaches on this coast, read our [Lara public beaches guide](/blog/lara-public-beaches/); this page sticks to hotels. Our [Aksu district guide](/destinations/aksu/) covers the wider area.
+For the free municipal beaches on this coast, read our [Lara public beaches guide](/blog/lara-public-beaches/); this page sticks to hotels. Our [Lara guide](/destinations/lara/) covers the wider area.
 
 ## Where Lara ends and Kundu begins
 

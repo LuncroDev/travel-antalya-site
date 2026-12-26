@@ -42,4 +42,4 @@ Lunch is a good time for a şiş köfte and piyaz stop. The Konyaaltı branch su
 
 ## Booking
 
-The site gives takeaway phone numbers for each branch, for example (242) 337 07 07 for Lara. It does not publish opening hours or an online booking system. Call ahead for a large group. For more on the city's neighbourhoods, see our [Muratpaşa district guide](/destinations/muratpasa/).
+The site gives takeaway phone numbers for each branch, for example (242) 337 07 07 for Lara. It does not publish opening hours or an online booking system. Call ahead for a large group. For more on the city's neighbourhoods, see our [Lara guide](/destinations/lara/).

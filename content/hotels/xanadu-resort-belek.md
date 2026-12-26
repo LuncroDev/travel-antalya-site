@@ -73,7 +73,7 @@ Xanadu Resort is a big all-inclusive hotel in Belek, which it sells as "High Cla
 
 ## Where it is
 
-The address is Acısu Mevkii, Belek Turizm Merkezi, Serik. The hotel gives drive times rather than distances: 38 minutes to Antalya Airport, 11 minutes to Belek centre and 25 minutes to [Aspendos](/things-to-do/aspendos-theatre/). Our [Serik and Belek guide](/destinations/serik/) covers the area.
+The address is Acısu Mevkii, Belek Turizm Merkezi, Serik. The hotel gives drive times rather than distances: 38 minutes to Antalya Airport, 11 minutes to Belek centre and 25 minutes to [Aspendos](/things-to-do/aspendos-theatre/). Our [Belek guide](/destinations/belek/) covers the area.
 
 ## The setting
 

@@ -14,7 +14,7 @@ ogType: "article"
 {% set body = post.templateContent | withHeadingIds %}
 {% set figs = post.data.inline_photos | articleFigures(editorialPhotos) %}
 <div class="read-progress" aria-hidden="true"><span></span></div>
-<section class="page-hero article-hero theme-{{ themes[post.data.category] or 'blue' }}">
+<section class="page-hero article-hero theme-{{ themes[post.data.category] or 'blue' }}{% if post.data.slug == 'current-antalya-weather-in-turkey' %} wx-page{% endif %}">
   <div class="page-hero-media kenburns">
     {{ pic(hero.src, hero.alt or post.data.title, '100vw', true, hero.width, hero.height) }}
     {{ credit(hero) }}
@@ -29,7 +29,7 @@ ogType: "article"
 </section>
 <div class="container article-layout">
   <article class="article-body prose">
-{% if post.data.category == 'Weather' or 'weather' in post.data.slug %}{% include 'weather-now.njk' %}{% else %}{% set strip = post.data.slug | toolFor(post.data.category) %}{% include 'tool-strip.njk' %}{% endif %}
+{% if post.data.category == 'Weather' or 'weather' in post.data.slug %}{% if post.data.slug == 'current-antalya-weather-in-turkey' %}{% set wxBig = true %}{% endif %}{% include 'weather-now.njk' %}{% else %}{% set strip = post.data.slug | toolFor(post.data.category) %}{% include 'tool-strip.njk' %}{% endif %}
 {{ body | injectFigures(figs) | safe }}
   </article>
   <aside class="article-aside" aria-label="On this page">
@@ -44,6 +44,10 @@ ogType: "article"
         {% if post.data.slug != 'antalya-weather-by-months-what-to-expect-before-you-visit' %}<a href="{{ weatherCluster.hub.href }}"><strong>{{ weatherCluster.hub.label }}</strong> {{ icon('arrow-right') }}</a>{% endif %}
         {% for m in weatherCluster.months %}{% if m.slug != post.data.slug %}<a href="{{ m.href }}">Antalya in {{ m.label }} {{ icon('arrow-right') }}</a>{% endif %}{% endfor %}
       </div>
+    </nav>
+    <nav class="side-card" style="position:static" aria-label="Weather by resort">
+      <h2>Weather by resort</h2>
+      <div class="side-links">{% for p in weatherCluster.places %}<a href="{{ p[1] }}">{{ p[0] }} {{ icon('arrow-right') }}</a>{% endfor %}</div>
     </nav>
     {% endif %}
     <div class="side-card" style="position:static">

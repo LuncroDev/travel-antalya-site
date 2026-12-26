@@ -50,7 +50,7 @@ A ₺100 cover plate (kuver) is listed. The site contradicts itself on some pric
 
 ## The setting
 
-The address is Şirinyalı Mahallesi, 1537. Sokak No. 2, Muratpaşa. The home and about pages say the restaurant has a view of the sea and talk of Mediterranean breezes. Neither confirms a roof terrace, despite the name, and seating, indoor space and capacity are not described. Our [Muratpaşa district guide](/destinations/muratpasa/) covers this stretch of the city.
+The address is Şirinyalı Mahallesi, 1537. Sokak No. 2, Muratpaşa. The home and about pages say the restaurant has a view of the sea and talk of Mediterranean breezes. Neither confirms a roof terrace, despite the name, and seating, indoor space and capacity are not described. Our [Lara guide](/destinations/lara/) covers this stretch of the city.
 
 ## When to go
 

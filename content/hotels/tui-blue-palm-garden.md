@@ -35,7 +35,7 @@ TUI BLUE Palm Garden is an all-inclusive beach resort at Kızılağaç, on the c
 
 ## Where it is
 
-The address is the Kızılağaç Turizm Merkezi, 07600 Manavgat. The page puts Antalya Airport 80 km away, Side 17 km and Manavgat 14 km (its FAQ says "about 12 km" for Manavgat, so allow for either). That makes it one of the further-flung resorts in our [Manavgat district guide](/destinations/manavgat/): good for a beach week, less so for daily trips into Antalya.
+The address is the Kızılağaç Turizm Merkezi, 07600 Manavgat. The page puts Antalya Airport 80 km away, Side 17 km and Manavgat 14 km (its FAQ says "about 12 km" for Manavgat, so allow for either). That makes it one of the further-flung resorts in our [Side guide](/destinations/side/): good for a beach week, less so for daily trips into Antalya.
 
 ## The setting
 

@@ -51,7 +51,7 @@ Pizza, pasta, burgers and desserts such as San Sebastian cheesecake round it off
 
 The address is Side Lale Sokak, Barbaros Caddesi No. 6, 07600 Manavgat. The FAQ places Zula in the centre of Side with a sea view. The site does not describe the seating, a terrace or an indoor room, and parking is not covered. Families get a children's menu and, says the FAQ, safe areas for children. Zula also hosts birthdays and company dinners.
 
-Zula is the third Side restaurant on this site, after [Side Orfoz](/restaurants/side-orfoz-restaurant/) on the harbour and [Karma Side](/restaurants/karma-side/). Our [Manavgat district guide](/destinations/manavgat/) covers the wider area.
+Zula is the third Side restaurant on this site, after [Side Orfoz](/restaurants/side-orfoz-restaurant/) on the harbour and [Karma Side](/restaurants/karma-side/). Our [Side guide](/destinations/side/) covers the wider area.
 
 ## When to go
 

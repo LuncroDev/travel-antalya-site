@@ -122,7 +122,7 @@ We summed every column, and all match the printed totals. The planner's own scor
 - **Gloria Verde Resort:** the hotel shares the course's name but is a separate place. Gloria's resort map puts the [Gloria Verde Resort](/hotels/gloria-verde-resort/) main building 914 m from Gloria Golf Club and its Select Villa 890 m, the closest of the group's three hotels. [Gloria Serenity](/hotels/gloria-serenity-resort/) is 1.5 km away and [Gloria Golf Resort](/hotels/gloria-golf-resort/) 2 km. The map says guests can walk between the complexes or arrange a transfer.
 - **Getting there:** Gloria's FAQ puts the resort 30–35 minutes by car from Antalya Airport and says rental equipment is available. See [Antalya Airport to Belek golf courses](/blog/antalya-airport-to-belek-golf-courses/).
 
-To compare the Verde with Belek's other short options, read [Belek golf courses compared](/blog/belek-golf-courses-compared/). Our [Serik district guide](/destinations/serik/) covers the area, and more places to stay are in our [Belek hotels](/hotels/?area=Belek) list.
+To compare the Verde with Belek's other short options, read [Belek golf courses compared](/blog/belek-golf-courses-compared/). Our [Belek guide](/destinations/belek/) covers the area, and more places to stay are in our [Belek hotels](/hotels/?area=Belek) list.
 
 ## FAQ
 

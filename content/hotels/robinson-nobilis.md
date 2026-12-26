@@ -37,7 +37,7 @@ ROBINSON Nobilis is an all-inclusive ROBINSON club at Acısu, east of Belek, bui
 
 ## Where it is
 
-ROBINSON gives the address as Acısu Mevkii, Belek. The club is 40 km from Antalya Airport, a transfer of about 45 minutes, and 8 km from Belek's centre. For the wider area, see our [Serik district guide](/destinations/serik/); [Aspendos](/things-to-do/aspendos-theatre/) is the classic half-day out from Belek.
+ROBINSON gives the address as Acısu Mevkii, Belek. The club is 40 km from Antalya Airport, a transfer of about 45 minutes, and 8 km from Belek's centre. For the wider area, see our [Belek guide](/destinations/belek/); [Aspendos](/things-to-do/aspendos-theatre/) is the classic half-day out from Belek.
 
 ## The setting
 

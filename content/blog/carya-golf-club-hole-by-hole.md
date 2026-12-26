@@ -115,7 +115,7 @@ Carya counts course records from the black championship tees, and says only four
 - **2027 closures:** Regnum's Carya page lists overseeding from 15 to 30 September 2027, hollow-core aeration on 1–10 July and 1–10 August 2027, and buggies kept to the paths from 1 to 10 October 2027. Our [Belek golf course maintenance 2027 guide](/blog/belek-golf-course-maintenance-2027/) has the other clubs.
 - **Contact:** +90 242 710 34 34 or info@caryagolf.com.
 
-For rates, see [Belek green fees for winter 2026–27](/blog/belek-green-fees-winter-2026-27/). The Regnum Hotel Group runs the club: see [Regnum Carya](/hotels/regnum-carya/), other [hotels in Belek](/hotels/?area=Belek) and our [Serik district guide](/destinations/serik/).
+For rates, see [Belek green fees for winter 2026–27](/blog/belek-green-fees-winter-2026-27/). The Regnum Hotel Group runs the club: see [Regnum Carya](/hotels/regnum-carya/), other [hotels in Belek](/hotels/?area=Belek) and our [Belek guide](/destinations/belek/).
 
 ## FAQ
 

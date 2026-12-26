@@ -40,7 +40,7 @@ Papillon Zeugma Relaxury is one of three Papillon Hotels resorts in the İleriba
 
 ## One tall building and a row of lake houses
 
-The address is İleribaşı Mevkii 07500, Belek. Zeugma opened in 2002 on a 60,000 m² plot, and almost everything sits in a single eight-floor main building with four lifts: 312 of its 356 rooms are there. The other 44 are Luxury Pool Suites in lake houses set around their own pools, which gives the resort two quite different moods. The beach in front is sand and 150 m long, with sunbeds, umbrellas and towels included. The fact sheet gives 4 km to Belek, 35 km to Antalya Airport and 40 km to Antalya city centre. For days out, see our [things to do in Belek](/blog/things-to-do-in-belek/) guide and the [Serik district page](/destinations/serik/).
+The address is İleribaşı Mevkii 07500, Belek. Zeugma opened in 2002 on a 60,000 m² plot, and almost everything sits in a single eight-floor main building with four lifts: 312 of its 356 rooms are there. The other 44 are Luxury Pool Suites in lake houses set around their own pools, which gives the resort two quite different moods. The beach in front is sand and 150 m long, with sunbeds, umbrellas and towels included. The fact sheet gives 4 km to Belek, 35 km to Antalya Airport and 40 km to Antalya city centre. For days out, see our [things to do in Belek](/blog/things-to-do-in-belek/) guide and the [Belek guide](/destinations/belek/).
 
 ## Who Zeugma suits
 

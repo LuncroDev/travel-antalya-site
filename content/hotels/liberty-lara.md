@@ -37,7 +37,7 @@ Liberty Lara is the Lara-area resort of the Turkish group Liberty Hotels & Resor
 
 ## Where it is
 
-The address is Kemerağzı Mah., Yaşar Sobutay Bulvarı No. 64, in the Aksu district of Antalya. That is the Kundu end of the coast, past the public sections of [Lara Beach](/things-to-do/lara-beach/) and the cliffs of the [Lower Düden falls](/things-to-do/duden-waterfalls/). Liberty doesn't publish distances to the airport or the city centre. Our [Aksu district guide](/destinations/aksu/) covers the area.
+The address is Kemerağzı Mah., Yaşar Sobutay Bulvarı No. 64, in the Aksu district of Antalya. That is the Kundu end of the coast, past the public sections of [Lara Beach](/things-to-do/lara-beach/) and the cliffs of the [Lower Düden falls](/things-to-do/duden-waterfalls/). Liberty doesn't publish distances to the airport or the city centre. Our [Lara guide](/destinations/lara/) covers the area.
 
 ## The setting
 

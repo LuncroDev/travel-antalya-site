@@ -49,7 +49,7 @@ Bellis Deluxe Hotel is a large family resort on the Belek coast. Its history pag
 
 ## Where it is
 
-The address is Kadriye Mahallesi, Kadriye 5. Sokak No. 5, Serik, on the Kadriye side of Belek. The hotel publishes no distance to the airport or to Belek centre. Its transport page gives rough cycling distances to nearby sights: [Perge](/things-to-do/perge-ancient-city/) about 25 km, [Aspendos](/things-to-do/aspendos-theatre/) about 46 km and [Köprülü Canyon](/things-to-do/koprulu-canyon/) about 61 km. Our [Serik and Belek district guide](/destinations/serik/) covers the wider area.
+The address is Kadriye Mahallesi, Kadriye 5. Sokak No. 5, Serik, on the Kadriye side of Belek. The hotel publishes no distance to the airport or to Belek centre. Its transport page gives rough cycling distances to nearby sights: [Perge](/things-to-do/perge-ancient-city/) about 25 km, [Aspendos](/things-to-do/aspendos-theatre/) about 46 km and [Köprülü Canyon](/things-to-do/koprulu-canyon/) about 61 km. Our [Belek guide](/destinations/belek/) covers the wider area.
 
 ## The setting
 

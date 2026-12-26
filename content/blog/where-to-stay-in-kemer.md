@@ -15,7 +15,7 @@ source_urls:
   - "https://www.kemer.bel.tr/en/our-history"
   - "https://mabiche.werdehotels.com/en/contact"
 ---
-Choosing **where to stay in Kemer** is mostly about which stretch of coast you want. Kemer district runs for miles along the foot of the Taurus Mountains south-west of Antalya, and its hotels fall into clear groups: Beldibi nearest the city, Göynük with its long beach, Kemer town with the marina, Kiriş and Çamyuva to the south, and Tekirova below Mount Tahtalı. This guide compares the areas and the hotels we profile in each. Kemer Municipality's history page, read on 24 December 2026, puts the town 43 km west of Antalya and says the coast was declared a tourism region in 1987. Hotel facts come from each hotel's own site, as given on its profile with the date we checked.
+Choosing **where to stay in Kemer** is mostly about which stretch of coast you want. Kemer district runs for miles along the foot of the Taurus Mountains south-west of Antalya, and its hotels fall into clear groups: Beldibi nearest the city, Göynük with its long beach, Kemer town with the marina, Kiriş and Çamyuva to the south, and Tekirova below Mount Tahtalı. This guide compares the areas and the hotels we profile in each. Kemer Municipality's history page, read on 24 December 2026, puts the town 43 km west of Antalya and says the coast was declared a tourism region in 1987. Hotel facts come from each hotel's own site, as given on its profile with the date we checked. For beaches, distances and what the area is like, see our [Kemer guide](/destinations/kemer/).
 
 ## Kemer areas at a glance
 

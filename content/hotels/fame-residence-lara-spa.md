@@ -44,7 +44,7 @@ Fame Residence Lara & Spa is a 559-room all-inclusive resort on the beach east o
 
 ## Where it is
 
-The address is Kemerağzı Mevkii, Lara, Antalya. The factsheet puts Antalya Airport 14 km away, the city centre 16 km away and the beach at 0 km. Our [Aksu district guide](/destinations/aksu/) covers this stretch of coast and the ruins of [Perge](/things-to-do/perge-ancient-city/).
+The address is Kemerağzı Mevkii, Lara, Antalya. The factsheet puts Antalya Airport 14 km away, the city centre 16 km away and the beach at 0 km. Our [Lara guide](/destinations/lara/) covers this stretch of coast and the ruins of [Perge](/things-to-do/perge-ancient-city/).
 
 ## The setting
 

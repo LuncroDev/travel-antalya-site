@@ -88,7 +88,7 @@ Walk to the tip of the peninsula for the temple columns by the sea. No official 
 
 - **Manavgat Waterfall:** Manavgat Municipality puts it 3 km from the town; no official fee is published. See [Manavgat Waterfall](/things-to-do/manavgat-waterfall/), or our [Manavgat river boat trip](/blog/manavgat-river-boat-trip/) for a longer day.
 - **Köprülü Canyon:** north of Aspendos, better as a separate day. Read [Köprülü Canyon](/things-to-do/koprulu-canyon/).
-- **Stay the night:** split the trip with a night in Side or Belek. Browse [Side hotels](/hotels/?area=Side) or [Belek hotels](/hotels/?area=Belek), and see the [Manavgat district guide](/destinations/manavgat/).
+- **Stay the night:** split the trip with a night in Side or Belek. Browse [Side hotels](/hotels/?area=Side) or [Belek hotels](/hotels/?area=Belek), and see the [Side guide](/destinations/side/).
 
 ## Winter or summer?
 

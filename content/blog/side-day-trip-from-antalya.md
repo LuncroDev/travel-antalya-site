@@ -124,7 +124,7 @@ Our [7-day Antalya itinerary](/blog/7-day-antalya-itinerary/) pairs Side with th
 
 ## Staying overnight in Side
 
-One day covers the highlights, but a night lets you see the temple at sunset without rushing back. Browse [Side hotels](/hotels/?area=Side), such as [Side Star Beach](/hotels/side-star-beach/), within walking distance of the historic area. Our [Manavgat district guide](/destinations/manavgat/) covers the wider area.
+One day covers the highlights, but a night lets you see the temple at sunset without rushing back. Browse [Side hotels](/hotels/?area=Side), such as [Side Star Beach](/hotels/side-star-beach/), within walking distance of the historic area. Our [Side guide](/destinations/side/) covers the wider area.
 
 ## FAQ
 

@@ -140,7 +140,7 @@ From the back the two courses are within 6 m of each other, and both are par 37 
 - **Staying at Gloria:** the 2026 concept for [Gloria Golf Resort](/hotels/gloria-golf-resort/) says golf is extra and needs a reservation. Food and drink at the Golf Club are included for golfer guests. Free group lessons run on Mondays, Wednesdays and Fridays, 10:00–11:00, from 15 June to 31 August only.
 - **Getting there:** Gloria's FAQ puts the resort 30–35 minutes by car from Antalya Airport and says rental equipment is available. See [Antalya Airport to Belek golf courses](/blog/antalya-airport-to-belek-golf-courses/).
 
-To see how Gloria's courses stack up against the rest of Belek, read [Belek golf courses compared](/blog/belek-golf-courses-compared/). Our [Serik district guide](/destinations/serik/) covers the area, and the sister hotels [Gloria Serenity](/hotels/gloria-serenity-resort/) and [Gloria Verde](/hotels/gloria-verde-resort/) are in our [Belek hotels](/hotels/?area=Belek) list.
+To see how Gloria's courses stack up against the rest of Belek, read [Belek golf courses compared](/blog/belek-golf-courses-compared/). Our [Belek guide](/destinations/belek/) covers the area, and the sister hotels [Gloria Serenity](/hotels/gloria-serenity-resort/) and [Gloria Verde](/hotels/gloria-verde-resort/) are in our [Belek hotels](/hotels/?area=Belek) list.
 
 ## FAQ
 

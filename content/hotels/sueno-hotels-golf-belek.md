@@ -111,7 +111,7 @@ Children use the Lolipop Kids Club at the Deluxe, with groups for ages 1–3 and
 
 ## Getting there
 
-Antalya Airport is 30 km away, about 30 minutes by car, says the fact sheet. Our [airport to Belek golf courses guide](/blog/antalya-airport-to-belek-golf-courses/) covers the options, and the [Serik district guide](/destinations/serik/) has days out nearby.
+Antalya Airport is 30 km away, about 30 minutes by car, says the fact sheet. Our [airport to Belek golf courses guide](/blog/antalya-airport-to-belek-golf-courses/) covers the options, and the [Belek guide](/destinations/belek/) has days out nearby.
 
 ## Check before you book
 

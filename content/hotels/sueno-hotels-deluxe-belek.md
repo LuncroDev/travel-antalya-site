@@ -109,7 +109,7 @@ Sueno calls Lolipop the largest kids' club in Belek. It has a baby club for ages
 
 Sueno publishes no 2026–27 winter dates. The Lobby Bar lists all-year hours, but confirm the hotel is open. The 2027 concert page lists 28 nights at the Deluxe with Altay, Funda Arar and Sibel Can, from 9 March to 9 September. Sueno's Beach Side page starts the same series on 16 May, so check the March dates before you plan around them.
 
-The fact sheet puts Antalya Airport 30 km away, about 30 minutes by car; the VIP transfer has no published price. For days out, see our [Serik district guide](/destinations/serik/).
+The fact sheet puts Antalya Airport 30 km away, about 30 minutes by car; the VIP transfer has no published price. For days out, see our [Belek guide](/destinations/belek/).
 
 ## Before you book
 

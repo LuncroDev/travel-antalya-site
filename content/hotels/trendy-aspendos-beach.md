@@ -63,7 +63,7 @@ Trendy Aspendos Beach is the Trendy Hotels family resort in Gündoğdu, in the M
 
 ## A name, not a neighbour
 
-The official address is Gündoğdu Mah. Barbaros Sk. No:9, Manavgat, and the map on Trendy's contact page points to Fesleğenli Mevkii in Gündoğdu. Despite the name, the hotel doesn't claim to be beside the ancient theatre, and it publishes no distance to it, to Side or to the airport. If the Roman stage is on your list, plan it as a day trip with our [Aspendos Theatre](/things-to-do/aspendos-theatre/) guide, or pair it with the old town in [Aspendos and Side in one day](/blog/aspendos-and-side-in-one-day/). Our [Manavgat district page](/destinations/manavgat/) covers the wider area.
+The official address is Gündoğdu Mah. Barbaros Sk. No:9, Manavgat, and the map on Trendy's contact page points to Fesleğenli Mevkii in Gündoğdu. Despite the name, the hotel doesn't claim to be beside the ancient theatre, and it publishes no distance to it, to Side or to the airport. If the Roman stage is on your list, plan it as a day trip with our [Aspendos Theatre](/things-to-do/aspendos-theatre/) guide, or pair it with the old town in [Aspendos and Side in one day](/blog/aspendos-and-side-in-one-day/). Our [Side guide](/destinations/side/) covers the wider area.
 
 The beach is the hotel's own sandy strip directly in front, which Trendy pitches for sunbathing and water sports, though it doesn't list which water sports run. Pier and beach length are not stated.
 

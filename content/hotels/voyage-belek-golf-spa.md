@@ -122,7 +122,7 @@ The golf page covers one course, [Montgomerie Maxx Royal](/golf/montgomerie-maxx
 
 ## Season and the airport run
 
-Voyage publishes no opening dates for winter 2026–27 or for 2027. Its kids' and pool pages describe winter arrangements, so ask if it's open on your dates. The Blue Flag register puts the hotel 35 km from Antalya Airport and 40 km from the city centre; Voyage gives no distance. For days out, see [things to do in Belek](/blog/things-to-do-in-belek/) and our [Serik district guide](/destinations/serik/).
+Voyage publishes no opening dates for winter 2026–27 or for 2027. Its kids' and pool pages describe winter arrangements, so ask if it's open on your dates. The Blue Flag register puts the hotel 35 km from Antalya Airport and 40 km from the city centre; Voyage gives no distance. For days out, see [things to do in Belek](/blog/things-to-do-in-belek/) and our [Belek guide](/destinations/belek/).
 
 ## Questions to ask Voyage
 

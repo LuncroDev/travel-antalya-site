@@ -47,4 +47,4 @@ The contact page links an online booking form and WhatsApp (+90 507 634 08 34); 
 - **Cancellations:** at least two hours ahead, or you may be charged.
 - **Special dates:** New Year's Eve, Valentine's Day and public holidays need pre-payment.
 
-For hotels nearby, browse our [Belek hotels](/hotels/?area=Belek) and the [Serik district guide](/destinations/serik/).
+For hotels nearby, browse our [Belek hotels](/hotels/?area=Belek) and the [Belek guide](/destinations/belek/).

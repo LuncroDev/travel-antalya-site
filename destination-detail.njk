@@ -1,57 +1,109 @@
 ---
 layout: base.njk
 pagination:
-  data: destinations
+  data: collections.destinationGuides
   size: 1
-  alias: destination
-  addAllPagesToCollections: true
-permalink: /destinations/{{ destination.slug }}/index.html
+  alias: dg
+permalink: "/destinations/{{ dg.data.slug }}/index.html"
+eleventyExcludeFromCollections: true
+ogType: "article"
 ---
-{% from 'ui.njk' import icon, pic, card, pageHero, sectionHead %}
-{% set d = destination %}
-{% set hero = d.slug | districtPhoto(editorialPhotos) or (editorialPhotos | photoById('kaleici-marina')) %}
-{{ pageHero(hero, d.theme, d.name, '', [{label: 'Destinations', href: '/destinations/'}, {label: d.name}]) }}
+{# Destination guides. Text in content/destinations/<slug>.md (19 districts plus the resorts Side, Belek, Lara and Kalkan). #}
+{% from 'ui.njk' import icon, pic, credit, card, wave, sectionHead %}
+{% set d = dg.data %}
+{% set hero = d | cardPhoto(editorialPhotos) %}
+{% set hotelArea = {side: 'Side', belek: 'Belek', lara: 'Lara & Kundu', kalkan: 'Kalkan'}[d.slug] or ({district_slug: d.district_slug} | hotelAreaFor) %}
+{% set fromAir = d.node | driveText('airport') %}{% set fromCity = d.node | driveText('city') %}
+{% set vb = {district_slug: d.district_slug, neighborhood: d.name} | baseFor %}
+{% set body = dg.templateContent | withHeadingIds %}
+{% set figs = d.inline_photos | articleFigures(editorialPhotos) %}
+<section class="page-hero">
+  <div class="page-hero-media">
+    {{ pic(hero.src, hero.alt or d.name, '100vw', true, hero.width, hero.height) }}
+    {{ credit(hero) }}
+    {{ wave('var(--bg)') }}
+  </div>
+  <div class="container page-hero-copy">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/destinations/">Destinations</a> <span aria-hidden="true">/</span> <span aria-current="page">{{ d.name }}</span></nav>
+    <p class="eyebrow">{{ d.theme }}</p>
+    <h1>{{ d.title }}</h1>
+    <p class="subhead">{{ d.lead }}</p>
+    <ul class="facts">
+      {% if fromAir %}<li>{{ icon('plane') }}From the airport: {{ fromAir }}</li>{% endif %}
+      {% if fromCity and d.node != 'termessos' %}<li>{{ icon('car') }}From Antalya old town: {{ fromCity }}</li>{% endif %}
+      <li>{{ icon('sun') }}<a href="{{ d.weather_url }}">Weather and forecast</a></li>
+    </ul>
+  </div>
+</section>
 
-<section class="intro-band" aria-label="About {{ d.name }}">
+<div class="container article-layout">
+  <article class="article-body prose">
+{{ body | injectFigures(figs) | safe }}
+    <h2 id="faq">Questions people ask</h2>
+    <div class="faq-list">{% for f in d.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}</div>
+    <p class="source-note" style="margin-top:28px">Last checked on {{ d.last_checked | shortDay }}. Drive times are our own estimates without heavy traffic. District information: {% for s in d.source_urls %}<a href="{{ s }}" target="_blank" rel="noopener">{{ s | hostName }}</a>{% if not loop.last %}, {% endif %}{% endfor %}. Prices and hours come from the pages linked in the text.</p>
+  </article>
+  <aside class="article-aside" aria-label="Plan {{ d.name }}">
+    <div class="side-card" style="position:static">
+      <h2>Plan {{ d.name }}</h2>
+      <div class="side-links">
+        {% for g in d.links %}<a href="{{ g.href }}">{{ g.label }} {{ icon('arrow-right') }}</a>{% endfor %}
+        {% if hotelArea %}<a href="/hotels/?area={{ hotelArea | encodeUri }}">All hotels here {{ icon('arrow-right') }}</a>{% else %}<a href="/where-to-stay/">Choose where to stay {{ icon('arrow-right') }}</a>{% endif %}
+        <a href="/map/{% if vb %}?base={{ vb }}&amp;reach=60{% endif %}">See it on the map {{ icon('arrow-right') }}</a>
+        <a href="/trip-planner/{% if vb %}?days=3&amp;base={{ vb }}{% endif %}">Plan three days from here {{ icon('arrow-right') }}</a>
+        <a href="/airport-to-hotel/">Airport to your hotel {{ icon('arrow-right') }}</a>
+      </div>
+    </div>
+    <nav class="side-card" style="position:static" aria-label="Other destinations">
+      <h2>Compare with</h2>
+      <div class="side-links">{% for o in collections.destinationGuides | placesNear(d.slug) %}<a href="/destinations/{{ o.data.slug }}/">{{ o.data.name }} {{ icon('arrow-right') }}</a>{% endfor %}</div>
+    </nav>
+  </aside>
+</div>
+
+{% set sights = collections.thingsToDo | byTitleSlug(d.see) %}
+{% if sights.length %}
+<section class="section section-sand" aria-labelledby="see-title">
   <div class="container">
-    <div class="intro-card" data-readmore>
-      <div class="intro-text" id="dest-intro"><p>{{ d.description }}</p><p>{{ d.tip }}</p></div>
-      <button type="button" class="readmore-btn" aria-expanded="false" aria-controls="dest-intro" hidden>Read more</button>
+    {{ sectionHead('Things to do', 'What to see in and around ' + d.name, '/things-to-do/', 'All sights', 'see-title') }}
+    <div class="card-grid cols-3">
+      {% for t in sights %}{{ card('/things-to-do/' + (t.data.title | slugify) + '/', t.data | cardPhoto(editorialPhotos), t.data.title, t.data.excerpt | shorten(100), t.data.category, '', '', '(max-width: 700px) 92vw, 32vw') }}{% endfor %}
     </div>
   </div>
 </section>
+{% endif %}
 
-<section class="section" aria-labelledby="start-here">
-  <div class="container guide-columns">
-    <div>
-      <p class="eyebrow">Start here</p>
-      <h2 id="start-here">Highlights of {{ d.name }}</h2>
-      <ul class="highlight-list">{% for place in d.highlights %}<li>{{ place }}</li>{% endfor %}</ul>
-      <div class="button-row">{% if d.guide %}<a class="btn" href="/things-to-do/{{ d.guide }}/">Read the local guide</a>{% endif %}<a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query={{ d.name | encodeUri }}%20Antalya" target="_blank" rel="noopener">Open in Maps</a></div>
-      {% set galleryItem = {district_slug: d.slug} %}{% include 'editorial-gallery.njk' %}
-    </div>
-    <aside class="planning-card">
-      <p class="eyebrow" style="margin:0">Build your trip</p>
-      <h2>Next steps</h2>
-      <a href="/hotels/?area={{ {district_slug: d.slug} | hotelAreaFor | encodeUri }}">Places to stay {{ icon('arrow-right') }}</a>
-      {% set vb = {district_slug: d.slug} | baseFor %}<a href="/map/{% if vb %}?base={{ vb }}&amp;reach=60{% endif %}">Explore on the map {{ icon('arrow-right') }}</a>
-      <a href="/trip-planner/{% if vb %}?days=3&amp;base={{ vb }}{% endif %}">Plan days from here {{ icon('arrow-right') }}</a>
-      <a href="/events/">What’s on {{ icon('arrow-right') }}</a>
-      <a href="/plan-your-trip/">Transport &amp; essentials {{ icon('arrow-right') }}</a>
-      <a href="/search/?q={{ d.name | encodeUri }}">Search {{ d.name }} {{ icon('arrow-right') }}</a>
-      <p class="source-note">Reference checked {{ d.checked_on }}. <a href="{{ d.source_url }}" target="_blank" rel="noopener">Provincial tourism information</a>.</p>
-    </aside>
-  </div>
-</section>
-
-{% set stays = [] %}
-<section class="section section-sand" aria-labelledby="stay-title">
+{% set stays = collections.hotels | placeVenues(d.areas, 3) %}{% set stayCount = collections.hotels | placeCount(d.areas) %}
+{% if stays.length %}
+<section class="section" aria-labelledby="stay-title">
   <div class="container">
-    {{ sectionHead('Places to stay', 'Hotels in and around ' + d.name, '/hotels/', 'All hotels', 'stay-title') }}
-    <div class="card-grid">
-      {% for h in collections.hotels | relatedItems({district_slug: d.slug, title: ''}, 4) %}{% set ph = h.data | cardPhoto(editorialPhotos) %}
-      {{ card('/hotels/' + (h.data.slug or (h.data.title | slugify)) + '/', ph, h.data.title, '', h.data.neighborhood) }}
-      {% endfor %}
+    {{ sectionHead('Places to stay', 'Hotels in ' + d.name, '/hotels/' + ('?area=' + (hotelArea | encodeUri) if hotelArea else ''), 'See ' + ('all ' + stayCount if stayCount > 3 else 'more') + ' hotels', 'stay-title') }}
+    <div class="card-grid cols-3">
+      {% for h in stays %}{{ card('/hotels/' + (h.data.slug or (h.data.title | slugify)) + '/', h.data | cardPhoto(editorialPhotos), h.data.title, '', h.data.neighborhood, '', '', '(max-width: 700px) 92vw, 32vw') }}{% endfor %}
     </div>
   </div>
 </section>
+{% endif %}
+
+{% set eats = collections.restaurants | placeVenues(d.areas, 3) %}
+{% if eats.length %}
+<section class="section section-sand" aria-labelledby="eat-title">
+  <div class="container">
+    {{ sectionHead('Eat & drink', 'Where to eat in ' + d.name, '/restaurants/', 'All restaurants', 'eat-title') }}
+    <div class="card-grid cols-3">
+      {% for r in eats %}{{ card('/restaurants/' + (r.data.slug or (r.data.title | slugify)) + '/', r.data | cardPhoto(editorialPhotos), r.data.title, '', r.data.neighborhood, '', '', '(max-width: 700px) 92vw, 32vw') }}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if d.slug == 'belek' or d.slug == 'serik' %}
+<section class="section" aria-labelledby="golf-title">
+  <div class="container">
+    {{ sectionHead('Golf', 'Golf clubs in Belek', '/golf/', 'Compare all clubs', 'golf-title') }}
+    <div class="card-grid cols-3">
+      {% for g in collections.golf | take(3) %}{{ card('/golf/' + (g.data.slug or (g.data.title | slugify)) + '/', g.data | cardPhoto(editorialPhotos), g.data.title, '', g.data.neighborhood, '', '', '(max-width: 700px) 92vw, 32vw') }}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}

@@ -64,4 +64,4 @@ Side Orfoz publishes no opening hours, season or winter dates, and has no online
 
 ## Before dinner in old Side
 
-Spend the afternoon among the ruins of [Side Ancient City](/things-to-do/side-ancient-city/) and the finds in the [Side Museum](/things-to-do/side-museum/). Our guide to [eating in Side's old town](/blog/eating-in-sides-old-town/) compares Side Orfoz with [Karma Side](/restaurants/karma-side/), and [things to do in Side](/blog/things-to-do-in-side/) fills the rest of the day. To stay, browse [Side hotels](/hotels/?area=Side) or read our [Manavgat district guide](/destinations/manavgat/).
+Spend the afternoon among the ruins of [Side Ancient City](/things-to-do/side-ancient-city/) and the finds in the [Side Museum](/things-to-do/side-museum/). Our guide to [eating in Side's old town](/blog/eating-in-sides-old-town/) compares Side Orfoz with [Karma Side](/restaurants/karma-side/), and [things to do in Side](/blog/things-to-do-in-side/) fills the rest of the day. To stay, browse [Side hotels](/hotels/?area=Side) or read our [Side guide](/destinations/side/).

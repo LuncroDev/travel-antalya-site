@@ -66,4 +66,4 @@ Evening rounds need a group of at least eight golfers. You check in an hour befo
 
 ## Staying nearby
 
-Cullinan Belek is next door, and Titanic hotel guests also get the guest rate: see [Titanic Luxury Collection Belek](/hotels/titanic-luxury-collection-belek/). For more choice, browse [hotels in Belek](/hotels/?area=Belek) or the [Serik district guide](/destinations/serik/).
+Cullinan Belek is next door, and Titanic hotel guests also get the guest rate: see [Titanic Luxury Collection Belek](/hotels/titanic-luxury-collection-belek/). For more choice, browse [hotels in Belek](/hotels/?area=Belek) or the [Belek guide](/destinations/belek/).

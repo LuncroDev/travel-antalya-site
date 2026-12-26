@@ -36,7 +36,7 @@ TUI MAGIC LIFE Jacaranda is an all-inclusive club resort on the coast east of Si
 
 ## Where it is
 
-TUI puts the club about 12 km from Side and about 3 km from Çolaklı, the local centre. Antalya Airport is about 50 km away, a transfer of roughly 60 minutes. The grounds cover about 130,000 m², with a main building and three rows of bungalows. TUI says the club opened in April 2014. For the wider area, see our [Manavgat district guide](/destinations/manavgat/) and the ruins of [Side Ancient City](/things-to-do/side-ancient-city/).
+TUI puts the club about 12 km from Side and about 3 km from Çolaklı, the local centre. Antalya Airport is about 50 km away, a transfer of roughly 60 minutes. The grounds cover about 130,000 m², with a main building and three rows of bungalows. TUI says the club opened in April 2014. For the wider area, see our [Side guide](/destinations/side/) and the ruins of [Side Ancient City](/things-to-do/side-ancient-city/).
 
 ## The setting
 

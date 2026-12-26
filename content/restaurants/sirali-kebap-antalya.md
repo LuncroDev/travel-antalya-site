@@ -70,6 +70,6 @@ None of the Sıralı pages we opened gives opening hours or a closing day. Oggus
 - **Phone:** 0533 890 21 21 or 0242 323 21 23.
 - **Online:** the site's "Reservation" button only jumps to the contact list. There's no booking form.
 
-Make a Lara afternoon of it with the [Düden Waterfalls](/things-to-do/duden-waterfalls/) before dinner. Our [where to eat in Lara](/blog/where-to-eat-in-lara-antalya/) guide covers the fish houses and grills nearby, [ocakbaşı and meyhane nights](/blog/ocakbasi-and-meyhane-nights-in-antalya/) explains how a grill-side evening runs, and the [Muratpaşa guide](/destinations/muratpasa/) has the wider district.
+Make a Lara afternoon of it with the [Düden Waterfalls](/things-to-do/duden-waterfalls/) before dinner. Our [where to eat in Lara](/blog/where-to-eat-in-lara-antalya/) guide covers the fish houses and grills nearby, [ocakbaşı and meyhane nights](/blog/ocakbasi-and-meyhane-nights-in-antalya/) explains how a grill-side evening runs, and the [Lara guide](/destinations/lara/) has the wider district.
 
 **MICHELIN Guide:** Sıralı Kebap holds a **Bib Gourmand** in the 2027 MICHELIN Guide Türkiye, the first edition to cover Antalya. The Bib Gourmand marks good cooking at a reasonable price; it is not a star. See [its MICHELIN page](https://guide.michelin.com/gb/en/antalya/antalya_2797999/restaurant/s%C4%B1ral%C4%B1-kebap-1207880).

@@ -1,107 +1,135 @@
 ---
-title: What Is Antalya Weather Really Like in February?
+title: "Antalya Weather in February: Temperature, Rain, Sea and What to Do"
+seo_title: "Antalya Weather in February: Temperature, Rain and Sea"
+seo_description: "Antalya weather in February: highs of 15.6°C, lows of 6.4°C, rain on about 10 days and the coldest sea of the year at 16°C. What to wear, see and book."
+excerpt: "Antalya in February: highs of 15.6°C, about 10 rainy days, a 16°C sea and golf in full swing. What to wear, what's open and who the month suits."
+focus_keyword: "antalya weather february"
+last_checked: "2026-12-26"
+source_url: "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+source_urls:
+- "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+- "https://mgm.gov.tr/FILES/resmi-istatistikler/denizSuyu/2025-Akdeniz.pdf"
+- "https://www.ncei.noaa.gov/products/wmo-climate-normals"
+faq:
+- q: "Is Antalya warm in February?"
+  a: "Mild, not warm. The average high is 15.6°C (60°F) and the average low 6.4°C (44°F), from Turkey's weather service (MGM). Sunny afternoons are pleasant in a jacket; evenings need a proper layer."
+- q: "Can you swim in Antalya in February?"
+  a: "The sea is at its coldest of the year, about 16°C (61°F), so most visitors use a heated pool. If you swim in the sea, keep it short and choose a calm day."
+- q: "How much does it rain in Antalya in February?"
+  a: "About 148 mm over roughly 10 days. That is a third less than January and the driest of the three winter months."
+- q: "Is there snow in Antalya in February?"
+  a: "Not normally in the city, although the coldest temperature ever recorded there, −4.6°C, came in a February. The mountains behind the city do get snow, and the Saklıkent ski area opens when there is enough of it."
+- q: "What should I pack for Antalya in February?"
+  a: "A waterproof jacket, a jumper or fleece, long trousers, closed shoes with grip and sunglasses. Add a warm coat, hat and gloves if you are going up into the mountains."
 slug: what-is-antalya-weather-really-like-in-february
 date: 2026-02-03T14:33:31.000Z
 date_display: 'February 3, 2026'
 category: Weather
-seo_title: "Antalya Weather in February: Temps, Rain and Sea"
-seo_description: "Antalya in February is mild: highs of 13–16°C, nights of 6–9°C, a sea around 16–17°C, short showers and 5–6 hours of sun, plus what to pack and do."
-excerpt: >-
-  Antalya is one of Turkey’s most popular travel destinations, known for its
-  beautiful beaches, ancient history, green mountains, and warm Mediterranean…
 featured: false
 photo_id: commons-the-winter-sea-in-antalia-panoramio
-focus_keyword: antalya weather february
-source_doc: >-
-  https://docs.google.com/document/d/1p-oVGBSzf_IoBOA6jZhrWOmd5DXIfloFeZbnIsDBui8/edit
 ---
 {% raw %}
-Antalya is one of Turkey’s most popular travel destinations, known for its beautiful beaches, ancient history, green mountains, and warm Mediterranean climate. While many people visit Antalya during the hot summer months, winter travel is becoming more popular, especially for those who prefer mild weather and fewer crowds. February is the heart of winter in Antalya, but winter here is very different from winter in most European countries. There is no heavy snow, no extreme cold, and no freezing conditions in the city. Instead, February offers calm weather, fresh air, green landscapes, and a peaceful atmosphere that many travelers truly enjoy. Understanding [**Antalya weather in February**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) is important if you want to plan your trip properly. Weather affects everything from sightseeing and outdoor activities to packing and hotel choices. In this detailed guide, you will learn exactly what to expect from Antalya in February, including temperatures, rainfall, sea conditions, sunshine, activities, crowds, costs, and travel tips.
+**Antalya weather in February is mild, changeable and a little drier than the rest of winter.** Days average 15.6°C (60°F), nights 6.4°C (44°F), and it rains on about 10 days. The sea is at its coldest, about 16°C (61°F). Come for the ruins, the old town, waterfalls in full flow and golf, and leave the beach towel at home.
 
-This is our detailed guide to Antalya in February. For average temperatures, rain and sea temperature in every month, see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/); the months either side are [January](/blog/is-january-a-bad-time-to-visit-antalya-weather-explained-honestly/) and [March](/blog/antalya-weather-in-march-can-you-enjoy-the-city-yet/).
+The figures here are the Turkish State Meteorological Service's long-term averages for Antalya (1930–2025) and its sea temperatures for the Turkish Mediterranean. See [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) for the whole year, or the months either side: [January](/blog/is-january-a-bad-time-to-visit-antalya-weather-explained-honestly/) and [March](/blog/antalya-weather-in-march-can-you-enjoy-the-city-yet/).
 
-## Understanding Antalya’s Mediterranean Climate
+## February weather in Antalya at a glance
 
-Antalya has a classic Mediterranean climate with long, hot summers and short, mild winters, making it very different from colder winter destinations. The city rarely experiences freezing temperatures or harsh weather, as the nearby Taurus Mountains help protect it from strong cold winds. February falls in winter, but the weather remains calm and manageable, with cool yet comfortable daytime temperatures and slightly colder nights that are never extreme. Rainfall is higher than in summer, but it usually comes in short showers rather than long rainy days. Because of this gentle climate, Antalya weather in February feels mild, refreshing, and pleasant, making it suitable for sightseeing, outdoor walks, and a relaxed winter holiday.
+| | February average |
+|---|---|
+| Daytime high | 15.6°C (60°F) |
+| Night-time low | 6.4°C (44°F) |
+| Average temperature | 10.7°C (51°F) |
+| Rainy days | about 10 |
+| Total rain | 148 mm (5.8 in) |
+| Sunshine | 5.7 hours a day |
+| Daylight | about 10 h 20 m to 11 h 20 m |
+| Sea temperature | about 16°C (61°F) |
+| Hottest on record | 26.7°C (80°F) |
+| Coldest on record | −4.6°C (24°F) |
 
-## February Weather Overview in Antalya
+## What a February day feels like
 
-February is one of the coolest months in Antalya, but temperatures remain very reasonable. The weather feels fresh and clean, making it a good time for sightseeing and outdoor exploration.
+Most days start cool, warm up quickly in the sun and cool off again as soon as it sets. Around midday you can sit outside a café in Kaleiçi in a jumper. By dinner you will want a coat, especially down by the harbour where the air is damp.
 
-**During February, you can generally expect:**
+The range is wide. The warmest February day on record reached 26.7°C, and the coldest night fell to −4.6°C, the lowest temperature MGM has ever measured in the city. Neither is likely, but both explain why layers beat one heavy coat.
 
-* **Daytime temperatures** between 13°C and 16°C  
-* **Nighttime temperatures** between 6°C and 9°C
+## Rain, sun and daylight
 
-* **Sea temperature** around 17°C  
-     
-* Moderate rainfall spread across the month
+February brings about 148 mm of rain, against 226 mm in January and 251 mm in December. It still arrives in bursts: a day of heavy rain and wind, then two or three bright ones. Keep one indoor plan ready, such as the places in our [rainy day guide](/blog/antalya-museums-rainy-day/). The main Antalya Museum is temporarily closed; our [Antalya Museum page](/things-to-do/antalya-museum/) has the latest.
 
-*  Around 5 to 6 hours of sunshine per day
+The days stretch fast. Sunset moves from about 18:22 on 1 February to 18:50 by the end of the month, and you gain an hour of daylight in four weeks. Sunshine averages 5.7 hours a day.
 
-These conditions make February a good month for travelers who are keen to explore the city comfortably without dealing with summer heat or large tourist crowds.
+## The sea in February
 
-## Daytime Weather in Antalya in February
+This is the coldest month for the water. MGM's long-term average for Turkey's Mediterranean coast is 16.0°C, a shade below January. A few locals still swim from [Konyaaltı Beach](/things-to-do/konyaalti-beach/), but most beach facilities are shut. For a proper swim, pick one of the [Antalya hotels with heated pools](/blog/antalya-hotels-with-heated-pools-winter/).
 
-Daytime weather in February in Antalya is cool but very comfortable, with temperatures usually ranging between 13°C and 16°C. This mild weather is ideal for walking around the city, sightseeing, and enjoying outdoor activities without feeling tired or overheated. On sunny days, the temperature often feels warmer than expected, especially in sheltered areas such as old streets, parks, and cafes protected from the wind. The soft winter sunlight creates a pleasant atmosphere, making it easy to spend long hours outside. Visitors can comfortably explore famous historical sites like Kaleiçi Old Town, Hadrian’s Gate, Perge, Aspendos, and Termessos without rushing or needing frequent breaks. February weather is also excellent for photography, as the light is gentle and the surroundings look fresh and clear. Nature walks, cultural tours, and relaxed city exploration are especially enjoyable during this time. Many travelers find **[Antalya weather in February](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/)** perfect for sightseeing because it allows them to explore freely throughout the day, enjoy outdoor cafes, and experience the city at a calm pace without the stress of summer heat or large crowds.
+## Which part of the coast is mildest?
 
-## Evening and Night Weather Conditions
+| Place | High | Low | Days with rain | Rain |
+|---|---|---|---|---|
+| [Antalya and Lara](/weather/lara-beach/) | 16.0°C | 6.5°C | 7 | 111 mm |
+| [Side](/weather/side/) | 16.3°C | 7.5°C | 9 | 148 mm |
+| [Alanya](/weather/alanya/) | 17.0°C | 9.6°C | 9 | 137 mm |
+| [Kaş](/weather/kas/) | 16.1°C | 9.9°C | 9 | 123 mm |
 
-Evenings and nights in February in Antalya are noticeably cooler, with temperatures usually dropping to 6°C–9°C. While it does not reach freezing levels, the air can feel cold, especially near the sea or when there is a light breeze. Visitors are advised to wear a warm jacket or coat, particularly when going out for evening walks, outdoor dining, or attending cultural events. Despite the cooler temperatures, February nights in Antalya are calm, quiet, and peaceful. Streets are less crowded, cafes feel cozy, and the relaxed atmosphere creates a comfortable setting for travelers who enjoy slow evenings, gentle strolls, and a more tranquil holiday experience.
+These are the 1991–2020 averages that Türkiye's weather service filed with the World Meteorological Organization, so they differ slightly from the longer record above. The Antalya row is the airport station, the Side row the one in nearby Manavgat.
 
-## Rainfall Patterns in February
+The surprise is the nights. Alanya and Kaş stay about three degrees warmer after dark than Antalya's airport plain, and February rain is lightest around Antalya and Kaş.
 
-February is one of the wetter months in Antalya, but the rainfall is generally moderate and easy to manage. Rain does not occur every day, and when it does, it usually falls as short, light showers rather than long, persistent rain. This occasional rainfall helps keep the city green, fresh, and vibrant during winter. Parks, gardens, forests, and nearby waterfalls look especially beautiful in February, making it an ideal time for nature walks, photography, and outdoor exploration. Travelers are advised to carry a light rain jacket or umbrella, but rain rarely disrupts travel plans or outdoor activities. Overall, Antalya weather in February remains suitable for sightseeing, hiking, and cultural tours, offering a comfortable and enjoyable winter experience.
+## Good things to do in February
 
-## Sunshine and Daylight in February
+- **Waterfalls.** Winter rain makes this the best season for [Düden](/things-to-do/duden-waterfalls/) and [Kurşunlu](/things-to-do/kursunlu-waterfall-nature-park/).
+- **Ruins without the heat.** [Perge](/things-to-do/perge-ancient-city/) and [Aspendos](/things-to-do/aspendos-theatre/) have almost no shade, which is a problem in July and none at all now. Winter opening hours are shorter, so go in the morning.
+- **Golf in Belek.** Courses are green and busy, and high-season rates start at many clubs around the middle of the month. See [when to play in Belek](/blog/belek-golf-season-when-to-play/).
+- **Bike races.** Several one-day Grand Prix races run on the coast roads: 13 February in Antalya, 20–21 February around Alanya and 27 February again near Antalya. Dates and plays are in [what's on in February and March 2027](/blog/antalya-february-march-2027-whats-on/).
+- **Snow for a day.** If the mountains have a good base, [Saklıkent](/blog/saklikent-ski-day-trip-from-antalya/) is about an hour from the city.
 
-Days are shorter in February compared to the long summer months, but Antalya still enjoys a healthy amount of sunlight, with an average of 5 to 6 hours of sunshine per day. Sunny afternoons are common, and the gentle winter sun makes outdoor activities pleasant and comfortable without the intensity of summer heat. Morning and early afternoon are the best times for sightseeing, strolling along the coast, or visiting open-air attractions, as the light is soft and temperatures are mild. This combination of sunshine and cool, refreshing weather makes February a relaxing and enjoyable month to explore Antalya, whether for cultural tours, nature walks, or simply enjoying the city’s scenic beauty.
+In 2027 the month of Ramadan runs from 8 February to 8 March. Restaurants in the tourist areas carry on as usual, and evenings after sunset are lively.
 
-## Sea Temperature and Swimming in February
+## What to wear
 
-The Mediterranean Sea around Antalya cools down during winter, and in February, sea temperatures usually range between 16°C and 17°C. For most travelers, this feels too cold for extended swimming, though short dips on sunny days are still possible. Many hotels and resorts provide heated indoor or outdoor pools, allowing guests to enjoy swimming comfortably even during winter months. While February may not be ideal for a full beach holiday, visitors can still enjoy coastal walks, scenic sea views, and boat tours, making the seaside experience pleasant and refreshing despite cooler water temperatures.
+Long trousers, T-shirts under a jumper or fleece, a waterproof with a hood, and shoes that grip on wet stone. Bring sunglasses too: the sun is low and strong. Our [month-by-month packing list](/blog/what-to-wear-in-antalya-in-different-months-weather-based-guide/) goes further.
 
-## Outdoor Activities in February
+## Where to stay
 
-February is an excellent month for outdoor activities that do not require hot weather, as the mild temperatures make it comfortable to stay active without getting tired or overheated. Travelers can enjoy walking tours through the city, hiking in nearby mountains, exploring waterfalls, cycling along scenic routes, and visiting ancient ruins like Perge and Termessos. Nature trails, national parks, and historical sites are less crowded than in summer, allowing for a peaceful and relaxed experience. Because Antalya weather in February is mild and refreshing, outdoor activities feel enjoyable rather than exhausting, making it a perfect time for travelers who love nature, history, and gentle adventure.
+Many seaside resorts are closed until spring, so check that yours is open and which pools and restaurants are running. Antalya city works as normal all year. Start with [city hotels for winter](/blog/antalya-city-centre-hotels-winter/) or the [Kemer and Belek hotels that stay open](/blog/kemer-belek-hotels-open-winter-2026-27/).
 
-## Nature and Scenery in February
+## February compared with January and March
 
-Winter rain in Antalya brings life and freshness to the region’s natural landscapes. Mountains, forests, and valleys become greener, and waterfalls flow more strongly than during the dry summer months. February is an excellent time for nature photography, as the air is clear, views are sharp, and the scenery looks vibrant and colorful. The Taurus Mountains often have snow-capped peaks, creating a striking contrast with the lush green valleys below. Nature lovers often prefer February because the environment feels peaceful, calm, and largely untouched, making outdoor walks, hiking, and scenic exploration especially enjoyable during this month.
+| | January | February | March |
+|---|---|---|---|
+| Daytime high | 15.0°C | 15.6°C | 18.0°C |
+| Night-time low | 6.1°C | 6.4°C | 8.1°C |
+| Rainy days | 12 | 10 | 9 |
+| Rain | 226 mm | 148 mm | 91 mm |
+| Sunshine | 4.9 h a day | 5.7 h a day | 6.7 h a day |
+| Sea | 16.7°C | 16.0°C | 16.6°C |
 
-## Cultural and Historical Experiences in February
 
-Antalya is rich in history, and February is one of the best months to explore its cultural and historical side. Ancient ruins, museums, and historic streets are quieter, allowing visitors to explore at a relaxed pace without feeling rushed. Antalya Museum is temporarily closed; see the [current museum access guidance](/things-to-do/antalya-museum/) before planning a visit. Walking through Kaleiçi Old Town in February feels more authentic, as local life becomes more visible and tourist crowds are smaller. This month is ideal for travelers who value history, culture, and meaningful travel experiences, providing a calm and immersive way to discover Antalya’s heritage.
+## Is February a good time to visit?
 
-## Crowds and Tourism in February
+Yes for sightseeing, golf, walking and a quiet city break. No for a beach holiday. If you can move your dates by a few weeks, late March gives you two or three more degrees and noticeably less rain, while February has the emptier sights.
 
-February is part of Antalya’s low tourist season, which means visitor numbers are much lower compared to the busy summer months and even autumn. As a result, popular attractions are quieter, restaurants and cafes are less crowded, and sightseeing feels more relaxed and enjoyable. Travelers can explore historical sites like Kaleiçi Old Town, Hadrian’s Gate, and ancient ruins without long lines or rushing through. Hotels and resorts are also calmer, allowing for more personalized service. For visitors who prefer peaceful travel, slower-paced exploration, and fewer crowds, Antalya in February offers one of the most relaxing and stress-free travel experiences of the year.
+## Frequently asked questions
 
-## Hotel Prices and Travel Costs in February
+### Is Antalya warm in February?
 
-One of the biggest advantages of visiting Antalya in February is affordability. Hotels, resorts, and flights are generally much cheaper than during the busy summer, making it an excellent time for budget-conscious travelers. Many luxury hotels and resorts offer winter discounts while still maintaining high-quality services, including comfortable rooms, pools, and amenities. Budget travelers can also find great deals on guesthouses, boutique hotels, and transportation, allowing them to enjoy the city without overspending. Overall, February is ideal for those who want a relaxing, high-quality holiday at a lower cost, combining comfort, culture, and nature without the premium prices of peak months.
+Mild, not warm. The average high is 15.6°C (60°F) and the average low 6.4°C (44°F), from Turkey's weather service (MGM). Sunny afternoons are pleasant in a jacket; evenings need a proper layer.
 
-## What to Pack for Antalya in February
+### Can you swim in Antalya in February?
 
-Packing properly is key to having a comfortable and enjoyable trip to Antalya in February. The weather can be cool, especially in the evenings, but daytime temperatures are mild, so you’ll need a mix of warm and light clothing. Be sure to pack jackets, sweaters, long-sleeve shirts, and comfortable pants for sightseeing and outdoor walks. Walking shoes are essential for exploring the Old Town, ancient ruins, or nearby nature trails. A rain jacket or small umbrella is also useful, as February can bring occasional showers. If you plan to enjoy hotel pools, spas, or indoor swimming, don’t forget your swimwear. By packing thoughtfully, you can fully enjoy Antalya weather in February without discomfort, staying warm during cool evenings and comfortable during mild daytime activities.
+The sea is at its coldest of the year, about 16°C (61°F), so most visitors use a heated pool. If you swim in the sea, keep it short and choose a calm day.
 
-## Advantages of Visiting Antalya in February
+### How much does it rain in Antalya in February?
 
-February offers many advantages for travelers visiting Antalya. The weather is cool but generally pleasant, making outdoor activities, sightseeing, and walking tours comfortable without the intense summer heat. Tourist crowds are much lower than in peak months, so attractions, restaurants, and hotels feel calm and relaxed. Accommodation and travel expenses are more affordable, allowing visitors to enjoy a high-quality holiday on a budget. Nature looks fresh and vibrant after winter rains, with green valleys, flowing waterfalls, and clear skies, making it ideal for photography and nature walks. Cultural and historical sites are quieter, so visitors can explore museums, ancient ruins, and Old Town streets at a leisurely pace. Overall, February is perfect for couples, solo travelers, and families who prefer a peaceful, relaxed, and comfortable holiday experience.
+About 148 mm over roughly 10 days. That is a third less than January and the driest of the three winter months.
 
-## Possible Drawbacks of February Travel
+### Is there snow in Antalya in February?
 
-While February has many advantages, it may not be ideal for every type of traveler. Sea swimming is limited, as water temperatures usually stay around 16°C–17°C, which can feel too cold for long swims. Evenings and nights are cooler, often dropping to 6°C–9°C, so a warm jacket or sweater is necessary for outdoor activities after sunset. Rainfall is also more frequent than in summer, although showers are usually short and manageable. Despite these minor drawbacks, February remains excellent for visitors who prioritize sightseeing, cultural experiences, nature walks, and relaxation rather than full beach holidays. For travelers seeking calm, mild weather, and fewer crowds, these small inconveniences are easily managed and do not significantly affect the overall holiday experience.
+Not normally in the city, although the coldest temperature ever recorded there, −4.6°C, came in a February. The mountains behind the city do get snow, and the Saklıkent ski area opens when there is enough of it.
 
-## How February Compares to Other Months
+### What should I pack for Antalya in February?
 
-Compared to summer, February in Antalya is much cooler and far less crowded, making sightseeing, walking, and exploring historical sites more comfortable and enjoyable. Compared to spring, it is slightly colder, but tourist numbers are lower, allowing for a more relaxed and peaceful experience. Compared to January, February usually offers a bit more sunshine while maintaining similar mild temperatures, which brightens outdoor activities and nature walks. For travelers who want a balanced holiday with calm weather, fewer crowds, and comfortable conditions without extreme cold or heat, Antalya weather in February provides an ideal choice for a quiet, enjoyable, and stress-free winter getaway.
-
-## Is February a Good Time to Visit Antalya?
-
-Yes, February is a great time to visit Antalya for travelers who enjoy mild winter weather, peaceful streets, and rich cultural experiences. The temperatures are comfortable for sightseeing, walking tours, and outdoor activities, without the intense heat or crowds of summer. While the sea may be too cool for long swims, the city still offers plenty of enjoyable experiences, including exploring ancient ruins, museums, Old Town streets, and scenic nature spots. Cafes, local markets, and cultural events remain open, giving visitors an authentic and relaxed holiday experience. Overall, February is ideal for travelers seeking a quiet, calm, and culturally rich visit, with the added bonus of lower prices and fewer crowds compared to peak season.
-
-## Conclusion
-
-February in Antalya is mild, calm, and very comfortable for travelers. Days are cool but pleasant, perfect for sightseeing, walking tours, and exploring historical sites, while nights are slightly chilly, making a light jacket or sweater necessary. Rainfall is generally manageable, coming in short showers rather than long downpours, and the sea is cool for swimming, though many resorts offer heated pools. Coastal walks, nature trails, and scenic drives remain enjoyable throughout the month. [**Antalya weather in February**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) is ideal for travelers who want a peaceful holiday combining nature, culture, history, and good value for money. With fewer tourists, lower prices, and refreshing winter air, February allows visitors to experience a different yet rewarding side of Antalya. For those who prefer relaxed travel, clear views, and meaningful experiences, a February visit to Antalya is truly worth it.
+A waterproof jacket, a jumper or fleece, long trousers, closed shoes with grip and sunglasses. Add a warm coat, hat and gloves if you are going up into the mountains.
 {% endraw %}

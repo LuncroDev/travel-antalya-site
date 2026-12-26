@@ -117,7 +117,7 @@ Yes. These are resort clubs that sell green fees to visitors. You don't usually 
 - **Prices:** [Belek green fees, winter 2026–27](/blog/belek-green-fees-winter-2026-27/)
 - **Rules:** [handicap limits and dress codes](/blog/belek-golf-handicap-limits-and-dress-codes/)
 - **Where to stay:** [Belek hotels with their own course](/blog/belek-golf-hotels/)
-- **The area:** [Serik district guide](/destinations/serik/)
+- **The area:** [Belek guide](/destinations/belek/)
 
 ## FAQ
 

@@ -42,7 +42,7 @@ Cornelia Diamond Golf Resort & Spa is the beach resort of Cornelia Resort & Spa 
 
 ## Belek's İskele area, between forest and sea
 
-The official address is İskele Mevkii, Belek, Serik, Antalya. The resort has a private beach, a pier with the Sea Bird bar, and the golf course in the stone pine forest next door. The hotel doesn't publish a distance from Antalya Airport or say whether the beach is sand or shingle. Our [Serik district guide](/destinations/serik/) covers the wider Belek area, and our guide to [the airport run to the Belek golf courses](/blog/antalya-airport-to-belek-golf-courses/) covers transfers.
+The official address is İskele Mevkii, Belek, Serik, Antalya. The resort has a private beach, a pier with the Sea Bird bar, and the golf course in the stone pine forest next door. The hotel doesn't publish a distance from Antalya Airport or say whether the beach is sand or shingle. Our [Belek guide](/destinations/belek/) covers the wider Belek area, and our guide to [the airport run to the Belek golf courses](/blog/antalya-airport-to-belek-golf-courses/) covers transfers.
 
 ## Golf on the doorstep
 

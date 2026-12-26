@@ -68,7 +68,7 @@ The Mini Club has its own instructors and runs face painting, T-shirt painting, 
 
 ## What the website leaves out
 
-Opening dates, transfer details and room numbers are all missing, and the [Aksu district page](/destinations/aksu/) is a good start for the wider area. Ask the hotel to confirm your dates, the air conditioning charge and which à la carte dinners are included.
+Opening dates, transfer details and room numbers are all missing, and the [Lara guide](/destinations/lara/) is a good start for the wider area. Ask the hotel to confirm your dates, the air conditioning charge and which à la carte dinners are included.
 
 ## Questions before you book
 

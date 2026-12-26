@@ -105,7 +105,7 @@ National hasn't published what visitors can play during the tournament week, so 
 
 ### Make a holiday of it
 
-The tournament leaves plenty of time for the area. The Roman theatre at [Aspendos](/things-to-do/aspendos-theatre/) is the obvious half-day trip, and our [things to do in Belek](/blog/things-to-do-in-belek/) guide covers the rest. The [Serik district guide](/destinations/serik/) has more.
+The tournament leaves plenty of time for the area. The Roman theatre at [Aspendos](/things-to-do/aspendos-theatre/) is the obvious half-day trip, and our [things to do in Belek](/blog/things-to-do-in-belek/) guide covers the rest. The [Belek guide](/destinations/belek/) has more.
 
 ## Turkish Airlines Open 2027: FAQ
 

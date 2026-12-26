@@ -35,7 +35,7 @@ TUI MAGIC LIFE Masmavi is an all-inclusive club on the beach at Kadriye, in the 
 
 ## Where it is
 
-The address is Kadriye Mahallesi, Kadriye 5 Sokak No 9/1, 07500 Serik. TUI MAGIC LIFE puts Kadriye about 3 km away and Belek about 5 km, on grounds of roughly 120,000 m². It lists 11 golf courses nearby, the closest being [Carya](/golf/carya-golf-club/) at about 1 km and [Sueno](/golf/sueno-golf-club/) at about 1.5 km. Our [Serik district guide](/destinations/serik/) covers the area, and [Aspendos](/things-to-do/aspendos-theatre/) and [Köprülü Canyon](/things-to-do/koprulu-canyon/) make good days out.
+The address is Kadriye Mahallesi, Kadriye 5 Sokak No 9/1, 07500 Serik. TUI MAGIC LIFE puts Kadriye about 3 km away and Belek about 5 km, on grounds of roughly 120,000 m². It lists 11 golf courses nearby, the closest being [Carya](/golf/carya-golf-club/) at about 1 km and [Sueno](/golf/sueno-golf-club/) at about 1.5 km. Our [Belek guide](/destinations/belek/) covers the area, and [Aspendos](/things-to-do/aspendos-theatre/) and [Köprülü Canyon](/things-to-do/koprulu-canyon/) make good days out.
 
 ## The setting
 

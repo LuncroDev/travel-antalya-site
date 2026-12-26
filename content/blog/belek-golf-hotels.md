@@ -133,7 +133,7 @@ Across 15 resorts, the gaps repeat:
 3. Ask where your bag stays overnight.
 4. Budget for buggies: see our [golf buggy hire guide](/blog/golf-buggy-hire-in-belek/).
 
-More: [Belek hotels](/hotels/?area=Belek), our [Serik district guide](/destinations/serik/), [Antalya Airport to Belek golf courses](/blog/antalya-airport-to-belek-golf-courses/) and [Belek golf practice facilities](/blog/belek-golf-practice-facilities/).
+More: [Belek hotels](/hotels/?area=Belek), our [Belek guide](/destinations/belek/), [Antalya Airport to Belek golf courses](/blog/antalya-airport-to-belek-golf-courses/) and [Belek golf practice facilities](/blog/belek-golf-practice-facilities/).
 
 ## FAQ
 

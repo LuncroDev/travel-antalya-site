@@ -59,7 +59,7 @@ Trendy Verbena Beach is a Trendy Hotels family resort in Evrenseki, Manavgat, se
 
 ## Life on the Evrenseki promenade
 
-The official address is Evrenseki Mahallesi 33. Sokak No:6, Manavgat. Trendy sells the setting on its mild climate, the sandy beach directly in front and the promenade outside, which the hotel suggests for an early morning walk. It publishes no distance to Side, Manavgat town or the airport, and doesn't mention a pier. For days out, our [Manavgat district page](/destinations/manavgat/) and the [Manavgat Waterfall](/things-to-do/manavgat-waterfall/) guide are good places to start, and for history, see our guide to [ancient Side](/things-to-do/side-ancient-city/).
+The official address is Evrenseki Mahallesi 33. Sokak No:6, Manavgat. Trendy sells the setting on its mild climate, the sandy beach directly in front and the promenade outside, which the hotel suggests for an early morning walk. It publishes no distance to Side, Manavgat town or the airport, and doesn't mention a pier. For days out, our [Side guide](/destinations/side/) and the [Manavgat Waterfall](/things-to-do/manavgat-waterfall/) guide are good places to start, and for history, see our guide to [ancient Side](/things-to-do/side-ancient-city/).
 
 ## Rooms that work for families
 

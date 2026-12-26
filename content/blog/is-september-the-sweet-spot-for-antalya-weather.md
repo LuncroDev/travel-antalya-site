@@ -1,128 +1,129 @@
 ---
-title: Is September the Sweet Spot for Antalya Weather?
+title: "Antalya Weather in September: Is It Still Hot and Is the Sea Warm?"
+seo_title: "Antalya Weather in September: Still Hot, Warm Sea, No Rain"
+seo_description: "Antalya weather in September: highs of 31°C, lows of 20°C, nearly 10 hours of sun, two rainy days and a 27°C sea. Why it beats August for many people."
+excerpt: "Antalya in September: highs of 31°C, a 27°C sea and hardly any rain. Summer without the worst heat, and quieter by the week."
+focus_keyword: "antalya weather september"
+last_checked: "2026-12-26"
+source_url: "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+source_urls:
+- "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+- "https://mgm.gov.tr/FILES/resmi-istatistikler/denizSuyu/2025-Akdeniz.pdf"
+- "https://www.ncei.noaa.gov/products/wmo-climate-normals"
+faq:
+- q: "Is it still hot in Antalya in September?"
+  a: "Yes. The average high is 31.2°C (88°F). Early September is close to August; the last week is usually nearer 29°C."
+- q: "Is the sea warm in Antalya in September?"
+  a: "Very. It averages 27.0°C (81°F), warmer than in July."
+- q: "Does it rain in Antalya in September?"
+  a: "Rarely: about 17 mm on one or two days, most likely in the last ten days."
+- q: "Is September a good time to visit Antalya?"
+  a: "It is one of the best months for a beach holiday, and from mid-month for sightseeing as well."
+- q: "Do I need a jacket in Antalya in September?"
+  a: "Not in the first half. Bring a thin layer for late-September evenings, when it can drop to 17–18°C."
 slug: is-september-the-sweet-spot-for-antalya-weather
 date: '2026-10-12T09:00:00+03:00'
 date_display: 'October 12, 2026'
 category: Weather
 featured: false
-seo_title: "Antalya Weather in September: Temps, Sea and Crowds"
-seo_description: "September in Antalya: highs of 28–32°C, nights of 18–22°C, a 26–28°C sea and 20–40 mm of rain. Crowds, festivals, costs and what to pack."
-excerpt: >-
-  Antalya is one of Turkey’s most popular travel destinations, attracting
-  millions of tourists each year. Known for its golden beaches, crystal-clear…
-focus_keyword: antalya weather september
 photo_id: commons-cable-car-antalya
-source_doc: >-
-  https://docs.google.com/document/d/1O2jW_AnGhmsAwlUbhF_wHqbMchCCjxjutcBYLTWRHMs/edit
 ---
 {% raw %}
-Antalya is one of Turkey’s most popular travel destinations, attracting millions of tourists each year. Known for its golden beaches, crystal-clear Mediterranean Sea, ancient historical sites, and warm climate, it is perfect for summer holidays. Many travelers, however, wonder: Is September the ideal month to visit Antalya? Can you enjoy outdoor activities, sightseeing, and the beaches without the extreme heat of July and August? September is often considered a transition month between hot summer and mild autumn, when the scorching summer heat gradually fades, yet the sea remains warm and inviting. Understanding [**Antalya weather in September**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) is essential for travelers who want a comfortable and enjoyable holiday. In this guide, we will cover temperature trends, sea conditions, rainfall, sightseeing, festivals, tourist crowds, travel costs, and packing tips, so by the end, you will know whether September is truly the sweet spot for visiting Antalya.
+**September is summer in Antalya with the edge taken off.** Days average 31.2°C (88°F), nights just under 20°C (67°F), and the sea holds 27°C (81°F), warmer than in July. Rain is rare and the sun shines for almost 10 hours a day. As schools go back, the beaches empty out a little more each week.
 
-This is our detailed guide to Antalya in September. For average temperatures, rain and sea temperature in every month, see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/); the months either side are [August](/blog/antalya-weather-in-august-can-you-still-enjoy-outdoor-activities/) and [October](/blog/antalya-weather-in-october-summer-feel-or-start-of-autumn/).
+We use Turkey's weather service (MGM) averages for Antalya, 1930–2025. See the whole year in [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/), or compare [August](/blog/antalya-weather-in-august-can-you-still-enjoy-outdoor-activities/) and [October](/blog/antalya-weather-in-october-summer-feel-or-start-of-autumn/).
 
-## Understanding Antalya’s Climate in September
+## September weather in Antalya at a glance
 
-Antalya experiences a Mediterranean climate, with hot, dry summers and mild, wetter winters. Summer reaches its peak in July and August, when daytime temperatures often climb above 35°C. September marks the transition from summer to autumn, bringing slightly cooler and more comfortable temperatures while the sun still shines brightly for most of the day. Humidity begins to decrease, and rainfall remains minimal, making outdoor activities much more pleasant. Antalya weather in September is perfect for enjoying both the beaches and sightseeing, as the sea remains warm and inviting, and the city is less crowded than during peak summer months. This combination of warm days, gentle evenings, and a calmer atmosphere makes September one of the best months to visit Antalya for a relaxed and enjoyable holiday.
+| | September average |
+|---|---|
+| Daytime high | 31.2°C (88°F) |
+| Night-time low | 19.6°C (67°F) |
+| Average temperature | 25.3°C (78°F) |
+| Rainy days | about 2 |
+| Total rain | 17 mm (0.7 in) |
+| Sunshine | 9.7 hours a day |
+| Daylight | about 13 h to 11 h 50 m |
+| Sea temperature | about 27°C (81°F) |
+| Hottest on record | 42.5°C (108°F) |
+| Coldest on record | 10.3°C (51°F) |
 
-## September Temperature Overview
+## The month in three parts
 
-September temperatures in Antalya are usually warm but not extreme. Here’s what you can expect:
+- **1–10 September:** still peak summer. Plan it like August, with sights early and late.
+- **11–20 September:** highs ease to around 31°C, and evenings become comfortable for a long dinner outside.
+- **21–30 September:** often the best week of the year. Afternoons near 29°C, a very warm sea and lower hotel prices.
 
-* **Average daytime temperature:** 28°C to 32°C
+Heat can still bite: the September record is 42.5°C.
 
-* **Average nighttime temperature:** 18°C to 22°C
+## Sea temperature in September
 
-* **Sea temperature:** 26°C to 28°C
+MGM's average for the Turkish Mediterranean is 27.0°C, only a degree below August's peak. The water stays warm long after the air cools, so you can swim before breakfast and after sunset. It is a very good month for snorkelling and boat days too. Ideas: [boat trips](/blog/antalya-boat-trips/) and [diving in Kaş](/blog/diving-in-kas/).
 
-* **Rainfall:** 20–40 mm, mainly short showers
+## Rain and daylight
 
-* **Sunshine hours:** 9–10 hours per day
+On average it rains on one or two days, about 17 mm in all. When a storm comes it can be sudden and heavy, but it rarely spoils more than an afternoon. The bigger change is the light. You lose more than an hour of daylight during the month, and sunset moves from 19:26 to 18:41, so start day trips earlier than you would in July.
 
-Daytime temperatures remain perfect for beach activities and outdoor exploration, while cooler evenings allow for comfortable dinners, city walks, and cultural outings. The sea remains warm enough for swimming, making September a great month for both relaxation and adventure.
+## September along the coast
 
-## Daytime Weather: Comfortable Heat for Tourists
+| Place | High | Low | Days with rain | Rain |
+|---|---|---|---|---|
+| [Antalya and Lara](/weather/lara-beach/) | 31.7°C | 20.1°C | 2 | 20 mm |
+| [Side](/weather/side/) | 32.1°C | 20.1°C | 2 | 15 mm |
+| [Alanya](/weather/alanya/) | 31.3°C | 23.4°C | 3 | 30 mm |
+| [Kaş](/weather/kas/) | 30.2°C | 23.0°C | 2 | 15 mm |
 
-In September, Antalya enjoys warm yet comfortable daytime temperatures. Unlike the extreme heat of July and August, the sun is strong but more manageable, making it easier to spend long hours outdoors. Daytime highs generally range between 28°C and 32°C, which is perfect for walking along the beaches, exploring the city, or enjoying water sports. Sightseeing becomes much more pleasant compared to the peak summer months. Historical sites such as Aspendos, Perge, and Kaleiçi (Old Town) can be visited without worrying about heat exhaustion. Many travelers prefer mornings and late afternoons for sightseeing, while midday is ideal for relaxing by the pool, enjoying a café, or taking a break at the beach. This balance of warmth and comfort makes Antalya weather in September particularly attractive for tourists seeking both adventure and relaxation.
+These are the 1991–2020 averages that Türkiye's weather service filed with the World Meteorological Organization, so they differ slightly from the longer record above. The Antalya row is the airport station, the Side row the one in nearby Manavgat.
 
-## Evening and Night Conditions
+Side and Antalya are the hottest by day. Alanya's nights stay above 23°C, which makes it the choice for people who hate being cold in the evening. Rain starts first in Alanya and around Antalya, last around Kaş and Side.
 
-September evenings in Antalya are noticeably cooler than the daytime, with temperatures usually ranging between 18°C and 22°C. The mild night temperatures make it perfect for outdoor dining, evening walks along the beach, or enjoying the city’s lively nightlife. Unlike the hot and stifling nights of August, September brings a calm and gentle breeze, creating a relaxing atmosphere. Light sweaters or long-sleeved shirts are generally enough for comfort, allowing visitors to spend time outside without feeling too warm or chilly. These cooler evenings add to the charm of Antalya weather in September, making nights just as enjoyable as the days.
+## What September is good for
 
-## Sunshine and Daylight Hours
+- **A beach week with real sightseeing.** From mid-month you can add [Perge](/things-to-do/perge-ancient-city/), [Aspendos](/things-to-do/aspendos-theatre/) or [Side](/things-to-do/side-ancient-city/) without suffering.
+- **A road trip.** The [three-day Lycian coast drive](/blog/lycian-coast-road-trip-three-days/) through Kaş and Kalkan is quieter than in August.
+- **Opera in a Roman theatre.** The Aspendos festival ran from 12 to 26 September in 2026. The 2027 programme isn't out yet; check our [events calendar](/events/).
+- **Baby turtles.** Hatching goes on into September on protected beaches. Read the [rules first](/blog/sea-turtle-beaches-in-antalya/).
+- **Canyons and rivers.** Water levels are lower and warmer than in spring, good for a gentle [Köprülü Canyon](/things-to-do/koprulu-canyon/) day.
 
-September in Antalya still enjoys long hours of sunshine, with an average of 9–10 hours of daylight each day. The sunlight is gentler compared to the intense summer months of July and August, making outdoor activities much more comfortable. Tourists can easily use these daylight hours for sightseeing, exploring ancient ruins, hiking in nearby natural areas, or wandering through the charming streets of Antalya’s old town. The combination of abundant sunshine and moderate temperatures creates an ideal setting for enjoying the outdoors, allowing visitors to fully experience the city and its surroundings without the stress and exhaustion caused by extreme summer heat.
+## What to pack
 
-## Rainfall in September
+Summer clothes, swimwear, sunscreen, a hat, and one light layer for late September. Leave the umbrella at home.
 
-September in Antalya is mostly dry, but it also signals the start of the city’s light rainy season. Rainfall during this month is usually minimal, averaging between 20–40 mm, and when it does occur, showers are short and scattered. Continuous rain is very rare, so outdoor activities, sightseeing, and beach plans are rarely affected. These occasional showers bring a refreshing change to the warm weather and help cool the air after sunny days. After rain, Antalya’s gardens, parks, and nearby waterfalls look especially vibrant and lush, creating beautiful scenery for visitors to enjoy. The mix of mostly sunny days with occasional brief showers adds variety to the weather and makes September an ideal month for both exploring the city and appreciating its natural landscapes.
+## September compared with August and October
 
-## Sea Temperature and Swimming Conditions
+| | August | September | October |
+|---|---|---|---|
+| Daytime high | 34.1°C | 31.2°C | 26.6°C |
+| Night-time low | 22.9°C | 19.6°C | 15.4°C |
+| Rainy days | under 1 | 2 | 5 |
+| Rain | 4 mm | 17 mm | 71 mm |
+| Sunshine | 11.1 h a day | 9.7 h a day | 7.8 h a day |
+| Sea | 28.1°C | 27.0°C | 24.6°C |
 
-One of the best things about visiting [**Antalya in September**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) is the pleasantly warm sea. The Mediterranean waters stay inviting, with temperatures averaging 26°C to 28°C, making swimming, snorkeling, and other water sports very enjoyable. The warmth of the sea allows for long, refreshing swims without feeling chilly, and the beaches are noticeably less crowded compared to July and August, giving visitors more space to relax. Many resorts and hotels also have pools, providing extra options for cooling off or enjoying water activities in comfort. September’s combination of warm sea, calm waters, and quieter beaches makes it one of the most appealing months for beach lovers and families alike.
 
-## Outdoor Activities in September
+## Is September the best month?
 
-Outdoor Activities in Antalya in September:
+For a beach holiday without school-age children, we think so. You keep the warm sea and lose the worst of the heat, the queues and the prices. If you want to walk and climb ruins all day, wait for October.
 
-* **Beach Activities:** Swimming, sunbathing, beach volleyball, and water sports are still very popular as the sea remains warm.
+## Frequently asked questions
 
-* **Sightseeing:** Explore historical sites, museums, and Kaleiçi Old Town comfortably without the summer heat.
+### Is it still hot in Antalya in September?
 
-* **Hiking and Nature Walks:** Trails around mountains, waterfalls, and parks are perfect for cooler weather and enjoyable walks.
+Yes. The average high is 31.2°C (88°F). Early September is close to August; the last week is usually nearer 29°C.
 
-* **Photography:** Softer sunlight, scenic landscapes, and colorful autumn beginnings make September ideal for photography.
+### Is the sea warm in Antalya in September?
 
-* **Boat Tours:** Calm and warm waters make sea excursions and coastal cruises relaxing and memorable.
+Very. It averages 27.0°C (81°F), warmer than in July.
 
-The combination of warm days, cooler nights, and fewer crowds makes September an excellent month for tourists who want a balance of relaxation, adventure, and sightseeing.
+### Does it rain in Antalya in September?
 
-## Festivals and Cultural Events
+Rarely: about 17 mm on one or two days, most likely in the last ten days.
 
-September in Antalya is also a wonderful time for cultural activities. During this month, the city often hosts music festivals, art exhibitions, and local markets, offering visitors a chance to enjoy Antalya’s vibrant cultural scene. With fewer tourists than in the peak summer months, it is easier to explore these events at a relaxed pace, without the stress of crowded streets or long lines. Traveling in September allows you to experience authentic Turkish traditions, sample local foods, admire art, and enjoy performances in a calm and pleasant atmosphere. It is an ideal month for combining leisure with cultural exploration, making your Antalya visit both enjoyable and memorable.
+### Is September a good time to visit Antalya?
 
-## Tourist Crowds in September
+It is one of the best months for a beach holiday, and from mid-month for sightseeing as well.
 
-One of the biggest advantages of visiting Antalya in September is the noticeably smaller crowds. Unlike the busy summer months of July and August, September is much quieter, making it easier to enjoy your holiday at a relaxed pace. Hotels, beaches, and popular attractions have fewer visitors, which means more personal space and a calmer environment. Restaurants, cafes, and local services can focus better on guests, providing more attentive service and a pleasant dining experience. This peaceful atmosphere is especially valuable for families, couples, or solo travelers who prefer a stress-free holiday, allowing everyone to fully enjoy the beauty, culture, and charm of Antalya without the bustle of peak season.
+### Do I need a jacket in Antalya in September?
 
-## Travel Costs in September
-
-Another advantage of visiting Antalya in September is more affordable travel costs. While the city is still enjoying summer weather, prices for hotels, flights, and tours start to drop compared to the peak months of July and August. Luxury resorts remain open and often offer discounts, while budget accommodations are easier to book without the pressure of full occupancy. This means travelers can enjoy high-quality stays, excellent amenities, and a comfortable holiday experience at lower prices. For those looking to balance a relaxing summer getaway with smart spending, September in Antalya is an ideal choice.
-
-## Packing Tips for September in Antalya
-
-Packing Tips for Antalya in September:
-
-* **Daytime clothing:** Light t-shirts, shorts, summer dresses, and comfortable sandals are essential for hot and sunny days. Breathable fabrics like cotton or linen help you stay cool while exploring beaches, markets, or historical sites.
-
-* **Evening clothing:** Light sweaters, long-sleeved shirts, or a thin jacket are recommended for cooler evenings and early mornings. Even though days are warm, nights can feel pleasantly crisp, especially near the coast or mountains.
-
-* **Beach essentials:** Swimwear, a beach towel, sunscreen with high SPF, sunglasses, and a wide-brimmed hat are important for enjoying sunbathing, swimming, and water sports safely. A lightweight beach bag can help carry all your essentials.
-
-* **Rain gear:** September can have occasional short showers, so packing a small travel umbrella or a light, waterproof jacket is useful. Quick-dry fabrics are convenient in case of unexpected rain.
-
-* **Footwear:** Comfortable walking shoes or sneakers are ideal for exploring historical sites, cobblestone streets, and hiking trails. Sandals or flip-flops are great for beach days but may not be practical for long walks.
-
-* **Extras:** A reusable water bottle, a light scarf or shawl for sun protection, and a small daypack for excursions can make sightseeing more comfortable. Packing a few casual evening outfits is helpful if you plan to dine outdoors or attend local events.
-
-Smart packing ensures maximum comfort and convenience, allowing tourists to fully enjoy Antalya’s pleasant September weather. By preparing for both warm days and cooler nights, you can easily balance beach relaxation, outdoor adventures, and cultural exploration without any discomfort.
-
-## Comparing September with Other Months
-
-* **June:** Warm, dry, and sunny, with beaches becoming busy as the summer season begins. Days are ideal for swimming, sightseeing, and outdoor activities, though some popular spots may start to feel crowded.
-
-* **July & August:** Very hot, crowded, and with intense sunshine. These months are perfect for beach-focused holidays, swimming, and water sports, but sightseeing and long outdoor walks can be challenging due to the high temperatures.
-
-* **September:** Warm, slightly cooler than peak summer, with fewer crowds. The sea is still inviting, making it excellent for beaches, water activities, outdoor adventures, and sightseeing. This month provides a comfortable balance of relaxation and exploration.
-
-* **October:** Cooler, less crowded, and with occasional rain. While swimming may be less ideal, this is a great month for sightseeing, cultural exploration, and enjoying Antalya’s natural landscapes in milder weather.
-
-Compared to other months, September offers the perfect balance of sunshine, warmth, and comfort, making it the ideal choice for tourists seeking both beach relaxation and enjoyable outdoor activities without the peak summer crowds.
-
-## Is September Truly the Sweet Spot for Antalya Weather?
-
-Based on climate, temperature, sea conditions, and overall tourist experience, September is truly one of the best months to visit Antalya. The weather is pleasantly warm, perfect for beach activities, swimming, and outdoor adventures, yet it avoids the intense heat of peak summer months. With fewer crowds, travelers can enjoy a more relaxed holiday experience at beaches, attractions, and restaurants. Prices for hotels, flights, and tours are more moderate, making it easier to plan a comfortable stay. Long daylight hours provide plenty of time for sightseeing, exploring historical sites, or enjoying nature. Meanwhile, the Mediterranean Sea remains inviting for swimming, and cultural events, local markets, and festivals are more enjoyable without the pressure of heavy tourist traffic. Overall, September combines ideal weather, comfortable conditions, and a calm atmosphere, making it one of the smartest months to experience the beauty, culture, and charm of Antalya.
-
-## Conclusion
-
-[**Antalya weather in September**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) is warm, sunny, and very comfortable, making it one of the best months to visit. Daytime temperatures generally range from 28°C to 32°C, perfect for swimming, sunbathing, and enjoying beach activities. Sightseeing is also more enjoyable than in the peak summer months, as the heat is milder and more manageable. Nights are cooler, usually between 18°C and 22°C, which makes evening walks, outdoor dining, and relaxing by the beach very pleasant. Rainfall is minimal, the sea remains warm and inviting, and tourist crowds begin to decrease, providing a more peaceful and relaxed atmosphere. For travelers seeking a balanced summer experience without the intensity of July and August, September offers ideal conditions. You can explore beaches, historical landmarks, natural scenery, and cultural events all in a comfortable climate. In short, September is the sweet spot for Antalya weather—a month where visitors can enjoy everything the city has to offer fully and comfortably.
+Not in the first half. Bring a thin layer for late-September evenings, when it can drop to 17–18°C.
 {% endraw %}

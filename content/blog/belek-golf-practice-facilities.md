@@ -123,7 +123,7 @@ So if you want an evening session, phone first. Our [night golf in Belek](/blog/
 - **New to golf?** Our [Belek golf for beginners](/blog/belek-golf-for-beginners/) guide explains academies and short courses, and [Belek golf courses compared](/blog/belek-golf-courses-compared/) has the course lengths.
 - **Hours.** No club publishes range opening times, so ask when you book.
 
-More on the area: our [Serik district guide](/destinations/serik/).
+More on the area: our [Belek guide](/destinations/belek/).
 
 ## FAQ
 

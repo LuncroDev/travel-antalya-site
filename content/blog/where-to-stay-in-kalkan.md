@@ -27,7 +27,7 @@ Working out **where to stay in Kalkan** comes down to how you want to reach the 
 - **The far shore of Kalkan Bay:** pine slopes across the water, reached from town by boat; secluded and couple-focused.
 - **Villas around town:** private pools in the hills, best with a car.
 
-For the town itself, see [things to do in Kalkan](/blog/things-to-do-in-kalkan/) and our [Kaş district guide](/destinations/kas/).
+For the town itself, see [things to do in Kalkan](/blog/things-to-do-in-kalkan/) and our [Kalkan guide](/destinations/kalkan/).
 
 ## The old town and the slope above the harbour
 

@@ -43,7 +43,7 @@ Lures Hotel is an adults-only boutique hotel in Kalkan, on Kalamar Bay, in the K
 
 ## Where it is
 
-The address is Karanfil Sokak, Blok A No. 30, Kalkan, Kaş. The hotel's own Kalkan guide gives distances from the hotel: about 8 km (a 10–15 minute drive) to [Kaputaş Beach](/blog/kaputas-beach-travel-antalya/), 15–17 km (20–25 minutes) to [Patara](/blog/patara-beach-and-ancient-city/), about 19 km (25–30 minutes) to [Xanthos](/things-to-do/xanthos-ancient-city/) and about 39 km (40–45 minutes) to Saklıkent. Our [Kaş district guide](/destinations/kas/) covers the wider coast.
+The address is Karanfil Sokak, Blok A No. 30, Kalkan, Kaş. The hotel's own Kalkan guide gives distances from the hotel: about 8 km (a 10–15 minute drive) to [Kaputaş Beach](/blog/kaputas-beach-travel-antalya/), 15–17 km (20–25 minutes) to [Patara](/blog/patara-beach-and-ancient-city/), about 19 km (25–30 minutes) to [Xanthos](/things-to-do/xanthos-ancient-city/) and about 39 km (40–45 minutes) to Saklıkent. Our [Kalkan guide](/destinations/kalkan/) covers the wider coast.
 
 ## The setting
 

@@ -60,4 +60,4 @@ Asil opens every day from 14:00 to midnight (The Land of Legends says 23:59). La
 
 ## Booking
 
-Use the online booking link on the website, or call or WhatsApp +90 507 634 08 34. The site's header also shows a second WhatsApp number, +90 505 178 13 46. The email address is dine@swothospitality.com. For more on the area, see our [Serik district guide](/destinations/serik/).
+Use the online booking link on the website, or call or WhatsApp +90 507 634 08 34. The site's header also shows a second WhatsApp number, +90 505 178 13 46. The email address is dine@swothospitality.com. For more on the area, see our [Belek guide](/destinations/belek/).

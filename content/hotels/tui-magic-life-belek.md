@@ -36,7 +36,7 @@ TUI MAGIC LIFE Belek is an all-inclusive club on the beach between Kadriye and B
 
 ## Where it is
 
-The club is beachfront, about 6 km from Kadriye's centre and about 10 km from Belek. TUI's own page gives two airport distances: about 25 km in its distance list and 33 km in its introduction, with a transfer of about 30 minutes. The grounds cover 125,000 m² and the buildings have three floors. TUI says the hotel opened in 1994 and was last fully renovated in 2018. For the wider area, see our [Serik district guide](/destinations/serik/).
+The club is beachfront, about 6 km from Kadriye's centre and about 10 km from Belek. TUI's own page gives two airport distances: about 25 km in its distance list and 33 km in its introduction, with a transfer of about 30 minutes. The grounds cover 125,000 m² and the buildings have three floors. TUI says the hotel opened in 1994 and was last fully renovated in 2018. For the wider area, see our [Belek guide](/destinations/belek/).
 
 ## The setting
 

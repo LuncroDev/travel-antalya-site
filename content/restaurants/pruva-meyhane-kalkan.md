@@ -53,4 +53,4 @@ The restaurant lists the same hours every day: 11:00 to 01:00. No season is give
 
 ## Booking
 
-Bookings are by phone or WhatsApp on +90 535 458 55 44. If you're staying nearby, browse [Kalkan hotels](/hotels/?area=Kalkan) such as [True Blue Boutique Hotel](/hotels/true-blue-boutique-hotel-kalkan/), or pair dinner with a day at [Patara Beach](/blog/patara-beach-and-ancient-city/). Our [Kaş district guide](/destinations/kas/) covers the rest of the coast.
+Bookings are by phone or WhatsApp on +90 535 458 55 44. If you're staying nearby, browse [Kalkan hotels](/hotels/?area=Kalkan) such as [True Blue Boutique Hotel](/hotels/true-blue-boutique-hotel-kalkan/), or pair dinner with a day at [Patara Beach](/blog/patara-beach-and-ancient-city/). Our [Kalkan guide](/destinations/kalkan/) covers the rest of the coast.

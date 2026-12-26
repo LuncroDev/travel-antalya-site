@@ -66,4 +66,4 @@ Come after an afternoon at [Side's ancient city](/things-to-do/side-ancient-city
 
 ## Booking
 
-The address is Liman Caddesi, Selimiye, 07330 Side; there's no door number, but the website has a map. WhatsApp or call +90 537 213 92 07. The site works in Turkish, English, German and Russian. For other tables nearby, see [eating in Side's old town](/blog/eating-in-sides-old-town/) or our [restaurants page](/restaurants/), and for the district, the [Manavgat guide](/destinations/manavgat/).
+The address is Liman Caddesi, Selimiye, 07330 Side; there's no door number, but the website has a map. WhatsApp or call +90 537 213 92 07. The site works in Turkish, English, German and Russian. For other tables nearby, see [eating in Side's old town](/blog/eating-in-sides-old-town/) or our [restaurants page](/restaurants/), and for the district, the [Side guide](/destinations/side/).

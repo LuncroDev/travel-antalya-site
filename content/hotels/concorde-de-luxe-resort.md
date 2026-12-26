@@ -63,7 +63,7 @@ Concorde De Luxe Resort belongs to Concorde Hotels & Resorts, part of ZAF Grup, 
 
 The official address is Kemerağzı Mahallesi, Yaşar Sobutay Bulvarı No: 44, Lara, Antalya, in the Aksu district. The Turkish site puts the resort about 10 km from Antalya Airport and 15 km from the city centre.
 
-The beach is 500 m of fine sand with a Blue Flag, 500 sunbeds, 30 pavilions, two beach bars and a bar on the pier. Our [Aksu district guide](/destinations/aksu/) and [things to do in Lara](/blog/things-to-do-in-lara/) suggest what to see beyond the hotel.
+The beach is 500 m of fine sand with a Blue Flag, 500 sunbeds, 30 pavilions, two beach bars and a bar on the pier. Our [Lara guide](/destinations/lara/) and [things to do in Lara](/blog/things-to-do-in-lara/) suggest what to see beyond the hotel.
 
 ## Who it suits
 

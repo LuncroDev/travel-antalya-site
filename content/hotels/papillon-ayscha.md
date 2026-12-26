@@ -44,7 +44,7 @@ Papillon Ayscha is the villa resort of Papillon Hotels, the Belek group that als
 
 ## Where Ayscha sits
 
-Papillon gives its address as İleribaşı Mevkii in the Belek Tourism Centre, the same area as its two sister hotels, and the Ayscha pages give no separate street address. Guests have a private beach reserved for them, plus a separate adults' beach area. The website does not say whether the beach is sand or shingle, and it publishes no distance to Antalya Airport. For the wider area, see our [Serik district page](/destinations/serik/) and our [things to do in Belek](/blog/things-to-do-in-belek/) guide.
+Papillon gives its address as İleribaşı Mevkii in the Belek Tourism Centre, the same area as its two sister hotels, and the Ayscha pages give no separate street address. Guests have a private beach reserved for them, plus a separate adults' beach area. The website does not say whether the beach is sand or shingle, and it publishes no distance to Antalya Airport. For the wider area, see our [Belek guide](/destinations/belek/) and our [things to do in Belek](/blog/things-to-do-in-belek/) guide.
 
 ## Papillon Villas: the reason to choose Ayscha
 

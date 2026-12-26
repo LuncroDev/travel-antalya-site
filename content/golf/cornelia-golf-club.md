@@ -73,7 +73,7 @@ Cornelia's hotel guests get special rates, and prices can change without notice.
 
 ## Staying next to the course
 
-[Cornelia Diamond Golf Resort & Spa](/hotels/cornelia-diamond-golf-resort-spa/) is about two minutes from the club on the free shuttle, and the Azure Villas are within walking distance of the clubhouse. Its package page (a copy saved on 28 September 2026) priced 7 nights all-inclusive with three Faldo rounds from €1,163 a person sharing, for check-ins from 21 November 2026 to 13 February 2027. Antalya Airport is 30–35 km, about half an hour, away. See the [Belek (Serik) guide](/destinations/serik/) for the area.
+[Cornelia Diamond Golf Resort & Spa](/hotels/cornelia-diamond-golf-resort-spa/) is about two minutes from the club on the free shuttle, and the Azure Villas are within walking distance of the clubhouse. Its package page (a copy saved on 28 September 2026) priced 7 nights all-inclusive with three Faldo rounds from €1,163 a person sharing, for check-ins from 21 November 2026 to 13 February 2027. Antalya Airport is 30–35 km, about half an hour, away. See the [Belek guide](/destinations/belek/) for the area.
 
 ## Season and maintenance
 

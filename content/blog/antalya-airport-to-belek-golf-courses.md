@@ -79,7 +79,7 @@ Your airline sets the rules until the carousel; after that it's down to the club
 - **Arrival day:** an early flight and a 25–35-minute transfer leave time for nine holes or the range, but book a late tee time and keep it flexible.
 - **Departure day:** leave the last round for the day before, unless your flight is in the evening.
 - **Green fees:** compare our [Belek winter green fees guide](/blog/belek-green-fees-winter-2026-27/) for 2026–27 prices.
-- **Where to stay:** browse [Belek hotels](/hotels/?area=Belek) and our [Serik district guide](/destinations/serik/).
+- **Where to stay:** browse [Belek hotels](/hotels/?area=Belek) and our [Belek guide](/destinations/belek/).
 
 ## FAQ
 

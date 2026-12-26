@@ -28,7 +28,7 @@ source_urls:
   - "https://blog.tui-blue.com/en/things-to-see-and-do-in-belek/"
   - "https://www.robinson.com/en/en/resort-holiday/turkey/nobilis/club-details/"
 ---
-Belek is a planned resort coast about 30 km east of Antalya, all pine forest, long beaches, big hotels and golf. It's easy to spend a week here without leaving the hotel gate. That would be a shame, because one of the best-preserved Roman theatres anywhere is up the road and two free public beaches are open to everyone. This guide to **things to do in Belek** uses the pages of the local tourism investors' union (BETUYAB), the Go Belek site, the Blue Flag programme, the Turkish Museums site and The Land of Legends, checked on 7 December 2026.
+Belek is a planned resort coast about 30 km east of Antalya, all pine forest, long beaches, big hotels and golf. It's easy to spend a week here without leaving the hotel gate. That would be a shame, because one of the best-preserved Roman theatres anywhere is up the road and two free public beaches are open to everyone. This guide to **things to do in Belek** uses the pages of the local tourism investors' union (BETUYAB), the Go Belek site, the Blue Flag programme, the Turkish Museums site and The Land of Legends, checked on 7 December 2026. Not sure Belek is right for you? Our [Belek guide](/destinations/belek/) explains what the place is like and who it suits.
 
 ## Where Belek is, and how far things are
 

@@ -108,7 +108,7 @@ Santai's [Mini Club](https://www.ichotels.com.tr/en/our-hotels/santai-family-res
 4. **What does babysitting cost?** No hotel prints a price.
 5. **Is there a heated kids' pool?** Cullinan and Regnum say yes; see our [heated pools guide](/blog/antalya-hotels-with-heated-pools-winter/).
 
-For the area, read our [Serik and Belek guide](/destinations/serik/). For days out, see [Antalya with kids in winter](/blog/antalya-with-kids-in-winter-2026-27/), [children's shows this winter](/blog/childrens-shows-antalya-winter-2026-27/) and [is Antalya good for families?](/blog/is-antalya-good-for-families-things-to-do-in-antalya-with-kids/). Club resorts are compared in [Antalya club resorts open in winter](/blog/antalya-club-resorts-open-in-winter/).
+For the area, read our [Belek guide](/destinations/belek/). For days out, see [Antalya with kids in winter](/blog/antalya-with-kids-in-winter-2026-27/), [children's shows this winter](/blog/childrens-shows-antalya-winter-2026-27/) and [is Antalya good for families?](/blog/is-antalya-good-for-families-things-to-do-in-antalya-with-kids/). Club resorts are compared in [Antalya club resorts open in winter](/blog/antalya-club-resorts-open-in-winter/).
 
 ## FAQ
 

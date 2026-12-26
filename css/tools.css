@@ -277,6 +277,12 @@
 .wx .wx-src { grid-column: 1 / -1; margin: 0; font-size: .95rem; color: var(--muted); }
 .article-body .wx { grid-template-columns: 180px minmax(0, 1fr); }
 .article-body .wx-days { grid-column: 1 / -1; }
+.wx-big, .article-body .wx-big { grid-template-columns: 200px minmax(0, 1fr); }
+.wx.wx-big .wx-days { grid-column: 1 / -1; grid-template-columns: repeat(9, minmax(0, 1fr)); border-top: 1px solid rgb(11 58 92 / .14); padding-top: 14px; }
+.wx-big .wx-days small { font-size: .9375rem; color: var(--muted); white-space: nowrap; }
+/* Weather pages: a low photo, so the forecast is on the first screen. */
+.wx-page .page-hero-media { height: min(38vh, 360px); min-height: 0; }
+.wx-unit { font: inherit; color: var(--blue-deep); background: none; border: 0; padding: 10px 4px; margin-left: 8px; text-decoration: underline; cursor: pointer; }
 .wx > * { min-width: 0; }
 
 .wx .wx-src a { color: var(--blue-deep); }
@@ -316,6 +322,10 @@
   .sf-win-img img { height: 280px; }
   .sf-hotels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .wx, .article-body .wx { grid-template-columns: minmax(0, 1fr); padding: 18px; }
+  .wx.wx-big .wx-days { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .wx-big .wx-days li { display: grid; grid-template-columns: minmax(0, 1fr) 26px 34px 34px 52px 62px; align-items: center; justify-items: end; gap: 4px; padding: 7px 0; border-bottom: 1px solid rgb(11 58 92 / .1); }
+  .wx-big .wx-days li:last-child { border-bottom: 0; }
+  .wx-big .wx-days li > span:first-child { justify-self: start; text-align: left; }
 }
 @media (max-width: 640px) {
   .xp-chips { flex-wrap: nowrap; overflow-x: auto; margin: 0 calc(var(--gutter) * -1); padding: 4px var(--gutter); scrollbar-width: none; }

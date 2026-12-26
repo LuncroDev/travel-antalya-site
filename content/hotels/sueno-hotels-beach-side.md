@@ -115,7 +115,7 @@ Sueno publishes no season dates for 2026–27 or 2027. The bar page lists winter
 
 ## Getting there and nearby
 
-Sueno gives no airport distance or transfer details; our [airport transfer guide](/blog/antalya-airport-transfers-belek-side-kemer-kas/) covers Side. For days out, see [things to do in Side](/blog/things-to-do-in-side/) and the [Manavgat district guide](/destinations/manavgat/); our [Sorgun hotels comparison](/blog/sorgun-hotels-compared/) sets Sueno beside its neighbours.
+Sueno gives no airport distance or transfer details; our [airport transfer guide](/blog/antalya-airport-transfers-belek-side-kemer-kas/) covers Side. For days out, see [things to do in Side](/blog/things-to-do-in-side/) and the [Side guide](/destinations/side/); our [Sorgun hotels comparison](/blog/sorgun-hotels-compared/) sets Sueno beside its neighbours.
 
 ## Before you book
 

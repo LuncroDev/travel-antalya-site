@@ -1,24 +1,37 @@
 ---
-title: 'Antalya Weather in June: Perfect Summer or Too Hot to Explore?'
+title: "Antalya Weather in June: How Hot Is It, Sea Temperature and Tips"
+seo_title: "Antalya Weather in June: How Hot, Sea Temperature, Rain"
+seo_description: "Antalya weather in June: highs of 31°C, lows of 20°C, 11 hours of sun, almost no rain and a 24°C sea. How hot it feels and how to plan your days."
+excerpt: "Antalya in June: highs of 31°C, 11 hours of sun, a 24°C sea and hardly any rain. Full summer, a step below July's heat."
+focus_keyword: "antalya weather june"
+last_checked: "2026-12-26"
+source_url: "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+source_urls:
+- "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+- "https://mgm.gov.tr/FILES/resmi-istatistikler/denizSuyu/2025-Akdeniz.pdf"
+- "https://www.ncei.noaa.gov/products/wmo-climate-normals"
+faq:
+- q: "How hot is Antalya in June?"
+  a: "The average high is 30.8°C (87°F) and the average low 19.7°C (67°F). Early June is often in the high 20s; the last week is close to July."
+- q: "Is the sea warm in Antalya in June?"
+  a: "Yes. It averages 23.9°C (75°F), warm enough for long swims and for children."
+- q: "Does it rain in Antalya in June?"
+  a: "Rarely. About 11 mm falls in the whole month, usually as one or two quick showers in the first half."
+- q: "Is June too hot for sightseeing in Antalya?"
+  a: "Not if you start early. Visit open ruins between opening time and 11:00, then again after 17:00, and keep midday for the sea or lunch in the shade."
+- q: "Is June busy in Antalya?"
+  a: "It fills up through the month. The first two weeks are calmer and usually cheaper than the last week, when school holidays begin in several countries."
 slug: antalya-weather-in-june-perfect-summer-or-too-hot-to-explore
 date: 2026-02-09T15:27:14.000Z
 date_display: 'February 9, 2026'
 category: Weather
-seo_title: "Antalya Weather in June: Temps, Sea and Crowds"
-seo_description: "Antalya in June is hot but not yet at its peak: highs of 28–34°C, nights of 18–22°C, a 23–25°C sea and almost no rain. Beaches, sightseeing and crowds."
-excerpt: >-
-  Antalya is one of the most popular travel destinations in Turkey, especially
-  for people who love sunshine, beaches, and beautiful sea views. Every year,…
 featured: false
 photo_id: commons-miracle-resort-hotel-2
 photo_exact: false
 photo_label: "Illustrative archive photo: Miracle Resort Hotel, March 2023; not a June weather observation."
-focus_keyword: antalya weather june
 inline_photos:
   - commons-tor-miracle-hotel
   - commons-miracle-wasserrutsche
-source_doc: >-
-  https://docs.google.com/document/d/1v011IgjUNhzEZoPTg63YllqTeu_KVpXngQ6xacivlIM/edit
 photos_official:
   - src: "/images/uploads/venue-antalya-weather-in-june-perfect-summer-or-too-hot-to-explore-r01.jpg"
     alt: "Elevated view of a long beach crowded with parasols and swimmers along deep blue water, backed by apartment blocks and rugged grey mountains."
@@ -38,119 +51,99 @@ photos_official:
 photo_source: "https://cdn.gezelim.com/2024/02/batch_konyaalti.jpg"
 ---
 {% raw %}
-Antalya is one of the most popular travel destinations in Turkey, especially for people who love sunshine, beaches, and beautiful sea views. Every year, millions of tourists visit this Mediterranean city to enjoy its warm climate, clear blue water, ancient ruins, and relaxed holiday lifestyle. One of the most common questions travelers ask is whether June is a good time to visit. Many people wonder if the weather is perfect for summer activities or if it becomes too hot to explore comfortably.Understanding [**Antalya weather in June**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) is very important before planning your trip. June marks the beginning of the true summer season in Antalya. The days are long, the sun is strong, and the sea becomes very inviting. At the same time, temperatures rise compared to spring months, which can affect sightseeing and outdoor plans.  
-In this detailed guide, we will explore everything about Antalya weather in June. We will talk about temperatures, sunshine, sea conditions, humidity, rainfall, outdoor activities, beaches, sightseeing, crowds, costs, packing tips, and whether June is suitable for different types of travelers. This article is written in very simple language to help you clearly understand if June is the right month for your Antalya trip.
+**June is full summer in Antalya, one step below the peak.** The average high is 30.8°C (87°F), nights settle around 20°C (67°F), and the sun is out for 11 hours a day. The sea averages 24°C (75°F) and rain is close to zero. If you like heat but not extremes, early June is the time.
 
-This is our detailed guide to Antalya in June. For average temperatures, rain and sea temperature in every month, see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/); the months either side are [May](/blog/is-may-one-of-the-best-months-for-antalya-weather/) and [July](/blog/how-extreme-is-antalya-weather-in-july-for-tourists/).
+Air figures are Turkey's weather service (MGM) averages for Antalya since 1930, sea figures its averages for the Mediterranean coast. See [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/), or compare [May](/blog/is-may-one-of-the-best-months-for-antalya-weather/) and [July](/blog/how-extreme-is-antalya-weather-in-july-for-tourists/).
 
-## Understanding Antalya’s Climate
+## June weather in Antalya at a glance
 
-Antalya has a classic Mediterranean climate, which means hot, dry summers and mild, rainy winters. From June to September, the city experiences true summer weather, with high temperatures, very little rainfall, and long, sunny days. June marks the first full month of summer, bringing stable and predictable weather that is ideal for beach holidays, outdoor activities, and sightseeing. Compared to spring months like April and May, June is noticeably warmer and sunnier, with the sea reaching comfortable temperatures for swimming. Compared to peak summer months such as July and August, June is slightly less extreme, offering a balance between summer warmth and comfort. This makes Antalya weather in June a transition into full summer, providing both opportunities for enjoying the beach and challenges for travelers who may find midday heat intense. Depending on your travel style, June can be perfect for sun and seaside activities or may require careful planning to avoid the hottest hours of the day.
+| | June average |
+|---|---|
+| Daytime high | 30.8°C (87°F) |
+| Night-time low | 19.7°C (67°F) |
+| Average temperature | 25.4°C (78°F) |
+| Rainy days | about 3 |
+| Total rain | 11 mm (0.4 in) |
+| Sunshine | 11.1 hours a day |
+| Daylight | about 14 h 30 m to 14 h 40 m |
+| Sea temperature | about 24°C (75°F) |
+| Hottest on record | 44.8°C (113°F) |
+| Coldest on record | 11.1°C (52°F) |
 
-## Antalya Weather in June: Monthly Overview
+## How hot does June feel?
 
-June in Antalya is known for bright sunshine, warm days, and calm sea conditions. It is one of the driest months of the year and is very popular among beach lovers.  
-Here is a general overview of Antalya weather in June:
+It depends on the week. In the first days of June, afternoons are often 27–29°C with a sea breeze. By the end of the month, 32–34°C is normal, and evenings stay warm enough for short sleeves. The record is 44.8°C, almost as high as July's, so heatwaves are possible.
 
-* **Average daytime temperature:** 28°C to 34°C
+Two things make it easier than the number suggests: the breeze along the coast from late morning, and the drop after sunset. Two things make it harder: walking on stone, and forgetting to drink.
 
-* **Average nighttime temperature:** 18°C to 22°C
+## The sea in June
 
-* **Rainfall:** Very low, usually less than 10 mm
+At 23.9°C the sea has warmed by three degrees since May and is comfortable for hours. It keeps climbing to 26.7°C in July. Calm mornings are best for snorkelling and paddleboards. The sandy, shallow beaches at [Lara](/things-to-do/lara-beach/) and Side suit small children; the clearest water is on the pebbly western side, from Phaselis to [Kaputaş](/things-to-do/kaputas-beach/).
 
-* **Sunshine hours:** 11 to 13 hours per day
+## The longest days of the year
 
-* **Sea temperature:** Around 23°C to 25°C
+June has the most daylight, up to 14 hours 41 minutes. Sunrise is about 05:40 and sunset about 20:20. Use both ends: a walk through [Kaleiçi](/things-to-do/kaleici-old-town/) before breakfast, or the [Tahtalı cable car](/things-to-do/tahtali-olympos-cable-car/) in the evening. Our [sunrise and sunset table](/blog/sunrise-sunset-daylight-hours-antalya/) has exact times.
 
-These conditions clearly show that June offers true summer weather. The days are hot and sunny, while evenings remain warm and comfortable.
+## June along the coast
 
-## Daytime Temperatures in June
+| Place | High | Low | Days with rain | Rain |
+|---|---|---|---|---|
+| [Antalya and Lara](/weather/lara-beach/) | 31.6°C | 20.1°C | 2 | 8 mm |
+| [Side](/weather/side/) | 31.2°C | 19.6°C | 2 | 7 mm |
+| [Alanya](/weather/alanya/) | 29.7°C | 22.4°C | 2 | 9 mm |
+| [Kaş](/weather/kas/) | 29.5°C | 22.1°C | 1 | 3 mm |
 
-Daytime temperatures in Antalya during June generally range between 28°C and 34°C. Early in the month, the weather is slightly cooler, but as June progresses, temperatures steadily rise. By the end of the month, the heat often feels very similar to July, especially during the midday hours. For many travelers, this warmth is ideal for beach activities, swimming, and enjoying the Mediterranean sun. However, for those planning to explore historical sites, walk long distances, or participate in outdoor tours, the heat can feel strong, particularly between 11 a.m. and 4 p.m., when the sun is at its highest and temperatures can feel hotter than they appear. If you love summer sunshine and warm weather, Antalya weather in June is highly enjoyable. On the other hand, if you are sensitive to heat, careful planning is recommended—scheduling sightseeing in the early morning or late afternoon and taking breaks in shaded areas can make your trip more comfortable.
+These are the 1991–2020 averages that Türkiye's weather service filed with the World Meteorological Organization, so they differ slightly from the longer record above. The Antalya row is the airport station, the Side row the one in nearby Manavgat.
 
-## Evening and Night Temperatures in June
+Kaş and Alanya run about two degrees cooler by day than Antalya's plain because the sea is right there. At night it flips: Alanya is the warmest, so a room with good air conditioning matters more.
 
-Evenings and nights in Antalya during June are warm, comfortable, and very pleasant. Temperatures usually range between 18°C and 22°C, so a jacket is rarely needed. This makes it ideal for outdoor dining, evening walks, or strolling along the beaches and marina. The gentle warmth of the night enhances the classic summer holiday atmosphere, allowing travelers to enjoy local cuisine at seaside cafés, watch the sunset, or simply relax outdoors without feeling chilly. For those who enjoy nightlife, relaxed evening activities, or peaceful walks by the water, Antalya weather in June provides perfect conditions, combining warm nights with calm, serene surroundings.
+## A June day that works
 
-## Sunshine and Daylight Hours
+1. **07:30–11:00:** ruins, waterfalls or the old town. [Aspendos](/things-to-do/aspendos-theatre/) and [Perge](/things-to-do/perge-ancient-city/) are far better before the coaches arrive.
+2. **11:00–16:30:** the beach, the pool, a long lunch, or cool water inland such as [Köprülü Canyon](/things-to-do/koprulu-canyon/).
+3. **After 17:00:** viewpoints, shopping, dinner by the harbour.
 
-June is one of the sunniest months in Antalya, with the city enjoying 11 to 13 hours of sunshine per day. The days are long, with early sunrises and late sunsets, giving travelers plenty of time to explore, relax, and enjoy outdoor activities. This extended daylight is perfect for sightseeing, beach visits, nature walks, and cultural experiences. However, the strong summer sun also means visitors need to take precautions to avoid sunburn or heat-related discomfort. Wearing hats, applying sunscreen, and using sunglasses are essential to stay safe and comfortable during the day. The bright, clear skies and abundant sunshine are among the most appealing aspects of [**Antalya weather in June**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/), creating the perfect backdrop for a summer holiday and allowing travelers to make the most of every day.
+If you do want indoor ideas, the [Antalya Aquarium](/things-to-do/antalya-aquarium/) and our [museum guide](/blog/antalya-museums-rainy-day/) work just as well in the heat as in the rain.
 
-## Rainfall in June
+## What to pack
 
-Rainfall in Antalya during June is extremely low, making it one of the driest months of the year. In most years, the city experiences only one or two days of light rain, and some years may have no rain at all. This consistently dry weather makes June perfect for outdoor plans, whether it’s spending the day on the beach, taking boat trips along the coast, or exploring historical sites and nature trails. With almost no chance of rain, travelers do not need to worry about canceled tours or disrupted sightseeing, which allows for a fully planned and relaxed itinerary. The reliable, sunny, and dry conditions are one of the main reasons June is such a popular month for tourists visiting Antalya, offering both comfort and freedom to enjoy the city and its surroundings.
+Light, loose clothes, a hat, sunglasses, SPF 50, a refillable bottle, swimwear, and water shoes for pebble beaches. A thin layer is useful only for air-conditioned coaches and mountain tops.
 
-## Sea Temperature and Swimming in June
+## June compared with May and July
 
-The sea temperature in Antalya during June usually ranges from 23°C to 25°C, creating perfect conditions for swimming and water-based activities. The water feels refreshing but not cold, making it very enjoyable even during the hottest afternoons. June is one of the best months for swimming, snorkeling, and a variety of water sports, as the sea is calm, clear, and warm enough for long periods in the water. Many travelers consider the pleasant sea temperature one of the biggest advantages of Antalya weather in June, as it allows for relaxing beach days, family-friendly swimming, and exciting adventures on the Mediterranean without the discomfort of cold water.
+| | May | June | July |
+|---|---|---|---|
+| Daytime high | 25.7°C | 30.8°C | 34.2°C |
+| Night-time low | 15.3°C | 19.7°C | 22.9°C |
+| Rainy days | 5 | 3 | under 1 |
+| Rain | 33 mm | 11 mm | 5 mm |
+| Sunshine | 9.7 h a day | 11.1 h a day | 11.7 h a day |
+| Sea | 20.8°C | 23.9°C | 26.7°C |
 
-## Beaches in June
 
-Antalya’s beaches become vibrant and lively in June, as the combination of hot weather and warm sea attracts both local visitors and international tourists. Popular spots like Lara Beach, Konyaaltı Beach, and private hotel beaches see more activity, but the atmosphere remains enjoyable, especially during the earlier part of the month before peak summer crowds arrive. Visitors can spend long hours sunbathing, swimming, or simply relaxing by the sea while enjoying the warm Mediterranean climate. However, the midday sun can be intense, making it more comfortable for many people to visit the beaches in the morning or late afternoon when the temperatures are milder. This timing also offers better lighting for photography and a more relaxed beach experience while still taking full advantage of Antalya’s sunny June weather.
+## Is June a good time to visit Antalya?
 
-## Outdoor Activities in June
+Yes, especially for a beach holiday with some sightseeing. Go in the first half for lower prices and gentler heat. If you know you struggle above 30°C, choose [May](/blog/is-may-one-of-the-best-months-for-antalya-weather/) or [October](/blog/antalya-weather-in-october-summer-feel-or-start-of-autumn/) instead.
 
-June offers excellent conditions for many outdoor activities, but timing is important. Early mornings and late afternoons are the best times for physical activities to avoid the midday heat. You can enjoy:
+## Frequently asked questions
 
-* **Boat tours along the coast:** Explore the turquoise waters and hidden coves.
+### How hot is Antalya in June?
 
-* **Swimming and water sports:** The sea is warm and perfect for swimming, snorkeling, or paddleboarding.
+The average high is 30.8°C (87°F) and the average low 19.7°C (67°F). Early June is often in the high 20s; the last week is close to July.
 
-* **Visiting waterfalls and parks:** Spend time in nature and enjoy refreshing scenery.
+### Is the sea warm in Antalya in June?
 
-* **Short nature walks:** Discover scenic trails without getting overheated.
+Yes. It averages 23.9°C (75°F), warm enough for long swims and for children.
 
-* **Cycling near the coast:** Enjoy pleasant rides along the coastline with beautiful views.
+### Does it rain in Antalya in June?
 
-Because of the heat, long hikes and intense physical activities are better planned for early in the day. Antalya weather in June supports outdoor fun, but smart timing ensures a comfortable and enjoyable experience.
+Rarely. About 11 mm falls in the whole month, usually as one or two quick showers in the first half.
 
-## Sightseeing and Exploring the City in June
+### Is June too hot for sightseeing in Antalya?
 
-Antalya is full of history and culture, with many ancient sites, museums, and old towns waiting to be explored. In June, sightseeing is still possible, but the summer heat can make walking and exploring more tiring during the hottest part of the day. Popular places like Kaleiçi Old Town, Hadrian’s Gate, Perge, and Aspendos are best visited early in the morning, when temperatures are cooler and the sun is not as strong. Midday visits, especially at open-air archaeological sites with little shade, can be uncomfortable and exhausting. If you love history and cultural exploration, June is still a good time to visit Antalya, but for longer, more comfortable sightseeing days, spring months like April or May are usually better. This allows you to enjoy the city’s rich heritage without being slowed down by the heat.
+Not if you start early. Visit open ruins between opening time and 11:00, then again after 17:00, and keep midday for the sea or lunch in the shade.
 
-## Nature and Scenery in June
+### Is June busy in Antalya?
 
-By June, Antalya’s landscapes start to look a bit drier compared to the bright green scenery of spring. The mountains, countryside, and surrounding nature are still beautiful, but the fresh green shades of April and May slowly fade as the summer heat begins. Waterfalls, rocky coastlines, and the sparkling Mediterranean Sea remain stunning, and the clear, sunny skies create excellent conditions for photography and outdoor activities. For nature lovers, there is still plenty to enjoy, including scenic walks, coastal trails, and quiet spots for relaxation. However, early summer in Antalya is more about enjoying the beaches, swimming in the warm sea, and spending time by the water than experiencing the lush greenery of spring, making it perfect for sun and seaside activities.
-
-## Humidity Levels in June
-
-Humidity in Antalya begins to rise in June, especially toward the end of the month. While it is usually not extreme, the combination of heat and humidity can make the temperatures feel warmer than they actually are. This is something to keep in mind if you are not used to hot and slightly humid conditions. To stay comfortable, it is important to drink plenty of water, take breaks during the hottest hours of the day, and spend time in shaded areas or indoor spaces when needed. With a little planning, you can enjoy Antalya’s summer weather without being affected by the added humidity.
-
-## Tourist Crowds in June
-
-June marks the beginning of the busy tourist season in Antalya, with more visitors arriving compared to May. By the second half of the month, beaches, hotels, and popular attractions start to feel busier, as both local and international tourists come to enjoy the summer weather. Despite the increase in visitors, June is still less crowded than the peak months of July and August, making it easier to find space on the beaches or at sightseeing spots. Visiting in early June allows travelers to enjoy a lively summer atmosphere while avoiding the heaviest crowds, offering a perfect balance between energy and comfort during their holiday.
-
-## Hotel Prices and Travel Costs in June
-
-Hotel prices in Antalya begin to rise in June as summer demand increases. Many resorts operate at or near full capacity, particularly toward the end of the month, as tourists from around the world arrive to enjoy the warm weather and beaches. Even though prices are higher than in spring, June is usually still more affordable than the peak months of July and August. Travelers who plan and book their stays early, especially in early June, can often find good deals on hotels and resorts, making it possible to enjoy a summer holiday without paying the highest prices. This makes June a smart choice for those looking to experience Antalya’s summer while keeping costs more manageable.
-
-## Packing Tips for Antalya in June
-
-Packing properly is very important for a June trip to Antalya. The focus should be on staying cool and protected from the sun. Recommended items include:
-
-* **Light and breathable clothes:**  Keep comfortable in hot daytime temperatures.
-
-* **Comfortable sandals and walking shoes:** Ideal for sightseeing, walking, and outdoor activities.
-
-* **Swimwear:** For beaches, pools, and water sports.
-
-* **Sunscreen and sunglasses:** Protect your skin and eyes from strong sunlight.
-
-* **Hat or cap:** Helps shield your face and head from the sun.
-
-* **Light cotton shirts for evenings:** Comfortable for slightly cooler nights.
-
-You do not need heavy clothing, as nights remain warm and pleasant in June.
-
-## Is June Too Hot for Everyone?
-
-Whether [**Antalya weather in June**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) feels perfect or too hot largely depends on the type of traveler you are and what you expect from your holiday. June is an excellent choice for beach lovers, resort holidays, and travelers who enjoy warm summer weather, as the sunny days are ideal for swimming, relaxing by the sea, and taking part in water activities. Resorts are fully open during this time, offering a lively atmosphere without the heavy crowds of peak summer. However, people who are sensitive to heat or those mainly focused on sightseeing may find the midday temperatures tiring, especially during long walks at historical sites. While mornings and evenings remain comfortable and pleasant, travelers who prefer cooler weather may find spring or autumn more suitable. Understanding your travel preferences is the key to deciding whether June is the right time for you to visit Antalya.
-
-## Comparing June with Other Months
-
-Compared to May, June in Antalya is noticeably hotter and sunnier, with more consistent summer weather and warmer sea temperatures. When compared to July and August, June feels slightly cooler and more comfortable, as the extreme heat and heavy crowds of peak summer have not fully arrived yet. Compared to September, June offers longer daylight hours, giving travelers more time to enjoy outdoor activities, although temperatures are generally higher. This balance makes June a strong choice for visitors who want a true summer experience in Antalya while avoiding the intense heat and busiest conditions of peak summer months.
-
-## Conclusion
-
-June in Antalya brings true summer conditions, with hot sunny days, warm and comfortable nights, long hours of sunshine, and ideal sea temperatures for swimming. It is a great month for beach holidays, enjoying the Mediterranean, and relaxing by the sea or pool. At the same time, the stronger heat can make sightseeing and long outdoor activities more tiring during midday, so planning outings for the morning or late afternoon is important. If you love summer weather, sunshine, and spending time at the beach, June is a fantastic time to visit Antalya. However, if you prefer cooler temperatures and long sightseeing days without heat, spring or autumn may suit you better. Overall, June is one of the best months for a classic Mediterranean summer holiday in Antalya, as long as you plan your days wisely and take the heat into account.
+It fills up through the month. The first two weeks are calmer and usually cheaper than the last week, when school holidays begin in several countries.
 {% endraw %}

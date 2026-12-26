@@ -37,7 +37,7 @@ Holiday Inn Antalya - Lara is an IHG hotel in Güzeloba, on the Lara side of Ant
 
 ## Where it is
 
-The address is Güzeloba Mahallesi, 2290 Sokak No 5, Lara, 07230 Antalya. IHG lists the Sand Museum at 1 km and Düden Park Waterfall at 2.6 km, which it also calls a 10-minute drive; that is the [Düden Waterfalls](/things-to-do/duden-waterfalls/) area. [Kaleiçi](/things-to-do/kaleici-old-town/) is 15 km, about 30 minutes by car, and the Anfas convention centre 12 km. IHG says the TerraCity shopping centre is about 15 minutes' drive. Our [Muratpaşa district guide](/destinations/muratpasa/) covers the area.
+The address is Güzeloba Mahallesi, 2290 Sokak No 5, Lara, 07230 Antalya. IHG lists the Sand Museum at 1 km and Düden Park Waterfall at 2.6 km, which it also calls a 10-minute drive; that is the [Düden Waterfalls](/things-to-do/duden-waterfalls/) area. [Kaleiçi](/things-to-do/kaleici-old-town/) is 15 km, about 30 minutes by car, and the Anfas convention centre 12 km. IHG says the TerraCity shopping centre is about 15 minutes' drive. Our [Lara guide](/destinations/lara/) covers the area.
 
 ## The setting
 

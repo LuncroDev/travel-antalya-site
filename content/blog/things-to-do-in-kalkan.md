@@ -25,7 +25,7 @@ source_urls:
   - "https://kas.bel.tr/haber/kalkan-balikci-barinagi-peyzaj-calismasiyla-yeni-cehresine-kavusuyor--66941178"
   - "https://www.roughguides.com/turkey/turquoise-coast/kalkan-around/"
 ---
-Kalkan is a small harbour town on the Lycian coast, in the district of Kaş, with white houses stacked up a hillside above a bay. It's quieter and a little dressier than Kaş, and it's mostly about long dinners, clear water and day trips to some of Türkiye's best ruins. This guide to **things to do in Kalkan** covers the town, the beaches, the ancient sites nearby and where to eat. We checked the official sources on 10 December 2026; facts about restaurants and hotels come from our own pages, each dated on the page.
+Kalkan is a small harbour town on the Lycian coast, in the district of Kaş, with white houses stacked up a hillside above a bay. It's quieter and a little dressier than Kaş, and it's mostly about long dinners, clear water and day trips to some of Türkiye's best ruins. This guide to **things to do in Kalkan** covers the town, the beaches, the ancient sites nearby and where to eat. We checked the official sources on 10 December 2026; facts about restaurants and hotels come from our own pages, each dated on the page. For the nearest airport and what the town is like, see our [Kalkan guide](/destinations/kalkan/).
 
 ## Kalkan at a glance
 

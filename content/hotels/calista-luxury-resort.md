@@ -54,7 +54,7 @@ Calista Luxury Resort sits in pine forest on the Belek coast, and its website na
 
 The official address is Kadriye Mahallesi, Kadriye 5. Sokak No: 1/51, Serik, Antalya, which puts it in the Kadriye part of Belek. Calista gives the grounds as 120,000 m², and the beach as a 250 m stretch of wide, golden sand with two piers, one of them a private VIP pier. Shaded pavilions are offered in summer only, and the piers don't operate in winter. The resort doesn't publish its distance from Antalya Airport.
 
-For the wider area, our [Serik district guide](/destinations/serik/) and [things to do in Belek](/blog/things-to-do-in-belek/) cover beaches, ruins and days out.
+For the wider area, our [Belek guide](/destinations/belek/) and [things to do in Belek](/blog/things-to-do-in-belek/) cover beaches, ruins and days out.
 
 ## Who will like it
 

@@ -133,7 +133,7 @@ These four publish the least about food.
 - **Go at lunch.** Most published hours end between 16:00 and 19:00. For an evening, Carya's bar runs to 21:00 and its Şevk-Et serves dinner by reservation; ROBINSON's clubhouse restaurant opens on certain evenings.
 - **Expect to pay.** Free food is tied to a hotel stay, a green fee or a floodlit booking. Budget for menu prices.
 - **Dress the part.** No club publishes a restaurant dress code; our [handicap limits and dress codes](/blog/belek-golf-handicap-limits-and-dress-codes/) guide has the course rules.
-- **Want dinner off the course?** Kadriye, in the Belek resort area, has restaurants such as [Piazzetta Italiana](/restaurants/piazzetta-italiana-belek/). The [Serik district guide](/destinations/serik/) covers the wider area.
+- **Want dinner off the course?** Kadriye, in the Belek resort area, has restaurants such as [Piazzetta Italiana](/restaurants/piazzetta-italiana-belek/). The [Belek guide](/destinations/belek/) covers the wider area.
 
 ## FAQ
 

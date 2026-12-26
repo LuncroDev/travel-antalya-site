@@ -50,7 +50,7 @@ Maxx Royal Belek Golf Resort is an ultra all-inclusive resort on the Belek coast
 
 ## A Blue Flag beach on İskele Caddesi
 
-The address is Belek Mahallesi, İskele Caddesi No. 21/14, in Serik district. The Blue Flag register lists a sandy hotel beach 200 m long with a wooden pier, flagged every year from 2011 to 2026. It also marks the shore as a sea turtle nesting area. Our [Serik and Belek guide](/destinations/serik/) covers the wider area.
+The address is Belek Mahallesi, İskele Caddesi No. 21/14, in Serik district. The Blue Flag register lists a sandy hotel beach 200 m long with a wooden pier, flagged every year from 2011 to 2026. It also marks the shore as a sea turtle nesting area. Our [Belek guide](/destinations/belek/) covers the wider area.
 
 ## Who it suits
 

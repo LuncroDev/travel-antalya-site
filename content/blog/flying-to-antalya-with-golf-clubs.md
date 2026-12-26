@@ -120,7 +120,7 @@ By our arithmetic, a direct return costs €100 with Pegasus or £84 online with
 7. **Tell your transfer.** Golf bags need space in the vehicle.
 8. **Leave time at the airport.** BA wants out-of-gauge bags dropped two hours before short-haul departures.
 
-For the rest of the trip, compare [Belek green fees for winter 2026–27](/blog/belek-green-fees-winter-2026-27/), read [when to play in Belek](/blog/belek-golf-season-when-to-play/), browse our [golf club directory](/golf/) and [Belek hotels](/hotels/?area=Belek), or see the [Serik district guide](/destinations/serik/).
+For the rest of the trip, compare [Belek green fees for winter 2026–27](/blog/belek-green-fees-winter-2026-27/), read [when to play in Belek](/blog/belek-golf-season-when-to-play/), browse our [golf club directory](/golf/) and [Belek hotels](/hotels/?area=Belek), or see the [Belek guide](/destinations/belek/).
 
 ## FAQ
 

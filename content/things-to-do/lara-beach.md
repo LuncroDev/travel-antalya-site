@@ -59,5 +59,5 @@ Entry to the public beach is free. No official sunbed prices or opening hours ar
 
 - **Sandland:** the sand sculpture park sits at the Lara public beach end, at Güzeloba, Lara Caddesi No: 208/1. Its own site says it has run since 2006 on 7,000 m², uses 10,000 tonnes of river sand, and opens all year: 09:00–21:00 from 1 June to 31 October and 09:00–18:30 from 1 November to 31 May.
 - **Cliff beaches:** Muratpaşa Municipality runs three small beaches at the foot of the Lara cliffs, Erenkuş, İnciraltı and Konserve Koyu, open 06:30–20:00.
-- **Kundu:** further east in Aksu, the municipality opened its Huzur Plajı by the Kopak stream in May 2026, one of four public beaches it runs. See our [Aksu guide](/destinations/aksu/).
-- **Where to stay:** browse [Lara and Kundu hotels](/hotels/?area=Lara%20%26%20Kundu), or compare the coast in our [best beaches in Antalya](/blog/best-beaches-in-antalya/) guide and the [Muratpaşa district guide](/destinations/muratpasa/).
+- **Kundu:** further east in Aksu, the municipality opened its Huzur Plajı by the Kopak stream in May 2026, one of four public beaches it runs. See our [Lara guide](/destinations/lara/).
+- **Where to stay:** browse [Lara and Kundu hotels](/hotels/?area=Lara%20%26%20Kundu), or compare the coast in our [best beaches in Antalya](/blog/best-beaches-in-antalya/) guide and the [Lara guide](/destinations/lara/).

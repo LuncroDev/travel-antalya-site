@@ -109,17 +109,17 @@ schema:
         <div class="scroller-btns"><button type="button" data-dir="-1" aria-label="Previous destinations">{{ icon('arrow-right') }}</button><button type="button" data-dir="1" aria-label="Next destinations">{{ icon('arrow-right') }}</button></div>
       </div>
       <div class="scroller-track">
-        {% for slug in ['muratpasa', 'konyaalti', 'serik', 'manavgat', 'alanya', 'kemer', 'kas', 'aksu'] %}
-        {% for d in destinations %}{% if d.slug == slug %}{% set ph = d.slug | districtPhoto(editorialPhotos) %}
-        <a class="tile" href="/destinations/{{ d.slug }}/">
+        {% for slug in ['muratpasa', 'side', 'belek', 'lara', 'alanya', 'kemer', 'kas', 'kalkan', 'konyaalti'] %}
+        {% for o in collections.destinationGuides %}{% if o.data.slug == slug %}{% set ph = o.data | cardPhoto(editorialPhotos) %}
+        <a class="tile" href="/destinations/{{ slug }}/">
           {% if ph %}{{ pic(ph.src, ph.alt, '(max-width: 640px) 82vw, 25vw', false, ph.width, ph.height) }}{% endif %}
-          <span class="tile-copy"><small>{{ d.theme }}</small><strong>{{ {muratpasa: 'Antalya City', serik: 'Belek', manavgat: 'Side', kas: 'Kaş & Kalkan', aksu: 'Lara & Perge'}[d.slug] or d.name }}{{ icon('arrow-up-right') }}</strong></span>
+          <span class="tile-copy"><small>{{ o.data.theme }}</small><strong>{{ o.data.name }}{{ icon('arrow-up-right') }}</strong></span>
         </a>
         {% endif %}{% endfor %}
         {% endfor %}
       </div>
     </div>
-    <p style="margin-top:28px"><a class="btn btn-outline" href="/destinations/">Explore all 19 districts</a></p>
+    <p style="margin-top:28px"><a class="btn btn-outline" href="/destinations/">See all resorts and districts</a></p>
   </div>
 </section>
 

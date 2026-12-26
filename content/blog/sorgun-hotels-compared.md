@@ -16,7 +16,7 @@ source_urls: ["https://www.tui-blue.com/en/en/hotels/tui-blue-sensatori-akra-sor
 ---
 Sorgun hotels line the sand east of Side, in Manavgat district, beside a protected pine forest that also holds the lake of Titreyengöl. This guide compares seven Sorgun hotels that we profile, using only what their own websites said on 5 December 2026. We have not stayed at any of them. "Not published" means we couldn't find it on the hotel's pages that day, and where a hotel's pages disagree, we flag it.
 
-For Side itself, start with our [Manavgat district guide](/destinations/manavgat/), or browse every [Side hotel](/hotels/?area=Side).
+For Side itself, start with our [Side guide](/destinations/side/), or browse every [Side hotel](/hotels/?area=Side).
 
 ## Which hotels are actually in Sorgun
 

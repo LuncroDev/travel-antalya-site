@@ -33,7 +33,7 @@ faq:
   - q: "Are Kalkan restaurants open in winter?"
     a: "None of the restaurants in this guide publishes winter hours or closing dates. Kalkan is much quieter from November to March, so phone or WhatsApp before you walk down."
 ---
-Kalkan is a small town with a big dining reputation, and most of its evenings happen within a few minutes' walk of the harbour. This guide to where to eat in Kalkan starts with three restaurants that publish full 2026 menus with prices, a harbour meyhane and the two Korsan restaurants above the town beach, then adds two old-town terraces, a café-bistro and a village breakfast. We read every restaurant's own website and menus again on 22 December 2026. Prices are in Turkish lira and change often, so treat them as a guide.
+Kalkan is a small town with a big dining reputation, and most of its evenings happen within a few minutes' walk of the harbour. This guide to where to eat in Kalkan starts with three restaurants that publish full 2026 menus with prices, a harbour meyhane and the two Korsan restaurants above the town beach, then adds two old-town terraces, a café-bistro and a village breakfast. We read every restaurant's own website and menus again on 22 December 2026. Prices are in Turkish lira and change often, so treat them as a guide. Planning the whole trip? Start with our [Kalkan guide](/destinations/kalkan/).
 
 ## Kalkan restaurants at a glance
 

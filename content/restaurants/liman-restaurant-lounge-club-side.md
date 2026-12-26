@@ -47,4 +47,4 @@ The travel directory Wanderlog gives the address as Liman Caddesi No. 70, Selimi
 
 ## Make a night of it
 
-See the temple columns first with our guide to [Side's ancient city](/things-to-do/side-ancient-city/). If you'd like a calmer table, [Side House Bar](/restaurants/side-house-bar/) is also on Liman Caddesi, and [eating in Side's old town](/blog/eating-in-sides-old-town/) covers the rest. For the wider district, see our [Manavgat guide](/destinations/manavgat/).
+See the temple columns first with our guide to [Side's ancient city](/things-to-do/side-ancient-city/). If you'd like a calmer table, [Side House Bar](/restaurants/side-house-bar/) is also on Liman Caddesi, and [eating in Side's old town](/blog/eating-in-sides-old-town/) covers the rest. For the wider district, see our [Side guide](/destinations/side/).

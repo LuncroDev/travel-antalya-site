@@ -78,7 +78,7 @@ Amber is the hotel's à la carte restaurant, with lunch, dinner and wine menus. 
 
 ## Beaches and Kalkan nearby
 
-There is no hotel beach. Two private beaches sit in the bay within about 200 metres on foot, one sandy and one rocky with sunbathing platforms, and the hotel mentions a private beach with an all-day boat shuttle from Kalkan port, without saying it is linked to Fidanka. Kalkan's public beach is 2 km away. The hotel gives [Kaputaş Beach](/things-to-do/kaputas-beach/) at 4 to 4.5 km by car (go early or late in July and August), and Patara at 13 km. Our [Kalkan beaches guide](/blog/best-beaches-in-kalkan/) compares them, and [day trips from Kalkan](/blog/kalkan-day-trips-tlos-pinara-saklikent/) covers the inland ruins. For the wider area, see our [Kaş district page](/destinations/kas/).
+There is no hotel beach. Two private beaches sit in the bay within about 200 metres on foot, one sandy and one rocky with sunbathing platforms, and the hotel mentions a private beach with an all-day boat shuttle from Kalkan port, without saying it is linked to Fidanka. Kalkan's public beach is 2 km away. The hotel gives [Kaputaş Beach](/things-to-do/kaputas-beach/) at 4 to 4.5 km by car (go early or late in July and August), and Patara at 13 km. Our [Kalkan beaches guide](/blog/best-beaches-in-kalkan/) compares them, and [day trips from Kalkan](/blog/kalkan-day-trips-tlos-pinara-saklikent/) covers the inland ruins. For the wider area, see our [Kalkan guide](/destinations/kalkan/).
 
 ## Getting there and the season
 

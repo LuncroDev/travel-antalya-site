@@ -65,4 +65,4 @@ The opening hours, 08:00 to 23:20, make it useful at odd times: a late breakfast
 
 The hotel's address is Şirinyalı Mahallesi, Lara Caddesi No. 24, Muratpaşa. Akra gives no restaurant-specific phone or booking page. Its contact page lists +90 242 316 20 30 and +90 242 310 99 99, and its header 444 40 45 and reservations@akrahotels.com. Ask whether outside guests can book, as the pages don't say.
 
-For more of the city's dining, see our [Lara restaurant guide](/blog/where-to-eat-in-lara-antalya/) and the [Muratpaşa district guide](/destinations/muratpasa/).
+For more of the city's dining, see our [Lara restaurant guide](/blog/where-to-eat-in-lara-antalya/) and the [Lara guide](/destinations/lara/).

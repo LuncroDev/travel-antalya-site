@@ -68,4 +68,4 @@ The restaurant's site pairs a G&M 2026 badge with the words "Best Seafood Restau
 - **Email:** rezervasyon@antalyabalikevi.com.tr for tables, info@antalyabalikevi.com.tr for everything else.
 - **Online:** the contact page has a request form. Choose a reservation or a private event and give a preferred date. It sends a request; it doesn't book a table instantly.
 
-Ask the price of the day's fish before you order. Our [where to eat in Lara](/blog/where-to-eat-in-lara-antalya/) guide covers the neighbouring fish houses. Spend the afternoon at the [Düden Waterfalls](/things-to-do/duden-waterfalls/), and see the [Muratpaşa guide](/destinations/muratpasa/) for the rest of the district.
+Ask the price of the day's fish before you order. Our [where to eat in Lara](/blog/where-to-eat-in-lara-antalya/) guide covers the neighbouring fish houses. Spend the afternoon at the [Düden Waterfalls](/things-to-do/duden-waterfalls/), and see the [Lara guide](/destinations/lara/) for the rest of the district.

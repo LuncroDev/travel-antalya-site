@@ -129,7 +129,7 @@ The archaeological site's page gives no hours for November to March, so check it
 1. **Message first.** None of the restaurants above publishes winter hours, and Side is much quieter from November to March.
 2. **Eat after the ruins.** The museum's last tickets are at 17:15 in winter; a late lunch fits neatly afterwards.
 3. **Dress for the sea breeze.** Terraces on the point are cool on a January evening; ask for an indoor table if it is windy.
-4. **Combine with Manavgat.** The [Manavgat Waterfall](/things-to-do/manavgat-waterfall/) and the [Manavgat river boat trip](/blog/manavgat-river-boat-trip/) are close by. Our [Manavgat district page](/destinations/manavgat/) covers the area.
+4. **Combine with Manavgat.** The [Manavgat Waterfall](/things-to-do/manavgat-waterfall/) and the [Manavgat river boat trip](/blog/manavgat-river-boat-trip/) are close by. Our [Side guide](/destinations/side/) covers the area.
 5. **Read the weather.** Our [Antalya in winter guide](/blog/antalya-in-winter/) explains what stays open.
 
 ## Frequently asked questions

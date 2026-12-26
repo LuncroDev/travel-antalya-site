@@ -64,7 +64,7 @@ Calyptus Kirman Premium is the newest of the five Kirman Premium hotels on the A
 
 The official address is Ilıca, Cumhuriyet Bulvarı, 60. Sokak No 54/1, 07600 Manavgat, on Kumköy Caddesi. This is not a beachfront hotel. The fact sheet puts the sea 450 m away, and guests reach it through a tunnel under the road or on a little "nostalgic" tram that runs from 07:00 to 19:00. The beach page calls the shore sand and pebble, while the fact sheet just says sandy, so expect a mix. Sunbeds, parasols and towels are free at the beach and pool.
 
-The fact sheet lists ancient [Side](/things-to-do/side-ancient-city/) at 4.8 km, Manavgat at 10 km and Antalya Airport at 60 km. That makes trips to the [Manavgat Waterfall](/things-to-do/manavgat-waterfall/) or a river cruise easy half-days out. Our [Manavgat district guide](/destinations/manavgat/) covers the wider area.
+The fact sheet lists ancient [Side](/things-to-do/side-ancient-city/) at 4.8 km, Manavgat at 10 km and Antalya Airport at 60 km. That makes trips to the [Manavgat Waterfall](/things-to-do/manavgat-waterfall/) or a river cruise easy half-days out. Our [Side guide](/destinations/side/) covers the wider area.
 
 ## Who it suits
 

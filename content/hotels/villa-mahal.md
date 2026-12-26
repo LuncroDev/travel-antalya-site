@@ -94,7 +94,7 @@ No opening or closing dates are published, but the 2027 room rates cover 1 May t
 
 ## Dalaman or Antalya?
 
-Dalaman is about 120 km away, roughly 90 minutes by car. Antalya Airport is about 215 km, around three hours via Finike and Kaş. Send flight details 48 hours ahead for a private transfer, paid on departure. Plan days out with [things to do in Kalkan](/blog/things-to-do-in-kalkan/) and our [Kaş district guide](/destinations/kas/).
+Dalaman is about 120 km away, roughly 90 minutes by car. Antalya Airport is about 215 km, around three hours via Finike and Kaş. Send flight details 48 hours ahead for a private transfer, paid on departure. Plan days out with [things to do in Kalkan](/blog/things-to-do-in-kalkan/) and our [Kalkan guide](/destinations/kalkan/).
 
 ## Before you book
 

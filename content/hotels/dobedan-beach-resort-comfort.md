@@ -52,7 +52,7 @@ Dobedan Beach Resort Comfort is a beach resort at Çolaklı, in Manavgat distric
 
 ## Where it is
 
-The contact page gives Gündoğdu Mevkii, Çolaklı, Manavgat, with no street number (+90 242 763 73 00; the header shows +90 242 505 41 23). The group's about page names Perge, [Aspendos](/things-to-do/aspendos-theatre/) and [Side's ancient city](/things-to-do/side-ancient-city/) as nearby sights but gives no distances. See our [Manavgat district guide](/destinations/manavgat/) and [river boat trip](/blog/manavgat-river-boat-trip/) plan.
+The contact page gives Gündoğdu Mevkii, Çolaklı, Manavgat, with no street number (+90 242 763 73 00; the header shows +90 242 505 41 23). The group's about page names Perge, [Aspendos](/things-to-do/aspendos-theatre/) and [Side's ancient city](/things-to-do/side-ancient-city/) as nearby sights but gives no distances. See our [Side guide](/destinations/side/) and [river boat trip](/blog/manavgat-river-boat-trip/) plan.
 
 ## The setting
 

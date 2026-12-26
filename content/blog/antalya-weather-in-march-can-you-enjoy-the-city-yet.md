@@ -1,179 +1,139 @@
 ---
-title: 'Antalya Weather in March: Can You Enjoy the City Yet?'
+title: "Antalya Weather in March: Temperature, Rain, Sea and What to Pack"
+seo_title: "Antalya Weather in March: Temperature, Rain and Sea"
+seo_description: "Antalya weather in March: highs of 18°C, lows of 8°C, about 9 rainy days, nearly 7 hours of sun and a cool 17°C sea. What to pack, see and avoid."
+excerpt: "Antalya in March: highs of 18°C, about 9 rainy days and nearly 7 hours of sun. Spring for walkers and golfers, still too early for the beach."
+focus_keyword: "antalya weather march"
+last_checked: "2026-12-26"
+source_url: "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+source_urls:
+- "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+- "https://mgm.gov.tr/FILES/resmi-istatistikler/denizSuyu/2025-Akdeniz.pdf"
+- "https://www.ncei.noaa.gov/products/wmo-climate-normals"
+faq:
+- q: "How warm is Antalya in March?"
+  a: "The average high is 18.0°C (64°F) and the average low 8.1°C (47°F). The last ten days are usually noticeably warmer than the first ten."
+- q: "Is Antalya hot in March?"
+  a: "No. It is light-jacket weather. The March record is 29.4°C, but that is an exception."
+- q: "Can you swim in the sea in Antalya in March?"
+  a: "It is cold: about 17°C (62°F), barely warmer than in February. Most people wait until the second half of May, or use a heated pool."
+- q: "Does it rain a lot in Antalya in March?"
+  a: "Less than in winter. Expect about 91 mm over roughly 9 days, down from 148 mm in February."
+- q: "What should I wear in Antalya in March?"
+  a: "Trousers and T-shirts with a jumper and a light waterproof, plus something warmer for the evening. Comfortable shoes matter more than smart ones."
 slug: antalya-weather-in-march-can-you-enjoy-the-city-yet
 date: 2026-02-03T14:37:48.000Z
 date_display: 'February 3, 2026'
 category: Weather
-seo_title: "Antalya Weather in March: Temps, Rain and Sea"
-seo_description: "Antalya weather in March is mild: highs of 16–20°C, nights of 8–12°C, 70–90 mm of rain and a 17–18°C sea. What to do, crowds, costs and what to pack."
-excerpt: >-
-  Antalya, located on Turkey’s stunning southwestern coast, is one of the
-  country’s most popular travel destinations. Famous for its turquoise waters,
-  sandy…
 featured: false
 photo_id: commons-karaalioglu-park-antalya-turkey-feb-2022-vista
-focus_keyword: antalya weather march
 inline_photos:
   - commons-karaalioglu-park-antalya-turkey-feb-2022-landscape-and-dog
   - commons-antalya-view-from-karaalioglu-park-to-the-sea
-source_doc: >-
-  https://docs.google.com/document/d/18odYLKHSK7TuW8UUrF9vA_9mLbHPzRX79yu47N1V1ko/edit
 ---
 {% raw %}
-Antalya, located on Turkey’s stunning southwestern coast, is one of the country’s most popular travel destinations. Famous for its turquoise waters, sandy beaches, ancient ruins, and lively local culture, the city attracts millions of visitors each year. While the summer months are the busiest, March offers a quieter, more relaxed experience with fewer tourists and a calm atmosphere. March marks the beginning of spring in Antalya, as winter chills fade and nature comes alive with blossoming flowers, greener landscapes, and fresh air. For travelers, understanding [**Antalya weather in March**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) is essential for planning sightseeing trips, outdoor activities, and daily travel, ensuring a comfortable and enjoyable visit without surprises.  
-In this article, we will explore everything you need to know about Antalya weather in March. From temperatures, rainfall, and sea conditions to outdoor activities, cultural experiences, tourist crowds, travel expenses, and packing tips—this guide covers all aspects of visiting Antalya in March.
+**March is when spring reaches Antalya.** The average high climbs to 18°C (64°F), sunshine to almost 7 hours a day, and the rain eases to about 9 days. Nights are still cool at 8°C (47°F) and the sea, at about 17°C, has not started to warm. It is one of the best months for walking and ruins, and too early for a beach holiday.
 
-This is our detailed guide to Antalya in March. For average temperatures, rain and sea temperature in every month, see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/); the months either side are [February](/blog/what-is-antalya-weather-really-like-in-february/) and [April](/blog/is-antalya-weather-good-in-april-for-a-holiday-or-too-risky/).
+All averages come from Turkey's weather service (MGM), whose Antalya record goes back to 1930. For other months, use our [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) guide, or go straight to [February](/blog/what-is-antalya-weather-really-like-in-february/) or [April](/blog/is-antalya-weather-good-in-april-for-a-holiday-or-too-risky/).
 
-## Understanding Antalya’s Spring Climate
+## March weather in Antalya at a glance
 
-Antalya has a classic Mediterranean climate, with long, hot summers and short, mild winters. Extreme cold is very rare, making the city comfortable even in the winter months. March marks the beginning of spring, bringing warmer temperatures, blooming flowers, and longer daylight hours. It is a transitional month, where the weather is not yet as hot as in summer but much more pleasant than the colder days of January and February. This makes Antalya weather in March ideal for travelers who want to enjoy outdoor activities such as sightseeing, walking tours, nature exploration, and cultural visits without the intense heat, large crowds, or high prices of the peak summer.
+| | March average |
+|---|---|
+| Daytime high | 18.0°C (64°F) |
+| Night-time low | 8.1°C (47°F) |
+| Average temperature | 12.9°C (55°F) |
+| Rainy days | about 9 |
+| Total rain | 91 mm (3.6 in) |
+| Sunshine | 6.7 hours a day |
+| Daylight | about 11 h 20 m to 12 h 35 m |
+| Sea temperature | about 17°C (62°F) |
+| Hottest on record | 29.4°C (85°F) |
+| Coldest on record | −1.6°C (29°F) |
 
-## March Climate Overview in Antalya
+## Early March and late March are different trips
 
-In March, Antalya experiences moderate temperatures and increased sunshine compared to the winter months. Rainfall decreases slightly, and the city begins to feel more lively as tourism slowly picks up.  
-Typical weather conditions in March include:
+The first week still belongs to winter. The last week often feels like late spring in northern Europe. Averages hide that, so think of March in two halves:
 
-* **Daytime temperatures:** 16°C to 20°C
+- **1–15 March:** jacket weather, a real chance of a wet day or two, and very quiet sights.
+- **16–31 March:** more T-shirt afternoons, longer evenings and the first terraces filling up.
 
-* **Nighttime temperatures:** 8°C to 12°C
+Daylight passes 12 hours in the third week, and sunset moves from 18:51 on 1 March to 19:19 on 1 April. Türkiye does not change its clocks. When the UK and the EU move forward on the last Sunday of March, the time difference shrinks by an hour.
 
-* **Average rainfall:** 70–90 mm
+## Rain in March
 
-* **Sunshine hours:** 5–6 hours per day
+About 91 mm falls over 8 or 9 days. Showers are shorter than in January, and whole days of rain become less common. A light waterproof is enough. The upside is water: [Düden](/things-to-do/duden-waterfalls/), [Kurşunlu](/things-to-do/kursunlu-waterfall-nature-park/) and [Manavgat](/things-to-do/manavgat-waterfall/) waterfalls are still running strongly, and the hills are green.
 
-* **Sea temperature:** 17°C to 18°C
+## Is it warm enough for the beach or the sea?
 
-These temperatures are generally comfortable for sightseeing, walking tours, and exploring outdoor attractions. Evenings may feel cool, so a light jacket is recommended.
+You can sit on [Konyaaltı Beach](/things-to-do/konyaalti-beach/) in a T-shirt on a still, sunny day. Swimming is another matter. MGM's March average for the Mediterranean coast is 16.6°C, just half a degree above February. The sea lags a month or more behind the air, which is why October swimming is easy and March swimming is not.
 
-## Daytime Weather in March
+## March along the coast
 
-During March, daytime temperatures in Antalya range from 16°C to 20°C, making outdoor activities very comfortable. Unlike the intense heat of summer, spring temperatures are mild, allowing tourists to explore the city without feeling exhausted.The sunshine is gentle, providing perfect conditions for visiting Antalya’s ancient ruins, museums, and gardens. Popular historical sites such as Hadrian’s Gate, Kaleiçi Old Town, Perge, and Aspendos are easier to explore in March because the sun is not too strong, and tourist crowds are smaller than in summer.The fresh spring air also makes walking along the Antalya coastline or exploring parks and gardens highly enjoyable. Antalya weather in march ensures that daytime outdoor activities are generally safe and pleasant.
+| Place | High | Low | Days with rain | Rain |
+|---|---|---|---|---|
+| [Antalya and Lara](/weather/lara-beach/) | 18.5°C | 8.3°C | 6 | 105 mm |
+| [Side](/weather/side/) | 19.0°C | 9.0°C | 6 | 93 mm |
+| [Alanya](/weather/alanya/) | 19.1°C | 11.5°C | 7 | 91 mm |
+| [Kaş](/weather/kas/) | 18.1°C | 11.4°C | 6 | 75 mm |
 
-## Evening and Night Weather
+These are the 1991–2020 averages that Türkiye's weather service filed with the World Meteorological Organization, so they differ slightly from the longer record above. The Antalya row is the airport station, the Side row the one in nearby Manavgat.
 
-Evenings and nights in Antalya during March are noticeably cooler, with temperatures usually ranging from 8°C to 12°C. While not freezing, the air can feel crisp, especially near the coast where sea breezes are common. A light sweater, jacket, or shawl is recommended for evening activities, including leisurely walks along the streets, dining at outdoor cafes, or attending cultural events and performances. The nights are generally calm and quiet, offering a peaceful atmosphere that contrasts with the busier daytime hours. Many travelers enjoy March evenings for their fresh air, clear skies, and relaxing charm, making it a perfect time to explore the city after sunset without discomfort.
+Alanya is the warmest of the four in March, by day and by night. Kaş is the driest and has the coolest days.
 
-## Rainfall Patterns in March
+## Best things to do in March
 
-March in Antalya is generally less rainy than the winter months of January and February, but occasional showers can still happen. Average rainfall ranges from 70 mm to 90 mm, and when it does rain, the showers are usually short and followed by clear skies, so travelers rarely need to change their plans. These rains help keep Antalya’s landscapes fresh and vibrant, with green gardens, blooming parks, and flowing waterfalls creating picturesque scenery. The nearby forests, mountains, and coastal areas also look more colorful and alive, making it a perfect time for photography, nature walks, and outdoor exploration. Visitors should bring a light raincoat or a small umbrella, which is usually enough for these brief showers, allowing them to enjoy Antalya’s natural beauty without any disruption. Overall, the occasional rain adds charm to the city and enhances its spring atmosphere rather than limiting activities.
+- **Walk part of the Lycian Way.** Cool air and green hills make spring the season for it. Our guide to the [Lycian Way near Antalya](/blog/lycian-way-near-antalya/) has day stages.
+- **Climb to Termessos.** The mountain city of [Termessos](/things-to-do/termessos/) is a steep walk that is far nicer at 18°C than at 34°C.
+- **See the Roman cities.** [Perge, Sillyon and Aspendos](/blog/perge-sillyon-aspendos-day-trip/) fit into one day. Most state sites stay on winter hours until the end of March and open longer from 1 April.
+- **Watch the Tour of Antalya.** The cycling race is on the 2027 calendar for 4–7 March. See [what's on in February and March](/blog/antalya-february-march-2027-whats-on/).
+- **Play golf.** This is peak season in Belek, so book tee times early. Our [spring green fees guide](/blog/belek-golf-spring-2027-green-fees/) lists the prices clubs have published.
 
-## Sunshine and Daylight Hours
+The three-day Ramazan Bayramı holiday falls on 9–11 March in 2027. Some shops close on the first day, and domestic flights and hotels are busier that week.
 
-March brings longer daylight hours to Antalya, allowing travelers more time to enjoy sightseeing and outdoor activities. On average, the city receives 5–6 hours of sunshine per day, and short rain showers are usually followed by bright, clear skies. Morning and early afternoon are the best times for exploring historical sites, strolling along the coast, or visiting parks and gardens. The combination of mild temperatures, gentle sunshine, and extended daylight makes [**Antalya weather in March**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) very comfortable and ideal for outdoor exploration. Travelers can take their time discovering the city’s cultural, natural, and scenic attractions without feeling rushed or overwhelmed by heat.
+## What to pack
 
-## Sea Temperature and Swimming Conditions
+T-shirts, a jumper, a light waterproof, long trousers and walking shoes. Add swimwear for a heated pool, sunscreen, and a warmer layer for evenings and for the top of the [Tahtalı cable car](/things-to-do/tahtali-olympos-cable-car/), where it can still be freezing.
 
-The Mediterranean Sea around Antalya remains cool in March, with temperatures typically ranging from 17°C to 18°C. While this may feel too chilly for long swimming sessions for many travelers, short dips on sunny days are still possible and refreshing. For those who prefer warmer water, many hotels, and resorts provide heated indoor or outdoor pools, making swimming comfortable despite the cooler sea. Even if swimming is limited, the coastline offers plenty of enjoyable activities such as peaceful walks along the beaches, boat tours, and photography of the scenic waters. The cool sea also adds a refreshing atmosphere to seaside strolls and outdoor experiences, making March a versatile month for coastal enjoyment without the crowds of summer.
+## Hotels and crowds
 
-## Outdoor Activities in March
+March is off-season. City hotels, golf resorts and some big all-inclusives are open, but many beach resorts wait until April or May. Check your hotel in our list of [2027 opening dates](/blog/antalya-hotel-opening-dates-2027/) before you book flights.
 
-March offers excellent opportunities for outdoor adventures without the intense heat of summer. Popular activities include:
+## March compared with February and April
 
-* Walking tours through historical districts and old town areas
+| | February | March | April |
+|---|---|---|---|
+| Daytime high | 15.6°C | 18.0°C | 21.4°C |
+| Night-time low | 6.4°C | 8.1°C | 11.3°C |
+| Rainy days | 10 | 9 | 6 |
+| Rain | 148 mm | 91 mm | 49 mm |
+| Sunshine | 5.7 h a day | 6.7 h a day | 7.9 h a day |
+| Sea | 16.0°C | 16.6°C | 18.1°C |
 
-* Hiking and nature walks in nearby mountains and national parks
 
-* Photography of spring landscapes, waterfalls, and city views
+## Is March a good time to visit Antalya?
 
-* Cycling along coastal roads and city parks
+If your holiday is about walking, history, golf or simply getting away from a grey winter, March is a very good choice. Go in the second half if you can. If you want to lie by the sea, wait for late May.
 
-* Exploring the Taurus Mountains and local botanical gardens
+## Frequently asked questions
 
-Because Antalya weather in March is mild, these activities can be done comfortably without worrying about extreme heat or sunburn.
+### How warm is Antalya in March?
 
-## Nature and Scenery in March
+The average high is 18.0°C (64°F) and the average low 8.1°C (47°F). The last ten days are usually noticeably warmer than the first ten.
 
-Spring transforms Antalya into a vibrant and colorful paradise. In March, flowers begin to bloom, trees regain their lush green leaves, and streams and waterfalls flow strongly thanks to the winter rains. This fresh scenery makes the city and its surroundings ideal for nature lovers and photographers who want to capture Antalya’s beauty without the busy summer crowds. Hiking trails, forest paths, and waterfall areas are peaceful and less crowded, offering a calm and immersive experience in nature. Visitors can enjoy walking through blooming gardens, exploring the Taurus Mountains, or simply relaxing while taking in the fresh spring air, making March a perfect time for outdoor adventures and nature-based activities.
+### Is Antalya hot in March?
 
-## Cultural and Historical Experiences
+No. It is light-jacket weather. The March record is 29.4°C, but that is an exception.
 
-March is perfect for exploring Antalya’s rich culture and history. Museums, historical landmarks, and cultural events are accessible, and tourist numbers are lower than in peak season.  
-Some highlights include:
+### Can you swim in the sea in Antalya in March?
 
-* Visiting Kaleiçi Old Town for traditional architecture and local shops
+It is cold: about 17°C (62°F), barely warmer than in February. Most people wait until the second half of May, or use a heated pool.
 
-* Exploring ancient ruins such as Termessos, Perge, and Aspendos
+### Does it rain a lot in Antalya in March?
 
-* Checking current museum access before choosing an indoor history stop. Antalya Museum is temporarily closed; see the [current museum access guidance](/things-to-do/antalya-museum/) before planning a visit.
+Less than in winter. Expect about 91 mm over roughly 9 days, down from 148 mm in February.
 
-* Attending small cultural festivals and exhibitions
+### What should I wear in Antalya in March?
 
-With fewer crowds, visitors can explore these cultural attractions more comfortably.
-
-## Tourist Crowds in March
-
-March is still considered part of Antalya’s off-season. While a few tourists arrive for spring breaks, the city remains much quieter than during the busy summer months. Visiting in March offers several advantages: attractions and historical sites are peaceful and easy to explore, queues are shorter, and restaurants are less crowded. Accommodation costs are also lower, with many hotels and resorts offering discounts. Overall, travel feels more relaxed and enjoyable, allowing visitors to explore at their pace. For travelers who prefer calm sightseeing and a stress-free holiday, antalya weather in March provides the perfect combination of mild temperatures, manageable crowds, and a pleasant, authentic city atmosphere.
-
-## Travel Costs and Hotel Prices
-
-Visiting Antalya in March is often more budget-friendly compared to the busy summer months. Hotels, resorts, and flights are usually less expensive, and many resorts offer early spring or winter discounts. Luxury beachfront hotels remain open, allowing travelers to enjoy high-quality accommodations at lower rates, while budget travelers can find great deals on guesthouses, apartments, and local transport. Lower prices make it easier to plan a longer stay or include more activities, meaning visitors can enjoy Antalya’s beaches, historic sites, and natural attractions without stretching their budget. March is an excellent month for travelers who want a quality holiday that combines comfort, affordability, and fewer crowds.
-
-## What to Pack for March in Antalya
-
-Packing for March requires preparation for mild daytime warmth and cooler evenings. Recommended items include:
-
-* Light jackets, sweaters, and long-sleeve shirts
-
-* Comfortable pants and walking shoes
-
-* Umbrella or light raincoat for occasional showers
-
-* Swimwear for hotel pools or short sea dips
-
-* Hat and sunscreen for sunny days
-
-Proper packing ensures comfort in varying weather conditions, making your Antalya trip more enjoyable.
-
-## Advantages of Visiting Antalya in March
-
-Visiting Antalya in March has several benefits:
-
-* **Mild, comfortable temperatures for sightseeing:** Daytime temperatures around 16°C–20°C allow travelers to explore historical sites, coastal areas, and nature without the heat of summer.
-
-* **Lower tourist crowds compared to summer:** Popular attractions, beaches, and cultural sites are quieter, making it easier to enjoy sightseeing and local experiences at a relaxed pace.
-
-* **Lower accommodation and travel costs:** Hotels, resorts, and flights are generally more affordable than in peak season, and many resorts offer discounts.
-
-* **Green, fresh landscapes due to winter rains:** Gardens, forests, waterfalls, and mountains are lush and vibrant, perfect for nature walks, hiking, and photography.
-
-* **Relaxed and peaceful travel experiences:** Fewer crowds, calm streets, and gentle weather create a stress-free environment for families, couples, and solo travelers.
-
-* **Opportunities for photography, nature walks, and cultural tours:** Clear skies, soft sunlight, and mild weather provide ideal conditions for capturing Antalya’s beauty and exploring its historical and cultural heritage.
-
-These advantages make March an excellent month for visitors who prefer calm, meaningful, and enjoyable travel experiences, combining natural beauty, cultural richness, and comfortable weather in one visit.
-
-## Possible Drawbacks of Visiting in March
-
-While March offers many positives, some factors may affect travel plans:
-
-* **Sea temperature is still cool (17°C–18°C):** Swimming in the Mediterranean may feel chilly for long periods, though short dips on sunny days are possible. Many hotels and resorts offer heated pools, making it easy to enjoy water activities comfortably.
-
-* **Evenings can feel chilly:** Nighttime temperatures usually drop to 8°C–12°C, so a light jacket, sweater, or coat is recommended for evening walks, outdoor dining, or attending cultural events.
-
-* **Occasional rainfall may occur:** March sees moderate rain, typically in short showers rather than all-day downpours. Carrying a small umbrella or light raincoat is sufficient, and rain often brings fresh air, greener landscapes, and vibrant flowers.
-
-Despite these minor issues, Antalya weather in March remains mild, refreshing, and enjoyable, making it ideal for sightseeing, nature walks, cultural tours, photography, and exploring the city without large crowds. Travelers can still have a calm, comfortable, and memorable holiday experience while enjoying the transition from winter to spring.
-
-## Comparing March to Other Months
-
-Understanding March in context helps travelers plan better:
-
-* **Summer (June–August):** Hot (32°C–36°C), crowded, expensive, suitable for beach holidays
-
-* **Autumn (September–November):** Warm (25°C–30°C), lower rainfall, ideal for sightseeing and beaches
-
-* **Winter (December–February):** Cooler (13°C–17°C), rainy, fewer tourists, less ideal for outdoor activities
-
-* **March:** Mild (16°C–20°C), lower rain than winter, moderate crowds, ideal for sightseeing and nature
-
-March offers a balanced climate, combining mild weather, pleasant daylight, and fewer crowds.
-
-## Can You Enjoy Antalya in March?
-
-Antalya in March is a great time to visit for travelers who enjoy mild weather, fewer crowds, and a peaceful holiday. Daytime temperatures range from 16°C to 20°C, ideal for sightseeing, nature walks, hiking, and cultural tours, while evenings are cooler at 8°C to 12°C, so a light jacket is recommended. Rainfall is occasional but short, keeping the landscapes lush and green, with blooming flowers, flowing waterfalls, and vibrant scenery. The Mediterranean Sea is cool at 17°C–18°C, but heated pools in hotels make swimming possible. With longer daylight hours, visitors can enjoy attractions like Kaleiçi Old Town, ancient ruins, and coastal walks at a relaxed pace. Lower prices for accommodation and flights add extra value. Overall, Antalya in March combines mild weather, natural beauty, cultural experiences, and calm surroundings, making it perfect for a memorable and relaxed holiday.
-
-## Conclusion
-
-March is a wonderful month to visit Antalya for travelers seeking mild weather, fewer crowds, and an authentic Turkish coastal experience. Daytime temperatures generally range from 16°C to 20°C, making it ideal for sightseeing, exploring historical landmarks, taking nature walks, and enjoying cultural tours. Evenings are cooler, averaging 8°C–12°C, so bringing a light jacket or sweater is recommended for dining outdoors, evening strolls, or attending local events. Rainfall is occasional but usually brief, rarely affecting travel plans, while the Mediterranean Sea stays around 17°C–18°C, suitable for short dips or swimming in heated hotel pools. March also reveals Antalya’s lush landscapes, blooming gardens, flowing waterfalls, and less crowded beaches, offering peaceful exploration and excellent opportunities for photography. For travelers on a budget, this month is especially attractive, with lower hotel rates, resort discounts, and more affordable flights compared to peak season. Overall, [**Antalya in March**](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) combines pleasant weather, natural beauty, cultural richness, and a calm, memorable holiday experience for families, couples, and solo travelers alike.
+Trousers and T-shirts with a jumper and a light waterproof, plus something warmer for the evening. Comfortable shoes matter more than smart ones.
 {% endraw %}

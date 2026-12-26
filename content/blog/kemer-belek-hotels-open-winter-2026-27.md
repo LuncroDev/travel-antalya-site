@@ -107,7 +107,7 @@ The 4,500 m² Elazen Spa opens 09:00–20:00. The factsheet lists the gym, Finni
 - **Everland Kids World:** groups for 4–7, 8–11 and 12–15, plus a baby room for under-fours, open 10:00–21:00 in the winter period (31 October to 1 April). Baby and child care costs extra.
 - **À la carte:** the factsheet lists Akari Teppanyaki as the only paid à la carte restaurant, with Mediterranean, Italian and Anatolian restaurants included.
 
-**Watch out for:** the factsheet is last season's, and the website no longer gives a room count, so confirm the details for 2026–27, especially kids' club hours and which restaurants are charged. Full profile: [Ela Excellence Resort Belek](/hotels/ela-excellence-resort-belek/). For the area, see our [Serik and Belek guide](/destinations/serik/) and [things to do in Belek](/blog/things-to-do-in-belek/).
+**Watch out for:** the factsheet is last season's, and the website no longer gives a room count, so confirm the details for 2026–27, especially kids' club hours and which restaurants are charged. Full profile: [Ela Excellence Resort Belek](/hotels/ela-excellence-resort-belek/). For the area, see our [Belek guide](/destinations/belek/) and [things to do in Belek](/blog/things-to-do-in-belek/).
 
 ## Bellis Deluxe Hotel, Kadriye: heated aquaparks "in all four seasons"
 

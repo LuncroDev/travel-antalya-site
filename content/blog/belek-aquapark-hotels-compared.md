@@ -124,7 +124,7 @@ For winter swimming, read our [heated pools guide](/blog/antalya-hotels-with-hea
 - [Kaya Belek](/hotels/kaya-belek/): being renovated, and due to reopen in May 2027 with a redesigned Aqua Park.
 - [Sueno Hotels Beach Side](/hotels/sueno-hotels-beach-side/) publishes 12 slides plus a baby slide, but it's in Side, not Belek.
 
-Before booking, ask which slides your child can use, whether the aquapark is open on your dates, and what costs extra. For the area, read our [Serik and Belek guide](/destinations/serik/).
+Before booking, ask which slides your child can use, whether the aquapark is open on your dates, and what costs extra. For the area, read our [Belek guide](/destinations/belek/).
 
 ## FAQ
 

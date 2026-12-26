@@ -1,22 +1,51 @@
 ---
 layout: base.njk
-pageTitle: Antalya districts and destinations
-pageDescription: Choose your base across all 19 Antalya districts, from Kaleiçi and Belek to Kaş, Alanya and the Taurus highlands.
+pageTitle: "Where to Go in Antalya: 23 Resorts, Towns & Districts"
+pageDescription: Compare Side, Belek, Lara, Alanya, Kemer, Kaş, Kalkan and all 19 Antalya districts by beach, distance from the airport and what each is best for.
 permalink: /destinations/index.html
 ---
-{% from 'ui.njk' import icon, pic, pageHero %}
-{{ pageHero(editorialPhotos | photoById('kas-harbour'), 'Destinations', 'Find your Antalya', 'One province · 19 districts · 640 km of coast', [{label: 'Destinations'}]) }}
-<section class="section" style="padding-top:clamp(24px,3vw,40px)" aria-label="All districts">
+{% from 'ui.njk' import icon, pic, pageHero, sectionHead %}
+{{ pageHero(editorialPhotos | photoById('kas-harbour'), 'Destinations', 'Where to go in Antalya', 'From sandy resorts by the airport to harbour towns in the far west.', [{label: 'Destinations'}]) }}
+{% macro tile(o, photos) %}{% set d = o.data %}{% set ph = d | cardPhoto(photos) %}{% set drive = d.node | driveText('airport') %}
+<a class="tile" href="/destinations/{{ d.slug }}/">
+  {{ pic(ph.src, ph.alt, '(max-width: 640px) 92vw, (max-width: 1180px) 45vw, 24vw', false, ph.width, ph.height) }}
+  <span class="tile-copy"><small>{{ d.theme }}{% if drive %} · {{ drive.split(' · ')[1] }} from the airport{% endif %}</small><strong>{{ d.name }}{{ icon('arrow-up-right') }}</strong></span>
+</a>{% endmacro %}
+{% set beach = ['muratpasa', 'konyaalti', 'lara', 'aksu', 'belek', 'side', 'alanya', 'gazipasa', 'kemer', 'kumluca', 'kas', 'kalkan'] %}
+<section class="section" style="padding-top:clamp(24px,3vw,40px)" aria-labelledby="beach-title">
   <div class="container">
-    <div class="card-grid">
-      {% for d in destinations %}{% set ph = d.slug | districtPhoto(editorialPhotos) or (editorialPhotos | photoById('kaleici-marina')) %}
-      <a class="tile" href="/destinations/{{ d.slug }}/">
-        {{ pic(ph.src, ph.alt, '(max-width: 640px) 92vw, (max-width: 1180px) 45vw, 24vw', false, ph.width, ph.height) }}
-        {% if not (d.slug | districtPhoto(editorialPhotos)) %}<span class="card-area" style="top:12px;bottom:auto">Antalya region</span>{% endif %}
-        <span class="tile-copy"><small>{{ d.theme }}</small><strong>{{ d.name }}{{ icon('arrow-up-right') }}</strong></span>
-      </a>
-      {% endfor %}
+    {{ sectionHead('', 'Beach resorts and towns', '/where-to-stay/', 'Help me choose', 'beach-title') }}
+    <div class="card-grid">{% for s in beach %}{% for o in collections.destinationGuides %}{% if o.data.slug == s %}{{ tile(o, editorialPhotos) }}{% endif %}{% endfor %}{% endfor %}</div>
+  </div>
+</section>
+<section class="section section-sand" aria-labelledby="quick-title">
+  <div class="container">
+    <h2 id="quick-title">Which one is right for you?</h2>
+    <div class="table-wrap prose" style="max-width:none">
+      <table>
+        <thead><tr><th scope="col">Place</th><th scope="col">Best for</th><th scope="col">Beach</th><th scope="col">From the airport</th></tr></thead>
+        <tbody>
+          {% for r in [
+            ['muratpasa', 'Old town, food, short city breaks', 'Small coves and swimming decks'],
+            ['konyaalti', 'City life by the sea', 'Pebbles'],
+            ['lara', 'All-inclusive close to the airport', 'Sand'],
+            ['belek', 'Golf and large family resorts', 'Sand'],
+            ['side', 'Sandy beach with a walkable old town', 'Sand'],
+            ['alanya', 'A lively town, nightlife, the castle', 'Mostly sand'],
+            ['kemer', 'Mountains, hiking, diving', 'Mostly pebbles'],
+            ['kumluca', 'Pensions, ruins and quiet bays', 'Sand and shingle'],
+            ['kas', 'Diving, boat trips, small hotels', 'Pebble coves and platforms'],
+            ['kalkan', 'Villas and rooftop dinners', 'Pebbles in town, sand at Patara']
+          ] %}{% for o in collections.destinationGuides %}{% if o.data.slug == r[0] %}<tr><th scope="row"><a href="/destinations/{{ r[0] }}/">{{ o.data.name }}</a></th><td>{{ r[1] }}</td><td>{{ r[2] }}</td><td>{{ o.data.node | driveText('airport') }}</td></tr>{% endif %}{% endfor %}{% endfor %}
+        </tbody>
+      </table>
     </div>
-    <p class="source-note" style="margin-top:32px">District reference: <a href="https://antalya.tarimorman.gov.tr/Sayfalar/Detay.aspx?SayfaId=1" target="_blank" rel="noopener">Antalya provincial directory</a>. Destination context: <a href="https://goturkiye.com/antalya/see" target="_blank" rel="noopener">GoTürkiye</a>.</p>
+    <p class="source-note" style="margin-top:16px">Our own drive times to Antalya Airport without heavy traffic. For Kaş and Kalkan, Dalaman Airport is closer.</p>
+  </div>
+</section>
+<section class="section" aria-labelledby="inland-title">
+  <div class="container">
+    {{ sectionHead('', 'Day trips, mountains and quiet districts', '/things-to-do/', 'All sights', 'inland-title') }}
+    <div class="card-grid">{% for o in collections.destinationGuides %}{% if o.data.slug not in beach %}{{ tile(o, editorialPhotos) }}{% endif %}{% endfor %}</div>
   </div>
 </section>

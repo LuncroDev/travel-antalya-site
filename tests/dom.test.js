@@ -19,7 +19,7 @@ test('hotel URL filters, combined filters, empty state and reset',async()=>{
 });
 test('global search deep link, type, safe text and reset',async()=>{
  const dom=await load('search','search','?q=kas&type=District'),w=dom.window,d=w.document;
- assert.equal(visible(d,'[data-search-item]').length,1);assert.match(visible(d,'[data-search-item]')[0].textContent,/Kaş/);
+ {const hits=visible(d,'[data-search-item]');assert.ok(hits.length>=1&&hits.length<=3);assert.ok(hits.some(x=>x.querySelector('a[href="/destinations/kas/"]')));}
  change(w,'#guide-query','<img src=x onerror=alert(1)>');assert.equal(visible(d,'[data-search-item]').length,0);assert.equal(d.querySelector('#search-empty').hidden,false);assert.equal(d.querySelector('#search-count img'),null);
  d.querySelector('form').reset();await new Promise(r=>setTimeout(r,5));assert.ok(visible(d,'[data-search-item]').length>60);dom.window.close();
 });

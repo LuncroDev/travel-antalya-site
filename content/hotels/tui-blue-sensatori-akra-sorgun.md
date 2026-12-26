@@ -43,7 +43,7 @@ TUI BLUE Sensatori Akra Sorgun is a large all-inclusive beach resort at Sorgun, 
 
 ## Where it is
 
-Akra gives the address as Sorgun Mahallesi, Acısu Mevkii No:12/1, 07600 Manavgat (+90 242 756 92 50). TUI's FAQ puts Side's old town and its [ancient city](/things-to-do/side-ancient-city/) 6–7 km away by taxi or dolmuş; its location section gives 4 km to an unnamed "town centre". See our [Manavgat district guide](/destinations/manavgat/), and our [river day plan](/blog/manavgat-river-boat-trip/), which adds nearby Titreyengöl lake.
+Akra gives the address as Sorgun Mahallesi, Acısu Mevkii No:12/1, 07600 Manavgat (+90 242 756 92 50). TUI's FAQ puts Side's old town and its [ancient city](/things-to-do/side-ancient-city/) 6–7 km away by taxi or dolmuş; its location section gives 4 km to an unnamed "town centre". See our [Side guide](/destinations/side/), and our [river day plan](/blog/manavgat-river-boat-trip/), which adds nearby Titreyengöl lake.
 
 ## The setting
 

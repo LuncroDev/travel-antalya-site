@@ -152,7 +152,7 @@ Spring-fed spots can feel colder: Rough Guides and Villa Mahal both mention fres
 
 ## Where to stay and eat
 
-True Blue lists its nearest beach as 250 m away, Lures has its own beach, and Villa Mahal runs the beach club above. Browse all our [Kalkan hotels](/hotels/?area=Kalkan). After a swim, see [where to eat in Kalkan](/blog/where-to-eat-in-kalkan/) and [things to do in Kalkan](/blog/things-to-do-in-kalkan/), or head inland to [Tlos, Pınara and Saklıkent](/blog/kalkan-day-trips-tlos-pinara-saklikent/). Our [Kaş district guide](/destinations/kas/) covers the wider area, and the [best beaches in Antalya](/blog/best-beaches-in-antalya/) compares the whole coast.
+True Blue lists its nearest beach as 250 m away, Lures has its own beach, and Villa Mahal runs the beach club above. Browse all our [Kalkan hotels](/hotels/?area=Kalkan). After a swim, see [where to eat in Kalkan](/blog/where-to-eat-in-kalkan/) and [things to do in Kalkan](/blog/things-to-do-in-kalkan/), or head inland to [Tlos, Pınara and Saklıkent](/blog/kalkan-day-trips-tlos-pinara-saklikent/). Our [Kalkan guide](/destinations/kalkan/) covers the wider area, and the [best beaches in Antalya](/blog/best-beaches-in-antalya/) compares the whole coast.
 
 ## FAQ
 

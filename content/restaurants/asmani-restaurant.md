@@ -72,4 +72,4 @@ Gault&Millau Türkiye's own 2027 results post, dated 15 December 2026, gives Asm
 - **Email:** reservations@akrahotels.com.
 - **Address:** Şirinyalı Mahallesi, Lara Caddesi No:24, Muratpaşa, from Akra's contact page (a copy saved on 10 December 2026).
 
-None of the pages says how non-residents get in. The hotel lists a car park among its services, so ask about parking when you call. [Pablito Bistro](/restaurants/pablito-bistro/) in the same hotel is the casual alternative, and our [Akra Antalya](/hotels/akra-hotel/) page covers the hotel. Spend the afternoon in [Kaleiçi Old Town](/things-to-do/kaleici-old-town/), and see the [Muratpaşa guide](/destinations/muratpasa/) for the rest of the district.
+None of the pages says how non-residents get in. The hotel lists a car park among its services, so ask about parking when you call. [Pablito Bistro](/restaurants/pablito-bistro/) in the same hotel is the casual alternative, and our [Akra Antalya](/hotels/akra-hotel/) page covers the hotel. Spend the afternoon in [Kaleiçi Old Town](/things-to-do/kaleici-old-town/), and see the [Lara guide](/destinations/lara/) for the rest of the district.

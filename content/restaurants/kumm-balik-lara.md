@@ -58,4 +58,4 @@ Kumm is on the main road between the city and Lara, so it fits an evening after 
 
 ## Booking
 
-Call or WhatsApp 0546 242 17 17; there is no online booking form. Ask for a sea-view table, and whether the play area is staffed on the evening you book. To stay nearby, browse [Lara & Kundu hotels](/hotels/?area=Lara%20%26%20Kundu) or see our [Muratpaşa district guide](/destinations/muratpasa/).
+Call or WhatsApp 0546 242 17 17; there is no online booking form. Ask for a sea-view table, and whether the play area is staffed on the evening you book. To stay nearby, browse [Lara & Kundu hotels](/hotels/?area=Lara%20%26%20Kundu) or see our [Lara guide](/destinations/lara/).

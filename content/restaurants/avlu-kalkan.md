@@ -51,7 +51,7 @@ Eating alone? The **single breakfast** is 600 TL: a smaller plate with fried pep
 
 ## The setting
 
-The address is Bezirgan, Çukurca Sokak No. 794, 07960 Kaş. The site speaks only of a warm, nature-filled atmosphere for a slow morning. It does not describe the courtyard the name suggests, the seating or the view. Use the directions link on the contact page rather than heading for Kalkan's harbour streets. Our [Kaş district guide](/destinations/kas/) covers Kalkan and the wider district.
+The address is Bezirgan, Çukurca Sokak No. 794, 07960 Kaş. The site speaks only of a warm, nature-filled atmosphere for a slow morning. It does not describe the courtyard the name suggests, the seating or the view. Use the directions link on the contact page rather than heading for Kalkan's harbour streets. Our [Kalkan guide](/destinations/kalkan/) covers Kalkan and the wider district.
 
 ## When to go
 

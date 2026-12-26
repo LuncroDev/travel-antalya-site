@@ -1,8 +1,14 @@
-{# Live forecast strip. Hidden until /api/weather answers. Needs js/weather-now.js and css/tools.css. #}
+{# Live forecast. Hidden until /api/weather answers. Needs js/weather-now.js and css/tools.css.
+   Optional, set before the include: wxPlace (a key of PLACES in lib/weather.js), wxBig (nine days with rain and wind). #}
+{% set WX = {
+  en: { aria: 'Weather now', label: 'Weather in', src: 'Forecast data from', city: 'Antalya city', kas: 'Kaş', unit: 'Show °F' },
+  de: { aria: 'Aktuelles Wetter', label: 'Wetter in', src: 'Vorhersagedaten von', city: 'Antalya (Stadt)', kas: 'Kaş', unit: 'In °F zeigen' },
+  ru: { aria: 'Погода сейчас', label: 'Погода:', src: 'Данные прогноза:', city: 'Анталия (город)', kas: 'Каш', unit: 'Показать °F' }
+}[locale or 'en'] %}
 <link rel="stylesheet" href="/css/tools.css?v={{ assetVersion }}">
-<section class="wx" data-weather hidden aria-label="Weather now">
-  <label><span class="f-l">Weather in</span><select><option value="city">Antalya city</option><option value="belek">Belek</option><option value="side">Side</option><option value="alanya">Alanya</option><option value="kemer">Kemer</option><option value="kas">Kaş</option></select></label>
+<section class="wx{% if wxBig %} wx-big{% endif %}" data-weather{% if wxBig %} data-days="9"{% endif %} data-lang="{{ locale or 'en' }}" hidden aria-label="{{ WX.aria }}">
+  <label><span class="f-l">{{ WX.label }}</span><select>{% for p in [['city', WX.city], ['lara', 'Lara Beach'], ['belek', 'Belek'], ['side', 'Side'], ['alanya', 'Alanya'], ['kemer', 'Kemer'], ['kas', WX.kas], ['kalkan', 'Kalkan']] %}<option value="{{ p[0] }}"{% if p[0] == wxPlace %} selected{% endif %}>{{ p[1] }}</option>{% endfor %}</select></label>
   <div class="wx-now"></div><ol class="wx-days"></ol>
-  <p class="wx-src">Forecast data from <a href="https://www.met.no/en" target="_blank" rel="noopener">MET Norway</a> (CC BY 4.0)</p>
+  <p class="wx-src">{{ WX.src }} <a href="https://www.met.no/en" target="_blank" rel="noopener">MET Norway</a> (CC BY 4.0){% if wxBig %} <button type="button" class="wx-unit" data-c="{{ 'Show °C' if locale == 'en' else ('In °C zeigen' if locale == 'de' else 'Показать °C') }}" data-f="{{ WX.unit }}">{{ WX.unit }}</button>{% endif %}</p>
 </section>
 <script src="/js/weather-now.js?v={{ assetVersion }}" defer></script>

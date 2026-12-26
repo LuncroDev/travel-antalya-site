@@ -60,7 +60,7 @@ The site shows no prices and has no drinks page, so ask about rakı and wine whe
 
 ## The setting
 
-The address is Çağlayan Mahallesi, Lara Caddesi No. 323/1, Muratpaşa. The restaurant places itself on the Antalya cliffs (Falezler) and leans on its sea view throughout the site. It pitches itself for family meals, business dinners, birthdays and anniversaries. Seating, terrace size and capacity are not described. Lara's cliff-top coast is also where the [Lower Düden waterfall](/things-to-do/duden-waterfalls/) drops into the sea; see our [Muratpaşa district guide](/destinations/muratpasa/) for the area.
+The address is Çağlayan Mahallesi, Lara Caddesi No. 323/1, Muratpaşa. The restaurant places itself on the Antalya cliffs (Falezler) and leans on its sea view throughout the site. It pitches itself for family meals, business dinners, birthdays and anniversaries. Seating, terrace size and capacity are not described. Lara's cliff-top coast is also where the [Lower Düden waterfall](/things-to-do/duden-waterfalls/) drops into the sea; see our [Lara guide](/destinations/lara/) for the area.
 
 ## When to go
 

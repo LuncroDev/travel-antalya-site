@@ -36,6 +36,7 @@ module.exports = {
           { label: 'Antalya map', href: '/map/' },
           { label: 'Beach finder', href: '/beaches/' },
           { label: 'Drive times', href: '/distances/' },
+          { label: 'Weather today & forecast', href: '/blog/current-antalya-weather-in-turkey/' },
           { label: 'Weather by month', href: '/blog/antalya-weather-by-months-what-to-expect-before-you-visit/' },
           { label: 'Hospitals & pharmacies', href: '/health/hospitals/' },
           { label: 'Health & treatment', href: '/health/' },
@@ -50,21 +51,28 @@ module.exports = {
     {
       label: 'Destinations', href: '/destinations/', icon: 'map',
       groups: [
-        { title: 'On the coast', href: '/destinations/', links: [
-          { label: 'Antalya city & Kaleiçi', href: '/destinations/muratpasa/' },
-          { label: 'Konyaaltı', href: '/destinations/konyaalti/' },
-          { label: 'Belek', href: '/destinations/serik/' },
-          { label: 'Side & Manavgat', href: '/destinations/manavgat/' },
+        { title: 'Beach resorts', href: '/destinations/', links: [
+          { label: 'Side', href: '/destinations/side/' },
+          { label: 'Belek', href: '/destinations/belek/' },
+          { label: 'Lara Beach', href: '/destinations/lara/' },
           { label: 'Alanya', href: '/destinations/alanya/' },
           { label: 'Kemer', href: '/destinations/kemer/' },
-          { label: 'Kaş & Kalkan', href: '/destinations/kas/' }
+          { label: 'Konyaaltı', href: '/destinations/konyaalti/' }
+        ] },
+        { title: 'Towns & city', href: '/destinations/', links: [
+          { label: 'Antalya city centre', href: '/destinations/muratpasa/' },
+          { label: 'Kaş', href: '/destinations/kas/' },
+          { label: 'Kalkan', href: '/destinations/kalkan/' },
+          { label: 'Olympos & Adrasan', href: '/destinations/kumluca/' },
+          { label: 'Manavgat', href: '/destinations/manavgat/' },
+          { label: 'Which area suits me?', href: '/where-to-stay/' }
         ] },
         { title: 'History & highlands', href: '/destinations/', links: [
           { label: 'Aksu (Perge)', href: '/destinations/aksu/' },
           { label: 'Demre', href: '/destinations/demre/' },
           { label: 'Döşemealtı', href: '/destinations/dosemealti/' },
           { label: 'Elmalı', href: '/destinations/elmali/' },
-          { label: 'All 19 districts', href: '/destinations/' }
+          { label: 'All resorts & districts', href: '/destinations/' }
         ] }
       ],
       features: [
@@ -163,7 +171,7 @@ module.exports = {
         ] },
         { title: 'Plan a golf trip', href: '/golf/', links: [
           { label: 'Golf resorts', href: '/hotels/?type=Golf%20resort' },
-          { label: 'Belek guide', href: '/destinations/serik/' }
+          { label: 'Belek guide', href: '/destinations/belek/' }
         ] }
       ],
       features: [
