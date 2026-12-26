@@ -55,7 +55,7 @@ Staying in Antalya city center is an excellent choice for budget travelers and t
 
 ## Area-by-area hotel guides
 
-For hotel-by-hotel detail, with each resort's own airport distance, see our area guides: [where to stay in Lara and Kundu](/blog/where-to-stay-in-lara-and-kundu/), [where to stay in Belek](/blog/where-to-stay-in-belek/), [where to stay in Side](/blog/where-to-stay-in-side/), [where to stay in Alanya](/blog/where-to-stay-in-alanya/), [where to stay in Kemer](/blog/where-to-stay-in-kemer/) and [where to stay in Kaş](/blog/where-to-stay-in-kas/).
+For hotel-by-hotel detail, with each resort's own airport distance, see our area guides: [where to stay in Lara and Kundu](/blog/where-to-stay-in-lara-and-kundu/), [where to stay in Belek](/blog/where-to-stay-in-belek/), [where to stay in Side](/blog/where-to-stay-in-side/), [where to stay in Alanya](/blog/where-to-stay-in-alanya/), [where to stay in Kemer](/blog/where-to-stay-in-kemer/), [where to stay in Konyaaltı](/blog/where-to-stay-in-konyaalti/), [where to stay in Kaş](/blog/where-to-stay-in-kas/) and [where to stay in Kalkan](/blog/where-to-stay-in-kalkan/).
 
 ## How to Choose the Right Area in Antalya
 

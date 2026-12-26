@@ -4,7 +4,7 @@ slug: "where-to-stay-in-alanya"
 date: 2026-12-25T11:00:00+03:00
 date_display: "December 25, 2026"
 category: "Hotels"
-excerpt: "Where to stay in Alanya: the town and harbour, Oba, Konaklı, Türkler, İncekum and Okurcalar compared, with 14 hotels, distances to both airports and picks."
+excerpt: "Where to stay in Alanya: the town and harbour, Oba, Konaklı, Türkler, İncekum and Okurcalar compared, with 15 hotels, distances to both airports and picks."
 photo_id: "alanya-kleopatra"
 featured: false
 last_checked: "2026-12-25"
@@ -17,7 +17,7 @@ source_urls:
   - "https://kailabeachhotel.com/"
   - "https://kailabeachhotel.com/activities/pools-water-fun/"
 ---
-Working out **where to stay in Alanya** starts with the map, because Alanya district is long. The town itself, with its castle on a rocky peninsula, the [Red Tower](/things-to-do/alanya-red-tower-kizilkule/) and [Cleopatra Beach](/things-to-do/cleopatra-beach/), sits in the middle. West of it, the big all-inclusive resorts line the coast road through **Konaklı**, **Türkler**, **İncekum** and **Okurcalar**, up to 35 km out. East of the castle, **Oba** is the town's quieter residential edge. This guide sorts the 14 Alanya hotels we profile by area. Each fact comes from the hotel's own website, as given on its profile with the date we checked; we added [Justiniano Deluxe Resort](/hotels/justiniano-deluxe-resort/) in Okurcalar and [Kaila Beach Hotel](/hotels/kaila-beach-hotel/) in Oba on 25 December 2026.
+Working out **where to stay in Alanya** starts with the map, because Alanya district is long. The town itself, with its castle on a rocky peninsula, the [Red Tower](/things-to-do/alanya-red-tower-kizilkule/) and [Cleopatra Beach](/things-to-do/cleopatra-beach/), sits in the middle. West of it, the big all-inclusive resorts line the coast road through **Konaklı**, **Türkler**, **İncekum** and **Okurcalar**, up to 35 km out. East of the castle, **Oba** is the town's quieter residential edge. This guide sorts the 15 Alanya hotels we profile by area. Each fact comes from the hotel's own website, as given on its profile with the date we checked; we added [Justiniano Deluxe Resort](/hotels/justiniano-deluxe-resort/) in Okurcalar and [Kaila Beach Hotel](/hotels/kaila-beach-hotel/) in Oba on 25 December 2026, and [Oz Hotels İncekum Beach Resort](/hotels/oz-hotels-incekum-beach-resort/) on 26 December 2026.
 
 ## Alanya areas at a glance
 
@@ -61,6 +61,7 @@ Further west, the coast is lined with large ultra all-inclusive resorts that rar
 - **[Eftalia Ocean](/hotels/eftalia-ocean-hotel/):** 682 rooms on the Türkler seafront, 18 km from Alanya, with 17 water slides, swim-up family rooms and a kids' club for ages 4 to 12.
 - **[Numa Bay Exclusive](/hotels/numa-bay-exclusive/):** on a small sandy bay in Türkler, with swim-up and duplex rooms, heated pools, an 18+ pool and three aquaparks.
 - **[Alaiye Resort & Spa](/hotels/alaiye-resort/):** 443 rooms at İncekum near Avsallar, 22 km from Alanya, with a second activity area called Park Alaiye, two mini clubs and three à la carte restaurants.
+- **[Oz Hotels İncekum Beach Resort](/hotels/oz-hotels-incekum-beach-resort/):** 357 rooms in 12 blocks on a sand-and-rock beach at İncekum, all-inclusive, with a 600 m² main pool, a three-slide aquapark and a mini club for ages 4 to 12; it publishes no distances (added 26 December 2026).
 
 ## Okurcalar: the Alara resort cluster
 

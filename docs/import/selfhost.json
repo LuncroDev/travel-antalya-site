@@ -1087,40 +1087,26 @@
  "hotels/oz-hotels-incekum-beach-resort": {
   "page": "https://www.ozhotels.com.tr/en/incekum-beach-resort",
   "images": [
-   "https://static.wixstatic.com/media/9dea3e_532e2c75ce1b43f292db44a04e30fa12~mv2.jpg",
-   "https://static.wixstatic.com/media/9dea3e_4c78adc92d9c49fda20266e7b2fff25e~mv2.jpg",
    "https://static.wixstatic.com/media/9dea3e_8c98f2e91aa6452d95d1e995db1f30eb~mv2.jpg",
-   "https://static.wixstatic.com/media/9dea3e_681360ea8ca04125afb70a9611e3fec6~mv2.jpg",
+   "https://static.wixstatic.com/media/9dea3e_4c78adc92d9c49fda20266e7b2fff25e~mv2.jpg",
    "https://static.wixstatic.com/media/9dea3e_71758f3cd33449e5b87f4f85e01ed948~mv2.jpg"
   ]
  },
  "hotels/delta-hotels-by-marriott-antalya-lara": {
   "page": "https://www.marriott.com/en-us/hotels/aytld-delta-hotels-antalya-lara/overview/",
   "images": [
-   "https://cache.marriott.com/is/image/marriotts7prod/de-aytld-beach-42686:Wide-Hor?wid=1336&fit=constrain",
    "https://cache.marriott.com/is/image/marriotts7prod/de-aytld-swimming-pool-24356-27857:Wide-Hor?wid=1336&fit=constrain",
-   "https://cache.marriott.com/is/image/marriotts7prod/de-aytld-spa-indoor-pool-33285:Wide-Hor?wid=1336&fit=constrain",
+   "https://cache.marriott.com/is/image/marriotts7prod/de-aytld-beach-42686:Wide-Hor?wid=1336&fit=constrain",
    "https://cache.marriott.com/is/image/marriotts7prod/de-aytld-exterior-13182:Wide-Hor?wid=1336&fit=constrain"
   ]
  },
  "restaurants/cedre-restaurant-kas": {
   "page": "https://cedre.com.tr/",
   "images": [
-   "https://cedre.com.tr/_next/image?url=%2Fassets%2Fyemek1.jpg&w=1920&q=75",
-   "https://cedre.com.tr/_next/image?url=%2Fassets%2Fsunum.jpg&w=1920&q=75",
    "https://cedre.com.tr/_next/image?url=%2Fassets%2Ficmekan.jpg&w=1920&q=75",
+   "https://cedre.com.tr/_next/image?url=%2Fassets%2Fyemek1.jpg&w=1920&q=75",
    "https://cedre.com.tr/_next/image?url=%2Fassets%2Fmanzaragunduz.jpg&w=1920&q=75",
    "https://cedre.com.tr/_next/image?url=%2Fassets%2Fgece.jpg&w=1920&q=75"
-  ]
- },
- "restaurants/pasha-restaurant-lounge-alanya": {
-  "page": "https://www.pasharestaurantlounge.com/en/",
-  "images": [
-   "https://www.pasharestaurantlounge.com/assets/img/galeri/mezeler.jpg",
-   "https://www.pasharestaurantlounge.com/assets/img/galeri/balik.jpg",
-   "https://www.pasharestaurantlounge.com/assets/img/galeri/kale.jpg",
-   "https://www.pasharestaurantlounge.com/assets/img/galeri/gun-batimi.jpg",
-   "https://www.pasharestaurantlounge.com/assets/img/galeri/lounge.jpg"
   ]
  }
 }

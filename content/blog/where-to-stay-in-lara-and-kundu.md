@@ -31,6 +31,7 @@ Stay here if you want to see Antalya as well as swim. These are city hotels: you
 
 - **[The Marmara Antalya](/hotels/the-marmara-antalya/):** on the Falez cliffs at Lara Caddesi 136, famous for its Revolving Loft rooms that turn about every two hours, with a beach bar on the rocks.
 - **[Akra Antalya](/hotels/akra-hotel/):** 471 rooms on Lara Caddesi, a lift down to a platform beach from April to November, pools heated in winter and a big spa.
+- **[Delta Hotels by Marriott Antalya Lara](/hotels/delta-hotels-by-marriott-antalya-lara/):** an adults-only (18+) hotel on the Şirinyalı cliffs, with a summer sea platform, a year-round indoor pool and five restaurants, 16.5 km from the airport (added 26 December 2026).
 - **[Holiday Inn Antalya – Lara](/hotels/holiday-inn-antalya-lara/):** 139 rooms on 13 floors in Güzeloba, with a third-floor pool and a short walk to Lara Beach.
 - **[Four Points Flex by Sheraton Antalya Lara](/hotels/four-points-flex-by-sheraton-antalya-lara/):** 52 rooms in Çağlayan, a short taxi ride from the airport; no pool and 18+ check-in.
 

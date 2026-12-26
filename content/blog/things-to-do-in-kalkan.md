@@ -107,7 +107,7 @@ Kalkan is mostly boutique hotels and villas. Two we cover:
 - **[Lures Hotel](/hotels/lures-hotel-kalkan/):** in Kalkan, with published distances to Kaputaş and Patara.
 - **[True Blue](/hotels/true-blue-boutique-hotel-kalkan/):** 1.5 km from the centre, with family and dog-friendly units.
 
-See all our [Kalkan hotels](/hotels/?area=Kalkan).
+See all our [Kalkan hotels](/hotels/?area=Kalkan), or compare the areas in [where to stay in Kalkan](/blog/where-to-stay-in-kalkan/).
 
 ## A two-day plan
 

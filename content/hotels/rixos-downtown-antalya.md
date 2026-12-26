@@ -35,7 +35,7 @@ Rixos Downtown Antalya is an all-inclusive hotel on the Falez cliffs, where the 
 
 ## On the cliffs above Konyaaltı
 
-The address is Meltem Mahallesi, Sakıp Sabancı Bulvarı No. 3, in Muratpaşa, beside Atatürk Culture Park. The FAQ puts [Konyaaltı Beach](/things-to-do/konyaalti-beach/) Park 300 m away, reached by a lift straight down from the hotel. For [Kaleiçi](/things-to-do/kaleici-old-town/), the two official pages disagree: Accor says 2 km, the Rixos FAQ 3 km.
+The address is Meltem Mahallesi, Sakıp Sabancı Bulvarı No. 3, in Muratpaşa, beside [Atatürk Culture Park](/things-to-do/ataturk-kultur-parki/). The FAQ puts [Konyaaltı Beach](/things-to-do/konyaalti-beach/) Park 300 m away, reached by a lift straight down from the hotel. For [Kaleiçi](/things-to-do/kaleici-old-town/), the two official pages disagree: Accor says 2 km, the Rixos FAQ 3 km.
 
 ## A beach day from a city hotel
 

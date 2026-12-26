@@ -1245,20 +1245,16 @@
   "saved": [
    "/images/uploads/venue-oz-hotels-incekum-beach-resort-1.jpg",
    "/images/uploads/venue-oz-hotels-incekum-beach-resort-2.jpg",
-   "/images/uploads/venue-oz-hotels-incekum-beach-resort-3.jpg",
-   "/images/uploads/venue-oz-hotels-incekum-beach-resort-5.jpg"
+   "/images/uploads/venue-oz-hotels-incekum-beach-resort-3.jpg"
   ],
-  "errors": [
-   "https://static.wixstatic.com/media/9dea3e_681360ea8ca04125afb70a9611e3fec6~mv2.jpg: unexpected size 12381648"
-  ]
+  "errors": []
  },
  "hotels/delta-hotels-by-marriott-antalya-lara": {
   "page": "https://www.marriott.com/en-us/hotels/aytld-delta-hotels-antalya-lara/overview/",
   "saved": [
    "/images/uploads/venue-delta-hotels-by-marriott-antalya-lara-1.jpg",
    "/images/uploads/venue-delta-hotels-by-marriott-antalya-lara-2.jpg",
-   "/images/uploads/venue-delta-hotels-by-marriott-antalya-lara-3.jpg",
-   "/images/uploads/venue-delta-hotels-by-marriott-antalya-lara-4.jpg"
+   "/images/uploads/venue-delta-hotels-by-marriott-antalya-lara-3.jpg"
   ],
   "errors": []
  },
@@ -1268,20 +1264,8 @@
    "/images/uploads/venue-cedre-restaurant-kas-1.webp",
    "/images/uploads/venue-cedre-restaurant-kas-2.webp",
    "/images/uploads/venue-cedre-restaurant-kas-3.webp",
-   "/images/uploads/venue-cedre-restaurant-kas-4.webp",
-   "/images/uploads/venue-cedre-restaurant-kas-5.webp"
+   "/images/uploads/venue-cedre-restaurant-kas-4.webp"
   ],
   "errors": []
- },
- "restaurants/pasha-restaurant-lounge-alanya": {
-  "page": "https://www.pasharestaurantlounge.com/en/",
-  "saved": [],
-  "errors": [
-   "https://www.pasharestaurantlounge.com/assets/img/galeri/mezeler.jpg: 403 text/html",
-   "https://www.pasharestaurantlounge.com/assets/img/galeri/balik.jpg: 403 text/html",
-   "https://www.pasharestaurantlounge.com/assets/img/galeri/kale.jpg: 403 text/html",
-   "https://www.pasharestaurantlounge.com/assets/img/galeri/gun-batimi.jpg: 403 text/html",
-   "https://www.pasharestaurantlounge.com/assets/img/galeri/lounge.jpg: 403 text/html"
-  ]
  }
 }
