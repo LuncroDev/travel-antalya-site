@@ -60,6 +60,28 @@ test('forecast summary keeps local days, highs and lows', () => {
   const w = weather.summarise({ properties: { meta: { updated_at: 'x' }, timeseries: [step('2026-12-24T09:00:00Z', 15, 'fair_day'), step('2026-12-24T20:00:00Z', 9, 'clearsky_night'), step('2026-12-24T21:30:00Z', 8, 'rain'), step('2026-12-25T09:00:00Z', 14, 'rain')] } });
   assert.deepEqual(w.days.map(d => [d.date, d.high, d.low, d.symbol]), [['2026-12-24', 15, 9, 'fair_day'], ['2026-12-25', 14, 8, 'rain']]);
 });
+test('forecast adds up rain once and keeps the strongest wind', () => {
+  const at = (time, t, wind, one, six) => ({ time, data: { instant: { details: { air_temperature: t, wind_speed: wind } }, ...(one === undefined ? {} : { next_1_hours: { summary: { symbol_code: 'rain' }, details: { precipitation_amount: one } } }), next_6_hours: { summary: { symbol_code: 'rain' }, details: { precipitation_amount: six } } } });
+  const w = weather.summarise({ properties: { meta: { updated_at: 'x' }, timeseries: [at('2026-12-24T08:00:00Z', 12, 4, 1.2, 9), at('2026-12-24T09:00:00Z', 13, 9, 0.8, 9), at('2026-12-25T09:00:00Z', 14, 6, undefined, 5.5), at('2026-12-25T15:00:00Z', 11, 3, undefined, 2)] } });
+  assert.deepEqual(w.days.map(d => [d.rain, d.wind]), [[2, 9], [7.5, 6]]);
+});
+test('every resort weather page has a place the forecast knows', () => {
+  const matter = require('gray-matter');
+  for (const lang of ['en', 'de']) for (const f of fs.readdirSync(`content/weather/${lang}`).filter(n => n.endsWith('.md'))) assert.ok(weather.PLACES[matter(fs.readFileSync(`content/weather/${lang}/${f}`, 'utf8')).data.place], f);
+});
+test('destination guides cover all districts and point at real pages', () => {
+  const matter = require('gray-matter'), { slugify } = require('../lib/content');
+  const guides = fs.readdirSync('content/destinations').filter(n => n.endsWith('.md')).map(f => matter(fs.readFileSync('content/destinations/' + f, 'utf8')).data);
+  for (const d of require('../_data/destinations.json')) assert.ok(guides.some(g => g.slug === d.slug), d.slug);
+  const things = new Set(fs.readdirSync('content/things-to-do').filter(n => n.endsWith('.md')).map(f => slugify(matter(fs.readFileSync('content/things-to-do/' + f, 'utf8')).data.title)));
+  const ids = new Set(photos.map(p => p.id));
+  for (const g of guides) {
+    for (const s of g.see) assert.ok(things.has(s), `${g.slug}: ${s}`);
+    assert.ok(ids.has(g.photo_id) && g.inline_photos.every(i => ids.has(i)), g.slug);
+    assert.ok(!g.node || core.NODES[g.node], g.slug); assert.ok(g.faq.length >= 3, g.slug);
+    assert.ok(g.seo_title.length <= 60 && g.seo_description.length <= 160, g.slug);
+  }
+});
 test('beaches and areas point at real pages, photos and road nodes', () => {
   const ids = new Set(photos.map(p => p.id)), beaches = require('../_data/beaches'), areas = require('../_data/stayAreas');
   for (const b of beaches) { assert.ok(core.NODES[b.node], b.id); assert.ok(b.photo ? ids.has(b.photo) : rows.some(r => r.id === b.thing), b.id); assert.ok(b.la > 36 && b.la < 37.2 && b.ln > 29.2 && b.ln < 32.6, b.id); }

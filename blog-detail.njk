@@ -24,7 +24,7 @@ ogType: "article"
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog/">Blog</a></nav>
     <p class="eyebrow article-pill">{{ post.data.category }}</p>
     <h1>{{ post.data.title }}</h1>
-    <div class="article-meta">{% if post.data.date_display %}<span>{{ icon('calendar') }}{{ post.data.date_display }}</span>{% endif %}<span>{{ icon('clock') }}{{ post.templateContent | readingTime }} min read</span></div>
+    <div class="article-meta">{% if post.data.last_checked and lastModified %}<span>{{ icon('calendar') }}Updated {{ lastModified | shortDay }}</span>{% elif post.data.date_display %}<span>{{ icon('calendar') }}{{ post.data.date_display }}</span>{% endif %}<span>{{ icon('clock') }}{{ post.templateContent | readingTime }} min read</span></div>
   </div>
 </section>
 <div class="container article-layout">

@@ -10,7 +10,7 @@ title: "Antalya Weather by Month: Temperatures, Rain and Sea"
 seo_title: "Antalya Weather by Month: Temperature, Rain, Sea Chart"
 seo_description: "Antalya weather by month from Turkey's weather service: January highs of 15°C and 12 rainy days, July highs of 34°C, sea temperatures and the best months."
 excerpt: "Antalya weather by month: average temperatures, rain, sunshine and sea temperature from official data, and what each month is good for."
-last_checked: "2026-12-18"
+last_checked: "2026-12-26"
 source_urls: ["https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA","https://mgm.gov.tr/FILES/resmi-istatistikler/denizSuyu/2025-Akdeniz.pdf","https://www.olymposteleferik.com/"]
 ---
 Antalya weather follows a simple Mediterranean pattern: long, hot, almost rainless summers and mild, wet winters. The city gets over 11 hours of sunshine a day in July and still around 5 in January. What changes most through the year is rain, sea temperature and heat, and those decide whether a month suits a beach holiday, a ruins-and-old-town trip or a quiet winter break.
@@ -115,6 +115,10 @@ Our full guide to the [best time to visit Antalya](/blog/what-is-the-best-time-t
 ## Weather in the mountains
 
 The figures above are for the coast. Up in the Taurus Mountains it is much colder. The Tahtalı cable car climbs to 2,365 m, and its operator runs shorter winter hours, 09:00–15:00 from 1 November to 31 March when we checked in December 2026. Pack a jacket for the summit in any month, and check the [Tahtalı cable car page](/things-to-do/tahtali-olympos-cable-car/) before you go.
+
+## Weather by resort
+
+The averages above are for the city. Summers are hotter on the plain around Side, and nights are milder in Alanya and Kaş. Each of these pages has a live nine-day forecast and its own monthly table: [Side](/weather/side/), [Belek](/weather/belek/), [Lara Beach](/weather/lara-beach/), [Alanya](/weather/alanya/), [Kemer](/weather/kemer/), [Kaş](/weather/kas/) and [Kalkan](/weather/kalkan/).
 
 ## Planning with the weather
 

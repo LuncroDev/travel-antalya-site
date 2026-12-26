@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{{ pageTitle | escape }}{% if pageTitle != "Travel Antalya" and (pageTitle | length) <= 42 %} | Travel Antalya{% endif %}</title>
-<meta name="description" content="{{ pageDescription | escape }}">
+<meta name="description" content="{{ pageDescription | escape }}">{% if page.url == "/" %}
+<meta name="ahrefs-site-verification" content="ce7cc57df4b22f5ac401ac1e1349ac80242c60b9c2e689f9d9194598f2ed577b">{% endif %}
 <link rel="canonical" href="https://travel-antalya.com{{ page.url | replace('index.html', '') }}">
 <meta property="og:type" content="{{ ogType or 'website' }}">
 <meta property="og:title" content="{{ pageTitle | escape }}">

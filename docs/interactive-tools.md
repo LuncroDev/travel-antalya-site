@@ -7,7 +7,7 @@
 | `/beaches/` | `js/beach-finder.js` | `_data/beaches.js` |
 | `/where-to-stay/` | `js/stay-finder.js` | `_data/stayAreas.js` |
 | `/distances/` | `js/distances.js` (with `js/ta-rides.js`) | road table in `js/ta-core.js`, fares in `_data/fares.json` |
-| Weather strip on weather posts | `js/weather-now.js` | `netlify/functions/weather.mjs` (MET Norway, CC BY 4.0) |
+| Weather strip on weather posts, big box on `/weather/<resort>/`, `/de/wetter-…/` and the "today" post | `js/weather-now.js` | `netlify/functions/weather.mjs` (MET Norway, CC BY 4.0) |
 
 Shared: `js/ta-core.js` (road distances, time needed per place, plan building; runs in the browser, at build time and in functions), `js/ta-mapkit.js` (map, photo pins, saved places), `css/tools.css`.
 
@@ -16,6 +16,10 @@ Shared: `js/ta-core.js` (road distances, time needed per place, plan building; r
 **Rides.** `js/ta-rides.js` gives every way to make one trip (walk, bus or dolmuş, taxi, VIP driver, rental car) with minutes, a price and one line of advice. Prices only in `_data/fares.json`. Paid links and sponsors: `docs/partner-links.md`.
 
 **Food and evenings.** `js/ta-guide.js`: `EAT` has one line per restaurant (meals, tags, hours, what to order), read from the venue's own pages. A restaurant without a line is placed by its cuisine text; bars and clubs never become lunch or dinner. `EVE` lists what to do after dinner per area. A new all-inclusive hotel is recognised from its text; if the words only appear to say no, add its slug to `NOT_ALL_IN` in `lib/explore.js`.
+
+**Weather by resort.** Text in `content/weather/en` and `content/weather/de`, one file per place; `place` must exist in `PLACES` (`lib/weather.js`). The monthly tables are official 1991–2020 averages, so they never need updating. Links between the pages: `_data/weatherCluster.js`.
+
+**Destination guides.** `content/destinations/<slug>.md` makes `/destinations/<slug>/` (19 districts plus Side, Belek, Lara and Kalkan). `see` lists attraction slugs, `areas` the hotel and restaurant areas from `lib/map.js`, `node` the road point for drive times (leave empty if there is none). Hotel and restaurant pages link to the right guide by themselves (`guideFor` in `lib/places.js`).
 
 **Plan links.** The whole plan lives in the page address. Links made before 25 December 2026 (`days`, `base`, `month`, `who`, `car`, `p`...) must keep opening; there is a browser test for it.
 

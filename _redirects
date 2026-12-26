@@ -35,3 +35,8 @@
 # Deals section removed until real partner offers are available
 /deals  /hotels/  302
 /deals/*  /hotels/  302
+
+# Weather front doors
+/weather  /blog/current-antalya-weather-in-turkey/  301
+/weather/  /blog/current-antalya-weather-in-turkey/  301
+/de/wetter/  /de/wetter-antalya/  301

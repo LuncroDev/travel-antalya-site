@@ -1,127 +1,98 @@
 ---
-title: Is Antalya Too Hot in Summer Compared to Other Turkish Cities?
-slug: is-antalya-too-hot-in-summer-compared-to-other-turkish-cities
-date: '2026-10-18T09:00:00+03:00'
-date_display: 'October 18, 2026'
-category: Weather
+title: "Is Antalya Too Hot in July and August?"
+slug: "is-antalya-too-hot-in-summer-compared-to-other-turkish-cities"
+date: "2026-10-18T09:00:00+03:00"
+date_display: "October 18, 2026"
+category: "Weather"
 featured: false
-seo_title: "Is Antalya Too Hot in Summer? Temps vs Istanbul and Izmir"
-seo_description: "Hot: July and August highs of 30–36°C with warm nights, against 28–30°C in Istanbul. Sea temperatures, humidity, heat tips and the cooler months to go."
-excerpt: >-
-  Antalya is one of Turkey’s most famous tourist destinations, renowned for its
-  golden beaches, vibrant city life, and warm Mediterranean climate. Every…
-focus_keyword: antalya summer heat
-photo_id: commons-2023-01-16-side-turkey-15
+seo_title: "Is Antalya Too Hot in July and August? Real Numbers"
+seo_description: "Antalya averages 34°C in July and August, with nights near 23°C. How that compares with Istanbul, Izmir and Cappadocia, and how to enjoy it anyway."
+excerpt: "How hot Antalya really gets in summer, compared with Istanbul, Izmir, Ankara and Cappadocia, plus the coolest places nearby and a simple plan for hot days."
+focus_keyword: "antalya in august"
+photo_id: "commons-patara-beach-6877323636"
 inline_photos:
-  - commons-side-turkey-beach-122502321
-  - commons-side-turkey-beach-122502315
-source_doc: >-
-  https://docs.google.com/document/d/11oz7fCLupr_mrsyvSANQuc6DaZppmG0Ks2vDVqewZxg/edit
+- "commons-side-turkey-beach-122502321"
+- "duden-waterfall"
+last_checked: "2026-12-26"
+source_url: "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+source_urls:
+- "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
+- "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ISTANBUL"
+- "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=IZMIR"
+- "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANKARA"
+- "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=NEVSEHIR"
+- "https://www.ncei.noaa.gov/products/wmo-climate-normals"
+faq:
+- q: "How hot does Antalya get in August?"
+  a: "The average high is 34.1°C and the average low 22.9°C. During heat waves it passes 40°C."
+- q: "Is July or August hotter in Antalya?"
+  a: "They are practically the same. August has a warmer sea and slightly warmer nights on parts of the coast."
+- q: "Is Antalya hotter than Istanbul?"
+  a: "Yes. July and August highs average about 34°C in Antalya and just under 30°C in Istanbul."
+- q: "Is Antalya humid in summer?"
+  a: "On the shore, yes, especially in the evening. It feels stickier than inland Türkiye, where the air is dry."
 ---
 {% raw %}
-Antalya is one of Turkey’s most famous tourist destinations, renowned for its golden beaches, vibrant city life, and warm Mediterranean climate. Every year, millions of travelers visit the city to soak up its long hours of sunshine, swim in the clear turquoise waters, and explore the surrounding natural and historical landscapes. Despite its popularity, many visitors often wonder whether Antalya becomes uncomfortably hot in summer, especially when compared to other cities in Turkey like Istanbul, Ankara, or Izmir. Understanding the [**Turkey Antalya weather**](https://travel-antalya.com/), including summer temperatures, humidity levels, and climate patterns, is essential for planning a trip that is both enjoyable and comfortable. In this guide, we will take a closer look at Antalya’s summer weather, compare it with the climate of other major Turkish cities, and provide practical tips on how to stay cool, protect yourself from the sun, and make the most of your holiday, whether you are exploring ancient ruins, relaxing on the beach, or enjoying the city’s lively streets and outdoor cafés.
+**Antalya is hot in July and August: the average high is 34°C, and nights stay around 23°C.** Heat waves go above 40°C. For a beach holiday with a pool, shade and air conditioning, most people cope well. For walking around ruins at noon, it is too hot.
 
-## Understanding Antalya’s Climate
+## How Antalya compares with other cities in Türkiye
 
-Antalya is located on the southwestern coast of Turkey, along the beautiful Mediterranean Sea, which gives it a classic Mediterranean climate. This means that summers are long, hot, and mostly dry, while winters are mild and wetter, with occasional rain. Compared to inland Turkish cities like Ankara or Cappadocia, Antalya enjoys far more sunny days during the summer, making it ideal for beach lovers, outdoor enthusiasts, and travelers seeking warm, reliable weather. When considering the Turkey Antalya weather, there are three main factors to keep in mind: air temperature, humidity, and sea temperature. The combination of these elements determines how the weather actually feels to visitors. For example, daytime temperatures can reach 35°C or higher in July and August, and high humidity can make it feel even hotter, especially in the afternoons. Fortunately, Antalya’s coastal location helps balance the heat; sea breezes and the cool Mediterranean waters often make evenings and early mornings more comfortable. This combination of sun, warmth, and a refreshing coastal breeze creates the perfect environment for swimming, sunbathing, sightseeing, and enjoying outdoor cafés or evening walks along the shoreline. Understanding these weather patterns helps travelers plan their activities, stay comfortable, and make the most of their summer experience in Antalya.
+| City | July high / low | August high / low |
+|---|---|---|
+| **Antalya** | **34.2°C / 22.9°C** | **34.1°C / 22.9°C** |
+| Istanbul | 29.7°C / 20.5°C | 29.7°C / 20.8°C |
+| Izmir | 33.3°C / 22.6°C | 33.0°C / 22.5°C |
+| Ankara | 30.4°C / 15.9°C | 30.6°C / 16.1°C |
+| Cappadocia (Nevşehir) | 28.5°C / 13.7°C | 28.7°C / 13.6°C |
 
-## Average Summer Temperatures in Antalya
+Antalya is about four and a half degrees hotter than Istanbul by day. Izmir is nearly the same. Cappadocia feels very different: hot afternoons there are followed by cool nights, because it lies at more than 1,000 m. In Antalya the evenings stay warm, so you eat outside in a T-shirt but need air conditioning to sleep.
 
-Summer in Antalya typically lasts from June to September, making it one of the hottest coastal cities in Turkey. During these months, daytime temperatures are consistently high, ideal for beach holidays, swimming, and water sports. The coastal breeze and the nearby Mediterranean Sea often make the heat more manageable than in inland areas, even during peak summer.
+The hottest temperature the weather service has recorded in Antalya in July is 45.0°C.
 
-* **June:** Daytime temperatures average 27–32°C (81–90°F), while nights remain comfortable at 18–20°C (64–68°F). This month marks the beginning of summer, with plenty of sunshine and minimal rainfall, making it excellent for beach activities and sightseeing in the cooler early mornings or late afternoons.
+## Is it cooler anywhere on the coast?
 
-* **July:** The hottest month of the year, with daytime temperatures often reaching 30–36°C (86–97°F). Nights stay warm at 22–24°C (72–75°F). The sea is at its warmest, perfect for swimming, snorkeling, and other water sports. Most visitors spend time at the beach or by the pool to enjoy the heat comfortably.
+A little. Alanya and Kaş have lower daytime highs because the sea keeps them in check, but their nights are warmer. The plain around Side and the airport heats up most.
 
-* **August:** Similar to July, with daytime highs around 31–36°C (88–97°F) and warm nights of 23–25°C (73–77°F). It is peak tourist season, so beaches, resorts, and popular attractions are busy. The consistent sunshine and calm Mediterranean waters make it ideal for sunbathing and long beach days.
+| Place | July high / low | August high / low |
+|---|---|---|
+| [Antalya and Lara](/weather/lara-beach/) | 34.9°C / 23.4°C | 34.9°C / 23.7°C |
+| [Side](/weather/side/) | 34.4°C / 22.8°C | 34.8°C / 23.3°C |
+| [Alanya](/weather/alanya/) | 32.7°C / 25.4°C | 33.4°C / 26.1°C |
+| [Kaş](/weather/kas/) | 32.5°C / 25.1°C | 32.9°C / 25.7°C |
 
-* **September:** Summer slowly winds down. Daytime temperatures drop slightly to 27–32°C (81–90°F), and nights cool to 20–22°C (68–72°F). The sea remains pleasantly warm, and tourist crowds begin to thin. September is perfect for those seeking a relaxed beach holiday with excellent weather and fewer people.
+For real relief, go up. Villages such as [Ormana](/things-to-do/ormana-village/) and towns such as [Elmalı](/destinations/elmali/) sit at about 1,000 m. The [Tahtalı cable car](/things-to-do/tahtali-olympos-cable-car/) takes you to 2,365 m in ten minutes, and [Göynük Canyon](/things-to-do/goynuk-canyon/) has cold water to wade in.
 
-These temperatures show that Antalya experiences hot summers, especially in July and August, but the combination of the sea breeze, warm Mediterranean waters, and extended daylight hours makes summer travel enjoyable for beachgoers and outdoor enthusiasts alike.
+## A simple plan for a hot day
 
-## Comparing Antalya with Other Turkish Cities
+1. **Before 10:30:** ruins, markets and walks. Be at the gate when it opens.
+2. **11:00 to 16:00:** the sea, a pool, lunch in the shade, a museum or a nap.
+3. **After 17:00:** a second swim, then the old town. Shops and restaurants stay open late.
 
-To understand whether Antalya’s summer heat is extreme, it helps to compare it with other popular destinations in Turkey:
+Drink water often, cover your head and use plenty of sunscreen. Small children, older people and anyone with a heart or kidney condition should take extra care. If someone is confused, very hot and has stopped sweating, call 112. Our [health pages](/health/) list hospitals.
 
-* **Istanbul:** Located in the northwest, Istanbul experiences warm summers, but temperatures are usually lower than Antalya, with highs around 28–30°C (82–86°F). However, humidity is higher, especially in July and August, which can make the heat feel muggy and uncomfortable for some visitors.
+## Is the sea refreshing in August?
 
-* **Izmir:** Another coastal city on the Aegean Sea, Izmir has summer temperatures similar to Antalya, ranging from 30–35°C (86–95°F). It is slightly drier than Antalya, which can feel more comfortable for travelers sensitive to humidity. Beaches and coastal areas provide a nice escape from the heat.
+Not very. It averages 28.1°C, closer to a warm bath than a cold dip. For cooler water, try [Kaş](/destinations/kas/) or the cold pools at [Köprülü Canyon](/things-to-do/koprulu-canyon/).
 
-* **Cappadocia (Central Turkey):** This inland region experiences some of the most extreme summer temperatures in Turkey. Daytime highs can reach 35–38°C (95–100°F), while nights cool down quickly. The dry air makes the heat feel sharper, and outdoor sightseeing can become tiring during midday.
+## If you don't like heat
 
-* **Ankara (Central Anatolia):** The capital city also gets hot in summer, with daytime temperatures of 28–34°C (82–93°F). Nights are cooler than Antalya, but without the moderating effect of the sea breeze, the daytime heat can feel more intense during prolonged outdoor activities.
+Choose late May, early June, late September or October. Our guide to [the best time to visit Antalya](/blog/what-is-the-best-time-to-visit-antalya-for-ideal-weather/) compares every month.
 
-From this comparison, it is clear that while Antalya is hot in summer, it is not necessarily “too hot” compared to inland cities like Cappadocia or Ankara. Coastal cities like Antalya and Izmir benefit from the Mediterranean breeze, which helps keep the heat more tolerable and makes summer beach holidays much more enjoyable. In fact, the combination of warm air, sunny skies, and cool sea water is one of Antalya’s biggest summer attractions.
+## Frequently asked questions
 
-## Humidity and Comfort Levels
+### How hot does Antalya get in August?
 
-Temperature alone doesn’t tell the full story of Antalya’s summer weather. Humidity plays a significant role in how hot it actually feels, and while Antalya generally has moderate humidity, the combination of high temperatures and summer moisture can make July and August feel especially warm. Fortunately, the city’s coastal location provides relief—gentle sea breezes and cooler evenings help balance the daytime heat, making it more comfortable than inland cities with similar temperatures but higher humidity. For travelers, understanding the [**Turkey Antalya weather**](https://travel-antalya.com/) also means knowing the best times of day to enjoy outdoor activities. Early mornings and late afternoons are perfect for sightseeing, walking along beaches, or exploring historical sites, while midday often brings intense sun that can feel overwhelming for those not used to strong summer heat. Planning activities around these cooler hours allows visitors to enjoy Antalya fully without discomfort.
+The average high is 34.1°C and the average low 22.9°C. During heat waves it passes 40°C.
 
-## Sea Temperatures in Summer
+### Is July or August hotter in Antalya?
 
-One of Antalya’s biggest attractions is its beautiful Mediterranean coastline, which offers perfect conditions for swimming and water sports during the summer months. The sea temperature is comfortably warm, providing a refreshing escape from the hot sun while allowing visitors to enjoy long hours in the water.
+They are practically the same. August has a warmer sea and slightly warmer nights on parts of the coast.
 
-* **June:** The sea warms to around 24–26°C (75–79°F), making it ideal for early summer swimmers and water activities. Days are sunny, but the water is still refreshing after warm, dry air.
+### Is Antalya hotter than Istanbul?
 
-* **July:** Sea temperatures rise to 27–28°C (81–82°F), matching the peak of summer heat. Swimming, snorkeling, and paddleboarding are very enjoyable, and the water feels naturally warm and inviting.
+Yes. July and August highs average about 34°C in Antalya and just under 30°C in Istanbul.
 
-* **August:** The Mediterranean reaches its warmest, around 28°C (82°F). This makes the sea perfect for swimming and water-based fun even during the hottest afternoons. It’s the best month for full beach holidays and extended time in the water.
+### Is Antalya humid in summer?
 
-* **September:** The sea remains comfortably warm at about 27°C (81°F), even as air temperatures begin to cool slightly. Early autumn is excellent for swimming, with fewer tourists and calmer beaches.
-
-Even during the hottest months, the combination of warm air and inviting sea temperatures makes Antalya a perfect summer destination. Whether you enjoy sunbathing, swimming, or adventurous water sports, the Mediterranean waters here provide both relaxation and excitement for every type of traveler.
-
-## Activities to Enjoy Despite the Heat
-
-Even though Antalya can get quite hot during the summer months, there are many ways to make your holiday comfortable and enjoyable:
-
-* **Morning Beach Visits:** Early mornings are the best time to enjoy beaches like Lara Beach and Konyaaltı Beach. Temperatures are cooler, the sun is gentle, and the Mediterranean water feels refreshing. It’s perfect for swimming, sunbathing, or a peaceful walk along the shore.
-
-* **Evening Strolls:** After the sun begins to set, the temperature drops slightly, making coastal walks and seaside promenades more pleasant. Evening strolls are ideal for enjoying the scenery, taking photos, or dining at outdoor restaurants by the water.
-
-* **Water Sports:** The warm sea is perfect for snorkeling, jet skiing, paddleboarding, and kayaking. Early morning or late afternoon sessions allow you to stay active without the intense midday heat.
-
-* **Indoor Attractions:** Antalya offers a variety of museums, shopping centers, and historical sites that can be explored comfortably during the hottest hours. Visiting indoor attractions in the middle of the day is a great way to escape the sun while still enjoying the city’s culture.
-
-* **Cooling Off in Cafés and Resorts:** Many resorts, beachfront cafés, and restaurants provide shaded terraces, fountains, and air-conditioned spaces, ideal for relaxing and enjoying refreshments while escaping the sun.
-
-By planning your day around Antalya’s summer weather, you can enjoy beaches, sightseeing, cultural experiences, and water activities without feeling overwhelmed by the heat. Smart timing, shade, and water breaks make summer holidays in Antalya both relaxing and fun.
-
-## Tips for Staying Comfortable in Antalya Summer
-
-Travelers visiting Antalya in July and August should take a few precautions to enjoy their holiday without discomfort:
-
-* **Stay Hydrated:** The summer heat can be intense, so it’s essential to drink plenty of water throughout the day, especially when walking, sightseeing, or engaging in outdoor activities.
-
-* **Use Sunscreen:** The sun’s rays are strong during these months. Applying broad-spectrum sunscreen, wearing hats, and using sunglasses will protect your skin from sunburn and long-term damage.
-
-* **Wear Light Clothing:** Loose-fitting, breathable fabrics like cotton or linen help your body stay cool and comfortable in high temperatures.
-
-* **Take Breaks in the Shade:** Avoid being in direct sunlight during peak hours, usually 11 a.m. to 4 p.m., and rest in shaded areas, under umbrellas, or indoors.
-
-* **Choose Accommodation with Pools:** Many hotels and resorts offer swimming pools, which provide a convenient way to cool off when beaches are crowded, or the sea feels too warm for comfort.
-
-* **Plan Activities Wisely:** Early mornings and late afternoons are ideal for sightseeing, walking along beaches or promenades, and taking photos, while mid-day can be reserved for indoor attractions or relaxation.
-
-By following these simple tips, visitors can fully enjoy Antalya’s stunning beaches, water sports, and outdoor attractions without being overwhelmed by the summer heat. With smart planning, even the hottest months become a perfect time for a memorable holiday.
-
-## Best Months for Visiting Antalya to Avoid Extreme Heat
-
-If you are concerned about the intense summer heat, it’s a good idea to visit Antalya slightly before or after peak summer. May, early June, and September are excellent choices:
-
-* **May:** Air temperatures are mild, ranging from 22–27°C (72–81°F), and the sea is pleasant at 20–22°C (68–72°F). This makes it ideal for swimming, sunbathing, and outdoor activities without the summer crowds.
-
-* **Early June:** Warm but still manageable temperatures and longer daylight hours create perfect conditions for beach days, sightseeing, and water sports.
-
-* **September:** The air is slightly cooler than peak summer, tourist numbers drop, and the sea remains warm, offering a relaxing and comfortable holiday experience.
-
-Visiting during these months allows you to enjoy Antalya’s beaches, outdoor adventures, and cultural attractions without the discomfort of extreme heat.
-
-## Antalya vs. Other Coastal Cities
-
-Compared to other Turkish coastal cities, Antalya tends to be hotter than Istanbul during the summer months, but its temperatures are quite similar to those of Izmir and Bodrum. What sets Antalya apart, however, is the combination of warm air, a pleasantly warm sea, and abundant sunshine, creating the perfect conditions for classic Mediterranean beach holidays. Inland cities like Cappadocia and Ankara may experience even higher daytime temperatures, but they lack the cooling effect of the sea breeze. This means that, despite the heat, Antalya’s weather often feels more comfortable and enjoyable for tourists. Visitors can easily cool off in the crystal-clear Mediterranean waters, relax on sun-soaked beaches, or take evening walks along the coastline when the temperatures drop slightly, making summer days and nights both manageable and delightful.
-
-## Conclusion
-
-Antalya is undeniably hot during the peak summer months of July and August. Daytime temperatures often reach 35–36°C (95–97°F), and with moderate humidity, the heat can feel intense, especially for travelers not used to Mediterranean summers. Despite this, Antalya’s coastal location offers significant relief. The constant sea breeze and easy access to the warm Mediterranean waters make the heat far more manageable than in inland cities. For visitors, the key to enjoying summer in Antalya is smart planning: mornings and evenings are ideal for sightseeing, walks, or exploring historic sites, while the hottest midday hours are best spent relaxing on the beach, swimming, or trying water sports. Those who prefer to avoid the most extreme temperatures may choose to travel in May, early June, or September, when the air is warm but comfortable, the sea is inviting, and tourist crowds are smaller. Overall, [**Turkey Antalya weather**](https://travel-antalya.com/) in summer is a major attraction for holidaymakers. With the right approach, even the hot days can enhance your experience, providing sun-soaked beaches, refreshing swims, vibrant local culture, and the unforgettable charm of the Mediterranean coast.
+On the shore, yes, especially in the evening. It feels stickier than inland Türkiye, where the air is dry.
 {% endraw %}
