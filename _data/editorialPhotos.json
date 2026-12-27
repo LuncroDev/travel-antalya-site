@@ -7289,5 +7289,32 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Iotape_(Aytap),_Turkey.jpg",
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Iotape_(Aytap),_Turkey.jpg/1920px-Iotape_(Aytap),_Turkey.jpg",
   "usage_note": "Commons file and category pages returned url_not_found on 2026-12-25. Author and licence read from World History Encyclopedia's republication of the same file (worldhistory.org/image/5139, 'Ruins of Aytap', published 19 May 2016), which names the original as Wikimedia Commons 'Iotape_(Aytap),_Turkey.jpg' by Htkava under CC BY-SA 4.0. Downloaded by the selfhost Action and checked by eye: ruined walls on the Iotape headland above the sea. Not a property photograph."
+ },
+ {
+  "id": "commons-murat-pasa-mosque-antalya-ont",
+  "src": "/images/editorial/commons-murat-pasa-mosque-antalya-ont.jpg",
+  "alt": "Murat Paşa Mosque in Antalya: a large grey lead dome on a square stone prayer hall, a small dome over the porch with a two-coloured pointed arch, and a tall stone minaret with two balconies, behind trees in the garden",
+  "caption": "Murat Paşa Mosque (1570–71) in its garden north of Kaleiçi, Antalya, photographed in June 2007",
+  "region": "antalya",
+  "kind": "destination",
+  "author": "Ont",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antalya_Muratpa%C5%9Fa_Mosque.JPG",
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Antalya_Muratpa%C5%9Fa_Mosque.JPG",
+  "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Antalya_Muratpa%C5%9Fa_Mosque.JPG",
+  "attribution": "Murat Paşa Mosque (1570–71) in its garden north of Kaleiçi, Antalya, photographed in June 2007. Photo: Ont / Wikimedia Commons / CC BY-SA 3.0.",
+  "width": 1536,
+  "height": 2048,
+  "changes": "Downloaded at its original size (1,536 × 2,048 pixels); no alteration.",
+  "verifiedOn": "2026-12-27",
+  "notPropertyPhotography": true,
+  "area": "muratpasa",
+  "district_slug": "muratpasa",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Antalya_Muratpa%C5%9Fa_Mosque.JPG",
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Antalya_Muratpa%C5%9Fa_Mosque.JPG",
+  "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Antalya_Muratpa%C5%9Fa_Mosque.JPG",
+  "usage_note": "Commons file and category pages returned url_not_found on 2026-12-27. Author and licence read from Mapcarta's page for Murat Pasha Mosque (mapcarta.com/W91735627), which shows the Commons file 'Antalya_Muratpaşa_Mosque.JPG' by Ont under CC BY-SA 3.0. Downloaded by the selfhost Action; the camera data gives 12 June 2007 (Olympus FE190). Checked by eye: the dome, porch and two-balcony minaret match the TDV and AKMED descriptions of Murat Paşa Mosque. Not a property photograph."
  }
 ]

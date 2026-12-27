@@ -66,4 +66,4 @@ Upper Düden is a fenced park with a ticket booth. No official page we found pub
 
 ## What's nearby
 
-The [Lara cliff beaches](/blog/lara-public-beaches/) are just along the coast from Lower Düden. For another waterfall close to the city, try [Kurşunlu Waterfall Nature Park](/things-to-do/kursunlu-waterfall-nature-park/) in Aksu.
+The [Lara cliff beaches](/blog/lara-public-beaches/) are just along the coast from Lower Düden. For another waterfall close to the city, try [Kurşunlu Waterfall Nature Park](/things-to-do/kursunlu-waterfall-nature-park/) in Aksu, and see our guide to all the [waterfalls in Antalya](/blog/waterfalls-in-antalya/).

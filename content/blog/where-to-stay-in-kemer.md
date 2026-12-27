@@ -85,6 +85,7 @@ Tekirova is the southern end of the Kemer resort coast, with the [Tahtalı cable
 
 - **[Rixos Premium Tekirova](/hotels/rixos-premium-tekirova/):** 627 rooms, a 550 m private beach, a lazy river for children and villas with butlers. Rixos puts it 73 km from the airport, about an hour and a quarter by road.
 - **[Nirvana Dolce Vita](/hotels/nirvana-dolce-vita/):** ultra all-inclusive on its own bay, with kids' clubs up to 16, pet-friendly rooms and villas with private pools.
+- **[Mövenpick Resort Antalya Tekirova](/hotels/movenpick-resort-antalya-tekirova/):** Accor's first Mövenpick resort in Türkiye, with 383 rooms and pool villas, a 550 m beach with a pier, an aquapark and the Little Birds kids' club.
 
 **Best for:** a long stay where the hotel is the destination, and hikers heading for the cable car or the Lycian Way.
 

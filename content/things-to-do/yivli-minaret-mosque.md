@@ -45,4 +45,6 @@ For a simple photography exercise, make one broad picture of the setting and one
 
 Use Yivli Minaret as a short, flexible stop rather than the anchor for a tightly timed tour. Continue into the old town for its streets and harbour, or use our [Kaleiçi walking route](/blog/kaleici-walking-route/) to connect several sights. [Hadrian's Gate](/things-to-do/gate-of-hadrian/) offers a useful architectural contrast, but deserves its own stop rather than being treated as another part of the mosque complex.
 
+For six more historic mosques nearby, including [Murat Paşa](/things-to-do/murat-pasa-mosque/), see our guide to [historic mosques in Antalya](/blog/historic-mosques-in-antalya/).
+
 There are no admission prices or fixed sightseeing hours in this guide because we have not verified a current schedule. Check local notices on arrival. The licensed photograph shows the actual mosque and minaret, not a substitute building elsewhere in Türkiye.

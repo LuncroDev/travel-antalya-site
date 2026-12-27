@@ -88,6 +88,10 @@ It's open daily from 16:00 to 01:00, with food from 19:00. It's also the only on
 
 **[Mermerli](/restaurants/mermerli-restaurant/)** is by the old harbour. The same directory describes a glass-enclosed terrace looking over the sea, the harbour and the walls, with seafood and about 20 meze. Our earlier research found a new operator and a menu of regional products after a 2026 reopening. Its website didn't open today, so check the menu before you go.
 
+## A garden lunch: Chiaro Garden
+
+[Chiaro Garden](/restaurants/chiaro-garden-restaurant-kaleici/) on Kocatepe Sokak serves pasta, grilled sea bass, steaks and burgers at tables in a courtyard and under umbrellas in the lane. Its undated online menu put grilled sea bass at 1,000 ₺ and a beef fillet at 1,500 ₺ when we read it on 27 December 2026; the website gives two sets of hours, so message ahead.
+
 ## The old harbour quay
 
 Down at the [old harbour](/things-to-do/antalya-old-harbour/), the city transport company's harbour page lists five fish restaurants, three cafés, a paid car park and daily boat tours. That page dates from 2020, so treat the numbers as a rough guide. Antalya Metropolitan Municipality describes the semicircular harbour as Hellenistic in origin. Fish is usually priced by weight, so ask before you order.

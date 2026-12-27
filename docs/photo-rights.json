@@ -8181,6 +8181,69 @@
       "src": "/images/uploads/venue-cedre-restaurant-kas-4.webp",
       "source_page": "https://cedre.com.tr/",
       "accepted_on": "2026-12-26"
+    },
+    {
+      "venue_slug": "oz-hotels-side-premium",
+      "venue_title": "Oz Hotels Side Premium",
+      "src": "/images/uploads/venue-oz-hotels-side-premium-1.jpg",
+      "source_page": "https://www.ozhotels.com.tr/en/side-premium",
+      "accepted_on": "2026-12-27"
+    },
+    {
+      "venue_slug": "oz-hotels-side-premium",
+      "venue_title": "Oz Hotels Side Premium",
+      "src": "/images/uploads/venue-oz-hotels-side-premium-2.jpg",
+      "source_page": "https://www.ozhotels.com.tr/en/side-premium/side-rooms",
+      "accepted_on": "2026-12-27"
+    },
+    {
+      "venue_slug": "oz-hotels-side-premium",
+      "venue_title": "Oz Hotels Side Premium",
+      "src": "/images/uploads/venue-oz-hotels-side-premium-3.jpg",
+      "source_page": "https://www.ozhotels.com.tr/en/side-premium/side-rooms",
+      "accepted_on": "2026-12-27"
+    },
+    {
+      "venue_slug": "movenpick-resort-antalya-tekirova",
+      "venue_title": "Mövenpick Resort Antalya Tekirova",
+      "src": "/images/uploads/venue-movenpick-resort-antalya-tekirova-1.jpg",
+      "source_page": "https://press.accor.com/middle-east-africa-turkey-asia-pacific/the-first-movenpick-resort-in-turkiye-welcomes-guests-to-the-heart-of-the-mediterranean-coast-in-antalya-tekirova/?lang=fr",
+      "accepted_on": "2026-12-27"
+    },
+    {
+      "venue_slug": "chiaro-garden-restaurant-kaleici",
+      "venue_title": "Chiaro Garden Restaurant",
+      "src": "/images/uploads/venue-chiaro-garden-restaurant-kaleici-1.webp",
+      "source_page": "https://chiarogardenrestaurant.com/",
+      "accepted_on": "2026-12-27"
+    },
+    {
+      "venue_slug": "chiaro-garden-restaurant-kaleici",
+      "venue_title": "Chiaro Garden Restaurant",
+      "src": "/images/uploads/venue-chiaro-garden-restaurant-kaleici-2.webp",
+      "source_page": "https://chiarogardenrestaurant.com/",
+      "accepted_on": "2026-12-27"
+    },
+    {
+      "venue_slug": "chiaro-garden-restaurant-kaleici",
+      "venue_title": "Chiaro Garden Restaurant",
+      "src": "/images/uploads/venue-chiaro-garden-restaurant-kaleici-3.webp",
+      "source_page": "https://chiarogardenrestaurant.com/",
+      "accepted_on": "2026-12-27"
+    },
+    {
+      "venue_slug": "chiaro-garden-restaurant-kaleici",
+      "venue_title": "Chiaro Garden Restaurant",
+      "src": "/images/uploads/venue-chiaro-garden-restaurant-kaleici-4.jpg",
+      "source_page": "https://chiarogardenrestaurant.com/",
+      "accepted_on": "2026-12-27"
+    },
+    {
+      "venue_slug": "inceden-bir-meyhane-kas",
+      "venue_title": "İnceden Bir Meyhane",
+      "src": "/images/uploads/venue-inceden-bir-meyhane-kas-1.webp",
+      "source_page": "https://www.incedenbirmeyhane.com/en/",
+      "accepted_on": "2026-12-27"
     }
   ]
 }

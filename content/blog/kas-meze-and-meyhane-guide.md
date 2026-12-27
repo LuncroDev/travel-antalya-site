@@ -21,6 +21,8 @@ A meyhane is a Turkish tavern built around food that is shared and drink that is
 
 ## The restaurants
 
+For a seafront table with live fasıl on some nights, see also our new page on [İnceden Bir Meyhane](/restaurants/inceden-bir-meyhane-kas/) on Necipbey Caddesi; it publishes no menu prices, so it isn't in the comparison below.
+
 ### Ehl-i Keyf: the long meze list
 
 [Ehl-i Keyf](/restaurants/ehl-i-keyf-meyhane-kas/) is on Hükümet Caddesi No:3 in Andifli, "under olive trees" in the heart of Kaş, and opens **every day 11:00–02:00**, the longest hours in this guide. It prints the most detailed menu.

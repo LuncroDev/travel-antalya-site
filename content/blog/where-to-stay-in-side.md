@@ -62,6 +62,7 @@ West of Kumköy, Evrenseki has a seafront promenade and resorts that are often s
 - **[Adalya Art Side](/hotels/adalya-art-side/):** 417 rooms, 300 m back from its own Blue Flag beach, with slides and a kids' park; Side 10 km, the airport 60 km.
 - **[TUI BLUE Xanthe](/hotels/tui-blue-xanthe/):** 243 rooms on a fine-sand beach, with a heated 50 m sports pool open all year.
 - **[Barut B Suites](/hotels/barut-b-suites/):** all suites with kitchens, 5 km from the old town and 250 m from the beach.
+- **[Oz Hotels Side Premium](/hotels/oz-hotels-side-premium/):** 476 rooms, ultra all-inclusive, slides and a mini club for ages 4–12; its private beach is 150 m from the hotel, and the airport 55 km.
 - **[Sunis Evren Beach](/hotels/sunis-evren-beach-resort-hotel-spa/)** and **[Trendy Verbena Beach](/hotels/trendy-verbena-beach/):** both on the Evrenseki front; neither publishes an airport distance.
 
 Further west, **Gündoğdu** is closer to Antalya: [Side Star Resort](/hotels/side-star-resort/) gives 15 km to Side and 50 km to the airport, and has a cycling base, and [Trendy Aspendos Beach](/hotels/trendy-aspendos-beach/) has two aquaparks. [Barut Goia](/hotels/barut-goia/), an all-suite family hotel 10 km from the old town, runs a free shuttle to a beach 600 m away.

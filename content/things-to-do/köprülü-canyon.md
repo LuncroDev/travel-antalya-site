@@ -63,4 +63,4 @@ The ministry says the Oluk and Büğrüm bridges link what is left of an ancient
 
 ## Nearby
 
-Downstream, the same river passes [Aspendos Theatre](/things-to-do/aspendos-theatre/). For a gentler day on water, try a river boat trip in Manavgat, or base yourself around Side.
+Downstream, the same river passes [Aspendos Theatre](/things-to-do/aspendos-theatre/). For a gentler day on water, try a river boat trip in Manavgat, or base yourself around Side. Our guide to [canyons near Antalya](/blog/canyons-near-antalya/) compares Köprülü with Tazı, Göynük and Sapadere.
