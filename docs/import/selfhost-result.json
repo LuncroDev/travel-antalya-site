@@ -1267,5 +1267,57 @@
    "/images/uploads/venue-cedre-restaurant-kas-4.webp"
   ],
   "errors": []
+ },
+ "hotels/oz-hotels-side-premium": {
+  "page": "https://www.ozhotels.com.tr/en/side-premium",
+  "saved": [
+   "/images/uploads/venue-oz-hotels-side-premium-1.jpg",
+   "/images/uploads/venue-oz-hotels-side-premium-2.jpg",
+   "/images/uploads/venue-oz-hotels-side-premium-3.jpg",
+   "/images/uploads/venue-oz-hotels-side-premium-5.jpg",
+   "/images/uploads/venue-oz-hotels-side-premium-7.jpg"
+  ],
+  "errors": [
+   "https://static.wixstatic.com/media/9dea3e_b30c667aaeb148819ed33ba1096a12fb~mv2.jpg: unexpected size 19027689",
+   "https://static.wixstatic.com/media/9dea3e_73f98ffa5f0d4982ab310e44baacf9a8~mv2.jpg: unexpected size 19558260"
+  ]
+ },
+ "hotels/movenpick-resort-antalya-tekirova": {
+  "page": "https://press.accor.com/middle-east-africa-turkey-asia-pacific/the-first-movenpick-resort-in-turkiye-welcomes-guests-to-the-heart-of-the-mediterranean-coast-in-antalya-tekirova/?lang=fr",
+  "saved": [
+   "/images/uploads/venue-movenpick-resort-antalya-tekirova-1.jpg",
+   "/images/uploads/venue-movenpick-resort-antalya-tekirova-2.webp"
+  ],
+  "errors": []
+ },
+ "restaurants/chiaro-garden-restaurant-kaleici": {
+  "page": "https://chiarogardenrestaurant.com/",
+  "saved": [
+   "/images/uploads/venue-chiaro-garden-restaurant-kaleici-1.jpg",
+   "/images/uploads/venue-chiaro-garden-restaurant-kaleici-2.webp",
+   "/images/uploads/venue-chiaro-garden-restaurant-kaleici-3.webp",
+   "/images/uploads/venue-chiaro-garden-restaurant-kaleici-4.webp",
+   "/images/uploads/venue-chiaro-garden-restaurant-kaleici-5.webp",
+   "/images/uploads/venue-chiaro-garden-restaurant-kaleici-6.webp",
+   "/images/uploads/venue-chiaro-garden-restaurant-kaleici-7.webp",
+   "/images/uploads/venue-chiaro-garden-restaurant-kaleici-8.webp"
+  ],
+  "errors": []
+ },
+ "restaurants/inceden-bir-meyhane-kas": {
+  "page": "https://www.incedenbirmeyhane.com/en/",
+  "saved": [
+   "/images/uploads/venue-inceden-bir-meyhane-kas-1.webp",
+   "/images/uploads/venue-inceden-bir-meyhane-kas-2.webp"
+  ],
+  "errors": []
+ },
+ "things-to-do/murat-pasa-mosque": {
+  "page": "https://commons.wikimedia.org/wiki/File:Antalya_Muratpa%C5%9Fa_Mosque.JPG",
+  "saved": [
+   "/images/uploads/venue-murat-pasa-mosque-1.jpg",
+   "/images/uploads/venue-murat-pasa-mosque-2.jpg"
+  ],
+  "errors": []
  }
 }
