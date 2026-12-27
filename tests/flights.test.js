@@ -35,7 +35,7 @@ test('the board only says what the source reported', () => {
 });
 test('times, towns and terminals are right', () => {
   assert.equal(board.clock(get('arr', 'DP 839').real), '16:03'); assert.equal(get('arr', 'XQ 131').fly, 163); assert.equal(flights.local(now), '2026-12-27T17:02');
-  assert.equal(get('dep', 'PC 7472').code, 'ECN'); assert.equal(get('arr', 'PC 2000').term, 'D'); assert.equal(get('arr', 'XQ 131').belt, '214');
+  assert.equal(get('dep', 'PC 7472').code, 'ECN'); assert.equal(flights.place({ name: 'Nurnberg' })[0], 'NUE'); assert.equal(flights.place({ name: 'Berlin Brandenburg' })[0], 'BER'); assert.equal(get('arr', 'PC 2000').term, 'D'); assert.equal(get('arr', 'XQ 131').belt, '214');
   assert.deepEqual(b.airports.MUC.slice(0, 2), ['Munich', 'München']);
 });
 test('a newer look replaces the older one flight by flight', () => {
