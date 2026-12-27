@@ -1,18 +1,14 @@
 ---
 layout: base.njk
-pageTitle: "Antalya Distances: Drive Times Between Towns"
-pageDescription: "How far is Kaş, Side or Alanya from Antalya, and what does it cost? Drive times on a map, plus bus, taxi, VIP driver and rental car prices for any two places."
+pageTitle: "Antalya Airport to Side, Belek, Alanya & Kaş: Distances"
+pageDescription: "How far is Side, Belek, Alanya, Kemer or Kaş from Antalya Airport? Kilometres, drive times and what the taxi, bus or transfer costs, for any two places."
 permalink: /distances/index.html
 ogImage: /images/editorial/kaputas-beach.jpg
 bodyClass: tool-page
 tools_js: [ta-core, ta-rides, ta-mapkit, distances]
 tools_css: planner
-schema:
-  "@context": https://schema.org
-  "@type": BreadcrumbList
-  itemListElement:
-    - { "@type": ListItem, position: 1, name: Travel Antalya, item: "https://travel-antalya.com/" }
-    - { "@type": ListItem, position: 2, name: Distances, item: "https://travel-antalya.com/distances/" }
+hub_faq: distancesHub
+hub_name: Distances
 ---
 {% from 'ui.njk' import icon, pic, pageHero %}
 {% set table = null | distanceTable %}
@@ -21,7 +17,7 @@ schema:
 <section class="ds" data-distances>
   <div class="container container-wide ds-grid">
     <div class="ds-copy">
-      <h1>How far is it?</h1>
+      <h1>Antalya distances</h1>
       <form class="ds-form">
         <div class="f"><label class="f-l" for="d-from">From</label><select id="d-from" name="from">{{ options('airport') }}</select></div>
         <button type="button" class="icon-btn" data-swap aria-label="Swap from and to"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16m0 0-4-4m4 4 4-4M17 20V4m0 0-4 4m4-4 4 4"/></svg></button>
@@ -41,6 +37,11 @@ schema:
 <template id="ds-icons">{% for n in ['walk','bus','taxi','van','car'] %}<i data-i="{{ n }}">{{ icon(n) }}</i>{% endfor %}</template>
 <script type="application/json" id="ride-data">{{ null | rideData | jsonForHtml | safe }}</script>
 <script type="application/json" id="distance-data">{{ spots | jsonForHtml | safe }}</script>
+<section class="section" aria-labelledby="air-title"><div class="container prose" style="max-width:var(--container,1200px)">
+  <h2 id="air-title">From Antalya Airport</h2>
+  <table class="stack-table"><thead><tr><th scope="col">To</th><th scope="col">Distance</th><th scope="col">By car</th><th scope="col">Taxi, rough sum</th><th scope="col">Bus or tram</th></tr></thead><tbody>{% for x in guides.airport.areas %}<tr><th scope="row"><a href="/airport-to-hotel/?to={{ x.id }}">{{ x.name }}</a></th><td data-label="Distance">{{ x.km }}</td><td data-label="By car">{{ x.time }}</td><td data-label="Taxi">{{ x.taxiText }}</td><td data-label="Bus or tram">{{ x.busShort }}</td></tr>{% endfor %}</tbody></table>
+  <p>Each row opens the best way to reach that area. Planning to drive? See <a href="/blog/car-hire-in-antalya/">car hire in Antalya</a>.</p>
+</div></section>
 <section class="section section-sand" aria-labelledby="table-title"><div class="container container-wide">
   <h2 id="table-title">Every town to every town</h2>
   <div class="ds-table" tabindex="0" role="region" aria-labelledby="table-title"><table><thead><tr><th scope="col">From</th>{% for t in table %}<th scope="col">{{ t.name }}</th>{% endfor %}</tr></thead><tbody>{% for t in table %}<tr><th scope="row">{{ t.name }}</th>{% for c in t.cells %}<td>{% if c %}<a href="/distances/?from={{ t.id }}&amp;to={{ c.id }}"><b>{{ c.min }}</b><span>{{ c.km }}</span></a>{% else %}<span aria-hidden="true">·</span>{% endif %}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
@@ -51,5 +52,6 @@ schema:
   <div class="near-cols">{% for n in [['city', 'From the old town'], ['side', 'From Side'], ['kas', 'From Kaş']] %}<div><h3>{{ n[1] }}</h3><ol>{% for p in collections | placesFrom(n[0]) | take(12) %}<li><a href="{{ p.u }}">{{ p.t }}</a><span>{{ p.min }}</span></li>{% endfor %}</ol><a class="text-link" href="/map/?base={{ n[0] }}&amp;reach=60">See them on the map {{ icon('arrow-right') }}</a></div>{% endfor %}</div>
   <p>Going without a car? See <a href="/airport-to-hotel/">how to get from the airport to your hotel</a> and the <a href="/blog/antalya-tram-guide/">Antalya tram</a>. Thinking of <a href="/blog/antalya-to-kas-day-trip/">Kaş as a day trip</a>? It is a long one.</p>
 </div></section>
+<section class="section-tight" aria-labelledby="dist-faq"><div class="container hl-narrow"><h2 id="dist-faq">Questions people ask</h2><div class="faq-list">{% for f in distancesHub.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}</div></div></section>
 {% set skipTool = '/distances/' %}
 {% include 'tool-cards.njk' %}

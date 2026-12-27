@@ -57,10 +57,12 @@ test('event cards show a documented topic match or no image, never a generic fal
   const { eventPhoto } = require('../lib/ui');
   const files = fs.readdirSync('content/events').filter(f => f.endsWith('.md'));
   const events = files.map(f => matter(fs.readFileSync('content/events/' + f, 'utf8')).data);
-  const directory = new JSDOM(fs.readFileSync('_site/events/index.html', 'utf8')).window.document;
   assert.equal(eventPhoto({ slug: 'generic', photo_id: 'kaleici-marina' }), null);
-  const cards = [...directory.querySelectorAll('article[data-event]')];
-  assert.equal(cards.length, events.length);
+  // Category pages list every event, past ones included; /events/ shows what is still to come.
+  const pages = fs.readdirSync('_site/events/category').map(c => 'events/category/' + c);
+  const read = page => [...new JSDOM(fs.readFileSync('_site/' + page + '/index.html', 'utf8')).window.document.querySelectorAll('article[data-event]')];
+  const all = pages.flatMap(read), cards = [...all, ...read('events')];
+  assert.equal(all.length, events.length);
   for (const card of cards) {
     const href = card.querySelector('h3 a').getAttribute('href');
     const d = events.find(e => e.slug === href.split('/')[2]) || events.find(e => e.title === card.dataset.title);
@@ -78,5 +80,5 @@ test('event cards show a documented topic match or no image, never a generic fal
     assert.ok(doc.querySelector('h1')?.textContent, slug);
     doc.defaultView.close();
   }
-  directory.defaultView.close();
+
 });

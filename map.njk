@@ -1,7 +1,7 @@
 ---
 layout: base.njk
-pageTitle: "Antalya Map: Beaches, Ruins, Hotels & Food"
-pageDescription: "Interactive Antalya map: tell it where you sleep and how far you'll drive, and see beaches, ruins, waterfalls, hotels, restaurants and events within reach."
+pageTitle: "Antalya Map: Where the Towns, Beaches & Sights Are"
+pageDescription: "Map of Antalya with the old town, Lara, Konyaaltı, Belek, Side, Alanya, Kemer and Kaş. See beaches, ruins, hotels and food within reach of where you sleep."
 permalink: "/map/index.html"
 ogImage: /images/editorial/kaleici-marina.jpg
 eleventyExcludeFromCollections: true
@@ -21,6 +21,12 @@ schema:
   <div class="container container-wide">{% include 'explorer.njk' %}</div>
   <p class="container container-wide xp-fine">Sights sit at their real position. Hotels, restaurants and golf clubs are grouped by area, so check the exact address on their page. Drive times are estimates without heavy traffic.</p>
 </section>
+<section class="section section-sand" aria-labelledby="where-title"><div class="container prose" style="max-width:var(--container,1200px)">
+  <h2 id="where-title">Where is what in Antalya?</h2>
+  <p>Antalya sits in the middle of a wide bay on Türkiye’s south coast, with the airport just east of the city. Sandy beaches and big resorts lie to the east, mountains and small bays to the west. More on that in <a href="/blog/where-is-antalya-located-a-simple-guide-for-first-time-visitors/">where Antalya is</a>.</p>
+  <table class="stack-table"><thead><tr><th scope="col">Area</th><th scope="col">Where</th><th scope="col">From the airport</th><th scope="col">Known for</th></tr></thead><tbody>{% for x in mapAreas %}<tr><th scope="row"><a href="{{ x.href }}">{{ x.name }}</a></th><td data-label="Where">{{ x.where }}</td><td data-label="From the airport">{{ x.km }}, {{ x.min }}</td><td data-label="Known for">{{ x.known }}</td></tr>{% endfor %}</tbody></table>
+  <p>Not sure which one suits you? Try <a href="/where-to-stay/">where to stay</a>, or check any route on the <a href="/distances/">distance page</a>.</p>
+</div></section>
 {% set mp = collections | mapPoints %}
 <section class="section-tight"><div class="container">
   <h2>By area</h2>

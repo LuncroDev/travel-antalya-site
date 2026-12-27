@@ -86,7 +86,7 @@ Body 300–500 words: *The food*, *The setting*, *When to go*, *Booking*.
 **Event** — copy the keys of an existing file in `content/events/` (`start_date`, optional `end_date`,
 `date_verified`, `venue`, `district_slug`, `neighborhood`, `category`, `time_display`, `ticket_url`,
 `source_name`, `verification_note`). Categories: Concerts, Theatre, Comedy, Festivals, Family,
-Sports, Cultural, Nightlife, Conferences, Ballet & music. Body 200–350 words.
+Sports, Culture, Nightlife, Conferences, Ballet & music. Body 200–350 words.
 
 An event without a photo of its own gets a drawn cover by itself: the event's name on a coloured ground with a drawing that
 fits the category (`lib/event-covers.js`, drawings in `images/covers/event-art.svg`). So do not add a venue, stock or AI photo

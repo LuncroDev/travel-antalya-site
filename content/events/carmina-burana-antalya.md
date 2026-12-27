@@ -1,6 +1,6 @@
 ---
 title: "Carmina Burana in Antalya"
-category: "Cultural"
+category: "Culture"
 tagline: "Carl Orff’s music meets ballet on Antalya’s opera stage."
 cover: "/images/photos/antalya-coastline.jpg"
 venue: "Haşim İşcan Cultural Center, Opera Stage"

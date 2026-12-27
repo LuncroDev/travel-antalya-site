@@ -1,5 +1,5 @@
 {# Event directory with filters. Expects eventItems; showCategory (bool). #}
-{% from 'ui.njk' import icon %}{% from 'event-cover.njk' import eventMedia %}
+{% from 'ui.njk' import icon %}{% from 'event-card.njk' import eventCard %}
 <div data-event-directory>
   <form data-event-filters class="toolbar" hidden aria-label="Filter events">
     <div class="search-pill">{{ icon('search') }}<label class="sr-only" for="ev-q">Search events</label><input id="ev-q" type="search" name="query" placeholder="Event, venue or category" autocomplete="off"></div>
@@ -14,16 +14,7 @@
   <noscript><p>All listings are shown below. Compare the dates with your travel dates and check the linked source.</p></noscript>
   <p data-event-count role="status" aria-live="polite"></p>
   <div class="card-grid">
-    {% for e in eventItems %}
-    {% set status = e.data | eventStatus %}{% set ph = e.data | eventPhoto(editorialPhotos) %}{% set href = '/events/' + (e.data.slug or (e.data.title | slugify)) + '/' %}
-    <article class="card" data-event data-title="{{ e.data.title | escape }}" data-venue="{{ e.data.venue | escape }}" data-category="{{ e.data.category | escape }}" data-start="{{ e.data.start_date | eventDate }}" data-end="{{ e.data.end_date | eventDate }}" data-verified="{{ e.data.date_verified }}" data-uncertain="{{ e.data.status_uncertain }}" data-status="{{ status }}">
-      {{ eventMedia(e.data, ph, href, '(max-width: 700px) 92vw, 24vw') }}
-      <p class="card-eyebrow">{{ e.data.category }} · <span data-event-status>{{ status | eventStatusLabel }}</span></p>
-      <h3 class="card-title"><a href="{{ href }}">{{ e.data.title }}</a>{{ icon('arrow-up-right', 'card-arrow') }}</h3>
-      {% if e.data.admission_note %}<p class="event-admission-note"><strong>Entry:</strong> {{ e.data.admission_note }}</p>{% endif %}
-      <p class="card-meta"><span>{{ icon('calendar') }}{{ e.data | eventDateLabel }}{% if e.data.time_display and e.data.date_verified %} · {{ e.data.time_display }}{% endif %}</span><span>{{ icon('pin') }}{{ e.data.venue }}</span></p>
-    </article>
-    {% endfor %}
+    {% for e in eventItems | upcomingFirst %}{{ eventCard(e, editorialPhotos) }}{% endfor %}
   </div>
   <div data-event-empty hidden class="empty-state"><h2>No confirmed events match</h2><p>Try another date or category, or choose “Status uncertain”, “Awaiting verified dates” or “Past editions”. We never invent dates to fill the calendar.</p><a class="btn btn-outline" href="https://www.antalya.bel.tr/tr/etkinlikler" target="_blank" rel="noopener noreferrer">Municipal events calendar</a></div>
 </div>

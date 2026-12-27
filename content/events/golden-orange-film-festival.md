@@ -1,6 +1,6 @@
 ---
 title: "Golden Orange Film Festival"
-category: "Cultural"
+category: "Culture"
 tagline: "The 63rd Golden Orange Film Festival, archived with its verified 2026 dates."
 cover: "/images/photos/antalya-coastline.jpg"
 venue: "Antalya city"

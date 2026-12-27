@@ -69,8 +69,10 @@
           row.hidden = !!invalid || !matchesEvent(data, filters, today);
           if (!row.hidden) count++;
         });
+        // Month headings go when nothing under them matches.
+        directory.querySelectorAll('[data-event-group]').forEach(group => { group.hidden = !group.querySelector('[data-event]:not([hidden])'); });
         const result = directory.querySelector('[data-event-count]');
-        if (result) result.textContent = invalid ? 'Choose an end date on or after the start date.' : count + (count === 1 ? ' listing' : ' listings') + ' shown';
+        if (result) result.textContent = invalid ? 'Choose an end date on or after the start date.' : count + (count === 1 ? ' event' : ' events') + ' shown';
         const empty = directory.querySelector('[data-event-empty]');
         if (empty) empty.hidden = count !== 0 || !!invalid;
       }

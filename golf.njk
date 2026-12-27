@@ -1,28 +1,54 @@
 ---
 layout: base.njk
-pageTitle: Belek & Antalya Golf | Courses and Clubs
-pageDescription: Plan golf in Antalya with source-linked Belek course profiles, official club booking links and practical access tips.
+pageTitle: "Golf in Belek: Courses, Green Fees & Handicap Limits"
+pageDescription: All 11 golf clubs around Belek and Antalya compared by course, length, handicap limit and 2026–27 green fees, with guides to booking, buggies and hotels.
 permalink: /golf/index.html
+hub_faq: golfHub
+hub_name: Golf in Belek and Antalya
 ---
 {% from 'ui.njk' import icon, pageHero %}
 {{ pageHero(editorialPhotos | photoById('regnum-carya-golf-2022'), 'Golf', 'Golf in Belek & Antalya', collections.golf.length + ' clubs between the pines and the sea', [{label: 'Golf'}]) }}
 
-<section class="intro-band" aria-label="About golf in Antalya">
+<section class="section" style="padding-top:clamp(20px,3vw,36px)" aria-labelledby="golf-compare">
+  <div class="container prose" style="max-width:var(--container,1200px)">
+    <p style="max-width:860px"><strong>Belek is the golf centre of Türkiye: ten clubs and 270 holes in the pine woods behind the beach, about 35 minutes from Antalya Airport.</strong> You can play all year. March to May and September to November are the busiest months, and winter rounds cost over a third less.</p>
+    <h2 id="golf-compare">Belek golf courses compared</h2>
+    <div class="table-wrap">
+      <table class="stack-table">
+        <thead><tr><th scope="col">Club</th><th scope="col">Courses, par and length</th><th scope="col">Handicap limit</th><th scope="col">18 holes, winter / spring</th><th scope="col">Good to know</th></tr></thead>
+        <tbody>{% for c in golfHub.clubs %}
+          <tr><th scope="row"><a href="/golf/{{ c.slug }}/">{{ c.name }}</a></th>
+            <td data-label="Courses"><span>{% for x in c.courses %}{{ x[0] }}{% if x[1] %}, par {{ x[1] }}{% endif %}{% if x[2] %}, {{ x[2] }}{% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %}</span></td>
+            <td data-label="Handicap"><span>Men {{ c.men }}<br>Women {{ c.women }}</span></td>
+            <td data-label="18 holes"><span>{% if c.winter %}€{{ c.winter }} winter<br>€{{ c.spring }} spring{% else %}Ask the club{% endif %}</span></td>
+            <td data-label="Good to know"><span>{% if c.buggy %}{{ c.buggy }}<br>{% endif %}{{ c.lit }}</span></td></tr>{% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="source-note">Published rack rates for 2026–27, checked between 12 November and 15 December 2026. Winter runs from 1 December to about 10 February, spring from then to 31 May. Clubs can change prices without notice. Carya and Cullinan print lengths without a unit. <a href="/blog/belek-golf-courses-compared/">See how the courses differ</a>.</p>
+  </div>
+</section>
+
+<section class="section section-sand" aria-labelledby="golf-guides">
   <div class="container">
-    <div class="intro-card" data-readmore>
-      <div class="intro-text" id="golf-intro">
-        <p>Belek is Türkiye’s golf capital: championship courses laid out through umbrella pines and eucalyptus, a short drive from Antalya Airport and right next to the resort beaches. Spring and autumn are peak season; winter brings mild, bright days that draw golfers from all over Europe.</p>
-        <p>Tee times, visitor access, handicap requirements, equipment hire and transfers vary by club and season — and a hotel stay doesn’t automatically include a round. Use the official club links on each profile to arrange access before you travel.</p>
-      </div>
-      <button type="button" class="readmore-btn" aria-expanded="false" aria-controls="golf-intro" hidden>Read more</button>
+    <h2 id="golf-guides">Plan your golf trip</h2>
+    <div class="link-groups">
+      {% for g in golfHub.groups %}<div><h3>{{ g.title }}</h3><ul>{% for l in g.links %}<li><a href="{{ l[1] }}">{{ l[0] }}</a></li>{% endfor %}</ul></div>{% endfor %}
     </div>
   </div>
 </section>
 
-<section class="directory" id="golf-directory" aria-labelledby="golf-dir">
+<section class="directory section" id="golf-directory" aria-labelledby="golf-dir">
   <div class="container">
     <div class="section-head"><div><p class="eyebrow">Tee off</p><h2 id="golf-dir">Antalya golf clubs</h2></div><a class="btn btn-sm" href="/hotels/?type=Golf%20resort">Golf resorts</a></div>
     {% set venueItems = collections.golf %}{% set venuePlural = 'golf venues' %}{% set venuePath = 'golf' %}{% set venueIcon = 'golf' %}
     {% include 'venue-directory.njk' %}
+  </div>
+</section>
+
+<section class="section section-sand" aria-labelledby="golf-faq">
+  <div class="container" style="max-width:900px">
+    <h2 id="golf-faq">Questions golfers ask</h2>
+    <div class="faq-list">{% for f in golfHub.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}</div>
   </div>
 </section>

@@ -1,6 +1,6 @@
 ---
 title: "The Nutcracker in Antalya"
-category: "Cultural"
+category: "Culture"
 tagline: "An afternoon performance of Tchaikovsky’s ballet by Antalya State Opera and Ballet."
 cover: "/images/photos/antalya-coastline.jpg"
 venue: "Haşim İşcan Cultural Center, Muratpaşa"

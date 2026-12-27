@@ -50,7 +50,7 @@ Aqua Land is a popular water park near Antalya, known for its wide variety of sl
 For many families, The Land of Legends is a must-visit destination in Antalya. This is not just a water park but a giant entertainment complex. It combines a large water park with amusement rides, themed zones, shopping streets, restaurants, and live shows. Kids love the colorful attractions, themed areas, and interactive experiences. Parents can enjoy dining or strolling around while the kids explore safely. It’s a perfect place to create unforgettable family memories and enjoy both water fun and entertainment in one location.
 
 **Family‑Safe Water Fun**  
-Water parks are ideal for hot summer days when you want a break from the beach. They provide fresh water pools, shaded areas, lifeguards, and staff to ensure children are safe and parents feel at ease. Many parks also include play areas suitable for toddlers, making them accessible for all ages. Visiting a water park adds variety to a family holiday in Antalya, combining fun, safety, and a cool retreat from the Mediterranean sun.
+Water parks are ideal for hot summer days when you want a break from the beach. They provide fresh water pools, shaded areas, lifeguards, and staff to ensure children are safe and parents feel at ease. Many parks also include play areas suitable for toddlers, making them accessible for all ages. Visiting a water park adds variety to a family holiday in Antalya, combining fun, safety, and a cool retreat from the Mediterranean sun. We compare seven of them, with prices, in [water parks in Antalya](/blog/water-parks-in-antalya/).
 
 ## Historic and Cultural Activities for Families
 

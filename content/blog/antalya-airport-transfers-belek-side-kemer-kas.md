@@ -40,7 +40,7 @@ Many resorts arrange their own transfers, and they are worth asking about when y
 
 ## Car hire
 
-The airport lists ten car rental companies with offices on site, including Avis, Budget, Europcar, Enterprise and Garenta; desk locations are shown on the terminal floor plans. A car pays off if you are heading for Kaş or want to tour the Lycian coast; our [Antalya to Kaş day trip](/blog/antalya-to-kas-day-trip/) describes the road.
+The airport lists ten car rental companies with offices on site, including Avis, Budget, Europcar, Enterprise and Garenta; desk locations are shown on the terminal floor plans. A car pays off if you are heading for Kaş or want to tour the Lycian coast; our [Antalya to Kaş day trip](/blog/antalya-to-kas-day-trip/) describes the road. Prices by month, the papers you need and the new fines are in [car hire in Antalya](/blog/car-hire-in-antalya/).
 
 ## Public transport: AntRay, buses and AntalyaKart
 

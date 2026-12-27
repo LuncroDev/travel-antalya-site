@@ -16,7 +16,7 @@ ticket_url: "https://www.legendstour.com/qualifying"
 last_checked: "2026-11-16"
 excerpt: "The over-50s Legends Tour holds its 2027 Qualifying School on Gloria's Old and New courses in Belek, 16–19 January. Four rounds, four tour cards."
 tagline: "Four rounds at Gloria for over-50 professionals and top amateurs chasing four Legends Tour cards."
-admission_note: "This is a playing event: entry is for male professionals aged 50 by 31 July 2027, and male amateurs of the same age with a Handicap Index of 1.4 or lower. The entry fee is £800 and entries close on Friday 8 January 2027 at 12:00 UK time. The organiser says nothing about spectators, so ask before you go to watch."
+admission_note: "This is a playing event for senior golfers. Entry is for male professionals aged 50 by 31 July 2027, and male amateurs of the same age with a Handicap Index of 1.4 or lower. The entry fee is £800 and entries close on Friday 8 January 2027 at 12:00 UK time. The organiser says nothing about spectators, so ask before you go to watch."
 verification_note: "The Legends Tour qualifying page gives 'Tournament: Saturday 16th – Tuesday 19th January 2027' and 'Practice Days: Thursday 14th – Friday 15th January 2027' at Gloria Golf Resort's Old and New Courses; its FAQ says Qualifying School for 2027 will take place in Turkey in January 2027. Gloria's own golf page does not mention the event. Start times and prize money are not published. Checked 16 November 2026."
 photos_official:
   - src: "/images/uploads/venue-gloria-golf-club-p01.webp"

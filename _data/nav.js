@@ -150,13 +150,13 @@ module.exports = {
         { title: 'More', href: '/events/', links: [
           { label: 'Family', href: '/events/category/family/' },
           { label: 'Sports', href: '/events/category/sports/' },
-          { label: 'Cultural', href: '/events/category/cultural/' },
+          { label: 'Culture', href: '/events/category/culture/' },
           { label: 'Nightlife', href: '/events/category/nightlife/' }
         ] }
       ],
       features: [
         { photo: 'aspendos-entrance', title: 'Opera under the stars', href: '/events/aspendos-international-opera-and-ballet-festival/' },
-        { photo: 'side-theatre', title: 'Culture by the sea', href: '/events/category/cultural/' }
+        { photo: 'side-theatre', title: 'Big dates in 2027', href: '/events/#big-dates' }
       ]
     },
     {

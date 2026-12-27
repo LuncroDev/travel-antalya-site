@@ -110,7 +110,7 @@ Our [where to eat in Alanya](/blog/where-to-eat-in-alanya/) guide has prices. Th
 
 ## Things to do in Alanya with kids
 
-The cable car is the winner, followed by Dim Cave and the beach. Boats from the harbour go round the headland to the sea caves; agree the price, the length and the life jackets before you board. Many hotels have slides. [Numa Konaktepe](/hotels/numa-konaktepe/) in Konaklı has an aquapark, a children's pool at the beach and a kids' club.
+The cable car is the winner, followed by Dim Cave and the beach. Boats from the harbour go round the headland to the sea caves; agree the price, the length and the life jackets before you board. Many hotels have slides. [Numa Konaktepe](/hotels/numa-konaktepe/) in Konaklı has an aquapark, a children's pool at the beach and a kids' club. In summer there are also two [water parks](/blog/water-parks-in-antalya/).
 
 ## Things to do in Alanya in winter
 

@@ -124,7 +124,7 @@ Yes, two. Belek Public Beach (275 m) and Kadriye Public Beach (300 m) are run by
 
 ### Is The Land of Legends open in winter?
 
-The theme park lists daily hours of 10:00–21:00 in December 2026, and the shopping street has evening shows. The Aqua Land water park is closed for the season.
+The theme park lists daily hours of 10:00–21:00 in December 2026, and the shopping street has evening shows. The Aqua Land water park is closed for the season. For the parks that open in summer, see [water parks in Antalya](/blog/water-parks-in-antalya/).
 
 ### How far is Aspendos from Belek?
 

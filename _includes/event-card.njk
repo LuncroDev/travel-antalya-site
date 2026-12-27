@@ -1,0 +1,19 @@
+{# One event as a card (photo) or as a line in a list. Both carry the data the filters need. #}
+{% from 'ui.njk' import icon %}{% from 'event-cover.njk' import eventMedia %}
+{% macro eventAttrs(d) -%}
+data-event data-title="{{ d.title | escape }}" data-venue="{{ d.venue | escape }}" data-category="{{ d.category | escape }}" data-start="{{ d.start_date | eventDate }}" data-end="{{ d.end_date | eventDate }}" data-verified="{{ d.date_verified }}" data-uncertain="{{ d.status_uncertain }}" data-status="{{ d | eventStatus }}"
+{%- endmacro %}
+{% macro eventCard(e, photos) -%}
+{% set d = e.data %}{% set href = '/events/' + (d.slug or (d.title | slugify)) + '/' %}{% set note = d | cardNote %}{% set time = d | cardTime %}
+<article class="card ev-card" {{ eventAttrs(d) }}>
+  {{ eventMedia(d, d | eventPhoto(photos), href, '(max-width: 700px) 92vw, 24vw') }}
+  <p class="card-eyebrow">{{ d.category }}<span class="ev-state"> · <span data-event-status>{{ d | eventStatus | eventStatusLabel }}</span></span></p>
+  <h3 class="card-title"><a href="{{ href }}">{{ d.title }}</a>{{ icon('arrow-up-right', 'card-arrow') }}</h3>
+  {% if note %}<p class="event-admission-note"><strong>Entry:</strong> {{ note }}</p>{% endif %}
+  <p class="card-meta"><span>{{ icon('calendar') }}{{ d | eventDateLabel }}{% if time %} · {{ time }}{% endif %}</span><span>{{ icon('pin') }}{{ d.venue }}</span></p>
+</article>
+{%- endmacro %}
+{% macro eventLine(e) -%}
+{% set d = e.data %}
+<li {{ eventAttrs(d) }}><span class="ev-when">{{ d | eventDateLabel }}</span><span class="ev-what"><a href="/events/{{ d.slug or (d.title | slugify) }}/">{{ d.title }}</a><small>{{ d.category }}{% if d.venue %} · {{ d.venue }}{% endif %}</small></span></li>
+{%- endmacro %}

@@ -4,8 +4,8 @@ category: "Museums"
 tagline: "A tunnel aquarium a short walk from Konyaaltı Beach, with a sunken bomber, 40 themed tanks and an indoor snow room"
 map_lat: 36.87921
 map_lng: 30.65809
-seo_title: "Antalya Aquarium: Tunnel, Snow World, Tickets"
-seo_description: "Antalya Aquarium in Konyaaltı, 70 m from the beach: a 131 m walk-through tunnel, 40 themed tanks, Snow World at −5°C, feeding times, hours and ticket tips."
+seo_title: "Antalya Aquarium: Tickets, Opening Hours & Feeding Times"
+seo_description: "Antalya Aquarium is open 10:00–20:00 every day, last entry 19:00. Ticket prices, feeding times, the 131 m tunnel, Snow World and how to get there."
 excerpt: "Antalya Aquarium in Konyaaltı: a 131 m tunnel, 40 themed tanks and Snow World, open daily from 10:00. What to see, how to get there and ticket tips."
 district_slug: "konyaalti"
 photo_id: "commons-2014-antalya-aquarium-059"
@@ -13,9 +13,32 @@ photo_exact: true
 featured: false
 source_url: "https://www.antalyaaquarium.com/En/Anasayfa"
 source_urls: ["https://www.antalyaaquarium.com/En/Anasayfa","https://www.antalyaaquarium.com/Tr/Anasayfa","https://www.antalyaaquarium.com/En/Akvaryum","https://www.antalyaaquarium.com/En/Hakkimizda","https://www.antalyaaquarium.com/En/Anatank.php","https://www.antalyaaquarium.com/En/TematikAkvaryum.php","https://www.antalyaaquarium.com/En/SnowWorld","https://www.antalyaaquarium.com/En/WildPark","https://www.antalyaaquarium.com/En/Cinema","https://www.antalyaaquarium.com/En/ZiyaretSaatleri","https://www.antalyaaquarium.com/En/SSS","https://www.antalyaaquarium.com/Tr/SSS.php","https://www.antalyaaquarium.com/En/Toplutasima","https://www.antalyaaquarium.com/En/EngelliMisafir","https://www.antalyaaquarium.com/Tr/Multipass","https://www.antalyaaquarium.com/Tr/ogretmenler-gunu-2026","https://www.antalyaaquarium.com/Tr/iletisim"]
-last_checked: "2026-11-19"
+last_checked: "2026-12-27"
+faq:
+- q: "How much does Antalya Aquarium cost?"
+  a: "The home page sells adult, child and baby tickets without printing the prices. The only figures on the official site are in its Turkish questions page: 45 USD for adults and 35 USD for children, with no date. Children under 3 are free."
+- q: "What are the opening hours of Antalya Aquarium?"
+  a: "10:00 to 20:00 every day. Last entry is at 19:00."
+- q: "How long do you need at Antalya Aquarium?"
+  a: "One to two hours for the tanks. With Snow World and the reptile house, plan three to five hours."
+- q: "Is Antalya Aquarium worth it?"
+  a: "For families and on a rainy or very hot day, yes. The 131-metre tunnel and the snow room keep children busy. If you only have a sunny morning in the city, the beach across the road is free."
+- q: "Can I see the feeding?"
+  a: "Yes. The site lists fish feeding at 12:00 and shark feeding at 13:30."
 ---
-Antalya Aquarium is the city's big indoor attraction, on Dumlupınar Bulvarı in Konyaaltı, about 70 m from [Konyaaltı Beach](/things-to-do/konyaalti-beach/). Its centrepiece is a walk-through tunnel under one huge tank, and around it sit themed aquariums, a reptile house and a cold room full of real snow. It is the obvious plan for a rainy day or a hot afternoon, and for families. We checked the aquarium's own website on 19 November 2026; the facts below come from it.
+Antalya Aquarium is the city's big indoor attraction, on Dumlupınar Bulvarı in Konyaaltı, about 70 m from [Konyaaltı Beach](/things-to-do/konyaalti-beach/). Its centrepiece is a walk-through tunnel under one huge tank, and around it sit themed aquariums, a reptile house and a cold room full of real snow. It is the obvious plan for a rainy day or a hot afternoon, and for families. The facts below come from the aquarium's own website, which we read on 19 November 2026. We checked its home page again on 27 December.
+
+## At a glance
+
+| | |
+|---|---|
+| Open | 10:00–20:00 every day |
+| Last entry | 19:00 |
+| Fish feeding | 12:00 |
+| Shark feeding | 13:30 |
+| Time you need | 1–2 hours, or 3–5 with Snow World |
+| Under-3s | Free |
+| Parking | Free |
 
 ## What it is
 
@@ -47,7 +70,7 @@ The FAQ adds that hours change with the season, but no seasonal timetable is pub
 
 ## Tickets
 
-The site sells tickets online and through its own ticket shop, but on 19 November 2026 it printed no current price list. The age bands are adult (12 and over), child (3–12) and free under 3. The only figure on the site is in the Turkish FAQ, which quotes 45 USD for adults and 35 USD for children, payable in lira. That page is undated and still mentions COVID rules, so treat it as a rough guide and check the price on the ticket page.
+The site sells tickets online and through its own ticket shop, but its pages printed no current price list. The age bands are adult (12 and over), child (3–12) and free under 3. The only figure on the site is in the Turkish FAQ, which quotes 45 USD for adults and 35 USD for children, payable in lira. That page is undated and still mentions COVID rules, so treat it as a rough guide and check the price on the ticket page.
 
 What the site does state:
 
@@ -73,6 +96,28 @@ The page is undated, so check the lines on the day. Our [AntalyaKart guide](/blo
 - Personal photos and video are allowed, but no flash. Outside food, drink and chewing gum aren't.
 - Go early on a wet winter day: everything here is indoors, so it fills up when the weather turns. Our [rainy-day museums guide](/blog/antalya-museums-rainy-day/) lists other options.
 - Teachers working in Türkiye entered free during the aquarium's Teachers' Day offer (13–24 November 2026), with no Snow World clothing handed out during the campaign. Look for similar dated offers on the Turkish home page.
+
+## Questions people ask
+
+### How much does Antalya Aquarium cost?
+
+The home page sells adult, child and baby tickets without printing the prices. The only figures on the official site are in its Turkish questions page: 45 USD for adults and 35 USD for children, with no date. Children under 3 are free.
+
+### What are the opening hours of Antalya Aquarium?
+
+10:00 to 20:00 every day. Last entry is at 19:00.
+
+### How long do you need at Antalya Aquarium?
+
+One to two hours for the tanks. With Snow World and the reptile house, plan three to five hours.
+
+### Is Antalya Aquarium worth it?
+
+For families and on a rainy or very hot day, yes. The 131-metre tunnel and the snow room keep children busy. If you only have a sunny morning in the city, the beach across the road is free.
+
+### Can I see the feeding?
+
+Yes. The site lists fish feeding at 12:00 and shark feeding at 13:30.
 
 ## Nearby
 

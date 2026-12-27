@@ -40,3 +40,6 @@
 /weather  /blog/current-antalya-weather-in-turkey/  301
 /weather/  /blog/current-antalya-weather-in-turkey/  301
 /de/wetter/  /de/wetter-antalya/  301
+
+# One culture category for events
+/events/category/cultural/  /events/category/culture/  301

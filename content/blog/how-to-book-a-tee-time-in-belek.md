@@ -23,7 +23,7 @@ This guide covers the booking itself. For prices, read [Belek green fees for win
 - **Expect a request, not an instant booking.** Most clubs use forms that a person answers. Kaya Palazzo links to an online booking page, which we did not test.
 - **Have your handicap certificate ready.** Carya, National, Cullinan Links and Cornelia all require one.
 - **Book the buggy with the round.** Carya and National won't accept a same-day cancellation of a reserved buggy.
-- **Expect company.** National and Cullinan may group twosomes and singles with others.
+- **Expect company.** National and Cullinan may group twosomes and singles with others. Travelling alone? Our [solo golf trip guide](/blog/solo-golf-trip-to-belek/) explains how to join a game.
 - **Tee times can move.** Carya, National and Cullinan each keep the right to change a booked tee time.
 - **No club publishes a booking window or a cancellation deadline for a round.** Ask for both in writing.
 

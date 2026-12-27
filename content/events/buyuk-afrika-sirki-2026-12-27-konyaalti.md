@@ -9,6 +9,7 @@ source_url: "https://www.bubilet.com.tr/antalya/etkinlik/buyuk-afrika-sirki-oyun
 source_name: "Bubilet"
 last_checked: "2026-11-23"
 ticket_url: "https://www.bubilet.com.tr/antalya/etkinlik/buyuk-afrika-sirki-oyunu"
+language_free: true
 category: "Family"
 neighborhood: "Konyaaltı"
 excerpt: "Büyük Afrika Sirki: a family show at Konyaaltı Belediyesi Nazım Hikmet Fuar ve Kongre Merkezi, 2026-12-27 at 12:30."

@@ -15,7 +15,7 @@ source_urls: ["https://www.cullinanhotels.com/experiences/swimming-pools","https
 ---
 Belek aquapark hotels sell themselves on slides, and the counts on their websites run from four to more than twenty. For a family planning summer 2027, the detail matters more than the number: which slides a child can use, which pools are heated, and when the aquapark actually opens. On 1 December 2026 we read the official pool, aquapark and fact-sheet pages of 20 Belek hotels and compared the 12 that publish real figures. Every slide count and season date below is what the hotel published that day. Hotels rewrite these pages each spring, so treat them as a guide for 2027, not a promise.
 
-This guide sticks to the water; for club ages, hours and babysitting, see our sister guide, [Belek kids' clubs compared](/blog/belek-kids-clubs-compared/).
+This guide sticks to the water; for parks that are open to everyone, see [water parks in Antalya](/blog/water-parks-in-antalya/), and for club ages, hours and babysitting, see our sister guide, [Belek kids' clubs compared](/blog/belek-kids-clubs-compared/).
 
 ## Belek aquapark hotels at a glance
 

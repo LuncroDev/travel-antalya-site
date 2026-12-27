@@ -1,8 +1,10 @@
 const { absoluteUrl, publicUrl, slugify } = require('../lib/content');
 const { eventStatus, eventDateLabel } = require('../lib/events');
 const { healthSchema } = require('../lib/health');
-const { guideSchema, weatherSchema } = require('../lib/guides');
+const { guideSchema, weatherSchema, hubSchema } = require('../lib/guides');
 const { placeSchema } = require('../lib/places');
+const { eventSchema } = require('../lib/event-list');
+const { eventPhoto } = require('../lib/ui');
 // Practical guide shown on this page (front matter `guide_page`, text in _data/guides.js).
 const guide = data => data.guide_page && data.guides[data.guide_page];
 const entity = data => data.wp || data.dg || data.hotel || data.event || data.thing || data.restaurant || data.r || data.golf || data.post;
@@ -31,16 +33,30 @@ const LOCAL_SECTION = { de: ['Sehenswürdigkeiten', '/de/things-to-do/'], ru: ['
 // hp: one health guide (any language). hl: the German or Russian health front page or hospital finder.
 const localeOf = data => data.wp?.data.lang || data.thing?.data.lang || data.hp?.lang || data.hl?.lang || data.lang || 'en';
 
+// Search title and description of each event category page.
+const CATEGORY = {
+  Concerts: ['Concerts in Antalya 2027: Dates, Venues & Tickets', 'Upcoming concerts in Antalya with checked dates, start times, venues and ticket links, from Turkish pop and rock to symphonic shows.'],
+  'Ballet & music': ['Ballet & Classical Concerts in Antalya 2027: Dates', 'Ballet, chamber music and symphony concerts in Antalya: upcoming dates, halls and ticket links. You need no Turkish for any of them.'],
+  Theatre: ['Theatre in Antalya 2027: Plays, Dates & Venues', 'Plays coming to Antalya and Alanya, with checked dates, venues and ticket links. Almost all of them are in Turkish.'],
+  Comedy: ['Stand-Up Comedy in Antalya 2027: Dates & Venues', 'Stand-up nights and comedy shows in Antalya with checked dates, venues and ticket links. Shows are in Turkish.'],
+  Family: ['Family Shows in Antalya 2027: Circus & Musicals', 'Circus, musicals and children’s theatre in Antalya: checked dates, times, venues and ticket links.'],
+  Sports: ['Sports Events in Antalya 2027: Marathon & Golf', 'The Runtalya marathon, golf tournaments in Belek and other sports events around Antalya, with checked dates and entry rules.'],
+  Festivals: ['Festivals in Antalya 2027: Dates & Programme', 'Festivals in Antalya through the year: opera at Aspendos, the old town festival and the piano festival, with the dates we could confirm.'],
+  Culture: ['Cultural Events in Antalya 2027: Film, Books & Stage', 'Film festival, book fair and stage events in Antalya with checked dates, venues and links to the organisers.'],
+  Nightlife: ['Nightlife Events in Antalya: Parties & Galas', 'Parties, galas and club nights in Antalya with checked dates, venues and booking links.'],
+  'Trade fairs': ['Trade Fairs in Antalya 2027: ANFAŞ Expo Dates', 'Trade fairs at ANFAŞ Expo Center in Antalya: dates, opening hours and who can get in.'],
+  Conferences: ['Conferences in Antalya: Dates & Venues', 'International conferences in Antalya: dates, venues and what they change for travellers.']
+};
 module.exports = {
   // Language of the page ('en', 'de' or 'ru') and the English URL it translates.
   locale: localeOf,
   altKey: data => data.wp?.data.translationOf || data.thing?.data.translationOf || data.hp?.translationOf || data.hl?.translationOf || data.translationOf || publicUrl(data.page.url),
-  pageTitle: data => entity(data)?.data.seo_title || data.hp?.seo_title || data.hl?.seo_title || guide(data)?.seo_title || listingTitle(data) || entity(data)?.data.title || data.cat?.name && `${data.cat.name} events in Antalya` || data.pageTitle || 'Travel Antalya',
-  pageDescription: data => entity(data)?.data.seo_description || data.hp?.seo_description || data.hl?.seo_description || guide(data)?.seo_description || entity(data)?.data.excerpt || data.cat?.name && `Explore sourced ${data.cat.name.toLowerCase()} listings, upcoming dates and past editions in Antalya.` || data.pageDescription || 'An independent guide to Antalya and its coast.',
+  pageTitle: data => entity(data)?.data.seo_title || data.hp?.seo_title || data.hl?.seo_title || guide(data)?.seo_title || listingTitle(data) || entity(data)?.data.title || data.cat?.name && (CATEGORY[data.cat.name]?.[0] || `${data.cat.name} events in Antalya`) || data.pageTitle || 'Travel Antalya',
+  pageDescription: data => entity(data)?.data.seo_description || data.hp?.seo_description || data.hl?.seo_description || guide(data)?.seo_description || entity(data)?.data.excerpt || data.cat?.name && (CATEGORY[data.cat.name]?.[1] || `${data.cat.name} in Antalya: upcoming dates with checked venues and ticket links, and past editions.`) || data.pageDescription || 'An independent guide to Antalya and its coast.',
   pageUrl: data => publicUrl(data.page.url),
   ogImage: data => absoluteUrl(entity(data)?.data.cover || data.cat?.events?.[0]?.data.cover || ((data.hp || data.hl) && `/images/editorial/${(data.hp || data.hl).photo}.jpg`) || data.ogImage),
   // Last time the page's facts were checked; used for the sitemap's <lastmod>.
-  lastModified: data => { const item = entity(data)?.data; return item ? (isoDay(item.last_checked) || isoDay(item.date)) : (data.hp?.checked || data.hl?.checked || guide(data)?.checked || data.health_checked || ''); },
+  lastModified: data => { const item = entity(data)?.data; return item ? (isoDay(item.last_checked) || isoDay(item.date)) : (data.hp?.checked || data.hl?.checked || guide(data)?.checked || (data.hub_faq && data[data.hub_faq].checked) || data.health_checked || ''); },
   // Thin venue pages and finished one-off events stay out of Google (and get no ads)
   // until they are expanded; see scripts/thin-pages.js.
   noindex: data => {
@@ -58,11 +74,16 @@ module.exports = {
     if (data.hp) return healthSchema(absoluteUrl(publicUrl(data.page.url)), { ...data.hp, description: data.hp.seo_description, article: true });
     if (data.hl) return healthSchema(absoluteUrl(publicUrl(data.page.url)), { ...data.hl, title: data.hl.seo_title, description: data.hl.seo_description });
     if (data.health_page) return healthSchema(absoluteUrl(publicUrl(data.page.url)), { ...data.health[data.health_page], title: data.pageTitle, description: data.pageDescription });
+    if (data.hub_faq) { const hub = data[data.hub_faq]; return hubSchema(absoluteUrl(publicUrl(data.page.url)), { name: data.hub_name || data.pageTitle, description: data.pageDescription, hub, items: (hub.clubs || []).map(c => [c.name, `/golf/${c.slug}/`]) }); }
     if (!item) return data.schema ? JSON.parse(JSON.stringify(data.schema)) : null;
     if (data.dg) return placeSchema(absoluteUrl(publicUrl(data.page.url)), item);
     if (data.wp) return weatherSchema(absoluteUrl(publicUrl(data.page.url)), item, localeOf(data));
-    // Omit Event rich results until time, admission and structured venue fields are fully maintained.
-    if (data.event) return null;
+    // Events: only checked dates that are still to come (lib/event-list.js).
+    if (data.event) {
+      const url = absoluteUrl(publicUrl(data.page.url)), main = eventSchema(item, url, eventPhoto(item, data.editorialPhotos));
+      const crumbs = [['Travel Antalya', 'https://travel-antalya.com/'], ['Events', absoluteUrl('/events/')], [item.title, url]];
+      return { '@context': 'https://schema.org', '@graph': [...(main ? [main] : []), { '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, x], i) => ({ '@type': 'ListItem', position: i + 1, name, item: x })) }] };
+    }
     const url = absoluteUrl(publicUrl(data.page.url));
     const schema = { '@type': data.hotel ? 'Hotel' : (data.restaurant || data.r) ? ((data.restaurant || data.r).data.kind === 'bar' ? 'BarOrPub' : 'Restaurant') : data.golf ? 'GolfCourse' : data.thing ? 'TouristAttraction' : 'BlogPosting', '@id': url + '#main', name: item.title, description: item.excerpt, url };
     if (item.cover) schema.image = absoluteUrl(item.cover);

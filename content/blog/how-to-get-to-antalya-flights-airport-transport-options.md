@@ -80,7 +80,7 @@ Antalya has an efficient network of buses, trams, and minibuses that connect mos
 Taxis are widely available in Antalya and can take you almost anywhere in the city. Fares are reasonable, but it’s recommended to use the meter to avoid overpaying. Ride-sharing apps like BiTaksi and iTaksi are also popular, offering transparent pricing and convenience. These apps are often cheaper for longer trips and provide an easy way to pay without cash.
 
 **Car Rentals in the City**  
-If you plan to explore areas outside the city center, renting a car is very practical. With a car, you can visit Lara Beach, Düden Waterfalls, Termessos, and the ancient cities of Perge and Aspendos at your own pace. Driving gives flexibility, saves time, and makes it easier to explore Antalya’s surroundings comfortably, especially for families or groups who want to see more in a single day.
+If you plan to explore areas outside the city center, renting a car is very practical. With a car, you can visit Lara Beach, Düden Waterfalls, Termessos, and the ancient cities of Perge and Aspendos at your own pace. Driving gives flexibility, saves time, and makes it easier to explore Antalya’s surroundings comfortably, especially for families or groups who want to see more in a single day. See [what car hire costs in Antalya](/blog/car-hire-in-antalya/).
 
 ## Tips for Affordable Travel to Antalya
 

@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const {JSDOM}=require('jsdom');
-const matter=require('gray-matter');const records=kind=>fs.readdirSync(`content/${kind}`).filter(f=>f.endsWith('.md')).map(f=>matter(fs.readFileSync(`content/${kind}/${f}`,'utf8')).data);const hotels=records('hotels'),events=records('events');const {eventStatus}=require('../lib/events');const active=events.filter(e=>['current','upcoming'].includes(eventStatus(e,'2026-11-09'))).length;
+const matter=require('gray-matter');const records=kind=>fs.readdirSync(`content/${kind}`).filter(f=>f.endsWith('.md')).map(f=>matter(fs.readFileSync(`content/${kind}/${f}`,'utf8')).data);const hotels=records('hotels'),events=records('events');const {eventStatus}=require('../lib/events');
 const load=async(page,script,query='')=>{
  const dom=new JSDOM(fs.readFileSync(`_site/${page}/index.html`,'utf8'),{url:`https://travel-antalya.com/${page}/${query}`,runScripts:'outside-only'});
  if(script==='events'){const NativeDate=dom.window.Date;dom.window.Date=class extends NativeDate{constructor(...args){super(...(args.length?args:['2026-11-09T12:00:00Z']));}static now(){return Date.parse('2026-11-09T12:00:00Z');}};}
@@ -23,13 +23,25 @@ test('global search deep link, type, safe text and reset',async()=>{
  change(w,'#guide-query','<img src=x onerror=alert(1)>');assert.equal(visible(d,'[data-search-item]').length,0);assert.equal(d.querySelector('#search-empty').hidden,false);assert.equal(d.querySelector('#search-count img'),null);
  d.querySelector('form').reset();await new Promise(r=>setTimeout(r,5));assert.ok(visible(d,'[data-search-item]').length>60);dom.window.close();
 });
-test('event active, archive, awaiting, invalid range and reset',async()=>{
+test('events page shows only what is still to come, by month, and filters by date',async()=>{
  const dom=await load('events','events'),w=dom.window,d=w.document;
- assert.equal(visible(d,'[data-event]').length,active);
- change(w,'select[name=period]','archive');assert.equal(visible(d,'[data-event]').length,3);
- change(w,'select[name=period]','awaiting');assert.equal(visible(d,'[data-event]').length,3);
- d.querySelector('form').reset();await new Promise(r=>setTimeout(r,5));assert.equal(visible(d,'[data-event]').length,active);
- change(w,'input[name=from]','2030-05-01');assert.equal(visible(d,'[data-event]').length,0);assert.equal(d.querySelector('[data-event-empty]').hidden,false);dom.window.close();
+ const live=events.filter(e=>['current','upcoming'].includes(eventStatus(e))).length;
+ assert.equal(d.querySelectorAll('[data-event]').length,live);assert.equal(visible(d,'[data-event]').length,live);
+ for(const g of d.querySelectorAll('[data-event-group]'))assert.equal(g.hidden,false);
+ change(w,'input[name=from]','2030-05-01');assert.equal(visible(d,'[data-event]').length,0);assert.equal(d.querySelector('[data-event-empty]').hidden,false);assert.equal(visible(d,'[data-event-group]').length,0);
+ d.querySelector('form').reset();await new Promise(r=>setTimeout(r,5));assert.equal(visible(d,'[data-event]').length,live);dom.window.close();
+ const past=new JSDOM(fs.readFileSync('_site/events/past/index.html','utf8')).window.document;
+ assert.equal(past.querySelectorAll('.ev-plain li').length,events.filter(e=>eventStatus(e)==='archive').length);
+});
+test('category pages still filter by status',async()=>{
+ const dom=await load('events/category/concerts','events'),w=dom.window,d=w.document,concerts=events.filter(e=>e.category==='Concerts');
+ assert.equal(visible(d,'[data-event]').length,concerts.filter(e=>['current','upcoming'].includes(eventStatus(e,'2026-11-09'))).length);
+ change(w,'select[name=period]','awaiting');assert.equal(visible(d,'[data-event]').length,concerts.filter(e=>eventStatus(e,'2026-11-09')==='awaiting').length);
+ dom.window.close();
+});
+test('event search data only for checked dates still to come',()=>{
+ const {eventSchema}=require('../lib/event-list'),{todayInAntalya}=require('../js/events');
+ for(const e of events){const s=eventSchema(e,'https://travel-antalya.com/events/x/',null),ok=['current','upcoming'].includes(eventStatus(e));assert.equal(Boolean(s),ok,e.title);if(s){assert.match(s.startDate,/^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}:00\+03:00)?$/);assert.ok((s.endDate||s.startDate).slice(0,10)>=todayInAntalya());assert.ok(s.location.name);}}
 });
 test('mobile menu opens, closes repeatedly and escapes accessibly',()=>{
  const dom=new JSDOM(fs.readFileSync('_site/index.html','utf8'),{url:'https://travel-antalya.com/',runScripts:'outside-only'}),w=dom.window,d=w.document;
@@ -55,7 +67,7 @@ test('trade-fair filters preserve two date ranges and visible admission conditio
 });
 
 test('uncertain concert has matching directory and detail labels after browser initialization',async()=>{
- const dom=await load('events','events'),w=dom.window,d=w.document;
+ const dom=await load('events/category/concerts','events'),w=dom.window,d=w.document;
  const row=d.querySelector('[data-title="Kerimcan Durmaz"]');
  assert.equal(row.hidden,true);
  change(w,'select[name=period]','uncertain');

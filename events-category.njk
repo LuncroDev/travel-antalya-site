@@ -8,7 +8,7 @@ layout: base.njk
 eleventyExcludeFromCollections: true
 ---
 {% from 'ui.njk' import icon, pageHero %}
-{{ pageHero(editorialPhotos | photoById({'Concerts': 'side-theatre', 'Theatre': 'aspendos-theatre', 'Festivals': 'kaleici-marina', 'Sports': 'konyaalti-coast', 'Family': 'upper-duden-park', 'Cultural': 'aspendos-entrance'}[cat.name] or 'perge-theatre'), 'Antalya events', cat.name + ' in Antalya', cat.events.length + ' listings', [{label: 'Events', href: '/events/'}, {label: cat.name}]) }}
+{{ pageHero(editorialPhotos | photoById({'Concerts': 'side-theatre', 'Theatre': 'aspendos-theatre', 'Festivals': 'kaleici-marina', 'Sports': 'konyaalti-coast', 'Family': 'upper-duden-park', 'Culture': 'aspendos-entrance'}[cat.name] or 'perge-theatre'), 'Antalya events', cat.name + ' in Antalya', cat.events.length + ' listings', [{label: 'Events', href: '/events/'}, {label: cat.name}]) }}
 <section class="directory" aria-label="{{ cat.name }} events">
   <div class="container">
     {% set eventItems = cat.events %}{% set showCategory = false %}

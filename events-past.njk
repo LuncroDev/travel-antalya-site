@@ -1,0 +1,16 @@
+---
+layout: base.njk
+pageTitle: "Past Events in Antalya"
+pageDescription: "Concerts, shows, festivals and fairs that have already taken place in Antalya, newest first. For what is coming up, see our events page."
+permalink: "/events/past/index.html"
+eleventyExcludeFromCollections: true
+noindex: true
+---
+{% from 'ui.njk' import icon, pageHero %}
+{% set past = collections.events | pastEvents %}
+{{ pageHero(editorialPhotos | photoById('side-theatre'), 'Events', 'Past events in Antalya', past.length + ' past editions', [{label: 'Events', href: '/events/'}, {label: 'Past events'}]) }}
+<section class="directory"><div class="container">
+  <p style="max-width:62ch">Yearly events often return at the same time of year, but a past date never confirms the next one.</p>
+  <ul class="ev-plain">{% for e in past %}<li><span class="ev-when">{{ e.data | eventDateLabel }}</span><span class="ev-what"><a href="/events/{{ e.data.slug or (e.data.title | slugify) }}/">{{ e.data.title }}</a><small>{{ e.data.category }} · {{ e.data.venue }}</small></span></li>{% endfor %}</ul>
+  <p style="margin-top:28px"><a class="btn btn-outline" href="/events/">Upcoming events</a></p>
+</div></section>

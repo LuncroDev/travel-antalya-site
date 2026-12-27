@@ -1,29 +1,80 @@
 ---
 layout: base.njk
-pageTitle: "What’s On in Antalya: Events, Concerts and Festivals"
-pageDescription: "Find Antalya concerts, festivals, sports and trade fairs with verified dates, entry conditions, source links and working travel-date filters."
+pageTitle: "Events in Antalya 2027: Concerts, Festivals & Big Dates"
+pageDescription: "What's on in Antalya in 2027: concerts, ballet, golf, the Runtalya marathon and festivals, month by month, with checked dates and links to tickets."
 pageUrl: "/events/"
 ogImage: "/images/editorial/aspendos-entrance.jpg"
 permalink: "/events/index.html"
 eleventyExcludeFromCollections: true
+hub_faq: eventsHub
+hub_name: Events in Antalya
 ---
-{% from 'ui.njk' import icon, pageHero %}
-{{ pageHero(editorialPhotos | photoById('aspendos-entrance'), 'Events', 'What’s on in Antalya', 'Concerts, festivals & trade fairs', [{label: 'Events'}]) }}
+{% from 'ui.njk' import icon, pageHero %}{% from 'event-card.njk' import eventCard, eventLine %}
+{{ pageHero(editorialPhotos | photoById('aspendos-entrance'), 'Events', 'Events in Antalya', 'Concerts, festivals and big dates in 2027', [{label: 'Events'}]) }}
 
 <section class="section-tight" aria-labelledby="cat-title" style="padding-top:0">
   <div class="container">
     <h2 id="cat-title" class="sr-only">Browse by category</h2>
     <nav class="quick-nav" aria-label="Event categories">
-      {% for cat in collections.eventCategories | take(6) %}<a href="/events/category/{{ cat.name | slugify }}/">{{ icon({'Concerts': 'music', 'Theatre': 'ticket', 'Comedy': 'sparkle', 'Festivals': 'star', 'Family': 'family', 'Sports': 'golf', 'Cultural': 'landmark', 'Conferences': 'users', 'Trade fairs': 'users', 'Nightlife': 'music', 'Ballet & music': 'music'}[cat.name] or 'calendar') }}<span>{{ cat.name }}</span></a>{% endfor %}
+      {% for name, ic in {'Concerts': 'music', 'Ballet & music': 'ticket', 'Festivals': 'star', 'Sports': 'golf', 'Culture': 'landmark', 'Nightlife': 'sparkle'} %}<a href="/events/category/{{ name | slugify }}/">{{ icon(ic) }}<span>{{ name }}</span></a>{% endfor %}
     </nav>
   </div>
 </section>
 
-<section class="directory" aria-labelledby="ev-title">
+<section class="directory" aria-labelledby="ev-title" data-event-directory>
   <div class="container">
-    <div class="section-head"><div><p class="eyebrow">Plan around something memorable</p><h2 id="ev-title">Upcoming events</h2></div></div>
-    {% set eventItems = collections.events %}{% set showCategory = true %}
-    {% include 'event-grid.njk' %}
-    <p class="source-note" style="margin-top:28px">Dates are checked against the organiser or ticket page and shown in Antalya time. Schedules change — confirm with the organiser before you travel. Official calendars: <a href="https://www.antalya.bel.tr/tr/etkinlikler" target="_blank" rel="noopener noreferrer">Municipality</a> · <a href="https://www.operabale.gov.tr/" target="_blank" rel="noopener noreferrer">State Opera &amp; Ballet</a> · <a href="https://antalyaff.com/tr" target="_blank" rel="noopener noreferrer">Golden Orange Film Festival</a>.</p>
+    <div class="section-head"><div><p class="eyebrow">Plan around something memorable</p><h2 id="ev-title">Upcoming events</h2></div><a class="btn btn-sm" href="#big-dates">Big dates in 2027</a></div>
+    <form data-event-filters class="toolbar" hidden aria-label="Filter events">
+      <input type="hidden" name="period" value="active">
+      <div class="search-pill">{{ icon('search') }}<label class="sr-only" for="ev-q">Search events</label><input id="ev-q" type="search" name="query" placeholder="Event, venue or category" autocomplete="off"></div>
+      <div class="filter-row">
+        <label for="ev-cat">Category</label><select id="ev-cat" name="category" class="select-pill"><option value="">All categories</option>{% for cat in collections.eventCategories %}<option value="{{ cat.name | escape }}">{{ cat.name }}</option>{% endfor %}</select>
+        <label for="ev-from">From</label><input id="ev-from" type="date" name="from">
+        <label for="ev-to">Until</label><input id="ev-to" type="date" name="to">
+        <button type="reset" class="btn btn-sm btn-outline">Reset filters</button>
+      </div>
+    </form>
+    <p data-event-count role="status" aria-live="polite"></p>
+
+    {% for m in collections.events | eventsByMonth('visitor') %}
+    <section class="ev-month" data-event-group aria-labelledby="m-{{ m.id }}">
+      <h3 id="m-{{ m.id }}">{{ m.label }}</h3>
+      <div class="card-grid">{% for e in m.items %}{{ eventCard(e, editorialPhotos) }}{% endfor %}</div>
+    </section>
+    {% endfor %}
+
+    <section class="ev-month" data-event-group aria-labelledby="ev-turkish">
+      <h3 id="ev-turkish">Plays, stand-up and children’s shows in Turkish</h3>
+      <p class="muted" style="max-width:62ch">Good evenings out if you speak the language.</p>
+      {% for m in collections.events | eventsByMonth('turkish') %}
+      <details class="ev-list" data-event-group{% if loop.first %} open{% endif %}><summary>{{ m.label }}</summary><ul>{% for e in m.items %}{{ eventLine(e) }}{% endfor %}</ul></details>
+      {% endfor %}
+    </section>
+
+    <div data-event-empty hidden class="empty-state"><h2>No confirmed events match</h2><p>Try other dates or another category. We never invent dates to fill the calendar.</p><a class="btn btn-outline" href="https://www.antalya.bel.tr/tr/etkinlikler" target="_blank" rel="noopener noreferrer">Municipal events calendar</a></div>
+
+    {% set open = collections.events | openEvents %}{% if open.length %}
+    <details class="ev-list"><summary>Dates not confirmed yet</summary><ul>{% for e in open %}<li><span class="ev-when">{{ e.data | eventStatus | eventStatusLabel }}</span><span class="ev-what"><a href="/events/{{ e.data.slug or (e.data.title | slugify) }}/">{{ e.data.title }}</a><small>{{ e.data.category }} · {{ e.data.venue }}</small></span></li>{% endfor %}</ul></details>
+    {% endif %}
+    <p style="margin-top:28px"><a class="text-link" href="/events/past/">See past events {{ icon('arrow-right') }}</a></p>
   </div>
 </section>
+
+<section class="section section-sand" id="big-dates" aria-labelledby="big-title">
+  <div class="container prose" style="max-width:var(--container,1200px)">
+    <h2 id="big-title">Big dates in Antalya in 2027</h2>
+    <table class="stack-table">
+      <thead><tr><th scope="col">Event</th><th scope="col">When</th><th scope="col">Where</th><th scope="col">Good to know</th></tr></thead>
+      <tbody>{% for x in eventsHub.big %}<tr><th scope="row">{% if x.href %}<a href="{{ x.href }}">{{ x.what }}</a>{% else %}{{ x.what }}{% endif %}</th><td data-label="When">{{ x.when }}</td><td data-label="Where">{{ x.where }}</td><td data-label="Good to know">{{ x.note }}</td></tr>{% endfor %}</tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="ev-faq">
+  <div class="container" style="max-width:900px">
+    <h2 id="ev-faq">Questions about events in Antalya</h2>
+    <div class="faq-list">{% for f in eventsHub.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}</div>
+    <p class="source-note" style="margin-top:28px">Dates are checked against the organiser or ticket page and shown in Antalya time. Confirm with the organiser before you travel. Official calendars: <a href="https://www.antalya.bel.tr/tr/etkinlikler" target="_blank" rel="noopener noreferrer">Municipality</a>, <a href="https://www.operabale.gov.tr/" target="_blank" rel="noopener noreferrer">State Opera &amp; Ballet</a>, <a href="https://antalyaff.com/tr" target="_blank" rel="noopener noreferrer">Golden Orange Film Festival</a>.</p>
+  </div>
+</section>
+<script src="/js/events.js" defer></script>

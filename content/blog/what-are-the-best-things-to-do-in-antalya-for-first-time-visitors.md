@@ -135,7 +135,7 @@ Spring and autumn are generally preferred by travelers who want a combination of
 
 ## Safety Tips for First-Time Visitors
 
-Antalya is considered a safe city for tourists, but taking a few basic precautions can make your visit even more enjoyable:
+Antalya is safe for most visitors. The official advice and the real risks are in our [safety guide](/blog/is-antalya-safe-for-tourists-what-travelers-should-know/). A few basics:
 
 **Keep personal belongings secure:** Always watch your bags, wallets, and valuables, especially in crowded areas like markets and public transport.
 
