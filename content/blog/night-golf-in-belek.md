@@ -5,14 +5,14 @@ date: 2026-11-10T11:00:00+03:00
 date_display: "November 10, 2026"
 category: "Golf"
 seo_title: "Night Golf in Belek: Floodlit Courses, Times, Booking"
-seo_description: "Night golf in Belek: Carya lights all 18 holes, Montgomerie Maxx Royal holes 10–18, plus National and Cullinan Links, with start times and how to book."
-excerpt: "Night golf in Belek: which courses have floodlights (Carya, Montgomerie Maxx Royal, National, Cullinan Links), what each club sells and how to book."
+seo_description: "Night golf in Belek: Carya lights all 18 holes, Montgomerie Maxx Royal holes 10–18, plus National, Gloria and Cullinan Links, with times and booking."
+excerpt: "Night golf in Belek: which courses have floodlights (Carya, Montgomerie Maxx Royal, National, Gloria, Cullinan Links), what each club sells and how to book."
 photo_id: "regnum-carya-golf-2022"
 featured: false
 last_checked: "2026-11-10"
 source_urls: ["https://caryagolf.com/en/about-carya","https://www.caryagolf.com/en/golf/floodlight/","https://www.caryagolf.com/en/golf/green-fees/","https://www.caryagolf.com/en/course/score-card/","https://www.caryagolf.com/en/club/driving-range/","https://www.caryagolf.com/en/contact/","https://www.montgomeriemaxxroyal.com/","https://www.montgomeriemaxxroyal.com/golf-club","https://www.montgomeriemaxxroyal.com/contact-us","https://www.maxxroyal.com/maxx-royal-belek/golf","https://nationalturkey.com/experience-national-golf-at-night/","https://nationalturkey.com/services/","https://www.cullinanlinksgolfclub.com/greenfee","https://www.cullinanlinksgolfclub.com/reservation","https://www.cullinanlinksgolfclub.com/courses/holes-information/termessos-course","https://www.cullinanhotels.com/experiences/golf","https://goturkiye.com/golf/carya-golf-club-and-resort"]
 ---
-Night golf in Belek is not a gimmick. Four clubs on this stretch of coast sell rounds under floodlights, from a lit back nine to a full 18 holes. In summer that means you can play after the heat of the day has gone; in winter it stretches a short afternoon into a full round. This guide explains which courses are lit, what each club actually sells, and what to ask before you book. All details come from the clubs' own websites, checked on 10 November 2026.
+Night golf in Belek is not a gimmick. Five clubs on this stretch of coast sell rounds under floodlights, from a lit back nine to a full 18 holes. In summer that means you can play after the heat of the day has gone; in winter it stretches a short afternoon into a full round. This guide explains which courses are lit, what each club actually sells, and what to ask before you book. All details come from the clubs' own websites, checked on 10 November 2026. We added Gloria in December, from its winter golf offer.
 
 If you are still planning the trip itself, start with our guide to the [Belek golf season](/blog/belek-golf-season-when-to-play/). New to the game? Read [Belek golf for beginners](/blog/belek-golf-for-beginners/) first, because floodlit rounds follow the same handicap rules as daytime ones.
 
@@ -23,9 +23,10 @@ If you are still planning the trip itself, start with our guide to the [Belek go
 | **Carya** | All 18 holes | 18 holes and 9 holes | Men 36, ladies 36 |
 | **Montgomerie Maxx Royal** | Holes 10–18 | Not shown on the pages we opened | See our club profile |
 | **National** | Lighting extended to the last four holes | 9 holes | Men 36, ladies 36 |
+| **Gloria** | Nine holes | 9 holes, for eight or more players | Men 36, ladies 40 |
 | **Cullinan Links** | "Night-lights" (holes not specified) | 18 holes and 9 holes | Men 36, ladies 44 |
 
-We also looked at the official pages of Gloria, Sueno, Antalya Golf Club, Lykia Links, Cornelia and Robinson Nobilis, and found no mention of floodlit golf. Kaya Palazzo's golf pages would not load. If a club you like is missing, ask it directly.
+We also looked at the official pages of Sueno, Antalya Golf Club, Lykia Links, Cornelia and Robinson Nobilis, and found no mention of floodlit golf. Kaya Palazzo's golf pages would not load. If a club you like is missing, ask it directly.
 
 ## Carya: the full 18 under lights
 
@@ -69,7 +70,11 @@ National's rules apply at night too: a valid handicap certificate is required (m
 
 Cullinan's hotel site says the club was redesigned with 36 holes and "night-lights" by European Golf Design. Its green-fee page lists **"18 Holes Floodlight"** and **"9 Holes Floodlight"** rates in every period from September 2026 to March 2028.
 
-The catch is the group size: Cullinan says **a minimum of eight golfers** is required for a floodlight reservation, and they must check in at the club an hour beforehand. Sharing a buggy is mandatory on all rounds, and the published handicap limits are 36 for men and 44 for ladies, the most generous of the four clubs. The club's course pages list a third 18-hole layout, Termessos, alongside Aspendos and Olympos, but none of the pages we opened says which holes are lit. Our [Cullinan Links profile](/golf/cullinan-links-golf-club/) covers the courses, and [Cullinan Belek](/hotels/cullinan-belek/) is the resort associated with the club.
+The catch is the group size: Cullinan says **a minimum of eight golfers** is required for a floodlight reservation, and they must check in at the club an hour beforehand. Sharing a buggy is mandatory on all rounds, and the published handicap limits are 36 for men and 44 for ladies, the most generous of these clubs. The club's course pages list a third 18-hole layout, Termessos, alongside Aspendos and Olympos, but none of the pages we opened says which holes are lit. Our [Cullinan Links profile](/golf/cullinan-links-golf-club/) covers the courses, and [Cullinan Belek](/hotels/cullinan-belek/) is the resort associated with the club.
+
+## Gloria: a floodlit nine for groups
+
+Gloria's Golf in Winter offer lists night golf on nine floodlit holes after 18:00. It takes at least eight players and costs €100 a person per round. The offer is for hotel guests who stay 14 nights or more at Gloria Verde or Gloria Serenity, so ask the club whether golfers from other hotels can join, and which nine holes are lit. The full offer is in our guide to [golf packages in Belek](/blog/belek-golf-packages-winter-2026-27/), and the courses are in our [Gloria Golf Club profile](/golf/gloria-golf-club/).
 
 ## When night golf makes sense
 
@@ -100,7 +105,7 @@ Staying close to the course matters more when you finish after dark. Browse all 
 
 ### Can you play golf at night in Belek?
 
-Yes. Carya sells floodlit rounds over all 18 holes, Montgomerie Maxx Royal lights its back nine, National sells a floodlit nine-hole round, and Cullinan Links sells floodlit 9- and 18-hole rounds for groups of at least eight.
+Yes. Carya sells floodlit rounds over all 18 holes, Montgomerie Maxx Royal lights its back nine, National sells a floodlit nine-hole round, and Cullinan Links sells floodlit 9- and 18-hole rounds for groups of at least eight. Gloria offers a floodlit nine for groups of eight or more.
 
 ### Which Belek golf course is fully floodlit?
 
@@ -108,8 +113,8 @@ Carya says all 18 of its holes are floodlit, and calls itself the first course i
 
 ### What time does night golf start in Belek?
 
-It depends on the month. Carya publishes floodlighting start times from 14:15 in December to 16:30 from May to August. The other clubs do not publish times, so confirm when you book.
+It depends on the month. Carya publishes floodlighting start times from 14:15 in December to 16:30 from May to August. Gloria starts after 18:00. The other clubs do not publish times, so confirm when you book.
 
 ### Do I need a handicap certificate for night golf?
 
-Yes, the same rules apply as for daytime rounds. Carya and National set a maximum of 36 for men and women; Cullinan allows 36 for men and 44 for ladies.
+Yes, the same rules apply as for daytime rounds. Carya and National set a maximum of 36 for men and women; Gloria allows 36 for men and 40 for ladies, Cullinan 36 and 44.
