@@ -108,7 +108,7 @@ We couldn't open the distance tables of KGM, the Highways Directorate, today, so
 - **FlixBus:** 348 miles (about 560 km) by coach to Nevşehir, and about 358 miles (about 575 km) to Göreme.
 - **Kayseri culture directorate:** Antalya is 607 km from Kayseri.
 
-The coach's fastest run is 7 hours 40 minutes, so plan a full day at the wheel. Use a navigation app, leave early and check the weather and road conditions in winter. A car pays off once you arrive, as the sights are spread across several towns. Turkish Museums lists a car park at the Open-Air Museum.
+The coach's fastest run is 7 hours 40 minutes, so plan a full day at the wheel. Use a navigation app, leave early and check the weather and road conditions in winter. A car pays off once you arrive, as the sights are spread across several towns. Turkish Museums lists a car park at the Open-Air Museum. Which month suits both the beach and the balloons is in [best time to visit Turkey](/blog/best-time-to-visit-turkey/).
 
 There's a middle way: fly to Nevşehir and hire a car from one of the four firms DHMİ lists. If you'd like a mountain drive that fits into one day, our [Sagalassos day trip](/blog/sagalassos-day-trip-from-antalya/) takes you inland to the ruins above Ağlasun.
 

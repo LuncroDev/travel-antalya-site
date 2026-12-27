@@ -14,7 +14,7 @@ source_urls: ["https://www.caryagolf.com/en/golf/green-fees/","https://agc.com.t
 ---
 Belek green fees drop sharply in winter, but we could read current prices for only four of the eleven clubs in our directory. We opened every club's official site on 12 November 2026 and noted the 2026–27 winter rates at Carya, Cullinan Links, National and Cornelia. For the rest, we say what each club does publish. All prices below are **published rack rates checked 12 November 2026; confirm when you book**, because every club reserves the right to change them without notice.
 
-This guide is about the money. For the weather, maintenance dates and the shape of the golf year, read our [Belek golf season guide](/blog/belek-golf-season-when-to-play/). For floodlit rounds, see [night golf in Belek](/blog/night-golf-in-belek/).
+This guide is about the money. For the weather, maintenance dates and the shape of the golf year, read our [Belek golf season guide](/blog/belek-golf-season-when-to-play/). For floodlit rounds, see [night golf in Belek](/blog/night-golf-in-belek/). For the whole trip, start with [golf holidays in Turkey](/blog/golf-holidays-in-turkey/).
 
 ## Belek green fees at a glance: winter 2026–27
 

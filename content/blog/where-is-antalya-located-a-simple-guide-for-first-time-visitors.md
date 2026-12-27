@@ -81,7 +81,7 @@ Antalya is in Asia. Türkiye spans two continents, but only a small corner aroun
 - **Antalya Province.** The wider administrative area, with a long coastline from the border with Muğla in the west to Gazipaşa in the east. Its districts include [Kemer](/destinations/kemer/), [Serik](/destinations/serik/) (which includes Belek), [Manavgat](/destinations/manavgat/) (which includes Side), [Alanya](/destinations/alanya/) and [Kaş](/destinations/kas/). See all of them on our [destinations](/destinations/) page.
 - **The Turkish Riviera.** A holiday name for this coast. The resorts around the Gulf of Antalya are often sold under it, so a "Riviera" package may put you in Belek, Side or Kemer rather than in the city.
 
-When an offer says "Antalya", check the exact town. Belek is about 30 km east of the city, while Kaş is about three hours' drive west.
+When an offer says "Antalya", check the exact town. Belek is about 30 km east of the city, while Kaş is about three hours' drive west. Flying in? Here are [flight times from 40 cities](/blog/how-long-is-the-flight-to-antalya/).
 
 ## How far is Antalya from other places?
 

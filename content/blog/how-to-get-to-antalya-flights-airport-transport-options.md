@@ -22,7 +22,7 @@ source_doc: >-
 {% raw %}
 Antalya is one of Turkey’s most popular travel destinations, attracting millions of visitors each year with its turquoise beaches, historic landmarks, and pleasant Mediterranean climate. For travelers planning a visit, one of the first questions is often [**how to get to Antalya**](https://travel-antalya.com/). Fortunately, the city is very accessible, with excellent connections by air, road, and sea from both domestic and international locations. Antalya’s well-developed transportation network makes traveling to and around the city convenient and comfortable for all types of visitors. In this guide, we will explore all the main transportation options for reaching and moving around Antalya. This includes detailed information on flights and Antalya Airport, public transport such as buses and trams, taxis, and car rental services. By the end, you will have a clear understanding of how to reach Antalya efficiently and enjoy a smooth, hassle-free travel experience while exploring the city and its surroundings.
 
-To see Antalya on the map first, with road distances from Istanbul, Ankara and the resorts, read [where is Antalya](/blog/where-is-antalya-located-a-simple-guide-for-first-time-visitors/).
+To see Antalya on the map first, with road distances from Istanbul, Ankara and the resorts, read [where is Antalya](/blog/where-is-antalya-located-a-simple-guide-for-first-time-visitors/). For flight times from 40 cities, see [how long is the flight to Antalya](/blog/how-long-is-the-flight-to-antalya/).
 
 ## Arriving in Antalya by Air
 

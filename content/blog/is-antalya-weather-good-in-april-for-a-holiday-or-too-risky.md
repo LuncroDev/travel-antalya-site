@@ -32,7 +32,7 @@ photo_id: "kursunlu-waterfall"
 {% raw %}
 **April in Antalya is warm, bright and not yet hot.** The average high is 21.4°C (71°F) and there are nearly 8 hours of sun a day. Evenings drop to about 11°C (52°F), and it rains on about 6 days. The one thing that isn't ready is the sea, which averages 18°C (65°F). For ruins, walking and long lunches outside it is hard to beat.
 
-The numbers are from Turkey's weather service (MGM), Antalya station, 1930–2025. Compare every month in [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/), or see [March](/blog/antalya-weather-in-march-can-you-enjoy-the-city-yet/) and [May](/blog/is-may-one-of-the-best-months-for-antalya-weather/).
+The numbers are from Turkey's weather service (MGM), Antalya station, 1930–2025. Compare every month in [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/), or see [March](/blog/antalya-weather-in-march-can-you-enjoy-the-city-yet/) and [May](/blog/is-may-one-of-the-best-months-for-antalya-weather/). For Bodrum, Fethiye, Istanbul and Cappadocia in the same month, see [Turkey weather in April](/blog/turkey-weather-in-april/).
 
 ## April weather in Antalya at a glance
 

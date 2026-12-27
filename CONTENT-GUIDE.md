@@ -49,7 +49,7 @@ These 17 posts are long, vague and unchecked, but they stand on the searches wit
 | a-brief-history-of-antalya-from-ancient-times-to-today | antalya history, history of antalya |
 | is-antalya-good-for-families-things-to-do-in-antalya-with-kids | things to do in antalya with kids |
 | what-food-is-antalya-known-for-local-dishes-to-try | antalya food, what to eat in antalya |
-| how-to-get-to-antalya-flights-airport-transport-options | how to get to antalya, flight time to antalya |
+| how-to-get-to-antalya-flights-airport-transport-options | how to get to antalya (flight times have their own post, link it) |
 | what-country-is-antalya-in-and-why-its-so-popular | what country is antalya in |
 | is-antalya-in-europe-or-asia-geography-explained | is antalya in europe or asia |
 | is-antalya-worth-visiting-honest-pros-cons-for-travelers | is antalya worth visiting |
@@ -74,6 +74,10 @@ How a rewrite looks. Models: `is-antalya-safe-for-tourists-what-travelers-should
 
 Only these for now, one at a time. Volumes are searches a month in the UK, Germany or Russia (Semrush, 27 December 2026; KD = difficulty).
 
+- Turkey plug type: do you need an adapter in Antalya? (turkey plug type 2,900 + plug socket 1,000 + adapter 480, KD 20–24)
+- eSIM or SIM card in Turkey (esim turkey 5,400 + turkey esim 2,900, KD 20–31). Türkiye has blocked some eSIM shops, so check on official and provider pages what works today
+- Uber and taxis in Antalya (uber turkey 390, uber antalya 90)
+- Can you drink tap water in Turkey? (260, KD 8)
 - All-inclusive hotels in Antalya compared: how to choose by area and budget (1,600)
 - Antalya excursions: which day trips are worth it, with prices (720)
 - German: Privattransfer vom Flughafen Antalya, Preise nach Ort (2,400), under `/de/`
@@ -83,7 +87,13 @@ Only these for now, one at a time. Volumes are searches a month in the UK, Germa
 - Russian: Пляжи Анталии from `_data/beaches.js` (390 + 390, KD 20–22)
 - Russian month pages, October first (880, KD 23), then April, March and November (390 each). Copy the German ones: `weather-month.njk`, `_data/weatherMonthsDe.js`
 
-Done on 27 December 2026: the twelve German month pages `/de/wetter-antalya-<monat>/` (about 13,000 searches a month together), sea temperature in
+Done on 27 December 2026, all in `content/blog/`: "Turkey weather in <month>" for twelve months (43,000 a month together, October alone 9,900), best time
+to visit Turkey (2,900), time difference UK and Turkey (10,000), Turkish currency (22,000), how much spending money (1,200), how long is the flight
+(4,500), golf holidays in Turkey (1,500). They feed the tools: month picker, time page, trip cost and handicap finder. The tables in the month posts come from
+`_data/turkeyNormals.json` (official averages 1991–2020 for 16 places), and a test compares them. When you update one of these posts, keep its links to the tool.
+Write the exchange rate with its date (tcmb.gov.tr/kurlar/today.xml).
+
+Also done that day: the twelve German month pages `/de/wetter-antalya-<monat>/` (about 13,000 searches a month together), sea temperature in
 German and Russian, distances in Russian (`_data/infoPages.js`). Do not write these topics again.
 
 ## 2. Hard rules (AdSense + honesty)

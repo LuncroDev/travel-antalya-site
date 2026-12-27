@@ -31,7 +31,7 @@ photo_id: commons-cable-car-antalya
 {% raw %}
 **September is summer in Antalya with the edge taken off.** Days average 31.2°C (88°F), nights just under 20°C (67°F), and the sea holds 27°C (81°F), warmer than in July. Rain is rare and the sun shines for almost 10 hours a day. As schools go back, the beaches empty out a little more each week.
 
-We use Turkey's weather service (MGM) averages for Antalya, 1930–2025. See the whole year in [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/), or compare [August](/blog/antalya-weather-in-august-can-you-still-enjoy-outdoor-activities/) and [October](/blog/antalya-weather-in-october-summer-feel-or-start-of-autumn/).
+We use Turkey's weather service (MGM) averages for Antalya, 1930–2025. See the whole year in [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/), or compare [August](/blog/antalya-weather-in-august-can-you-still-enjoy-outdoor-activities/) and [October](/blog/antalya-weather-in-october-summer-feel-or-start-of-autumn/). For Bodrum, Fethiye, Istanbul and Cappadocia in the same month, see [Turkey weather in September](/blog/turkey-weather-in-september/).
 
 ## September weather in Antalya at a glance
 

@@ -29,6 +29,12 @@ test('airport guide covers every stay area with times from the road graph', () =
   assert.equal(a[0].taxiText, 'about 700 TL'); assert.match(a[3].taxiText, /^about 1,750 to 2,450 TL$/);
   assert.equal(toolFor('antalya-tram-guide').href, '/airport-to-hotel/');
   assert.match(toolFor('gazipasa-alanya-airport-guide').href, /distances/);
+  // Articles written for a tool lead to that tool.
+  const to = slug => toolFor(slug).href;
+  assert.equal(to('time-difference-uk-turkey'), '/time-in-antalya/'); assert.equal(to('golf-holidays-in-turkey'), '/golf/'); assert.equal(to('how-long-is-the-flight-to-antalya'), '/airport-to-hotel/');
+  for (const s of ['turkish-currency-lira-euros-cards', 'how-much-spending-money-for-turkey']) assert.match(to(s), /#tc-title$/);
+  for (const m of require('../_data/weatherCluster').turkey.months) { assert.match(to(m.slug), /#mp-title$/); assert.ok(fs.existsSync(`content/blog/${m.slug}.md`), m.slug); }
+  assert.match(toolFor('antalya-airport-to-belek-golf-courses').href, /distances/);
 });
 test('accessible guide only shows ticks it can name', () => {
   const g = guides.accessible;

@@ -34,7 +34,7 @@ inline_photos:
 {% raw %}
 **March is when spring reaches Antalya.** The average high climbs to 18°C (64°F), sunshine to almost 7 hours a day, and the rain eases to about 9 days. Nights are still cool at 8°C (47°F) and the sea, at about 17°C, has not started to warm. It is one of the best months for walking and ruins, and too early for a beach holiday.
 
-All averages come from Turkey's weather service (MGM), whose Antalya record goes back to 1930. For other months, use our [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) guide, or go straight to [February](/blog/what-is-antalya-weather-really-like-in-february/) or [April](/blog/is-antalya-weather-good-in-april-for-a-holiday-or-too-risky/).
+All averages come from Turkey's weather service (MGM), whose Antalya record goes back to 1930. For other months, use our [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) guide, or go straight to [February](/blog/what-is-antalya-weather-really-like-in-february/) or [April](/blog/is-antalya-weather-good-in-april-for-a-holiday-or-too-risky/). For Bodrum, Fethiye, Istanbul and Cappadocia in the same month, see [Turkey weather in March](/blog/turkey-weather-in-march/).
 
 ## March weather in Antalya at a glance
 

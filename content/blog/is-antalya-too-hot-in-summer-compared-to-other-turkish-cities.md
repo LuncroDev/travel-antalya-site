@@ -33,7 +33,7 @@ faq:
   a: "On the shore, yes, especially in the evening. It feels stickier than inland Türkiye, where the air is dry."
 ---
 {% raw %}
-**Antalya is hot in July and August: the average high is 34°C, and nights stay around 23°C.** Heat waves go above 40°C. For a beach holiday with a pool, shade and air conditioning, most people cope well. For walking around ruins at noon, it is too hot.
+**Antalya is hot in July and August: the average high is 34°C, and nights stay around 23°C.** Heat waves go above 40°C. For a beach holiday with a pool, shade and air conditioning, most people cope well. For walking around ruins at noon, it is too hot. Sixteen places compared: [Turkey in July](/blog/turkey-weather-in-july/) and [in August](/blog/turkey-weather-in-august/).
 
 ## How Antalya compares with other cities in Türkiye
 

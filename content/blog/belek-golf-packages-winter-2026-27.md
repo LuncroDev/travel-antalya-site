@@ -16,7 +16,7 @@ source_urls: ["https://www.corneliaresort.com/EN/Cornelia-Golf-Club/cornelia-dia
 ---
 Belek golf packages come in three shapes this winter: a fixed week with a set number of rounds, a long stay with free golf most days, and group deals where one golfer stays free. On 5 December 2026 we opened the package, offer and price pages of more than a dozen Belek hotels and golf clubs. Only four resort groups publish a winter stay-and-play deal with real terms, and only two of those print prices. Here is what each includes, what it leaves out, and where the pages contradict themselves.
 
-Prices are in euros, as published on the hotels' and clubs' own pages; tour operators may sell on different terms. For single rounds, see [Belek green fees for winter 2026–27](/blog/belek-green-fees-winter-2026-27/); for the resorts, [Belek golf hotels compared](/blog/belek-golf-hotels/).
+Prices are in euros, as published on the hotels' and clubs' own pages; tour operators may sell on different terms. For single rounds, see [Belek green fees for winter 2026–27](/blog/belek-green-fees-winter-2026-27/); for the resorts, [Belek golf hotels compared](/blog/belek-golf-hotels/). New to Belek? Start with [golf holidays in Turkey](/blog/golf-holidays-in-turkey/).
 
 ## Belek golf packages at a glance
 

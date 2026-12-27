@@ -45,7 +45,7 @@ Prices for a small car, per day, before fuel and extras. We read them on 25 Dece
 | July and August | €34–49 |
 | September and October | €29–41 |
 
-**The deposit is €300 to €400**, blocked on a credit card in the driver's name. Ask whether a debit card works, because many firms refuse it. Cars with zero excess cost more a day but spare you an argument about a scratch.
+**The deposit is €300 to €400**, blocked on a credit card in the driver's name. Ask whether a debit card works, because many firms refuse it. Cars with zero excess cost more a day but spare you an argument about a scratch. The [trip cost tool](/blog/is-antalya-expensive-for-tourists-cost-of-travel-explained/#tc-title) adds a car to your other costs.
 
 ## Do you need a car?
 

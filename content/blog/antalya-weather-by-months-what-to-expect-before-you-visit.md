@@ -15,7 +15,7 @@ source_urls: ["https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik
 ---
 Antalya weather follows a simple Mediterranean pattern: long, hot, almost rainless summers and mild, wet winters. The city gets over 11 hours of sunshine a day in July and still around 5 in January. What changes most through the year is rain, sea temperature and heat, and those decide whether a month suits a beach holiday, a ruins-and-old-town trip or a quiet winter break.
 
-This guide gives Antalya's weather month by month, using the official climate statistics of the Turkish State Meteorological Service (MGM) for the Antalya station, plus MGM's average sea temperatures for Turkey's Mediterranean coast. Each month links to our longer guide for that month. If you want today's temperature instead, see [Antalya weather today](/blog/current-antalya-weather-in-turkey/).
+This guide gives Antalya's weather month by month, using the official climate statistics of the Turkish State Meteorological Service (MGM) for the Antalya station, plus MGM's average sea temperatures for Turkey's Mediterranean coast. Each month links to our longer guide for that month. If you want today's temperature instead, see [Antalya weather today](/blog/current-antalya-weather-in-turkey/). For the rest of the country, see the [best time to visit Turkey](/blog/best-time-to-visit-turkey/).
 
 ## Antalya weather at a glance
 

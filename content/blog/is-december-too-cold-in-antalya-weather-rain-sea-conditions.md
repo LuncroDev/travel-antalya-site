@@ -32,7 +32,7 @@ photo_id: kas-harbour
 {% raw %}
 **December is mild but wet in Antalya.** Days average 16.7°C (62°F) and nights 7.7°C (46°F). It is the rainiest month of the year, with about 251 mm over 12 days, yet between the storms you often get bright, still days when people sit outside. The sea, at 18.5°C (65°F), is warmer than the air.
 
-All climate figures come from Turkey's weather service (MGM), Antalya station, 1930–2025. For planning the whole winter see [Antalya in winter](/blog/antalya-in-winter/), the [month-by-month guide](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/), or the months either side: [November](/blog/is-antalya-weather-pleasant-in-november-or-already-winter/) and [January](/blog/is-january-a-bad-time-to-visit-antalya-weather-explained-honestly/).
+All climate figures come from Turkey's weather service (MGM), Antalya station, 1930–2025. For planning the whole winter see [Antalya in winter](/blog/antalya-in-winter/), the [month-by-month guide](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/), or the months either side: [November](/blog/is-antalya-weather-pleasant-in-november-or-already-winter/) and [January](/blog/is-january-a-bad-time-to-visit-antalya-weather-explained-honestly/). For Bodrum, Fethiye, Istanbul and Cappadocia in the same month, see [Turkey weather in December](/blog/turkey-weather-in-december/).
 
 ## December weather in Antalya at a glance
 

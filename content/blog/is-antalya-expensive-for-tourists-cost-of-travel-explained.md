@@ -37,7 +37,7 @@ faq:
 ---
 **Antalya is cheap for some things and not for others.** Buses, local food and most ruins cost very little. Dinner by the sea, long taxi rides and theme parks don't. Without your hotel, a careful day costs about €30 a person and a comfortable one about €75.
 
-The prices below come from menus, fare lists and ticket pages we read in November and December 2026. We counted €1 as 55 lira. The lira loses value and menus go up through the year, so treat them as a guide.
+The prices below come from menus, fare lists and ticket pages we read in November and December 2026. We counted €1 as 55 lira. The lira loses value and menus go up through the year, so treat them as a guide. For eight ready-made examples in pounds, see [how much spending money for Turkey](/blog/how-much-spending-money-for-turkey/).
 
 ## What food and drink cost
 
@@ -57,7 +57,7 @@ The prices below come from menus, fare lists and ticket pages we read in Novembe
 
 The low end is [Kemer Pide](/restaurants/kemer-pide/), a local place where tea is 20 TL and a bowl of beans 250 TL. The high end is on the water: [Kumm Balık](/restaurants/kumm-balik-lara/) in Lara, [Etna](/restaurants/etna-fish-house-kas/) in Kaş and [Q Beach](/restaurants/q-beach-side/) near Side. In the old town, [Mermerli](/restaurants/mermerli-restaurant/) charges 45 TL for tea with a harbour view, and [Deli Divane](/restaurants/kaleici-deli-divane/) 275 TL for most mezes.
 
-**No extra charges.** Since 30 January 2026, restaurants and cafés in Türkiye may not add a service, table or cover charge. You pay the prices on the menu, and a tip is up to you.
+**No extra charges.** Since 30 January 2026, restaurants and cafés in Türkiye may not add a service, table or cover charge. You pay the prices on the menu, and a tip is up to you. How to pay, and what cash machines charge, is in [lira, euros or cards](/blog/turkish-currency-lira-euros-cards/).
 
 ## What getting around costs
 

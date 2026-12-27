@@ -34,7 +34,7 @@ inline_photos:
 {% raw %}
 **October is Antalya's most balanced month.** The average high is 26.6°C (80°F), evenings cool to about 15°C (60°F), and the sea is still 25°C (76°F), warmer than it is in June. Rain returns on about 5 days, mostly late in the month. You can swim in the morning, walk around a Roman city in the afternoon and need a light jacket at dinner.
 
-The averages are from Turkey's weather service (MGM), Antalya station, 1930–2025. For the rest of the year see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/). Either side: [September](/blog/is-september-the-sweet-spot-for-antalya-weather/) and [November](/blog/is-antalya-weather-pleasant-in-november-or-already-winter/).
+The averages are from Turkey's weather service (MGM), Antalya station, 1930–2025. For the rest of the year see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/). Either side: [September](/blog/is-september-the-sweet-spot-for-antalya-weather/) and [November](/blog/is-antalya-weather-pleasant-in-november-or-already-winter/). For Bodrum, Fethiye, Istanbul and Cappadocia in the same month, see [Turkey weather in October](/blog/turkey-weather-in-october/).
 
 ## October weather in Antalya at a glance
 

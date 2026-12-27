@@ -53,7 +53,7 @@ photo_source: "https://cdn.gezelim.com/2024/02/batch_konyaalti.jpg"
 {% raw %}
 **June is full summer in Antalya, one step below the peak.** The average high is 30.8°C (87°F), nights settle around 20°C (67°F), and the sun is out for 11 hours a day. The sea averages 24°C (75°F) and rain is close to zero. If you like heat but not extremes, early June is the time.
 
-Air figures are Turkey's weather service (MGM) averages for Antalya since 1930, sea figures its averages for the Mediterranean coast. See [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/), or compare [May](/blog/is-may-one-of-the-best-months-for-antalya-weather/) and [July](/blog/how-extreme-is-antalya-weather-in-july-for-tourists/).
+Air figures are Turkey's weather service (MGM) averages for Antalya since 1930, sea figures its averages for the Mediterranean coast. See [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/), or compare [May](/blog/is-may-one-of-the-best-months-for-antalya-weather/) and [July](/blog/how-extreme-is-antalya-weather-in-july-for-tourists/). For Bodrum, Fethiye, Istanbul and Cappadocia in the same month, see [Turkey weather in June](/blog/turkey-weather-in-june/).
 
 ## June weather in Antalya at a glance
 

@@ -128,7 +128,7 @@ If you're staying in Konyaaltı, that district runs its own markets. Konyaaltı 
 
 ## Getting there
 
-Most markets are in residential neighbourhoods rather than near the sights, so a short taxi ride or public transport is the easy way. Antalya Ulaşım says its trams take the **AntalyaKart** or a contactless bank card; our [AntalyaKart guide](/blog/antalyakart-guide/) explains fares, top-ups and buses. Use the street numbers in the tables with a map app: the sokak numbers are how locals find them too.
+Most markets are in residential neighbourhoods rather than near the sights, so a short taxi ride or public transport is the easy way. Antalya Ulaşım says its trams take the **AntalyaKart** or a contactless bank card; our [AntalyaKart guide](/blog/antalyakart-guide/) explains fares, top-ups and buses. Use the street numbers in the tables with a map app: the sokak numbers are how locals find them too. Bring cash in lira: [how money works here](/blog/turkish-currency-lira-euros-cards/).
 
 ## What to buy, and how
 

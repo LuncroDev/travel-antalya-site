@@ -41,7 +41,7 @@ tools_js: [harbour, ta-time]
   <h2 id="tm-all">{{ tp.all[0] }}</h2>
   <p>{{ tp.all[1] }}</p>
   <h2 id="tm-diff">{{ tp.diff[0] }}</h2>
-  <p>{{ tp.diff[1] }}</p>
+  <p>{{ tp.diff[1] }}{% if tp.diff[5] %} <a href="{{ tp.diff[6] }}">{{ tp.diff[5] }}</a>.{% endif %}</p>
   <table class="stack-table"><thead><tr><th scope="col">{{ tp.diff[2] }}</th><th scope="col">{{ tp.diff[3] }}</th><th scope="col">{{ tp.diff[4] }}</th></tr></thead><tbody>{% for r in tp.rows %}<tr><th scope="row">{{ r.where }}</th><td data-label="{{ tp.diff[3] }}">{{ r.winter }}</td><td data-label="{{ tp.diff[4] }}">{{ r.summer }}</td></tr>{% endfor %}</tbody></table>
 </div></section>
 <section class="section-tight" aria-labelledby="tm-light"><div class="container prose" style="max-width:var(--container,1200px)">

@@ -30,7 +30,7 @@ const faq = [
 ];
 // Every golf guide on the site, grouped the way people plan.
 const groups = [
-  { title: 'Prices and booking', links: [
+  { title: 'Prices and booking', links: [['Golf holidays: costs and how to choose', '/blog/golf-holidays-in-turkey/'], 
     ['Green fees, winter 2026–27', '/blog/belek-green-fees-winter-2026-27/'], ['Green fees, spring 2027', '/blog/belek-golf-spring-2027-green-fees/'], ['Golf packages in Belek', '/blog/belek-golf-packages-winter-2026-27/'],
     ['How to book a tee time', '/blog/how-to-book-a-tee-time-in-belek/'], ['Buggy, trolley and club hire', '/blog/golf-buggy-hire-in-belek/'], ['Golf lessons and prices', '/blog/golf-lessons-in-belek-prices/'] ] },
   { title: 'Choose your course', links: [

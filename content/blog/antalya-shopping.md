@@ -29,7 +29,7 @@ photos_official:
   - src: "/images/uploads/antalya-shopping-mwmb6fb2ymz.jpg"
 ---
 {% raw %}
-Antalya shopping comes in three kinds: the old bazaar streets in and around Kaleiçi, the weekly neighbourhood markets called pazar, and big modern malls. The best things to take home are local products with a registered geographical indication, such as a hand-knotted Döşemealtı rug or a jar of Turkish pine honey. This guide tells you where to go, which day each market runs, and what to check before you pay. The facts come from the metropolitan and Muratpaşa municipalities, the malls' own sites and the register of the Turkish Patent and Trademark Office (TÜRKPATENT), as we found them on 18 November 2026.
+Antalya shopping comes in three kinds: the old bazaar streets in and around Kaleiçi, the weekly neighbourhood markets called pazar, and big modern malls. The best things to take home are local products with a registered geographical indication, such as a hand-knotted Döşemealtı rug or a jar of Turkish pine honey. This guide tells you where to go, which day each market runs, and what to check before you pay. The facts come from the metropolitan and Muratpaşa municipalities, the malls' own sites and the register of the Turkish Patent and Trademark Office (TÜRKPATENT), as we found them on 18 November 2026. Bring a card for the malls and lira for the markets: [how money works in Turkey](/blog/turkish-currency-lira-euros-cards/).
 
 ## Antalya shopping at a glance
 

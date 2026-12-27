@@ -34,7 +34,7 @@ inline_photos:
 {% raw %}
 **August has the warmest sea of the year in Antalya and heat to match.** The average high is 34.1°C (93°F), the average low 22.9°C (73°F), and the water reaches 28°C (83°F). There are about 11 hours of sun a day and next to no rain. It is also the busiest month on the coast.
 
-These are official averages from Turkey's weather service (MGM), Antalya station, since 1930. For the full year see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/). Neighbouring months: [July](/blog/how-extreme-is-antalya-weather-in-july-for-tourists/) and [September](/blog/is-september-the-sweet-spot-for-antalya-weather/).
+These are official averages from Turkey's weather service (MGM), Antalya station, since 1930. For the full year see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/). Neighbouring months: [July](/blog/how-extreme-is-antalya-weather-in-july-for-tourists/) and [September](/blog/is-september-the-sweet-spot-for-antalya-weather/). For Bodrum, Fethiye, Istanbul and Cappadocia in the same month, see [Turkey weather in August](/blog/turkey-weather-in-august/).
 
 ## August weather in Antalya at a glance
 

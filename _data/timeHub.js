@@ -32,7 +32,7 @@ const text = {
     url: '/time-in-antalya/', title: 'Time in Antalya, Turkey Now: Clock & Difference', description: 'What time is it in Antalya and the rest of Turkey? Live clock, the time difference to your city, and today’s sunrise and sunset. UTC+3 all year.',
     h1: 'Time in Antalya, Turkey', compare: 'Compare with', slide: 'Slide to another time', back: 'Back to now', rise: 'Sunrise', set: 'Sunset', play: 'Play a whole day', stop: 'Stop', view: 'The old harbour of Antalya below Kaleiçi, with wooden tour boats, the breakwater and the open sea', noscript: 'Antalya is on UTC+3 all year. The table below shows the difference to your country.',
     all: ['What time is it in Turkey?', 'The same as in Antalya. The whole country has one time zone, so the clock above is also right for Istanbul, Ankara, Bodrum, Dalaman, Marmaris and Cappadocia.'],
-    diff: ['Time difference to Turkey', 'Türkiye stays on UTC+3 all year. Most of Europe changes its clocks, so the difference is an hour smaller in summer.', 'If you are in', 'Winter', 'Summer'],
+    diff: ['Time difference to Turkey', 'Türkiye stays on UTC+3 all year. Most of Europe changes its clocks, so the difference is an hour smaller in summer.', 'If you are in', 'Winter', 'Summer', 'The UK and Turkey, hour by hour', '/blog/time-difference-uk-turkey/'],
     light: ['Sunrise and sunset by month', 'Times in the middle of each month. For more dates, first light and last light, see', 'Antalya sunrise and sunset times', '/blog/sunrise-sunset-daylight-hours-antalya/', 'Month', 'Sunrise', 'Sunset', 'Daylight'],
     faqTitle: 'Questions people ask',
     faq: [

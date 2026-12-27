@@ -86,7 +86,7 @@ test('beaches and areas point at real pages, photos and road nodes', () => {
   const ids = new Set(photos.map(p => p.id)), beaches = require('../_data/beaches'), areas = require('../_data/stayAreas');
   for (const b of beaches) { assert.ok(core.NODES[b.node], b.id); assert.ok(b.photo ? ids.has(b.photo) : rows.some(r => r.id === b.thing), b.id); assert.ok(b.la > 36 && b.la < 37.2 && b.ln > 29.2 && b.ln < 32.6, b.id); }
   for (const a of areas) { assert.ok(core.BASES[a.id], a.id); assert.ok(ids.has(a.photo), a.id); assert.equal(Object.keys(a.s).length, 12); }
-  for (const f of fs.readdirSync('content/blog').filter(n => n.endsWith('.md'))) { const t = toolFor(f.replace('.md', '')); if (t) assert.ok(ids.has(t.photo), f); }
+  for (const f of fs.readdirSync('content/blog').filter(n => n.endsWith('.md'))) { const t = toolFor(f.replace('.md', '')); if (t) assert.ok(ids.has(t.photo) && (!t.photo2 || ids.has(t.photo2)), f); }
 });
 test('Antalya clock: time zones, summer time and the length of the day', () => {
   const T = require('../js/ta-time'), jan = new Date('2027-01-15T12:00:00Z'), jul = new Date('2027-07-15T12:00:00Z');
@@ -136,4 +136,18 @@ test('photos in the trip cost and golf tools exist', () => {
   const ids = new Set(photos.map(p => p.id)), { bases, eating } = require('../_data/tripCost'), { clubs } = require('../_data/golfHub');
   for (const b of bases) assert.ok(ids.has(b.photo) && b.alt, b.id); for (const e of eating) assert.ok(fs.existsSync(e.photo.slice(1)) && e.alt, e.id);
   for (const c of clubs) { assert.ok(fs.existsSync(`images/clubs/${c.slug}.webp`), c.slug); assert.ok(c.tip, c.slug); }
+});
+test('the tables in the Turkey weather articles match the official averages', () => {
+  const N = require('../_data/turkeyNormals.json'), months = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'], n = s => Number(s.replace('−', '-').replace(/[^\d-]/g, '')), r = x => Math.sign(x) * Math.round(Math.abs(x)) || 0;
+  months.forEach((month, m) => {
+    const text = fs.readFileSync(`content/blog/turkey-weather-in-${month}.md`, 'utf8');
+    for (const p of N.places) {
+      const row = text.split('\n').find(l => l.startsWith(`| ${p.name} |`)); assert.ok(row, month + ' ' + p.name);
+      assert.deepEqual(row.split('|').slice(2, 6).map(n), [p.high, p.low, p.wet, p.rain].map(x => r(x[m])), month + ' ' + p.name);
+    }
+    // The month before, this month and the month after, side by side.
+    const three = [(m + 11) % 12, m, (m + 1) % 12], cells = label => text.split('\n').find(l => l.startsWith(`| ${label} |`)).split('|').slice(2, 5).map(x => x.trim());
+    for (const [label, name] of [['Antalya', 'Antalya'], ['Bodrum', 'Bodrum'], ['Istanbul', 'Istanbul'], ['Cappadocia', 'Cappadocia (Nevşehir)']]) assert.deepEqual(cells(label + ' by day').map(n), three.map(i => r(N.places.find(p => p.name === name).high[i])), month + ' ' + label);
+    assert.deepEqual(cells('Mediterranean Sea'), three.map(i => N.sea.mediterranean[i].toFixed(1) + '°C'), month + ' sea');
+  });
 });

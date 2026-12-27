@@ -680,6 +680,7 @@ html.lb-open{overflow:hidden}
 }
 /* Wide tables scroll inside the article instead of pushing the page sideways */
 @media (max-width: 860px) { .prose table { display: block; overflow-x: auto; } }
+@media (max-width: 600px) { .article-body table:not(.stack-table) :is(th, td) { padding-left: 0; padding-right: 12px; } }
 
 /* ---------- Health section (/health/) ---------- */
 .hl-nav { border-bottom: 1px solid var(--line); }

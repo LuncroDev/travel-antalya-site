@@ -40,7 +40,7 @@ Right now, around the winter solstice on 21–22 December 2026, the sun rises at
 
 We used the open-source [Astral](https://astral.readthedocs.io/) Python library (version 3.2) for Antalya city centre at 36.8969° N, 30.7133° E, on 22 December 2026.
 
-- **Time zone:** Türkiye time, UTC+3, all year. A presidential decision published in the Official Gazette on 2 October 2018 made summer time permanent, so there is no clock change. Our [Antalya clock](/time-in-antalya/) shows the time now and the difference to your city.
+- **Time zone:** Türkiye time, UTC+3, all year. A presidential decision published in the Official Gazette on 2 October 2018 made summer time permanent, so there is no clock change. Our [Antalya clock](/time-in-antalya/) shows the time now and the difference to your city. Coming from Britain? Here is the [UK to Turkey time difference](/blog/time-difference-uk-turkey/) with a table.
 - **Sunrise and sunset:** the moment the top edge of the sun meets a flat horizon, with the usual allowance for atmospheric refraction.
 - **First light and last light:** civil twilight, when the sun is 6° below the horizon (Astral's default). Before first light and after last light you need a torch outdoors.
 - **Solar noon:** when the sun is highest in the sky.

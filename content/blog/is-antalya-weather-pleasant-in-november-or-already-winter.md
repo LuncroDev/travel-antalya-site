@@ -33,7 +33,7 @@ inline_photos:
 {% raw %}
 **November is when Antalya changes from late summer to winter, usually around the middle of the month.** On average it is 21.4°C (71°F) by day and 11°C (52°F) at night, with 6 hours of sun and rain on about 7 days. The sea still holds 21°C (71°F). It suits sightseeing, golf and a quiet break, and the first week can still give you a beach day.
 
-Data: Turkey's weather service (MGM), Antalya station, 1930–2025. For other months see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/), [October](/blog/antalya-weather-in-october-summer-feel-or-start-of-autumn/) or [December](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/).
+Data: Turkey's weather service (MGM), Antalya station, 1930–2025. For other months see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/), [October](/blog/antalya-weather-in-october-summer-feel-or-start-of-autumn/) or [December](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/). For Bodrum, Fethiye, Istanbul and Cappadocia in the same month, see [Turkey weather in November](/blog/turkey-weather-in-november/).
 
 ## November weather in Antalya at a glance
 

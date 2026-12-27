@@ -23,7 +23,7 @@ Turkey is a country full of incredible experiences, offering everything from stu
 
 ## Antalya: A Mediterranean Paradise
 
-Antalya is a stunning city located on the southwestern coast of Turkey, along the sparkling waters of the Mediterranean Sea. Often called the “Turkish Riviera,” it is one of the most popular destinations in the country, attracting visitors from around the world, especially during the summer months. Antalya is famous for perfectly blending natural beauty, rich history, modern amenities, and a lively city atmosphere, making it a top choice for all kinds of travelers.
+Antalya is a stunning city located on the southwestern coast of Turkey, along the sparkling waters of the Mediterranean Sea. Often called the “Turkish Riviera,” it is one of the most popular destinations in the country, attracting visitors from around the world, especially during the summer months. Antalya is famous for perfectly blending natural beauty, rich history, modern amenities, and a lively city atmosphere, making it a top choice for all kinds of travelers. To choose by season, see the [best time to visit Turkey](/blog/best-time-to-visit-turkey/), region by region.
 
 **Why Antalya Stands Out**
 

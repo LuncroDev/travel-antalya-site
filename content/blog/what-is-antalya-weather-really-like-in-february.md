@@ -31,7 +31,7 @@ photo_id: commons-the-winter-sea-in-antalia-panoramio
 {% raw %}
 **Antalya weather in February is mild, changeable and a little drier than the rest of winter.** Days average 15.6°C (60°F), nights 6.4°C (44°F), and it rains on about 10 days. The sea is at its coldest, about 16°C (61°F). Come for the ruins, the old town, waterfalls in full flow and golf, and leave the beach towel at home.
 
-The figures here are the Turkish State Meteorological Service's long-term averages for Antalya (1930–2025) and its sea temperatures for the Turkish Mediterranean. See [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) for the whole year, or the months either side: [January](/blog/is-january-a-bad-time-to-visit-antalya-weather-explained-honestly/) and [March](/blog/antalya-weather-in-march-can-you-enjoy-the-city-yet/).
+The figures here are the Turkish State Meteorological Service's long-term averages for Antalya (1930–2025) and its sea temperatures for the Turkish Mediterranean. See [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/) for the whole year, or the months either side: [January](/blog/is-january-a-bad-time-to-visit-antalya-weather-explained-honestly/) and [March](/blog/antalya-weather-in-march-can-you-enjoy-the-city-yet/). For Bodrum, Fethiye, Istanbul and Cappadocia in the same month, see [Turkey weather in February](/blog/turkey-weather-in-february/).
 
 ## February weather in Antalya at a glance
 

@@ -33,7 +33,7 @@ inline_photos:
 {% raw %}
 **July is the hottest month in Antalya.** The average high is 34.2°C (94°F), nights only fall to about 23°C (73°F), and the sun shines for nearly 12 hours a day. It practically never rains, and the sea is a warm 27°C (80°F). It is a great month for the beach and a hard one for ruins at noon.
 
-The figures are Turkey's weather service (MGM) averages for Antalya, 1930–2025. For a cooler month, compare [June](/blog/antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/) or [September](/blog/is-september-the-sweet-spot-for-antalya-weather/), or see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/).
+The figures are Turkey's weather service (MGM) averages for Antalya, 1930–2025. For a cooler month, compare [June](/blog/antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/) or [September](/blog/is-september-the-sweet-spot-for-antalya-weather/), or see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/). For Bodrum, Fethiye, Istanbul and Cappadocia in the same month, see [Turkey weather in July](/blog/turkey-weather-in-july/).
 
 ## July weather in Antalya at a glance
 

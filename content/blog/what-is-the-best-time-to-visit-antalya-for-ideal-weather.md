@@ -59,7 +59,7 @@ faq:
 - **[November](/blog/is-antalya-weather-pleasant-in-november-or-already-winter/):** 21.4°C. Warm days at the start, then more rain. Many beach hotels close.
 - **[December](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/):** 16.7°C, and the wettest month. Mild, green and festive in the city.
 
-The full table with rain, sunshine and sea temperature is in [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/).
+The full table with rain, sunshine and sea temperature is in [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/). Adding Istanbul or Cappadocia to your trip? Compare the regions in [best time to visit Turkey](/blog/best-time-to-visit-turkey/).
 
 ## Holidays that change prices and crowds in 2027
 

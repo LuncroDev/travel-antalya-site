@@ -37,7 +37,7 @@ faq:
 {% raw %}
 **Antalya weather in January is mild but wet.** It is the city's coldest month, yet daytime highs still average 15°C (59°F) and nights about 6°C (43°F). Expect rain on about 12 days, around 5 hours of sunshine a day and a sea of roughly 17°C (62°F). Snow in the city is very rare. It is not a beach month, but it is a good one for Kaleiçi, Roman ruins, waterfalls in full flow and quiet days out without crowds.
 
-All the climate figures on this page come from the Turkish State Meteorological Service (MGM), which has kept records at its Antalya station since 1930, and from MGM's sea temperature statistics. We checked them on 22 December 2026. For every other month, see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/); the months either side are [December](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/) and [February](/blog/what-is-antalya-weather-really-like-in-february/).
+All the climate figures on this page come from the Turkish State Meteorological Service (MGM), which has kept records at its Antalya station since 1930, and from MGM's sea temperature statistics. We checked them on 22 December 2026. For every other month, see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/); the months either side are [December](/blog/is-december-too-cold-in-antalya-weather-rain-sea-conditions/) and [February](/blog/what-is-antalya-weather-really-like-in-february/). For Bodrum, Fethiye, Istanbul and Cappadocia in the same month, see [Turkey weather in January](/blog/turkey-weather-in-january/).
 
 ## Antalya weather in January at a glance
 

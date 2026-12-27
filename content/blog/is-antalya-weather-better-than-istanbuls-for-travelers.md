@@ -30,7 +30,7 @@ faq:
   a: "Antalya for the beach: highs of about 27°C and a sea near 25°C. Istanbul for sightseeing, with highs around 21°C and more rainy days."
 ---
 {% raw %}
-**For sun and swimming, Antalya wins in every month from April to November. For walking around a city in July and August, Istanbul is more comfortable.** In winter Antalya is about five degrees warmer, but its rain is heavier when it comes.
+**For sun and swimming, Antalya wins in every month from April to November. For walking around a city in July and August, Istanbul is more comfortable.** In winter Antalya is about five degrees warmer, but its rain is heavier when it comes. Five regions side by side: [best time to visit Turkey](/blog/best-time-to-visit-turkey/).
 
 ## Antalya and Istanbul weather compared
 

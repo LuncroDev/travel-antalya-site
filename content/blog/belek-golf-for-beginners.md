@@ -18,7 +18,7 @@ Belek golf for beginners is a real option, not just a sales line. Several clubs 
 
 Yes, but usually in stages. A complete beginner starts at an academy: range sessions, short-game practice and a lesson out on the course with a professional. A player who already has a handicap, even a high one, can book tee times on courses whose published limits allow it.
 
-The limits matter. Each club sets its own maximum handicap, and some are strict. When we checked on 10 November 2026, the clubs' own pages gave these limits:
+The limits matter. Each club sets its own maximum handicap, and some are strict. Move the slider in our [handicap finder](/golf/) and you see who takes you. When we checked on 10 November 2026, the clubs' own pages gave these limits:
 
 | Course | Holes | Published handicap limit |
 |---|---|---|

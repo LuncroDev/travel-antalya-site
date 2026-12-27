@@ -17,6 +17,8 @@ module.exports = {
     ['November', 'is-antalya-weather-pleasant-in-november-or-already-winter'],
     ['December', 'is-december-too-cold-in-antalya-weather-rain-sea-conditions']
   ].map(([label, slug]) => ({ label, slug, href: `/blog/${slug}/` })),
+  // The whole country, one article per month, shown beside those articles.
+  turkey: { label: 'Best time to visit Turkey', slug: 'best-time-to-visit-turkey', href: '/blog/best-time-to-visit-turkey/', months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'].map(label => ({ label, slug: `turkey-weather-in-${label.toLowerCase()}`, href: `/blog/turkey-weather-in-${label.toLowerCase()}/` })) },
   // Resort weather pages (content/weather/en) and the guides each one links to: [English label, URL, German label].
   places: [['Side', '/weather/side/'], ['Belek', '/weather/belek/'], ['Lara Beach', '/weather/lara-beach/'], ['Alanya', '/weather/alanya/'], ['Kemer', '/weather/kemer/'], ['Kaş', '/weather/kas/'], ['Kalkan', '/weather/kalkan/']],
   guides: {

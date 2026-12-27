@@ -34,7 +34,7 @@ inline_photos:
 {% raw %}
 **May is the month Antalya turns into a beach destination.** The average high is 25.7°C (78°F), the sun shines for almost 10 hours a day, and the sea reaches about 21°C (69°F). It rains on about 5 days, usually briefly. You get most of what people come for in summer, without the July heat.
 
-We use the official averages of Turkey's weather service (MGM) for Antalya, 1930–2025. For the rest of the year see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/). Next door: [April](/blog/is-antalya-weather-good-in-april-for-a-holiday-or-too-risky/) and [June](/blog/antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/).
+We use the official averages of Turkey's weather service (MGM) for Antalya, 1930–2025. For the rest of the year see [Antalya weather by month](/blog/antalya-weather-by-months-what-to-expect-before-you-visit/). Next door: [April](/blog/is-antalya-weather-good-in-april-for-a-holiday-or-too-risky/) and [June](/blog/antalya-weather-in-june-perfect-summer-or-too-hot-to-explore/). For Bodrum, Fethiye, Istanbul and Cappadocia in the same month, see [Turkey weather in May](/blog/turkey-weather-in-may/).
 
 ## May weather in Antalya at a glance
 
