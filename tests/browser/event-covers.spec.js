@@ -6,7 +6,7 @@ test('event covers stay inside the card, clear of the date, at phone and desktop
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/events/');
     await expect(page.locator('.card-media .card-area')).toHaveCount(0);
-    const bad = await page.evaluate(() => [...document.querySelectorAll('[data-event]:not([hidden]) .card-media')].filter(m => !m.querySelector('img')).map(m => {
+    const bad = await page.evaluate(() => [...document.querySelectorAll('[data-event]:not([hidden]) .card-media')].filter(m => !m.querySelector('img') && m.querySelector('.ev-cover b').offsetWidth).map(m => { // small phone covers carry only the drawing
       const box = m.getBoundingClientRect(), text = m.querySelector('.ev-cover b').getBoundingClientRect(), badge = m.querySelector('.date-badge')?.getBoundingClientRect();
       const b = m.querySelector('.ev-cover b');
       return { name: b.textContent, ok: text.top >= (badge ? badge.bottom : box.top) && text.bottom <= box.bottom && b.scrollWidth <= b.clientWidth + 1 };

@@ -1,5 +1,5 @@
 const { test, expect } = require('@playwright/test');
-const fs=require('fs'),matter=require('gray-matter');const records=kind=>fs.readdirSync(`content/${kind}`).filter(f=>f.endsWith('.md')).map(f=>matter(fs.readFileSync(`content/${kind}/${f}`,'utf8')).data);const hotels=records('hotels'),events=records('events');const {eventStatus}=require('../../lib/events');const active=events.filter(e=>['current','upcoming'].includes(eventStatus(e,'2026-11-09'))).length;const withStatus=status=>events.filter(e=>eventStatus(e,'2026-11-09')===status).length;
+const fs=require('fs'),matter=require('gray-matter');const records=kind=>fs.readdirSync(`content/${kind}`).filter(f=>f.endsWith('.md')).map(f=>matter(fs.readFileSync(`content/${kind}/${f}`,'utf8')).data);const hotels=records('hotels'),events=records('events');const {eventStatus}=require('../../lib/events');const day=(plus=0)=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(Date.now()+plus*864e5));const active=on=>events.filter(e=>['current','upcoming'].includes(eventStatus(e,on))).length;
 test.beforeEach(async ({page})=>{await page.route(/^https?:\/\/(?!127\.0\.0\.1)/,r=>r.abort());});
 test('homepage search, layout and mobile navigation',async({page,isMobile})=>{
  await page.goto('/');await expect(page.getByRole('heading',{level:1})).toContainText('Antalya.');
@@ -14,11 +14,14 @@ test('hotel filters, empty state, reset and query links',async({page})=>{
  await page.locator('#hotel-search').fill('does-not-exist-123');await expect(page.locator('#hotel-empty')).toBeVisible();await page.getByRole('button',{name:'Show all hotels',exact:true}).click();await expect(page.locator('[data-hotel]:not([hidden])')).toHaveCount(hotels.length);await expect(page.locator('[data-hotel]:visible')).toHaveCount(12);
  await page.locator('#hotel-search').fill('kaleici');await expect(page.locator('[data-hotel]:visible')).toHaveCount(hotels.filter(h=>h.neighborhood==='Kaleiçi').length);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();
 });
-test('events honor time, archive, awaiting dates and reset',async({page})=>{
- await page.clock.install({time:new Date('2026-11-09T12:00:00Z')});await page.goto('/events/');await expect(page.locator('[data-event]:visible')).toHaveCount(active);
- await page.locator('select[name=period]').selectOption('archive');await expect(page.locator('[data-event]:visible')).toHaveCount(withStatus('archive'));
- await page.locator('select[name=period]').selectOption('awaiting');await expect(page.locator('[data-event]:visible')).toHaveCount(withStatus('awaiting'));
- await page.getByRole('button',{name:'Reset filters',exact:true}).click();await expect(page.locator('[data-event]:visible')).toHaveCount(active);
+// The page lists what is ahead on the day it was built; past editions have a page of their own.
+test('events honor time, filters and reset, and past ones move to their page',async({page})=>{
+ const shown=page.locator('[data-event]:not([hidden])');
+ await page.goto('/events/');await expect(shown).toHaveCount(active(day()));
+ await page.locator('input[name=query]').fill('no-such-event-123');await expect(page.locator('[data-event-empty]')).toBeVisible();
+ await page.getByRole('button',{name:'Reset filters',exact:true}).click();await expect(shown).toHaveCount(active(day()));
+ await page.clock.install({time:new Date(Date.now()+45*864e5)});await page.goto('/events/');await expect(shown).toHaveCount(active(day(45)));
+ await page.goto('/events/past/');expect(await page.locator('.ev-plain li').count()).toBeGreaterThan(50);await page.goto('/events/');
  await page.locator('input[name=from]').fill('2030-05-01');await expect(page.locator('[data-event-empty]')).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();
 });
 test('search type, empty state and literal safe input',async({page})=>{
@@ -27,7 +30,7 @@ test('search type, empty state and literal safe input',async({page})=>{
  await page.getByRole('button',{name:'Clear',exact:true}).click();await expect(page.locator('[data-search-item]:visible')).toHaveCount(await page.locator('[data-search-item]').count());
 });
 test('no JavaScript still exposes hotel and event content',async({browser,baseURL})=>{
- const context=await browser.newContext({javaScriptEnabled:false});const page=await context.newPage();await page.route(/^https?:\/\/(?!127\.0\.0\.1)/,r=>r.abort());await page.goto(baseURL+'/hotels/');await expect(page.locator('[data-hotel]:visible')).toHaveCount(hotels.length);await page.goto(baseURL+'/events/');await expect(page.locator('[data-event]:visible')).toHaveCount(events.length);await context.close();
+ const context=await browser.newContext({javaScriptEnabled:false});const page=await context.newPage();await page.route(/^https?:\/\/(?!127\.0\.0\.1)/,r=>r.abort());await page.goto(baseURL+'/hotels/');await expect(page.locator('[data-hotel]:visible')).toHaveCount(hotels.length);await page.goto(baseURL+'/events/');await expect(page.locator('[data-event]')).toHaveCount(active(day()));await expect(page.locator('[data-event]').first()).toBeVisible();await context.close();
 });
 
 test('dining and golf filters, clear, and profile links',async({page})=>{
