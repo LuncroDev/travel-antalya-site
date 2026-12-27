@@ -1,0 +1,39 @@
+---
+pagination:
+  data: infoPages
+  size: 1
+  alias: ip
+permalink: "{{ ip.url }}index.html"
+layout: base.njk
+ogType: "article"
+---
+{# Short fact pages in German and Russian: sea temperature, distances. Text and tables: _data/infoPages.js. #}
+{% from 'ui.njk' import icon, pic, wave %}
+{% set hero = editorialPhotos | photoById(ip.photo) %}
+<section class="page-hero article-hero theme-sea wx-page">
+  <div class="page-hero-media kenburns">{{ pic(hero.src, ip.alt, '100vw', true, hero.width, hero.height) }}{{ wave('var(--bg)', 'wave-animated') }}</div>
+  <div class="container page-hero-copy article-head">
+    <nav class="crumbs" aria-label="Breadcrumb">{% for c in ip.crumbs %}<a href="{{ c[1] }}">{{ c[0] }}</a> <span aria-hidden="true">/</span> {% endfor %}<span aria-current="page">{{ ip.name }}</span></nav>
+    <h1>{{ ip.title }}</h1>
+  </div>
+</section>
+<div class="container article-layout">
+  <article class="article-body prose">
+<p>{{ ip.lead | safe }}</p>
+{% for t in ip.tables %}<h2>{{ t.title }}</h2>
+{% if t.intro %}<p>{{ t.intro | safe }}</p>
+{% endif %}<table><thead><tr>{% for h in t.head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead><tbody>{% for r in t.rows %}<tr><th scope="row">{{ r[0] | safe }}</th>{% for c in r.slice(1) %}<td>{{ c | safe }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>
+{% if t.after %}<p>{{ t.after | safe }}</p>
+{% endif %}{% endfor %}{% for part in ip.parts %}<h2>{{ part[0] }}</h2>
+<p>{{ part[1] | safe }}</p>
+{% endfor %}
+<h2 id="faq">{{ ip.faqTitle }}</h2>
+{% for f in ip.faq %}<h3>{{ f[0] }}</h3>
+<p>{{ f[1] }}</p>
+{% endfor %}
+<p class="source-note">{{ ip.note | safe }}</p>
+  </article>
+  <aside class="article-aside" aria-label="{{ ip.side[0] }}">
+    <nav class="side-card" style="position:static" aria-label="{{ ip.side[0] }}"><h2>{{ ip.side[0] }}</h2><div class="side-links">{% for l in ip.side[1] %}<a href="{{ l[1] }}">{{ l[0] }} {{ icon('arrow-right') }}</a>{% endfor %}</div></nav>
+  </aside>
+</div>

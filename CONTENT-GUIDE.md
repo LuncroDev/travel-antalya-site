@@ -72,12 +72,19 @@ How a rewrite looks. Models: `is-antalya-safe-for-tourists-what-travelers-should
 
 ### 1c. New pages worth making
 
-Only these for now, one at a time. Volumes are UK or German searches a month.
+Only these for now, one at a time. Volumes are searches a month in the UK, Germany or Russia (Semrush, 27 December 2026; KD = difficulty).
 
 - All-inclusive hotels in Antalya compared: how to choose by area and budget (1,600)
 - Antalya excursions: which day trips are worth it, with prices (720)
 - German: Privattransfer vom Flughafen Antalya, Preise nach Ort (2,400), under `/de/`
-- German: Sehenswürdigkeiten in Antalya, die besten zehn (1,900), under `/de/`
+- German: Sehenswürdigkeiten in Antalya, die besten zehn (1,900 + 1,600, KD 19–22), under `/de/`
+- German: Ausflüge ab Antalya (390, KD 16)
+- Russian: `/ru/things-to-do/` as a real guide "Достопримечательности Анталии: что посмотреть" (480 at KD 12, 880, 590)
+- Russian: Пляжи Анталии from `_data/beaches.js` (390 + 390, KD 20–22)
+- Russian month pages, October first (880, KD 23), then April, March and November (390 each). Copy the German ones: `weather-month.njk`, `_data/weatherMonthsDe.js`
+
+Done on 27 December 2026: the twelve German month pages `/de/wetter-antalya-<monat>/` (about 13,000 searches a month together), sea temperature in
+German and Russian, distances in Russian (`_data/infoPages.js`). Do not write these topics again.
 
 ## 2. Hard rules (AdSense + honesty)
 

@@ -31,7 +31,7 @@ ogType: "article"
       <h2>{{ 'Wetter an der Küste' if de else 'Along the coast' }}</h2>
       <div class="side-links">
         {% for o in collections.weatherPlaces %}{% if (o.data.lang or 'en') == (d.lang or 'en') and o.data.slug != d.slug %}<a href="{{ '/de/' if de else '/weather/' }}{{ o.data.slug }}/">{{ o.data.name }} {{ icon('arrow-right') }}</a>{% endif %}{% endfor %}
-        {% if de %}<a href="/de/wetter-antalya/">Antalya nach Monaten {{ icon('arrow-right') }}</a>{% else %}<a href="/blog/current-antalya-weather-in-turkey/">Antalya today {{ icon('arrow-right') }}</a><a href="{{ weatherCluster.hub.href }}">Antalya by month {{ icon('arrow-right') }}</a>{% endif %}
+        {% if de %}<a href="/de/wetter-antalya/">Antalya nach Monaten {{ icon('arrow-right') }}</a><a href="/de/wassertemperatur-antalya/">Wassertemperatur {{ icon('arrow-right') }}</a>{% else %}<a href="/blog/current-antalya-weather-in-turkey/">Antalya today {{ icon('arrow-right') }}</a><a href="{{ weatherCluster.hub.href }}">Antalya by month {{ icon('arrow-right') }}</a>{% endif %}
       </div>
     </nav>
     <div class="side-card" style="position:static">

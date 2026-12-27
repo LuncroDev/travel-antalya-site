@@ -26,6 +26,7 @@ module.exports = function () {
     const m = fs.readFileSync(path.join(weather, file), 'utf8').match(/^translationOf:\s*["']?([^"'\n]+?)["']?\s*$/m);
     if (m) custom[m[1]] = { de: `/de/${file.replace('.md', '')}/` };
   }
+  for (const m of require('./weatherMonthsDe')) custom[m.translationOf] = { de: m.url };
   for (const [en, langs] of Object.entries(custom)) map[en] = { ...(map[en] || { en }), ...langs };
   return map;
 };

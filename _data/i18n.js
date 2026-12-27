@@ -37,6 +37,7 @@ module.exports = {
       { head: 'Entdecken', links: [
         { label: 'Sehenswürdigkeiten', href: '/de/things-to-do/' },
         { label: 'Wetter in Antalya', href: '/de/wetter-antalya/' },
+        { label: 'Wassertemperatur', href: '/de/wassertemperatur-antalya/' },
         { label: 'Gesundheit & Krankenhäuser', href: '/de/health/' },
         { label: 'Karte', href: '/map/' },
         { label: 'Reiseziele', href: '/destinations/' },
@@ -113,6 +114,8 @@ module.exports = {
       { head: 'Что посмотреть', links: [
         { label: 'Достопримечательности', href: '/ru/things-to-do/' },
         { label: 'Погода в Анталии', href: '/ru/pogoda-v-antalii/' },
+        { label: 'Температура воды', href: '/ru/temperatura-vody-v-antalii/' },
+        { label: 'Расстояния от Анталии', href: '/ru/rasstoyaniya-ot-antalii/' },
         { label: 'Здоровье и больницы', href: '/ru/health/' },
         { label: 'Карта', href: '/map/' },
         { label: 'Направления', href: '/destinations/' },

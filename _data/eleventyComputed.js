@@ -31,7 +31,7 @@ function listingTitle(data) {
 
 const LOCAL_SECTION = { de: ['Sehenswürdigkeiten', '/de/things-to-do/'], ru: ['Достопримечательности', '/ru/things-to-do/'] };
 // hp: one health guide (any language). hl: the German or Russian health front page or hospital finder.
-const localeOf = data => data.wp?.data.lang || data.thing?.data.lang || data.hp?.lang || data.hl?.lang || data.lang || 'en';
+const localeOf = data => data.wm?.lang || data.ip?.lang || data.wp?.data.lang || data.thing?.data.lang || data.hp?.lang || data.hl?.lang || data.lang || 'en';
 
 // Search title and description of each event category page.
 const CATEGORY = {
@@ -50,13 +50,13 @@ const CATEGORY = {
 module.exports = {
   // Language of the page ('en', 'de' or 'ru') and the English URL it translates.
   locale: localeOf,
-  altKey: data => data.wp?.data.translationOf || data.thing?.data.translationOf || data.hp?.translationOf || data.hl?.translationOf || data.translationOf || publicUrl(data.page.url),
-  pageTitle: data => entity(data)?.data.seo_title || data.hp?.seo_title || data.hl?.seo_title || guide(data)?.seo_title || listingTitle(data) || entity(data)?.data.title || data.cat?.name && (CATEGORY[data.cat.name]?.[0] || `${data.cat.name} events in Antalya`) || data.pageTitle || 'Travel Antalya',
-  pageDescription: data => entity(data)?.data.seo_description || data.hp?.seo_description || data.hl?.seo_description || guide(data)?.seo_description || entity(data)?.data.excerpt || data.cat?.name && (CATEGORY[data.cat.name]?.[1] || `${data.cat.name} in Antalya: upcoming dates with checked venues and ticket links, and past editions.`) || data.pageDescription || 'An independent guide to Antalya and its coast.',
+  altKey: data => data.wm?.translationOf || data.wp?.data.translationOf || data.thing?.data.translationOf || data.hp?.translationOf || data.hl?.translationOf || data.translationOf || publicUrl(data.page.url),
+  pageTitle: data => data.wm?.seo_title || data.ip?.seo_title || entity(data)?.data.seo_title || data.hp?.seo_title || data.hl?.seo_title || guide(data)?.seo_title || listingTitle(data) || entity(data)?.data.title || data.cat?.name && (CATEGORY[data.cat.name]?.[0] || `${data.cat.name} events in Antalya`) || data.pageTitle || 'Travel Antalya',
+  pageDescription: data => data.wm?.seo_description || data.ip?.seo_description || entity(data)?.data.seo_description || data.hp?.seo_description || data.hl?.seo_description || guide(data)?.seo_description || entity(data)?.data.excerpt || data.cat?.name && (CATEGORY[data.cat.name]?.[1] || `${data.cat.name} in Antalya: upcoming dates with checked venues and ticket links, and past editions.`) || data.pageDescription || 'An independent guide to Antalya and its coast.',
   pageUrl: data => publicUrl(data.page.url),
-  ogImage: data => absoluteUrl(entity(data)?.data.cover || data.cat?.events?.[0]?.data.cover || ((data.hp || data.hl) && `/images/editorial/${(data.hp || data.hl).photo}.jpg`) || data.ogImage),
+  ogImage: data => absoluteUrl(((data.wm || data.ip) && `/images/editorial/${(data.wm || data.ip).photo}.jpg`) || entity(data)?.data.cover || data.cat?.events?.[0]?.data.cover || ((data.hp || data.hl) && `/images/editorial/${(data.hp || data.hl).photo}.jpg`) || data.ogImage),
   // Last time the page's facts were checked; used for the sitemap's <lastmod>.
-  lastModified: data => { const item = entity(data)?.data; return item ? (isoDay(item.last_checked) || isoDay(item.date)) : (data.hp?.checked || data.hl?.checked || guide(data)?.checked || (data.hub_faq && data[data.hub_faq].checked) || data.health_checked || ''); },
+  lastModified: data => { const item = entity(data)?.data; return item ? (isoDay(item.last_checked) || isoDay(item.date)) : (data.wm?.checked || data.ip?.checked || data.hp?.checked || data.hl?.checked || guide(data)?.checked || (data.hub_faq && data[data.hub_faq].checked) || data.health_checked || ''); },
   // Thin venue pages and finished one-off events stay out of Google (and get no ads)
   // until they are expanded; see scripts/thin-pages.js.
   noindex: data => {
@@ -71,6 +71,7 @@ module.exports = {
   resolvedSchema: data => {
     const item = entity(data)?.data;
     if (guide(data)) return guideSchema(guide(data));
+    if (data.wm || data.ip) { const d = data.wm || data.ip; return weatherSchema(absoluteUrl(publicUrl(data.page.url)), { ...d, cover: `/images/editorial/${d.photo}.jpg`, date: d.checked, last_checked: d.checked, faq: d.faq.map(([q, a]) => ({ q, a })) }, d.lang); }
     if (data.hp) return healthSchema(absoluteUrl(publicUrl(data.page.url)), { ...data.hp, description: data.hp.seo_description, article: true });
     if (data.hl) return healthSchema(absoluteUrl(publicUrl(data.page.url)), { ...data.hl, title: data.hl.seo_title, description: data.hl.seo_description });
     if (data.health_page) return healthSchema(absoluteUrl(publicUrl(data.page.url)), { ...data.health[data.health_page], title: data.pageTitle, description: data.pageDescription });

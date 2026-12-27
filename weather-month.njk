@@ -1,0 +1,53 @@
+---
+pagination:
+  data: weatherMonthsDe
+  size: 1
+  alias: wm
+permalink: "{{ wm.url }}index.html"
+layout: base.njk
+ogType: "article"
+---
+{# German weather page for one month. Text: _data/weatherMonthsDe.js. #}
+{% from 'ui.njk' import icon, pic, wave %}
+{% set hero = editorialPhotos | photoById(wm.photo) %}
+<section class="page-hero article-hero theme-sea wx-page">
+  <div class="page-hero-media kenburns">{{ pic(hero.src, wm.alt, '100vw', true, hero.width, hero.height) }}{{ wave('var(--bg)', 'wave-animated') }}</div>
+  <div class="container page-hero-copy article-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/de/">Startseite</a> <span aria-hidden="true">/</span> <a href="/de/wetter-antalya/">Wetter Antalya</a> <span aria-hidden="true">/</span> <span aria-current="page">{{ wm.name }}</span></nav>
+    <h1>{{ wm.title }}</h1>
+  </div>
+</section>
+<div class="container article-layout">
+  <article class="article-body prose">
+<p>{{ wm.lead | safe }}</p>
+<h2 id="auf-einen-blick">{{ wm.name }} auf einen Blick</h2>
+<table><tbody>{% for x in wm.glance %}<tr><th scope="row">{{ x[0] }}</th><td>{{ x[1] }}</td></tr>{% endfor %}</tbody></table>
+{% for part in wm.parts %}
+<h2>{{ part[0] }}</h2>
+{% if part[1] is string %}<p>{{ part[1] | safe }}</p>{% else %}<ul>{% for li in part[1] %}<li>{{ li | safe }}</li>{% endfor %}</ul>{% endif %}
+{% if loop.index == 2 %}
+<h2 id="kueste">{{ wm.name }} an der Küste</h2>
+<table><thead><tr><th scope="col">Ort</th><th scope="col">Tag / Nacht</th><th scope="col">Regen</th></tr></thead><tbody>{% for c in wm.coast %}<tr><th scope="row"><a href="{{ c.href }}">{{ c.name }}</a></th>{% for v in c.cells %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>
+<p>Das sind die amtlichen Mittelwerte 1991–2020 der nächsten Wetterstation. Die Tabelle oben beruht auf der längeren Messreihe der Stadt, deshalb weichen die Zahlen leicht ab. Auf den verlinkten Seiten finden Sie auch die aktuelle Vorhersage.</p>
+{% endif %}{% endfor %}
+<h2 id="gepaeck">Was Sie einpacken</h2>
+<p>{{ wm.pack }}</p>
+<h2 id="vergleich">{{ wm.name }} im Vergleich</h2>
+<table><thead><tr><th scope="col">Monat</th><th scope="col">Tag / Nacht</th><th scope="col">Regentage</th><th scope="col">Meer</th></tr></thead><tbody>{% for n in wm.near %}<tr><th scope="row">{% if n.here %}{{ n.name }}{% else %}<a href="{{ n.url }}">{{ n.name }}</a>{% endif %}</th>{% for v in n.cells %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>
+<h2 id="faq">Häufige Fragen</h2>
+{% for f in wm.faq %}<h3>{{ f[0] }}</h3>
+<p>{{ f[1] }}</p>
+{% endfor %}
+<p class="source-note">Stand: 27. Dezember 2026. Quellen: Statistik des türkischen Wetterdienstes <a href="{{ wm.source_urls[0] }}" target="_blank" rel="noopener">MGM</a> für die Station Antalya (1930–2025) und seine <a href="{{ wm.source_urls[1] }}" target="_blank" rel="noopener">Meerestemperaturen</a> für die Mittelmeerküste, Orte an der Küste nach den <a href="{{ wm.source_urls[2] }}" target="_blank" rel="noopener">Klimanormwerten der WMO</a>. Alle Werte sind Durchschnitte, eine einzelne Woche kann anders ausfallen.</p>
+  </article>
+  <aside class="article-aside" aria-label="Weitere Seiten">
+    <nav class="side-card" style="position:static" aria-label="Alle Monate">
+      <h2>Alle Monate</h2>
+      <div class="side-links">{% for m in weatherMonthsDe %}{% if m.url != wm.url %}<a href="{{ m.url }}">{{ m.name }} {{ icon('arrow-right') }}</a>{% endif %}{% endfor %}<a href="/de/wetter-antalya/">Heute und das ganze Jahr {{ icon('arrow-right') }}</a></div>
+    </nav>
+    <div class="side-card" style="position:static">
+      <h2>Reise nach Antalya</h2>
+      <div class="side-links"><a href="/de/wassertemperatur-antalya/">Wassertemperatur {{ icon('arrow-right') }}</a><a href="/de/things-to-do/">Sehenswürdigkeiten {{ icon('arrow-right') }}</a><a href="/hotels/" hreflang="en">Hotels (Englisch) {{ icon('arrow-right') }}</a><a href="/beaches/" hreflang="en">Strände finden (Englisch) {{ icon('arrow-right') }}</a></div>
+    </div>
+  </aside>
+</div>

@@ -44,3 +44,19 @@ test('stay counter follows 90 days in any 180', () => {
   assert.equal(stay('2027-07-01', 90, [['2026-10-03', '2026-12-31']]).days, 90);
   assert.equal(stay('', 90, []), null);
 });
+test('German month pages and the German and Russian fact pages keep to the shared figures', () => {
+  const months = require('../_data/weatherMonthsDe'), climate = require('../_data/weatherClimate'), info = require('../_data/infoPages'), map = require('../_data/translations')();
+  const text = html => String(html).replace(/<[^>]+>/g, ' ').replace(/\u00a0/g, ' '), de = (x, d = 1) => x.toFixed(d).replace('.', ',').replace(',0', '');
+  assert.equal(months.length, 12);
+  months.forEach((m, i) => {
+    const c = climate[i], all = text(JSON.stringify([m.lead, m.parts, m.faq]));
+    assert.ok(all.includes(`${de(c.high)} °C`) && all.includes(de(c.sea)), m.slug); assert.equal(map[m.translationOf].de, m.url);
+    assert.ok(all.split(/\s+/).length > 300, m.slug);
+  });
+  assert.deepEqual(info.map(p => p.lang), ['de', 'ru', 'ru']);
+  for (const p of [...months, ...info]) {
+    assert.ok(ids.has(p.photo), p.photo); assert.ok(p.seo_title.length <= 60 && p.seo_description.length <= 160, p.url); assert.ok(p.faq.length >= 3);
+    for (const [, u] of JSON.stringify(p).matchAll(/href=\\"\/(de|ru)\/things-to-do\/([a-z-]+)\//g)) assert.ok(fs.existsSync(`content/i18n/${u}/things-to-do`));
+  }
+  assert.ok(info[2].lead.includes(`${core.leg('city', 'alanya').km} км`));
+});
