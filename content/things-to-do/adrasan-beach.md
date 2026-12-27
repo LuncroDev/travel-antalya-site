@@ -9,7 +9,7 @@ district_slug: "kumluca"
 photo_id: "area-kumluca-1"
 photo_exact: true
 featured: false
-seo_title: "Adrasan Beach, Antalya: Suluada Boats, Walks and Getting There"
+seo_title: "Adrasan Beach, Antalya: Suluada Boats & Getting There"
 seo_description: "Adrasan Beach (Adrasan Koyu) in Kumluca, Antalya: a 2 km sand-and-shingle bay on the Lycian Way, with summer boat trips to Suluada. Access, season and tips."
 source_url: "https://www.antalya.bel.tr/tr/plajlar-ve-koylar"
 source_urls: ["https://www.antalya.bel.tr/tr/plajlar-ve-koylar","https://goturkiye.com/beachandfun/beaches-editerranean-turkiye","https://suluadatekneturu.com/blog-yazilari/adrasan-plajlari-koylari-en-guzel-5-plaj-rehberi-2026-608","https://www.adrasanmedcezir.com/adrasan-koyu/","https://antalyakultur.com/antalya-adrasan-koyu/","https://en.wikipedia.org/wiki/Adrasan,_Kumluca","https://wiki.riteme.site/wiki/Adrasan_Bay"]

@@ -488,4 +488,4 @@ photo_id: "kaleici-marina"
 
 <h2 class="wp-block-heading"><strong>Antalya Weather</strong></h2>
 
-<p>Antalya is one of Turkey’s most popular travel destinations, known for its turquoise coastline, sunny weather for most of the year, and vibrant city life. Before planning your trip, you can check the latest forecast on our <a href="https://travel-antalya.com/current-antalya-weather-in-turkey/" title="Current Antalya Weather, in Turkey">Antalya weather</a> page to make sure you pick the perfect time to visit.<br></p>
+<p>Antalya is one of Turkey’s most popular travel destinations, known for its turquoise coastline, sunny weather for most of the year, and vibrant city life. Before planning your trip, you can check the latest forecast on our <a href="/blog/current-antalya-weather-in-turkey/" title="Current Antalya Weather, in Turkey">Antalya weather</a> page to make sure you pick the perfect time to visit.<br></p>

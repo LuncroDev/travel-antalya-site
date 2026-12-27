@@ -9,7 +9,7 @@ photo_id: "alanya-kleopatra"
 featured: false
 last_checked: "2026-12-25"
 seo_title: "Where to Stay in Alanya: Town vs Oba vs Okurcalar"
-seo_description: "Where to stay in Alanya: the harbour, Oba, Konaklı, Türkler, İncekum and Okurcalar compared, with hotel picks, distances to Gazipaşa and Antalya airports, and FAQ."
+seo_description: "Where to stay in Alanya: the harbour, Oba, Konaklı, Türkler, İncekum and Okurcalar compared, with hotel picks and distances to both airports."
 source_url: "https://www.justinianohotels.com/deluxe-resort/hakkimizda"
 source_urls:
   - "https://www.justinianohotels.com/deluxe-resort/hakkimizda"

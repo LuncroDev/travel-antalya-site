@@ -9,7 +9,7 @@ photo_id: "gloria-golf"
 featured: false
 last_checked: "2026-12-24"
 seo_title: "Where to Stay in Belek: Kadriye vs Centre vs Boğazkent"
-seo_description: "Where to stay in Belek, Antalya: Kadriye, Belek centre, Acısu and Boğazkent compared, with airport distances, golf resorts, aquaparks, adults-only and winter picks."
+seo_description: "Where to stay in Belek, Antalya: Kadriye, the centre, Acısu and Boğazkent compared, with airport distances, golf resorts, aquaparks and adults-only picks."
 source_url: "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-dreams-resort/"
 source_urls:
   - "https://sherwoodhotels.com.tr/en/our-hotels/sherwood-dreams-resort/"

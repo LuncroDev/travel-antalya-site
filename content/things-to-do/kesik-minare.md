@@ -10,7 +10,7 @@ photo_id: "kesik-minare"
 photo_exact: true
 featured: false
 seo_title: "Kesik Minare (Broken Minaret), Antalya: History and Visiting"
-seo_description: "Kesik Minare in Kaleiçi, Antalya: its layers from agora to church to mosque, the 1896 fire, the 2017 restoration and how to visit the Şehzade Korkut Mosque today."
+seo_description: "Kesik Minare in Kaleiçi, Antalya: its layers from agora to church to mosque, the 1896 fire, the 2017 restoration and how to visit the mosque today."
 source_url: "https://basin.ktb.gov.tr/TR-394521/bakan-ersoy-restorasyon-sonrasi-sehzade-korkut-camiinde-incelemelerde-bulundu.html"
 source_urls: ["https://basin.ktb.gov.tr/TR-394521/bakan-ersoy-restorasyon-sonrasi-sehzade-korkut-camiinde-incelemelerde-bulundu.html","https://www.antalya.bel.tr/en/kaleici","https://www.ktb.gov.tr/EN-99259/antalya.html","https://islamansiklopedisi.org.tr/korkut-camii","https://www.ensonhaber.com/3-sayfa/antalyada-tarihi-camide-126-yil-sonra-ilk-namaz-kilindi","https://www.ntv.com.tr/turkiye/galeri-yanan-osmanli-eseri-cami-125-yil-sonra-ibadete-aciliyor,hDePasYJoUG88AHITT1rQw","https://www.dailysabah.com/arts/historical-sehzade-korkut-mosque-in-antalya-to-regain-former-glory/news","https://www.turkiyegazetesi.com.tr/kultur-sanat/sehzade-korkut-camii-eski-gorkemine-kavustu-1300-tas-numaralandirilip-tek-tek-monte-edildi-1101508","https://vikianitlariseviyor.toolforge.org/monuments/Q6395079"]
 last_checked: "2026-11-28"

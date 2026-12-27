@@ -9,7 +9,7 @@ photo_id: "kemer-marina"
 featured: false
 last_checked: "2026-12-24"
 seo_title: "Where to Stay in Kemer: Areas and Hotels Compared"
-seo_description: "Where to stay in Kemer, Antalya: Beldibi, Göynük, Kemer town, Kiriş, Çamyuva and Tekirova compared, with airport distances, family, adults-only and winter picks."
+seo_description: "Where to stay in Kemer, Antalya: Beldibi, Göynük, the town, Kiriş, Çamyuva and Tekirova compared, with airport distances, family and winter picks."
 source_url: "https://www.kemer.bel.tr/en/our-history"
 source_urls:
   - "https://www.kemer.bel.tr/en/our-history"

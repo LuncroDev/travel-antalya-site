@@ -9,7 +9,7 @@ district_slug: "ibradi"
 photo_id: "area-ibradi-1"
 photo_exact: true
 featured: false
-seo_title: "Ormana Village, Antalya: Button Houses, Wild Horses, How to Visit"
+seo_title: "Ormana Village, Antalya: Button Houses & Wild Horses"
 seo_description: "Ormana in İbradı, Antalya, is a UN Best Tourism Village of stone-and-cedar button houses. What to see, how to get there, where to stay and when to go."
 source_url: "https://tourism-villages.unwto.org/en/?p=21156"
 source_urls: ["https://tourism-villages.unwto.org/en/?p=21156","https://branding.goturkiye.com/ormana-the-authentic-mountain-village-on-the-turkish-riviera-selected-among-un-tourisms-2024-best-tourism-villages","https://www.pata.org/go-turkiye/ormana","https://www.dailysabah.com/life/travel/antalyas-ormana-village-wins-uns-best-tourism-village-award","https://www.dailysabah.com/feature/2017/12/02/ormana-hidden-gem-of-southern-turkey","https://www.hurriyetdailynews.com/amp/ormanas-buttoned-houses-face-demolition-due-to-planning-dispute-206435","https://hurriyetdailynews.com/best-tourism-village-expected-to-attract-more-attention-204254","https://www.turkeyfromtheinside.com/?p=2645","https://en.wikipedia.org/wiki/Erymna"]

@@ -9,7 +9,7 @@ photo_id: "commons-antalya-lara"
 featured: false
 last_checked: "2026-12-25"
 seo_title: "Where to Stay in Lara and Kundu, Antalya: Areas Compared"
-seo_description: "Where to stay in Lara and Kundu: city-side Lara, Güzeloba, Kemerağzı and the Kundu strip compared, with 30 hotels, airport distances, family, adults and winter picks."
+seo_description: "Where to stay in Lara and Kundu: city-side Lara, Güzeloba, Kemerağzı and the Kundu strip compared, with 30 hotels, airport distances and winter picks."
 source_url: "https://www.delphinhotel.com/en/delphin-be-grand-resort/overview"
 source_urls:
   - "https://www.delphinhotel.com/en/delphin-be-grand-resort/overview"

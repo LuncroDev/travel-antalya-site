@@ -15,7 +15,7 @@ source_urls:
 last_checked: "2026-12-25"
 excerpt: "Cava at Casa Sur, Kaleiçi: garden restaurant by the old walls with breakfast, sharing plates, grilled fish and cocktails. Daily 08:00–00:00, MICHELIN-listed."
 seo_title: "Cava Restaurant, Kaleiçi: Casa Sur's Garden Kitchen"
-seo_description: "Cava at Casa Sur in Kaleiçi, Antalya: a garden restaurant by the old walls with Turkish breakfast, sharing plates, grilled fish and cocktails. 2027 MICHELIN Guide."
+seo_description: "Cava at Casa Sur in Kaleiçi, Antalya: a garden restaurant by the old walls with Turkish breakfast, sharing plates and grilled fish. 2027 MICHELIN Guide."
 booking_note: "Book by WhatsApp or phone on +90 530 244 58 18 or through the form on Casa Sur's website. The hours come from the MICHELIN Guide (daily 08:00–00:00); the restaurant's own page gives none, so confirm for breakfast or a late dinner."
 michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 25 December 2026)."
 photos_official:

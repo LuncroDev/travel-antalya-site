@@ -9,7 +9,7 @@ district_slug: "muratpasa"
 photo_id: "kaleici-old-harbour"
 photo_exact: true
 featured: false
-seo_title: "Antalya Old Harbour (Kaleiçi Marina): Boat Trips and Visiting"
+seo_title: "Antalya Old Harbour (Kaleiçi Marina): Boats & Visiting"
 seo_description: "Antalya's old harbour (Kaleiçi Yat Limanı): its history, how the regulated boat trips, tickets and routes work, the lift down from Tophane, and what's nearby."
 source_url: "https://www.antalyaulasim.com.tr/Hizmetlerimiz/Yatlimani/"
 source_urls: ["https://www.antalyaulasim.com.tr/Hizmetlerimiz/Yatlimani/","https://www.antalya.bel.tr/tr/kaleici","https://www.antalya.bel.tr/Content/UserFiles/Files/Birimler_Mevzuatlar_Yeni/Kalei%C3%A7i%20Yat%20Liman%C4%B1n%C4%B1%20Kullanan%20G%C3%BCn%C3%BCbirlik%20Gezi%20Tekneleri%20Y%C3%B6netmeli%C4%9Fi.pdf","https://antalya.ktb.gov.tr/TR-67575/kaleici.html","https://www.ktb.gov.tr/EN-99329/marinas.html","https://goturkiye.com/turkishriviera/historical-centre","https://www.antalyaulasim.com.tr/Hizmetlerimiz/Antray","https://www.antalyaulasim.com.tr/Haberler/Habericerik","https://www.hurriyet.com.tr/yerel-haberler/antalya/panoramik-asansorde-manzara-kuyrugu-41092995","https://www.antalyakorfez.com/panoramik-asansor-bakimsiz-kaldi","https://www.arkiv.com.tr/proje/kaleici-panoramik-asansor/6598","https://mapcarta.com/N1420290795"]

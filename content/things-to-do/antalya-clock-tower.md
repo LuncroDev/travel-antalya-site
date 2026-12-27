@@ -9,7 +9,7 @@ district_slug: "muratpasa"
 photo_id: "commons-antalya-clock-tower-in-2015-06"
 photo_exact: true
 featured: false
-seo_title: "Antalya Clock Tower (Saat Kulesi): History and Visiting Kalekapısı"
+seo_title: "Antalya Clock Tower (Saat Kulesi): History & Visit"
 seo_description: "The Clock Tower at Kalekapısı, Antalya: the Roman-era bastion below it, when the clock was added, what to see, getting there and nearby Kaleiçi sights."
 source_url: "https://www.antalya.bel.tr/tr/kaleici"
 source_urls: ["https://www.antalya.bel.tr/tr/kaleici","https://akmed.ku.edu.tr/en/?p=7979","https://commons.wikimedia.org/wiki/File:Antalya_Clock_Tower_in_2015_06.jpg"]

@@ -20,7 +20,7 @@ source_urls:
 last_checked: "2026-12-24"
 excerpt: "Ahura in Şirinyalı, Antalya: Turkish-Persian cooking by chef Hejar Ghaemi, daily 12:30–23:30, live piano Thu–Sat. Listed in the 2027 MICHELIN Guide."
 seo_title: "Ahura Restaurant, Antalya: Persian and Turkish"
-seo_description: "Ahura in Şirinyalı, Antalya: chef Hejar Ghaemi's Turkish-Persian dishes, from fesenjan to koobideh, daily 12:30–23:30 with live piano. In the 2027 MICHELIN Guide."
+seo_description: "Ahura in Şirinyalı, Antalya: chef Hejar Ghaemi's Turkish-Persian dishes, daily 12:30–23:30 with live piano. In the 2027 MICHELIN Guide."
 booking_note: "Call or WhatsApp +90 531 088 48 45; there is no online booking. The website gives only a map link, so use MICHELIN's address: 1537. Sokak No: 4B, Şirinyalı."
 michelin_note: "Listed in the 2027 MICHELIN Guide Türkiye, without a star or Bib Gourmand (checked 24 December 2026)."
 photos_official:

@@ -1,5 +1,5 @@
 const { absoluteUrl, publicUrl, slugify } = require('../lib/content');
-const { eventStatus, eventDateLabel } = require('../lib/events');
+const { eventStatus, eventDate } = require('../lib/events');
 const { healthSchema } = require('../lib/health');
 const { guideSchema, weatherSchema, hubSchema } = require('../lib/guides');
 const { placeSchema } = require('../lib/places');
@@ -15,6 +15,17 @@ const area = item => String(item.neighborhood || '').split('/')[0].trim();
 const mentions = (text, part) => part && String(text).toLocaleLowerCase('tr').includes(part.toLocaleLowerCase('tr'));
 const isoDay = value => value instanceof Date ? value.toISOString().slice(0, 10) : (String(value || '').match(/^\d{4}-\d{2}-\d{2}/) || [''])[0];
 
+// "Cornelia Pro-Am Golf Tournament in Belek, 27 Mar – 3 Apr 2027": the longest version that Google shows in full (60 characters).
+function eventTitle(item, where) {
+  const from = eventDate(item.start_date), to = eventDate(item.end_date) || from, say = (day, o) => new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', ...o }).format(new Date(day + 'T12:00:00Z'));
+  const full = { day: 'numeric', month: 'short', year: 'numeric' }, sameYear = from.slice(0, 4) === to.slice(0, 4), sameMonth = from.slice(0, 7) === to.slice(0, 7);
+  const when = from === to ? say(from, full) : `${say(from, sameMonth ? { day: 'numeric' } : sameYear ? { day: 'numeric', month: 'short' } : full)}${sameMonth ? '–' : ' – '}${say(to, full)}`;
+  const name = item.title.replace(new RegExp(`\\s+${to.slice(0, 4)}$`), ''), bare = name.replace(/\s*\([^)]*\)/g, '').trim(), place = where && !mentions(item.title, where) ? ` in ${where}` : '';
+  const date = (item.status_uncertain === true ? 'Listed date: ' : '') + when, all = [`${name}${place}, ${date}`, `${name}, ${date}`, `${bare}${place}, ${date}`, `${bare}, ${date}`];
+  return all.find(x => x.length <= 60) || all[3];
+}
+// Short event summaries get one more useful sentence for Google.
+const fuller = (data, text) => (data.event && text && text.length < 110 ? `${text.replace(/[.\s]*$/, '.')} Checked date, venue${text.length < 92 ? ', tickets and practical tips for visitors.' : ' and tickets.'}` : text);
 // Search titles for listings that have no hand-written seo_title.
 function listingTitle(data) {
   const item = entity(data)?.data; if (!item) return '';
@@ -25,7 +36,7 @@ function listingTitle(data) {
   if (kind === 'restaurants') return /restaurant|restoran|lokanta/i.test(t) ? `${t}${place}` : `${t}${place}: Restaurant Guide`;
   if (kind === 'golf') return `${t}${place}: Golf Guide`;
   if (kind === 'things-to-do') return `${t}${mentions(t, 'antalya') ? '' : ', Antalya'}: Visitor Guide`;
-  if (kind === 'events' && eventStatus(item) !== 'awaiting') return `${t}${where && !mentions(t, where) ? ` in ${where}` : ''}, ${eventDateLabel(item)}`;
+  if (kind === 'events' && eventStatus(item) !== 'awaiting') return eventTitle(item, where);
   return t;
 }
 
@@ -39,20 +50,20 @@ const CATEGORY = {
   'Ballet & music': ['Ballet & Classical Concerts in Antalya 2027: Dates', 'Ballet, chamber music and symphony concerts in Antalya: upcoming dates, halls and ticket links. You need no Turkish for any of them.'],
   Theatre: ['Theatre in Antalya 2027: Plays, Dates & Venues', 'Plays coming to Antalya and Alanya, with checked dates, venues and ticket links. Almost all of them are in Turkish.'],
   Comedy: ['Stand-Up Comedy in Antalya 2027: Dates & Venues', 'Stand-up nights and comedy shows in Antalya with checked dates, venues and ticket links. Shows are in Turkish.'],
-  Family: ['Family Shows in Antalya 2027: Circus & Musicals', 'Circus, musicals and children’s theatre in Antalya: checked dates, times, venues and ticket links.'],
+  Family: ['Family Shows in Antalya 2027: Circus & Musicals', 'Circus, musicals and children’s theatre in Antalya: checked dates, start times, venues and ticket links, with notes on which shows need no Turkish.'],
   Sports: ['Sports Events in Antalya 2027: Marathon & Golf', 'The Runtalya marathon, golf tournaments in Belek and other sports events around Antalya, with checked dates and entry rules.'],
   Festivals: ['Festivals in Antalya 2027: Dates & Programme', 'Festivals in Antalya through the year: opera at Aspendos, the old town festival and the piano festival, with the dates we could confirm.'],
-  Culture: ['Cultural Events in Antalya 2027: Film, Books & Stage', 'Film festival, book fair and stage events in Antalya with checked dates, venues and links to the organisers.'],
-  Nightlife: ['Nightlife Events in Antalya: Parties & Galas', 'Parties, galas and club nights in Antalya with checked dates, venues and booking links.'],
-  'Trade fairs': ['Trade Fairs in Antalya 2027: ANFAŞ Expo Dates', 'Trade fairs at ANFAŞ Expo Center in Antalya: dates, opening hours and who can get in.'],
-  Conferences: ['Conferences in Antalya: Dates & Venues', 'International conferences in Antalya: dates, venues and what they change for travellers.']
+  Culture: ['Cultural Events in Antalya 2027: Film, Books & Stage', 'Film festival, book fair and stage events in Antalya with checked dates, venues, ticket prices where published and links to the organisers.'],
+  Nightlife: ['Nightlife Events in Antalya: Parties & Galas', 'Parties, New Year galas and club nights in Antalya, Lara and Belek with checked dates, venues, prices where published and booking links.'],
+  'Trade fairs': ['Trade Fairs in Antalya 2027: ANFAŞ Expo Dates', 'Trade fairs at ANFAŞ Expo Center in Antalya: dates, opening hours, how to get there and who can get in, because many fairs are for the trade only.'],
+  Conferences: ['Conferences in Antalya: Dates & Venues', 'International conferences in Antalya: dates, venues and what they change for travellers, from busy hotels to closed roads and extra security checks.']
 };
 module.exports = {
   // Language of the page ('en', 'de' or 'ru') and the English URL it translates.
   locale: localeOf,
   altKey: data => data.wm?.translationOf || data.wp?.data.translationOf || data.thing?.data.translationOf || data.hp?.translationOf || data.hl?.translationOf || data.translationOf || publicUrl(data.page.url),
   pageTitle: data => data.wm?.seo_title || data.ip?.seo_title || entity(data)?.data.seo_title || data.hp?.seo_title || data.hl?.seo_title || guide(data)?.seo_title || listingTitle(data) || entity(data)?.data.title || data.cat?.name && (CATEGORY[data.cat.name]?.[0] || `${data.cat.name} events in Antalya`) || data.pageTitle || 'Travel Antalya',
-  pageDescription: data => data.wm?.seo_description || data.ip?.seo_description || entity(data)?.data.seo_description || data.hp?.seo_description || data.hl?.seo_description || guide(data)?.seo_description || entity(data)?.data.excerpt || data.cat?.name && (CATEGORY[data.cat.name]?.[1] || `${data.cat.name} in Antalya: upcoming dates with checked venues and ticket links, and past editions.`) || data.pageDescription || 'An independent guide to Antalya and its coast.',
+  pageDescription: data => data.wm?.seo_description || data.ip?.seo_description || entity(data)?.data.seo_description || data.hp?.seo_description || data.hl?.seo_description || guide(data)?.seo_description || fuller(data, entity(data)?.data.excerpt) || data.cat?.name && (CATEGORY[data.cat.name]?.[1] || `${data.cat.name} in Antalya: upcoming dates with checked venues and ticket links, and past editions.`) || data.pageDescription || 'An independent guide to Antalya and its coast.',
   pageUrl: data => publicUrl(data.page.url),
   ogImage: data => absoluteUrl(((data.wm || data.ip) && `/images/editorial/${(data.wm || data.ip).photo}.jpg`) || entity(data)?.data.cover || data.cat?.events?.[0]?.data.cover || ((data.hp || data.hl) && `/images/editorial/${(data.hp || data.hl).photo}.jpg`) || data.ogImage),
   // Last time the page's facts were checked; used for the sitemap's <lastmod>.
@@ -102,7 +113,7 @@ module.exports = {
       schema.mainEntityOfPage = url;
     }
     const lang = localeOf(data);
-    schema.inLanguage = lang;
+    if (data.post) schema.inLanguage = lang; // schema.org knows inLanguage for articles, not for hotels, restaurants and sights
     const [sectionName, sectionUrl] = (lang !== 'en' && data.thing ? LOCAL_SECTION[lang] : SECTION[kindOf(data)]) || [];
     const crumbs = { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Travel Antalya', item: lang === 'en' ? 'https://travel-antalya.com/' : `https://travel-antalya.com/${lang}/` }] };
     if (sectionName) crumbs.itemListElement.push({ '@type': 'ListItem', position: 2, name: sectionName, item: absoluteUrl(sectionUrl) });

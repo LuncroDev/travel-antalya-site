@@ -3,7 +3,7 @@ title: "Iotape Ancient City"
 category: "Ancient Ruins"
 tagline: "A Roman harbour town on a rocky headland between Alanya and Gazipaşa, named after a Commagenian queen, with a swimming cove below the ruins"
 seo_title: "Iotape (Aytap) Ancient City, Alanya: Guide and Access"
-seo_description: "Iotape (Aytap) on the coast between Alanya and Gazipaşa: a headland acropolis, harbour street with statue bases, baths, basilica and tombs, and a cove to swim in."
+seo_description: "Iotape (Aytap) on the coast between Alanya and Gazipaşa: a headland acropolis, harbour street with statue bases, baths, tombs and a cove to swim in."
 excerpt: "Iotape (Aytap) near Alanya: a Roman and Byzantine harbour town on a headland, with statue bases, baths, a basilica, tombs and a cove for a swim."
 district_slug: "alanya"
 map_lat: 36.3202

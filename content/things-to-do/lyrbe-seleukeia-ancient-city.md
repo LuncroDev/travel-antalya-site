@@ -10,7 +10,7 @@ photo_id: "commons-lyrbe-agora-dosseman"
 photo_exact: true
 featured: false
 seo_title: "Lyrbe (Seleukeia) Ancient City, Manavgat Guide"
-seo_description: "Lyrbe, also called Seleukeia, in the hills 12 km north-east of Manavgat: the agora façades, baths and churches, the name debate, digs since 2024 and visitor tips."
+seo_description: "Lyrbe, also called Seleukeia, in the hills 12 km north-east of Manavgat: agora façades, baths and churches, the name debate, new digs and visitor tips."
 source_url: "https://kulturenvanteri.com/en/yer/lyrbe/"
 source_urls: ["https://kulturenvanteri.com/en/yer/lyrbe/","https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y2/T7/WebOnergeMetni/4505cb08-0ea5-4c68-93b1-d847a34196b1.pdf","https://www.dainst.blog/daistanbul_blog/?p=5897","https://www.wikiwand.com/en/articles/Seleucia_(Pamphylia)","https://wikiwand.com/en/Lyrbe","https://wiki.riteme.site/wiki/File:Lyrbe_4449.jpg"]
 last_checked: "2026-12-24"

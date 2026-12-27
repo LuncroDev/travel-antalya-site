@@ -15,7 +15,7 @@ source_urls:
 last_checked: "2026-12-26"
 excerpt: "Delta Hotels by Marriott Antalya Lara: an adults-only (18+) cliff-top hotel in Şirinyalı with a summer sea platform, indoor pool, sushi and Italian restaurants."
 seo_title: "Delta Hotels Antalya Lara: Adults-Only on the Cliffs"
-seo_description: "Delta Hotels by Marriott Antalya Lara: adults-only 18+, Şirinyalı cliffs, seasonal sea platform, year-round indoor pool, D Spa, five restaurants, 16.5 km to AYT."
+seo_description: "Delta Hotels by Marriott Antalya Lara: adults-only 18+, Şirinyalı cliffs, seasonal sea platform, indoor pool all year, D Spa and five restaurants."
 booking_note: "Guests must be 18 or over. The outdoor pool and the sea platform are seasonal, so in winter you get the indoor pool only; Marriott publishes no room count, room sizes or season dates for them."
 photos_official:
   - src: "/images/uploads/venue-delta-hotels-by-marriott-antalya-lara-1.jpg"

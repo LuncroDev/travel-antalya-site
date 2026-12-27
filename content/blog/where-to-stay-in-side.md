@@ -9,7 +9,7 @@ photo_id: "side-apollo"
 featured: false
 last_checked: "2026-12-25"
 seo_title: "Where to Stay in Side: Old Town vs Kumköy vs Sorgun"
-seo_description: "Where to stay in Side, Antalya: the old town edge, Kumköy, Evrenseki, Sorgun, Çolaklı and Kızılağaç compared, with airport distances, family, adults-only and winter picks."
+seo_description: "Where to stay in Side, Antalya: old town edge, Kumköy, Evrenseki, Sorgun and Çolaklı compared, with airport distances, family and adults-only picks."
 source_url: "https://www.palomahotels.com/en/paloma-perissia"
 source_urls:
   - "https://www.palomahotels.com/en/paloma-perissia"
