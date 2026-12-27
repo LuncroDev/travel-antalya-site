@@ -64,7 +64,7 @@ Zoom out and you will see Antalya roughly halfway along Türkiye's southern coas
 | Province population | 2,722,103 (2024) |
 | Provincial coastline | about 657 km |
 | Neighbouring provinces | Muğla, Burdur, Isparta, Konya, Karaman, Mersin |
-| Time zone | UTC+3 all year (no clock change) |
+| Time zone | UTC+3 all year, no clock change ([time difference](/time-in-antalya/)) |
 | Main airport | Antalya Airport (AYT), about 13 km from the centre |
 
 The population figure is the 2024 count for the province and metropolitan municipality, as given on Wikipedia. The coastline length and the list of neighbouring provinces are from the Antalya Province article.

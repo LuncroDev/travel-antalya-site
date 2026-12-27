@@ -30,7 +30,7 @@ ogType: "article"
 <div class="container article-layout">
   <article class="article-body prose">
 {% if post.data.category == 'Weather' or 'weather' in post.data.slug %}{% if post.data.slug == 'current-antalya-weather-in-turkey' %}{% set wxBig = true %}{% endif %}{% include 'weather-now.njk' %}{% else %}{% set strip = post.data.slug | toolFor(post.data.category) %}{% include 'tool-strip.njk' %}{% endif %}
-{{ body | injectFigures(figs) | safe }}
+{% if post.data.tool %}{% set parts = body | injectFigures(figs) | splitAtHeading %}{{ parts[0] | safe }}{% include 'tool-' + post.data.tool + '.njk' %}{{ parts[1] | safe }}{% else %}{{ body | injectFigures(figs) | safe }}{% endif %}
   </article>
   <aside class="article-aside" aria-label="On this page">
     {% set sections = post.templateContent | toc %}

@@ -19,6 +19,7 @@ module.exports = function () {
   }
   // Pages whose translations live at their own local-language URLs.
   const custom = {
+    '/time-in-antalya/': { de: '/de/uhrzeit-antalya/', ru: '/ru/vremya-v-antalii/' },
     '/blog/antalya-weather-by-months-what-to-expect-before-you-visit/': { de: '/de/wetter-antalya/', ru: '/ru/pogoda-v-antalii/' }
   };
   const weather = path.join(__dirname, '..', 'content', 'weather', 'de');

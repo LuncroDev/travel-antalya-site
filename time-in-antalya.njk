@@ -1,0 +1,57 @@
+---
+layout: base.njk
+pagination:
+  data: timeHub.pages
+  size: 1
+  alias: tp
+permalink: "{{ tp.url }}index.html"
+ogImage: /images/editorial/kaleici-marina.jpg
+bodyClass: tool-page
+tools_js: [harbour, ta-time]
+---
+{# Live clock, time difference and sunrise, in English, German and Russian. Words: _data/timeHub.js. Script: js/ta-time.js. The picture: js/harbour.js. #}
+{% from 'ui.njk' import icon, pic %}
+<section class="ds tl tm" data-time>
+  <div class="container container-wide ds-grid">
+    <div class="ds-copy">
+      <h1>{{ tp.h1 }}</h1>
+      <p class="tm-clock"><time>--:--</time><span class="tm-sec" aria-hidden="true">00</span></p>
+      <p class="tm-date"></p>
+      <div class="f"><label class="f-l" for="tm-zone">{{ tp.compare }}</label><select id="tm-zone">{% for c in tp.cities %}<option value="{{ c.zone }}"{% if c.inside %} data-in="{{ c.inside }}"{% endif %}>{{ c.name }}</option>{% endfor %}</select></div>
+      <p class="tm-gap" role="status"></p>
+      <div class="tm-slide">
+        <div class="tm-pair"><div><span>{{ 'Анталья' if tp.lang == 'ru' else 'Antalya' }}</span><b class="tm-a">--:--</b></div><div><span class="tm-bn"></span><b class="tm-b">--:--</b><small class="tm-day"></small></div></div>
+        <label class="f-l" for="tm-range">{{ tp.slide }}</label>
+        <input id="tm-range" type="range" min="0" max="1439" step="5" value="720">
+        <p class="tm-call"></p>
+        <button type="button" class="pl-link tm-now" hidden>{{ tp.back }}</button>
+      </div>
+      <noscript><p>{{ tp.noscript }}</p></noscript>
+    </div>
+    <div class="tm-view">
+    <figure class="tm-sky"{% for n in ['day', 'dusk', 'night'] %} data-{{ n }}-1400="/images/harbour/{{ n }}-1400.webp" data-{{ n }}-860="/images/harbour/{{ n }}-860.webp"{% endfor %} data-mask="/images/harbour/mask.webp" data-ships="/images/harbour/ships.webp">
+      <img src="/images/harbour/day-860.webp" srcset="/images/harbour/day-860.webp 860w, /images/harbour/day-1400.webp 1400w" sizes="(max-width: 960px) 135vw, 900px" alt="{{ tp.view }}" width="1400" height="1050" fetchpriority="high">
+      <button type="button" class="tm-play" aria-pressed="false" data-on="{{ tp.stop }}" data-off="{{ tp.play }}">{{ icon('play') }}{{ icon('stop') }}<span>{{ tp.play }}</span></button>
+      <figcaption><span class="tm-times"><span>{{ icon('sun') }}{{ tp.rise }} <b class="tm-rise"></b></span><span class="tm-light"></span><span>{{ icon('moon') }}{{ tp.set }} <b class="tm-set"></b></span></span></figcaption>
+    </figure>
+    </div>
+  </div>
+</section>
+<section class="section-tight section-sand" aria-labelledby="tm-all"><div class="container prose" style="max-width:var(--container,1200px)">
+  <h2 id="tm-all">{{ tp.all[0] }}</h2>
+  <p>{{ tp.all[1] }}</p>
+  <h2 id="tm-diff">{{ tp.diff[0] }}</h2>
+  <p>{{ tp.diff[1] }}</p>
+  <table class="stack-table"><thead><tr><th scope="col">{{ tp.diff[2] }}</th><th scope="col">{{ tp.diff[3] }}</th><th scope="col">{{ tp.diff[4] }}</th></tr></thead><tbody>{% for r in tp.rows %}<tr><th scope="row">{{ r.where }}</th><td data-label="{{ tp.diff[3] }}">{{ r.winter }}</td><td data-label="{{ tp.diff[4] }}">{{ r.summer }}</td></tr>{% endfor %}</tbody></table>
+</div></section>
+<section class="section-tight" aria-labelledby="tm-light"><div class="container prose" style="max-width:var(--container,1200px)">
+  <h2 id="tm-light">{{ tp.light[0] }}</h2>
+  <p>{{ tp.light[1] }} <a href="{{ tp.light[3] }}">{{ tp.light[2] }}</a>.</p>
+  <table class="tm-table"><thead><tr>{% for i in [4, 5, 6, 7] %}<th scope="col">{{ tp.light[i] }}</th>{% endfor %}</tr></thead><tbody>{% for r in tp.months %}<tr><th scope="row">{{ r.month }}</th><td>{{ r.rise }}</td><td>{{ r.set }}</td><td>{{ r.day }}</td></tr>{% endfor %}</tbody></table>
+</div></section>
+<section class="section-tight" aria-labelledby="tm-faq"><div class="container hl-narrow"><h2 id="tm-faq">{{ tp.faqTitle }}</h2><div class="faq-list">{% for f in tp.faq %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}</div></div></section>
+{% if tp.cards %}
+<section class="section-tight tool-cards" aria-labelledby="tools-title"><div class="container"><h2 id="tools-title">{{ tp.more }}</h2><div class="tool-row">
+{% for t in tp.cards %}{% set ph = editorialPhotos | photoById(t.photo) %}<a class="tile" href="{{ t.href }}">{{ pic(ph.src, t.alt, '(max-width: 700px) 82vw, 25vw', false, ph.width, ph.height) }}<span class="tile-copy"><small>{{ t.text }}</small><strong>{{ t.title }}{{ icon('arrow-up-right') }}</strong></span></a>{% endfor %}
+</div></div></section>
+{% else %}{% set skipTool = tp.url %}{% include 'tool-cards.njk' %}{% endif %}

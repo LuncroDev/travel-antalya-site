@@ -88,3 +88,52 @@ test('beaches and areas point at real pages, photos and road nodes', () => {
   for (const a of areas) { assert.ok(core.BASES[a.id], a.id); assert.ok(ids.has(a.photo), a.id); assert.equal(Object.keys(a.s).length, 12); }
   for (const f of fs.readdirSync('content/blog').filter(n => n.endsWith('.md'))) { const t = toolFor(f.replace('.md', '')); if (t) assert.ok(ids.has(t.photo), f); }
 });
+test('Antalya clock: time zones, summer time and the length of the day', () => {
+  const T = require('../js/ta-time'), jan = new Date('2027-01-15T12:00:00Z'), jul = new Date('2027-07-15T12:00:00Z');
+  assert.deepEqual(['Europe/London', 'Europe/Berlin', 'Europe/Moscow', 'Asia/Kolkata', 'America/New_York'].map(z => [T.gap(z, jan), T.gap(z, jul)]), [[-180, -120], [-120, -60], [0, 0], [150, 150], [-480, -420]]);
+  assert.equal(T.clock(-60), '23:00'); assert.equal(T.span(-150, 'en'), '2 hours 30 minutes'); assert.equal(T.span(60, 'de'), '1 Stunde'); assert.deepEqual([60, 120, 300, 1260].map(m => T.span(m, 'ru')), ['1 час', '2 часа', '5 часов', '21 час']);
+  // Same times as the table in our sunrise article, which was checked against two other calculators.
+  const min = t => t.split(':')[0] * 60 + Number(t.split(':')[1]), table = fs.readFileSync('content/blog/sunrise-sunset-daylight-hours-antalya.md', 'utf8').matchAll(/^\| (\d+) (\w{3}) 2027 \| [\d:]+ \| ([\d:]+) \| [\d:]+ \| ([\d:]+) \|/gm);
+  let rows = 0; for (const [, d, m, rise, set] of table) { const s = T.sun(2027, 'JanFebMarAprMayJunJulAugSepOctNovDec'.indexOf(m) / 3 + 1, Number(d)); assert.ok(Math.abs(s.rise - min(rise)) <= 1 && Math.abs(s.set - min(set)) <= 1, `${d} ${m}: ${T.clock(s.rise)} ${T.clock(s.set)}`); rows++; }
+  assert.equal(rows, 24);
+  const { pages } = require('../_data/timeHub');
+  assert.deepEqual(pages.map(p => p.lang), ['en', 'de', 'ru']);
+  for (const p of pages) { assert.equal(p.months.length, 12); assert.ok(p.rows.length >= 9 && p.faq.length === 5); assert.ok(p.title.length <= 60 && p.description.length <= 160, p.lang); }
+  assert.deepEqual(pages.map(p => [p.cities[0].name, p.rows[0].winter]), [['London', '3 hours behind'], ['Berlin', '2 Stunden früher'], ['Москва', 'Одинаковое время']]);
+});
+test('month picker: the months fit the wish, and every month has its article', () => {
+  const { score } = require('../js/month-picker'), { months, likes } = require('../_data/monthPicker');
+  const best = (...wants) => months.map((m, i) => [score(m, wants), i]).sort((a, b) => b[0] - a[0] || a[1] - b[1]).slice(0, 3).map(x => months[x[1]].name);
+  assert.ok(best('swim').includes('August')); assert.ok(!best('hike').some(m => ['June', 'July', 'August', 'September'].includes(m)));
+  assert.equal(best('swim', 'ruins')[0], 'October'); assert.ok(best('cheap', 'quiet').some(m => ['January', 'February', 'December'].includes(m)));
+  for (const m of months) { for (const [k] of likes) assert.ok(m.fit[k] >= 0 && m.fit[k] <= 100, `${m.name} ${k}`); assert.ok(fs.existsSync(`content${m.href.slice(0, -1)}.md`), m.href); }
+});
+test('trip cost: the parts add up and follow the choices', () => {
+  const { sum } = require('../js/trip-cost'), { prices, bases } = require('../_data/tripCost');
+  const q = { adults: 2, kids: 0, nights: 7, month: 5, base: 'city', eat: 'simple', ride: 'bus', sights: 3, hotel: 0 }, c = sum(q, prices);
+  assert.ok(Math.abs(c.total - (c.hotel + c.food + c.air + c.around + c.sights)) < 1e-9); assert.equal(c.sights, 66); assert.equal(c.hotel, 0);
+  assert.equal(sum({ ...q, eat: 'allin' }, prices).food, 0); assert.equal(sum({ ...q, ride: 'none' }, prices).around, 0); assert.equal(sum({ ...q, ride: 'car' }, prices).air, 0); assert.equal(sum({ ...q, hotel: 90 }, prices).hotel, 630);
+  assert.ok(sum({ ...q, eat: 'comfy' }, prices).total > c.total && sum({ ...q, nights: 14 }, prices).total > c.total && sum({ ...q, ride: 'taxi' }, prices).around > c.around);
+  for (const b of bases) for (const ride of ['none', 'bus', 'taxi', 'car']) for (const kids of [0, 3]) { const x = sum({ ...q, base: b.id, ride, kids }, prices); assert.ok(Object.values(x).every(Number.isFinite), `${b.id} ${ride}`); }
+});
+test('golf finder: limits per club, and per course at Antalya Golf Club', () => {
+  const { check } = require('../js/golf-finder'), { clubs } = require('../_data/golfHub'), limits = slug => clubs.find(c => c.slug === slug).limits;
+  assert.equal(check(limits('carya-golf-club'), 36, 1), 'yes'); assert.equal(check(limits('carya-golf-club'), 37, 1), 'no');
+  assert.equal(check(limits('antalya-golf-club'), 24, 1), 'yes'); assert.equal(check(limits('antalya-golf-club'), 26, 1), 'Pasha'); assert.equal(check(limits('antalya-golf-club'), 30, 1), 'no'); assert.equal(check(limits('antalya-golf-club'), 30, 2), 'Pasha');
+  assert.equal(clubs.length, fs.readdirSync('content/golf').filter(f => f.endsWith('.md')).length);
+});
+test('harbour picture: light follows the sun, boats stay on the sea', () => {
+  const H = require('../js/harbour');
+  for (let s = -200; s <= 200; s += 7) { const w = H.weights(s); assert.ok(Math.abs(w[0] + w[1] + w[2] - 1) < 1e-9 && w.every(x => x >= 0 && x <= 1), String(s)); }
+  assert.deepEqual(H.weights(120), [1, 0, 0]); assert.deepEqual(H.weights(-120), [0, 0, 1]); assert.ok(H.weights(-24)[1] > .9);
+  assert.ok(Math.abs(H.moon(Date.UTC(2026, 11, 24, 1, 28)) - .5) < .02, 'full moon on 24 December 2026');
+  for (const way of H.WAYS) { assert.ok(H.BOATS[way.boat], way.boat); for (let t = 0; t < way.secs; t += 3) { const p = H.where(way, t); if (p) assert.ok(p.y > 336 && p.y < 560 && p.scale > 0 && p.scale < 1, `${way.boat} ${t}`); } assert.ok(H.where(way, 0), 'every boat is out when the page opens'); }
+  const html = fs.readFileSync('time-in-antalya.njk', 'utf8'); for (const f of ['day-1400', 'day-860', 'dusk-1400', 'dusk-860', 'night-1400', 'night-860', 'mask', 'ships']) assert.ok(fs.statSync(`images/harbour/${f}.webp`).size < 300000, f);
+  // The photo is CC BY-SA: author, licence and what we changed stand on /photography/, which every footer links to.
+  const ph = photos.find(p => p.id === 'kaleici-marina'); assert.equal(ph.author + ' ' + ph.license, 'REHBER0770 CC BY-SA 4.0'); assert.match(ph.changes, /harbour picture.*same licence/);
+});
+test('photos in the trip cost and golf tools exist', () => {
+  const ids = new Set(photos.map(p => p.id)), { bases, eating } = require('../_data/tripCost'), { clubs } = require('../_data/golfHub');
+  for (const b of bases) assert.ok(ids.has(b.photo) && b.alt, b.id); for (const e of eating) assert.ok(fs.existsSync(e.photo.slice(1)) && e.alt, e.id);
+  for (const c of clubs) { assert.ok(fs.existsSync(`images/clubs/${c.slug}.webp`), c.slug); assert.ok(c.tip, c.slug); }
+});

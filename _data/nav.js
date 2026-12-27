@@ -38,6 +38,7 @@ module.exports = {
           { label: 'Drive times', href: '/distances/' },
           { label: 'Weather today & forecast', href: '/blog/current-antalya-weather-in-turkey/' },
           { label: 'Weather by month', href: '/blog/antalya-weather-by-months-what-to-expect-before-you-visit/' },
+          { label: 'Time in Antalya', href: '/time-in-antalya/' },
           { label: 'Hospitals & pharmacies', href: '/health/hospitals/' },
           { label: 'Health & treatment', href: '/health/' },
           { label: 'Accessible Antalya', href: '/accessible-antalya/' }

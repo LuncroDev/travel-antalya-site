@@ -1,0 +1,26 @@
+{# Trip cost. Data: _data/tripCost.js and _data/fares.json, script: js/trip-cost.js #}
+{% from 'ui.njk' import icon, pic %}
+{% macro lab(i, text) %}{{ icon(i) }}{{ text }}{% endmacro %}
+{% macro step(name, i, label, value, min, max) %}<div class="f"><span class="f-l" id="tc-{{ name }}">{{ lab(i, label) }}</span><div class="step" data-step role="group" aria-labelledby="tc-{{ name }}"><button type="button" data-by="-1" aria-label="One less">−</button><output aria-live="polite">{{ value }}</output><button type="button" data-by="1" aria-label="One more">+</button><input type="hidden" name="{{ name }}" value="{{ value }}" min="{{ min }}" max="{{ max }}"></div></div>{% endmacro %}
+<section class="tl tc" data-cost aria-labelledby="tc-title">
+  <h2 id="tc-title">What will your trip cost?</h2>
+  <div class="tc-grid">
+    <form>
+      <div class="tc-row tc-four">{{ step('adults', 'users', 'Adults', 2, 1, 10) }}{{ step('kids', 'family', 'Children under 12', 0, 0, 6) }}{{ step('nights', 'moon', 'Nights', 7, 1, 28) }}{{ step('sights', 'ticket', 'Sights with a ticket', 3, 0, 12) }}</div>
+      <div class="tc-row"><div class="f"><label class="f-l" for="tc-base">{{ lab('pin', 'Staying in') }}</label><select id="tc-base" name="base">{% for b in tripCost.bases %}{% set ph = editorialPhotos | photoById(b.photo) %}<option value="{{ b.id }}" data-src="{{ ph.src | opt(640) }}" data-set="{{ ph.src | srcset }}" data-alt="{{ b.alt }}">{{ b.name }}</option>{% endfor %}</select></div><div class="f"><label class="f-l" for="tc-month">{{ lab('calendar', 'Month') }}</label><select id="tc-month" name="month">{% for m in tripCost.months %}<option value="{{ loop.index }}"{% if loop.index == 5 %} selected{% endif %}>{{ m }}</option>{% endfor %}</select></div><div class="f"><label class="f-l" for="tc-hotel">{{ lab('bed', 'Hotel a night, if known') }}</label><div class="tc-eur"><span aria-hidden="true">€</span><input id="tc-hotel" name="hotel" type="number" inputmode="numeric" min="0" max="5000" placeholder="0"></div></div></div>
+      <fieldset class="f"><legend class="f-l">{{ lab('food', 'Eating') }}</legend><div class="tc-eat">{% for x in tripCost.eating %}<label><input type="radio" name="eat" value="{{ x.id }}"{% if loop.first %} checked{% endif %}><span><img src="{{ x.photo }}" alt="{{ x.alt }}" width="480" height="640" loading="lazy" decoding="async"><b>{{ x.name }}</b><small data-eat="{{ x.id }}">{% if x.day %}€{{ x.day }} a day{% else %}in the hotel price{% endif %}</small></span></label>{% endfor %}</div></fieldset>
+      <fieldset class="f"><legend class="f-l">{{ lab('compass', 'Getting around') }}</legend><div class="seg">{% for x in [['bus', 'Bus and tram', 'bus'], ['taxi', 'Taxi', 'taxi'], ['car', 'Rental car', 'car'], ['none', 'I stay at the hotel', 'bed']] %}<label><input type="radio" name="ride" value="{{ x[0] }}"{% if loop.first %} checked{% endif %}><span>{{ icon(x[2]) }}{{ x[1] }}</span></label>{% endfor %}</div></fieldset>
+    </form>
+    <div class="tc-out">
+      <div class="tc-card">{% set ph = editorialPhotos | photoById(tripCost.bases[0].photo) %}
+        {{ pic(ph.src, tripCost.bases[0].alt, '(max-width: 760px) 100vw, 700px', false, ph.width, ph.height) }}
+        <div class="tc-sum"><p class="tc-total" role="status">€475</p><p class="tc-for">for 2 people, 7 nights in Antalya city, without the hotel</p></div>
+      </div>
+      <div class="tc-bar" aria-hidden="true">{% for k in ['hotel', 'food', 'around', 'air', 'sights'] %}<i data-b="{{ k }}"></i>{% endfor %}</div>
+      <ul>{% for k in [['hotel', 'Hotel', 'bed'], ['food', 'Food', 'food'], ['around', 'Getting around', 'bus'], ['air', 'Airport transfer', 'plane'], ['sights', 'Tickets', 'landmark']] %}<li data-k="{{ k[0] }}"{% if k[0] == 'hotel' %} hidden{% endif %}><i data-b="{{ k[0] }}" aria-hidden="true">{{ icon(k[2]) }}</i><span>{{ k[1] }}<small></small></span><b></b></li>{% endfor %}</ul>
+      <div class="tc-foot"><p class="tc-each"></p><button type="button" class="pl-link tc-cur">Show in lira</button></div>
+    </div>
+  </div>
+  <p class="tl-note">A rough sum from the prices below. Flights, shopping and drinks at dinner are not in it.</p>
+  <script type="application/json">{{ {prices: tripCost.prices, fares: tripCost.fares} | jsonForHtml | safe }}</script>
+</section>
