@@ -10,9 +10,9 @@ bodyClass: tool-page
 tools_js: [flight-board]
 tools_css: flights
 ---
-{# PREVIEW: arrivals and departures. Words and airports: _data/flightHub.js, script: js/flight-board.js, base map: images/flights/map.svg (Natural Earth). #}
+{# Arrivals and departures. Words: _data/flightHub.js, flights: /api/flights (netlify/functions/flights.mjs), script: js/flight-board.js, base map: images/flights/map.svg (Natural Earth). #}
 {% from 'ui.njk' import icon, pic %}
-<section class="fb tl" data-flights>
+<section class="fb tl is-waiting" data-flights>
   <div class="container container-wide">
     <h1>{{ tp.h1 }}</h1>
     <form class="fb-form" role="search">
@@ -22,10 +22,11 @@ tools_css: flights
     </form>
     <div class="fb-grid">
       <div class="fb-board">
-        <p class="fb-sample">{{ icon('info') }}{{ tp.sample }}</p>
-        <ul class="fb-list"></ul>
+        <ul class="fb-list">{% for i in range(0, 8) %}<li class="fb-blank" aria-hidden="true"><i></i><i></i><i></i></li>{% endfor %}</ul>
         <p class="fb-none" hidden>{{ tp.empty }}</p>
-        <button type="button" class="fb-more">{{ tp.more }}{{ icon('chevron-down') }}</button>
+        <p class="fb-down">{{ tp.down }} <a href="https://www.antalya-airport.aero/homepage" target="_blank" rel="noopener">antalya-airport.aero</a></p>
+        <button type="button" class="fb-more" hidden>{{ tp.more }}{{ icon('chevron-down') }}</button>
+        <p class="fb-src">{{ tp.updated }} <b>--:--</b> · {{ tp.source }} <a href="https://aerodatabox.com/" target="_blank" rel="noopener">AeroDataBox</a></p>
       </div>
       <figure class="fb-map">
         <svg viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="{{ tp.map[0] }}"><image href="/images/flights/map.svg" width="1000" height="1000"/><g class="fb-arcs"></g><g class="fb-home" transform="translate(607 728)"><circle class="fb-ring" r="16"/><circle class="fb-ring two" r="16"/><circle r="9"/></g><g class="fb-names"></g><g class="fb-planes"></g></svg>
@@ -33,7 +34,7 @@ tools_css: flights
       </figure>
     </div>
   </div>
-  <script type="application/json">{{ {lang: tp.lang, say: tp.say, terminal: tp.terminal, dom: tp.dom, map: tp.map, airlines: flightHub.airlines, airports: flightHub.airports, areas: flightHub.areas | withPhotos(editorialPhotos), hotel: tp.hotel} | jsonForHtml | safe }}</script>
+  <script type="application/json">{{ {lang: tp.lang, say: tp.say, terminal: tp.terminal, dom: tp.dom, map: tp.map, airlines: flightHub.airlines, areas: flightHub.areas | withPhotos(editorialPhotos), hotel: tp.hotel} | jsonForHtml | safe }}</script>
 </section>
 <section class="section-tight section-sand" aria-labelledby="fb-hotel"><div class="container fb-hotel tl">
   <h2 id="fb-hotel">{{ tp.hotel.h }}</h2>
