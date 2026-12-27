@@ -36,11 +36,12 @@ module.exports = {
           { label: 'Antalya map', href: '/map/' },
           { label: 'Beach finder', href: '/beaches/' },
           { label: 'Drive times', href: '/distances/' },
+          { label: 'What will it cost?', href: '/blog/is-antalya-expensive-for-tourists-cost-of-travel-explained/#tc-title' },
+          { label: 'Which month suits you?', href: '/blog/what-is-the-best-time-to-visit-antalya-for-ideal-weather/#mp-title' },
           { label: 'Weather today & forecast', href: '/blog/current-antalya-weather-in-turkey/' },
           { label: 'Weather by month', href: '/blog/antalya-weather-by-months-what-to-expect-before-you-visit/' },
           { label: 'Time in Antalya', href: '/time-in-antalya/' },
           { label: 'Hospitals & pharmacies', href: '/health/hospitals/' },
-          { label: 'Health & treatment', href: '/health/' },
           { label: 'Accessible Antalya', href: '/accessible-antalya/' }
         ] }
       ],
