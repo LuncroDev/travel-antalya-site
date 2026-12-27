@@ -129,7 +129,8 @@ test('harbour picture: light follows the sun, boats stay on the sea', () => {
   assert.ok(Math.abs(H.moon(Date.UTC(2026, 11, 24, 1, 28)) - .5) < .02, 'full moon on 24 December 2026');
   for (const way of H.WAYS) { assert.ok(H.BOATS[way.boat], way.boat); for (let t = 0; t < way.secs; t += 3) { const p = H.where(way, t); if (p) assert.ok(p.y > 336 && p.y < 560 && p.scale > 0 && p.scale < 1, `${way.boat} ${t}`); } assert.ok(H.where(way, 0), 'every boat is out when the page opens'); }
   const html = fs.readFileSync('time-in-antalya.njk', 'utf8'); for (const f of ['day-1400', 'day-860', 'dusk-1400', 'dusk-860', 'night-1400', 'night-860', 'mask', 'ships']) assert.ok(fs.statSync(`images/harbour/${f}.webp`).size < 300000, f);
-  assert.match(html, /tp\.credit/); for (const p of require('../_data/timeHub').pages) assert.match(p.credit, /REHBER0770.*CC BY-SA 4\.0/);
+  // The photo is CC BY-SA: author, licence and what we changed stand on /photography/, which every footer links to.
+  const ph = photos.find(p => p.id === 'kaleici-marina'); assert.equal(ph.author + ' ' + ph.license, 'REHBER0770 CC BY-SA 4.0'); assert.match(ph.changes, /harbour picture.*same licence/);
 });
 test('photos in the trip cost and golf tools exist', () => {
   const ids = new Set(photos.map(p => p.id)), { bases, eating } = require('../_data/tripCost'), { clubs } = require('../_data/golfHub');
