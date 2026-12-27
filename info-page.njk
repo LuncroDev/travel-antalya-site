@@ -22,7 +22,7 @@ ogType: "article"
 <p>{{ ip.lead | safe }}</p>
 {% for t in ip.tables %}<h2>{{ t.title }}</h2>
 {% if t.intro %}<p>{{ t.intro | safe }}</p>
-{% endif %}<table><thead><tr>{% for h in t.head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead><tbody>{% for r in t.rows %}<tr><th scope="row">{{ r[0] | safe }}</th>{% for c in r.slice(1) %}<td>{{ c | safe }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>
+{% endif %}<table class="fit-table"><thead><tr>{% for h in t.head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead><tbody>{% for r in t.rows %}<tr><th scope="row">{{ r[0] | safe }}</th>{% for c in r.slice(1) %}<td>{{ c | safe }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>
 {% if t.after %}<p>{{ t.after | safe }}</p>
 {% endif %}{% endfor %}{% for part in ip.parts %}<h2>{{ part[0] }}</h2>
 <p>{{ part[1] | safe }}</p>

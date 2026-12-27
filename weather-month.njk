@@ -21,19 +21,19 @@ ogType: "article"
   <article class="article-body prose">
 <p>{{ wm.lead | safe }}</p>
 <h2 id="auf-einen-blick">{{ wm.name }} auf einen Blick</h2>
-<table><tbody>{% for x in wm.glance %}<tr><th scope="row">{{ x[0] }}</th><td>{{ x[1] }}</td></tr>{% endfor %}</tbody></table>
+<table class="fit-table"><tbody>{% for x in wm.glance %}<tr><th scope="row">{{ x[0] }}</th><td>{{ x[1] }}</td></tr>{% endfor %}</tbody></table>
 {% for part in wm.parts %}
 <h2>{{ part[0] }}</h2>
 {% if part[1] is string %}<p>{{ part[1] | safe }}</p>{% else %}<ul>{% for li in part[1] %}<li>{{ li | safe }}</li>{% endfor %}</ul>{% endif %}
 {% if loop.index == 2 %}
 <h2 id="kueste">{{ wm.name }} an der Küste</h2>
-<table><thead><tr><th scope="col">Ort</th><th scope="col">Tag / Nacht</th><th scope="col">Regen</th></tr></thead><tbody>{% for c in wm.coast %}<tr><th scope="row"><a href="{{ c.href }}">{{ c.name }}</a></th>{% for v in c.cells %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>
+<table class="fit-table"><thead><tr><th scope="col">Ort</th><th scope="col">Tag / Nacht</th><th scope="col">Regen</th></tr></thead><tbody>{% for c in wm.coast %}<tr><th scope="row"><a href="{{ c.href }}">{{ c.name }}</a></th>{% for v in c.cells %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>
 <p>Das sind die amtlichen Mittelwerte 1991–2020 der nächsten Wetterstation. Die Tabelle oben beruht auf der längeren Messreihe der Stadt, deshalb weichen die Zahlen leicht ab. Auf den verlinkten Seiten finden Sie auch die aktuelle Vorhersage.</p>
 {% endif %}{% endfor %}
 <h2 id="gepaeck">Was Sie einpacken</h2>
 <p>{{ wm.pack }}</p>
 <h2 id="vergleich">{{ wm.name }} im Vergleich</h2>
-<table><thead><tr><th scope="col">Monat</th><th scope="col">Tag / Nacht</th><th scope="col">Regentage</th><th scope="col">Meer</th></tr></thead><tbody>{% for n in wm.near %}<tr><th scope="row">{% if n.here %}{{ n.name }}{% else %}<a href="{{ n.url }}">{{ n.name }}</a>{% endif %}</th>{% for v in n.cells %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>
+<table class="fit-table"><thead><tr><th scope="col">Monat</th><th scope="col">Tag / Nacht</th><th scope="col">Regentage</th><th scope="col">Meer</th></tr></thead><tbody>{% for n in wm.near %}<tr><th scope="row">{% if n.here %}{{ n.name }}{% else %}<a href="{{ n.url }}">{{ n.name }}</a>{% endif %}</th>{% for v in n.cells %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>
 <h2 id="faq">Häufige Fragen</h2>
 {% for f in wm.faq %}<h3>{{ f[0] }}</h3>
 <p>{{ f[1] }}</p>

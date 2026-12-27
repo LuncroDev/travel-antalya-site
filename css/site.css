@@ -872,3 +872,5 @@ details.event-admission-note p { margin: 8px 0 0; }
   .ev-card .date-badge small { font-size: .7rem; }
   .ev-card .date-badge strong { font-size: 1.35rem; margin-top: 2px; }
 }
+/* Short tables that must fit a phone without scrolling. */
+@media (max-width: 600px) { .prose .fit-table :is(th, td) { padding-left: 0; padding-right: 8px; } .prose .fit-table :is(th, td):last-child { padding-right: 0; } }
