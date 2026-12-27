@@ -130,8 +130,9 @@
 </div>
 {%- endmacro %}
 
+{# The path runs 40 units past the right edge, because the animated wave drifts 24 units to the left. #}
 {% macro wave(fill='var(--bg)', cls='') -%}
-<svg class="wave {{ cls }}" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="{{ fill }}" d="M0 64c160-46 320-62 520-34s340 74 560 66 260-50 360-70v94H0Z"/></svg>
+<svg class="wave {{ cls }}" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="{{ fill }}" d="M0 64c160-46 320-62 520-34s340 74 560 66 260-50 360-70l40-8V120H0Z"/></svg>
 {%- endmacro %}
 
 {# Full-bleed photo hero with a wave, then the page title below it. #}
