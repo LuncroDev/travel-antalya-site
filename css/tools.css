@@ -450,6 +450,7 @@
 .prose .tl h2 { margin: 0 0 18px; }
 
 /* Time */
+.tm h1 { font-size: clamp(2.25rem, 4.6vw, 3.75rem); }  /* two lines beside the picture, in all three languages */
 .tm .ds-grid { grid-template-columns: minmax(0, 480px) minmax(0, 1fr); }
 .tm-clock { display: flex; align-items: baseline; gap: 10px; margin: 18px 0 0; color: var(--blue); font: 700 clamp(5rem, 9vw, 8rem)/.95 var(--display); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
 .tm-sec { font-size: .3em; color: var(--orange); min-width: 1.4em; }
@@ -477,7 +478,6 @@
 .tm-play:focus-visible { outline: 3px solid #FFD66B; outline-offset: 2px; }
 .tm-play .i { width: 20px; height: 20px; }
 .tm-play .i + .i, .tm-play[aria-pressed="true"] .i { display: none; } .tm-play[aria-pressed="true"] .i + .i { display: block; }
-.tm-credit { margin: 12px 0 0; font-size: 1rem; line-height: 1.4; color: var(--muted); }
 
 /* Month picker */
 .tl .mp-best { font-weight: 700; color: var(--blue-deep); font-size: 1.1875rem; margin: 22px 0 6px; }
