@@ -14,6 +14,10 @@ module.exports = {
     { href: '/trip-planner/', title: 'Trip planner', text: 'Say what you like. Get each day on a map.', photo: 'commons-antalya-varyant', cta: 'Plan my days' },
     { href: '/beaches/', title: 'Beach finder', text: 'Sand or pebbles, free or quiet: 17 beaches.', photo: 'kaputas-beach', cta: 'Find my beach' },
     { href: '/where-to-stay/', title: 'Where to stay', text: 'Six quick taps to the right area for you.', photo: 'kalkan-harbour', cta: 'Find my area' },
-    { href: '/distances/', title: 'How far is it?', text: 'Drive times between every town and sight.', photo: 'commons-tahtali-cirali-strand', cta: 'Check a drive' }
+    { href: '/distances/', title: 'How far is it?', text: 'Drive times between every town and sight.', photo: 'commons-tahtali-cirali-strand', cta: 'Check a drive' },
+    // `hub`: only on /plan-your-trip/, which lists every tool. The other pages keep one row of four.
+    { href: '/blog/what-is-the-best-time-to-visit-antalya-for-ideal-weather/#mp-title', title: 'Which month?', text: 'Heat, sea and prices. Pick what matters to you.', photo: 'kemer-marina', hub: true },
+    { href: '/blog/is-antalya-expensive-for-tourists-cost-of-travel-explained/#tc-title', title: 'Trip cost', text: 'Your days, your style, the total in euros.', photo: 'commons-menemen-varuna-gezgin-cafe-kaleici-old-town-antalya-turkey', hub: true },
+    { href: '/time-in-antalya/', title: 'Time in Antalya', text: 'The clock, the light and the time at home.', photo: 'commons-clock-tower-antalya', hub: true }
   ]
 };
