@@ -85,7 +85,7 @@ When an offer says "Antalya", check the exact town. Belek is about 30 km east of
 
 ## How far is Antalya from other places?
 
-Road distances and typical travel times from Antalya city, from Turkey Travel Planner's tables. Times are averages for car and coach travel, including short rest stops.
+Road distances and typical travel times from Antalya city. The long routes are from Turkey Travel Planner's tables, with short rest stops. Kaş, Alanya, Side and Kemer are from our [distance page](/distances/), measured from the old town.
 
 | From Antalya to | Distance by road | Typical time |
 |---|---|---|
@@ -96,10 +96,10 @@ Road distances and typical travel times from Antalya city, from Turkey Travel Pl
 | Konya | 350 km (218 mi) | about 6 hours |
 | Pamukkale | 240 km (149 mi) | about 4 hours |
 | Fethiye (coast road) | 295 km (183 mi) | about 6 hours |
-| Kaş | 185 km (115 mi) | about 3 hours |
-| Alanya | 115 km (72 mi) | about 2 hours |
-| Side | 65 km (40 mi) | about 1 hour |
-| Kemer | 35 km (22 mi) | about 40 minutes |
+| Kaş | 187 km (116 mi) | about 3 h 25 min |
+| Alanya | 138 km (86 mi) | about 2 h 15 min |
+| Side | 72 km (45 mi) | about 1 h 20 min |
+| Kemer | 44 km (27 mi) | about 50 minutes |
 
 Flying is much quicker for the long distances. Pegasus puts the Istanbul to Antalya flight at about an hour, and Turkish Airlines flies the route from Istanbul too. Ideas for combining places are in our [Lycian coast road trip](/blog/lycian-coast-road-trip-three-days/) and [winter day trips from Antalya](/blog/winter-day-trips-from-antalya/).
 

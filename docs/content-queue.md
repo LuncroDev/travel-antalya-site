@@ -3,7 +3,7 @@
 Ideas for the daily run. Take from the top, move finished items to **Done** with the date and URL,
 and add new ideas so the list never runs dry. Check the folder first — never duplicate a page.
 
-## Blog guides (2 per day)
+## Blog guides (ideas only; the daily plan is in CONTENT-GUIDE.md §1)
 Note (2026-11-09): 37 imported guides landed on `main` the same day (where to stay, families, food, airport transport,
 Kaleiçi, beach holiday overview…). Check `content/blog/` for overlap before writing any topic below.
 - Aspendos Opera and Ballet Festival: how to plan your evening
@@ -464,7 +464,7 @@ Kaleiçi, beach holiday overview…). Check `content/blog/` for overlap before w
   - Balibey and Müsellim mosques could share a short Muratpaşa neighbourhood walk (AKMED: late 15th c. and 1796) once coordinates and Commons photos are checked
   - Mövenpick Resort Antalya Tekirova follow-up: Accor's pages give no board basis, season or airport distance — recheck the hotel page in spring 2027 and add them
 
-## Things to do / trips (1 per day)
+## Things to do / trips
 - (Done 2026-11-25 — /things-to-do/antalya-ethnography-museum/; no Commons photo of the museum found) Antalya Ethnography Museum (free; Turkish Museums page 1951, winter 08:30–17:30) — check the address conflict first (see Fixes)
 - (Damlataş Cave done 2026-11-30 — /things-to-do/damlatas-cave/; no official hours or fee) · Kekova sunken city / Simena (blog /blog/kekova-boat-trips/ exists — link it)
 - (Antiphellos Ancient Theatre done 2026-11-27 — /things-to-do/antiphellos-ancient-theatre/) Next in Kaş: the Lion Tomb and Doric (Akdam) rock tomb could carry their own page once a Commons photo of each is verified (Amitchell125's "Antiphellos - Doric tomb.jpg" and "Inscription on the King's Tomb, Kaş, Turkey.png", CC BY-SA 4.0 per the WLM Q4775098 page; the runner got 429 for the Doric tomb thumbnail)
@@ -477,7 +477,7 @@ Kaleiçi, beach holiday overview…). Check `content/blog/` for overlap before w
 - Suna & İnan Kıraç Kaleiçi Museum: checked 2026-11-17 — AKMED's pages give history (opened 18 May 1996; house + Aya Yorgi church) but no current hours or fees; the only visitor notice is an undated reopening (Tue–Sun 09:00–18:00, closed Mondays). Photo `kaleici-museum` already exists. Write when hours are published.
 - (Done 2026-12-06 — /things-to-do/goynuk-canyon/) Göynük Canyon (Kemer): GoTürkiye canyons page (stored copy: 4.5 km long, 13 km from Kemer, Lycian Way, camping allowed) and the DKMP 6th regional directorate's national-parks page (Beydağları Sahil Milli Parkı, 1972, 311,658 decares; Göynük Kanyonu listed as walking route, rest stop and campsite); kemer.gov.tr/goynuk-kanyonu robots-unreachable, turquietourisme.ktb.gov.tr and likyayolu.ktb.gov.tr pages failed; no official hours or fee. Commons "Göynük_Kanyon_Kemer_Antalya_Turkey.jpg" (md5 path 9/95) credit unreadable — retry its file page, then add it
 
-## Golf (1 per day until covered, then golf guides)
+## Golf
 - 2026-11-09 check: no unlisted Antalya club found. Kaya Eagles = Kaya Palazzo; Titanic/Tat Golf = Cullinan Links;
   Pasha & Sultan = Antalya Golf Club; Faldo = Cornelia. The TGF 2026 calendar names a "Cullinan – Termessos" course —
   check whether the Cullinan profile needs a third course. Write golf guides from now on.

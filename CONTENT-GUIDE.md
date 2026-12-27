@@ -4,20 +4,21 @@ This file is the brief for the automated daily run and for anyone adding content
 ("research X and add it"). Read `DESIGN.md` for how pages look; this file says **what to write and how**.
 The site is English-language. Today's date and Antalya time (Europe/Istanbul) apply to every date check.
 
-## 1. Daily plan: fewer new pages, deeper pages (since 2026-12-10)
+## 1. Daily plan: make existing pages win (since 2026-12-27)
 
-Google and AdSense judge the site on its weakest pages. In November 2026 the run published about
-100 blog posts while 100 hotel pages stayed at about 80 words, so the daily run now spends most of
-its effort making existing pages good. Quality over count: never pad.
+Search Console for September to December 2026: Google shows the site often, but mostly at positions 8 to 20, where nobody
+clicks. Pages that answer one search in the first sentence, with checked numbers, move up. Ten new items a day did not help,
+and pages about Turkish-language shows brought no visitors. So the run improves more than it adds.
 
 | # | Type | What |
 |---|---|---|
-| 4 | **Thin page upgrades** | Pick from `_data/thinPages.json` (run `node scripts/thin-pages.js` first): hotels first, then golf, restaurants, things to do. Rewrite each to 350+ words, see §1a. |
-| 2 | Events | Only upcoming events with a date confirmed on the organiser/ticket page. |
-| 1 | New page **or** blog guide | One new hotel, restaurant, attraction or a long-form guide from `docs/content-queue.md` (see §4). Skip it on a day nothing is genuinely new and verifiable. |
+| 2 | **Rewrites** | The next two posts from the list in §1b. |
+| 2 | **Thin or old pages** | From `_data/thinPages.json` (run `node scripts/thin-pages.js` first), see §1a. When it is empty: the pages with the oldest `last_checked`, hotels first (season dates, prices, what is new for 2027). |
+| 0–1 | New page | Only from §1c, or a topic with its monthly searches written next to it. Check first that no page covers it already. |
+| 0–2 | Events | Only what a visitor without Turkish can enjoy: concerts by known names, ballet, opera, classical music, sport, festivals. The date must be confirmed on the organiser or ticket page. **No new pages for Turkish plays, stand-up or children's theatre.** |
 
-When `_data/thinPages.json` is empty, switch the 4 upgrades to refreshing the oldest `last_checked` pages
-(prices, opening dates, seasons) and to improving blog posts that get no search traffic.
+On a day with nothing worth adding, do the rewrites and the old pages only. When the list in §1b is finished, take posts with
+many impressions and few clicks from the newest Search Console export in `docs/`, or the oldest `last_checked`.
 
 ### 1a. How to upgrade a thin page
 
@@ -31,6 +32,52 @@ When `_data/thinPages.json` is empty, switch the 4 upgrades to refreshing the ol
 - Add `seo_title` (under 60 characters, with the place and area) and `seo_description` (under 155 characters).
 - Link 2 to 4 related pages on the site (the destination page, nearby things to do, a relevant blog guide).
 - A page leaves `thinPages.json` by itself once it passes 300 words; it then returns to Google and gets ads again.
+
+### 1b. Rewrites, in this order
+
+These 17 posts are long, vague and unchecked, but they stand on the searches with the most demand. Keep the slug and the
+`date`. Move a row to the bottom as "done, date" when it is live.
+
+| Post (`content/blog/`) | The search it should win (UK searches a month) |
+|---|---|
+| what-are-the-best-things-to-do-in-antalya-for-first-time-visitors | things to do in antalya (4,400), stuff to do in antalya (3,600) |
+| old-town-antalya-kaleici-what-to-see-why-visit | old town antalya (1,600), kaleici antalya (720) |
+| where-to-stay-in-antalya-best-areas-for-different-travelers | best area to stay in antalya (320), where to stay in antalya |
+| top-attractions-in-antalya-you-shouldnt-miss | antalya attractions (1,600), places to visit in antalya (590) |
+| is-antalya-good-for-a-beach-holiday-best-beaches-explained | antalya beaches (1,000), antalya beach holiday |
+| antalya-travel-guide-everything-you-need-to-know-before-visiting | antalya travel guide, travel to antalya |
+| a-brief-history-of-antalya-from-ancient-times-to-today | antalya history, history of antalya |
+| is-antalya-good-for-families-things-to-do-in-antalya-with-kids | things to do in antalya with kids |
+| what-food-is-antalya-known-for-local-dishes-to-try | antalya food, what to eat in antalya |
+| how-to-get-to-antalya-flights-airport-transport-options | how to get to antalya, flight time to antalya |
+| what-country-is-antalya-in-and-why-its-so-popular | what country is antalya in |
+| is-antalya-in-europe-or-asia-geography-explained | is antalya in europe or asia |
+| is-antalya-worth-visiting-honest-pros-cons-for-travelers | is antalya worth visiting |
+| what-is-antalya-famous-for-culture-history-nature | what is antalya famous for |
+| what-to-do-in-antalya-besides-beaches-hidden-experiences | things to do in antalya besides the beach |
+| antalya-vs-other-turkish-destinations-which-one-should-you-choose | antalya or bodrum, antalya or istanbul |
+| discover-why-everyone-is-asking-is-antalya-nice-a-travel-guide | is antalya nice, what is antalya like |
+
+How a rewrite looks. Models: `is-antalya-safe-for-tourists-what-travelers-should-know`, `car-hire-in-antalya`,
+`is-antalya-weather-good-in-april-for-a-holiday-or-too-risky`.
+
+- The first sentence answers the search, in bold. No scene-setting before it.
+- One table with the numbers people look for: price, time, distance, opening hours. Each number from a page opened today, or from our own checked pages. Distances and drive times always from `/distances/`.
+- H2 headings that match what people type. 800 to 1,300 words. Short sentences, everyday words.
+- `faq` in the front matter (4 to 6 questions, `q` and `a`) and the same words in the body under `## Questions people ask`. It becomes FAQ markup by itself.
+- `seo_title` up to 60 characters with the main search in it, `seo_description` up to 155 with two or three real numbers.
+- `last_checked` today, `source_urls` filled in. Then the page shows "Updated …" instead of the old date.
+- Delete every sentence that could stand on any travel site: "a perfect mix of", "something for everyone", "widely known as".
+- Link to and from at least three related pages. Two posts must not aim at the same search: if they do, make one the main page and let the other cover something narrower.
+
+### 1c. New pages worth making
+
+Only these for now, one at a time. Volumes are UK or German searches a month.
+
+- All-inclusive hotels in Antalya compared: how to choose by area and budget (1,600)
+- Antalya excursions: which day trips are worth it, with prices (720)
+- German: Privattransfer vom Flughafen Antalya, Preise nach Ort (2,400), under `/de/`
+- German: Sehenswürdigkeiten in Antalya, die besten zehn (1,900), under `/de/`
 
 ## 2. Hard rules (AdSense + honesty)
 
@@ -132,12 +179,12 @@ photo_id: "editorial-photo-id"
 - Voice: warm, confident, specific — like a well-travelled friend. Short sentences. No filler
   ("nestled", "hidden gem", "a feast for the senses", "whether you're… or…").
 - SEO: one main keyword in title, slug, first paragraph and one H2; 2–4 related keywords naturally.
-  Use H2/H3 headings every 150–250 words, lists for practical info, and a short FAQ (3–4 questions)
-  at the end of blog guides.
+  Use H2/H3 headings every 150–250 words, lists for practical info, and a short FAQ (4–6 questions)
+  at the end of blog guides, also in the front matter as `faq` (see §1b).
 - **Internal links:** every item links to 3+ existing pages (district, hotels area filter, related
   things to do, events). Use relative URLs like `/things-to-do/aspendos-theatre/`.
 - External links: official sources only.
-- Blog guides: 1,200–2,000 words.
+- Blog guides: 800–1,300 words. Longer only when the facts need it.
 
 ## 5. Daily procedure
 
@@ -147,7 +194,7 @@ photo_id: "editorial-photo-id"
 4. Photos: §2.6. Then `python3 scripts/optimize-images.py`.
 5. Move used topics in `docs/content-queue.md` to *Done* with the date; add 5+ new ideas.
 6. `npm run validate` — must pass. Fix, never skip.
-7. One commit: `content: YYYY-MM-DD — N upgraded, M new (hotels: …, events: …)`; push to `main` (one deploy).
+7. One commit: `content: YYYY-MM-DD — N rewritten, N upgraded, M new`; push to `main` (one deploy).
 8. Report what was added, with links, and anything skipped and why.
 
 ## Venue photos
