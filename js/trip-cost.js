@@ -30,9 +30,11 @@
     var KEYS = ['hotel', 'food', 'around', 'air', 'sights'];
     function render() {
       form.querySelectorAll('[data-step]').forEach(function (s) { var i = s.querySelector('input'); s.querySelector('output').textContent = i.value; var b = s.querySelectorAll('button'); b[0].disabled = Number(i.value) <= Number(i.min); b[1].disabled = Number(i.value) >= Number(i.max); });
-      var q = { adults: n('adults'), kids: n('kids'), nights: n('nights'), month: n('month'), base: e.base.value, eat: e.eat.value, ride: e.ride.value, sights: n('sights'), hotel: n('hotel') }, c = sum(q, D.prices), people = q.adults + q.kids;
+      var q = { adults: n('adults'), kids: n('kids'), nights: n('nights'), month: n('month'), base: e.base.value, eat: e.eat.value, ride: e.ride.value, sights: n('sights'), hotel: n('hotel') }, c = sum(q, D.prices), people = q.adults + q.kids, place = e.base.options[e.base.selectedIndex], photo = box.querySelector('.tc-card img');
       box.querySelector('.tc-total').textContent = money(c.total);
-      box.querySelector('.tc-for').textContent = 'for ' + people + (people === 1 ? ' person, ' : ' people, ') + q.nights + (q.nights === 1 ? ' night' : ' nights') + (q.hotel ? '' : ', without the hotel');
+      box.querySelector('.tc-for').textContent = 'for ' + people + (people === 1 ? ' person, ' : ' people, ') + q.nights + (q.nights === 1 ? ' night' : ' nights') + ' in ' + place.textContent + (q.hotel ? '' : ', without the hotel');
+      if (photo.alt !== place.dataset.alt) { photo.srcset = place.dataset.set; photo.src = place.dataset.src; photo.alt = place.dataset.alt; }
+      box.querySelectorAll('[data-eat]').forEach(function (s) { var tlDay = D.prices.food[s.dataset.eat]; if (tlDay) s.textContent = money(tlDay / D.fares.eur) + ' a day'; });
       box.querySelector('.tc-each').innerHTML = 'That is <strong>' + money(c.each) + '</strong> a person a day' + (q.hotel ? ', not counting the hotel.' : '.');
       var why = {
         hotel: q.hotel ? q.nights + ' × €' + q.hotel : '', food: q.eat === 'allin' ? 'Included in your hotel' : q.eat === 'simple' ? 'Breakfast plate, soup and lahmacun, a kebab and three teas a day' : 'Full Turkish breakfast, burger lunch, two mezes and grilled fish a day',

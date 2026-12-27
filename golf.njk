@@ -17,13 +17,13 @@ tools_js: [golf-finder]
     {% include 'tool-golf.njk' %}
     <div class="table-wrap">
       <table class="stack-table">
-        <thead><tr><th scope="col">Club</th><th scope="col">Courses, par and length</th><th scope="col">Handicap limit</th><th scope="col">18 holes, winter / spring</th><th scope="col">Good to know</th></tr></thead>
+        <thead><tr>{% for h in [['picture', 'Club'], ['golf', 'Courses, par and length'], ['target', 'Handicap limit'], ['wallet', '18 holes'], ['info', 'Good to know']] %}<th scope="col"><span class="gf-h">{{ icon(h[0]) }}{{ h[1] }}</span></th>{% endfor %}</tr></thead>
         <tbody>{% for c in golfHub.clubs %}
-          <tr data-club data-limits='{{ c.limits | jsonForHtml | safe }}' data-night="{{ 1 if c.night else 0 }}" data-priced="{{ 1 if c.winter else 0 }}" data-big="{{ 1 if c.holes > 18 else 0 }}" data-price="{{ c.winter or 999 }}"><th scope="row"><a href="/golf/{{ c.slug }}/">{{ c.name }}</a><br><span class="gf-say"></span></th>
-            <td data-label="Courses"><span>{% for x in c.courses %}{{ x[0] }}{% if x[1] %}, par {{ x[1] }}{% endif %}{% if x[2] %}, {{ x[2] }}{% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %}</span></td>
+          <tr data-club data-limits='{{ c.limits | jsonForHtml | safe }}' data-night="{{ 1 if c.night else 0 }}" data-priced="{{ 1 if c.winter else 0 }}" data-big="{{ 1 if c.holes > 18 else 0 }}" data-price="{{ c.winter or 999 }}"><th scope="row"><div class="gf-club"><img src="/images/clubs/{{ c.slug }}.webp" alt="{{ c.name }} golf course" width="336" height="252" loading="lazy" decoding="async"><div><a href="/golf/{{ c.slug }}/">{{ c.name }}</a><span class="gf-say"></span></div></div></th>
+            <td data-label="Courses"><div>{% for x in c.courses %}<span class="gf-li">{{ icon('golf') }}<span>{{ x[0] }}{% if x[1] %}, par {{ x[1] }}{% endif %}{% if x[2] %}, {{ x[2] | replace(' m', ' m') }}{% endif %}</span></span>{% endfor %}</div></td>
             <td data-label="Handicap"><span>Men {{ c.men }}<br>Women {{ c.women }}</span></td>
-            <td data-label="18 holes"><span>{% if c.winter %}€{{ c.winter }} winter<br>€{{ c.spring }} spring{% else %}Ask the club{% endif %}</span></td>
-            <td data-label="Good to know"><span>{% if c.buggy %}{{ c.buggy }}<br>{% endif %}{{ c.lit }}</span></td></tr>{% endfor %}
+            <td data-label="18 holes"><span>{% if c.winter %}<strong>€{{ c.winter }}</strong> winter<br><strong>€{{ c.spring }}</strong> spring{% else %}Ask the club{% endif %}</span></td>
+            <td data-label="Good to know"><div>{% if c.buggy %}<span class="gf-li">{{ icon('buggy') }}<span>{{ c.buggy }}</span></span>{% endif %}<span class="gf-li">{{ icon(c.tip) }}<span>{{ c.lit }}</span></span></div></td></tr>{% endfor %}
         </tbody>
       </table>
     </div>

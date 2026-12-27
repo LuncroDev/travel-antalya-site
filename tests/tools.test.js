@@ -122,3 +122,17 @@ test('golf finder: limits per club, and per course at Antalya Golf Club', () => 
   assert.equal(check(limits('antalya-golf-club'), 24, 1), 'yes'); assert.equal(check(limits('antalya-golf-club'), 26, 1), 'Pasha'); assert.equal(check(limits('antalya-golf-club'), 30, 1), 'no'); assert.equal(check(limits('antalya-golf-club'), 30, 2), 'Pasha');
   assert.equal(clubs.length, fs.readdirSync('content/golf').filter(f => f.endsWith('.md')).length);
 });
+test('harbour picture: light follows the sun, boats stay on the sea', () => {
+  const H = require('../js/harbour');
+  for (let s = -200; s <= 200; s += 7) { const w = H.weights(s); assert.ok(Math.abs(w[0] + w[1] + w[2] - 1) < 1e-9 && w.every(x => x >= 0 && x <= 1), String(s)); }
+  assert.deepEqual(H.weights(120), [1, 0, 0]); assert.deepEqual(H.weights(-120), [0, 0, 1]); assert.ok(H.weights(-24)[1] > .9);
+  assert.ok(Math.abs(H.moon(Date.UTC(2026, 11, 24, 1, 28)) - .5) < .02, 'full moon on 24 December 2026');
+  for (const way of H.WAYS) { assert.ok(H.BOATS[way.boat], way.boat); for (let t = 0; t < way.secs; t += 3) { const p = H.where(way, t); if (p) assert.ok(p.y > 336 && p.y < 560 && p.scale > 0 && p.scale < 1, `${way.boat} ${t}`); } assert.ok(H.where(way, 0), 'every boat is out when the page opens'); }
+  const html = fs.readFileSync('time-in-antalya.njk', 'utf8'); for (const f of ['day-1400', 'day-860', 'dusk-1400', 'dusk-860', 'night-1400', 'night-860', 'mask', 'ships']) assert.ok(fs.statSync(`images/harbour/${f}.webp`).size < 300000, f);
+  assert.match(html, /tp\.credit/); for (const p of require('../_data/timeHub').pages) assert.match(p.credit, /REHBER0770.*CC BY-SA 4\.0/);
+});
+test('photos in the trip cost and golf tools exist', () => {
+  const ids = new Set(photos.map(p => p.id)), { bases, eating } = require('../_data/tripCost'), { clubs } = require('../_data/golfHub');
+  for (const b of bases) assert.ok(ids.has(b.photo) && b.alt, b.id); for (const e of eating) assert.ok(fs.existsSync(e.photo.slice(1)) && e.alt, e.id);
+  for (const c of clubs) { assert.ok(fs.existsSync(`images/clubs/${c.slug}.webp`), c.slug); assert.ok(c.tip, c.slug); }
+});

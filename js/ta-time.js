@@ -51,19 +51,11 @@
       if (!same) { var o = document.createElement('option'); o.value = mine; o.textContent = mine.split('/').pop().replace(/_/g, ' '); names[mine] = o.textContent; sel.insertBefore(o, sel.firstChild); }
       sel.value = mine;
     }
-    function lerp(a, b, t) { return a.map(function (x, i) { return Math.round(x + (b[i] - x) * t); }); }
-    function rgb(c) { return 'rgb(' + c.join(',') + ')'; }
-    var SKY = { night: [[7, 27, 48], [22, 58, 92], [9, 38, 62]], dusk: [[58, 92, 140], [247, 152, 96], [40, 84, 122]], day: [[92, 182, 226], [205, 236, 246], [38, 128, 178]] };
+    // The harbour picture follows the clock: minutes of sun, counted from the nearest sunrise or sunset, minus when the sun is down.
+    var scene = typeof TAHarbour === 'undefined' ? null : TAHarbour.mount(sky);
     function paint(min, s) {
-      var up = (min - s.rise) / (s.set - s.rise), low = Math.min(Math.abs(min - s.rise), Math.abs(min - s.set)), day = min >= s.rise && min <= s.set, c;
-      if (day) c = low < 60 ? [0, 1, 2].map(function (i) { return lerp(SKY.dusk[i], SKY.day[i], low / 60); }) : SKY.day;
-      else c = low < 70 ? [0, 1, 2].map(function (i) { return lerp(SKY.dusk[i], SKY.night[i], low / 70); }) : SKY.night;
-      sky.style.setProperty('--top', rgb(c[0])); sky.style.setProperty('--low', rgb(c[1])); sky.style.setProperty('--sea', rgb(c[2]));
-      sky.style.setProperty('--stars', day ? 0 : Math.min(1, low / 70)); sky.classList.toggle('is-night', !day);
-      // The sun crosses from the east on the left to the mountains in the west on the right. At night the moon takes the same road.
-      var t = day ? up : (min > s.set ? min - s.set : min + 1440 - s.set) / (1440 - s.set + s.rise);
-      var x = 70 + t * 660, y = 372 - Math.sin(Math.PI * t) * (day ? 262 : 230);
-      el('.tm-orb').setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ')'); el('.tm-glint').setAttribute('transform', 'translate(' + x.toFixed(1) + ' 0)');
+      var near = Math.min(Math.abs(min - s.rise), Math.abs(min - s.set)), up = min >= s.rise && min <= s.set;
+      if (scene) scene.light(up ? near : -near, min < (s.rise + s.set) / 2);
     }
     function render() {
       var at = new Date(), home = offset(HOME, at), local = new Date(at.getTime() + home * 60000), now = local.getUTCHours() * 60 + local.getUTCMinutes(), min = held === null ? now : held;
@@ -84,8 +76,18 @@
       el('.tm-rise').textContent = clock(s.rise); el('.tm-set').textContent = clock(s.set); el('.tm-light').textContent = Math.floor((s.set - s.rise) / 60) + W.h + (s.set - s.rise) % 60 + W.min + W.light;
       paint(min, s);
     }
-    range.addEventListener('input', function () { held = Number(range.value); render(); });
-    el('.tm-now').addEventListener('click', function () { held = null; render(); range.focus(); });
+    range.addEventListener('input', function () { stop(); held = Number(range.value); render(); });
+    ['pointerdown', 'focus'].forEach(function (e) { range.addEventListener(e, function () { if (scene && scene.ahead) scene.ahead(); }, { once: true }); });
+    el('.tm-now').addEventListener('click', function () { stop(); held = null; render(); range.focus(); });
+    // One whole day in 18 seconds, then back to the present.
+    var play = el('.tm-play'), run = 0;
+    function stop() { if (!run) return; clearInterval(run); run = 0; label(false); }
+    function label(on) { play.setAttribute('aria-pressed', on); play.querySelector('span').textContent = play.getAttribute(on ? 'data-on' : 'data-off'); }
+    if (play) play.addEventListener('click', function () {
+      if (run) { stop(); return; } if (scene && scene.ahead) scene.ahead();
+      var from = Number(range.value), t0 = Date.now(); label(true);
+      run = setInterval(function () { var k = (Date.now() - t0) / 18000; if (k >= 1) { stop(); held = null; } else { held = Math.round(from + k * 1440) % 1440; range.value = held; } render(); }, 60);
+    });
     sel.addEventListener('change', render); render(); setInterval(render, 1000);
   }
   return { offset: offset, gap: gap, sun: sun, clock: clock, span: span, start: start };
