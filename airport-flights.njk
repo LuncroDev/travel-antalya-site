@@ -1,0 +1,52 @@
+---
+layout: base.njk
+pagination:
+  data: flightHub.pages
+  size: 1
+  alias: tp
+permalink: "{{ tp.url }}index.html"
+ogImage: /images/editorial/commons-antalya-airport-ayt-turkey-2022.jpg
+bodyClass: tool-page
+tools_js: [flight-board]
+tools_css: flights
+---
+{# Arrivals and departures. Words: _data/flightHub.js, flights: /api/flights (netlify/functions/flights.mjs), script: js/flight-board.js, base map: images/flights/map.svg (Natural Earth). #}
+{% from 'ui.njk' import icon, pic %}
+<section class="fb tl is-waiting" data-flights>
+  <div class="container container-wide">
+    <h1>{{ tp.h1 }}</h1>
+    <form class="fb-form" role="search">
+      <div class="fb-tabs" role="group" aria-label="{{ tp.arr }} / {{ tp.dep }}"><button type="button" data-dir="arr" aria-pressed="true">{{ icon('landing') }}{{ tp.arr }}</button><button type="button" data-dir="dep" aria-pressed="false">{{ icon('takeoff') }}{{ tp.dep }}</button></div>
+      <p class="fb-now">{{ tp.now }} <b>--:--</b></p>
+      <div class="fb-find"><label class="f-l" for="fb-q">{{ tp.search }}</label><span>{{ icon('search') }}<input id="fb-q" type="search" autocomplete="off" placeholder="{{ tp.hint }}"></span></div>
+    </form>
+    <div class="fb-grid">
+      <div class="fb-board">
+        <ul class="fb-list">{% for i in range(0, 8) %}<li class="fb-blank" aria-hidden="true"><i></i><i></i><i></i></li>{% endfor %}</ul>
+        <p class="fb-none" hidden>{{ tp.empty }}</p>
+        <p class="fb-down">{{ tp.down }} <a href="https://www.antalya-airport.aero/homepage" target="_blank" rel="noopener">antalya-airport.aero</a></p>
+        <button type="button" class="fb-more" hidden>{{ tp.more }}{{ icon('chevron-down') }}</button>
+        <p class="fb-src">{{ tp.updated }} <b>--:--</b> · {{ tp.source }} <a href="https://aerodatabox.com/" target="_blank" rel="noopener">AeroDataBox</a></p>
+      </div>
+      <figure class="fb-map">
+        <svg viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="{{ tp.map[0] }}"><image href="/images/flights/map.svg" width="1000" height="1000"/><g class="fb-arcs"></g><g class="fb-home" transform="translate(607 728)"><circle class="fb-ring" r="16"/><circle class="fb-ring two" r="16"/><circle r="9"/></g><g class="fb-names"></g><g class="fb-planes"></g></svg>
+        <figcaption><b></b><span>{{ tp.note }}</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <script type="application/json">{{ {lang: tp.lang, say: tp.say, terminal: tp.terminal, dom: tp.dom, map: tp.map, airlines: flightHub.airlines, areas: flightHub.areas | withPhotos(editorialPhotos), hotel: tp.hotel} | jsonForHtml | safe }}</script>
+</section>
+<section class="section-tight section-sand" aria-labelledby="fb-hotel"><div class="container fb-hotel tl">
+  <h2 id="fb-hotel">{{ tp.hotel.h }}</h2>
+  <fieldset class="f"><legend class="f-l">{{ tp.hotel.q }}</legend><div class="seg">{% for a in flightHub.areas %}<label><input type="radio" name="fb-area" value="{{ a.id }}"{% if loop.first %} checked{% endif %}><span>{{ a[tp.lang] }}</span></label>{% endfor %}</div></fieldset>
+  <ul class="fb-ways">{% set first = flightHub.areas[0] %}{% set ph = editorialPhotos | photoById(first.photo) %}
+    <li data-way="drive">{{ pic(ph.src, first.alt[0 if tp.lang == 'en' else 1], '(max-width: 960px) 100vw, 40vw', false, ph.width, ph.height) }}<span></span><b></b><small></small></li>
+    {% for w in [['taxi', 'taxi'], ['vip', 'van'], ['bus', 'bus']] %}<li data-way="{{ w[0] }}"><i aria-hidden="true">{{ icon(w[1]) }}</i><span>{{ tp.hotel[w[0]] }}</span><b></b><small></small></li>{% endfor %}</ul>
+  <a class="text-link" href="{{ tp.hotel.href }}">{{ tp.hotel.link }} {{ icon('arrow-right') }}</a>
+</div></section>
+{% set ap = editorialPhotos | photoById('commons-antalya-airport-ayt-turkey-2022') %}
+<section class="section-tight" aria-labelledby="fb-term"><div class="container">
+  <h2 id="fb-term">{{ tp.term.h }}</h2>
+  <ul class="hl-cards">{% for i in tp.term.cards %}<li>{{ icon(i.icon) }}<h3>{{ i.t }}</h3><p>{{ i.x }}</p></li>{% endfor %}</ul>
+</div></section>
+<section class="section-tight" aria-labelledby="fb-faq"><div class="container hl-narrow"><h2 id="fb-faq">{{ tp.faqTitle }}</h2><div class="faq-list">{% for f in tp.faq %}<details><summary>{{ f[0] }}</summary><p>{{ f[1] }}</p></details>{% endfor %}</div></div></section>

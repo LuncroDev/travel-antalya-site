@@ -12,6 +12,7 @@ module.exports = function (eleventyConfig) {
   const { slugify, jsonForHtml, absoluteUrl } = require('./lib/content');
   eleventyConfig.addFilter('slugify', slugify);
   eleventyConfig.addFilter('jsonForHtml', jsonForHtml);
+  eleventyConfig.addFilter('withPhotos', function (list, photos) { return list.map(a => { const src = photos.find(p => p.id === a.photo).src; return { ...a, src: eleventyConfig.getFilter('opt')(src, 640), set: eleventyConfig.getFilter('srcset')(src) }; }); }); // preview only
   eleventyConfig.addFilter('absoluteUrl', absoluteUrl);
   eleventyConfig.addFilter('mapPoints', require('./lib/map').mapPoints);
   for (const [name, fn] of Object.entries(require('./lib/explore'))) eleventyConfig.addFilter(name, fn);
