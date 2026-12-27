@@ -40,7 +40,7 @@
 .is-off .fb-state { background: #D92D3A; color: #fff; } .is-off .fb-time b, .is-off .fb-city b { text-decoration: line-through; opacity: .7; }
 .is-landed .fb-state, .is-gone .fb-state, .is-plan .fb-state, .is-wait .fb-state { background: rgba(255, 255, 255, .14); color: #fff; }
 .is-air .fb-state { background: rgba(122, 196, 240, .22); color: #BFE4FA; } .is-maybe .fb-state, .is-div .fb-state { background: #F59A52; color: #331500; }
-.is-late .fb-time b, .is-landed s + b { color: #FFB27A; }
+.is-late .fb-time b, .fb-time .is-behind { color: #FFB27A; }
 .is-soon .fb-code { animation: fb-pulse 1.6s ease-in-out infinite; }
 @keyframes fb-pulse { 50% { box-shadow: 0 0 0 6px rgba(255, 214, 107, .28); } }
 .fb-open { padding: 4px 24px 20px; }
