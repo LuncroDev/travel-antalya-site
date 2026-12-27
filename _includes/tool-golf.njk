@@ -1,0 +1,9 @@
+{# Golf course finder: sits on top of the comparison table on /golf/. Script: js/golf-finder.js #}
+<div class="tl gf" data-golf-finder>
+  <form aria-label="Find a course for your handicap">
+    <div class="gf-hcp"><label class="f-l" for="gf-h">Your handicap</label><output for="gf-h">28</output><input id="gf-h" name="hcp" type="range" min="0" max="54" value="28"></div>
+    <fieldset class="f"><legend class="f-l">Limits for</legend><div class="seg"><label><input type="radio" name="who" value="1" checked><span>Men</span></label><label><input type="radio" name="who" value="2"><span>Women</span></label></div></fieldset>
+    <fieldset class="f"><legend class="f-l">It should have</legend><div class="picks">{% for x in [['night', 'Floodlit holes'], ['priced', 'Published prices'], ['big', 'More than 18 holes']] %}<label><input type="checkbox" name="want" value="{{ x[0] }}"><span>{{ x[1] }}</span></label>{% endfor %}</div></fieldset>
+  </form>
+  <p class="gf-count" role="status">Set your handicap to see which clubs take you.</p>
+</div>

@@ -8,7 +8,7 @@ const clubs = [
   { slug: 'national-golf-club', name: 'National', holes: 18, courses: [['National', 72, '6,403 m']], men: 36, women: 36, winter: 95, spring: 170, buggy: 'Buggy €60 extra', lit: 'Last holes floodlit', stay: 'regnum-carya' },
   { slug: 'cullinan-links-golf-club', name: 'Cullinan Links', holes: 36, courses: [['Aspendos', 72, '5,807'], ['Olympos', 71, '5,407']], men: 36, women: 44, winter: 140, spring: 220, buggy: 'Shared buggy included', lit: 'Floodlit rounds for 8 or more', stay: 'cullinan-belek' },
   { slug: 'cornelia-golf-club', name: 'Cornelia', holes: 27, courses: [['King, Queen and Prince', 72, '6,324 to 6,411 m']], men: 28, women: 36, winter: 120, spring: 190, buggy: 'Buggy €50 extra', lit: 'Designed by Nick Faldo', stay: 'cornelia-diamond-golf-resort-spa' },
-  { slug: 'gloria-golf-club', name: 'Gloria', holes: 45, courses: [['Old', 72, '6,529 m'], ['New', 72, '6,523 m'], ['Verde (9 holes)', 35, '2,923 m']], men: 36, women: 40, winter: null, spring: null, buggy: '', lit: 'The most holes in Belek', stay: 'gloria-golf-resort' },
+  { slug: 'gloria-golf-club', name: 'Gloria', holes: 45, courses: [['Old', 72, '6,529 m'], ['New', 72, '6,523 m'], ['Verde (9 holes)', 35, '2,923 m']], men: 36, women: 40, winter: null, spring: null, buggy: '', lit: 'Floodlit nine for 8 or more', stay: 'gloria-golf-resort' },
   { slug: 'antalya-golf-club', name: 'Antalya Golf Club', holes: 36, courses: [['PGA Sultan', 72, '6,477 m'], ['Pasha', 72, '5,769 m']], men: '24 Sultan, 28 Pasha', women: '24 Sultan, 36 Pasha', winter: null, spring: null, buggy: '', lit: 'Sultan has the strictest limit', stay: 'kempinski-hotel-the-dome-belek' },
   { slug: 'montgomerie-maxx-royal-golf-club', name: 'Montgomerie Maxx Royal', holes: 18, courses: [['Championship', 72, '6,522 m']], men: 28, women: 36, winter: null, spring: null, buggy: '', lit: 'Holes 10 to 18 floodlit', stay: 'maxx-royal-belek-golf-resort' },
   { slug: 'sueno-golf-club', name: 'Sueno', holes: 36, courses: [['Pines', 72, '6,413 m'], ['Dunes', 69, '5,643 m']], men: 36, women: 36, winter: null, spring: null, buggy: '', lit: 'Limit can drop to 28 at busy times', stay: 'sueno-hotels-golf-belek' },
@@ -16,6 +16,9 @@ const clubs = [
   { slug: 'robinson-nobilis-golf-club', name: 'ROBINSON Nobilis', holes: 18, courses: [['Nobilis', null, '']], men: 28, women: 36, winter: null, spring: null, buggy: '', lit: 'Quiet parkland at Acısu', stay: 'robinson-nobilis' },
   { slug: 'lykia-links-antalya', name: 'Lykia Links', holes: 18, courses: [['Links', null, 'about 6,900 m']], men: 28, women: 36, winter: null, spring: null, buggy: '', lit: 'Seaside links east of Side', stay: '' }
 ];
+// For the finder on /golf/. Antalya Golf Club sets a limit for each course, so it has two lines: [course, men, women].
+const NIGHT = ['carya-golf-club', 'national-golf-club', 'cullinan-links-golf-club', 'montgomerie-maxx-royal-golf-club', 'gloria-golf-club'];
+for (const c of clubs) { c.limits = c.slug === 'antalya-golf-club' ? [['PGA Sultan', 24, 24], ['Pasha', 28, 36]] : [['', c.men, c.women]]; c.night = NIGHT.includes(c.slug); }
 const faq = [
   { q: 'How many golf courses are there in Belek?', a: 'We count ten clubs with 270 holes between them. The local tourism union speaks of 15 courses, because some clubs have two or three. Lykia Links, near Side, is an eleventh club on the same coast.' },
   { q: 'How much does a round of golf cost in Belek?', a: 'At the clubs that publish prices, 18 holes cost €95 to €140 from December to early February and €170 to €220 in spring and autumn 2026–27. A buggy adds €50 to €60, except at Cullinan Links, where a shared one is included. Hotel guests often pay less.' },

@@ -20,6 +20,7 @@ source_urls:
 - "https://ticaret.gov.tr/haberler/ticaret-bakanligi-tarafindan-fiyat-etiketi-yonetmeliginde-degisiklik-yapildi"
 - "https://www.turkishmuseums.com/museum/detail/1963-antalya-aspendos-archaeological-site/1963/4"
 - "https://www.thelandoflegends.com/en/theme-park"
+tool: "cost"
 faq:
 - q: "Is Antalya cheap for tourists?"
   a: "For local food, public transport and ruins, yes. A bus ride costs €0.80, lahmacun about €4.50 and most ancient sites €5 to €15. Restaurants by the sea, theme parks and long taxi rides are not cheap."

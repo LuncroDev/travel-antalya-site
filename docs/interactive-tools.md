@@ -6,10 +6,16 @@
 | `/map/`, homepage map | `js/explorer.js` | same |
 | `/beaches/` | `js/beach-finder.js` | `_data/beaches.js` |
 | `/where-to-stay/` | `js/stay-finder.js` | `_data/stayAreas.js` |
+| `/time-in-antalya/`, `/de/uhrzeit-antalya/`, `/ru/vremya-v-antalii/` | `js/ta-time.js` | `_data/timeHub.js` (words, cities, FAQ in three languages) |
+| "Which month suits you?" in the best-time post | `js/month-picker.js` | `_data/monthPicker.js` |
+| "What will your trip cost?" in the "Is Antalya expensive" post | `js/trip-cost.js` (with `js/ta-rides.js`) | `_data/tripCost.js`, `_data/fares.json` |
+| Handicap finder above the table on `/golf/` | `js/golf-finder.js` | `_data/golfHub.js` |
 | `/distances/` | `js/distances.js` (with `js/ta-rides.js`) | road table in `js/ta-core.js`, fares in `_data/fares.json` |
 | Weather strip on weather posts, big box on `/weather/<resort>/`, `/de/wetter-…/` and the "today" post | `js/weather-now.js` | `netlify/functions/weather.mjs` (MET Norway, CC BY 4.0) |
 
 Shared: `js/ta-core.js` (road distances, time needed per place, plan building; runs in the browser, at build time and in functions), `js/ta-mapkit.js` (map, photo pins, saved places), `css/tools.css`.
+
+**Tools inside a post.** Front matter `tool: month` or `tool: cost` puts the tool before the first H2 (`blog-detail.njk`, `_includes/tool-*.njk`, scripts in `POST_TOOLS` in `_data/eleventyComputed.js`). The trip cost tool uses the same menu prices as the text of its post ("What a day costs"): change both together. Dates of Ramadan, Bayram and the Runtalya marathon in `_data/monthPicker.js` are for 2027.
 
 **New content appears by itself.** A new attraction, hotel, restaurant or event file shows up in the map and planner on the next build. Give attractions `map_lat` and `map_lng`. For a better plan, add one line for the slug in `FACTS` (`P` in `js/ta-core.js`): nearest road point, km and minutes from it, hours needed, tags, how it suits children, season notes. Closed places get `off`.
 

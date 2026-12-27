@@ -5,6 +5,7 @@ pageDescription: All 11 golf clubs around Belek and Antalya compared by course, 
 permalink: /golf/index.html
 hub_faq: golfHub
 hub_name: Golf in Belek and Antalya
+tools_js: [golf-finder]
 ---
 {% from 'ui.njk' import icon, pageHero %}
 {{ pageHero(editorialPhotos | photoById('regnum-carya-golf-2022'), 'Golf', 'Golf in Belek & Antalya', collections.golf.length + ' clubs between the pines and the sea', [{label: 'Golf'}]) }}
@@ -13,11 +14,12 @@ hub_name: Golf in Belek and Antalya
   <div class="container prose" style="max-width:var(--container,1200px)">
     <p style="max-width:860px"><strong>Belek is the golf centre of Türkiye: ten clubs and 270 holes in the pine woods behind the beach, about 35 minutes from Antalya Airport.</strong> You can play all year. March to May and September to November are the busiest months, and winter rounds cost over a third less.</p>
     <h2 id="golf-compare">Belek golf courses compared</h2>
+    {% include 'tool-golf.njk' %}
     <div class="table-wrap">
       <table class="stack-table">
         <thead><tr><th scope="col">Club</th><th scope="col">Courses, par and length</th><th scope="col">Handicap limit</th><th scope="col">18 holes, winter / spring</th><th scope="col">Good to know</th></tr></thead>
         <tbody>{% for c in golfHub.clubs %}
-          <tr><th scope="row"><a href="/golf/{{ c.slug }}/">{{ c.name }}</a></th>
+          <tr data-club data-limits='{{ c.limits | jsonForHtml | safe }}' data-night="{{ 1 if c.night else 0 }}" data-priced="{{ 1 if c.winter else 0 }}" data-big="{{ 1 if c.holes > 18 else 0 }}" data-price="{{ c.winter or 999 }}"><th scope="row"><a href="/golf/{{ c.slug }}/">{{ c.name }}</a><br><span class="gf-say"></span></th>
             <td data-label="Courses"><span>{% for x in c.courses %}{{ x[0] }}{% if x[1] %}, par {{ x[1] }}{% endif %}{% if x[2] %}, {{ x[2] }}{% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %}</span></td>
             <td data-label="Handicap"><span>Men {{ c.men }}<br>Women {{ c.women }}</span></td>
             <td data-label="18 holes"><span>{% if c.winter %}€{{ c.winter }} winter<br>€{{ c.spring }} spring{% else %}Ask the club{% endif %}</span></td>

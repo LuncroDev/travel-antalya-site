@@ -1,0 +1,25 @@
+{# Trip cost. Data: _data/tripCost.js and _data/fares.json, script: js/trip-cost.js #}
+{% macro step(name, label, value, min, max) %}<div class="f"><span class="f-l" id="tc-{{ name }}">{{ label }}</span><div class="step" data-step role="group" aria-labelledby="tc-{{ name }}"><button type="button" data-by="-1" aria-label="One less">−</button><output aria-live="polite">{{ value }}</output><button type="button" data-by="1" aria-label="One more">+</button><input type="hidden" name="{{ name }}" value="{{ value }}" min="{{ min }}" max="{{ max }}"></div></div>{% endmacro %}
+<section class="tl tc" data-cost aria-labelledby="tc-title">
+  <h2 id="tc-title">What will your trip cost?</h2>
+  <div class="tc-grid">
+    <form>
+      <div class="tc-row tc-four">{{ step('adults', 'Adults', 2, 1, 10) }}{{ step('kids', 'Children under 12', 0, 0, 6) }}{{ step('nights', 'Nights', 7, 1, 28) }}{{ step('sights', 'Sights with a ticket', 3, 0, 12) }}</div>
+      <div class="tc-row"><div class="f"><label class="f-l" for="tc-base">Staying in</label><select id="tc-base" name="base">{% for b in tripCost.bases %}<option value="{{ b.id }}">{{ b.name }}</option>{% endfor %}</select></div><div class="f"><label class="f-l" for="tc-month">Month</label><select id="tc-month" name="month">{% for m in tripCost.months %}<option value="{{ loop.index }}"{% if loop.index == 5 %} selected{% endif %}>{{ m }}</option>{% endfor %}</select></div><div class="f"><label class="f-l" for="tc-hotel">Hotel a night, if known</label><div class="tc-eur"><span aria-hidden="true">€</span><input id="tc-hotel" name="hotel" type="number" inputmode="numeric" min="0" max="5000" placeholder="0"></div></div></div>
+      <fieldset class="f"><legend class="f-l">Eating</legend><div class="seg">{% for x in [['simple', 'Simple and local'], ['comfy', 'Good restaurants'], ['allin', 'All-inclusive']] %}<label><input type="radio" name="eat" value="{{ x[0] }}"{% if loop.first %} checked{% endif %}><span>{{ x[1] }}</span></label>{% endfor %}</div></fieldset>
+      <fieldset class="f"><legend class="f-l">Getting around</legend><div class="seg">{% for x in [['bus', 'Bus and tram'], ['taxi', 'Taxi'], ['car', 'Rental car'], ['none', 'I stay at the hotel']] %}<label><input type="radio" name="ride" value="{{ x[0] }}"{% if loop.first %} checked{% endif %}><span>{{ x[1] }}</span></label>{% endfor %}</div></fieldset>
+    </form>
+    <div class="tc-out">
+      <div>
+        <p class="tc-total" role="status">€475</p>
+        <p class="tc-for">for 2 people, 7 nights, without the hotel</p>
+        <div class="tc-bar" aria-hidden="true">{% for k in ['hotel', 'food', 'around', 'air', 'sights'] %}<i data-b="{{ k }}"></i>{% endfor %}</div>
+        <p class="tc-each"></p>
+        <button type="button" class="pl-link tc-cur">Show in lira</button>
+      </div>
+      <ul>{% for k in [['hotel', 'Hotel'], ['food', 'Food'], ['around', 'Getting around'], ['air', 'Airport transfer'], ['sights', 'Tickets']] %}<li data-k="{{ k[0] }}"{% if k[0] == 'hotel' %} hidden{% endif %}><i data-b="{{ k[0] }}" aria-hidden="true"></i><span>{{ k[1] }}<small></small></span><b></b></li>{% endfor %}</ul>
+    </div>
+  </div>
+  <p class="tl-note">A rough sum from the prices below. Flights, shopping and drinks at dinner are not in it.</p>
+  <script type="application/json">{{ {prices: tripCost.prices, fares: tripCost.fares} | jsonForHtml | safe }}</script>
+</section>

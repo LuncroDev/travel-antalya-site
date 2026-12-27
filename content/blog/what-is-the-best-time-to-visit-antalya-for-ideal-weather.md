@@ -18,6 +18,7 @@ source_url: "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.a
 source_urls:
 - "https://www.mgm.gov.tr/veridegerlendirme/il-ve-ilceler-istatistik.aspx?m=ANTALYA"
 - "https://mgm.gov.tr/FILES/resmi-istatistikler/denizSuyu/2025-Akdeniz.pdf"
+tool: "month"
 faq:
 - q: "What is the best month to go to Antalya?"
   a: "September, for most people. The sea is about 27°C, it hardly rains, and the strongest heat has passed. June is a close second."

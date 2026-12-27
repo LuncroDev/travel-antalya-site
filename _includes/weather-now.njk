@@ -5,7 +5,7 @@
   de: { aria: 'Aktuelles Wetter', label: 'Wetter in', src: 'Vorhersagedaten von', city: 'Antalya (Stadt)', kas: 'Kaş', unit: 'In °F zeigen' },
   ru: { aria: 'Погода сейчас', label: 'Погода:', src: 'Данные прогноза:', city: 'Анталия (город)', kas: 'Каш', unit: 'Показать °F' }
 }[locale or 'en'] %}
-<link rel="stylesheet" href="/css/tools.css?v={{ assetVersion }}">
+{% if not tools_js %}<link rel="stylesheet" href="/css/tools.css?v={{ assetVersion }}">{% endif %}
 <section class="wx{% if wxBig %} wx-big{% endif %}" data-weather{% if wxBig %} data-days="9"{% endif %} data-lang="{{ locale or 'en' }}" hidden aria-label="{{ WX.aria }}">
   <label><span class="f-l">{{ WX.label }}</span><select>{% for p in [['city', WX.city], ['lara', 'Lara Beach'], ['belek', 'Belek'], ['side', 'Side'], ['alanya', 'Alanya'], ['kemer', 'Kemer'], ['kas', WX.kas], ['kalkan', 'Kalkan']] %}<option value="{{ p[0] }}"{% if p[0] == wxPlace %} selected{% endif %}>{{ p[1] }}</option>{% endfor %}</select></label>
   <div class="wx-now"></div><ol class="wx-days"></ol>

@@ -1,0 +1,16 @@
+{# Month picker. Data: _data/monthPicker.js, script: js/month-picker.js #}
+<section class="tl mp" data-months aria-labelledby="mp-title">
+  <h2 id="mp-title">Which month suits you?</h2>
+  <form><fieldset><legend class="f-l">Tick what matters to you</legend><div class="picks">{% for l in monthPicker.likes %}<label><input type="checkbox" name="want" value="{{ l[0] }}"{% if l[0] == 'swim' or l[0] == 'ruins' %} checked{% endif %}><span>{{ l[1] }}</span></label>{% endfor %}</div></fieldset></form>
+  <p class="mp-best" role="status">Best for you: October, September, June.</p>
+  <div class="mp-year" role="group" aria-label="Months. The taller the bar, the better the fit">{% for m in monthPicker.months %}<button type="button" class="mp-bar" style="--v:{{ m.fit.ruins }}" aria-pressed="false"><i aria-hidden="true"></i><span aria-hidden="true">{{ m.short }}</span><span class="sr-only">{{ m.name }}</span></button>{% endfor %}</div>
+  {% set o = monthPicker.months[9] %}
+  <div class="mp-out">
+    <div class="mp-head"><h3>{{ o.name }}</h3><p class="mp-word">A great fit</p></div>
+    <dl class="mp-facts"><div><dt>Day</dt><dd data-v="hi">{{ o.hi }}°</dd></div><div><dt>Night</dt><dd data-v="lo">{{ o.lo }}°</dd></div><div><dt>Sea</dt><dd data-v="sea">{{ o.sea }}°</dd></div><div><dt>Rainy days</dt><dd data-v="wet">{{ o.wet }}</dd></div><div><dt>Sun a day</dt><dd data-v="sun">{{ o.sun }} h</dd></div><div><dt>Rental car a day</dt><dd data-v="car">€{{ o.car }}</dd></div></dl>
+    <p class="mp-good">{{ o.good }}</p>
+    <p class="mp-mind">{{ o.mind }}</p>
+    <a class="text-link" href="{{ o.href }}"><span>{{ o.name }} in detail</span></a>
+  </div>
+  <script type="application/json">{{ monthPicker.months | jsonForHtml | safe }}</script>
+</section>

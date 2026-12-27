@@ -113,3 +113,15 @@ test('older restaurant links still find places',async()=>{
  for(const q of ['seafood','turkish','regional','vegan','kaleici','lara','side','kas','kalkan','alanya']){const dom=await load('restaurants','vibes','?q='+q);assert.ok(visible(dom.window.document,'[data-venue]').length>0,q);dom.window.close();}
  const dom=await load('restaurants','vibes','?area='+encodeURIComponent('Kaleiçi / Hesapçı Sokak'));assert.ok(visible(dom.window.document,'[data-venue]').length>3);dom.window.close();
 });
+test('the new planning tools answer on their pages',async()=>{
+ let dom=await load('time-in-antalya','ta-time'),w=dom.window,d=w.document;
+ change(w,'#tm-zone','Europe/London');assert.match(d.querySelector('.tm-gap').textContent,/^London is [23] hours behind Antalya\.$/);
+ change(w,'#tm-range','60');assert.equal(d.querySelector('.tm-a').textContent,'01:00');assert.equal(d.querySelector('.tm-day').textContent,'the day before');d.querySelector('.tm-now').click();assert.equal(d.querySelector('.tm-now').hidden,true);w.close();
+ dom=await load('de/uhrzeit-antalya','ta-time');w=dom.window;d=w.document;change(w,'#tm-zone','Europe/Berlin');assert.match(d.querySelector('.tm-gap').textContent,/^In Berlin ist es (1 Stunde|2 Stunden) früher als in Antalya\.$/);w.close();
+ dom=await load('ru/vremya-v-antalii','ta-time');w=dom.window;d=w.document;change(w,'#tm-zone','Europe/Moscow');assert.equal(d.querySelector('.tm-gap').textContent,'В Москве столько же времени, сколько в Анталье.');change(w,'#tm-zone','Asia/Omsk');assert.equal(d.querySelector('.tm-gap').textContent,'В Омске на 3 часа больше, чем в Анталье.');w.close();
+ dom=await load('blog/what-is-the-best-time-to-visit-antalya-for-ideal-weather','month-picker');w=dom.window;d=w.document;
+ assert.match(d.querySelector('.mp-best').textContent,/^Best for you: October/);d.querySelectorAll('.mp-bar')[0].click();assert.equal(d.querySelector('.mp-out h3').textContent,'January');w.close();
+ dom=new JSDOM(fs.readFileSync('_site/blog/is-antalya-expensive-for-tourists-cost-of-travel-explained/index.html','utf8'),{url:'https://travel-antalya.com/blog/x/',runScripts:'outside-only'});w=dom.window;d=w.document;for(const f of ['ta-core','ta-rides','trip-cost'])w.eval(fs.readFileSync(`js/${f}.js`,'utf8'));
+ const first=d.querySelector('.tc-total').textContent;assert.match(first,/^€\d/);d.querySelector('[data-by="1"]').click();assert.notEqual(d.querySelector('.tc-total').textContent,first);w.close();
+ dom=await load('golf','golf-finder');w=dom.window;d=w.document;change(w,'#gf-h','30');const rows=[...d.querySelectorAll('tr[data-club]')];assert.equal(rows.length,11);assert.equal(d.querySelector('.gf-count').textContent,`${rows.filter(r=>!r.classList.contains('is-out')).length} of 11 clubs take you.`);assert.ok(rows[0].querySelector('.gf-say').textContent==='You can play');w.close();
+});
