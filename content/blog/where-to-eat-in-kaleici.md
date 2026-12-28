@@ -43,7 +43,7 @@ Kaleiçi slopes from the main road down to the [old harbour](/things-to-do/antal
 - **Hıdırlık Sokak.** The clifftop corner by the tower and [Karaalioğlu Park](/things-to-do/karaalioglu-park/), where Castle Bistro looks out to sea.
 - **The harbour.** Down the steps, with fish restaurants and cafés on the quay.
 
-Everything here is within walking distance. Muratpaşa Municipality said in October 2026 that Kaleiçi now lives twelve months a year, so the old town doesn't shut in winter. Hours can still change off-season, so ring ahead. Our [Kaleiçi walking route](/blog/kaleici-walking-route/) links the sights in between.
+Everything here is within walking distance. Muratpaşa Municipality said in October 2026 that Kaleiçi now lives twelve months a year, so the old town doesn't shut in winter. Hours can still change off-season, so ring ahead. Our [Kaleiçi walking route](/blog/kaleici-walking-route/) links the sights in between, and the [Antalya old town guide](/blog/old-town-antalya-kaleici-what-to-see-why-visit/) gives their hours and entry.
 
 ## A special dinner: Seraser
 

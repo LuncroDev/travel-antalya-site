@@ -40,8 +40,6 @@ These 17 posts are long, vague and unchecked, but they stand on the searches wit
 
 | Post (`content/blog/`) | The search it should win (UK searches a month) |
 |---|---|
-| what-are-the-best-things-to-do-in-antalya-for-first-time-visitors | things to do in antalya (4,400), stuff to do in antalya (3,600) |
-| old-town-antalya-kaleici-what-to-see-why-visit | old town antalya (1,600), kaleici antalya (720) |
 | where-to-stay-in-antalya-best-areas-for-different-travelers | best area to stay in antalya (320), where to stay in antalya |
 | top-attractions-in-antalya-you-shouldnt-miss | antalya attractions (1,600), places to visit in antalya (590) |
 | is-antalya-good-for-a-beach-holiday-best-beaches-explained | antalya beaches (1,000), antalya beach holiday |
@@ -57,6 +55,8 @@ These 17 posts are long, vague and unchecked, but they stand on the searches wit
 | what-to-do-in-antalya-besides-beaches-hidden-experiences | things to do in antalya besides the beach |
 | antalya-vs-other-turkish-destinations-which-one-should-you-choose | antalya or bodrum, antalya or istanbul |
 | discover-why-everyone-is-asking-is-antalya-nice-a-travel-guide | is antalya nice, what is antalya like |
+| what-are-the-best-things-to-do-in-antalya-for-first-time-visitors | things to do in antalya (4,400), stuff to do in antalya (3,600) — done, 2026-12-28 |
+| old-town-antalya-kaleici-what-to-see-why-visit | old town antalya (1,600), kaleici antalya (720) — done, 2026-12-28 |
 
 How a rewrite looks. Models: `is-antalya-safe-for-tourists-what-travelers-should-know`, `car-hire-in-antalya`,
 `is-antalya-weather-good-in-april-for-a-holiday-or-too-risky`.
@@ -74,7 +74,7 @@ How a rewrite looks. Models: `is-antalya-safe-for-tourists-what-travelers-should
 
 Only these for now, one at a time. Volumes are searches a month in the UK, Germany or Russia (Semrush, 27 December 2026; KD = difficulty).
 
-- Turkey plug type: do you need an adapter in Antalya? (turkey plug type 2,900 + plug socket 1,000 + adapter 480, KD 20–24)
+- Turkey plug type: do you need an adapter in Antalya? (turkey plug type 2,900 + plug socket 1,000 + adapter 480, KD 20–24) — done, 2026-12-28: `/blog/turkey-plug-type/`
 - eSIM or SIM card in Turkey (esim turkey 5,400 + turkey esim 2,900, KD 20–31). Türkiye has blocked some eSIM shops, so check on official and provider pages what works today
 - Uber and taxis in Antalya (uber turkey 390, uber antalya 90)
 - Can you drink tap water in Turkey? (260, KD 8)

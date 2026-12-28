@@ -1,76 +1,131 @@
 ---
-title: 'Old Town Antalya (Kaleiçi): What to See & Why Visit'
+title: "Antalya Old Town (Kaleiçi): What to See, Hours and Prices"
 slug: old-town-antalya-kaleici-what-to-see-why-visit
 date: '2026-11-02T09:00:00+03:00'
 date_display: 'November 2, 2026'
+last_checked: "2026-12-28"
 category: Culture
 featured: false
-seo_title: "Antalya Old Town (Kaleiçi): Hadrian's Gate, Harbor, Food"
-seo_description: "Antalya Old Town (Kaleiçi): Hadrian's Gate, the Old Harbor, restored Ottoman houses, museums, shops and courtyard cafés, and the best seasons to walk it."
-excerpt: >-
-  Antalya is one of the most beautiful cities in Turkey, and right at its heart
-  is a truly special place called Antalya Old Town, known locally as Kaleiçi.…
+seo_title: "Antalya Old Town (Kaleiçi): What to See in 2–3 Hours"
+seo_description: "Antalya Old Town (Kaleiçi): Hadrian's Gate from AD 130, a free museum, the 38 m Yivli Minaret and 1-, 2- or 6-hour boat trips. Hours and how to get there."
+excerpt: "What to see in Antalya Old Town (Kaleiçi): every sight with its hours and entry, a two-hour route, getting there and when to go."
 focus_keyword: antalya old town
-photo_id: commons-kaleici-old-town-antalya-turkey-2022-mekan-mudavim
+photo_id: kaleici-old-harbour
 inline_photos:
   - commons-kaleici-old-town-antalya-turkey-26-feb-2022
-  - commons-menemen-varuna-gezgin-cafe-kaleici-old-town-antalya-turkey
-source_doc: >-
-  https://docs.google.com/document/d/1CbyvdEOl_RGiIfi3nQ4z2wCpGW7eRIyqbCIhxQYmg_4/edit
+  - hadrians-gate
+source_url: "https://www.antalya.bel.tr/tr/kaleici"
+source_urls:
+  - "https://www.antalya.bel.tr/tr/kaleici"
+  - "https://antalya.ktb.gov.tr/TR-67575/kaleici.html"
+  - "https://www.dha.com.tr/yerel-haberler/antalya/nostalji-tramvayinin-kaldirilmasina-muhtarlard-2912902"
+  - "https://www.gazetevatan.com/galeri/antalyada-kriz-cikardi-devreye-alinmadi-muhtarlar-bir-araya-gelip-cagri-yapti-bir-an-once-acin-2405304"
+  - "https://www.gazetebirlik.com/kultur-sanat/nostalji-tramvayi-kaldirilacak-iddialarina-resmi-yanit/1045049"
+  - "https://akmed.ku.edu.tr/en/?p=5341"
+faq:
+  - q: "Is Antalya Old Town worth visiting?"
+    a: "Yes. Kaleiçi is the one place in Antalya where you see Roman, Seljuk and Ottoman history in a single walk, and the lanes, the harbour and the clifftop park are free. Give it at least half a day."
+  - q: "How long do you need in Kaleiçi?"
+    a: "Two to three hours cover Hadrian's Gate, the Yivli Minaret, the harbour and Karaalioğlu Park. Add an hour for a museum and an hour for a boat trip, and stay for dinner if you can."
+  - q: "Is there an entrance fee for Antalya Old Town?"
+    a: "No. Kaleiçi is a living neighbourhood with open streets. Hadrian's Gate, the mosques, Karaalioğlu Park and the Ethnography Museum are free. You pay only for the boat trips and some of the museums."
+  - q: "How do you get to Kaleiçi from the airport?"
+    a: "The AntRay tram runs from the airport to the city centre, and city buses go too. From the centre you walk in through Kalekapısı by the Clock Tower or through Hadrian's Gate. A taxi takes about 25 minutes."
+  - q: "Is the old town tram running?"
+    a: "No. The red nostalgic tram along the top of the old town has been out of service since summer 2026. The city says it will return after modernisation, with no date yet, and buses cover its route."
 ---
-{% raw %}
-Antalya is one of the most beautiful cities in Turkey, and right at its heart is a truly special place called Antalya Old Town, known locally as Kaleiçi. This historic area is where the soul and story of Antalya come together. For many visitors, Kaleiçi becomes the most memorable part of their trip. It is filled with narrow cobblestone streets, traditional old houses, ancient city walls, small local shops, cozy cafés, and peaceful corners with beautiful sea views. Every step feels calm, charming, and full of character.  
-Many travelers wonder why they should visit [**Antalya Old Town**](https://travel-antalya.com/) when the city is already famous for its beaches and luxury resorts. The reason is simple and clear. Kaleiçi offers history, culture, local daily life, and natural beauty all in one place. As you walk through its streets, you feel like you are traveling back in time, yet you still enjoy modern comforts, friendly cafés, and a relaxed atmosphere. This article will guide you through what to see in Antalya Old Town and explain why Kaleiçi is one of the most important and meaningful places to visit in Antalya.
+**Antalya Old Town, called Kaleiçi, is the walled historic centre of the city: about 3,000 old houses, a Roman gate and a small harbour under the cliffs, and you can see the best of it on foot in two to three hours.** Walking the streets is free. You pay only for boat trips and some museums.
 
-## What Is Antalya Old Town (Kaleiçi)?
+Kaleiçi means "inside the castle". It sits in [Muratpaşa](/destinations/muratpasa/), right in the middle of modern Antalya, and is under protection as a historic site. For its history in more depth, see our [Kaleiçi Old Town](/things-to-do/kaleici-old-town/) page.
 
-Antalya Old Town, locally known as Kaleiçi, is the historic heart of the city and one of its most meaningful areas. The name “Kaleiçi” means “inside the castle,” which comes from the strong ancient walls built centuries ago to protect the city. Parts of these walls still stand today, offering a clear reminder of Antalya’s long and rich past. Kaleiçi is located right next to the Mediterranean Sea and was once a busy harbor used by many great civilizations, including the Romans, Byzantines, Seljuks, and Ottomans. Each of these cultures left its mark, which is why the area feels deep, layered, and full of stories. Walking through its narrow stone streets, visitors can sense the history in the old houses, historic buildings, and sea views around every corner. Today, Kaleiçi is a protected historical area where traditional homes have been carefully restored and streets preserved, while modern life continues through small hotels, local restaurants, quiet cafés, museums, and shops. This natural blend of history and everyday life makes Antalya Old Town a special place where visitors can truly experience the soul of the city in a calm, authentic, and welcoming setting.
+## What to see in Antalya Old Town
 
-## Why Antalya Old Town Is So Special
+Every sight inside or right beside the walls, with what we found on official pages. Hours are the winter ones, which apply from November to March.
 
-There are many old towns around the world, but Antalya Old Town is truly special because so much history is gathered into such a small and easy-to-explore area. In a short walk, you can pass Roman gates, see elegant Ottoman houses, admire Seljuk-era minarets, and even discover small modern art spaces, all standing side by side. This mix shows how different periods of history continue to live together in Kaleiçi. Another reason the area feels unique is its peaceful atmosphere. Just steps away from the busy modern city, the narrow streets of Kaleiçi are quiet and calm. You hear footsteps on stone paths, birds in the trees, and soft music coming from small cafés, creating a warm and welcoming feeling. Antalya Old Town is also special because it is very easy to explore on foot. Everything is close, and walking allows visitors to fully enjoy the details, views, and hidden corners. This simple layout makes Kaleiçi a perfect place for families, couples, solo travelers, and even people visiting Turkey for the first time.
+| Sight | What it is | Time | Entry and hours |
+|---|---|---|---|
+| [Hadrian's Gate](/things-to-do/gate-of-hadrian/) | Roman triple arch, about AD 130 | 10 min | Free, open all day |
+| [Clock Tower](/things-to-do/antalya-clock-tower/) | Wall bastion with a clock, 1921 | 5 min | Free |
+| [Yivli Minaret Mosque](/things-to-do/yivli-minaret-mosque/) | 38 m fluted minaret, prayer hall rebuilt 1373 | 15 min | Free, outside prayer times |
+| [Kesik Minare](/things-to-do/kesik-minare/) | Roman site, church, then mosque | 15 min | Free, outside prayer times |
+| [Ethnography Museum](/things-to-do/antalya-ethnography-museum/) | Two 19th-century mansions | 45 min | Free, 08:30–17:30 |
+| [Toy Museum](/things-to-do/antalya-toy-museum/) | About 3,000 toys, 1860s–1980s | 45 min | 09:00–18:00, closed Mondays |
+| [Kaleiçi Museum](/things-to-do/suna-inan-kirac-kaleici-museum/) | Ottoman house and the former Aya Yorgi church | 45 min | Closed Mondays; check hours first |
+| [Old harbour](/things-to-do/antalya-old-harbour/) | Hellenistic harbour, now a marina | 1 hour | Boats of 1, 2 or 6 hours; fares on the quay |
+| [Hıdırlık Tower](/things-to-do/hidirlik-tower/) | 14 m Roman tomb turned tower | 20 min | No fee published |
+| [Karaalioğlu Park](/things-to-do/karaalioglu-park/) | 14-hectare clifftop park, 1940s | 45 min | Free |
 
-## The History Behind Antalya Old Town
+## The sights, one by one
 
-To fully understand Antalya Old Town, it helps to know a little about its long and rich history. Kaleiçi has been lived in for more than two thousand years and first became important as a Roman port city. During the Roman period, strong city walls, grand gates, and public buildings were constructed to protect and support the growing settlement. Later, in Byzantine times, churches and additional defense structures were added, strengthening the area even more. When the Seljuks arrived, they brought new architecture, including mosques and towers, which added a different cultural layer to the old town. The Ottomans later shaped Kaleiçi into a residential area, building wooden houses with courtyards and creating the narrow streets that still exist today. Because of this long and continuous history, Antalya Old Town feels like a living museum. History here is not hidden behind glass; it is part of daily life, where people still live, eat, work, and walk through streets shaped by many generations.
+### Hadrian's Gate
 
-## Hadrian’s Gate: The Famous Entrance to Kaleiçi
+The city put up this triple arch for Emperor Hadrian's visit around AD 130, when Antalya was called Attaleia. It is the grand way into the old town from the east. Look down as you walk through: the marble still carries wheel ruts.
 
-One of the first landmarks most visitors see when entering Antalya Old Town is Hadrian’s Gate, which is one of the best-preserved Roman structures in Turkey. It was built in honor of the Roman Emperor Hadrian during his visit to the city and has remained standing for centuries as a reminder of Antalya’s ancient past. The gate features tall stone arches, marble columns, and delicate carvings that show the skill of Roman builders. Walking through Hadrian’s Gate feels meaningful, as if you are leaving modern Antalya behind and stepping into another time. For many visitors, this moment marks the true beginning of their Kaleiçi experience. Today, the gate is also one of the most popular photo spots in the old town and continues to symbolize Antalya’s strong connection to Roman history.
+### The Clock Tower and the Yivli Minaret
 
-## Walking the Streets of Antalya Old Town
+The **Clock Tower** at Kalekapısı stands on a bastion of the old land gate; the city built it in 1921. A minute away, the **Yivli Minaret** is the city's symbol: a fluted brick tower about 38 m tall, beside a six-domed prayer hall rebuilt in 1373. The **Kesik Minare** ("broken minaret") further south has been a Roman site, a church and a mosque. It burned in 1896 and reopened after a restoration that began in 2017.
 
-The streets of Antalya Old Town are one of its most unforgettable attractions. Narrow, stone-paved paths wind gently through the area, lined with historic wooden houses, many decorated with colorful flowers spilling from their balconies. Each street feels unique. Some are quiet and peaceful, filled with soft footsteps and birdsong, while others are lively with small cafes, local shops, and the gentle sound of music. Exploring without a map is part of the charm, as every corner may reveal a hidden courtyard, a small mosque, or a shop selling handmade crafts. Kaleiçi is a place made for slow travel. There is no rush here—sitting down for tea, watching daily life unfold, and soaking in the atmosphere is just as important as sightseeing
+### The museums
 
-## Historic Houses and Ottoman Architecture
+The free **Ethnography Museum** fills two Ottoman mansions with tiles, carpets and furnished rooms. The **Toy Museum** by the harbour is a good stop with children. The **Suna & İnan Kıraç Kaleiçi Museum** shows an Ottoman house and the former Aya Yorgi church; its own notice says it is closed on Mondays, but it publishes no current hours or prices, so check before you go. The big [Antalya Museum](/things-to-do/antalya-museum/) outside the walls is closed while a new building goes up.
 
-One of the most charming features of Antalya Old Town is its historic houses. Many of these beautiful homes date back to the Ottoman period and showcase traditional architecture with wooden frames, white walls, and red-tiled roofs. They were originally designed for family life, often including quiet inner courtyards that provide shade, privacy, and a peaceful retreat from the bustling streets. Today, many of these historic houses have been carefully restored and transformed into boutique hotels, guesthouses, cozy cafes, and small museums. Staying in one of these homes is a unique experience—it allows visitors to sleep inside history while enjoying modern comforts. This combination of authenticity, charm, and comfort makes Antalya Old Town not only a fascinating place to explore but also a favorite spot for travelers to stay.
+### The old harbour
 
-## The Old Harbor: A View You Should Not Miss
+The harbour is a natural Hellenistic bay with a 110 m mouth. Today it holds yachts and the day boats. The trips are regulated, with 1-, 2- and 6-hour routes and prices on boards at the quay. Steep lanes and stairs lead down, and a panoramic lift runs from the Tophane tea garden. Our guide to [Antalya boat trips](/blog/antalya-boat-trips/) explains the routes.
 
-At the edge of [**Antalya Old Town**](https://travel-antalya.com/) lies the Old Harbor, a place that was once the heart of the city’s trade and maritime life. In ancient times, ships from across the Mediterranean brought goods, travelers, and ideas to this busy port, making it a hub of culture and commerce. Today, the Old Harbor is one of the most picturesque and relaxing spots in Kaleiçi. Colorful boats float gently on the clear water, surrounded by historic stone walls and cliffs, while cafes and restaurants line the waterfront, offering stunning views—especially at sunset when the sky lights up with warm colors. Walking down to the harbor from the old town is an experience in itself, with charming streets, glimpses of the sea, and views of the ancient city walls along the way. Many visitors consider the Old Harbor one of the most peaceful and memorable places to enjoy the beauty and history of Antalya Old Town.
+### Hıdırlık Tower and Karaalioğlu Park
 
-## Museums and Cultural Spots in Kaleiçi
+At the south-west corner, **Hıdırlık Tower** began as a Roman tomb and later guarded the bay. Since July 2026 a new terrace and glass walkways show the ruins dug up beside it. Next door, **Karaalioğlu Park** was laid out in 1940–45. Its terraces are the best place in the city for sunset.
 
-Antalya Old Town is not just about charming streets and scenic views; it also features several small but meaningful museums that offer insight into local culture and history. Some museums focus on traditional Turkish homes, showing how families lived in the past, while others display art, historical artifacts, and stories of the region. These museums are generally quiet and easy to explore, making them ideal for visitors who want to learn at a relaxed pace. Visiting these cultural spaces adds depth to your trip, helping you understand how life in Antalya Old Town evolved over centuries and how traditions, architecture, and daily life have shaped the city’s unique character.
+## A two-hour walk through Kaleiçi
 
-## Shopping in Antalya Old Town
+1. Start at **Hadrian's Gate** and walk down **Hesapçı Sokak**, the old main street, past the **Kaleiçi Museum**.
+2. Carry on to the **Kesik Minare**, then out to **Hıdırlık Tower** and the park.
+3. Cut back across the old town to the **Clock Tower** and the **Yivli Minaret**.
+4. Finish down at the **harbour**.
 
-Shopping in Kaleiçi feels very different from shopping in modern malls. Here, the shops are small, local, and personal, often run by the people who make or carefully select the items themselves. You’ll find many handmade goods—jewelry, ceramics, textiles, and souvenirs—along narrow stone streets, which gives every purchase a special story. Walking through Antalya Old Town and browsing these shops is relaxing: owners are friendly, happy to talk about their products, and you can truly feel the culture behind what you buy. Even if you don’t purchase anything, the experience itself—wandering the colorful lanes, hearing soft conversations, and seeing the mix of history and daily life—is enjoyable. It’s shopping that’s about the moment as much as the item, and another wonderful reason Kaleiçi is so memorable. 
+Our [Kaleiçi walking route](/blog/kaleici-walking-route/) gives the full eight stops with a map.
 
-## Food and Cafes in Antalya Old Town
+## How to get to Kaleiçi
 
-Food is an essential part of the Kaleiçi experience, offering visitors a true taste of Antalya’s culture. The Old Town is filled with charming cafes and restaurants that serve both traditional Turkish dishes and international cuisine. Here, you can enjoy fresh bread, grilled meats, seasonal vegetables, olive oil specialties, and sweet desserts. Turkish tea and coffee are also a must-try, perfect for sipping slowly while watching the streets go by. Eating in Kaleiçi is different from other parts of the city because meals are often served in historic courtyards, terraces, or stone-paved settings that add a sense of calm and charm. Whether you are stopping for a quick snack or a leisurely dinner, the combination of delicious food, beautiful surroundings, and welcoming atmosphere makes dining in Kaleiçi a memorable part of any visit.
+- **From the airport:** the airport operator says the AntRay tram runs from the airport to the city centre. City buses run too. A taxi takes about 25 minutes, according to our [distances tool](/distances/).
+- **From Konyaaltı:** about 20 minutes by car along the coast, or by city bus.
+- **From Lara:** about 30 minutes by car.
 
-## Best Time to Visit Antalya Old Town
+Walk in through Kalekapısı by the Clock Tower, or through Hadrian's Gate. The red nostalgic tram that ran along the top of the old town has been out of service since summer 2026. In July the city said it would renew or replace the trams and keep the line, and that buses cover the route. In September a local paper reported it was still stopped, and we found no restart date.
 
-Antalya Old Town can be enjoyed throughout the year, but the best time to visit is during spring and autumn. In these seasons, the weather is mild and pleasant, making it ideal for strolling through the narrow streets and exploring historic sites without feeling too hot or crowded. Summer is also popular, especially for tourists who combine their visit with beach holidays, but daytime temperatures can be high, so early morning or late afternoon walks are recommended. Winter brings cooler and quieter conditions, offering a more peaceful and reflective experience of Kaleiçi. No matter the season, Antalya Old Town always has something special to offer, from its lively streets and historic charm to its cozy cafes and scenic harbor views.
+## When to go
 
-## Why You Should Visit Antalya Old Town
+Kaleiçi is open streets, so you can come at any hour. In July and August walk early, rest at midday and come back in the evening, when the lanes fill up. Spring and autumn are good all day. Winter is quiet and mild, with December afternoons around 17°C.
 
-There are many reasons why Antalya Old Town, or Kaleiçi, is a must-visit destination. It combines history, culture, beauty, local life, food, and relaxation all in one charming area. Exploring Kaleiçi allows visitors to see a side of Antalya beyond its famous beaches and modern resorts. Every street, old house, and historic landmark tells a story of how the city has grown, changed, and endured through the centuries. Visiting Antalya Old Town is not just a sightseeing trip—it is an opportunity to connect with the past while enjoying the vibrant life of the present, making it an unforgettable experience for every traveler.
+## Where to eat and stay
 
-## Conclusion: Antalya Old Town Is the Heart of the City
+The lanes are full of courtyard restaurants and meyhanes. Our guide to [where to eat in Kaleiçi](/blog/where-to-eat-in-kaleici/) has the details, and the [Kaleiçi hotels guide](/blog/kaleici-hotels-where-to-stay-old-town/) covers the small hotels inside the walls, parking and the tram. Sleeping inside the walls gives you quiet mornings before the day visitors come.
 
-In conclusion, [**Antalya Old Town**](https://travel-antalya.com/), also known as Kaleiçi, is one of the most essential places to visit in Antalya. It is a living testament to the city’s rich history, vibrant culture, and timeless beauty. Every corner of Kaleiçi—from ancient Roman gates and narrow stone streets to quiet courtyards, historic houses, and the serene old harbor—offers a unique experience that blends the past with the present. Walking through its streets, stopping at cozy cafes, and exploring local shops allows visitors to truly feel the soul of the city. Antalya Old Town is more than just a tourist attraction; it is a living part of Antalya’s identity, a place to experience, remember, and carry in your heart long after your visit ends.
-{% endraw %}
+## Tips
+
+- **Wear good shoes.** The cobbles are uneven and slope down to the harbour.
+- **Dress modestly for the mosques**, and avoid prayer times if you want to look around.
+- **Combine it with** the [Düden Waterfalls](/things-to-do/duden-waterfalls/) or [Konyaaltı Beach](/things-to-do/konyaalti-beach/), both 20 minutes away. Our list of the [best things to do in Antalya](/blog/what-are-the-best-things-to-do-in-antalya-for-first-time-visitors/) has more.
+
+## Questions people ask
+
+### Is Antalya Old Town worth visiting?
+
+Yes. Kaleiçi is the one place in Antalya where you see Roman, Seljuk and Ottoman history in a single walk, and the lanes, the harbour and the clifftop park are free. Give it at least half a day.
+
+### How long do you need in Kaleiçi?
+
+Two to three hours cover Hadrian's Gate, the Yivli Minaret, the harbour and Karaalioğlu Park. Add an hour for a museum and an hour for a boat trip, and stay for dinner if you can.
+
+### Is there an entrance fee for Antalya Old Town?
+
+No. Kaleiçi is a living neighbourhood with open streets. Hadrian's Gate, the mosques, Karaalioğlu Park and the Ethnography Museum are free. You pay only for the boat trips and some of the museums.
+
+### How do you get to Kaleiçi from the airport?
+
+The AntRay tram runs from the airport to the city centre, and city buses go too. From the centre you walk in through Kalekapısı by the Clock Tower or through Hadrian's Gate. A taxi takes about 25 minutes.
+
+### Is the old town tram running?
+
+No. The red nostalgic tram along the top of the old town has been out of service since summer 2026. The city says it will return after modernisation, with no date yet, and buses cover its route.

@@ -34,6 +34,7 @@ For the weather side of the question, read [is January a bad time to visit Antal
 | 10 January | [Kürk Mantolu Madonna](/events/kurk-mantolu-madonna-2027-01-10-konyaalti/) (Madonna in a Fur Coat with Sezen Aksu songs, theatre, Turkish, 20:00) | Nazım Hikmet centre, Konyaaltı |
 | 10 January | [Ozanların İzinden](/events/ozanlarin-izinden-2027-01-10-alanya/) (minstrel poets' songs and stories, Turkish folk, 10+, 19:30) | Alanya Kültür Merkezi, Alanya |
 | 12–15 January | [ANFAŞ Food Product](/events/anfas-food-product-2027/) and [ANFAŞ Hotel Equipment](/events/anfas-hotel-equipment-2027/) trade fairs | ANFAŞ Expo Center, Aksu |
+| 12, 14 and 16 January | [Fındıkkıran](/events/findikkiran-the-nutcracker-2027-01-12-muratpasa/) (The Nutcracker, ballet, Antalya State Opera and Ballet, no Turkish needed) | Haşim İşcan Cultural Center, Muratpaşa |
 | 15 January | [İki Başyapıt, Unutulmaz Bir Gece](/events/iki-basyapit-unutulmaz-bir-gece-2027-01-15-muratpasa/) (Dvořák and Mussorgsky, Antalya State Symphony Orchestra) | AKM, Muratpaşa |
 | 16–19 January | [Staysure Legends Tour Qualifying School](/events/legends-tour-qualifying-school-2027-01-16-serik/) | Gloria Golf Resort, Belek |
 | 16 January | [Hayrettin ile Kaos Night](/events/hayrettin-ile-kaos-night-2027-01-16-muratpasa/) (comedy, 20:30) | AKM, Muratpaşa |
@@ -47,6 +48,7 @@ For the weather side of the question, read [is January a bad time to visit Antal
 | 23–24 January | U.S. Kids Golf local tour | Carya, Belek |
 | 24 January | [Çizmeli Kedi Müzikali](/events/cizmeli-kedi-muzikali-2027-01-24-konyaalti/) (children's musical) | Nazım Hikmet centre, Konyaaltı |
 | 27 January | [Kız Neşesi Komedi Gecesi](/events/kiz-nesesi-komedi-gecesi-2027-01-27-konyaalti/) (all-women comedy night, Turkish, 18+, 20:00) | Nazım Hikmet centre, Konyaaltı |
+| 28 January | [Barok Rüyası](/events/barok-ruyasi-2027-01-28-muratpasa/) (Bach, Handel and Vivaldi, Antalya State Opera and Ballet, 20:00) | Haşim İşcan Cultural Center, Muratpaşa |
 | 29 January | [29 Ocak Konseri](/events/29-ocak-konseri-2027-01-29-muratpasa/) (Handel to Tchaikovsky, Antalya State Symphony Orchestra) | AKM, Muratpaşa |
 | 30–31 January | [U.S. Kids Golf Antalya Turkish Open](/events/us-kids-golf-antalya-turkish-open-2027-01-30-serik/) | Carya, Belek |
 | 31 January | [Haybeden Gerçeküstü Aşk](/events/haybeden-gercekustu-ask-2027-01-31-konyaalti/) (theatre, Turkish) | Nazım Hikmet centre, Konyaaltı |

@@ -71,7 +71,7 @@ Delphin Botanik Platinum is a Delphin Hotels & Resorts hotel at the Alara touris
 
 The fact sheet says the hotel opened in summer 2014 and lists it as five stars. It is a single building of six floors with four panoramic lifts and six guest lifts, holding 447 rooms on a resort area of about 40,000 m² inside the 90,000 m² Botanik complex. Delphin's website now heads the page "Delphin Platinum", but the 2027 fact sheet and the email address still say Botanik Platinum.
 
-The address is Alara Turizm Merkezi, Okurcalar Kasabası, Alanya, the same as its older neighbour, [Delphin Botanik Hotel & Resort](/hotels/delphin-botanik-hotel-resort/). The hotel is on the beach with a pier. Delphin does not say whether the beach is sand or shingle.
+The address is Alara Turizm Merkezi, Okurcalar Kasabası, Alanya, the same as its older neighbour, [Delphin Botanik Hotel & Resort](/hotels/delphin-botanik-hotel-resort/). The third Delphin hotel in Okurcalar, Delphin Deluxe, was sold in autumn 2026 and reopens in 2027 as [Qvor Kirman Premium](/hotels/delphin-deluxe/). The hotel is on the beach with a pier. Delphin does not say whether the beach is sand or shingle.
 
 ## Pick your view: land, side sea or sea
 

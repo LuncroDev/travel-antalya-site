@@ -37,7 +37,7 @@ The walls carry Hellenistic, Roman, Byzantine, Seljuk and Ottoman work. The muni
 - **The old harbour.** A natural, semicircular Hellenistic harbour with an entrance 110 metres wide. A chain once closed it between two towers, until a papal fleet carried it off to Rome in 1472. Today it is a yacht marina; see our [Antalya Old Harbour](/things-to-do/antalya-old-harbour/) page.
 - **Mosques and madrasas.** The ministry also lists the Karatay Madrasa, the Şehzade Korkut Mosque (the Kesik Minare) and the İskele Mosque.
 
-The municipality's Kaleiçi Culture and Tourism Map offers three themed routes: a long tour, a Roman–Byzantine tour and an Ottoman–Seljuk tour. Our own [Kaleiçi walking route](/blog/kaleici-walking-route/) strings the best stops together in one morning.
+The municipality's Kaleiçi Culture and Tourism Map offers three themed routes: a long tour, a Roman–Byzantine tour and an Ottoman–Seljuk tour. Our own [Kaleiçi walking route](/blog/kaleici-walking-route/) strings the best stops together in one morning, and our [Antalya old town guide](/blog/old-town-antalya-kaleici-what-to-see-why-visit/) lists every sight with its hours and entry. For the rest of the city, see the [12 best things to do in Antalya](/blog/what-are-the-best-things-to-do-in-antalya-for-first-time-visitors/).
 
 ## How to get there
 

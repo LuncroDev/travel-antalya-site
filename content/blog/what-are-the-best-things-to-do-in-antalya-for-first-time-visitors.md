@@ -1,169 +1,131 @@
 ---
-title: What Are the Best Things to Do in Antalya for First-Time Visitors?
+title: "Things to Do in Antalya: 12 Best Picks for a First Visit"
 slug: what-are-the-best-things-to-do-in-antalya-for-first-time-visitors
 date: '2026-10-26T09:00:00+03:00'
 date_display: 'October 26, 2026'
+last_checked: "2026-12-28"
 category: Things to do
 featured: false
-excerpt: >-
-  Antalya is one of Turkey’s most famous and visited travel destinations,
-  attracting millions of tourists every year with its turquoise-blue seas,
-  golden…
-focus_keyword: antalya for first time visitors
-seo_title: 'Antalya for First-Time Visitors: What to Do First'
+seo_title: "Things to Do in Antalya: 12 Best for a First Visit"
+seo_description: "The 12 best things to do in Antalya on a first visit: Kaleiçi, Düden Falls, Aspendos (€15), Perge (€11) and the beaches, with drive times and hours."
+excerpt: "The 12 things to do first in Antalya: what each costs, how far it is from the old town and how long to allow. Prices checked December 2026."
+focus_keyword: things to do in antalya
 photo_id: commons-aspendos-amphitheatre
 inline_photos:
-  - commons-aqueduct-of-aspendos-03
-  - commons-aspendos-basilica-antalya-turkey
-source_doc: >-
-  https://docs.google.com/document/d/1yKaKnndydck94AVD3JcBHC9IMj0DVM3Ce07Lx6DOtPU/edit
+  - lower-duden-coast
+  - perge-colonnade
+source_url: "https://www.turkishmuseums.com/museum/detail/1963-antalya-aspendos-archaeological-site/1963/4"
+source_urls:
+  - "https://www.turkishmuseums.com/museum/detail/1963-antalya-aspendos-archaeological-site/1963/4"
+  - "https://www.antalyakorfez.com/aliye-cosar-sordu-bakan-ersoy-yanitladi-antalya-muzesi-ne-zaman-acilacak"
+  - "https://www.gazetevatan.com/galeri/antalyada-kriz-cikardi-devreye-alinmadi-muhtarlar-bir-araya-gelip-cagri-yapti-bir-an-once-acin-2405304"
+  - "https://www.dha.com.tr/yerel-haberler/antalya/nostalji-tramvayinin-kaldirilmasina-muhtarlard-2912902"
+faq:
+  - q: "What is the number one thing to do in Antalya?"
+    a: "Walk through Kaleiçi, the walled old town. Go in through Hadrian's Gate, wander down the lanes to the old harbour and finish at sunset in Karaalioğlu Park. It is free and takes two to three hours."
+  - q: "How many days do you need in Antalya?"
+    a: "Three days are enough for a first visit: one for the old town and the harbour, one for the Düden Waterfalls and a beach, and one for Perge and Aspendos. With a week you can add Side, the Köprülü Canyon or the Tahtalı cable car."
+  - q: "What can you do in Antalya in winter?"
+    a: "Most sights stay open. Perge and Aspendos open 08:00–17:00 every day from November, the aquarium 10:00–20:00, and the waterfalls carry the most water in late winter. The sea is about 18°C in December, and The Land of Legends closes its water park."
+  - q: "Is Antalya Museum open?"
+    a: "No. It closed on 16 July 2025 and its building was pulled down to make way for a new one. In December 2026 the culture minister said the new museum should open in 2027, without a date."
+  - q: "Do you need a car to see Antalya?"
+    a: "Not for the city. Kaleiçi, the harbour, Karaalioğlu Park and Konyaaltı are easy on foot, by tram or by bus. For Termessos, Aspendos or the Köprülü Canyon a car, a taxi or a tour saves a lot of time."
+  - q: "What is free to do in Antalya?"
+    a: "Walking Kaleiçi and through Hadrian's Gate, Karaalioğlu Park, the park at Lower Düden, the free stretches of Konyaaltı Beach and the Ethnography Museum in the old town all cost nothing."
 ---
-{% raw %}
-Antalya is one of Turkey’s most famous and visited travel destinations, attracting millions of tourists every year with its turquoise-blue seas, golden sandy beaches, ancient ruins, and vibrant Mediterranean culture. First-time visitors may feel overwhelmed by the wide variety of [**things to do in Antalya**](/things-to-do/), from relaxing on popular beaches like Konyaaltı and Lara to exploring historical sites, wandering through charming old towns, and discovering natural wonders such as waterfalls, mountains, and hidden coves. The city also offers an incredible culinary experience with delicious Turkish cuisine, bustling local markets, and cozy cafés. For adventure seekers, there are plenty of options, including hiking, boat tours, paragliding, and water sports along the coast. Whether traveling alone, with friends, or with family, Antalya provides a perfect mix of history, nature, relaxation, and modern comforts, promising a memorable and unforgettable Mediterranean experience filled with endless things to do in Antalya.
+**The best things to do in Antalya on a first visit are a walk through Kaleiçi, the old town, the Düden Waterfalls, a day on Konyaaltı Beach and the Roman ruins of Perge and Aspendos, all within an hour of the centre.** Add a boat trip from the old harbour, a sunset in Karaalioğlu Park and one longer day out, and you have seen the best of the city.
 
-For every option in one place, sorted by city sights, ruins, nature, beaches and day trips, see our full guide to [things to do in Antalya](/things-to-do/).
+This is the short list for first-timers. For every option, sorted by type, see our full guide to [things to do in Antalya](/things-to-do/).
 
-## Where Is Antalya Located?
+## The 12 at a glance
 
-Antalya is located in the southwestern part of Turkey along the stunning Mediterranean coast and serves as the capital of Antalya Province. The city lies between the Taurus Mountains to the north and the sparkling Mediterranean Sea to the south, creating a unique landscape that combines mountains, forests, waterfalls, and pristine sandy beaches. This natural diversity makes Antalya an ideal destination for all kinds of travelers, from those seeking relaxation by the sea to adventure enthusiasts exploring the mountains and waterfalls. The city is easily accessible through Antalya International Airport, which receives regular flights from Europe, the Middle East, and Asia. In addition, Antalya is well-connected to major Turkish cities like Istanbul, Ankara, and Izmir via modern highways and intercity bus services, making travel convenient and comfortable. Understanding Antalya’s location and transport options helps first-time visitors plan their trip efficiently, ensuring a smooth, safe, and enjoyable travel experience while exploring all that this beautiful Mediterranean city has to offer.
+Distances and drive times are from Kaleiçi, taken from our [distances tool](/distances/). Prices are for foreign adults and come from official pages we checked in December 2026.
 
-## Why Antalya Is a Must-Visit Destination
+| Thing to do | From Kaleiçi | Time to allow | Entry |
+|---|---|---|---|
+| [Kaleiçi old town](/things-to-do/kaleici-old-town/) | You are there | 2–3 hours | Free to walk |
+| [Boat trip from the old harbour](/things-to-do/antalya-old-harbour/) | On foot | 1, 2 or 6 hours | Fares posted on the quay |
+| [Karaalioğlu Park](/things-to-do/karaalioglu-park/) at sunset | 0.7 km, on foot | 45 minutes | Free |
+| [Düden Waterfalls](/things-to-do/duden-waterfalls/) | 10 km, 20 min | 1½ hours | Lower falls free |
+| [Konyaaltı Beach](/things-to-do/konyaalti-beach/) | 9.5 km, 20 min | Half a day | Free and paid stretches |
+| [Antalya Aquarium](/things-to-do/antalya-aquarium/) | 11 km, 20 min | 2 hours | $45, children $35 |
+| [Perge](/things-to-do/perge-ancient-city/) | 19 km, 30 min | 1¾ hours | €11 |
+| [Aspendos](/things-to-do/aspendos-theatre/) | 49 km, 55 min | 1½ hours | €15 |
+| [Termessos](/things-to-do/termessos/) | 34 km, 45 min | 2½ hours | Ticket at the gate |
+| [Side](/things-to-do/side-ancient-city/) | 73 km, 1 h 20 min | Half a day | €7 for the ruins |
+| [Tahtalı cable car](/things-to-do/tahtali-olympos-cable-car/) | 72 km, 1 h 30 min | 2 hours | Booked on the operator's site |
+| [The Land of Legends](/things-to-do/the-land-of-legends-theme-park/) | 39 km, 45 min | A full day | €40, children 4–11 €32 (winter) |
 
-Antalya is far more than just another coastal city. Its popularity comes from a unique combination of natural beauty, rich history, modern amenities, and cultural charm. First-time visitors can wander through ancient ruins, stroll along scenic sandy beaches, savor authentic Turkish cuisine, and immerse themselves in local traditions and festivals. The city’s Mediterranean climate, with warm summers and mild winters, makes it an ideal destination almost any time of the year. Beyond its natural and historical attractions, Antalya offers affordable luxury, safe surroundings, friendly locals, and a wide variety of activities for travelers of all ages. From relaxing beach days and cultural tours to adventure sports and family-friendly excursions, there is something for everyone. With so many experiences on offer, first-time visitors can easily feel overwhelmed, which is why this guide provides practical tips and highlights the must-see sights and activities to make every visit to Antalya memorable and enjoyable.
+The aquarium's prices come from the questions page of its own site, which gives no date. Termessos's ministry page shows a price that is plainly a typo, so we give none.
 
-## Things to Do in Antalya: Beaches and Coastal Attractions
+## Things to do in Antalya city
 
-Antalya is world-famous for its stunning beaches, offering something for every type of traveler, whether you prefer lively resorts or peaceful, secluded spots.
+### Walk Kaleiçi, the old town
 
-**Lara Beach**  
-Lara Beach is among the most popular beaches in Antalya. It boasts soft golden sand, clear turquoise waters, and a string of luxury resorts along the coastline. First-time visitors can relax on the beach, sunbathe, and swim in the warm Mediterranean Sea. For those seeking adventure, water sports like jet skiing, parasailing, banana boat rides, and even beach volleyball are readily available. The beach is well-maintained and perfect for both families and solo travelers.
+Start here. Kaleiçi means "inside the castle", and the ministry counts about 3,000 tile-roofed houses inside the old walls. Walk in through [Hadrian's Gate](/things-to-do/gate-of-hadrian/), a Roman triple arch put up for the emperor's visit around AD 130. Then let the lanes lead you past the fluted [Yivli Minaret](/things-to-do/yivli-minaret-mosque/) and down to the harbour. Our [Antalya old town guide](/blog/old-town-antalya-kaleici-what-to-see-why-visit/) lists every sight with its hours, and the [Kaleiçi walking route](/blog/kaleici-walking-route/) puts them in order.
 
-**Konyaaltı Beach**  
-Stretching along Antalya’s western coast, Konyaaltı Beach combines natural beauty with convenience. The stunning mountain backdrop adds to the charm, making it a favorite spot for photography and sightseeing. Families enjoy this beach for its safe swimming areas, clean sand, and gentle waves. The beachfront is lined with cafes, restaurants, and snack bars, allowing visitors to enjoy local Turkish cuisine or refreshing drinks while watching the sunset over the sea.
+### Take a boat from the old harbour
 
-**Quiet Coastal Areas**  
-For those seeking a more tranquil experience, Antalya’s quieter beaches, such as Olympos and Adrasan, are ideal. These areas are surrounded by nature, including pine forests and scenic hiking trails. Visitors can swim, sunbathe, or simply relax away from the crowds. The combination of sea, sand, and greenery offers a peaceful retreat, perfect for couples, solo travelers, or anyone wanting to escape the busier tourist spots.
+The day boats leave from the small harbour under the cliffs. The trips are regulated: 1-, 2- and 6-hour routes, with the prices posted on boards where you board. The 2- and 6-hour trips go along the cliffs to the Lower Düden falls, which drop about 40 m into the sea. See our [Antalya boat trips guide](/blog/antalya-boat-trips/) for the longer cruises.
 
-With its mix of vibrant beaches and serene coastal areas, Antalya truly has something for every beach lover, making it a must-visit destination on Turkey’s Mediterranean coast.
+### Watch the sunset in Karaalioğlu Park
 
-## Historical and Cultural Sites in Antalya
+This clifftop park beside the old town was laid out in 1940–45 and covers 140,000 m². Its terraces look west across the bay to the mountains. Walk on to [Hıdırlık Tower](/things-to-do/hidirlik-tower/), a Roman tomb turned watchtower, where a new terrace opened in July 2026.
 
-Antalya has a rich history that dates back thousands of years. Exploring these historical sites is one of the most rewarding [**things to do in Antalya**](/things-to-do/) for first-time visitors.
+### See the Düden Waterfalls
 
-**Kaleiçi (Old Town)**  
-Kaleiçi, the historic old town, is a maze of narrow cobbled streets, Ottoman-style houses, boutique hotels, and charming cafes. Walking through this area gives visitors a real sense of Antalya’s cultural and architectural heritage. Notable landmarks include Hadrian’s Gate, the Clock Tower, and the old city walls. The combination of history and modern life makes it a fascinating area to explore.
+There are two falls on one river. Upper Düden is a shady park in Kepez with a ticket booth; no official page publishes the price. Lower Düden is the dramatic one, falling off the Lara cliffs into the sea, and its park is free. Late winter and spring bring the most water. Our guide to all the [waterfalls in Antalya](/blog/waterfalls-in-antalya/) adds Kurşunlu and Manavgat.
 
-**Aspendos Theatre**  
-Aspendos is one of the best-preserved Roman theatres in the world. Famous for its impressive architecture and remarkable acoustics, it is a must-visit for history lovers. Visitors can watch live performances or simply admire the ancient design and the surrounding scenic landscape, which adds to the experience.
+### Spend a day at the beach
 
-**Perge Ancient City**  
-Perge is home to Roman streets, stadiums, temples, and ancient ruins that transport visitors back in time. Walking through the city allows one to imagine the daily life of its Roman inhabitants. It is an excellent destination for those interested in ancient civilizations and archaeological exploration.
+Konyaaltı is about 7 km of pebbles below the Beydağları mountains, with free stretches and paid ones with sunbeds. Bring water shoes. Lara, on the east side, is sand. Our [best beaches in Antalya](/blog/best-beaches-in-antalya/) compares them all.
 
-**Termessos**  
-Built high on a mountain, Termessos is a well-preserved ancient city with breathtaking panoramic views. It is perfect for visitors who enjoy a mix of hiking, history, and photography. The ruins, combined with the natural surroundings, make Termessos one of Antalya’s most unique and memorable historical sites.
+## Ancient sites near Antalya
 
-## Nature and Outdoor Activities in Antalya
+**Perge** is the easiest: 30 minutes from the centre, with a long colonnaded street, Roman baths and a stadium. Its theatre is closed for restoration; the rest is open. **Aspendos** has, in the ministry's words, the best-preserved Roman theatre in Anatolia, and it is open. Both open 08:00–17:00 every day from November to March, and the ticket office shuts at 16:30. In summer they stay open until 19:00. They sit on the same road, so one morning covers both.
 
-Antalya is more than just beaches and historical sites; it is also surrounded by stunning natural attractions.
+**Termessos** is the wild one: a city high on a mountain that was never rebuilt. The walk up is steep, so take water and go early. The ministry gives 08:00–17:00, with the ticket office closing at 15:30.
 
-**Düden Waterfalls**  
-Located near the city, Düden Waterfalls is a beautiful natural spot perfect for relaxation and photography. Visitors can enjoy the cool mist, scenic walking paths, and picnic areas. The flowing water and surrounding greenery make it a refreshing escape from the city’s bustle.  
-**Kurşunlu Waterfall**  
-Surrounded by lush pine forests, Kurşunlu Waterfall offers a peaceful environment for nature walks and exploration. It is a favorite spot for families and first-time visitors seeking calm and quiet away from the city. The well-maintained paths make it easy to explore the area and enjoy the natural beauty.
+## Day trips worth the drive
 
-**Olympos National Park**  
-Olympos National Park combines ancient ruins, hiking trails, and secluded beaches. Visitors can explore the rich flora and fauna while also enjoying a swim in the Mediterranean Sea. The park provides a unique mix of history and nature, making it ideal for adventure seekers and those who love scenic landscapes.
+- **[Side](/things-to-do/side-ancient-city/):** a seaside town built inside Roman ruins, with the Temple of Apollo on the shore. Its theatre has been closed for restoration since November 2024.
+- **[Köprülü Canyon](/things-to-do/koprulu-canyon/):** rafting from April to October on a cold mountain river, with a Roman bridge at the start. Book with a licensed operator.
+- **[Tahtalı cable car](/things-to-do/tahtali-olympos-cable-car/):** a ride to a summit above Kemer. Wind can stop it, so check the operator's page that morning.
+- **[The Land of Legends](/things-to-do/the-land-of-legends-theme-park/):** a theme park in Belek. The water park shuts in winter, so a December visit is smaller and cheaper.
 
-**Mount Tahtalı**  
-For panoramic views, Mount Tahtalı is a must-visit. Visitors can take a cable car to the top and witness stunning vistas of Antalya, the coastline, and the Taurus Mountains. The experience offers incredible photo opportunities and a chance to appreciate the city and its surroundings from above.
+## What is closed right now
 
-## Adventure and Sports Activities
+- **[Antalya Museum](/things-to-do/antalya-museum/)** closed in July 2025 and its building was demolished. On 10 December 2026 the minister said the new museum should open in 2027. Read [is Antalya Museum open?](/blog/is-antalya-museum-open/) for the museums to see instead.
+- **The red nostalgic tram** along the top of the old town has been out of service since summer 2026. The city says it will come back after modernisation, with no date yet. Buses cover the route.
+- **The theatres at Perge and Side** are closed for restoration.
 
-Antalya offers plenty of opportunities for adventure lovers.
+## How to fit it in
 
-**Paragliding**  
-First-time visitors can experience paragliding from nearby hills, enjoying breathtaking aerial views of the city, coastline, and turquoise Mediterranean waters. This activity provides an unforgettable perspective of Antalya’s natural beauty and is suitable for beginners, with professional instructors guiding every flight.
+With three days, give one to the old town and a boat trip, one to the Düden falls and a beach, and one to Perge and Aspendos. With a week, add Side, the canyon or Kemer. Our [7-day Antalya itinerary](/blog/7-day-antalya-itinerary/) has the full plan, and the [trip planner](/trip-planner/) builds one around your dates. On a tight budget, see [Antalya on a budget](/blog/antalya-on-a-budget/).
 
-**Rafting and Canoeing**  
-Antalya’s rivers, such as the Köprülü Canyon, provide exciting opportunities for rafting and canoeing. Both beginners and experienced adventurers can navigate rapids while enjoying the scenic canyon landscapes, lush forests, and clean river waters.
+## Questions people ask
 
-**Jeep Safaris**  
-Explore mountain trails, dense forests, and remote villages on a guided jeep tour. These safaris offer a thrilling way to experience Antalya’s rugged terrain and reach areas that are otherwise difficult to access, all while learning about local culture and nature.
+### What is the number one thing to do in Antalya?
 
-**Scuba Diving**  
-Discover Antalya’s underwater world, including colorful coral reefs, diverse marine life, and sunken ruins along the coast. Diving centers offer professional guidance and equipment for first-time divers, making it safe and enjoyable.
+Walk through Kaleiçi, the walled old town. Go in through Hadrian's Gate, wander down the lanes to the old harbour and finish at sunset in Karaalioğlu Park. It is free and takes two to three hours.
 
-Adventure activities in Antalya are organized by licensed operators, ensuring safety, high-quality equipment, and professional instruction for all tourists.
+### How many days do you need in Antalya?
 
-## Exploring Antalya’s Local Cuisine
+Three days are enough for a first visit: one for the old town and the harbour, one for the Düden Waterfalls and a beach, and one for Perge and Aspendos. With a week you can add Side, the Köprülü Canyon or the Tahtalı cable car.
 
-No visit to Antalya is complete without experiencing the city’s delicious Turkish cuisine. First-time visitors should try fresh seafood from the Mediterranean, a variety of kebabs, pide (traditional Turkish flatbread), and meze platters filled with flavorful appetizers. Sweet treats like baklava, künefe, and Turkish delight are also must-tries. Street food is widely available, affordable, and safe, with options such as gözleme (stuffed flatbread), simit (sesame-coated bagels), and roasted corn offering quick, tasty bites. Turkish hospitality adds a special touch to the culinary experience, as offering tea or coffee to guests is a common and friendly gesture that visitors are encouraged to accept politely. Dining at local restaurants, cafés, or seaside eateries not only satisfies your taste buds but also gives you a window into Antalya’s daily life, culture, and warm, welcoming lifestyle, making food one of the most memorable aspects of any trip to the city.
+### What can you do in Antalya in winter?
 
-## Shopping and Souvenirs
+Most sights stay open. Perge and Aspendos open 08:00–17:00 every day from November, the aquarium 10:00–20:00, and the waterfalls carry the most water in late winter. The sea is about 18°C in December, and The Land of Legends closes its water park.
 
-Shopping is another popular activity for tourists. Antalya offers a mix of modern malls and traditional bazaars.
+### Is Antalya Museum open?
 
-**Old Bazaar (Kaleiçi):**  
-Offers handmade crafts, textiles, and souvenirs. Haggling is common and part of the cultural experience, giving visitors a lively, traditional shopping atmosphere right in the heart of the historic district.
+No. It closed on 16 July 2025 and its building was pulled down to make way for a new one. In December 2026 the culture minister said the new museum should open in 2027, without a date.
 
-**Modern Malls:**  
-Shopping centers such as MarkAntalya and TerraCity feature international brands, food courts, and entertainment, making them convenient one‑stop spots. MarkAntalya, opened in 2013, is a long‑running city center mall that brings locals and visitors together for modern retail and dining.  
-   
-**TerraCity** is another major hub, noted for its large scale and wide variety of stores and restaurants, adding a contemporary shopping feel to Antalya’s retail scene.
+### Do you need a car to see Antalya?
 
-**Local Markets:**  
-Fresh produce, spices, sweets, and other local foods can be purchased for a taste of Turkish culture. Markets are great places to pick up ingredients, try snacks, or find small gifts at good prices, and they offer a snapshot of daily life in Antalya.
+Not for the city. Kaleiçi, the harbour, Karaalioğlu Park and Konyaaltı are easy on foot, by tram or by bus. For Termessos, Aspendos or the Köprülü Canyon a car, a taxi or a tour saves a lot of time.
 
-Shopping in Antalya is safe, enjoyable, and gives visitors a chance to take home a piece of the city’s charm, whether through traditional crafts, tasty treats, or stylish finds from modern malls.
+### What is free to do in Antalya?
 
-## Transportation and Getting Around
-
-Antalya is easy to navigate, even for first-time visitors. The city has a reliable public transportation system, including buses and a modern tram line that connects major areas, making it simple to reach key tourist spots. Taxis and ride-hailing apps provide convenient and flexible options for getting around, while renting a car is ideal for exploring nearby beaches, waterfalls, and historical sites at your own pace. Walking is safe and enjoyable in most tourist areas, especially in the historic Kaleiçi district and along the scenic coastline, where you can take in the views at a leisurely pace. Clear road signs, maps, and well-marked pathways make exploring Antalya straightforward, stress-free, and perfect for travelers who want to experience the city’s culture, history, and natural beauty without any hassle.
-
-## Best Time to Visit Antalya
-
-The best time to visit depends on your interests and what you want to experience in Antalya:
-
-**Spring (March–May):** Mild temperatures and blossoming landscapes make spring ideal for sightseeing, exploring ancient ruins, and enjoying nature walks. The city is less crowded, allowing a relaxed experience.
-
-**Summer (June–August):** Hot and sunny, summer is perfect for beach activities, swimming in the Mediterranean, and trying water sports. Coastal areas are lively, with events and festivals adding to the vibrant atmosphere.
-
-**Autumn (September–November):** Warm seas and pleasant weather make autumn excellent for outdoor activities, sightseeing, and early-season swimming. Fewer tourists create a peaceful environment for first-time visitors.
-
-**Winter (December–February):** Mild winters allow cultural exploration, visiting museums, and hiking nearby mountains. Accommodation and travel costs are lower, and attractions are quieter.  
-Spring and autumn are generally preferred by travelers who want a combination of comfortable weather, fewer crowds, and the chance to experience both beaches and historical sites without the summer heat.
-
-## Safety Tips for First-Time Visitors
-
-Antalya is safe for most visitors. The official advice and the real risks are in our [safety guide](/blog/is-antalya-safe-for-tourists-what-travelers-should-know/). A few basics:
-
-**Keep personal belongings secure:** Always watch your bags, wallets, and valuables, especially in crowded areas like markets and public transport.
-
-**Stick to well-populated and tourist-friendly areas at night:** Avoid isolated streets and dimly lit areas to ensure safety after dark.
-
-**Drink bottled water if preferred, and choose reputable food vendors:** While tap water is generally safe, bottled water and well-reviewed restaurants reduce any risk of stomach issues.
-
-**Follow local customs and dress modestly in religious or traditional areas:** Respect for cultural norms helps create a positive experience and shows appreciation for local traditions.
-
-**Use licensed taxis and trusted tour operators:** Reliable transport and guided tours ensure safety, comfort, and a smoother experience while exploring the city.
-
-By following these simple tips, travelers can enjoy Antalya’s stunning beaches, historical sites, and vibrant culture with confidence and peace of mind.
-
-## Things to Do in Antalya at Night
-
-Nightlife in Antalya is lively, enjoyable, and generally safe for visitors. There are plenty of options to suit different tastes:
-
-**Seaside cafes and bars:** Relax with a drink or Turkish tea while enjoying the gentle sea breeze and scenic coastal views. Many cafes stay open late, offering a comfortable atmosphere for both families and friends.
-
-**Live music venues:** Experience local music, traditional performances, or contemporary bands in small cozy bars or larger entertainment spots. These venues provide a chance to enjoy Antalya’s cultural and modern side simultaneously.
-
-**Night bazaars:** Evening shopping in Kaleiçi adds a unique cultural touch. Visitors can stroll through narrow streets, shop for handicrafts and souvenirs, and try local snacks under warm evening lights.
-
-**Beach parties and events:** Popular during summer months, many resorts host safe and organized beach parties, live DJ events, or cultural shows right by the sea.
-
-Evening activities in Antalya are generally safe, especially in main tourist areas, making it easy for visitors to enjoy the vibrant nightlife while feeling comfortable and relaxed.
-
-## Conclusion
-
-Antalya is a destination that beautifully combines natural beauty, rich history, vibrant culture, and exciting adventure all in one place. First-time visitors have countless things to do in Antalya, from relaxing on golden beaches and exploring ancient ruins to discovering waterfalls, mountains, local cuisine, bustling markets, and thrilling adventure activities. You can stroll through the narrow streets of Kaleiçi Old Town, unwind on the sandy shores of Lara or Konyaaltı Beach, visit the magnificent Aspendos Theatre, hike through the forests and ruins of Olympos, or take a cable car up Mount Tahtalı for breathtaking views. Planning your trip around these experiences ensures a safe, comfortable, and truly memorable visit. With its friendly locals, affordable travel options, Mediterranean climate, and diverse attractions, Antalya remains one of the most popular tourist destinations in Turkey and worldwide. Whether you are seeking relaxation, adventure, cultural immersion, or family-friendly fun, the city offers a perfect balance for every traveler. By following this guide, first-time visitors can enjoy the best sights, explore unique [**things to do in Antalya**](/things-to-do/)**,** experience authentic Turkish culture, and create memories that will last a lifetime.
-{% endraw %}
+Walking Kaleiçi and through Hadrian's Gate, Karaalioğlu Park, the park at Lower Düden, the free stretches of Konyaaltı Beach and the Ethnography Museum in the old town all cost nothing.

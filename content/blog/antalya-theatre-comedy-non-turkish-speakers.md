@@ -54,9 +54,10 @@ Antalya Devlet Opera ve Balesi is a Ministry of Culture and Tourism company. It 
 | Sat 26 and Mon 28 Dec, 20:00 | New Year Concert | Waltzes, polkas, opera melodies and dance | **Sold out**; 40 seats per night released 24 hours before |
 | 23 Dec, 6, 7, 13 and 20 Jan, 11:00 | *Okulumuz Orman* ("Our school is a forest") | Children's play with songs | From ₺85.01 |
 | Sat 9 Jan | *Çello Yıldızları* ("Cello stars") with opera and ballet soloists | Concert | From ₺125 |
-| Tue 12, Thu 14, Sat 16 Jan, 20:00 | *The Nutcracker* (Fındıkkıran) | Ballet | Ages 7+, ₺125.01 to ₺400.01 |
+| Tue 12, Thu 14, Sat 16 Jan, 20:00 | [*The Nutcracker*](/events/findikkiran-the-nutcracker-2027-01-12-muratpasa/) (Fındıkkıran) | Ballet | Ages 7+, ₺125.01 to ₺400.01 |
 | Tue 19 Jan, 20:00 | *Nefes* | Staged concert of Anatolian folk songs with poetry and dance | Ages 7+ |
 | Sat 23 and Tue 26 Jan, 20:00 | *Kanlı Nigar* | Musical | Ages 7+; sales open 24 and 27 Dec at 10:30 |
+| Thu 28 Jan, 20:00 | [*Barok Rüyası*](/events/barok-ruyasi-2027-01-28-muratpasa/) ("A Baroque Dream") | Bach, Handel, Purcell, Rameau, Lully and Vivaldi | Ages 7+; sales open 29 Dec at 10:30 |
 | Sat 30 Jan | *Yunus Emre Oratoryosu* | Oratorio | From ₺125 |
 
 The pick for visitors is **The Nutcracker**: Tchaikovsky's ballet, three evenings, and nothing to translate. *Carmina Burana* on Christmas Eve is the other easy choice.

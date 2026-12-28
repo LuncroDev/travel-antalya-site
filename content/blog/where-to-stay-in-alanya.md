@@ -70,7 +70,7 @@ Okurcalar, in the Alara tourism area, is the furthest from town: Delphin gives 3
 - **[Justiniano Deluxe Resort](/hotels/justiniano-deluxe-resort/):** built in 2013 and renovated in 2021, on the beach, with two outdoor pools, three slides, an indoor pool heated in winter and seasonal à la carte dinners. The fact sheet's 213 rooms include the Theodora building, which the website sells separately.
 - **[Delphin Botanik Hotel & Resort](/hotels/delphin-botanik-hotel-resort/):** the original 1988 Botanik, a summer-only all-inclusive with low-rise buildings and six included à la carte dinners.
 - **[Delphin Botanik Platinum](/hotels/delphin-botanik-platinum/):** the newer six-floor Botanik, opened in 2014, with sea-view rooms and 43 m² family rooms; it shares the aquapark with its neighbour.
-- **[Delphin Deluxe](/hotels/delphin-deluxe/):** a third Delphin hotel in the Alara area.
+- **[Qvor Kirman Premium](/hotels/delphin-deluxe/):** the former Delphin Deluxe, 498 rooms on the beach, sold to Kirman Group in autumn 2026 and reopening on 1 April 2027 after a renovation.
 - **[Sidera Kirman Premium](/hotels/sidera-kirman-premium/):** aimed at couples, with a private pier of jacuzzi pavilions, five à la carte restaurants and an eight-slide aquapark.
 - **[Leodikya Kirman Premium](/hotels/leodikya-kirman-premium/):** family-focused, on a 200 m beach, with heated kids' slides and clubs up to age 16.
 - **[Arycanda Kirman Premium](/hotels/arycanda-kirman-premium/):** calmer, with a renewed spa and indoor pool, a 200 m beach and an aquapark shared with Leodikya.
