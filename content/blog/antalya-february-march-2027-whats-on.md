@@ -19,8 +19,8 @@ Antalya in February and March 2027 is a quieter, cheaper city than in summer, bu
 
 | Date | Event | Where | Type |
 |---|---|---|---|
-| Tue 2 Feb | [Rock Sympho Show](/events/rock-sympho-show-2027-02-02-kepez/) | Mimar Sinan Kongre Merkezi | Concert |
 | Tue 2 Feb | [Sefiller](/events/sefiller-2027-02-02-konyaalti/) (Les Misérables, 20:00) | Nazım Hikmet, Konyaaltı | Theatre |
+| Wed 3 Feb | [Rock Sympho Show](/events/rock-sympho-show-2027-02-02-kepez/) | AKM, Aspendos Hall (moved from 2 Feb, Kepez) | Concert |
 | Wed 3 Feb | [Rammstein Symphonic Experience](/events/rammstein-symphonic-experience-2027-02-03-muratpasa/) | Türkan Şoray Kültür Merkezi | Concert |
 | Wed 3 and Thu 4 Feb | [Seçmen Lazım](/events/secmen-lazim-2027-02-04-muratpasa/) | Alanya Kültür Merkezi (3rd), Türkan Şoray (4th) | Comedy |
 | Tue 9 Feb | [Boeing Boeing](/events/boeing-boeing-2027-02-09-konyaalti/) (20:30) | Nazım Hikmet, Konyaaltı | Theatre |
@@ -31,6 +31,7 @@ Antalya in February and March 2027 is a quieter, cheaper city than in summer, bu
 | Wed 17 Feb | [Dantel](/events/dantel-2027-02-17-konyaalti/) (20:30) | Nazım Hikmet, Konyaaltı | Theatre |
 | Fri 19 Feb | [Emrah Kaman: Yüksek Gelirim 2](/events/emrah-kaman-yuksek-gelirim-2-2027-02-19-muratpasa/) (21:00) | Türkan Şoray Kültür Merkezi | Comedy |
 | 20–21 Feb | Grand Prix Alaiye and Grand Prix Alanya | Alanya | Cycling |
+| Tue 23–Sun 28 Feb | [Megasaray Hotels Open](/events/megasaray-hotels-open-2027-02-23-serik/) (WTA 125 women's tennis) | Megasaray Tennis Academy, Belek | Tennis |
 | Thu 25 Feb | [Kocamın Karısı](/events/kocamin-karisi-2027-02-25-muratpasa/) | Türkan Şoray Kültür Merkezi | Theatre |
 | Fri 26 Feb | [Olağanüstü Bir Gece](/events/olaganustu-bir-gece-2027-02-26-muratpasa/) | Türkan Şoray Kültür Merkezi | Theatre |
 | Sat 27 Feb | Grand Prix Pedalia | Antalya | Cycling |

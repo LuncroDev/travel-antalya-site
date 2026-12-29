@@ -12,11 +12,13 @@ source_urls:
 - https://casabi.com.tr/
 - https://casabi.com.tr/hakkimizda/
 - https://casabi.com.tr/odalarimiz/
-last_checked: '2026-11-09'
-excerpt: Sixteen sea-view rooms on the Çukurbağ Peninsula in Kaş, some with private pools. No guests aged 12 and under.
-seo_title: "Casa Bi Kaş: Sea-View Rooms and Private Pools"
-seo_description: "Casa Bi on the Çukurbağ Peninsula in Kaş: 16 sea-view rooms of 37 m² for two, some with a shared or private pool. No guests aged 12 and under."
-booking_note: The official site does not list a meal plan, sea access or opening season. Ask about all three before you book.
+- https://www.setur.com.tr/casa-bi-otel
+- https://www.etstur.com/Casa-Bi--12-
+last_checked: '2026-12-29'
+excerpt: Sixteen sea-view rooms on the Çukurbağ Peninsula in Kaş, some with their own pool, a sea platform and a beach bar. No guests aged 12 and under.
+seo_title: "Casa Bi Kaş: Adults-Only Rooms With Pools, Çukurbağ"
+seo_description: "Casa Bi on Kaş's Çukurbağ Peninsula: 16 sea-view rooms of 37 m² for two, shared or private pools, a sea platform, breakfast. No guests 12 and under."
+booking_note: The hotel's own site gives no meal plan or season; travel agencies list breakfast or half board. Confirm the board and that it is open in your month.
 photos_official:
   - src: "/images/uploads/venue-casa-bi-kas-p01.webp"
   - src: "/images/uploads/venue-casa-bi-kas-p02.webp"
@@ -35,35 +37,39 @@ photos_official:
 photo_source: "https://casabi.com.tr/"
 vibes: ["adults", "small", "views"]
 ---
-Casa Bi is a small hotel on the Çukurbağ Peninsula in Kaş. It has 16 rooms, all looking out to sea, and some come with their own pool. The owners, Işın and İsmail Erdoğmuş, say they first came to the peninsula looking for somewhere to retire. They built on the rocky slope and later opened the house to guests.
+Casa Bi is a 16-room hotel for adults on the Çukurbağ Peninsula, the strip of land beside Kaş town that faces the Greek island of Meis. Every room sleeps two and looks out to sea, and the better ones come with a pool, shared or private. The owners, Işın and İsmail Erdoğmuş, write that they first came to the peninsula looking for somewhere to retire, built on the slope above the water and later opened the house to guests.
 
-## Where it is
+## On the Çukurbağ Peninsula
 
-The published address is Andifli Mahallesi, Metin Toker Sokak No. 14, on the peninsula (Yarımada) in Kaş. Our [Kaş district guide](/destinations/kas/) covers the town, the Lycian tombs and the coast.
+The published address is Andifli Mahallesi, Metin Toker Sokak No. 14, Kaş. The peninsula is lined with small hotels and villas, with rock platforms and ladders for swimming instead of a sandy beach. Etstur's listing puts the town centre 4 km away, which matches what other peninsula hotels publish; Setur's says 16.1 km. Our [Çukurbağ Peninsula guide](/blog/cukurbag-peninsula-kas/) explains the layout, and the [Kaş district guide](/destinations/kas/) covers the town, the Lycian tombs and the [Antiphellos theatre](/things-to-do/antiphellos-ancient-theatre/).
 
-## The setting
+## Pools and the sea
 
-The hotel is built on rock above the sea, and the owners write that the terrain made building hard. Pools matter more than lawns here. Some rooms share a pool and garden terrace with the room opposite. The top category has its own pool. The official pages say nothing about a beach or a sea platform, so don't assume you can swim straight from the hotel.
+The hotel is built on rock, and the owners say the terrain made building hard. Pools replace lawns. Some rooms share a pool and garden terrace with the room opposite, one category shares a 25 m² pool, and the top room has a private pool of 30 m². The hotel's own pages do not describe a beach. The two big Turkish travel agencies do: Setur and Etstur both list it as on the sea, with a pier or swimming platform, sunbeds and umbrellas, and a beach bar at the water's edge. Expect to swim off rocks and ladders, not from sand. For sand, drive to [Kaputaş Beach](/things-to-do/kaputas-beach/).
 
-## Rooms & dining
+## The four room types
 
-The rooms page lists four types. All are 37 m² and sleep two:
+All rooms are 37 m² and sleep two:
 
 - **Deluxe**: top floor, panoramic sea view, balcony.
 - **Executive, partial sea view**: shares a pool and garden terrace with the room opposite.
 - **Executive, sea view**: shares a 25 m² pool, with a balcony and panoramic view.
-- **Premium**: private 30 m² pool, balcony and panoramic sea view.
+- **Premium**: its own 30 m² pool, balcony and panoramic sea view.
 
-The rooms have air conditioning, a minibar, tea and coffee facilities, a rain shower and Wi-Fi. The official site does not describe breakfast or a restaurant. Kaş town has plenty of choice, including [Naturel Restaurant](/restaurants/naturel-restaurant-kas/) and [Bi Lokma](/restaurants/bi-lokma-restaurant/).
+Rooms have air conditioning, a minibar, tea and coffee things, a rain shower and Wi-Fi. Etstur counts the same 16 rooms in four types.
+
+## Breakfast and dinner
+
+The official site does not say what the rate includes. Etstur sells rooms with breakfast or half board, and Setur lists a Turkish spread breakfast and an à la carte restaurant at extra cost. Kaş town is full of good places to eat, from [Naturel Restaurant](/restaurants/naturel-restaurant-kas/) to the meyhanes in our [Kaş meze guide](/blog/kas-meze-and-meyhane-guide/).
 
 ## Who it suits
 
-Couples and adult friends who want a quiet base with a view. The hotel does not accept guests aged 12 and under, or pets.
+Couples and adult friends who want a quiet base with a view. The hotel takes no guests aged 12 or under, and no pets. Setur adds that guests under 18 travelling without a parent need a notarised consent letter. With only 16 rooms, it is a place to read by the pool and swim off the platform, not a resort with entertainment.
 
 ## Getting there
 
-The Highways Directorate (KGM) distance table puts Kaş 187 km from Antalya by road, along the coast via Kemer, Kumluca, Finike and Demre. Our [Antalya to Kaş day trip guide](/blog/antalya-to-kas-day-trip/) describes the drive and the stops worth making. The hotel publishes no airport distance, so ask it about transfers.
+Kaş is 187 km from Antalya by road along the coast via Kemer, Finike and Demre, and our [distances tool](/distances/) puts it at about 3 hours 40 minutes from Antalya Airport. Dalaman Airport is closer; Etstur gives 140 km in one place and 159 km in another. Our [Antalya to Kaş day trip guide](/blog/antalya-to-kas-day-trip/) describes the drive and the stops worth making. The hotel publishes no transfer service, so ask.
 
 ## What to check for this stay
 
-Ask whether breakfast is included, how you reach the sea, and whether the hotel is open in your travel month. The site gives none of these. If a pool matters to you, book the room type that names it: only the Premium room has a private pool. For other places to stay on this stretch of coast, see [Hideaway Hotel](/hotels/hideaway-hotel/) in Kaş and [Villa Mahal](/hotels/villa-mahal/) in Kalkan.
+Ask whether your rate is breakfast only or half board, and whether the hotel is open in your travel month: no source gives season dates. If a pool matters, book by room type, because only the Premium room has one to itself. Check-in is 14:00 and check-out 12:00, according to Etstur. Setur gives the hotel's tourism licence number as 24496. For other small hotels on this coast, see [Hideaway Hotel](/hotels/hideaway-hotel/) in Kaş, [where to stay in Kaş](/blog/where-to-stay-in-kas/) and [Villa Mahal](/hotels/villa-mahal/) in Kalkan.

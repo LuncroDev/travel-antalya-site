@@ -44,6 +44,6 @@ On 8 December Biletinial's prices started at 2,190 TL, with named categories at 
 
 ## Two rock-orchestra nights in a row
 
-The evening before, 2 February, Prime Orchestra plays its [Rock Sympho Show](/events/rock-sympho-show-2027-02-02-kepez/) across town in Kepez. It's a separate production with its own tickets, so check which one you're buying.
+The same night, Prime Orchestra plays its [Rock Sympho Show](/events/rock-sympho-show-2027-02-02-kepez/) at the AKM's Aspendos Hall (moved there from 2 February in Kepez). It's a separate production with its own tickets, so check which one you're buying.
 
 The Türkan Şoray centre is at Çınarlı Caddesi No. 7, Yeşilbahçe, in [Muratpaşa](/destinations/muratpasa/). See what else is on in our [February and March 2027 guide](/blog/antalya-february-march-2027-whats-on/), or browse [concerts in Antalya](/events/category/concerts/).

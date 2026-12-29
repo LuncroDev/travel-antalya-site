@@ -55,6 +55,8 @@ Check each site's page on the morning you go. The pass does not refund days lost
 
 ## Antalya ticket prices compared
 
+For opening hours next to these prices, see [Antalya attractions: hours and prices](/blog/top-attractions-in-antalya-you-shouldnt-miss/).
+
 The ministry's fee table gives these single-entry prices for foreign visitors. We list the paid sites on the pass; several others are free.
 
 | Site | Single ticket |

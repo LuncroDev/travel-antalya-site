@@ -15,11 +15,16 @@ source_urls:
 - https://www.kempinski.com/en/hotel-the-dome/restaurants-bars
 - https://www.kempinski.com/en/hotel-the-dome/luxury-spa
 - https://www.kempinski.com/tr/hotel-the-dome/golfresort/the-dome-golf-resort-belek
-last_checked: '2026-11-09'
-excerpt: A beachfront Belek golf resort with villas between two 18-hole courses, a large spa and an all-inclusive rate option.
-seo_title: "Kempinski The Dome Belek: Golf, Rooms, Spa"
-seo_description: "Kempinski Hotel The Dome on the Belek beach: villas between two 18-hole Antalya Golf Club courses, 38 m² rooms, a 3,600 m² spa and an all-inclusive option."
-booking_note: Ask which rate you are booking (room only, luxury all-inclusive or a golf package) and whether green fees and tee times are included.
+- https://www.kempinski.com/en/hotel-the-dome/overview/hotel-information/our-hotel
+- https://www.kempinski.com/en/hotel-the-dome
+- https://www.kempinski.com/en/hotel-the-dome/overview/offers/early-booker-spring-getaway
+- https://www.kempinski.com/en/hotel-the-dome/press-room/kempinski-hotel-the-dome-belek-is-ready-for-the-winter-season
+- https://www.kempinski.com/tr/hotel-the-dome/press-room/kempinski-hotel-the-dome-belek-ten-2027-ye-goerkemli-bir-merhaba
+last_checked: '2026-12-29'
+excerpt: A Seljuk-style beach resort in Belek beside Antalya Golf Club, with Lagoon Suites, pool villas, a 3,600 m² spa and luxury all-inclusive rates.
+seo_title: "Kempinski The Dome Belek: Golf, Villas, Spa, Winter"
+seo_description: "Kempinski The Dome, Belek: beach resort by Antalya Golf Club, 38 m² rooms, villas for up to 8, a 3,600 m² spa open 09:00–20:00 and a new indoor pool."
+booking_note: Ask which rate you are booking (luxury all-inclusive or a golf package), whether green fees are included, and whether Sofra By The Lake is open on your dates.
 photos_official:
   - src: "/images/uploads/venue-kempinski-hotel-the-dome-belek-p01.webp"
   - src: "/images/uploads/venue-kempinski-hotel-the-dome-belek-p02.webp"
@@ -43,30 +48,47 @@ photos_official:
 photo_source: "https://www.kempinski.com/en/hotel-the-dome/overview"
 vibes: ["golf", "lux", "spa", "nature"]
 ---
-Kempinski Hotel The Dome sits on the Belek coast east of Antalya, and golf shapes almost everything about it. The hotel's own pages describe villas placed between two 18-hole championship courses, and its golf packages are built around the neighbouring [Antalya Golf Club](/golf/antalya-golf-club/).
+Kempinski Hotel The Dome is a beach resort in Belek built around golf. Its "our hotel" page describes about 70,000 m² of grounds between the sea and the Taurus Mountains, Seljuk-inspired buildings, and Antalya Golf Club next door, which the hotel calls Türkiye's only PGA-certified golf course. It stays open in winter, and it added a new indoor pool and a beach restaurant in 2026.
 
 ## Where it is
 
-The resort is in Belek, the golf and resort strip in Serik district. Kempinski's location page lists only "Belek, Türkiye" rather than a street address, so use the hotel name and the map link from the official site when you book a transfer. See our [Belek guide](/destinations/belek/) for what else is nearby, including the Roman theatre at [Aspendos](/things-to-do/aspendos-theatre/).
+The resort is on the Belek coast in Serik district, directly on the beach. Kempinski's pages give "Belek, Türkiye" rather than a street address, so use the hotel's name when you book a transfer. Our [Belek guide](/destinations/belek/) covers the area, and [where to stay in Belek](/blog/where-to-stay-in-belek/) compares its stretches of coast. The Roman theatre at [Aspendos](/things-to-do/aspendos-theatre/) is the nearest big sight.
 
-## The setting
+## Golf next door
 
-Kempinski says the hotel sits directly on the Mediterranean beach. Its rooms page names the two neighbouring courses as PGA Sultan and The Pasha, both part of Antalya Golf Club. The architecture is described as Seljuk-inspired. For guests who want to swim more than they golf, the Lagoon Suites open straight onto a swimming lagoon.
+The two neighbouring courses are the PGA Sultan and The Pasha, both 18 holes and both run by [Antalya Golf Club](/golf/antalya-golf-club/). The Royal Golf Villas and the Lagoon Suites sit close to the fairways, and Putters, the golfers' bar, has a terrace. Kempinski sells golf packages as well as plain stays. Its golf page lists different handicap limits for the two courses, while the club's own site publishes none, so check the limit for the course you want. Our [Belek golf hotels](/blog/belek-golf-hotels/) guide compares the other resorts with courses on the doorstep.
 
-## Rooms & dining
+## Rooms, suites and villas
 
-The rooms page lists Superior rooms with garden, golf or side-sea views and Deluxe Sea View rooms, all 38 m². There are also 48 m² Family Rooms with two separate rooms joined by an inner door. Above these come the Lagoon Suites, Royal Golf Villas, Sultan Villas and a Presidential Villa. The villas have shared or private pools and a 24-hour butler. Every room and suite has a balcony or terrace.
+Superior rooms with garden, golf or side-sea views and Deluxe Sea View rooms are all 38 m² and sleep two or three. Kempinski guarantees that Superior and Deluxe rooms can be connected, which helps families. Family Rooms are 48 m², two rooms joined by an inner door. Above them:
 
-For dining there are two buffet restaurants, Lale and Seljuk. The à la carte choices are Palm Lounge, Cilantro (Italian) and Trader's Spice (Pan-Asian), plus Sofra By The Lake, which opens only in summer. The bars include a swim-up bar, Pier Bar, Piano Bar and Putters, the golfers' bar. The Lux Spa is listed at 3,600 m² with hammams, saunas, a salt room and a heated indoor pool.
+- **Lagoon Suites**, new in 2024, with swim-up terraces on a lagoon pool. A 2024 press release says their private pools are heated, so swimming carries on through the winter.
+- **Royal Golf Villas** for up to four people.
+- **Sultan Villas** for up to six, with a butler.
+- **The Presidential Villa** for up to eight.
 
-## Who it suits
+Every room and suite has a furnished balcony or terrace.
 
-The resort suits golfers who want two courses next door, and families who want space, since interconnecting rooms are offered for family stays. Kempinski sells rates with a luxury all-inclusive option or as golf packages, so you can choose how much is bundled.
+## For children
+
+The Aladdin Castle Kid's Club takes children aged 4 to 12; under-fours come with a parent. When we read the mini club page for our [Belek kids' clubs comparison](/blog/belek-kids-clubs-compared/) on 30 November 2026, it gave 09:15–22:30 in summer and 09:15–17:30 in winter, when the club moves indoors. No baby or teen club is listed. Babysitting is offered at a charge.
+
+## Eating and drinking
+
+The main page counts eleven restaurants, cafés and bars. Lale and Seljuk are the buffets, both with children's buffets. Palm Lounge on the beach serves grills and seafood, Cilantro is Italian and Trader's Spice is Pan-Asian, with a Thai menu. Sofra By The Lake opens only in summer: villa guests can use it, and others pay extra. For drinks there are a swim-up bar, the Pier Bar, the Dome Café for afternoon tea, a Piano Bar with live music, Putters and a karaoke bar. The hotel sells a luxury all-inclusive rate.
+
+## The Lux Spa
+
+The spa covers 3,600 m², with marble hammam suites, saunas, a steam room, a salt room, a heated indoor pool and a Technogym gym. It opens 09:00–20:00 every day; the gym opens at 08:00. Saunas, steam rooms, massages and the indoor pool are for guests aged 16 and over. Children under 16 may swim in the indoor pool at set hours with an adult. See our [Belek spa hotels for winter](/blog/belek-spa-hotels-winter-break/) guide for comparisons.
+
+## Winter at The Dome
+
+The Dome does not close for winter. Kempinski lists a Winter Bliss offer and a New Year package (for stays between 24 December 2026 and 3 January 2027, minimum three nights, as our [New Year's Eve guide](/blog/new-years-eve-in-antalya-2026/) sets out), and its press release of 28 November 2026 sets out the New Year's Eve 2026 programme: a gala dinner in the Karatay Ballroom with Solid Band, Rockwell and a DJ, and a first breakfast of the year on 1 January. Non-residents can book the gala. Next spring, an Eid al-Adha offer runs from 15 to 23 May 2027, with a four-night minimum, breakfast, a gala dinner, kids' club activities and the spa's thermal area.
 
 ## Getting there
 
-The hotel does not publish a transfer time. SunExpress's golf page puts Belek about 30 km from Antalya Airport. For other options on the same coast, browse our [Belek hotels](/hotels/?area=Belek), and read our guide to [Belek's golf season](/blog/belek-golf-season-when-to-play/) before you pick dates.
+Belek is about 34 km and 35 minutes by car from Antalya Airport, according to our [distances tool](/distances/). Kempinski's own 2024 press release says 25 minutes from the airport and 45 minutes from the city centre. For transfer options, see our [airport to hotel guide](/airport-to-hotel/).
 
 ## What to check for this stay
 
-Ask exactly what your rate covers: room only, luxury all-inclusive or a golf package. Confirm green fees, buggy hire and tee times in writing. Kempinski's golf page lists different handicap limits for the Sultan and Pasha courses (the club's own site publishes none), so check the limit for the course you want before you travel. If you want to eat at Sofra By The Lake, check that it is open for your dates, because it opens only in summer.
+Ask exactly what your rate covers: luxury all-inclusive, a golf package, or both. Confirm green fees, buggy hire and tee times in writing. If you are coming in winter, check which restaurants and pools are open for your dates, because Sofra By The Lake is summer-only. With children under 16, check the indoor pool's family hours before you count on it. For other choices on the same coast, browse our [Belek hotels](/hotels/?area=Belek).

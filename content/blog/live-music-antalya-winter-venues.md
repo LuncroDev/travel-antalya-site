@@ -79,7 +79,7 @@ This hall is at Yeşilbahçe, 1455. Sokak No: 8, Muratpaşa. Its list is mostly 
 
 ### Mimar Sinan Kongre Merkezi
 
-- **Tue 2 February, 20:00:** [Rock Sympho Show 2027](/events/rock-sympho-show-2027-02-02-kepez/), from ₺1,480 on Biletix, on sale on 22 December. The Biletix page doesn't name the performers, so check before you buy.
+- **Wed 3 February, 20:00:** [Rock Sympho Show 2027](/events/rock-sympho-show-2027-02-02-kepez/) by Prime Orchestra, now at the AKM's Aspendos Hall on Biletinial; it was first listed for 2 February at Mimar Sinan Kongre Merkezi, from ₺1,480 on Biletix. Check your ticket.
 
 ## Orchestra and opera nights
 

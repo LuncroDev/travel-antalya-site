@@ -1,88 +1,113 @@
 ---
-title: Top Attractions in Antalya You Shouldn’t Miss
+title: "Antalya Attractions: Top Sights With Hours and Prices"
 slug: top-attractions-in-antalya-you-shouldnt-miss
 date: '2026-10-27T09:00:00+03:00'
 date_display: 'October 27, 2026'
+last_checked: "2026-12-29"
 category: Things to do
 featured: false
-seo_title: "Top Attractions in Antalya: Kaleiçi, Beaches, Ruins"
-seo_description: "Top attractions in Antalya: Kaleiçi and Hadrian's Gate, Lara and Konyaaltı beaches, Düden and Manavgat waterfalls, Aspendos, Perge, Termessos and Tahtalı."
-excerpt: >-
-  Antalya is one of the most beautiful and popular travel destinations in
-  Turkey, known for its stunning beaches, rich history, natural scenery, and
-  warm…
+seo_title: "Antalya Attractions: Top Sights, Hours and Prices"
+seo_description: "Antalya's top attractions with this winter's hours and prices: Aspendos €15, Perge €11, Phaselis €10, Side €7, Kaleiçi and Düden free. Checked Dec 2026."
+excerpt: "The top attractions in Antalya with winter and summer opening hours and ticket prices, from Kaleiçi and Perge to Aspendos, Side and Myra."
 focus_keyword: antalya attractions
 photo_id: commons-perge-city-overview
 inline_photos:
-  - perge-colonnade
-  - perge-theatre
+  - hadrians-gate
+  - side-temple
 source_doc: >-
   https://docs.google.com/document/d/11Yo8196Azvpm8Rah5i6uczv6mDdCxx1CZhilI2MZ2aw/edit
+source_url: "https://turkishmuseums.com/museum/detail/1969-antalya-perge-archaeological-site/1969/4"
+source_urls:
+  - "https://turkishmuseums.com/museum/detail/1969-antalya-perge-archaeological-site/1969/4"
+  - "https://www.turkishmuseums.com/museum/detail/1970-antalya-phaselis-archaeological-site/1970/4"
+  - "https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/1971-antalya-side-archeological-site/1971/4"
+  - "https://turkishmuseums.com/museum/detail/1960-antalya-alanya-castle/1960/4"
+  - "https://www.alomaliye.com/wp-content/uploads/2026/09/2027-muze-orenyeri-birlesik-liste.pdf"
+faq:
+  - q: "What is the most famous attraction in Antalya?"
+    a: "In the city, Kaleiçi, the walled old town, entered through the Roman triple arch of Hadrian's Gate. Outside it, the theatre at Aspendos, 49 km away, which the ministry calls the best-preserved Roman theatre in Anatolia."
+  - q: "Which Antalya attractions are free?"
+    a: "Kaleiçi and Hadrian's Gate, Karaalioğlu Park, the park at the Lower Düden falls, the Antalya Ethnography Museum and the public stretches of Konyaaltı and Lara beaches all cost nothing."
+  - q: "How much does it cost to visit Perge and Aspendos?"
+    a: "This winter Perge costs €11 and Aspendos €15 for foreign visitors aged 8 and over; children under 8 go free. A 2027 price list shows €12 and €16 from 1 April 2027."
+  - q: "Are Antalya's attractions open in winter?"
+    a: "Yes, most of them. The big ancient sites open 08:00–17:00 every day from November to March, and the ticket offices close half an hour earlier (Termessos at 15:30). Antalya Museum is closed while a new building goes up."
+  - q: "Is the MuseumPass worth it in Antalya?"
+    a: "Only if you tour both ends of the province within seven days. The pass costs €90; Perge, Aspendos, Side and Alanya Castle together come to about €45 in single tickets."
 ---
-{% raw %}
-Antalya is one of the most beautiful and popular travel destinations in Turkey, known for its stunning beaches, rich history, natural scenery, and warm Mediterranean climate. Every year, millions of visitors from around the world travel to this coastal city to relax, explore ancient sites, and enjoy unforgettable experiences. If you are planning a trip and want to discover the top [**attractions in Antalya**](https://travel-antalya.com/), this guide will help you understand what makes the city so special and why it deserves a place on your travel list. Antalya offers a perfect balance of ancient ruins, crystal-clear beaches, charming old towns, waterfalls, mountains, and modern city life. Whether you enjoy history, nature, culture, adventure, or simply relaxing by the sea, Antalya truly has something for everyone. This article highlights the most important and must-see attractions in Antalya in a clear, simple, and helpful way, making it ideal for first-time visitors who want an easy and enjoyable travel experience.
+**The top attractions in Antalya are Kaleiçi, the walled old town, with Hadrian's Gate; the Düden Waterfalls; the beaches of Konyaaltı and Lara; and the Roman cities of Perge, Aspendos and Termessos. Further out, Side, Phaselis, Alanya Castle and Myra are worth the drive.**
 
-## Why Antalya Is One of Turkey’s Top Tourist Destinations
+This page lists the famous sights with this winter's opening hours and ticket prices. For a shorter plan, see our twelve [things to do on a first visit](/blog/what-are-the-best-things-to-do-in-antalya-for-first-time-visitors/), and for everything sorted by type, the [things to do](/things-to-do/) hub.
 
-Antalya is located on Turkey’s southwestern coast along the beautiful Mediterranean Sea and is known for its warm, sunny climate. With hot summers and mild winters, the city is a great place to visit at almost any time of the year. What truly makes Antalya special is the variety of experiences it offers in one destination. Travelers can explore ancient Roman cities and historical ruins in the morning, relax and swim in clear turquoise waters during the afternoon, and finish the day by enjoying delicious traditional Turkish food at local restaurants or seaside cafes. Antalya is also very popular because of its strong tourism infrastructure. The city has a busy international airport with many direct flights, modern highways, a wide range of comfortable hotels, and reliable public transportation. Visitors usually feel safe, welcomed, and at ease, which makes discovering Antalya’s many attractions simple, enjoyable, and completely stress-free, especially for first-time travelers.
+## Antalya attractions: hours and ticket prices
 
-## Kaleiçi Old Town – The Heart of Antalya
+Prices are for foreign adults aged 8 and over; children under 8 go free at state sites. Hours come from the ministry's pages, read on 29 December 2026 or on the date given on each attraction's own page. Ticket offices close 30 minutes before the gates unless we say otherwise.
 
-Kaleiçi, also known as Antalya’s Old Town, is one of the city’s most important and charming attractions. This historic area is filled with narrow stone streets, beautifully preserved Ottoman-era houses, small boutique hotels, cozy cafes, and local souvenir shops. Walking through Kaleiçi feels like stepping back in time, as every corner reflects Antalya’s rich past and traditional character. One of the main highlights is Hadrian’s Gate, a well-preserved Roman monument built to honor Emperor Hadrian’s visit to the city. Nearby, visitors can also see parts of the ancient city walls and the famous Clock Tower, which stands as a symbol of Antalya. The old harbor, located within Kaleiçi, offers stunning sea views and is especially beautiful during sunset. Kaleiçi is perfect for relaxed walks, photography, shopping for handmade items, and experiencing the local culture in a peaceful and authentic setting.
+| Attraction | Where | Winter (Nov–Mar) | Summer | Entry |
+|---|---|---|---|---|
+| [Kaleiçi](/things-to-do/kaleici-old-town/) and [Hadrian's Gate](/things-to-do/gate-of-hadrian/) | City centre | Always open | Always open | Free |
+| [Ethnography Museum](/things-to-do/antalya-ethnography-museum/) | Kaleiçi | 08:30–17:30 | 08:30–19:00 | Free |
+| [Düden Waterfalls](/things-to-do/duden-waterfalls/) | Lara and Kepez | Lower falls park always open | Same | Lower falls free |
+| [Perge](/things-to-do/perge-ancient-city/) | Aksu, 19 km | 08:00–17:00 | 08:00–19:00 | €11 |
+| [Aspendos](/things-to-do/aspendos-theatre/) | Serik, 49 km | 08:00–17:00 | 08:00–19:00 | €15 |
+| [Termessos](/things-to-do/termessos/) | Döşemealtı, 34 km | 08:00–17:00, tickets to 15:30 | Check the page | At the gate |
+| [Karain Cave](/things-to-do/karain-cave/) | Döşemealtı, 30 km | 08:00–17:00 | 08:00–19:30 | €5 |
+| [Side ancient city](/things-to-do/side-ancient-city/) | Manavgat, 73 km | 08:00–17:00 | Later; dates unclear | €7 |
+| [Phaselis](/things-to-do/phaselis-ancient-city/) | Kemer, 58 km | 08:00–17:00 | 08:00–19:00 | €10 |
+| [Olympos](/things-to-do/olympos-and-the-chimaera-flames/) | Çıralı | 08:00–17:00 | 08:00–19:00 | €10 |
+| [Alanya Castle](/things-to-do/alanya-castle/) | Alanya, 141 km | 08:00–17:00 | 08:00–19:00 | €12 |
+| [Myra](/things-to-do/myra-ancient-city/) | Demre, 142 km | 08:30–17:30 | 08:30–19:00 | €13 |
+| [St Nicholas Church](/things-to-do/st-nicholas-church-demre/) | Demre | 08:30–17:30 | 08:30–19:00 | €17 |
 
-## Lara Beach – One of the Most Famous Antalya Attractions
+Distances are by road from Kaleiçi, from our [distances tool](/distances/). Termessos's ministry page shows a price that is plainly a typo, so we give none. Alanya Castle's page lists 08:00–18:00 on weekdays this winter and 17:00 at weekends; go before 17:00 to be safe.
 
-Lara Beach is one of the most popular and well-loved beaches in Antalya and a major attraction for both local and international tourists. It is famous for its long stretch of soft golden sand, clear blue water, and beautiful coastline lined with luxury resorts and hotels. Many travelers choose Lara Beach because it offers comfort, relaxation, and stunning sea views all in one place. The beach is ideal for swimming, sunbathing, and enjoying a range of water sports, making it suitable for families, couples, and solo travelers alike. Well-maintained facilities, clean surroundings, and easy access add to its appeal. Nearby restaurants and cafes serve a mix of traditional Turkish dishes and international cuisine, allowing visitors to relax, enjoy good food, and comfortably spend an entire day at Lara Beach.
+## Places to visit in Antalya city
 
-## Konyaaltı Beach – Nature and City Together
+**Kaleiçi** is the heart of it. Walk in through Hadrian's Gate, built for the emperor's visit around AD 130, and follow the lanes past the fluted [Yivli Minaret](/things-to-do/yivli-minaret-mosque/) to the old harbour. On the clifftop, [Karaalioğlu Park](/things-to-do/karaalioglu-park/) and the Roman [Hıdırlık Tower](/things-to-do/hidirlik-tower/) look across the bay to the mountains. The free [Ethnography Museum](/things-to-do/antalya-ethnography-museum/) fills two Ottoman mansions with tiles, carpets and furnished rooms. Our [Antalya old town guide](/blog/old-town-antalya-kaleici-what-to-see-why-visit/) lists every sight in Kaleiçi.
 
-Konyaaltı Beach is another must-visit attraction in Antalya and is especially loved for its natural beauty and lively atmosphere. Unlike Lara Beach, it has a pebble shoreline, which helps keep the water exceptionally clear and fresh. The beach stretches for several kilometers along the coast and offers breathtaking views of the Taurus Mountains in the background, creating a beautiful contrast between sea and mountains. Konyaaltı is popular with both locals and tourists, giving it a vibrant yet relaxed feel. The area around the beach features walking and cycling paths, green parks, playgrounds, cafes, and restaurants, making it easy to spend a full day here. Its close location to the city center makes Konyaaltı Beach a perfect spot to relax by the sea without leaving the comfort and convenience of the city.
+The **Düden Waterfalls** are two falls on one river. Upper Düden is a shady park in Kepez. Lower Düden drops off the Lara cliffs straight into the sea, and boats from the old harbour sail out to see it from the sea. For the beaches, [Konyaaltı](/things-to-do/konyaalti-beach/) is pebbles under the mountains and [Lara](/things-to-do/lara-beach/) is sand.
 
-## Düden Waterfalls – A Natural Wonder in the City
+## Ancient cities near Antalya
 
-Düden Waterfalls are among the most beautiful and refreshing natural attractions in Antalya, offering a peaceful escape from the busy city. The waterfalls are divided into two main sections: Upper Düden and Lower Düden, each with its own charm. Upper Düden Waterfall is located in a green park area surrounded by trees, walking paths, and picnic spots, making it a perfect place for nature lovers and families to relax and enjoy the fresh air. Lower Düden Waterfall is even more famous, as the water dramatically flows off a high cliff straight into the Mediterranean Sea, creating a truly breathtaking view. This spot is one of the most photographed places in Antalya and looks especially beautiful at sunset. Visitors can admire the waterfall from viewing platforms above the cliffs or experience it from a different angle on a coastal boat tour, where the sight of water meeting the sea is unforgettable.
+**Perge**, 30 minutes east, has Hellenistic gate towers, a long colonnaded street with a water channel down the middle, Roman baths and a stadium for about 12,000 people. **Aspendos** is the one people come for: a 2nd-century theatre so complete that it still hosts the summer opera and ballet festival. The two sit on the same road, so one morning covers both.
 
-## Aspendos Theatre – A Masterpiece of Ancient Architecture
+**Termessos** is the wild one, a city high on a mountain that was never rebuilt. The climb is steep, so go early with water. **Karain Cave**, on the way, is one of the oldest places people are known to have lived in Anatolia, with a small site museum.
 
-Aspendos Theatre is one of the most remarkable and best-preserved ancient Roman theaters in the world, attracting history enthusiasts from around the globe. Built nearly 2,000 years ago, this magnificent structure is still used today for concerts, performances, and cultural events, showcasing its incredible durability and design. The theater is especially famous for its perfect acoustics, allowing even a whisper on stage to be heard clearly in the back rows, and for its impressive semicircular layout and detailed stonework. Visiting Aspendos gives travelers a fascinating insight into ancient Roman engineering, architecture, and culture, making it a must-see historical attraction in Antalya. Whether you are a history lover or simply appreciate breathtaking architecture, Aspendos Theatre offers an unforgettable experience that connects the past with the present.
+## Attractions further along the coast
 
-## Perge Ancient City – A Walk Through History
+East of the city, **Side** is a seaside town built into Roman ruins, with the Temple of Apollo on the shore and the [Side Museum](/things-to-do/side-museum/) in old Roman baths. The [Manavgat Waterfall](/things-to-do/manavgat-waterfall/) is nearby; the municipality runs it and publishes no price. Further on, **Alanya Castle** crowns a rocky peninsula; take the cable car up from Damlataş and walk down.
 
-Perge is another fascinating and important archaeological site located near Antalya, offering a glimpse into the grandeur of an ancient Roman city. Once a major center of trade and culture, Perge is famous for its wide streets, well-preserved stadium, ancient baths, and rows of towering columns that showcase Roman architectural skill. Walking through the site, visitors can easily imagine what daily life was like thousands of years ago, from bustling markets to grand public events. The site is well-organized with clear pathways, making it easy to explore for visitors of all ages, including families and history enthusiasts. Perge is an ideal destination for travelers who want to dive deeper into Antalya’s rich past and experience the remarkable history of the region firsthand.
+West of the city, **Phaselis** is an ancient port with three harbours and coves for a swim under the pines. **Olympos** spreads its ruins along a wooded stream valley that ends on the beach, and a few kilometres away the Chimaera flames burn on the hillside above Çıralı. The [Tahtalı cable car](/things-to-do/tahtali-olympos-cable-car/) climbs to a summit above Kemer. **Myra** in Demre has a theatre below a cliff of Lycian rock tombs, and the St Nicholas Church is a few minutes away. Our [Myra and St Nicholas guide](/blog/myra-and-st-nicholas-church-demre/) plans that day.
 
-## Termessos – An Ancient City in the Mountains
+## What is closed right now
 
-Termessos is a truly unique and unforgettable attraction located high in the Taurus Mountains near Antalya. Unlike many other ancient cities, Termessos was built on steep, rugged terrain and is surrounded by dense forests and natural landscapes, which provided strong protection against invasions and helped many of its structures remain well-preserved over centuries. Exploring Termessos feels like stepping back in time, as you can see ancient theaters, temples, city walls, and tombs set against breathtaking mountain scenery. The journey to the site involves a moderate hike, but the effort is rewarded with panoramic views of the surrounding mountains and valleys. Termessos is perfect for travelers who love a combination of history, nature, and adventure, offering both a cultural experience and an outdoor escape from the city.
+- **[Antalya Museum](/things-to-do/antalya-museum/)** closed in July 2025 and its building was pulled down. In December 2026 the culture minister said the new museum should open in 2027, with no date. See [is Antalya Museum open?](/blog/is-antalya-museum-open/)
+- **The theatres at Perge and Side** are closed for restoration, Perge's since July 2024 and Side's since November 2024. The rest of both sites is open.
 
-## Olympos and Çıralı – Nature, Beach, and History Together
+## Prices from April 2027, and the MuseumPass
 
-Olympos is a fascinating destination near Antalya that perfectly combines ancient ruins, lush forests, and a serene beach, making it ideal for travelers seeking a peaceful escape from busy tourist areas. The site features remnants of an ancient city, where you can explore old temples, tombs, and stone streets while enjoying the natural surroundings. Nearby Çıralı Beach is quiet and unspoiled, with clean sands and clear waters, surrounded by mountains that add to its calm atmosphere. The area is also famous for the Chimaera flames—natural eternal fires that have been burning from the rocks for thousands of years—creating a magical and unique experience. Visiting Olympos and Çıralı allows travelers to enjoy a more relaxed, natural, and historical side of Antalya, far from the crowds, while immersing themselves in both nature and ancient culture.
+A 2027 price table for state museums, posted by the finance news site Alomaliye in September 2026, shows most Antalya tickets rising by about €1 from 1 April 2027: Aspendos €16, Perge €12, Side €8, Phaselis and Olympos €11, Alanya Castle €13 and Myra €15. The table names no issuer, so treat it as a guide until the ministry's own pages change.
 
-## Mount Tahtalı and Cable Car Experience
+**MuseumPass The Mediterranean** costs €90, lasts seven days from your first visit and lets you into each site once. It rarely pays if you stay in one area. Perge, Aspendos, Side and Alanya Castle together come to about €45. It pays when you cover both ends of the province in one week. Our [MuseumPass guide](/blog/museumpass-the-mediterranean-antalya/) works through three trips. To fit the sights into a week, follow our [7-day Antalya itinerary](/blog/7-day-antalya-itinerary/).
 
-Mount Tahtalı, also known as Olympos Mountain, is one of the highest and most impressive peaks in the Antalya region, offering a truly unforgettable experience for visitors. The easiest way to reach the top is by taking the modern Tahtalı Teleferik cable car, which provides a safe, comfortable, and scenic ride suitable for travelers of all ages. From the summit, you can enjoy breathtaking panoramic views of the turquoise Mediterranean Sea, the rugged Taurus Mountains, and the surrounding forests and valleys. Whether you are a nature lover, a photography enthusiast, or simply looking for an unforgettable adventure, Mount Tahtalı offers one of the most exciting and memorable experiences in Antalya, combining stunning natural beauty with the thrill of reaching new heights.
+## Questions people ask
 
-## Antalya Museum – Understanding the Region’s History
+### What is the most famous attraction in Antalya?
 
-Antalya Museum is temporarily closed; see the [current museum access guidance](/things-to-do/antalya-museum/) before planning a visit. The museum is known for its regional archaeological collections, but it should not currently be treated as an available indoor stop.
+In the city, Kaleiçi, the walled old town, entered through the Roman triple arch of Hadrian's Gate. Outside it, the theatre at Aspendos, 49 km away, which the ministry calls the best-preserved Roman theatre in Anatolia.
 
-## Manavgat Waterfall – A Peaceful Natural Spot
+### Which Antalya attractions are free?
 
-Manavgat Waterfall, located near the town of Manavgat, just a short drive from Antalya, is a beautiful and popular natural attraction. Unlike narrow waterfalls, Manavgat is wide and powerful, creating a stunning view and a soothing sound of flowing water. The surrounding area is lush and green, with shaded picnic spots where visitors can relax, enjoy nature, and take memorable photos. Local restaurants and small food stalls nearby offer traditional Turkish dishes and snacks, adding to the experience. The calm and family-friendly atmosphere makes Manavgat Waterfall a perfect stop for travelers who want to enjoy nature, take a break from city life, and explore one of the scenic attractions just outside Antalya.
+Kaleiçi and Hadrian's Gate, Karaalioğlu Park, the park at the Lower Düden falls, the Antalya Ethnography Museum and the public stretches of Konyaaltı and Lara beaches all cost nothing.
 
-## Antalya’s Local Markets and Bazaars
+### How much does it cost to visit Perge and Aspendos?
 
-Exploring local markets is an essential and enjoyable part of visiting Antalya, offering a true taste of Turkish culture and daily life. Traditional bazaars are full of colorful stalls selling fresh fruits, vegetables, aromatic spices, sweet treats, handmade textiles, and unique souvenirs. Walking through these markets allows visitors to interact with friendly locals, watch craftsmen at work, and experience the lively atmosphere that has been part of Turkish culture for centuries. Shopping in Antalya’s markets is not only fun but also affordable, and bargaining is a common and welcome part of the experience. Whether you are looking for souvenirs, fresh ingredients, or traditional crafts, visiting the local bazaars provides an authentic, memorable, and hands-on cultural experience in Antalya.
+This winter Perge costs €11 and Aspendos €15 for foreign visitors aged 8 and over; children under 8 go free. A 2027 price list shows €12 and €16 from 1 April 2027.
 
-## Best Time to Explore Antalya Attractions
+### Are Antalya's attractions open in winter?
 
-Antalya is a destination that can be visited all year, but the best time to plan your trip depends on the type of experience you want. Spring and autumn are ideal for sightseeing and exploring the city’s historical sites, old towns, and natural attractions, as the weather is pleasantly warm without being too hot. Summer is perfect for beach lovers who want to swim, sunbathe, or enjoy water sports along Antalya’s stunning coastline, though it is also the busiest season for tourists. Winter is quieter and offers a more peaceful experience, making it ideal for cultural exploration, museum visits, and walking tours without the crowds. By choosing the right season based on your travel style, visitors can enjoy Antalya’s beaches, history, nature, and local culture comfortably and make the most of everything this beautiful city has to offer.
+Yes, most of them. The big ancient sites open 08:00–17:00 every day from November to March, and the ticket offices close half an hour earlier (Termessos at 15:30). Antalya Museum is closed while a new building goes up.
 
-## Safety and Comfort for Tourists
+### Is the MuseumPass worth it in Antalya?
 
-Antalya is widely considered a safe and welcoming destination for tourists, making it an ideal choice for first-time visitors as well as experienced travelers. Popular areas, such as beaches, old towns, and city centers, are well-policed and regularly maintained, giving travelers peace of mind while exploring. Locals are friendly, approachable, and often happy to help with directions or travel tips, which adds to the city’s warm and inviting atmosphere. Following simple travel precautions—like keeping your belongings secure, staying aware of your surroundings, and respecting local customs—is usually enough to ensure a smooth and enjoyable visit. Transportation in Antalya is convenient and reliable, with public buses, trams, taxis, and organized tour services easily connecting visitors to major attractions. Whether you are exploring historical sites, relaxing on the beaches, or visiting natural wonders, Antalya provides a safe, comfortable, and stress-free travel experience.
-
-## Conclusion: Why Antalya Attractions Are Worth Visiting
-
-Antalya is a destination that truly has something for everyone. From ancient Roman cities and historic old towns to pristine beaches, cascading waterfalls, and majestic mountains, the wide [**variety of attractions**](https://travel-antalya.com/) makes it one of Turkey’s most popular travel destinations. Each experience offers something unique—whether it’s wandering through centuries-old ruins, swimming in the crystal-clear Mediterranean waters, hiking through scenic mountain trails, or simply enjoying peaceful natural surroundings. For first-time visitors, Antalya is easy to navigate, safe, and welcoming, allowing travelers to relax while exploring history, culture, and nature all in one trip. With its combination of stunning landscapes, rich heritage, vibrant local life, and modern amenities, Antalya offers unforgettable memories, meaningful experiences, and excellent value, making it a must-visit destination for anyone planning a holiday in Turkey.
-{% endraw %}
+Only if you tour both ends of the province within seven days. The pass costs €90; Perge, Aspendos, Side and Alanya Castle together come to about €45 in single tickets.

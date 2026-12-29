@@ -36,7 +36,7 @@ faq:
 ---
 **The best things to do in Antalya on a first visit are a walk through Kaleiçi, the old town, the Düden Waterfalls, a day on Konyaaltı Beach and the Roman ruins of Perge and Aspendos, all within an hour of the centre.** Add a boat trip from the old harbour, a sunset in Karaalioğlu Park and one longer day out, and you have seen the best of the city.
 
-This is the short list for first-timers. For every option, sorted by type, see our full guide to [things to do in Antalya](/things-to-do/).
+This is the short list for first-timers. For every option, sorted by type, see our full guide to [things to do in Antalya](/things-to-do/); for winter and summer opening hours of the main sights, see [Antalya attractions: hours and prices](/blog/top-attractions-in-antalya-you-shouldnt-miss/).
 
 ## The 12 at a glance
 

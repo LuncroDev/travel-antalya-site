@@ -37,7 +37,7 @@ A note before you compare: several resorts give different numbers on different p
 
 This is the largest published tennis set-up on the coast. The hotel's sports page counts **64 courts** "all year round": the hotel's own 10 artificial-grass and 11 red-clay courts, four padel courts and a pickleball court (26), plus the academy's 32 clay, four hard and two padel courts (38).
 
-The Megasaray Tennis Academy (MTA) was founded in 2019 and says it works "throughout 12 months". It lists Davis Cup, WTA, ATP Challenger, ITF and Tennis Europe events among those it has hosted. Head coach Nika Kakulia leads junior and adult programmes, with weekend and weekly camps.
+The Megasaray Tennis Academy (MTA) was founded in 2019 and says it works "throughout 12 months". It lists Davis Cup, WTA, ATP Challenger, ITF and Tennis Europe events among those it has hosted; the next on the WTA calendar is the [Megasaray Hotels Open](/events/megasaray-hotels-open-2027-02-23-serik/), a WTA 125 event on 23–28 February 2027. Head coach Nika Kakulia leads junior and adult programmes, with weekend and weekly camps.
 
 Prices on the academy's private-lessons page carry no date:
 

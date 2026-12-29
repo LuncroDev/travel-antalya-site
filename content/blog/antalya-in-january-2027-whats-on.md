@@ -50,10 +50,11 @@ For the weather side of the question, read [is January a bad time to visit Antal
 | 27 January | [Kız Neşesi Komedi Gecesi](/events/kiz-nesesi-komedi-gecesi-2027-01-27-konyaalti/) (all-women comedy night, Turkish, 18+, 20:00) | Nazım Hikmet centre, Konyaaltı |
 | 28 January | [Barok Rüyası](/events/barok-ruyasi-2027-01-28-muratpasa/) (Bach, Handel and Vivaldi, Antalya State Opera and Ballet, 20:00) | Haşim İşcan Cultural Center, Muratpaşa |
 | 29 January | [29 Ocak Konseri](/events/29-ocak-konseri-2027-01-29-muratpasa/) (Handel to Tchaikovsky, Antalya State Symphony Orchestra) | AKM, Muratpaşa |
+| 30 January | [Yunus Emre Oratoryosu](/events/yunus-emre-oratoryosu-2027-01-30-muratpasa/) (oratorio sung in Turkish, Antalya State Opera and Ballet, 20:00) | Haşim İşcan Cultural Center, Muratpaşa |
 | 30–31 January | [U.S. Kids Golf Antalya Turkish Open](/events/us-kids-golf-antalya-turkish-open-2027-01-30-serik/) | Carya, Belek |
 | 31 January | [Haybeden Gerçeküstü Aşk](/events/haybeden-gercekustu-ask-2027-01-31-konyaalti/) (theatre, Turkish) | Nazım Hikmet centre, Konyaaltı |
 
-Right after the month ends, [Rock Sympho Show 2027](/events/rock-sympho-show-2027-02-02-kepez/) plays Antalya on 2 February at 20:00.
+Right after the month ends, [Rock Sympho Show 2027](/events/rock-sympho-show-2027-02-02-kepez/) plays the AKM on 3 February at 20:00 (moved from 2 February in Kepez).
 
 ## Theatre, concerts and family shows
 

@@ -123,7 +123,7 @@ At Upper Düden itself, the metropolitan municipality's booklet confirms there a
 
 ## Shows at the Mimar Sinan Congress Centre
 
-Kepez also has a large congress and concert venue. The municipality's page for the Mimar Sinan Kongre Merkezi, on Halide Edip Caddesi in Kanal Mahallesi, says it can host 5,000 people at once. Its main Kepez hall seats 2,000, and there is a 500-space covered car park. It hosts concerts, fairs, congresses and stage shows. See our listing for the [Rock Sympho Show](/events/rock-sympho-show-2027-02-02-kepez/), or browse all [Antalya events](/events/).
+Kepez also has a large congress and concert venue. The municipality's page for the Mimar Sinan Kongre Merkezi, on Halide Edip Caddesi in Kanal Mahallesi, says it can host 5,000 people at once. Its main Kepez hall seats 2,000, and there is a 500-space covered car park. It hosts concerts, fairs, congresses and stage shows. Browse all [Antalya events](/events/) for what is on there; the Rock Sympho Show listed for February has moved to the AKM.
 
 ## Getting to Kepez and around it
 

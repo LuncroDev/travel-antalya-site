@@ -8244,6 +8244,20 @@
       "src": "/images/uploads/venue-inceden-bir-meyhane-kas-1.webp",
       "source_page": "https://www.incedenbirmeyhane.com/en/",
       "accepted_on": "2026-12-27"
+    },
+    {
+      "venue_slug": "megasaray-hotels-open-2027-02-23-serik",
+      "venue_title": "Megasaray Hotels Open (WTA 125 Tennis)",
+      "src": "/images/uploads/venue-megasaray-hotels-open-2027-02-23-serik-2.webp",
+      "source_page": "https://www.megasarayhotels.com/megasaray-club-belek/sports-area",
+      "accepted_on": "2026-12-29"
+    },
+    {
+      "venue_slug": "megasaray-hotels-open-2027-02-23-serik",
+      "venue_title": "Megasaray Hotels Open (WTA 125 Tennis)",
+      "src": "/images/uploads/venue-megasaray-hotels-open-2027-02-23-serik-1.webp",
+      "source_page": "https://www.megasarayhotels.com/megasaray-club-belek/sports-area",
+      "accepted_on": "2026-12-29"
     }
   ]
 }

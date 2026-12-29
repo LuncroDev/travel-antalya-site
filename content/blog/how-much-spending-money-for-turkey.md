@@ -87,7 +87,7 @@ The full list with hotels and sights is in [is Antalya expensive?](/blog/is-anta
 2. **Data for your phone.** Check whether your contract covers Turkey, because many European plans don't.
 3. **Fees on your card.** Some cash machines add up to 10%. Read [lira, euros or cards](/blog/turkish-currency-lira-euros-cards/) before you go.
 4. **Taxis for long distances.** From the airport to Side the meter shows €57 to €80. A booked car costs the same or less.
-5. **A plug adapter** if you come from the UK, Ireland or North America. Turkey uses two-pin European plugs; see our [Turkey plug type guide](/blog/turkey-plug-type/).
+5. **A plug adapter** if you come from the UK, Ireland or North America. Turkey uses two-pin European plugs; see our [Turkey plug type guide](/blog/turkey-plug-type/). For data, compare a travel eSIM, a tourist SIM and roaming in [eSIM or SIM card in Turkey](/blog/esim-turkey/).
 
 ## Five ways to make the money last
 

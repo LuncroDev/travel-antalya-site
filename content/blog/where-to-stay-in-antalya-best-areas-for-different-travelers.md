@@ -2,66 +2,116 @@
 slug: where-to-stay-in-antalya-best-areas-for-different-travelers
 date: '2026-11-06T09:00:00+03:00'
 date_display: 'November 6, 2026'
+last_checked: "2026-12-29"
 category: Hotels
 featured: false
-focus_keyword: where to stay in antalya
+focus_keyword: best area to stay in antalya
 photo_id: commons-antalya-lara-da-bir-otel-abdullah-kiyga-panoramio
 inline_photos:
-  - commons-yesilbahce-lara-cd-65-a-07160-muratpasa-antalya-turkey-panoramio
-  - commons-antalya-lara
+  - kaleici-marina
+  - konyaalti-beach
 source_doc: >-
   https://docs.google.com/document/d/1ZClgR_VlKchssQj0UdzcbNLT4_WuTsqjoem239pfYeY/edit
-title: "Best Places to Stay in Antalya, Turkey: Areas Compared"
-seo_title: "Where to Stay in Antalya: Best Areas by Traveller Type"
-seo_description: "Where to stay in Antalya: Kaleiçi for history, Lara and Belek for resorts and golf, Konyaaltı for beach and city life, plus Side, Kemer and the centre."
-excerpt: "Best places to stay in Antalya, Turkey: Kaleiçi, Lara, Konyaaltı, Belek, Side and Kemer compared by the kind of traveller you are."
+title: "Where to Stay in Antalya: The Best Areas Compared"
+seo_title: "Best Area to Stay in Antalya: 8 Areas Compared"
+seo_description: "The best area to stay in Antalya: Kaleiçi for sights, Konyaaltı for a city beach, Lara 15 min from the airport, Belek 35 min, Side 1 h 5 min."
+excerpt: "The best area to stay in Antalya, by trip type: old town, city beach, resort strip or small harbour town, with airport drive times for each."
+source_url: "https://www.antalya-airport.aero/passengers-visitors/transportation/buses-and-mass-transport"
+source_urls:
+  - "https://www.antalya-airport.aero/passengers-visitors/transportation/buses-and-mass-transport"
+  - "https://www.dha.com.tr/gundem/antalya-mavi-bayrakta-dunya-birincisi-2928680"
+  - "https://www.antalyaulasim.com.tr/Hizmetlerimiz/Antray"
+faq:
+  - q: "What is the best area to stay in Antalya for the first time?"
+    a: "Kaleiçi, the old town. You can walk to Hadrian's Gate, the harbour and dozens of restaurants, and the tram stops at its edge. If you want a beach every day, stay at the Kaleiçi end of Konyaaltı instead, 15 minutes away by car."
+  - q: "Is it better to stay in Lara or Konyaaltı?"
+    a: "Lara for a resort holiday on sand, 15 minutes from the airport. Konyaaltı for a city holiday on a pebble beach, with cafés along the promenade and the old town 15 minutes away. Lara's resort strip is mostly big all-inclusive hotels; most Konyaaltı hotels sit across the promenade from the beach."
+  - q: "Where should families stay in Antalya?"
+    a: "Lara and Kundu, Belek or Side. These areas have the big resorts with sandy beaches, shallow water, kids' clubs and aquaparks. Lara has the shortest transfer, Belek the most choice and Side has the old town for an evening out."
+  - q: "Where can you stay in Antalya without a car?"
+    a: "Kaleiçi or Konyaaltı. The tram runs from the airport to the city centre and the bus station, and a second line reaches the Konyaaltı end of the city. Alanya town and the edge of Side's old town also work on foot."
+  - q: "Which area of Antalya is best in winter?"
+    a: "The city: Kaleiçi, Konyaaltı and the centre. City hotels stay open all year and the sights are a walk or a short ride away. Many beach resorts close from November to March, so check that yours is open before you book."
+  - q: "How far is Belek from Antalya?"
+    a: "About 44 km and 50 minutes by car from Kaleiçi, and 34 km and 35 minutes from Antalya Airport, without heavy traffic."
 ---
-{% raw %}
-Antalya is one of Turkey’s most popular travel destinations, attracting visitors with its stunning beaches, rich history, luxury resorts, family-friendly hotels, and a wide range of affordable accommodation. Because the city is large and made up of many different neighborhoods and resort areas, choosing where to stay can be confusing, especially for first-time visitors. That is why a common question among travelers is: [**where to stay in Antalya**](https://travel-antalya.com/)? The best choice depends on your travel style. Some visitors prioritize beaches and resort experiences, while others are drawn to history, culture, and the charm of old streets. Nightlife enthusiasts may prefer lively areas, whereas families often look for quiet, safe neighborhoods. Budget travelers seek affordable hotels, and luxury travelers want five-star resorts with all-inclusive services. In this guide, we will explore the best areas to stay in Antalya based on different traveler types. Each neighborhood and resort zone is described in detail, helping you understand what to expect and make an informed decision. Our goal is to help you choose the location that best suits your needs, budget, and travel plans, ensuring a comfortable and enjoyable stay in this beautiful Mediterranean city.
+**The best area to stay in Antalya for a first visit is Kaleiçi, the walled old town, or Konyaaltı next to it if you want a beach. For a resort holiday, pick Lara, 15 minutes from the airport, or Belek, 35 minutes away; for sand and Roman ruins together, pick Side.**
 
-## Understanding Antalya’s Main Areas
+Antalya is not one resort. Its hotel areas run from Kalkan in the west to Gazipaşa in the east, about 400 km apart by road. Where you sleep decides how long your transfer is, whether you can walk to dinner and what kind of beach you get. This guide compares the eight main areas. If you would rather answer six quick questions, our [where to stay finder](/where-to-stay/) matches you to an area.
 
-Antalya is far more than a single tourist destination; it is a vibrant city made up of many diverse neighborhoods and resort areas, each offering its own unique charm and experience. Some areas are located near the city center, making them perfect for travelers who want to explore historic streets, visit cultural sites, shop, and experience the local way of life. Other zones are designed mainly for beach holidays, featuring large resorts, beachfront hotels, and a calm, relaxing atmosphere where visitors can enjoy sun, sea, and sand in peace. Understanding these differences is important when deciding where to stay, as some neighborhoods are ideal for sightseeing and cultural exploration, while others cater to families, couples seeking a quiet getaway, or travelers looking for nightlife and entertainment. Transport options, hotel types, beach access, and nearby attractions vary across the city, so selecting the right area can make a big difference, ensuring your stay in Antalya is not only convenient and comfortable but also fully enjoyable and memorable.
+## Best areas to stay in Antalya at a glance
 
-## Kaleiçi (Old Town Antalya): Best for History Lovers and Culture Seekers
+Drive times are by car without heavy traffic, from our [distances tool](/distances/).
 
-Kaleiçi, also known as Antalya Old Town, is one of the most charming and popular areas to stay for travelers who love history, culture, and an authentic traditional atmosphere. Situated in the heart of Antalya, this historic district is a maze of narrow cobblestone streets lined with beautifully preserved Ottoman-era houses, ancient Roman walls, and a picturesque old harbor. Many of the historic buildings have been carefully restored and converted into boutique hotels, guesthouses, and cozy accommodations, giving visitors a sense of living within history while enjoying modern comfort. Kaleiçi is perfect for sightseeing, with major attractions such as Hadrian’s Gate, Hidirlik Tower, the old marina, and several small museums all within easy walking distance. The area is also vibrant with cafés, local restaurants, and small shops, allowing travelers to experience the daily life and culture of Antalya firsthand. This neighborhood is especially ideal for couples, solo travelers, and those who enjoy exploring on foot, soaking in the sights, sounds, and charm of a historic city. However, it may be less convenient for families with small children or visitors seeking large beach resorts, as beaches are limited and some streets are steep and winding. Overall, staying in Kaleiçi offers a unique opportunity to immerse yourself in Antalya’s rich history while enjoying a lively, yet intimate, local atmosphere.
+| Area | Best for | Beach | From the airport | To Kaleiçi |
+|---|---|---|---|---|
+| [Kaleiçi](/blog/kaleici-hotels-where-to-stay-old-town/) (old town) | Sights on foot, couples, winter | No sandy beach; small swimming spots below the cliffs | 13 km, 25 min | You are there |
+| [Konyaaltı](/blog/where-to-stay-in-konyaalti/) | A beach with the city behind it | About 7 km of pebbles | 25 km, 30 min | 8 km, 15 min |
+| [Lara and Kundu](/blog/where-to-stay-in-lara-and-kundu/) | All-inclusive resorts, a short transfer | Sand | 10 km, 15 min | 15 km, 25 min |
+| [Belek](/blog/where-to-stay-in-belek/) | Golf, big family resorts | Sand | 34 km, 35 min | 44 km, 50 min |
+| [Side](/blog/where-to-stay-in-side/) | Sand plus a Roman town | Sand | 62 km, 1 h 5 min | 72 km, 1 h 20 min |
+| [Kemer](/blog/where-to-stay-in-kemer/) | Mountains, quieter resorts | Mostly pebbles | 61 km, 1 h 5 min | 44 km, 50 min |
+| [Alanya](/blog/where-to-stay-in-alanya/) | A lively beach town with a castle | Sand | 128 km, 2 h 5 min | 138 km, 2 h 15 min |
+| [Kaş](/blog/where-to-stay-in-kas/) and [Kalkan](/blog/where-to-stay-in-kalkan/) | Small harbour towns, diving, views | Rocks and swimming platforms | 204–231 km, 3 h 40 min–4 h 15 min | 187–214 km, 3 h 25 min–4 h |
 
-## Lara Beach: Best for Luxury Travelers and Resort Lovers
+For Alanya, look at flights to Gazipaşa-Alanya Airport too: it is about 45 km and 45 minutes from Alanya town. Our [Gazipaşa airport guide](/blog/gazipasa-alanya-airport-guide/) has the details.
 
-Lara Beach is one of the most popular areas to stay in Antalya, especially for travelers who prefer luxury, comfort, and an all-inclusive holiday experience. This area is famous for its long stretch of soft sandy beach and its collection of large, high-end five-star resorts. Most hotels in Lara Beach are designed to offer everything in one place, including private beach access, multiple swimming pools, international and local restaurants, daily entertainment shows, kids’ clubs, and relaxing spa facilities. Many visitors choose Lara Beach because they can enjoy a complete holiday without needing to leave the resort.  
-Another big advantage of Lara Beach is its location. It is very close to Antalya Airport, making transfers quick and easy, which is ideal for short breaks or family travel. The area is also well connected to the city center by taxis and public transport for those who want to explore Antalya. The beach is clean, wide, and perfect for swimming, sunbathing, and relaxing by the sea. Lara Beach is especially suitable for families, honeymoon couples, and travelers looking for a stress-free, high-quality stay. If comfort, convenience, and premium services are your priority, Lara Beach is one of the best answers to where to stay in Antalya.
+## Where to stay in Antalya for the first time
 
-## Konyaaltı: Best for Beach Access and City Life Balance
+**Kaleiçi** is the easiest base for a short trip. The old town's lanes hold small hotels in restored Ottoman houses, and you can walk to [Hadrian's Gate](/things-to-do/gate-of-hadrian/), the [old harbour](/things-to-do/antalya-old-harbour/) and Karaalioğlu Park. The catches are luggage on cobbles, cars that can't reach every door, and no sandy beach. Our [Kaleiçi hotels guide](/blog/kaleici-hotels-where-to-stay-old-town/) covers parking and noise.
 
-Konyaaltı is another very popular area in Antalya and a great choice for travelers who want a mix of beach access and city life. It features a long pebble beach with clear blue water and breathtaking views of the Taurus Mountains. Unlike private resort beaches, Konyaaltı Beach is public and free, making it a favorite spot for both locals and tourists. The beachfront is lined with cafes, restaurants, walking paths, and bike lanes, providing plenty of opportunities to enjoy the area beyond swimming. Hotels in Konyaaltı cater to a wide range of travelers, from budget and mid-range options to luxury accommodations. If you are looking for a stay in Antalya that feels more local and relaxed, Konyaaltı is an excellent choice. It is less crowded than Lara Beach, giving a more authentic city-and-sea experience, while still being well connected to the city center, shopping malls, and other attractions. This area is ideal for young travelers, couples, digital nomads, and anyone who enjoys long walks, beach sunsets, and the convenience of city amenities without being confined to a resort.
+**Konyaaltı** suits people who want the sea every morning and the city every evening. The beach runs for about 7 km below the mountains, with a park and promenade behind it. It is shingle, so pack water shoes. The east end, near the Falez cliffs, is a short taxi ride from the old town.
 
-## Belek: Best for Golf Lovers and Family Resorts
+The tram helps both. The airport's own transport page says the AntRay line runs from the airport through the city centre to the intercity bus station and Fatih. A second line, Varsak–Müze, ends at the Konyaaltı side of the centre. Our [Antalya tram guide](/blog/antalya-tram-guide/) explains stops and fares.
 
-Belek is a resort area located about 40 kilometers from Antalya city center, famous worldwide for its luxurious resorts and championship golf courses. The area is known for its peaceful environment, lush greenery, and high-end accommodations, making it an excellent choice for travelers seeking relaxation and comfort. Hotels in Belek are large, modern, and mostly all-inclusive, offering private beaches, water parks, sports facilities, and kids’ entertainment programs. The resorts are well-maintained, clean, and organized, providing everything guests need within the property itself .Belek is especially popular with families, golf enthusiasts, and travelers who prefer quiet surroundings over city life. While it is perfect for rest, relaxation, and luxury experiences, Belek is not ideal for those looking for nightlife or city exploration, as most activities are centered inside the resorts. For a calm, upscale holiday focused on comfort and recreation, Belek remains one of the top areas to stay in Antalya.
+## Best area for a beach holiday
 
-## Side: Best for History, Beaches, and Family-Friendly Stays
+For sand, choose **Lara**, **Belek** or **Side**. Lara's resort strip starts at Güzeloba and runs east through Kemerağzı to Kundu, where the hotels are big and themed. It has the shortest transfer of any resort area, about 15 minutes. **Belek** is a line of resorts and pine forest further east, in four stretches: Kadriye, Belek centre, Acısu and quiet Boğazkent. **Side** puts long sandy beaches on both sides of a Roman town you can walk around after dinner.
 
-Side is a charming resort town located east of Antalya, well-known for its sandy beaches, ancient ruins, and family-friendly atmosphere. It offers a perfect combination of history and beach relaxation, making it a popular choice for travelers who want both.The old town of Side is home to remarkable Roman ruins, including a large amphitheater and ancient temples set near the coastline. Exploring this area allows visitors to enjoy history while strolling along picturesque streets. Many hotels are located close to the beach and provide services catering to families, such as kids’ pools and entertainment programs. For those wondering where to stay in Antalya with children while also experiencing historical sites, Side is an excellent choice. Its sandy, shallow beaches are safe for kids, and the town offers a relaxed, welcoming environment. Although Side is slightly farther from Antalya city center, it has all the amenities tourists need, including shops, restaurants, and tour services, making it a convenient and enjoyable destination.
+Water quality is rarely the issue here. Antalya won 233 Blue Flags in 2026, the most of any city in the world, according to DHA's report of 17 August 2026. Our [best beaches in Antalya](/blog/best-beaches-in-antalya/) guide compares them district by district.
 
-## Kemer: Best for Nature Lovers and Outdoor Activities
+## Where to stay in Antalya with kids
 
-Kemer is a picturesque town located west of Antalya, beautifully nestled between the Taurus Mountains and the Mediterranean Sea. It is an excellent choice for travelers who love nature, fresh air, and outdoor adventures. Visitors can enjoy a variety of activities such as hiking through lush mountain trails, exploring diving spots in clear blue waters, taking boat tours along the coast, or simply relaxing on the clean, peaceful beaches.  
-The town offers a wide range of accommodation options, from small, cozy budget hotels to luxurious resorts with private beaches, pools, and full-service amenities. Kemer also has charming local markets, cafes, and restaurants where visitors can savor fresh seafood and traditional Turkish dishes. Compared to busier areas like Lara Beach or Konyaaltı, Kemer provides a quieter and more tranquil atmosphere, making it ideal for couples, honeymooners, and travelers seeking relaxation. Its combination of stunning natural scenery, outdoor activities, and comfortable lodging makes Kemer one of the best places to stay when visiting Antalya.
+Families do best in the resort areas: **Lara and Kundu**, **Belek** and **Side**. That is where the kids' clubs, shallow sandy beaches and aquaparks are. Some clubs take babies, some stop at 12, and some close in October. Before booking, compare our [Lara kids' clubs](/blog/lara-kundu-kids-clubs-compared/) and [Belek kids' clubs](/blog/belek-kids-clubs-compared/) guides. For older children, see [hotels with teen clubs](/blog/antalya-hotels-with-teen-clubs/).
 
-## Antalya City Center: Best for Budget Travelers and Short Stays
+## Where to stay for golf
 
-Staying in Antalya city center is an excellent choice for budget travelers and those on short trips. The area offers a wide range of affordable accommodations, including hotels, hostels, and guesthouses, making it easy to find options that suit different budgets. Public transport is convenient, and many of the city’s main attractions, shopping malls, restaurants, and museums are within walking distance. The city center also serves as a practical base for day trips to nearby sites, such as Konyaaltı Beach, Kaleiçi (Old Town), or the Düden Waterfalls. Travelers can enjoy the convenience of staying close to transport hubs, markets, and local eateries without spending too much. For those asking where to stay in Antalya on a limited budget, the city center provides cost-effective options that balance affordability, comfort, and easy access to the city’s highlights.
+**Belek**, without much debate. Every golf club in our golf section is on this stretch of coast, and many sit next to their own resorts. The Kadriye end is closest to the airport and to The Land of Legends theme park. Read [Belek golf hotels](/blog/belek-golf-hotels/) and our [golf section](/golf/) for courses and green fees.
 
-## Area-by-area hotel guides
+## Where to stay without a car
 
-For hotel-by-hotel detail, with each resort's own airport distance, see our area guides: [where to stay in Lara and Kundu](/blog/where-to-stay-in-lara-and-kundu/), [where to stay in Belek](/blog/where-to-stay-in-belek/), [where to stay in Side](/blog/where-to-stay-in-side/), [where to stay in Alanya](/blog/where-to-stay-in-alanya/), [where to stay in Kemer](/blog/where-to-stay-in-kemer/), [where to stay in Konyaaltı](/blog/where-to-stay-in-konyaalti/), [where to stay in Kaş](/blog/where-to-stay-in-kas/) and [where to stay in Kalkan](/blog/where-to-stay-in-kalkan/).
+Stay in **Kaleiçi** or **Konyaaltı**, where buses, the tram and taxis cover almost everything. **Alanya town** and the edge of **Side's old town** also work on foot. The resort strips are a different story. In Belek, Kundu or Tekirova, life happens inside the hotel, and any trip out means a taxi, a tour or a hire car. See our [car hire guide](/blog/car-hire-in-antalya/) if you plan day trips.
 
-## How to Choose the Right Area in Antalya
+## Quieter places: Kemer, Çıralı, Kaş and Kalkan
 
-Choosing where to stay in Antalya depends largely on your travel goals and personal preferences. If luxury, comfort, and a relaxing holiday are your priorities, resort areas like Lara Beach and Belek are ideal, offering all-inclusive hotels, private beaches, and premium services. For travelers who enjoy history, culture, and a more authentic local experience, Kaleiçi (Antalya Old Town) is the perfect choice, with its narrow streets, Ottoman-era houses, and historic landmarks. If you want a mix of beach access and city life, Konyaaltı provides a great balance, with a long pebble beach, cafes, restaurants, and convenient transport links to the city center. It’s also important to consider practical factors such as transportation, hotel types, and the season of your visit. Summer is the peak tourist season, so booking early is crucial to secure the best hotels and prices, while winter offers lower costs, fewer crowds, and a more relaxed experience, especially in the city center. By thinking about what matters most—beaches, culture, comfort, or budget—you can choose the area that best matches your travel style and make your Antalya trip smooth, enjoyable, and memorable.
+**Kemer** puts resorts between pine-covered mountains and a pebbly shore, with a marina town in the middle and the ruins of Phaselis down the road. **Çıralı**, further south, is bungalows and small pensions behind a long beach, with no big hotels; read our [Çıralı and Olympos guide](/blog/cirali-and-olympos-where-to-stay-eat-walk/). **Kaş** and **Kalkan** are small harbour towns three to four hours by road from Antalya Airport. You swim from rocks and platforms, eat by the harbour and stay in small hotels. They suit a week, not a weekend.
 
-## Conclusion: Where to Stay in Antalya
+## Where to stay in winter
 
-Antalya truly has something for every type of traveler. Whether you are drawn to historic streets, luxury beach resorts, serene nature areas, or bustling city life, the city offers a wide variety of options to suit all tastes. Understanding the unique characteristics of each area can help you choose the best location for your stay and ensure you enjoy your trip to the fullest. When deciding [**where to stay in Antalya**](https://travel-antalya.com/), your travel style makes all the difference. Families often prefer resort areas like Lara, Belek, or Side, which offer spacious accommodations, private beaches, and family-friendly activities. Couples and culture enthusiasts tend to enjoy Kaleiçi, Antalya’s Old Town, with its charming historic streets, Ottoman-era houses, and cultural landmarks. Beach lovers might choose Konyaaltı or Kemer for easy access to sun, sea, and stunning natural scenery. Budget-conscious travelers find comfort and convenience in the city center, with affordable hotels, easy transport, and proximity to attractions. No matter which area you select, Antalya welcomes visitors with warm hospitality, breathtaking views, and unforgettable experiences. By carefully choosing where to stay, you can ensure your trip is not only comfortable and convenient but also full of memorable moments that reflect the city’s beauty, culture, and charm.
-{% endraw %}
+Choose the city. Hotels in Kaleiçi, Konyaaltı and the centre stay open all year, and the sights are a walk or a tram ride away. Many beach resorts close between November and March. Those that stay open often run a smaller programme, with indoor pools instead of beach service. Our guides to [city centre hotels in winter](/blog/antalya-city-centre-hotels-winter/), [Kemer and Belek hotels open in winter](/blog/kemer-belek-hotels-open-winter-2026-27/) and [hotels with heated pools](/blog/antalya-hotels-with-heated-pools-winter/) list what each hotel publishes.
+
+## Questions people ask
+
+### What is the best area to stay in Antalya for the first time?
+
+Kaleiçi, the old town. You can walk to Hadrian's Gate, the harbour and dozens of restaurants, and the tram stops at its edge. If you want a beach every day, stay at the Kaleiçi end of Konyaaltı instead, 15 minutes away by car.
+
+### Is it better to stay in Lara or Konyaaltı?
+
+Lara for a resort holiday on sand, 15 minutes from the airport. Konyaaltı for a city holiday on a pebble beach, with cafés along the promenade and the old town 15 minutes away. Lara's resort strip is mostly big all-inclusive hotels; most Konyaaltı hotels sit across the promenade from the beach.
+
+### Where should families stay in Antalya?
+
+Lara and Kundu, Belek or Side. These areas have the big resorts with sandy beaches, shallow water, kids' clubs and aquaparks. Lara has the shortest transfer, Belek the most choice and Side has the old town for an evening out.
+
+### Where can you stay in Antalya without a car?
+
+Kaleiçi or Konyaaltı. The tram runs from the airport to the city centre and the bus station, and a second line reaches the Konyaaltı end of the city. Alanya town and the edge of Side's old town also work on foot.
+
+### Which area of Antalya is best in winter?
+
+The city: Kaleiçi, Konyaaltı and the centre. City hotels stay open all year and the sights are a walk or a short ride away. Many beach resorts close from November to March, so check that yours is open before you book.
+
+### How far is Belek from Antalya?
+
+About 44 km and 50 minutes by car from Kaleiçi, and 34 km and 35 minutes from Antalya Airport, without heavy traffic.

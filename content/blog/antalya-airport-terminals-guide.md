@@ -130,7 +130,7 @@ Non-residents can reclaim VAT: ask the shop for a refund cheque, have it stamped
 
 ## Wi-Fi, bags and other services
 
-- **Wi-Fi:** free, with a PIN from kiosks in the arrival and departure halls; you need a phone, ID card or passport. The Wi-Fi page says one hour, the services overview 30 minutes, so plan for the shorter.
+- **Wi-Fi:** free, with a PIN from kiosks in the arrival and departure halls; you need a phone, ID card or passport. The Wi-Fi page says one hour, the services overview 30 minutes, so plan for the shorter. For mobile data after you land, see [eSIM or SIM card in Turkey](/blog/esim-turkey/).
 - **Information desks:** in every terminal's arrival and departure halls, in Turkish, English, German and Russian.
 - **Left luggage:** the only service listed is a locker in the Domestic arrivals hall, for passengers flying from T1 or Domestic. Nothing is listed for T2, and no prices or hours are given. With a late flight, ask your hotel to hold your bags, or book one of the [hotels near Antalya Airport](/blog/hotels-near-antalya-airport/).
 - **Bag wrapping:** 24 hours in the T1 and T2 departure halls, for an unpublished fee.

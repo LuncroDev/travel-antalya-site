@@ -45,4 +45,4 @@ The show runs **70 minutes**, so from an 8 pm start you'll be out at about 21:10
 
 ## Around the date
 
-The same week brings [Rock Sympho Show](/events/rock-sympho-show-2027-02-02-kepez/) on the same night and [Seçmen Lazım](/events/secmen-lazim-2027-02-04-muratpasa/) on 4 February. See the rest of the season in [Antalya in February and March 2027](/blog/antalya-february-march-2027-whats-on/), browse more [theatre in Antalya](/events/category/theatre/), or read our [Konyaaltı guide](/destinations/konyaalti/).
+The same week brings [Rock Sympho Show](/events/rock-sympho-show-2027-02-02-kepez/) on 3 February and [Seçmen Lazım](/events/secmen-lazim-2027-02-04-muratpasa/) on 4 February. See the rest of the season in [Antalya in February and March 2027](/blog/antalya-february-march-2027-whats-on/), browse more [theatre in Antalya](/events/category/theatre/), or read our [Konyaaltı guide](/destinations/konyaalti/).
