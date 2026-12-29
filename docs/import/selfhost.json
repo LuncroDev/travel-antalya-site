@@ -1137,5 +1137,20 @@
   "images": [
    "https://www.incedenbirmeyhane.com/kasmeyhane.webp"
   ]
+ },
+ "events/megasaray-hotels-open-2027-02-23-serik": {
+  "page": "https://www.megasarayhotels.com/megasaray-club-belek/sports-area",
+  "images": [
+   "https://irp.cdn-website.com/7d6c3314/dms3rep/multi/opt/MSCB-Tennis-9-1920w.jpg",
+   "https://irp.cdn-website.com/7d6c3314/dms3rep/multi/opt/MSCB-TennisDrone-13-1920w.jpg",
+   "https://irp.cdn-website.com/7d6c3314/dms3rep/multi/opt/MSCB-Tennis-3-1920w.jpg",
+   "https://photoresources.wtatennis.com/photo-resources/2025/04/28/1e180714-cff5-42c6-930d-6cd84ae0cfff/1107-Megasaray.jpg"
+  ]
+ },
+ "events/yunus-emre-oratoryosu-2027-01-30-muratpasa": {
+  "page": "https://biletinial.com/tr-tr/opera-bale/yunus-emre-oratoryosu-antalya-dob",
+  "images": [
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yunus-emre-oratoryosu-antalya-dob-2026121921532029353bb4d9214d6aa998dfb3edd3ed65.jpg"
+  ]
  }
 }
