@@ -44,7 +44,6 @@ faq:
     a: "The hotel gives 62 km on its local area page and about 60 minutes on its contact page. Transfer prices are not published."
 photos_official:
   - src: "/images/uploads/venue-acanthus-cennet-barut-collection-p01.webp"
-  - src: "https://barutacanthuscennet.com/uploads/12-2025/achantus-cennet-barut-collection-ac-gorsel_1764667214.jpg"
   - src: "/images/uploads/venue-acanthus-cennet-barut-collection-r01.jpg"
     alt: "A long rectangular pool reflecting palm trees at dusk, lined on both sides by wooden decks with sunbeds and green parasols, with a lit pool bar beyond."
     caption: "The main pool at dusk"

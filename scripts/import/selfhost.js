@@ -18,6 +18,8 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const isWikimedia = url => /(^|\.)wikimedia\.org$/.test(new URL(url).hostname);
 const WIKI_UA = 'TravelAntalyaPhotoImport/1.1 (https://travel-antalya.com/contact/)';
 const pause = s => new Promise(done => setTimeout(done, s * 1000));
+// Some servers send a picture without saying what it is: its first bytes tell.
+const sniff = b => b[0] === 0xff && b[1] === 0xd8 ? 'jpg' : b.toString('latin1', 1, 4) === 'PNG' ? 'png' : b.toString('latin1', 8, 12) === 'WEBP' ? 'webp' : '';
 const EXT = { 'image/jpeg': 'jpg', 'image/webp': 'webp', 'image/png': 'png', 'image/avif': 'avif' };
 
 async function fetchImage(url, referer) {
@@ -26,10 +28,12 @@ async function fetchImage(url, referer) {
     const r = await fetch(url, { signal: ctrl.signal, redirect: 'follow', headers: {
       'User-Agent': isWikimedia(url) ? WIKI_UA : UA, Accept: 'image/avif,image/webp,image/jpeg,image/*;q=0.8', 'Accept-Language': 'en,tr;q=0.8', Referer: referer || url } });
     const type = (r.headers.get('content-type') || '').split(';')[0].trim();
-    if (!r.ok || !EXT[type]) return { error: `${r.status} ${type || 'no type'}` };
+    if (!r.ok) return { error: `${r.status} ${type || 'no type'}` };
     const buf = Buffer.from(await r.arrayBuffer());
+    const ext = EXT[type] || (/octet-stream/.test(type) && sniff(buf));
+    if (!ext) return { error: `${r.status} ${type || 'no type'}` };
     if (buf.length < 15000 || buf.length > 12e6) return { error: `unexpected size ${buf.length}` };
-    return { buf, ext: EXT[type] };
+    return { buf, ext };
   } catch (e) { return { error: String(e.message || e) }; }
   finally { clearTimeout(t); }
 }
