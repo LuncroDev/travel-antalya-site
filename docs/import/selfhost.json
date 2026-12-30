@@ -1330,13 +1330,6 @@
    "https://static.kilithg.net/networks/1/properties/3/galleries/7/20240812133653885_org.JPG"
   ]
  },
- "hotels/royal-wings-hotel-w": {
-  "page": "https://www.royalwingshotel.com/en",
-  "images": [
-   "https://cdn.woxxtech.com/httpsroyalwingshotel/royal-wings-hotels-1786629517415_w32.webp",
-   "https://cdn.woxxtech.com/httpsroyalwingshotel/royal-wings-standard-room-09-1784809481892_w32.webp"
-  ]
- },
  "restaurants/tirmis-w": {
   "page": "https://bayoulara.com/en/gastronomy/tirmis",
   "images": [
@@ -1493,18 +1486,6 @@
   "page": "https://www.kirmanpremium.com/sidemarin-kirman-premium",
   "images": [
    "https://www.kirmanpremium.com/image/icerik/676008f8da8d9.jpg"
-  ]
- },
- "golf/gloria-golf-club-w": {
-  "page": "https://www.gloria.com.tr/en/experiences/golf/courses/",
-  "images": [
-   "https://www.gloria.com.tr/Content/Images/section/menu-bg.jpg"
-  ]
- },
- "hotels/gloria-golf-resort-w": {
-  "page": "https://www.gloria.com.tr/en/hotels/gloria-golf-resort/",
-  "images": [
-   "https://www.gloria.com.tr/Content/Images/section/menu-bg.jpg"
   ]
  },
  "hotels/limak-arcadia-sport-resort-w": {
@@ -2044,6 +2025,38 @@
   "page": "https://www.biletix.com/etkinlik/6WEM0/TURKIYE/en/kirill-richter-towards-the-belove-14-03-2027-antalya",
   "images": [
    "https://www.biletix.com/static/images/live/event/eventimages/wide/5WEM8-2-9-26wide.avif"
+  ]
+ },
+ "hotels/royal-wings-hotel-x": {
+  "page": "https://www.royalwingshotel.com/en",
+  "images": [
+   "https://cdn.woxxtech.com/httpsroyalwingshotel/royal-wings-hotels-1786629517415_w1600.webp",
+   "https://cdn.woxxtech.com/httpsroyalwingshotel/royal-wings-standard-room-09-1784809481892_w1600.webp",
+   "https://cdn.woxxtech.com/httpsroyalwingshotel/eglence-1786629808494_w1600.webp"
+  ]
+ },
+ "hotels/ng-phaselis-bay-x": {
+  "page": "https://ngphaselisbay.com/en/",
+  "images": [
+   "https://ngphaselisbay.com/media/kptl1kw2/adult-pool.jpg",
+   "https://ngphaselisbay.com/media/m3bc3tea/beluga-bay.jpg",
+   "https://ngphaselisbay.com/media/4czleeyi/ng-phaselis-scallops-3.jpg"
+  ]
+ },
+ "hotels/voyage-sorgun-x": {
+  "page": "https://www.voyagehotel.com/en/voyage-sorgun",
+  "images": [
+   "https://voyagecdn.blob.core.windows.net/mediafiles/voyage_sorgun/VSO_main_1440x552.jpg",
+   "https://voyagecdn.blob.core.windows.net/mediafiles/voyage_sorgun/VSO_MainPool_419x608.jpg",
+   "https://voyagecdn.blob.core.windows.net/mediafiles/VSO_Gorsel/617x537_BungalowStandard.jpg"
+  ]
+ },
+ "hotels/cornelia-diamond-golf-resort-spa-x": {
+  "page": "https://corneliaresort.com/EN/Cornelia-Diamond-Luxury-Golf-Resort-Spa-Hotel-Belek-Antalya",
+  "images": [
+   "https://corneliaresort.com/uploads/1280px/Cornelia-Diamond-Sea-View-4.jpg",
+   "https://corneliaresort.com/uploads/1280px/Yuksek-Standartlarda-Kalite-Anlays-3.jpg",
+   "https://corneliaresort.com/uploads/640px/vip-plaj.jpg"
   ]
  }
 }
