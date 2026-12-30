@@ -32,7 +32,7 @@ The airport operator, Fraport TAV Antalya, says that **all international flights
 
 ## Taxi
 
-Taxi ranks stand in front of the arrivals exits at every terminal, the airport says. Drivers wear airport ID tags, a fare board stands near the rank, and the taxi cooperative also takes bookings online. The airport also confirms a 24-hour taxi service at International Terminal 1. Official pages do not publish fares to the resorts, so agree the route and confirm the price at the rank before you set off. A taxi is the easiest choice for Belek and Lara, which are close to the airport.
+Taxi ranks stand in front of the arrivals exits at every terminal, the airport says. Drivers wear airport ID tags, a fare board stands near the rank, and the taxi cooperative also takes bookings online. The airport also confirms a 24-hour taxi service at International Terminal 1. Official pages do not publish fares to the resorts, so agree the route and confirm the price at the rank before you set off. A taxi is the easiest choice for Belek and Lara, which are close to the airport. Our [Uber and taxi guide](/blog/uber-antalya/) works out rough meter fares for each area and explains how Uber Taxi works here.
 
 ## Hotel and private transfers
 

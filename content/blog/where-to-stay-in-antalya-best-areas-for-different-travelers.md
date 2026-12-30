@@ -68,7 +68,7 @@ The tram helps both. The airport's own transport page says the AntRay line runs 
 
 For sand, choose **Lara**, **Belek** or **Side**. Lara's resort strip starts at Güzeloba and runs east through Kemerağzı to Kundu, where the hotels are big and themed. It has the shortest transfer of any resort area, about 15 minutes. **Belek** is a line of resorts and pine forest further east, in four stretches: Kadriye, Belek centre, Acısu and quiet Boğazkent. **Side** puts long sandy beaches on both sides of a Roman town you can walk around after dinner.
 
-Water quality is rarely the issue here. Antalya won 233 Blue Flags in 2026, the most of any city in the world, according to DHA's report of 17 August 2026. Our [best beaches in Antalya](/blog/best-beaches-in-antalya/) guide compares them district by district.
+Water quality is rarely the issue here. Antalya won 233 Blue Flags in 2026, the most of any city in the world, according to DHA's report of 17 August 2026. Our [best beaches in Antalya](/blog/best-beaches-in-antalya/) guide compares them district by district, and [is Antalya good for a beach holiday?](/blog/is-antalya-good-for-a-beach-holiday-best-beaches-explained/) covers the season and beach costs.
 
 ## Where to stay in Antalya with kids
 

@@ -82,4 +82,4 @@ The full guide is [things to do in Kemer](/blog/things-to-do-in-kemer/). For a d
 
 ## Who should choose Kemer?
 
-Walkers, divers and families who like green, mountainous scenery more than wide sand. If your children want to build sandcastles, [Side](/destinations/side/), [Belek](/destinations/belek/) or [Lara](/destinations/lara/) will suit you better.
+Walkers, divers and families who like green, mountainous scenery more than wide sand. Active families often pick a sports resort such as [Club Med Palmiye](/hotels/club-med-palmiye/), with clubs from babies to 17; for quiet, the small [Olympos Lodge](/hotels/olympos-lodge-cirali/) sits in a garden on Çıralı beach. If your children want to build sandcastles, [Side](/destinations/side/), [Belek](/destinations/belek/) or [Lara](/destinations/lara/) will suit you better.

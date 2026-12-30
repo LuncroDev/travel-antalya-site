@@ -19,11 +19,12 @@ source_urls:
   - "https://www.olymposlodge.com.tr/en/lake-house"
   - "https://www.olymposlodge.com.tr/en/cirali-2/"
   - "https://www.olymposlodge.com.tr/en/contact/"
-last_checked: "2026-11-10"
-excerpt: "A small beachfront lodge in Çıralı with a private garden running down to the sea, a sauna and rooms of 35–105 m², most with a fireplace."
-seo_title: "Olympos Lodge Çıralı: Rooms, Garden and Beach"
-seo_description: "Olympos Lodge on Çıralı beach, near the Olympos ruins: a small hotel with a garden to the sea, a sauna and rooms of 35–105 m², most with a fireplace."
-booking_note: "The site gives two room counts (14 and 17) and no child policy, check-in time or season dates. Ask about all of these, and whether your rate includes breakfast."
+  - "https://www.etstur.com/Olympos-Lodge"
+last_checked: "2026-12-30"
+excerpt: "A small B&B lodge on Çıralı beach: a guests-only garden of about 20,000 m², a sauna, rooms of 32–105 m² with fireplaces, and Olympos 1 km away."
+seo_title: "Olympos Lodge Çıralı: Rooms, Garden, Beach, Getting There"
+seo_description: "Olympos Lodge in Çıralı: breakfast included, a 20,000 m² garden to the beach, rooms of 32–105 m², sauna, pets accepted, 1 h 50 min from Antalya Airport."
+booking_note: "The lodge gives two room counts (14 and 17) and no season dates. Ask whether it is open in your month, and book the room by name if you want a jacuzzi or fireplace."
 photos_official:
   - src: "/images/uploads/venue-olympos-lodge-cirali-g01.webp"
     credit: "olymposlodge.com.tr"
@@ -42,35 +43,47 @@ photos_official:
     alt: "Olympos Lodge"
 vibes: ["nature", "small", "beach"]
 ---
-Olympos Lodge is a small hotel in Çıralı, the quiet beach village south of Kemer where the Olympos valley meets the sea. Its own pages describe a garden that starts at the foot of Mount Olympos and follows a river down to the beach, with the rooms set among the greenery. The lodge says everything in it was designed by artists, and that its staff numbers are almost equal to its guest numbers.
 
-## Where it is
+Olympos Lodge is a small bed-and-breakfast hotel on Çıralı beach, the quiet bay south of Kemer where the Olympos valley meets the sea. Its own pages describe a guests-only garden that starts at the foot of Mount Olympos and follows a stream down to the shore, with the rooms set among the greenery. The lodge says its rooms were designed by artists and that it has almost as many staff as guests.
 
-The address is Ulupınar Mahallesi, Çıralı Sokak No. 9, in Kemer district. Çıralı is not Kemer town: it lies on its own bay further south, reached down a valley road. The lodge's Çıralı page says the ruins of Olympos are across the stream, and that the Chimaera flames at Yanartaş are best visited in the evening. Our page on [Olympos and the Chimaera flames](/things-to-do/olympos-and-the-chimaera-flames/) covers both, and the [Kemer district guide](/destinations/kemer/) covers the wider coast.
+## Where Çıralı is, and how the lodge sits in it
 
-## The setting
+The address is Ulupınar Mahallesi, Çıralı Yolu No. 9, in Kemer district. Çıralı is not Kemer town. It lies on its own bay further south, at the end of a valley road off the coast highway, and it has no big hotels, only pensions and small lodges behind a long beach. The lodge stands where a stream joins the bay. Across the stream lie the ruins of [Olympos](/things-to-do/olympos-and-the-chimaera-flames/), about 1 km away in a straight line according to Etstur's listing. For the Chimaera flames at Yanartaş, the lodge suggests going in the evening. Our [Çıralı and Olympos guide](/blog/cirali-and-olympos-where-to-stay-eat-walk/) covers where to eat and walk.
 
-The hotel says it sits right on the sea, on Çıralı beach, where a stream joins the bay. The garden is for guests only. Its size is given differently on different pages (twenty acres on the English homepage, 20,000 m² on the About page), so read it simply as large. There is a sauna in the middle of the garden. The site does not mention a swimming pool; the sea is the point here.
+## Garden, beach and sauna
 
-## Rooms & dining
+The garden is the reason to stay. Etstur's listing gives it as 20 dönüm, about 20,000 m², the same figure as the lodge's About page (its English homepage says "twenty acres"). It is for guests only.
 
-The English homepage speaks of 14 rooms, while the About page says 17. Every room faces part of the garden and is heated and air-conditioned. The room pages list:
+The beach is about 100 metres from the rooms. Etstur describes it as sand and pebble, deepening gradually, with sunbeds, umbrellas and beach towels provided. There is no swimming pool. A sauna in the garden is free, and massages cost extra.
 
-- **Super Deluxe Double** (105 m²): a bathtub and a jacuzzi bath, an outdoor shower, a terrace, a fireplace and a sitting area.
-- **Deluxe Double** (70 m²): a veranda and terrace, a bathtub, a fireplace and a sitting area.
-- **Lake House** (50 m²): set in the garden, with a jacuzzi, a bathtub, a terrace and a fireplace.
-- **Double Room** (35 m² on the page, 32 m² in its summary): a bathtub and a veranda.
+[Çıralı Beach](/things-to-do/cirali-beach/) is a loggerhead turtle nesting beach. From May to the end of September the sand is closed to the public from 20:00 to 08:00, and nests are fenced. Our [sea turtle beaches guide](/blog/sea-turtle-beaches-in-antalya/) explains the rules; in practice, enjoy the beach by day and keep torches off it at night.
 
-The lodge has a restaurant, shown in its photos, but the site gives no name, menu or hours. The Turkish homepage describes long breakfasts under the palm trees. Wi-Fi is mentioned for the restaurant and front garden.
+## Rooms with fireplaces
 
-## Who it suits
+The English homepage speaks of 14 rooms and the About page of 17. Every room faces part of the garden and has heating and air conditioning. The lodge's room pages and Etstur list:
 
-Couples and walkers who want a garden, a quiet beach and ruins within walking distance. The lodge's Çıralı page notes that the Lycian Way passes by, and lists walking and climbing tours, boat fishing and day trips to [Phaselis](/things-to-do/phaselis-ancient-city/), [Termessos](/things-to-do/termessos/), Myra and Kekova. The fireplaces make it a plausible base outside high summer, but check that it is open in your month.
+- **Double Room** (32–35 m²): a bathtub and a veranda, with garden or mountain views.
+- **Lake House**, called the "Antique Room" on Etstur (50 m²): in the garden, with a jacuzzi, a bathtub, a terrace and a fireplace.
+- **Deluxe Double** (70 m²): a veranda and terrace with sea and garden views, a bathtub, a fireplace and a sitting area.
+- **Super Deluxe Double** (105 m²): a bathtub and jacuzzi, an outdoor shower, a terrace, a fireplace and a sitting area.
 
-## Getting there
+## Breakfast and dinner
 
-The lodge says most guests fly into Antalya Airport, and it can send a car to meet you. By public transport, it suggests the Havaş bus to Antalya's bus terminal, a Kumluca bus to the Çıralı junction, then a dolmuş into the village and a 150 m walk. By car, it gives about 80 km along the southern coast road, ending with a 7 km run down the valley.
+Etstur sells the lodge on a bed-and-breakfast basis, and the Turkish homepage describes long breakfasts under the palm trees. Lunch and dinner are paid extra at the lodge's restaurant, à la carte restaurant and bar; neither source gives a menu or hours.
 
-## What to check for this stay
+## Who will like it
 
-Ask how many rooms the lodge now has, whether breakfast is included in your rate, and what its policy is on children and pets. Book the room by name if a jacuzzi or fireplace matters. For a day out on the same stretch of coast, see the [Tahtalı Olympos cable car](/things-to-do/tahtali-olympos-cable-car/). Compare other places on this coast in our [Kemer hotels](/hotels/?area=Kemer) list, or the bigger resorts such as [NG Phaselis Bay](/hotels/ng-phaselis-bay/).
+Couples, walkers and people who want quiet. The Lycian Way passes through the village, and the lodge lists walking and climbing tours, boat fishing and day trips to [Phaselis](/things-to-do/phaselis-ancient-city/), [Termessos](/things-to-do/termessos/), Myra and Kekova. Etstur says pets are accepted. Families with small children may prefer a resort with a pool and kids' club; under-18s staying without a parent need a notarised consent letter.
+
+## Getting there from Antalya
+
+By car, our [distances tool](/distances/) puts Çıralı about 95 km and 1 h 50 min from Antalya Airport, and 78 km and 1 h 35 min from Antalya city. The last stretch is the narrow valley road down from the coast highway. The lodge can send a car to the airport for a fee. By public transport, it suggests the Havaş bus to Antalya's bus station, a Kumluca bus to the Çıralı junction, then a dolmuş into the village and a 150 m walk.
+
+## Before you book
+
+- **Opening months:** neither the lodge nor Etstur publishes season dates. The fireplaces suggest it works in spring and autumn, but ask about winter.
+- **Times:** check-in from 14:00, check-out by 12:00, according to Etstur.
+- **Room count:** the lodge's own pages say 14 and 17 rooms. Book by room name if a jacuzzi, fireplace or sea view matters.
+- **Licence:** Etstur shows Ministry of Culture and Tourism tourism operation certificate no. 27660.
+
+Entry to the Olympos ruins is €10 for foreign visitors, 08:00–17:00 in winter, as we checked in December. The [Tahtalı Olympos cable car](/things-to-do/tahtali-olympos-cable-car/) is a good half-day on the same coast. Compare other places in our [Kemer hotels](/hotels/?area=Kemer) list, or a bigger resort such as [NG Phaselis Bay](/hotels/ng-phaselis-bay/).

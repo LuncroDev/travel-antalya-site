@@ -42,7 +42,7 @@ faq:
 {% raw %}
 **Antalya is a city on the Mediterranean coast of Türkiye (Turkey), in the south-west of the country.** It faces the Gulf of Antalya, with the Taurus Mountains rising behind it, at about 36.9° N, 30.7° E. It is the capital of Antalya Province and the main city of Türkiye's Mediterranean Region. Istanbul is about 725 km away by road and about an hour by plane, and Antalya Airport (AYT) is about 13 km from the city centre.
 
-This guide shows Antalya on the map, explains how the city, the province and the "Turkish Riviera" fit together, and gives distances, airports and the easiest ways to get there. We checked the facts on 22 December 2026, using the Ministry of Culture and Tourism, the airport operator, airline pages, Wikipedia and Turkey Travel Planner's distance tables.
+This guide shows Antalya on the map, explains how the city, the province and the "Turkish Riviera" fit together, and gives distances, airports and the easiest ways to get there. For visas, money and the best months, see our [Antalya travel guide](/blog/antalya-travel-guide-everything-you-need-to-know-before-visiting/). We checked the facts on 22 December 2026, using the Ministry of Culture and Tourism, the airport operator, airline pages, Wikipedia and Turkey Travel Planner's distance tables.
 
 ## Antalya on the map
 

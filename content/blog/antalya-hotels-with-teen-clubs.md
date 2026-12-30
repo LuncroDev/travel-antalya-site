@@ -57,6 +57,7 @@ Antalya hotels with teen clubs are fewer than the long lists of "kids' clubs" su
 | [Paloma Oceana](/hotels/paloma-oceana/) | Side | Teenage Club, 13–16 | No hours published |
 | [Paloma Orenda](/hotels/paloma-orenda/) | Side | Teenage Activity Club, 13–16 | No hours published |
 | [Maxx Royal Kemer](/hotels/maxx-royal-kemer-resort/) | Kemer | Young Royals / Teenage Club, no ages given | No hours published |
+| [Club Med Palmiye](/hotels/club-med-palmiye/) | Kemer | Teens Club Med, 11–13; Club Med Chill Pass, 14–17 | No teen hours published; childcare until 9 pm |
 
 A handful more mention something for teenagers without an age band or details; they are covered further down.
 
@@ -106,7 +107,7 @@ Not every Side resort has one: **Sueno Hotels Beach Side** lists kids' groups fo
 
 ## Kemer
 
-**Maxx Royal Kemer** heads its page "Young Royals Club" and describes a Teenage Club with gaming consoles and billiards, but gives no ages or hours. **[Sherwood Exclusive Kemer](/hotels/sherwood-exclusive-kemer/)** has a Yoo Teenage Club with "sports and gaming activities", also without ages or hours. **[Rixos Sungate](/hotels/rixos-sungate/)** has no separate teen club, but its Rixy Kids Club covers ages 1 to 17 and opens 09:00 to midnight, according to its FAQ. **Akra Kemer** lists groups for 4–8 and 8–12 only.
+**Maxx Royal Kemer** heads its page "Young Royals Club" and describes a Teenage Club with gaming consoles and billiards, but gives no ages or hours. **[Sherwood Exclusive Kemer](/hotels/sherwood-exclusive-kemer/)** has a Yoo Teenage Club with "sports and gaming activities", also without ages or hours. **[Rixos Sungate](/hotels/rixos-sungate/)** has no separate teen club, but its Rixy Kids Club covers ages 1 to 17 and opens 09:00 to midnight, according to its FAQ. **Akra Kemer** lists groups for 4–8 and 8–12 only. **[Club Med Palmiye](/hotels/club-med-palmiye/)** splits its teens in two: Teens Club Med for 11–13 and the Club Med Chill Pass for 14–17, both listed on Club Med's resort page (checked 30 December 2026).
 
 ## Teens in winter: what actually runs
 

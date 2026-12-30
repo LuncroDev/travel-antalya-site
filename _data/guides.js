@@ -79,7 +79,7 @@ const airport = {
     ['How much is a taxi from Antalya Airport?', `Work it out from the meter: press reports of the council’s March 2026 tariff give 50 TL a kilometre in the city and 70 TL in the outer districts. That makes the city centre ${areas[0].taxiText}. We found no official page with fares from the airport, so ask at the rank.`],
     ['Is there a bus from the airport to Belek, Side, Kemer or Alanya?', 'Not a direct city bus. You take the tram into the city and change. With luggage, most people are better off with a booked transfer.'],
     ['How do I get to my hotel after midnight?', `By taxi or a booked transfer. The last tram is listed at 00:05 and the last bus to Konyaaltı at 01:25. You can also ${a('/blog/hotels-near-antalya-airport/', 'sleep near the airport')}.`],
-    ['Does Uber work at Antalya Airport?', 'Uber’s own page lists the airport and says it calls local taxis there. We haven’t tested it, so have a plan B.'],
+    ['Does Uber work at Antalya Airport?', `Uber’s own page lists the airport and says it calls local taxis there. We haven’t tested it, so have a plan B. Our ${a('/blog/uber-antalya/', 'Uber and taxi guide')} explains how it works.`],
     ['Can I use the airport bus with a wheelchair or a pushchair?', `The tram operator says both may board. For buses we found no official answer. More in our ${a('/accessible-antalya/', 'accessible Antalya guide')}.`]
   ],
   sources: [

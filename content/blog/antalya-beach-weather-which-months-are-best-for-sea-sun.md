@@ -57,6 +57,8 @@ The sea figures are the Turkish weather service's long-term averages for the Med
 - **Late May and October** suit people who dislike heat. The sea is a little fresher in May than in October, because it warms up slowly in spring and cools slowly in autumn.
 - **November** can still give you warm swimming days in the first week or two. After that, count on heated pools.
 
+Still deciding whether to book a beach holiday here at all? Our guide [is Antalya good for a beach holiday?](/blog/is-antalya-good-for-a-beach-holiday-best-beaches-explained/) compares the sandy and pebbly areas, transfer times and what a day on the beach costs.
+
 ## Can you swim in Antalya in April or May?
 
 In April the sea averages only 18.1°C. Some northern Europeans are happy with that for a short swim, but children get cold quickly. By late May it is usually above 21°C, and hotel beaches are fully open. The Blue Flag season, when lifeguards and beach services must be in place, runs from 15 May to 30 September.
