@@ -1308,5 +1308,70 @@
    "/images/uploads/venue-megasaray-hotels-open-2027-02-23-serik-2.webp"
   ],
   "errors": []
+ },
+ "things-to-do/goynuk-canyon-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6yn%C3%BCk_Kanyon_-_panoramio_(31).jpg",
+  "saved": [],
+  "errors": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/G%C3%B6yn%C3%BCk_Kanyon_-_panoramio_%2831%29.jpg/1920px-G%C3%B6yn%C3%BCk_Kanyon_-_panoramio_%2831%29.jpg: 429 text/html",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/G%C3%B6yn%C3%BCk_Kanyon_-_panoramio_%2814%29.jpg/1920px-G%C3%B6yn%C3%BCk_Kanyon_-_panoramio_%2814%29.jpg: 429 text/html"
+  ]
+ },
+ "things-to-do/sapadere-canyon-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sapadere_Waterfalls_19.jpg",
+  "saved": [],
+  "errors": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sapadere_Waterfalls_19.jpg/1920px-Sapadere_Waterfalls_19.jpg: 429 text/html",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Sapadere_Waterfalls_07.jpg/1920px-Sapadere_Waterfalls_07.jpg: 429 text/html"
+  ]
+ },
+ "things-to-do/tazi-canyon-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Taz%C4%B1_Kanyonu.jpg",
+  "saved": [],
+  "errors": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Taz%C4%B1_Kanyonu.jpg/1920px-Taz%C4%B1_Kanyonu.jpg: 429 text/html",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tazi_Canyon_viewpoint%2C_2024.jpg/1920px-Tazi_Canyon_viewpoint%2C_2024.jpg: 429 text/html"
+  ]
+ },
+ "things-to-do/sandland-antalya-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sandland,_Internationales_Sandskulpturenfestival_in_Lara,_Antalya.JPG",
+  "saved": [],
+  "errors": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Sandland%2C_Internationales_Sandskulpturenfestival_in_Lara%2C_Antalya.JPG/1920px-Sandland%2C_Internationales_Sandskulpturenfestival_in_Lara%2C_Antalya.JPG: 429 text/html"
+  ]
+ },
+ "things-to-do/ataturk-kultur-parki-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Cam_Piramit_-_23.6.15.JPG",
+  "saved": [],
+  "errors": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cam_Piramit_-_23.6.15.JPG/1920px-Cam_Piramit_-_23.6.15.JPG: 429 text/html"
+  ]
+ },
+ "things-to-do/elmali-museum": {
+  "page": "https://www.turkishmuseums.com/museum/detail/1957-antalya-elmali-museum/1957/4",
+  "saved": [
+   "/images/uploads/venue-elmali-museum-1.jpg",
+   "/images/uploads/venue-elmali-museum-2.jpg",
+   "/images/uploads/venue-elmali-museum-3.jpg"
+  ],
+  "errors": []
+ },
+ "things-to-do/antalya-natural-life-park": {
+  "page": "https://zoo.antalya.bel.tr/",
+  "saved": [
+   "/images/uploads/venue-antalya-natural-life-park-1.jpg",
+   "/images/uploads/venue-antalya-natural-life-park-2.jpg"
+  ],
+  "errors": []
+ },
+ "hotels/selectum-luxury-resort-belek": {
+  "page": "https://luxuryresortbelek.selectumhotels.com/en/pool-and-beach/pools",
+  "saved": [
+   "/images/uploads/venue-selectum-luxury-resort-belek-1.jpg",
+   "/images/uploads/venue-selectum-luxury-resort-belek-2.jpg",
+   "/images/uploads/venue-selectum-luxury-resort-belek-3.jpg",
+   "/images/uploads/venue-selectum-luxury-resort-belek-4.jpg"
+  ],
+  "errors": []
  }
 }
