@@ -1209,5 +1209,400 @@
    "https://papillon.com.tr/wp-content/uploads/2026/01/Papillon-Ayscha-Inspire-Drone-13.jpg",
    "https://papillon.com.tr/wp-content/uploads/2026/01/Papillon-Ayscha-Restaurant-Coral-02.jpg"
   ]
+ },
+ "golf/montgomerie-maxx-royal-golf-club-w": {
+  "page": "https://www.montgomeriemaxxroyal.com/",
+  "images": [
+   "https://www.montgomeriemaxxroyal.com/media/0ytlcmxh/colin_montgomerie_12.jpg?width=600&height=906"
+  ]
+ },
+ "restaurants/seraser-fine-dining-w": {
+  "page": "https://www.seraserrestaurant.com/en/",
+  "images": [
+   "https://framerusercontent.com/images/emvdNYNXbfClsId6omZdgvSKw.webp?width=4000&height=2709"
+  ]
+ },
+ "restaurants/nemo-restaurant-lounge-w": {
+  "page": "https://www.nemorestaurants.com/",
+  "images": [
+   "https://cdn.prod.website-files.com/676813ee717640eb15aace28/69e8c8f82e57dd86a5d441d7_Nemo%20Slider%20Image%203%20-%20Embrace%20Elegance.webp"
+  ]
+ },
+ "restaurants/barinak-balik-evi-lara-w": {
+  "page": "https://www.barinakbalikevi.com/lara/",
+  "images": [
+   "https://www.barinakbalikevi.com/wp-content/uploads/2024/12/Snapinsta.app_321612689_1388014048621445_1813172985508198839_n_1080-e1728472951826-768x553.jpg",
+   "https://www.barinakbalikevi.com/wp-content/uploads/2024/12/Snapinsta.app_291601621_5296662220376548_4591650346579683349_n_1080-720x720.jpg"
+  ]
+ },
+ "restaurants/villa-okan-cafe-restaurant-w": {
+  "page": "https://www.villaokan.com/en/",
+  "images": [
+   "https://www.villaokan.com/sayfa/files/images/bg-11.jpg"
+  ]
+ },
+ "restaurants/mermerli-restaurant-w": {
+  "page": "https://www.mermerli.com.tr/",
+  "images": [
+   "https://www.mermerli.com.tr/uploads/products/15daccdd8ad171fe_1785928524.jpg"
+  ]
+ },
+ "restaurants/kale-panorama-restaurant-w": {
+  "page": "https://alanyapanorama.com/",
+  "images": [
+   "https://alanyapanorama.com/upload/galeri/thump_1781622518.jpeg"
+  ]
+ },
+ "restaurants/sirali-kebap-antalya-w": {
+  "page": "https://www.siralikebap.com/",
+  "images": [
+   "https://www.siralikebap.com/wp-content/uploads/2022/10/slider_1-1500x550.jpg"
+  ]
+ },
+ "restaurants/lara-balik-isiklar-w": {
+  "page": "https://larabalik.com/",
+  "images": [
+   "https://larabalik.com/wp-content/uploads/2023/01/060A4644-scaled.jpg"
+  ]
+ },
+ "hotels/maxx-royal-kemer-resort-w": {
+  "page": "https://www.maxxroyal.com/Maxx-Royal-Kemer",
+  "images": [
+   "https://www.maxxroyal.com/media/3crgj0my/maxx-royal-kemer-3-5-yatak-odali-villalar.jpeg",
+   "https://www.maxxroyal.com/media/s4ugo5m1/maxx_royal_kemer_1_2_yatak_odali_suit.jpeg"
+  ]
+ },
+ "hotels/cullinan-belek-w": {
+  "page": "https://www.cullinanhotels.com/",
+  "images": [
+   "https://image-tc.galaxy.tf/wijpeg-1cw1g4er4k4gutgj7gymi9lqn/cullinan-belek-azure-pool-1.jpg"
+  ]
+ },
+ "hotels/cornelia-diamond-golf-resort-spa-w": {
+  "page": "https://corneliaresort.com/EN/Cornelia-Diamond-Luxury-Golf-Resort-Spa-Hotel-Belek-Antalya",
+  "images": [
+   "https://corneliaresort.com/uploads/1920px/dllerw.jpg"
+  ]
+ },
+ "hotels/titanic-luxury-collection-belek-w": {
+  "page": "https://www.titanic.com.tr/titanic-luxury-collection-belek",
+  "images": [
+   "https://image-tc.galaxy.tf/wijpeg-1qo6whhkimcvtfxfj7uo724fk/241-titanic-deluxe-golf-belek-asian-restaurant.jpg"
+  ]
+ },
+ "hotels/concorde-de-luxe-resort-w": {
+  "page": "https://concordehotels.com/tr/oteller/concorde-de-luxe-resort",
+  "images": [
+   "https://concordehotels.com/media/zgfp4iw1/main-pool-3-kare.jpg",
+   "https://concordehotels.com/media/ptrgtp2g/h-deluxe-sea-view-1.webp",
+   "https://concordehotels.com/media/uc4lwaii/h-deluxe-superior-room-4.webp"
+  ]
+ },
+ "hotels/tuvana-hotel-w": {
+  "page": "https://tuvanahotel.com/",
+  "images": [
+   "https://tuvanahotel.com/wp-content/uploads/2016/08/Tuvana-Hotel-mainpage.jpg"
+  ]
+ },
+ "hotels/voyage-belek-golf-spa-w": {
+  "page": "https://www.voyagehotel.com/en/voyage-belek-spa",
+  "images": [
+   "https://voyagecdn.blob.core.windows.net/mediafiles/uploads/VBE_Lifestyle_2024_26-768x690.jpg",
+   "https://voyagecdn.blob.core.windows.net/mediafiles/uploads/Voyage-Belek-General-View-2637207412574962909.jpg",
+   "https://voyagecdn.blob.core.windows.net/mediafiles/uploads/Voyage-Belek-Dublex-Villa-Garden-2637189349395447984.jpg"
+  ]
+ },
+ "hotels/nirvana-cosmopolitan-w": {
+  "page": "https://www.nirvanahotels.com.tr/oteller/nirvana-cosmopolitan",
+  "images": [
+   "https://www.nirvanahotels.com.tr/_nuxt/img/CP-experience-top.0fcb32b.jpg"
+  ]
+ },
+ "hotels/club-med-palmiye-w": {
+  "page": "https://www.clubmed.us/r/palmiye/y",
+  "images": [
+   "https://assets.dream.clubmed/pm_7531_199_199205-7ch507r9rg-swhr.jpg"
+  ]
+ },
+ "hotels/nirvana-dolce-vita-w": {
+  "page": "https://www.nirvanahotels.com.tr/oteller/nirvana-dolce-vita/galeri",
+  "images": [
+   "https://static.kilithg.net/networks/1/properties/3/galleries/7/20240812133653885_org.JPG"
+  ]
+ },
+ "hotels/royal-wings-hotel-w": {
+  "page": "https://www.royalwingshotel.com/en",
+  "images": [
+   "https://cdn.woxxtech.com/httpsroyalwingshotel/royal-wings-hotels-1786629517415_w32.webp",
+   "https://cdn.woxxtech.com/httpsroyalwingshotel/royal-wings-standard-room-09-1784809481892_w32.webp"
+  ]
+ },
+ "restaurants/tirmis-w": {
+  "page": "https://bayoulara.com/en/gastronomy/tirmis",
+  "images": [
+   "https://api.baruthotelsgroup.com/uploads/menu_items/bc01e1af-5b5c-b5d4-9726-634e5cdf6502/958b50a096ce14d6a319310de5621678.jpg"
+  ]
+ },
+ "hotels/lara-barut-collection-w": {
+  "page": "https://bayoulara.com/en",
+  "images": [
+   "https://api.baruthotelsgroup.com/uploads/menu_items/bc01e1af-5b5c-b5d4-9726-634e5cdf6502/958b50a096ce14d6a319310de5621678.jpg"
+  ]
+ },
+ "hotels/delphin-imperial-w": {
+  "page": "https://www.delphinhotel.com/",
+  "images": [
+   "https://www.delphinhotel.com/panel_pics/images/Imperial-Genel-19-Orta_Boyut(1).jpg"
+  ]
+ },
+ "hotels/the-land-of-legends-kingdom-hotel-w": {
+  "page": "https://www.thelandoflegends.com/en/hotels/kingdom-hotel",
+  "images": [
+   "https://cdn.legendsdxp.com/cdn-cgi/image/width=1600,quality=80,format=webp,fit=scale-down/img/01a0cde8-d5b1-7423-9fa5-c807f7e68649/orig/source.webp"
+  ]
+ },
+ "hotels/side-star-elegance-w": {
+  "page": "https://www.sidestarhotels.com/elegance/en/activity/beach-and-pools",
+  "images": [
+   "https://www.sidestarhotels.com/storage/dinings/January2026/rhH0hNJDgjsqwsmcsRXO-medium.webp"
+  ]
+ },
+ "hotels/rixos-premium-tekirova-w": {
+  "page": "https://all.accor.com/hotel/B1J3/index.en.shtml",
+  "images": [
+   "https://www.ahstatic.com/photos/b1j3_ho_00_p_2048x1536.jpg"
+  ]
+ },
+ "hotels/sunprime-c-lounge-w": {
+  "page": "https://www.c-loungehotel.com/",
+  "images": [
+   "https://irp.cdn-website.com/d5de3710/dms3rep/multi/opt/sunprime-1920w.jpg",
+   "https://irp.cdn-website.com/d5de3710/dms3rep/multi/opt/sunprime-1920w-180w.webp"
+  ]
+ },
+ "hotels/akra-v-w": {
+  "page": "https://www.akrahotels.com/en/hotels/akra-v/about-us/",
+  "images": [
+   "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/y01j1eyg/akra-v-mainpage-card.jpg"
+  ]
+ },
+ "hotels/limak-lara-deluxe-hotel-resort-w": {
+  "page": "https://www.limakhotels.com/lara",
+  "images": [
+   "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/Restorant-1920w.jpg"
+  ]
+ },
+ "hotels/paloma-perissia-w": {
+  "page": "https://www.palomahotels.com/en/paloma-perissia",
+  "images": [
+   "https://www.palomahotels.com/Content/imgUpload/12-20-2020-7-13-38-PM10-8-2020-12-33-43-pmperissia-aerial-4-copy_edit.jpg"
+  ]
+ },
+ "hotels/rixos-park-belek-w": {
+  "page": "https://all.accor.com/hotel/C1D1/index.en.shtml",
+  "images": [
+   "https://www.ahstatic.com/photos/c1d1_ho_00_p_2048x1536.jpg"
+  ]
+ },
+ "hotels/limak-atlantis-deluxe-hotel-resort-w": {
+  "page": "https://www.limakhotels.com/atlantis",
+  "images": [
+   "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/GENEL+ALANLAR2-2880w.jpg"
+  ]
+ },
+ "hotels/lukka-exclusive-hotel-w": {
+  "page": "https://www.lukkahotel.com/",
+  "images": [
+   "https://luvicdn.net/img/Lukka/kas-gunbatiminda-restaurant.jpg"
+  ]
+ },
+ "hotels/rixos-sungate-w": {
+  "page": "https://all.accor.com/hotel/B1K1/index.en.shtml",
+  "images": [
+   "https://www.ahstatic.com/photos/b1k1_ho_00_p_2048x1536.jpg"
+  ]
+ },
+ "hotels/kempinski-hotel-the-dome-belek-w": {
+  "page": "https://www.kempinski.com/en/hotel-the-dome/overview",
+  "images": [
+   "https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,fit=scale-down/ki-cms-prod/images/3/3/4/0/18270433-2-eng-GB/2bb853bc6eea-84160031_4K.jpg"
+  ]
+ },
+ "hotels/kaya-palazzo-golf-resort-belek-w": {
+  "page": "https://www.kayapalazzohotels.com/kaya-palazzo-golf-resort/",
+  "images": [
+   "https://www.kayapalazzohotels.com/kp-belek/DJI_20241008133701_0044_D-HDR.jpg"
+  ]
+ },
+ "hotels/hideaway-hotel-w": {
+  "page": "https://www.hotelhideaway.com/",
+  "images": [
+   "https://www.hotelhideaway.com/wp-content/uploads/2025/12/DSC07398-770x513.jpg.webp"
+  ]
+ },
+ "hotels/casa-bi-kas-w": {
+  "page": "https://casabi.com.tr/",
+  "images": [
+   "https://casabi.com.tr/qaqiruv/webp-express/webp-images/uploads/2024/07/6-scaled.jpg.webp"
+  ]
+ },
+ "hotels/regnum-carya-w": {
+  "page": "https://www.regnumhotels.com/en/hotels/regnum-carya/",
+  "images": [
+   "https://www.regnumhotels.com/media/23jlrgy1/regnum_bamboo_kids_world-3-banner.jpg"
+  ]
+ },
+ "hotels/ng-phaselis-bay-w": {
+  "page": "https://ngphaselisbay.com/en/",
+  "images": [
+   "https://ngphaselisbay.com/media/rnrl5lv0/ng-phaselis-bay-slider-2025-12-mobil.jpg",
+   "https://ngphaselisbay.com/media/42xluq25/ng-phaselis-bay-slider-2025-21-mobil.jpg"
+  ]
+ },
+ "hotels/barut-hemera-w": {
+  "page": "https://baruthemera.com/en",
+  "images": [
+   "https://api.baruthotelsgroup.com/uploads/pages/d11a190e-6f1a-7d61-05c0-8cf5be0e3c90/764663bb36d30bef101f6abdfd319419.webp"
+  ]
+ },
+ "hotels/alp-pasa-hotel-w": {
+  "page": "https://alppasa.com/en/",
+  "images": [
+   "https://alppasa.com/wp-content/uploads/antalya-kaleici-15.webp"
+  ]
+ },
+ "hotels/nirvana-mediterranean-excellence-w": {
+  "page": "https://www.nirvanahotels.com.tr/oteller/nirvana-mediterranean-excellence/galeri",
+  "images": [
+   "https://static.kilithg.net/networks/1/properties/1/galleries/1/20240812124713359_org.jpg"
+  ]
+ },
+ "hotels/paloma-sencia-w": {
+  "page": "https://www.palomahotels.com/en/paloma-sencia",
+  "images": [
+   "https://www.palomahotels.com/Content/imgUpload/image-27-12-2024-16-39-19palomasencia_discover_1.jpg"
+  ]
+ },
+ "hotels/arycanda-kirman-premium-w": {
+  "page": "https://www.kirmanpremium.com/arycanda-kirman-premium",
+  "images": [
+   "https://www.kirmanpremium.com/image/icerik/6760089e179e1.jpg"
+  ]
+ },
+ "hotels/sidemarin-kirman-premium-w": {
+  "page": "https://www.kirmanpremium.com/sidemarin-kirman-premium",
+  "images": [
+   "https://www.kirmanpremium.com/image/icerik/676008f8da8d9.jpg"
+  ]
+ },
+ "golf/gloria-golf-club-w": {
+  "page": "https://www.gloria.com.tr/en/experiences/golf/courses/",
+  "images": [
+   "https://www.gloria.com.tr/Content/Images/section/menu-bg.jpg"
+  ]
+ },
+ "hotels/gloria-golf-resort-w": {
+  "page": "https://www.gloria.com.tr/en/hotels/gloria-golf-resort/",
+  "images": [
+   "https://www.gloria.com.tr/Content/Images/section/menu-bg.jpg"
+  ]
+ },
+ "hotels/limak-arcadia-sport-resort-w": {
+  "page": "https://www.limakhotels.com/arcadia",
+  "images": [
+   "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/8_GENELALAN-1920w.jpg"
+  ]
+ },
+ "hotels/limak-limra-hotel-resort-w": {
+  "page": "https://www.limakhotels.com/limra",
+  "images": [
+   "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/GENEL+ALAN1-1920w.jpg"
+  ]
+ },
+ "hotels/nickelodeon-hotels-resorts-antalya-w": {
+  "page": "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya",
+  "images": [
+   "https://cdn.legendsdxp.com/cdn-cgi/image/width=1600,quality=80,format=webp,fit=scale-down/img/01a0cdf2-d728-7587-baae-5124249d72fb/orig/source.webp"
+  ]
+ },
+ "hotels/maxx-royal-belek-golf-resort-w": {
+  "page": "https://www.maxxroyal.com/",
+  "images": [
+   "https://www.maxxroyal.com/media/m45enuh3/mrr-moment5.jpg"
+  ]
+ },
+ "hotels/paloma-orenda-w": {
+  "page": "https://www.palomahotels.com/en/paloma-orenda",
+  "images": [
+   "https://www.palomahotels.com/Content/imgUpload/12-20-2020-5-50-27-PM10-6-2020-1-19-55-pmorenda-index1.jpg"
+  ]
+ },
+ "hotels/akra-hotel-w": {
+  "page": "https://www.akrahotels.com/en/hotels/akra-antalya/",
+  "images": [
+   "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/ayblat5w/akra-antalya-anasayfa-list-card3.jpg"
+  ]
+ },
+ "hotels/pine-beach-belek-w": {
+  "page": "https://www.pinebeach.com.tr/en",
+  "images": [
+   "https://www.pinebeach.com.tr/media/images/tesis-ve-imkanlar/ala-carte.jpg"
+  ]
+ },
+ "hotels/calyptus-kirman-premium-w": {
+  "page": "https://www.kirmanpremium.com/calyptus-kirman-premium",
+  "images": [
+   "https://www.kirmanpremium.com/image/icerik/676008c033e13.jpg"
+  ]
+ },
+ "hotels/voyage-sorgun-w": {
+  "page": "https://www.voyagehotel.com/en/voyage-sorgun",
+  "images": [
+   "https://voyagecdn.blob.core.windows.net/mediafiles/voyage_sorgun/VSO_main_375x375.jpg",
+   "https://voyagecdn.blob.core.windows.net/mediafiles/uploads/Voyage-Sorgun-Standard-Room-Bungalow-2637217924229477665.jpg"
+  ]
+ },
+ "hotels/carruba-boutique-hotel-kas-w": {
+  "page": "https://carrubahotel.com/en",
+  "images": [
+   "https://carrubahotel.com/app/files/6215_9523_6979-8.jpg"
+  ]
+ },
+ "hotels/sidera-kirman-premium-w": {
+  "page": "https://www.kirmanpremium.com/sidera-kirman-premium",
+  "images": [
+   "https://www.kirmanpremium.com/image/icerik/676008ea60b59.jpg"
+  ]
+ },
+ "hotels/rixos-downtown-antalya-w": {
+  "page": "https://all.accor.com/hotel/B1K0/index.en.shtml",
+  "images": [
+   "https://www.ahstatic.com/photos/b1k0_ho_00_p_2048x1536.jpg"
+  ]
+ },
+ "hotels/paloma-finesse-side-w": {
+  "page": "https://www.palomahotels.com/en/finesse-side",
+  "images": [
+   "https://www.palomahotels.com/Content/imgUpload/19-01-2026-11-16-22finesse-web-anaslider%20(2).jpg",
+   "https://www.palomahotels.com/Content/imgUpload/12-20-2020-8-31-25-PM12-7-2020-9-50-42-ampmfinesse-stillness.jpg"
+  ]
+ },
+ "hotels/mardan-palace-w": {
+  "page": "https://www.mardanpalace.com/",
+  "images": [
+   "https://framerusercontent.com/images/VoSXq8lRrpHPK9EGxTNG98HeeyM.jpg"
+  ]
+ },
+ "hotels/eftalia-ocean-hotel-w": {
+  "page": "https://eftaliahotels.com/en/eftalia-ocean-hotel-2/",
+  "images": [
+   "https://eftaliahotels.com/wp-content/uploads/2021/03/ocean-swim-up-2048.jpg"
+  ]
+ },
+ "hotels/leodikya-kirman-premium-w": {
+  "page": "https://www.kirmanpremium.com/leodikya-kirman-premium",
+  "images": [
+   "https://www.kirmanpremium.com/image/icerik/676008d49b475.jpg"
+  ]
  }
 }
