@@ -36,7 +36,7 @@ photos_official:
   - src: "/images/uploads/venue-side-star-elegance-p01.webp"
   - src: "/images/uploads/venue-side-star-elegance-r01.jpg"
     source: "https://travel-antalya.com/hotels/side-star-elegance/"
-  - src: "https://www.sidestarhotels.com/storage/dinings/January2026/rhH0hNJDgjsqwsmcsRXO-medium.webp"
+  - src: "/images/uploads/venue-side-star-elegance-w-1.webp"
 photo_source: "https://www.sidestarhotels.com/elegance/en/activity/beach-and-pools"
 vibes: ["beach", "winter"]
 ---

@@ -35,8 +35,7 @@ faq:
 photos_official:
   - src: "/images/uploads/venue-barut-hemera-p01.webp"
   - src: "/images/uploads/venue-barut-hemera-p02.webp"
-  - src: "https://api.baruthotelsgroup.com/uploads/pages/d11a190e-6f1a-7d61-05c0-8cf5be0e3c90/764663bb36d30bef101f6abdfd319419.webp"
-  - src: "https://api.baruthotelsgroup.com/uploads/pages/d11a190e-6f1a-7d61-05c0-8cf5be0e3c90/cb981b1d6663cc32e677b059f02aeac0.webp"
+  - src: "/images/uploads/venue-barut-hemera-w-1.webp"
 photo_source: "https://baruthemera.com/en"
 vibes: ["beach", "winter"]
 ---

@@ -17,6 +17,18 @@ excerpt: "Grup Gündoğarken's musical story show Hal ve Gidiş at Türkan Şora
 tagline: "The Şeşen brothers of Grup Gündoğarken tell fifty years of their band's life in songs and stories, in Turkish."
 admission_note: "On 26 December 2026 Biletinial's event page priced the Antalya night from 1.096 ₺ with a '%30 İndirim!' (30% off) tag, then 1.370 ₺ (1. Kategori) and 1.480 ₺ (VIP). Its Türkan Şoray venue page listed the show from ₺1000. No age limit or running time is given; Biletinial checks ID where an age limit or a discounted ticket applies. In Turkish."
 verification_note: "Biletinial's event page, opened on 26 December 2026 (footer 'Copyright © 2026 www.biletinial.com', no stored-copy note), lists the session under the month heading 'Ocak 2027': Thursday 14 January 2027, 20:30, 'Antalya Türkan Şoray Kültür Merkezi', 'Organizasyon: Sufle Organizasyon', from 1.096 ₺ (1. Kategori 1.370 ₺, VIP 1.480 ₺), Etkinlik Türü 'Müzikli Anlatı', with no sold-out, cancelled or postponed label. 14 January 2027 is a Thursday. The other two sessions on the page are Isparta (15 January) and Muğla (16 January 2027). Biletinial's Türkan Şoray venue page (stored copy) also lists 'Grup Gündoğarken - Hal ve Gidiş', '14 Ocak 2027', from ₺1000. Checked 26 December 2026."
+photos_official:
+  - src: "/images/uploads/venue-grup-gundogarken-hal-ve-gidis-2027-01-14-muratpasa-bn-1.jpg"
+    alt: "Grup Gündoğarken: two men in black leaning on pillars in an empty hall, one with a guitar"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/grup-gundogarken-hal-ve-gidis"
+    label: "Event announcement image"
+  - src: "/images/uploads/venue-grup-gundogarken-hal-ve-gidis-2027-01-14-muratpasa-bn-2.jpg"
+    alt: "The two musicians of Grup Gündoğarken leaning on each other"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/grup-gundogarken-hal-ve-gidis"
+    label: "Event announcement image"
+    focus: "70% 30%"
 ---
 **Grup Gündoğarken**, the band of brothers **Gökhan and Burhan Şeşen**, bring their show **Hal ve Gidiş** to the **Türkan Şoray Kültür Merkezi** in Antalya on **Thursday 14 January 2027 at 20:30**. Sufle Organizasyon runs the tour. We read Biletinial's event page and its Türkan Şoray venue page on 26 December 2026.
 

@@ -19,6 +19,11 @@ tagline: "The Christmas ballet comes back for three more nights in January, danc
 admission_note: "Biletinial's Antalya DOB venue page lists Fındıkkıran on 12, 14 and 16 Ocak 2027 from 125 ₺. When we read the event page on 22 December for our theatre guide, the three January sessions were at 20:00 with tickets from 125,01 ₺ to 400,01 ₺. The December run (15, 17 and 19 December 2026) sold out, with about 40 seats released 24 hours before each show. Age limit 7+. Latecomers can't watch the first act. Online sales open 30 days before each show."
 verification_note: "Biletinial's venue page for Antalya Devlet Opera ve Bale, read on 28 December 2026 in a copy saved on 27 December, lists 'Fındıkkıran - Antalya DOB' with '12, 14, 16 Ocak 2027' and 'from ₺125'. The event page, read on 22 December 2026 for our guide to shows for non-Turkish speakers, gave Tuesday 12, Thursday 14 and Saturday 16 January at 20:00, from 125,01 ₺ to 400,01 ₺. On 28 December the event page only came back as an older copy showing the December run, so we could not re-read the January sessions that day. 12 January 2027 is a Tuesday, 14 a Thursday and 16 a Saturday. The Türkiye Culture Portal's listing of the same production gives two acts and 130 minutes."
 photos_official:
+  - src: "/images/uploads/venue-findikkiran-the-nutcracker-2027-01-12-muratpasa-bn-1.jpg"
+    alt: "Fındıkkıran poster: a wooden nutcracker in front of a Christmas tree"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/opera-bale/findikkiran-antdob"
+    label: "Event announcement image"
   - src: "/images/uploads/venue-the-nutcracker-antalya-g01.webp"
     credit: "kulturportali.gov.tr"
     source: "https://www.kulturportali.gov.tr/turkiye/antalya/etkinlik/findikkiran-63"

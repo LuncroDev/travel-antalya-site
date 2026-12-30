@@ -24,8 +24,7 @@ booking_note: The site lists no child policy, opening season or sea access. Ask 
 photos_official:
   - src: "/images/uploads/venue-carruba-boutique-hotel-kas-p01.webp"
   - src: "/images/uploads/venue-carruba-boutique-hotel-kas-p02.webp"
-  - src: "https://carrubahotel.com/app/files/6215_9523_6979-8.jpg"
-  - src: "https://carrubahotel.com/app/files/3415_9523_6980-9.jpg"
+  - src: "/images/uploads/venue-carruba-boutique-hotel-kas-w-1.jpg"
   - src: "/images/uploads/venue-carruba-boutique-hotel-kas-r01.jpg"
     alt: "Multi-storey stone-and-render hotel with lit balconies and a small pool at twilight, a crescent moon over the sea and hills to the left."
     caption: "The hotel at dusk"

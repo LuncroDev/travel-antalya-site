@@ -26,8 +26,7 @@ seo_description: "Seraser in Kaleiçi, Antalya: Anatolian fine dining in a histo
 photos_official:
   - src: "/images/uploads/venue-seraser-fine-dining-p01.webp"
   - src: "/images/uploads/venue-seraser-fine-dining-p02.webp"
-  - src: "https://framerusercontent.com/images/emvdNYNXbfClsId6omZdgvSKw.webp?width=4000&height=2709"
-  - src: "https://framerusercontent.com/images/DvclPURgSZoRYFwB3KbIF1EVk.webp?width=2250&height=2813"
+  - src: "/images/uploads/venue-seraser-fine-dining-w-1.webp"
   - src: "/images/uploads/venue-seraser-fine-dining-r01.jpg"
     alt: "Long dining table with white cloths, place settings and glasses, lit by a row of gold cordless lamps in a dimly lit room."
     caption: "A long table set for dinner"

@@ -30,8 +30,7 @@ michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (c
 photos_official:
   - src: "/images/uploads/venue-nemo-restaurant-lounge-p01.webp"
   - src: "/images/uploads/venue-nemo-restaurant-lounge-p02.webp"
-  - src: "https://cdn.prod.website-files.com/676813ee717640eb15aace28/69e8c8f82e57dd86a5d441d7_Nemo%20Slider%20Image%203%20-%20Embrace%20Elegance.webp"
-  - src: "https://cdn.prod.website-files.com/676813ee717640eb15aace28/69ea08b18934147ca6390b1d_68baabfd9e25ae12b879bcec_68834346fc3d71c8560f4155_Nemo1823%20(1).webp"
+  - src: "/images/uploads/venue-nemo-restaurant-lounge-w-1.webp"
 photo_source: "https://www.nemorestaurants.com/"
 vibes: ["special", "world", "fish"]
 vibe_line: "Dinner beside an aquarium, with two toques to its name."

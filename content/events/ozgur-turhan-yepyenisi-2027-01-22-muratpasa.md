@@ -18,6 +18,12 @@ tagline: "The comedian's second Antalya night of the Yepyenisi tour, in the Tür
 admission_note: "On 12 December 2026 Biletinial's event page sold the Antalya session from 1.120 ₺, with '1. Kategori' at 1.344 ₺ and 'Protokol Fiyat' at 1.680 ₺; its Antalya theatre list showed 'from ₺1000'. No age limit is printed, but the page warns that the show contains swearing and slang, and ID is checked at the door for age-limited and discounted tickets. Running time 90 minutes in one act, with an unnamed opening comedian. Tickets are valid only for the printed date and time and can't be refunded or exchanged if unused; if you can't attend, contact Biletinial at least 48 hours before the start. The organiser may change seats, and Biletinial is not responsible for admitting latecomers. In Turkish."
 verification_note: "Biletinial's event page shows the month heading 'Ocak 2027' with the session 'OCA 22 · Antalya Cuma 2027 · 20:00' at Antalya Türkan Şoray Kültür Merkezi, from 1.120 ₺, with no cancelled, postponed or sold-out label. The line above it is Burdur on 21 January 2027 at 20:00, which is not the Antalya date. The tour summary reads '14 şehirde 25 seans · 11 Aralık – 31 Ocak'. 22 January 2027 is a Friday, matching 'Cuma'. Biletinial's Antalya theatre list shows 'Özgür Turhan - Yepyenisi', '22 January 2027', Antalya Türkan Şoray Kültür Merkezi, from ₺1000. No organiser is named. Checked 12 December 2026."
 photos_official:
+  - src: "/images/uploads/venue-ozgur-turhan-yepyenisi-2027-01-22-muratpasa-bn-1.jpg"
+    alt: "The name Özgür Turhan in black letters on yellow, with his face inside the first letter"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/ozgur-turhan-yepyenisi"
+    label: "Event announcement image"
+    focus: "50% 40%"
   - src: "/images/uploads/venue-ozgur-turhan-yepyenisi-2026-12-10-konyaalti-r01.jpg"
     alt: "Bright yellow poster for Özgür Turhan's Yepyenisi, with his bearded face set inside huge black letters spelling his name."
     caption: "The Yepyenisi tour poster"

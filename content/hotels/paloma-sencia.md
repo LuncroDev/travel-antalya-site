@@ -38,8 +38,7 @@ faq:
 photos_official:
   - src: "/images/uploads/venue-paloma-sencia-p01.webp"
   - src: "/images/uploads/venue-paloma-sencia-p02.webp"
-  - src: "https://www.palomahotels.com/Content/imgUpload/image-27-12-2024-16-39-19palomasencia_discover_1.jpg"
-  - src: "https://www.palomahotels.com/Content/imgUpload/image-30-12-2024-14-44-41palomasencia_discover_2.jpg"
+  - src: "/images/uploads/venue-paloma-sencia-w-1.jpg"
 photo_source: "https://www.palomahotels.com/en/paloma-sencia"
 vibes: ["kids", "winter"]
 ---

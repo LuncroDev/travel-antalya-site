@@ -18,6 +18,12 @@ tagline: "A one-night Antalya stop for a Turkish comedian's new 75-minute solo s
 admission_note: "On 24 November 2026 Biletinial's event page showed a starting price of 1,120 TL and three bands: Category 2 at 1,344 TL, Category 1 at 1,568 TL and 'Protokol Fiyat' at 1,848 TL. Its Türkan Şoray venue page and Antalya theatre list showed 'from ₺1000' for the same show. A 20% 'Kaçmaz Cuma' discount was shown, valid until 23:59 on 30 November 2026. Age limit 16+. Biletinial's rules: unused tickets are void and can't be refunded or changed; if you can't attend, contact Biletinial at least 48 hours before the start; the organiser may change the seating; ID is checked for age-limited, discounted and student tickets; late arrivals are not guaranteed entry."
 verification_note: "Biletinial's event page lists 13 sessions in 11 cities from 15 December 2026 to 6 February 2027; under the 'January 2027' heading the Antalya line reads 'Antalya Wednesday 2027 · 20:30' at Antalya Türkan Şoray Kültür Merkezi. 27 January 2027 is a Wednesday. Biletinial's Antalya theatre list shows '27 Ocak 2027' at the same venue, and its venue page lists the date with the year. The event page gives '75 minutes', 'Tek Perde', a 16+ age limit and Ali Congun as the only credit; no organiser is named. No cancellation, postponement or sold-out notice was shown. Checked 24 November 2026."
 photos_official:
+  - src: "/images/uploads/venue-ali-congun-adliye-cayi-2027-01-27-muratpasa-bn-1.jpg"
+    alt: "Ali Congun in a black shirt at a white table"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/en-tr/theatre/ali-congun-adliye-cayi-stand-up"
+    label: "Event announcement image"
+    focus: "68% 30%"
   - src: "/images/uploads/venue-ali-congun-adliye-cayi-2027-01-27-muratpasa-r01.jpg"
     alt: "Portrait of comedian Ali Congun in glasses and a dark button-up shirt, arms folded on a white table against a plain light background."
     caption: "Comedian Ali Congun"

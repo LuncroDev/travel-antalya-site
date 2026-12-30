@@ -35,8 +35,6 @@ photos_official:
   - src: "/images/uploads/venue-nirvana-cosmopolitan-p01.webp"
     credit: "gstatil.com"
     source: "https://www.gstatil.com/nirvana-cosmopolitan-hotel"
-  - src: "/images/uploads/venue-nirvana-cosmopolitan-p02.webp"
-  - src: "https://www.nirvanahotels.com.tr/_nuxt/img/CP-experience-top.0fcb32b.jpg"
   - src: "/images/uploads/venue-nirvana-cosmopolitan-r01.jpg"
     alt: "A spacious restaurant with a curved white ceiling, marble floor, wooden chairs at set tables, a small indoor tree and a gold-patterned feature wall."
     caption: "The main restaurant"
@@ -47,6 +45,7 @@ photos_official:
     caption: "A guest room"
     credit: "cdn.tatildenince.com"
     source: "https://cdn.tatildenince.com/media/oteller/Nirvana-Cosmopolitan/Nirvana-Cosmopolitan-Resim-78.jpg"
+  - src: "/images/uploads/venue-nirvana-cosmopolitan-p02.webp"
 photo_source: "https://www.nirvanahotels.com.tr/oteller/nirvana-cosmopolitan"
 vibes: ["fun", "winter"]
 ---

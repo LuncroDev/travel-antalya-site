@@ -32,8 +32,7 @@ seo_description: "Akra Antalya on Lara Caddesi: 471 sea- or city-view rooms, a p
 photos_official:
   - src: "/images/uploads/venue-akra-hotel-p01.webp"
   - src: "/images/uploads/venue-akra-hotel-p02.webp"
-  - src: "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/ayblat5w/akra-antalya-anasayfa-list-card3.jpg"
-  - src: "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/xqobow0r/akra-antalya-anasayfa-gastronomi-card.jpg"
+  - src: "/images/uploads/venue-akra-hotel-w-1.jpg"
   - src: "/images/uploads/venue-akra-hotel-r01.jpg"
     alt: "Aerial view of a large white hotel with the Akra logo on its facade, surrounded by palms and car parks, with the blue bay and mountains behind."
     caption: "The hotel above the bay"

@@ -34,10 +34,6 @@ photos_official:
   - src: "/images/uploads/venue-mermerli-restaurant-p02.webp"
     credit: "dugunbuketi.com"
     source: "https://dugunbuketi.com/fiyati/mermerli-restaurant-nikah-sonrasi-yemek-mekanlari-muratpasa-antalya"
-  - src: "https://www.mermerli.com.tr/uploads/products/15daccdd8ad171fe_1785928524.jpg"
-  - src: "https://www.mermerli.com.tr/uploads/products/28bd3ffc81c61687_1785758980.jpg"
-  - src: "https://www.mermerli.com.tr/uploads/products/d6b6d6876b4b86c3_1785754956.jpg"
-  - src: "https://www.mermerli.com.tr/uploads/products/1ad36281839462ed_1785926197.jpg"
 photo_source: "https://www.mermerli.com.tr/"
 vibes: ["local", "breakfast", "sunset"]
 vibe_line: "Antalya sweets and Turkish coffee above Mermerli beach."

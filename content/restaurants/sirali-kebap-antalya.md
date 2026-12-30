@@ -30,7 +30,7 @@ photos_official:
     credit: "siralikebap.com"
     source: "https://www.siralikebap.com/"
   - src: "/images/uploads/venue-sirali-kebap-antalya-p01.webp"
-  - src: "https://www.siralikebap.com/wp-content/uploads/2022/10/slider_1-1500x550.jpg"
+  - src: "/images/uploads/venue-sirali-kebap-antalya-w-1.jpg"
 photo_source: "https://www.siralikebap.com/"
 vibes: ["grill", "special"]
 vibe_line: "Ottoman classics replated, with a first toque."

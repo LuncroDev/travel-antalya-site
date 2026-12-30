@@ -32,7 +32,9 @@ faq:
   - q: "Is there a heated pool at Cornelia Diamond in winter?"
     a: "Yes. The guest concept lists an outdoor heated pool from 1 November to 31 May, closed for maintenance in early December, and the free Spa Relax area has a 311 m² indoor pool."
 photos_official:
-  - src: "https://corneliaresort.com/uploads/1920px/dllerw.jpg"
+  - src: "/images/uploads/venue-cornelia-diamond-golf-resort-spa-x-1.jpg"
+  - src: "/images/uploads/venue-cornelia-diamond-golf-resort-spa-x-2.jpg"
+  - src: "/images/uploads/venue-cornelia-diamond-golf-resort-spa-x-3.jpg"
   - src: "/images/uploads/venue-cornelia-diamond-golf-resort-spa-p01.webp"
   - src: "/images/uploads/venue-cornelia-diamond-golf-resort-spa-p02.webp"
 photo_source: "https://corneliaresort.com/EN/Cornelia-Diamond-Luxury-Golf-Resort-Spa-Hotel-Belek-Antalya"

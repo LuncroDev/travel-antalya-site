@@ -18,6 +18,11 @@ tagline: "A sea captain working both shores of the Aegean has built two lives, u
 admission_note: "On 29 November 2026 Biletinial sold the Antalya date from ₺1,072, with category 2 at ₺1,394 and category 1 at ₺1,715; Biletix listed it from ₺1,430. Neither seller gives a running time or an age limit. The play is in Turkish, with no surtitles mentioned."
 verification_note: "Biletinial's event page lists six sessions in four cities between 19 December and 25 February. Under the month heading 'February 2027' it shows day 25 as 'Antalya Thursday 2027 · 20:00' at Antalya Türkan Şoray Kültür Merkezi, organisation Batı Performans Sanatları Prodüksiyon, with no cancelled, postponed or sold-out label. Biletix's Türkan Şoray venue page lists 'Perşembe, 25 Şubat 2027 • 20:00' as on sale, and its event page shows '25 Şub 2027 • 20:00'. An earlier check had Biletix on 21 February; on 29 November 2026 both sellers showed 25 February. 25 February 2027 is a Thursday. Credits from Biletinial: story Leda Sotirios; adapted and directed by Serkan Budak; producer Şenay Cevrioğlu; cast Selda Özbek Orpak, Ebru Karanfilci and Hakkı Ergök. Checked 29 November 2026."
 photos_official:
+  - src: "/images/uploads/venue-kocamin-karisi-2027-02-25-muratpasa-bn-1.jpg"
+    alt: "A man in a captain’s cap between two women, with the title Kocamın Karısı"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/en-tr/tiyatro/kocamin-karisi-tiyatro-oyunu"
+    label: "Event announcement image"
   - src: "/images/uploads/venue-kocamin-karisi-2027-02-25-muratpasa-r01.jpg"
     alt: "Kocamın Karısı poster with an actor in a ship captain's uniform between two actresses, one in a blue floral dress and one in a red top."
     caption: "The Kocamın Karısı poster"

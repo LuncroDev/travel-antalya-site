@@ -37,8 +37,7 @@ seo_description: "Kaya Palazzo Golf Resort, Belek: Blue Flag beach, aquapark sli
 photos_official:
   - src: "/images/uploads/venue-kaya-palazzo-golf-resort-belek-p01.webp"
   - src: "/images/uploads/venue-kaya-palazzo-golf-resort-belek-p02.webp"
-  - src: "https://www.kayapalazzohotels.com/kp-belek/DJI_20241008133701_0044_D-HDR.jpg"
-  - src: "https://www.kayapalazzohotels.com/kp-belek/kaya-palazzo-belek-restoranlar.webp"
+  - src: "/images/uploads/venue-kaya-palazzo-golf-resort-belek-w-1.jpg"
   - src: "/images/uploads/venue-kaya-palazzo-golf-resort-belek-r01.jpg"
     alt: "Aerial view of curving pools with palm islands and a footbridge, white shade sails, beach cabanas, orange umbrellas and a pier on the sea."
     caption: "The pools and beach"

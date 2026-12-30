@@ -42,7 +42,7 @@ photos_official:
     caption: "Aerial view of the beach"
     credit: "palomahotels.com"
     source: "https://www.palomahotels.com/en/contact"
-  - src: "https://www.palomahotels.com/Content/imgUpload/12-20-2020-5-50-27-PM10-6-2020-1-19-55-pmorenda-index1.jpg"
+  - src: "/images/uploads/venue-paloma-orenda-w-1.jpg"
 photo_source: "https://www.palomahotels.com/en/paloma-orenda"
 vibes: ["sport", "beach", "nature"]
 ---

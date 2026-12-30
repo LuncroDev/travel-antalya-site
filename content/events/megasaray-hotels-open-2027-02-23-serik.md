@@ -24,7 +24,7 @@ photos_official:
     caption: "A clay court at the Megasaray Tennis Academy"
     credit: "megasarayhotels.com"
     source: "https://www.megasarayhotels.com/megasaray-club-belek/sports-area"
-    label: "Venue photo · Megasaray Tennis Academy, Belek"
+    label: "Event site photo"
   - src: "/images/uploads/venue-megasaray-hotels-open-2027-02-23-serik-1.webp"
     alt: "A floodlit red clay tennis court at night, with MTA and Megasaray banners behind the net and hotel buildings beyond the pines"
     caption: "The academy's clay courts under floodlights"

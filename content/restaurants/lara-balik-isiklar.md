@@ -30,7 +30,7 @@ source_label: Official venue information
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-lara-balik-isiklar-p01.webp"
-  - src: "https://larabalik.com/wp-content/uploads/2023/01/060A4644-scaled.jpg"
+  - src: "/images/uploads/venue-lara-balik-isiklar-w-1.jpg"
   - src: "/images/uploads/venue-lara-balik-isiklar-r01.jpg"
     alt: "Open-air terrace with long white-clothed tables under retractable awnings, looking across the sea to a mountain range on the horizon"
     caption: "The sea-view terrace"

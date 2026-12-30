@@ -39,8 +39,7 @@ faq:
 photos_official:
   - src: "/images/uploads/venue-limak-lara-deluxe-hotel-resort-p01.webp"
   - src: "/images/uploads/venue-limak-lara-deluxe-hotel-resort-p02.webp"
-  - src: "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/Restorant-1920w.jpg"
-  - src: "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/Alacarte-1920w.jpg"
+  - src: "/images/uploads/venue-limak-lara-deluxe-hotel-resort-w-1.webp"
   - src: "/images/uploads/venue-limak-lara-deluxe-hotel-resort-r01.jpg"
     alt: "Lobby lounge with grey sofas around wooden tables, large ring-shaped pendant lights and purple seating near tall windows looking out to the pool."
     caption: "The lobby lounge"

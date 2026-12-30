@@ -32,7 +32,7 @@ faq:
     a: "The hotel gives 27 km and says you can get there by bus, taxi or hire car. Transfer prices are not published."
 photos_official:
   - src: "/images/uploads/venue-the-land-of-legends-kingdom-hotel-p01.webp"
-  - src: "https://cdn.legendsdxp.com/cdn-cgi/image/width=1600,quality=80,format=webp,fit=scale-down/img/01a0cde8-d5b1-7423-9fa5-c807f7e68649/orig/source.webp"
+  - src: "/images/uploads/venue-the-land-of-legends-kingdom-hotel-w-1.webp"
   - src: "/images/uploads/venue-the-land-of-legends-kingdom-hotel-r01.jpg"
     alt: "Large buffet restaurant with striped red-and-white canopies over food stations, a bakery counter under red pendant lamps and a blue ceiling with ring lights"
     caption: "The buffet restaurant"

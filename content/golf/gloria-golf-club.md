@@ -37,7 +37,6 @@ photos_official:
   - src: "/images/uploads/venue-gloria-golf-club-p02.webp"
   - src: "/images/uploads/venue-gloria-golf-club-p03.webp"
   - src: "/images/uploads/venue-gloria-golf-club-p04.webp"
-  - src: "https://www.gloria.com.tr/Content/Images/section/menu-bg.jpg"
 photo_source: "https://www.gloria.com.tr/en/experiences/golf/courses/"
 ---
 Gloria Golf Club calls itself Türkiye's only 45-hole golf complex. It has two 18-hole championship courses, the Old and the New, and a nine-hole course called Verde. It belongs to the Gloria group and sits between its three Belek hotels. We read the course pages, the three course planners, the academy page, the FAQ and the winter golf offers on 11 December 2026.

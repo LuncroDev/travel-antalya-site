@@ -24,11 +24,10 @@ booking_note: "The street is pedestrian-only: cars stop at a valet point by Pio 
 seo_title: "Tuvana Hotel Kaleiçi: Rooms, Pool and Getting There"
 seo_description: "Tuvana Hotel, Kaleiçi, Antalya: restored Ottoman houses, seven room types, a garden pool, Seraser and three more restaurants, valet and airport transfer."
 photos_official:
-  - src: "https://tuvanahotel.com/wp-content/uploads/2016/08/Tuvana-Hotel-mainpage.jpg"
+  - src: "/images/uploads/venue-tuvana-hotel-w-1.jpg"
   - src: "/images/uploads/venue-tuvana-hotel-p01.webp"
   - src: "/images/uploads/venue-tuvana-hotel-r01.jpg"
     source: "https://travel-antalya.com/hotels/tuvana-hotel/"
-  - src: "https://tuvanahotel.com/wp-content/uploads/2012/07/tuvanahotel3-1024x525.jpg"
 photo_source: "https://tuvanahotel.com/"
 vibes: ["oldtown", "small"]
 ---

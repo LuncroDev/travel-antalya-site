@@ -38,7 +38,6 @@ photos_official:
     source: "https://www.delphinhotel.com/en/delphin-imperial"
     alt: "Delphin Imperial behind its patterned pool with sunbeds and palms"
     caption: "The main pool"
-  - src: "https://www.delphinhotel.com/panel_pics/images/Imperial-Genel-19-Orta_Boyut(1).jpg"
   - src: "/images/uploads/venue-delphin-imperial-g02.webp"
     credit: "delphinhotel.com"
     source: "https://www.delphinhotel.com/en/delphin-imperial"

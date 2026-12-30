@@ -17,6 +17,12 @@ excerpt: "Antalya State Opera and Ballet performs the Yunus Emre Oratorio, for c
 tagline: "A landmark Turkish oratorio for choir, soloists and orchestra, by the city's state opera company. Sung in Turkish."
 admission_note: "On 29 December 2026 Biletinial's event page showed the session as 'Yakında' (coming soon), with sales opening on Thursday 31 December at 10:30, and printed no prices yet. The company's other January shows start from 125 ₺. Age limit 7+. No running time is printed."
 verification_note: "Biletinial's event page shows one session on 30 Ocak 2027, Cumartesi, at 20:00, at 'Antalya Haşim İşcan K.M. Opera Sahnesi', event type 'Senfonik Konser', age limit 7+, with sales opening '31 Aralık Perşembe 10:30'. 30 January 2027 is a Saturday, matching 'Cumartesi'. Biletinial's Antalya opera and ballet list also shows the date as 30 Ocak 2027. The page text names no performers, but the company's poster on the same page reads 'A. Adnan Saygun', '30 OCAK, CTS | 20.00' and lists the conductor, chorus master, four soloists and concertmaster named on this page. Checked 29 December 2026."
+photos_official:
+  - src: "/images/uploads/venue-yunus-emre-oratoryosu-2027-01-30-muratpasa-bn-1.jpg"
+    alt: "Yunus Emre Oratoryosu poster: a robed figure seen from behind on a hill at sunrise"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/opera-bale/yunus-emre-oratoryosu-antalya-dob"
+    label: "Event announcement image"
 ---
 **Antalya State Opera and Ballet** performs the **Yunus Emre Oratorio** on **Saturday 30 January 2027 at 20:00**, on the **opera stage of the Haşim İşcan Cultural Center** in [Muratpaşa](/destinations/muratpasa/). Biletinial lists it as a symphonic concert. We read its event page on 29 December 2026.
 

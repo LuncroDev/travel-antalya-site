@@ -19,8 +19,7 @@ booking_note: "Ask which pool is heated on your dates. The hotel page promises a
 photos_official:
   - src: "/images/uploads/venue-rixos-downtown-antalya-p02.webp"
   - src: "/images/uploads/venue-rixos-downtown-antalya-p01.webp"
-  - src: "https://www.ahstatic.com/photos/b1k0_ho_00_p_2048x1536.jpg"
-  - src: "https://www.ahstatic.com/photos/b1k0_ho_02_p_2048x1536.jpg"
+  - src: "/images/uploads/venue-rixos-downtown-antalya-w-1.jpg"
   - src: "/images/uploads/venue-rixos-downtown-antalya-r01.jpg"
     alt: "Aerial view of a curving tiered white hotel building with the Rixos logo, its garden terraces and pools, with the sea in the background."
     caption: "The hotel and pools"

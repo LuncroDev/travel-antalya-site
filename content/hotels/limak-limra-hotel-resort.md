@@ -38,8 +38,7 @@ faq:
 photos_official:
   - src: "/images/uploads/venue-limak-limra-hotel-resort-p01.webp"
   - src: "/images/uploads/venue-limak-limra-hotel-resort-p02.webp"
-  - src: "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/GENEL+ALAN1-1920w.jpg"
-  - src: "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/RESTAURANT1-2880w.jpg"
+  - src: "/images/uploads/venue-limak-limra-hotel-resort-w-1.webp"
   - src: "/images/uploads/venue-limak-limra-hotel-resort-r01.jpg"
     alt: "Stepped brick hotel building with balconies beside a long pool and palm gardens, with a beach, boats on the sea and mountains in the distance."
     caption: "The hotel and beach"

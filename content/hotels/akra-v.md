@@ -35,7 +35,7 @@ photos_official:
     credit: "akrahotels.com"
     source: "https://www.akrahotels.com/ru/hotels/akra-v/gallery/"
   - src: "/images/uploads/venue-akra-v-p01.webp"
-  - src: "https://akrahotels-gvhpewgeadfsftcj.a01.azurefd.net/newakraweb/media/y01j1eyg/akra-v-mainpage-card.jpg"
+  - src: "/images/uploads/venue-akra-v-w-1.jpg"
   - src: "/images/uploads/venue-akra-v-g02.webp"
     alt: "Akra V"
     caption: "Akra V"

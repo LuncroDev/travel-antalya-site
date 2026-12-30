@@ -34,7 +34,7 @@ faq:
     a: "The hotel has no beach. The nearest swimming platform is about 50 metres away, with sunbeds, umbrellas, cabins and showers and free entry, and the hotel's English home page mentions a free shuttle to Büyük Çakıl Beach."
 photos_official:
   - src: "/images/uploads/venue-hideaway-hotel-p01.webp"
-  - src: "https://www.hotelhideaway.com/wp-content/uploads/2025/12/DSC07398-770x513.jpg.webp"
+  - src: "/images/uploads/venue-hideaway-hotel-w-1.webp"
   - src: "/images/uploads/venue-hideaway-hotel-g01.webp"
     alt: "Hideaway Hotel"
     caption: "Hideaway Hotel"

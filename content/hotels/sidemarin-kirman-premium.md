@@ -32,7 +32,6 @@ photos_official:
   - src: "/images/uploads/venue-sidemarin-kirman-premium-p01.webp"
     credit: "coraltravel.pl"
     source: "https://www.coraltravel.pl/hotel/turcja/sidemarin-kirman-premium-side/"
-  - src: "https://www.kirmanpremium.com/image/icerik/676008f8da8d9.jpg"
   - src: "/images/uploads/venue-sidemarin-kirman-premium-r01.jpg"
     alt: "Aerial view at dusk of the cream hotel with two domed towers, terraced pools, palm gardens and a covered terrace, with the town and hills beyond."
     caption: "The hotel at dusk"

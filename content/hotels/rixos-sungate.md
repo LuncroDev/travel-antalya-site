@@ -25,8 +25,7 @@ seo_description: "Rixos Sungate in Beldibi: a 720 m private beach with two piers
 photos_official:
   - src: "/images/uploads/venue-rixos-sungate-p01.webp"
   - src: "/images/uploads/venue-rixos-sungate-p02.webp"
-  - src: "https://www.ahstatic.com/photos/b1k1_ho_00_p_2048x1536.jpg"
-  - src: "https://www.ahstatic.com/photos/b1k1_ho_02_p_2048x1536.jpg"
+  - src: "/images/uploads/venue-rixos-sungate-w-1.jpg"
   - src: "/images/uploads/venue-rixos-sungate-r01.jpg"
     alt: "Top-down aerial view of hotel buildings, blue pools and gardens beside a sandy beach, with a pier and a stone breakwater reaching into turquoise water."
     caption: "The beach and piers from above"

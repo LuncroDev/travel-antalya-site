@@ -18,6 +18,12 @@ tagline: "Aziz Nesin's two-hander about a pair of circus acrobats, their shared 
 admission_note: "On 27 November 2026 Biletinial's event page sold the Antalya session from ₺1,096, with category 1 seats at ₺1,315, while the Konyaaltı venue list showed ₺1,000 — compare before you buy. Running time 70 minutes; age limit 13+. The play is in Turkish, with no surtitles mentioned."
 verification_note: "Biletinial's event page shows one session under the month heading 'Ocak 2027': day 24, 'Antalya Pazar 2027 · 20:00' at Antalya Konyaaltı Nazım Hikmet Kültür Merkezi, organised by F Prodüksiyon, with no cancelled, postponed or sold-out label. 24 January 2027 is a Sunday. Biletinial's Konyaaltı venue page also lists '24 Ocak 2027'. Credits from the event page: Aziz Nesin (writer), Fatih Çağırtekin (director), Ceyhun Yağmurlar (dramaturg), Ece Yaşar (choreographer), Gözde Mutluer (visual director), Orkun Pınar (lighting), Elif Öner (costumes). Checked 27 November 2026."
 photos_official:
+  - src: "/images/uploads/venue-tut-elimden-rovni-2027-01-24-konyaalti-bn-1.jpg"
+    alt: "A group of clowns with red noses holding on to a rope on a dark stage"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/tut-elimden-rovni-tiyatro"
+    label: "Event announcement image"
+    focus: "66% 70%"
   - src: "/images/uploads/venue-tut-elimden-rovni-2027-01-24-konyaalti-r01.jpg"
     alt: "Tut Elimden Rovni poster: an actress in a red dress and pale stage make-up stretches her arms up beneath circus rigging, with cast names above."
     caption: "The Tut Elimden Rovni poster"

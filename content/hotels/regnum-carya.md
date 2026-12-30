@@ -33,7 +33,7 @@ seo_description: "Regnum Carya in Belek: 557 rooms and villas, open all year, he
 photos_official:
   - src: "/images/uploads/venue-regnum-carya-p02.webp"
   - src: "/images/uploads/venue-regnum-carya-p01.webp"
-  - src: "https://www.regnumhotels.com/media/23jlrgy1/regnum_bamboo_kids_world-3-banner.jpg"
+  - src: "/images/uploads/venue-regnum-carya-w-1.jpg"
   - src: "/images/uploads/venue-regnum-carya-r01.jpg"
     source: "https://www.regnumhotels.com/en/hotels/regnum-carya/"
   - src: "/images/uploads/venue-regnum-carya-r02.jpg"

@@ -17,6 +17,17 @@ excerpt: "Antalya State Opera and Ballet plays Bach, Handel, Purcell, Rameau, Lu
 tagline: "Arias and orchestral pieces from the 17th and 18th centuries by the city's state opera company. No Turkish needed."
 admission_note: "On 28 December 2026 Biletinial's event page showed the session as 'Yakında' (coming soon), with sales opening on Tuesday 29 December at 10:30, and printed no prices yet. The company's other January shows on the same venue page start from 125 ₺. Age limit 7+. Latecomers can't watch the first part. No running time is printed."
 verification_note: "Biletinial's event page shows the month heading 'Ocak 2027' and one session: the tile 'OCA 28' with 'Perşembe 2027 · 20:00' at 'Antalya Haşim İşcan K.M. Opera Sahnesi', labelled 'Yakında' and '29 Aralık Salı 10:30'da satışa açılacak'. 28 January 2027 is a Thursday, matching 'Perşembe'. The page gives 'Etkinlik Türü: Konser', 'Yaş Sınırı: 7+' and Antalya Devlet Opera ve Balesi as the company, with the eight works listed below, but no performers by name. Biletinial's Antalya DOB venue page also lists 'Barok Rüyası - Antalya DOB' on 28 Ocak 2027. Checked 28 December 2026."
+photos_official:
+  - src: "/images/uploads/venue-barok-ruyasi-2027-01-28-muratpasa-bn-1.jpg"
+    alt: "Barok Rüyası poster: a dark palace stage with a chandelier and heavy curtains"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/opera-bale/barok-ruyasi-antalya-dob"
+    label: "Event announcement image"
+  - src: "/images/uploads/venue-barok-ruyasi-2027-01-28-muratpasa-bn-2.jpg"
+    alt: "A dark palace stage with a chandelier and heavy curtains"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/opera-bale/barok-ruyasi-antalya-dob"
+    label: "Event announcement image"
 ---
 **Barok Rüyası** ("A Baroque Dream") is a concert of 17th- and 18th-century music by **Antalya State Opera and Ballet** on **Thursday 28 January 2027 at 20:00**, on the **opera stage of the Haşim İşcan Cultural Center** in [Muratpaşa](/destinations/muratpasa/). It mixes orchestral pieces with famous arias, and none of it is in Turkish. We read Biletinial's event page on 28 December 2026.
 

@@ -36,7 +36,7 @@ faq:
 photos_official:
   - src: "/images/uploads/venue-paloma-perissia-p01.webp"
   - src: "/images/uploads/venue-paloma-perissia-p02.webp"
-  - src: "https://www.palomahotels.com/Content/imgUpload/12-20-2020-7-13-38-PM10-8-2020-12-33-43-pmperissia-aerial-4-copy_edit.jpg"
+  - src: "/images/uploads/venue-paloma-perissia-w-1.jpg"
 photo_source: "https://www.palomahotels.com/en/paloma-perissia"
 vibes: ["winter", "beach"]
 ---

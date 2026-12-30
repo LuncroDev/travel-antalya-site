@@ -37,7 +37,7 @@ photos_official:
     alt: "Water slides and pools among pine trees near the sea at Nirvana Mediterranean Excellence"
     caption: "The slides among the pines"
   - src: "/images/uploads/venue-nirvana-mediterranean-excellence-p01.webp"
-  - src: "https://static.kilithg.net/networks/1/properties/1/galleries/1/20240812124713359_org.jpg"
+  - src: "/images/uploads/venue-nirvana-mediterranean-excellence-w-1.jpg"
   - src: "/images/uploads/venue-nirvana-mediterranean-excellence-r01.jpg"
     alt: "Aerial view of the green-roofed main building, a large pool ringed with blue umbrellas, the beach and a wooden pier with a white pavilion on the sea."
     caption: "Aerial view of the resort"

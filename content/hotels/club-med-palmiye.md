@@ -16,7 +16,7 @@ seo_description: "Club Med Palmiye in Kemer: all-inclusive, six pools, 29 includ
 booking_note: "Club Med takes bookings for travel up to 28 November 2027 but gives no closing dates. Check your week is bookable, which area your room is in, and what the baby clubs cost."
 photos_official:
   - src: "/images/uploads/venue-club-med-palmiye-p01.webp"
-  - src: "https://assets.dream.clubmed/pm_7531_199_199205-7ch507r9rg-swhr.jpg"
+  - src: "/images/uploads/venue-club-med-palmiye-w-1.jpg"
   - src: "/images/uploads/venue-club-med-palmiye-g02.webp"
     alt: "Club Med Palmiye"
     caption: "Club Med Palmiye"

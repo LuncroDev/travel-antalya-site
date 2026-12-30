@@ -4,10 +4,20 @@ const { healthSchema } = require('../lib/health');
 const { guideSchema, weatherSchema, hubSchema } = require('../lib/guides');
 const { placeSchema } = require('../lib/places');
 const { eventSchema } = require('../lib/event-list');
-const { eventPhoto } = require('../lib/ui');
+const { eventPhoto, cardPhoto, isRemote, opt } = require('../lib/ui');
+const { statSync } = require('node:fs'), { join } = require('node:path');
 // Practical guide shown on this page (front matter `guide_page`, text in _data/guides.js).
 const guide = data => data.guide_page && data.guides[data.guide_page];
 const entity = data => data.wp || data.dg || data.hotel || data.event || data.thing || data.restaurant || data.r || data.golf || data.post;
+// The picture shown when a page is shared (WhatsApp, Facebook, X): the page's own photo when it has one. JPEG first,
+// because some apps skip WebP, but not a heavy one: WhatsApp drops large pictures.
+const shared = new Map();
+function sharePhoto(item) {
+  const p = item && (item.start_date ? eventPhoto(item) : cardPhoto(item));
+  if (!p || p.contextual || isRemote(p.src)) return '';
+  if (!shared.has(p.src)) { let size = Infinity; try { size = statSync(join(__dirname, '..', p.src)).size; } catch { /* the WebP copy will do */ } shared.set(p.src, /\.jpe?g$/i.test(p.src) && size < 600000 ? p.src : opt(p.src, 1280)); }
+  return shared.get(p.src);
+}
 const kindOf = data => data.hotel ? 'hotels' : (data.restaurant || data.r) ? 'restaurants' : data.golf ? 'golf' : data.thing ? 'things-to-do' : data.event ? 'events' : data.post ? 'blog' : '';
 const SECTION = { hotels: ['Places to stay', '/hotels/'], restaurants: ['Eat & drink', '/restaurants/'], golf: ['Golf', '/golf/'], 'things-to-do': ['Things to do', '/things-to-do/'], events: ['Events', '/events/'], blog: ['Blog', '/blog/'] };
 // First part of a neighbourhood such as "Konyaaltı / Four Hills Hotel" or "Kadriye / Üçkum Tepesi".
@@ -68,7 +78,7 @@ module.exports = {
   pageTitle: data => data.wm?.seo_title || data.ip?.seo_title || entity(data)?.data.seo_title || data.hp?.seo_title || data.hl?.seo_title || data.tp?.title || guide(data)?.seo_title || listingTitle(data) || entity(data)?.data.title || data.cat?.name && (CATEGORY[data.cat.name]?.[0] || `${data.cat.name} events in Antalya`) || data.pageTitle || 'Travel Antalya',
   pageDescription: data => data.wm?.seo_description || data.ip?.seo_description || entity(data)?.data.seo_description || data.hp?.seo_description || data.hl?.seo_description || data.tp?.description || guide(data)?.seo_description || fuller(data, entity(data)?.data.excerpt) || data.cat?.name && (CATEGORY[data.cat.name]?.[1] || `${data.cat.name} in Antalya: upcoming dates with checked venues and ticket links, and past editions.`) || data.pageDescription || 'An independent guide to Antalya and its coast.',
   pageUrl: data => publicUrl(data.page.url),
-  ogImage: data => absoluteUrl(((data.wm || data.ip) && `/images/editorial/${(data.wm || data.ip).photo}.jpg`) || entity(data)?.data.cover || data.cat?.events?.[0]?.data.cover || ((data.hp || data.hl) && `/images/editorial/${(data.hp || data.hl).photo}.jpg`) || data.ogImage),
+  ogImage: data => absoluteUrl(((data.wm || data.ip) && `/images/editorial/${(data.wm || data.ip).photo}.jpg`) || entity(data)?.data.cover || sharePhoto(entity(data)?.data) || data.cat?.events?.[0]?.data.cover || ((data.hp || data.hl) && `/images/editorial/${(data.hp || data.hl).photo}.jpg`) || data.ogImage),
   // Last time the page's facts were checked; used for the sitemap's <lastmod>.
   lastModified: data => { const item = entity(data)?.data; return item ? (isoDay(item.last_checked) || isoDay(item.date)) : (data.wm?.checked || data.ip?.checked || data.hp?.checked || data.hl?.checked || data.tp?.checked || guide(data)?.checked || (data.hub_faq && data[data.hub_faq].checked) || data.health_checked || ''); },
   // Thin venue pages and finished one-off events stay out of Google (and get no ads)

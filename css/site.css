@@ -260,6 +260,7 @@ ul, ol { padding-left: 1.2em; }
    Drawings: images/covers/event-art.svg. Kind, colour and letter size: lib/event-covers.js. */
 .ev-cover { --g: #0077B8; --a: #1D8CCB; --b: #FFC845; --c: #fff; --t: #fff; position: absolute; inset: 0; overflow: hidden; background: var(--g); color: var(--t); container-type: inline-size; }
 .ev-photo + .ev-cover { display: none; }
+img.ev-photo { object-position: var(--focus, 50% 35%); }
 .ev-cover svg { position: absolute; top: 0; right: 0; width: calc(100% * var(--art, 1)); height: calc(100% * var(--art, 1)); overflow: visible; transform-origin: 100% 0; transition: transform .5s ease; }
 .card:hover .ev-cover svg { transform: scale(1.05); }
 .ev-cover[data-tone="navy"] { --g: #072B44; --a: #10466B; --b: #F15921; --c: #FFE1B8; }
@@ -393,6 +394,36 @@ ul, ol { padding-left: 1.2em; }
 .side-links { display: grid; gap: 4px; }
 .side-links a { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); text-decoration: none; font-weight: 500; }
 .side-links a .i { color: var(--orange); }
+
+/* Event page: title and text on the left; the event's own poster above the ticket box on the right, reaching into the
+   picture at the top. The box stays in view while the poster scrolls away. On a phone both become one ticket card. */
+.ev-page { display: grid; grid-template: "head side" auto "body side" 1fr / minmax(0, 1fr) clamp(300px, 27vw, 380px); column-gap: clamp(32px, 5vw, 72px); padding-bottom: var(--section); }
+.ev-page > article { grid-area: body; min-width: 0; }
+.ev-page .prose { max-width: none; }
+.ev-head { grid-area: head; padding: 8px 0 clamp(24px, 4vw, 48px); }
+.ev-head h1 { margin-bottom: .15em; }
+.ev-side { grid-area: side; position: relative; z-index: 1; margin-top: clamp(-120px, -9vh, -60px); }
+.ev-page.no-poster .ev-side { margin-top: 24px; }
+.ev-poster { margin-bottom: 20px; border-radius: 24px; overflow: hidden; background: var(--sky); box-shadow: 0 18px 44px rgba(7, 43, 68, .22); }
+.ev-poster img { display: block; width: 100%; height: auto; }
+.ev-poster[data-shape="wide"] img { aspect-ratio: 1; object-fit: cover; object-position: var(--focus, 50% 35%); }
+.ev-when { display: flex; align-items: center; gap: 16px; }
+.ev-when .date-badge { position: static; }
+.ev-when strong { color: var(--blue-deep); }
+.ev-when .muted { display: block; }
+@media (max-width: 900px) {
+  .ev-page { display: block; }
+  .ev-head { padding-bottom: 24px; }
+  .ev-side, .ev-page.no-poster .ev-side { display: grid; grid-template-columns: minmax(104px, 34%) minmax(0, 1fr); gap: 14px 18px; margin: 0 0 36px; padding: 18px; background: #fff; border-radius: 24px; box-shadow: var(--shadow); }
+  .ev-side .side-card { display: contents; }
+  .ev-side .side-card > *, .ev-page.no-poster .ev-side .side-card > * { grid-column: 1 / -1; margin: 0; }
+  .ev-side .side-card > .ev-when, .ev-side .side-card > dl { grid-column: 2; }
+  .ev-poster { grid-column: 1; grid-row: 1 / span 2; align-self: start; margin: 0; border-radius: 14px; box-shadow: none; }
+  .ev-when { gap: 10px; }
+  .ev-when .date-badge { display: none; }
+  .ev-side .side-card dl { align-self: start; gap: 8px; }
+  .ev-side .side-card dd { font-size: 1.0625rem; line-height: 1.3; }
+}
 .good-to-know { margin-top: 2.5em; border-top: 1px solid var(--line); }
 .good-to-know details, .faq-list details { border-bottom: 1px solid var(--line); }
 .good-to-know summary, .faq-list summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-family: var(--display); font-weight: 700; font-size: 1.5rem; color: var(--blue-deep); }

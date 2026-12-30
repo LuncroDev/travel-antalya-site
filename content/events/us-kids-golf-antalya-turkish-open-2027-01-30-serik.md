@@ -22,7 +22,7 @@ photos_official:
   - src: "/images/uploads/venue-carya-golf-club-p01.webp"
     credit: "caryagolf.com"
     source: "https://www.caryagolf.com/en/"
-    label: "Venue photo · Carya Golf Club, Belek"
+    label: "Event site photo"
     caption: "Carya Golf Club, Belek"
     alt: "Aerial view of Carya Golf Club's fairways lined with umbrella pines, with the sea on the horizon, the event venue"
   - src: "/images/uploads/venue-carya-golf-club-p02.webp"

@@ -22,8 +22,7 @@ booking_note: The hotel's own site gives no meal plan or season; travel agencies
 photos_official:
   - src: "/images/uploads/venue-casa-bi-kas-p01.webp"
   - src: "/images/uploads/venue-casa-bi-kas-p02.webp"
-  - src: "https://casabi.com.tr/qaqiruv/webp-express/webp-images/uploads/2024/07/6-scaled.jpg.webp"
-  - src: "https://casabi.com.tr/qaqiruv/webp-express/webp-images/uploads/2024/07/8-2-scaled.jpg.webp"
+  - src: "/images/uploads/venue-casa-bi-kas-w-1.webp"
   - src: "/images/uploads/venue-casa-bi-kas-r01.jpg"
     alt: "Lit blue pool on a wooden terrace at dusk, with sunloungers, a bar, a covered dining area and the sea and mountains in the background."
     caption: "The pool terrace at dusk"

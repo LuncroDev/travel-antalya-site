@@ -18,6 +18,11 @@ tagline: "A two-part, chatty Turkish stand-up set about family, friends, work an
 admission_note: "Biletinial's event page priced the Antalya session from 932 ₺, with no other categories shown; its Antalya theatre list showed the same show from ₺850, so check the price before you pay. Age limit 15+, and ID is checked at the venue for age-limited and discounted tickets. Running time 80 minutes. Tickets not used on the printed date and time are void and can't be refunded or exchanged, the organiser may change seats, and Biletinial is not responsible for admitting latecomers. In Turkish."
 verification_note: "Biletinial's event page (served as a stored copy of 15 December 2026 when we opened it on 16 December) lists 15 sessions in 13 cities. Under the month heading for January 2027, the Antalya tile reads 'JAN 21' with 'Antalya Thursday 2027 · 20:30' at 'Simurg Cafe Kaleiçi', 'Organization: Sufle Organizasyon' and 'Starting Price 932 ₺', with no sold-out, cancelled or postponed label. 21 January 2027 is a Thursday. The page gives 'Stand up', age limit '15+' and '80 minutes'. Biletinial's Antalya theatre list (stored copy of 15 December) shows 'Cem İşçiler - Açık Konuşuyorum (Yeni Sezon)', 'Simurg Cafe Kaleiçi', '21 Ocak 2027', from ₺850. Neither page gives a door time or the café's street address. Checked 16 December 2026."
 photos_official:
+  - src: "/images/uploads/venue-cem-isciler-acik-konusuyorum-2027-01-21-muratpasa-bn-1.jpg"
+    alt: "Cem İşçiler in front of a yellow fence"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/en-tr/theatre/cem-isciler-stand-up"
+    label: "Event announcement image"
   - src: "/images/uploads/venue-cem-isciler-acik-konusuyorum-2027-01-21-muratpasa-1.jpg"
     alt: "Poster for Cem İşçiler's stand-up show Açık Konuşuyorum: the comedian in a black jacket and white T-shirt against a dark grey background, with the title in large white and yellow letters and the words Stand Up and Yeni Sezon."
     caption: "The tour poster for Açık Konuşuyorum"

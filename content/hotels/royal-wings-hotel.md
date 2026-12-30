@@ -26,10 +26,9 @@ faq:
   - q: "Is there an accessible room?"
     a: "Yes. The Superior Standard Disabled Room is 27 m² with a land view for up to two adults. The page gives two different bed set-ups, so confirm the beds and bathroom layout before you book."
 photos_official:
-  - src: "/images/uploads/venue-royal-wings-hotel-p01.webp"
-  - src: "https://cdn.woxxtech.com/httpsroyalwingshotel/royal-wings-hotels-1786629517415_w32.webp"
-  - src: "https://cdn.woxxtech.com/httpsroyalwingshotel/royal-wings-standard-room-09-1784809481892_w32.webp"
-  - src: "https://cdn.woxxtech.com/httpsroyalwingshotel/royal-wings-standard-room-10-1784809501419_w32.webp"
+  - src: "/images/uploads/venue-royal-wings-hotel-x-1.webp"
+  - src: "/images/uploads/venue-royal-wings-hotel-x-2.webp"
+  - src: "/images/uploads/venue-royal-wings-hotel-x-3.webp"
 photo_source: "https://www.royalwingshotel.com/en"
 vibes: ["fun", "beach"]
 ---

@@ -18,6 +18,12 @@ tagline: "A one-man Turkish stand-up set about relationships, social approval an
 admission_note: "On 28 November 2026 Biletinial sold the Antalya date from ₺750, with category 2 at ₺950 and category 1 at ₺1,150; several sessions on the tour carried a '2 Biletin 1'i Bedava' (two for one) offer. The show runs 75 minutes and is for ages 18 and up; ID is checked at the door. It is performed in Turkish."
 verification_note: "Biletinial's event page lists 15 sessions between 30 November 2026 and 29 January 2027, grouped under month headings with the year ('Kasım 2026', 'Aralık 2026', 'Ocak 2027'). The Antalya line reads '29 Oca … Antalya Cuma 2027 · 21:00' at Konyaaltı Nazım Hikmet KM Tarık Akan Salonu, organiser Tight Five, with no cancelled, postponed or sold-out label. 29 January 2027 is a Friday. Biletinial's Konyaaltı venue page and its Antalya theatre list both show '29 Ocak 2027'. Biletix's group page for the show carries the same description but its session calendar was empty when we read it. Checked 28 November 2026."
 photos_official:
+  - src: "/images/uploads/venue-sergen-deveci-ketenpere-olan-2027-01-29-konyaalti-bn-1.jpg"
+    alt: "Sergen Deveci in a grey hat with extra hands over his face"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/sergen-deveci-ketenpere-olan-stand-up"
+    label: "Event announcement image"
+    focus: "56% 30%"
   - src: "/images/uploads/venue-sergen-deveci-ketenpere-olan-2027-01-29-konyaalti-r01.jpg"
     alt: "Poster for Sergen Deveci's Ketenpere/Olan: the comedian in a black hat and jacket, with a second pair of hands partly covering his face."
     caption: "The Ketenpere/Olan poster"

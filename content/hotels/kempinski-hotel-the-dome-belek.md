@@ -28,8 +28,7 @@ booking_note: Ask which rate you are booking (luxury all-inclusive or a golf pac
 photos_official:
   - src: "/images/uploads/venue-kempinski-hotel-the-dome-belek-p01.webp"
   - src: "/images/uploads/venue-kempinski-hotel-the-dome-belek-p02.webp"
-  - src: "https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,fit=scale-down/ki-cms-prod/images/3/3/4/0/18270433-2-eng-GB/2bb853bc6eea-84160031_4K.jpg"
-  - src: "https://storage.kempinski.com/cdn-cgi/image/w=1920,f=auto,fit=scale-down/ki-cms-prod/images/2/3/0/3/18403032-2-eng-GB/455a584522ca-84160173_4K.jpg"
+  - src: "/images/uploads/venue-kempinski-hotel-the-dome-belek-w-1.avif"
   - src: "/images/uploads/venue-kempinski-hotel-the-dome-belek-r01.jpg"
     alt: "Aerial view of single-storey villas with terracotta roofs, private pools and gardens, with pine trees, a golf course and the sea beyond."
     caption: "The villas from above"

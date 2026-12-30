@@ -31,8 +31,7 @@ faq:
 photos_official:
   - src: "/images/uploads/venue-rixos-premium-tekirova-p01.webp"
   - src: "/images/uploads/venue-rixos-premium-tekirova-p02.webp"
-  - src: "https://www.ahstatic.com/photos/b1j3_ho_00_p_2048x1536.jpg"
-  - src: "https://www.ahstatic.com/photos/b1j3_ho_02_p_2048x1536.jpg"
+  - src: "/images/uploads/venue-rixos-premium-tekirova-w-1.jpg"
   - src: "/images/uploads/venue-rixos-premium-tekirova-r01.jpg"
     alt: "Aerial view of the main hotel buildings around a large free-form pool, with rows of beach loungers in front and a forested mountain rising behind."
     caption: "The main pool and buildings"

@@ -26,8 +26,7 @@ booking_note: "Confirm the minimum age, whether breakfast is in your rate and th
 photos_official:
   - src: "/images/uploads/venue-lukka-exclusive-hotel-p01.webp"
   - src: "/images/uploads/venue-lukka-exclusive-hotel-p02.webp"
-  - src: "https://luvicdn.net/img/Lukka/kas-gunbatiminda-restaurant.jpg"
-  - src: "https://luvicdn.net/img/Lukka/2021IMG_6057.jpg"
+  - src: "/images/uploads/venue-lukka-exclusive-hotel-w-1.jpg"
 photo_source: "https://www.lukkahotel.com/"
 seo_title: "Lukka Exclusive Hotel, Kaş: Adults-Only Sea Suites"
 seo_description: "Lukka Exclusive Hotel on Kaş's Çukurbağ Peninsula: adults-only boutique stay with a private shore, seawater pool, jacuzzi suites and fine dining."

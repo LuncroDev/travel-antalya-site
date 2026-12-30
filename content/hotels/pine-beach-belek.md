@@ -40,8 +40,7 @@ photos_official:
     alt: "A couple walking along the beach with the wooden pier behind them at Pine Beach Belek"
     caption: "The beach and pier"
   - src: "/images/uploads/venue-pine-beach-belek-p01.webp"
-  - src: "https://www.pinebeach.com.tr/media/images/tesis-ve-imkanlar/ala-carte.jpg"
-  - src: "https://www.pinebeach.com.tr/media/images/tesis-ve-imkanlar/spa-havuz.jpg"
+  - src: "/images/uploads/venue-pine-beach-belek-w-1.jpg"
 photo_source: "https://www.pinebeach.com.tr/en"
 vibes: ["nature", "fun", "winter"]
 ---

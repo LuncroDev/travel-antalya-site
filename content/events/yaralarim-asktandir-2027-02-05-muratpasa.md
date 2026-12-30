@@ -17,6 +17,17 @@ excerpt: "Nazan Kesal plays the Iranian poet Forough Farrokhzad in the solo play
 tagline: "A one-woman play about the Iranian poet Forough Farrokhzad, written by Şebnem İşigüzel and performed by Nazan Kesal, in Turkish."
 admission_note: "On 26 December 2026 Biletinial's event page priced the Antalya performance from 1.261 ₺, with 1. Kategori at 1.589 ₺; its Türkan Şoray venue page (stored copy) showed it from ₺1150. Age limit 12+. Running time 75 minutes. Biletinial checks ID for age limits and discounted tickets. In Turkish; no surtitles are mentioned."
 verification_note: "Biletinial's event page, opened on 26 December 2026 (footer 'Copyright © 2026 www.biletinial.com', no stored-copy note), lists two sessions under 'Şubat 2027': Moda Sahnesi, İstanbul, Monday 1 February, and 'ŞUB 5', 'Cuma', 20:30 at 'Antalya Türkan Şoray Kültür Merkezi', 'Organizasyon: Sufle Organizasyon', from 1.261 ₺ (1. Kategori 1.589 ₺), with no sold-out, cancelled or postponed label. 5 February 2027 is a Friday, matching 'Cuma'. The page gives Etkinlik Türü 'Trajedi, Dram, Tek Kişilik Gösteri', Süre '75 dakika', Yaş Sınırı '12+', cast Nazan Kesal, writer Şebnem İşigüzel, director Berfin Zenderlioğlu and Poyraz Yapım as producer. Biletinial's Türkan Şoray venue page lists 'Yaralarım Aşktandır', '5 Şubat 2027', from ₺1150. Checked 26 December 2026."
+photos_official:
+  - src: "/images/uploads/venue-yaralarim-asktandir-2027-02-05-muratpasa-bn-1.jpg"
+    alt: "Yaralarım Aşktandır poster: Nazan Kesal in black, white and red"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/yaralarim-asktandir-moda"
+    label: "Event announcement image"
+  - src: "/images/uploads/venue-yaralarim-asktandir-2027-02-05-muratpasa-bn-2.jpg"
+    alt: "An actress in a red dress sitting on a grey cube on stage"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/tiyatro/yaralarim-asktandir-moda"
+    label: "Event announcement image"
 ---
 Actor **Nazan Kesal** brings the solo play **Yaralarım Aşktandır** ("My wounds are from love") to the **Türkan Şoray Kültür Merkezi** in Antalya on **Friday 5 February 2027 at 20:30**. Sufle Organizasyon organises the Antalya night. We read Biletinial's event page and its Türkan Şoray venue page on 26 December 2026.
 

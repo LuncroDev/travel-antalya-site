@@ -16,8 +16,8 @@ source_label: Official venue information
 michelin_note: "Not in the 2027 MICHELIN Guide Türkiye selection for Antalya (checked 22 December 2026)."
 photos_official:
   - src: "/images/uploads/venue-barinak-balik-evi-lara-p01.webp"
-  - src: "https://www.barinakbalikevi.com/wp-content/uploads/2024/12/Snapinsta.app_321612689_1388014048621445_1813172985508198839_n_1080-e1728472951826-768x553.jpg"
-  - src: "https://www.barinakbalikevi.com/wp-content/uploads/2024/12/Snapinsta.app_291601621_5296662220376548_4591650346579683349_n_1080-720x720.jpg"
+  - src: "/images/uploads/venue-barinak-balik-evi-lara-w-1.jpg"
+  - src: "/images/uploads/venue-barinak-balik-evi-lara-w-2.jpg"
   - src: "/images/uploads/venue-barinak-balik-evi-lara-r01.jpg"
     alt: "White and blue multi-storey building with steep gables, a Barınak sign above the ground-floor restaurant and trees along a quiet street under an overcast sky."
     caption: "The restaurant building"

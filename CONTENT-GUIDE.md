@@ -161,7 +161,18 @@ Body 300–500 words: *The food*, *The setting*, *When to go*, *Booking*.
 `source_name`, `verification_note`). Categories: Concerts, Theatre, Comedy, Festivals, Family,
 Sports, Culture, Nightlife, Conferences, Ballet & music. Body 200–350 words.
 
-An event without a photo of its own gets a drawn cover by itself: the event's name on a coloured ground with a drawing that
+**Every event gets its own photo (owner's rule, 30 December 2026).** Its page shows the poster upright above the ticket box and a
+wide picture across the top. A Biletinial event page has both in its source: the poster
+(`https://b6s54eznn8xq.merlincdn.net/Uploads/Films/….jpg`, 600 × 800) and the wide picture in `og:image`
+(`…/Uploads/ImageEntries/Event/<number>/Kapak-….jpg`, 1920 × 550 or 700). Bubilet has an upright and a wide one, Biletix a wide one.
+1. Queue the addresses in `docs/import/selfhost.json` under `events/<slug>-bn`, poster first, and push. GitHub stores them as
+   `/images/uploads/venue-<slug>-bn-1.jpg` and `-bn-2.jpg`; pull before you go on.
+2. List both in `photos_official` with `alt`, `credit` (the site), `source` (the event page) and `label: "Event announcement image"`.
+3. A wide picture is cut a little right of the middle on phones and cards. When the face is elsewhere, add `focus: "80% 30%"`.
+The site puts each picture in its place by its shape: only a real strip (2.2 times as wide as high) goes across the top, because a
+poster cut to a strip loses heads and titles. A test checks this.
+
+An event whose poster cannot be found gets a drawn cover by itself: the event's name on a coloured ground with a drawing that
 fits the category (`lib/event-covers.js`, drawings in `images/covers/event-art.svg`). So do not add a venue, stock or AI photo
 to fill the space. The same cover appears when a photo fails to load. Keep `title` short and put a translation in brackets at
 the end, `Dantel (Lace)`: the cover shows it as a second line. The `label` of a photo in `photos_official` only decides which

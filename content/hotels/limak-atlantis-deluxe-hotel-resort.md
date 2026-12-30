@@ -38,8 +38,7 @@ faq:
 photos_official:
   - src: "/images/uploads/venue-limak-atlantis-deluxe-hotel-resort-p01.webp"
   - src: "/images/uploads/venue-limak-atlantis-deluxe-hotel-resort-p02.webp"
-  - src: "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/GENEL+ALANLAR2-2880w.jpg"
-  - src: "https://irp.cdn-website.com/11191c87/dms3rep/multi/opt/RESTAURANT3-68b2f760-1920w.jpg"
+  - src: "/images/uploads/venue-limak-atlantis-deluxe-hotel-resort-w-1.webp"
   - src: "/images/uploads/venue-limak-atlantis-deluxe-hotel-resort-r01.jpg"
     alt: "A long lit pool with lane markings and wave patterns, lined with palm trees and sunloungers at dusk, with the sea on the horizon."
     caption: "The main pool at dusk"

@@ -41,8 +41,7 @@ seo_description: "Maxx Royal Belek Golf Resort in Antalya: ultra all-inclusive s
 photos_official:
   - src: "/images/uploads/venue-maxx-royal-belek-golf-resort-p01.webp"
   - src: "/images/uploads/venue-maxx-royal-belek-golf-resort-p02.webp"
-  - src: "https://www.maxxroyal.com/media/m45enuh3/mrr-moment5.jpg"
-  - src: "https://www.maxxroyal.com/media/amwjmwpo/maxxroyal_subat2024_101341.jpg"
+  - src: "/images/uploads/venue-maxx-royal-belek-golf-resort-w-1.jpg"
 photo_source: "https://www.maxxroyal.com/"
 vibes: ["lux", "golf", "beach", "nature"]
 ---

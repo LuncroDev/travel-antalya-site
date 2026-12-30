@@ -18,6 +18,11 @@ tagline: "Anatolian folk songs and Alevi sung poetry in an 80-minute early-eveni
 admission_note: "On 9 December 2026 Biletinial showed a starting price of 700 ₺; the full price list is behind a button. Age limit 7+, running time 80 minutes. ID may be requested for age limits and discounted tickets. Tickets not used on the day can't be refunded or changed. Latecomers are admitted under the organiser's and venue's rules."
 verification_note: "Biletinial's event page lists a single session under 'Ocak 2027': Sunday 10 January, 18:00, Antalya Konyaaltı Nazım Hikmet Kültür Merkezi, organiser Angora Tiyatro. The venue page (stored copy of 8 December) also shows '10 Ocak 2027', from ₺700. 10 January 2027 is a Sunday. The page has no programme or band details. Biletinial calls the venue Nazım Hikmet Kültür Merkezi; it is the Konyaaltı Municipality fair and congress centre used for our other listings. Checked 9 December 2026."
 photos_official:
+  - src: "/images/uploads/venue-dil-tengi-alican-ozveren-2027-01-10-konyaalti-bn-1.jpg"
+    alt: "Two bearded musicians playing a bağlama and a guitar in the dark"
+    credit: "biletinial.com"
+    source: "https://biletinial.com/tr-tr/muzik/dil-tengi-ile-alican-ozveren-ile-deyisler-turkuler"
+    label: "Event announcement image"
   - src: "/images/uploads/event-nazim-hikmet-kongre-merkezi.webp"
     alt: "Konyaaltı Nazım Hikmet Congress Centre, the event venue"
     caption: "Konyaaltı Nazım Hikmet Congress Centre"

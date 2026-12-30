@@ -20,8 +20,6 @@ photos_official:
     credit: "culinaryheritage.net"
     source: "https://www.culinaryheritage.net/post/vi%CC%87lla-okan-restoran-a-timeless-taste-of-alanya-s-culinary-soul"
   - src: "/images/uploads/venue-villa-okan-cafe-restaurant-p02.webp"
-  - src: "https://www.villaokan.com/sayfa/files/images/bg-11.jpg"
-  - src: "https://www.villaokan.com/sayfa/files/images/bg-13.jpg"
 photo_source: "https://www.villaokan.com/en/"
 vibes: ["garden", "family", "music", "world"]
 vibe_line: "A garden, a playground and live music evenings."

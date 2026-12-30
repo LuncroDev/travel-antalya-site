@@ -43,7 +43,7 @@ photos_official:
     credit: "thelandoflegends.com"
     source: "https://www.thelandoflegends.com/en/hotels/nickelodeon-hotel-antalya"
   - src: "/images/uploads/venue-nickelodeon-hotels-resorts-antalya-p01.webp"
-  - src: "https://cdn.legendsdxp.com/cdn-cgi/image/width=1600,quality=80,format=webp,fit=scale-down/img/01a0cdf2-d728-7587-baae-5124249d72fb/orig/source.webp"
+  - src: "/images/uploads/venue-nickelodeon-hotels-resorts-antalya-w-1.webp"
   - src: "/images/uploads/venue-nickelodeon-hotels-resorts-antalya-g01.webp"
     alt: "Nickelodeon Hotels & Resorts Antalya"
     caption: "Nickelodeon Hotels & Resorts Antalya"

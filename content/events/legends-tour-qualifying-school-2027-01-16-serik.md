@@ -22,7 +22,7 @@ photos_official:
   - src: "/images/uploads/venue-gloria-golf-club-p01.webp"
     credit: "gloria.com.tr"
     source: "https://www.gloria.com.tr/en/experiences/golf/courses/"
-    label: "Venue photo · Gloria Golf Club, Belek"
+    label: "Event site photo"
     caption: "Gloria Golf Club, Belek"
     alt: "A fairway with deep bunkers and umbrella pines at Gloria Golf Club, the event venue"
   - src: "/images/uploads/venue-legends-tour-qualifying-school-2027-01-16-serik-g01.webp"

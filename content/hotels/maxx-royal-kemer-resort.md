@@ -37,12 +37,11 @@ booking_note: "Ask for the size and bedroom count of your Lagoon Suite. Maxx Roy
 seo_title: "Maxx Royal Kemer Resort, Kiriş: Suites, Villas, Beaches"
 seo_description: "Maxx Royal Kemer Resort in Kiriş, Kemer: three beaches, a semi-Olympic indoor pool, an aquapark, Lagoon Suites and beach villas with a private butler."
 photos_official:
-  - src: "https://www.maxxroyal.com/media/3crgj0my/maxx-royal-kemer-3-5-yatak-odali-villalar.jpeg"
+  - src: "/images/uploads/venue-maxx-royal-kemer-resort-w-1.jpg"
     alt: "Timber-clad villas with private pools on a lawn beside sea cliffs at Maxx Royal Kemer"
     caption: "The villas"
   - src: "/images/uploads/venue-maxx-royal-kemer-resort-p01.webp"
-  - src: "https://www.maxxroyal.com/media/s4ugo5m1/maxx_royal_kemer_1_2_yatak_odali_suit.jpeg"
-  - src: "https://www.maxxroyal.com/media/zofjwjmr/maxx-royal-kemer-yatak-odali-laguna.jpeg"
+  - src: "/images/uploads/venue-maxx-royal-kemer-resort-w-2.jpg"
 photo_source: "https://www.maxxroyal.com/Maxx-Royal-Kemer"
 vibes: ["lux", "beach", "fun"]
 ---

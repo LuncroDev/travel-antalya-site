@@ -22,8 +22,7 @@ booking_note: "In winter one FAQ lists only the buffet, two à la carte restaura
 photos_official:
   - src: "/images/uploads/venue-rixos-park-belek-p01.webp"
   - src: "/images/uploads/venue-rixos-park-belek-p02.webp"
-  - src: "https://www.ahstatic.com/photos/c1d1_ho_00_p_2048x1536.jpg"
-  - src: "https://www.ahstatic.com/photos/c1d1_ho_02_p_2048x1536.jpg"
+  - src: "/images/uploads/venue-rixos-park-belek-w-1.jpg"
   - src: "/images/uploads/venue-rixos-park-belek-r01.jpg"
     alt: "Curved pool with a wooden deck and white sunloungers, pine trees and white and stone hotel buildings reflected in the still water."
     caption: "The pool terrace"
