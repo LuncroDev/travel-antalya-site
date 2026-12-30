@@ -21,13 +21,13 @@ photos_official:
     source: "https://mobil.hitmagazin.com.tr/haber/lvbel-c5-ten-mustafa-sandal-a-muzik-dersi/1827/"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Lvbel C5 Konseri — Archive photo of the performer"
+    alt: "Lvbel C5 Konseri"
   - src: "/images/uploads/venue-lvbel-c5-konseri-2026-11-27-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/lvbel-c5-konseri"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Lvbel C5 Konseri — Artist promo photo"
+    alt: "Lvbel C5 Konseri"
 ---
 Lvbel C5 brings his live set to The Bar in Antalya's old town.
 

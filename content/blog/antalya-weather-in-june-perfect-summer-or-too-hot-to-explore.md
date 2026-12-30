@@ -28,7 +28,6 @@ category: Weather
 featured: false
 photo_id: commons-miracle-resort-hotel-2
 photo_exact: false
-photo_label: "Illustrative archive photo: Miracle Resort Hotel, March 2023; not a June weather observation."
 inline_photos:
   - commons-tor-miracle-hotel
   - commons-miracle-wasserrutsche
@@ -119,7 +118,6 @@ Light, loose clothes, a hat, sunglasses, SPF 50, a refillable bottle, swimwear, 
 | Rain | 33 mm | 11 mm | 5 mm |
 | Sunshine | 9.7 h a day | 11.1 h a day | 11.7 h a day |
 | Sea | 20.8°C | 23.9°C | 26.7°C |
-
 
 ## Is June a good time to visit Antalya?
 

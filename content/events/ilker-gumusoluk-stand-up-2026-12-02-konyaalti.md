@@ -29,7 +29,7 @@ photos_official:
     source: "https://pickaseat.de/en-de/tiyatro/ilkergumusoluk-tekkisilikgosteri"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "İlker Gümüşoluk - Stand Up — Archive photo of the performer"
+    alt: "İlker Gümüşoluk - Stand Up"
 photo_source: "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966"
 ---
 Stand-up comedian **İlker Gümüşoluk** plays the **Konyaaltı Belediyesi Nazım Hikmet Fuar ve Kongre Merkezi** on **Wednesday 2 December 2026 at 20:30**. The show is in Turkish.

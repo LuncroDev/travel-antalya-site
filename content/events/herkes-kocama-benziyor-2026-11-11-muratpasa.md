@@ -21,7 +21,7 @@ photos_official:
     source: "https://tiyatronline.com/yeter-lan-herkes-kocama-benziyor-_15304"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "Herkes Kocama Benziyor — Photo from another performance of this production"
+    alt: "Herkes Kocama Benziyor"
 ---
 Pınar Güntürkün portrays Ayten as she recounts abandonment, friendship and anger.
 

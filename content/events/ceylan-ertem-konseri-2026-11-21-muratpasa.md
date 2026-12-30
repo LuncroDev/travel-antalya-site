@@ -21,13 +21,13 @@ photos_official:
     source: "https://artigercek.com/kultur-sanat/ceylan-ertem-mucadeleye-inancim-olmasa-cururdum-81557h"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Ceylan Ertem Konseri — Archive photo of the performer"
+    alt: "Ceylan Ertem Konseri"
   - src: "/images/uploads/venue-ceylan-ertem-konseri-2026-11-21-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/ceylan-ertem-konseri"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Ceylan Ertem Konseri — Artist promo photo"
+    alt: "Ceylan Ertem Konseri"
 ---
 Ceylan Ertem brings her rock- and jazz-influenced music to The Bar in Kaleiçi.
 

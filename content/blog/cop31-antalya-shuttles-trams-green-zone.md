@@ -9,7 +9,6 @@ seo_description: "COP31 Antalya transport, 9–20 November 2026: the free E110 s
 excerpt: "Find official shuttle stops, tram links and walking directions for COP31 Antalya, plus the temporary Expo Boulevard vehicle restriction."
 photo_id: "commons-antalya-turkey-feb-2022-tram"
 photo_exact: false
-photo_label: "Antalya city tram, February 2022 · archive reference, not a COP31 shuttle"
 featured: false
 last_checked: "2026-11-17"
 source_url: "https://www.gocop31.com/en/servis-hatlari"
@@ -21,7 +20,7 @@ source_urls:
   - "https://www.gocop31.com/en/sss"
   - "https://cop31.tr/register-to-visit"
 ---
-This is a dated guide for the **9–20 November 2026** COP31 programme in Antalya. The conference venue is at Antalya EXPO Center in **Aksu**. For a Green Zone visit, plan the ride and the walk inside the grounds as separate steps. The archive image shows a city tram in 2022, not the conference shuttle fleet.
+This is a dated guide for the **9–20 November 2026** COP31 programme in Antalya. The conference venue is at Antalya EXPO Center in **Aksu**. For a Green Zone visit, plan the ride and the walk inside the grounds as separate steps.
 
 ## Choose a route before leaving
 

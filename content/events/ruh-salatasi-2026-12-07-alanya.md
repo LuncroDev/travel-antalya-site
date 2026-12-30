@@ -31,7 +31,7 @@ photos_official:
     source: "https://iticket.com.tr/en/events/theatre/antalya/ruh-salatasi-tiyatrosu"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Ruh Salatası — Event announcement image"
+    alt: "Ruh Salatası"
 ---
 The comedy **Ruh Salatası** ("soul salad") comes to **Alanya Kültür Merkezi** on **Monday 7 December 2026 at 20:00**. The play is in Turkish.
 

@@ -9,7 +9,6 @@ seo_description: "Kekova boat trips from Üçağız and Kaş: the sunken city, S
 excerpt: "Kekova boat trips from Üçağız and Kaş: the sunken city, Simena castle, the no-diving rule and winter hours, plus what no official source tells you."
 photo_id: "kas-harbour"
 photo_exact: false
-photo_label: "Area photo · Kaş harbour, a departure point for Kekova boats (not Kekova itself)"
 featured: false
 last_checked: "2026-11-18"
 source_url: "https://antalya.ktb.gov.tr/TR-175446/muzeler-ve-oren-yerleri.html"

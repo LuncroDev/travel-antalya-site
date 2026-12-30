@@ -23,7 +23,7 @@ photos_official:
     source: "https://iticket.com.tr/en/events/theatre/antalya/klara-para-ve-ask-2-aralik-antalya-bilet"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Klara, Money and Love (Клара, деньги и любовь) — Event announcement image"
+    alt: "Klara, Money and Love (Клара, деньги и любовь)"
 ---
 **Klara, Money and Love** (*Клара, деньги и любовь*) is a Russian-language play staged by the **Otrazheniya** ("Reflections") theatre company at **Kemer Belediyesi Kültür Salonu**, the municipal culture hall, on **Wednesday 2 December 2026 at 19:30**. It is performed in Russian with Turkish subtitles.
 

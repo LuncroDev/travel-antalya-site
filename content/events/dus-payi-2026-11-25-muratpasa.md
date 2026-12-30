@@ -21,19 +21,19 @@ photos_official:
     source: "https://www.tiyatrohayali.com/dus-payi"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "Düş Payı — Photo from another performance of this production"
+    alt: "Düş Payı"
   - src: "/images/uploads/venue-dus-payi-2026-11-25-muratpasa-g02.webp"
     credit: "tiyatrohayali.com"
     source: "https://www.tiyatrohayali.com/dus-payi"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "Düş Payı — Photo from another performance of this production"
+    alt: "Düş Payı"
   - src: "/images/uploads/venue-dus-payi-2026-11-25-muratpasa-g03.webp"
     credit: "tiyatrohayali.com"
     source: "https://www.tiyatrohayali.com/dus-payi"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Düş Payı — Artist promo photo"
+    alt: "Düş Payı"
 ---
 An imagined meeting sends writers Sait Faik and Orhan Kemal on a night-time journey.
 

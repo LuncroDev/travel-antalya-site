@@ -21,13 +21,13 @@ photos_official:
     source: "https://biletinial.com/tr-tr/muzik/feridun-duzagac-konseri"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Feridun Düzağaç Konseri — Archive photo of the performer"
+    alt: "Feridun Düzağaç Konseri"
   - src: "/images/uploads/venue-feridun-duzagac-konseri-2026-11-20-alanya-g02.webp"
     credit: "dha.com.tr"
     source: "https://www.dha.com.tr/gundem/kucukcekmecede-30-agustos-kutlamalarinda-feridun-duzagac-sahne-aldi-2304653"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Feridun Düzağaç Konseri — Archive photo of the performer"
+    alt: "Feridun Düzağaç Konseri"
 ---
 Turkish rock singer and songwriter Feridun Düzağaç performs his songs in a standing concert.
 

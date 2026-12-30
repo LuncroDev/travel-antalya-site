@@ -7,7 +7,6 @@ category: "Hotels"
 excerpt: "Lara hotels with kids' clubs compared: ages, hours, baby and teen clubs, paid babysitting and winter opening at 12 resorts, from their own pages."
 photo_id: "commons-miracle-entrance-view-2023"
 photo_exact: false
-photo_label: "Area photo · Miracle Resort Hotel's entrance with Kundu beyond, May 2023; not a kids' club"
 featured: false
 last_checked: "2026-12-17"
 seo_title: "Lara Hotels with Kids' Clubs: 12 Resorts Compared"

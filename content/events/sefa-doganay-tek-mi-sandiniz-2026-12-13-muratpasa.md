@@ -21,13 +21,13 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/sefa-doganay-show"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Sefa Doğanay - Tek Mi Sandınız? — Artist promo photo"
+    alt: "Sefa Doğanay - Tek Mi Sandınız?"
   - src: "/images/uploads/venue-sefa-doganay-tek-mi-sandiniz-2026-12-13-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/sefa-doganay-show"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Sefa Doğanay - Tek Mi Sandınız? — Event announcement image"
+    alt: "Sefa Doğanay - Tek Mi Sandınız?"
 ---
 Sefa Doğanay combines stand-up with his distinctive impressions.
 

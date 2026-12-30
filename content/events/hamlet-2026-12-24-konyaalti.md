@@ -27,7 +27,7 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/hamlet--oyunu"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Hamlet — Event announcement image"
+    alt: "Hamlet"
 ---
 Erselcan Tokdemir performs a stage interpretation of Shakespeare's troubled Danish prince.
 

@@ -27,13 +27,13 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/basar-keklik"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Başar Keklik — Artist promo photo"
+    alt: "Başar Keklik"
   - src: "/images/uploads/venue-basar-keklik-2026-11-19-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/basar-keklik"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Başar Keklik — Artist promo photo"
+    alt: "Başar Keklik"
 ---
 Başar Keklik performs at Holly Stone Performance Hall in Kaleiçi.
 

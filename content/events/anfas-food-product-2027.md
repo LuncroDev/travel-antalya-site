@@ -29,19 +29,19 @@ photos_official:
     source: "https://www.haberler.com/ekonomi/anfas-foodproduct-2026-gida-ve-icecek-sektorunun-bulusma-noktasi-19435787-haberi/"
     label: "Photo from a previous edition"
     caption: "Photo from a previous edition"
-    alt: "ANFAŞ Food Product 2027 — Photo from a previous edition"
+    alt: "ANFAŞ Food Product 2027"
   - src: "/images/uploads/venue-anfas-food-product-2027-g02.webp"
     credit: "gimatyonetim.com.tr"
     source: "https://www.gimatyonetim.com.tr/29166/2026-anfas-gida-fuari---antalya"
     label: "Photo from a previous edition"
     caption: "Photo from a previous edition"
-    alt: "ANFAŞ Food Product 2027 — Photo from a previous edition"
+    alt: "ANFAŞ Food Product 2027"
   - src: "/images/uploads/venue-anfas-food-product-2027-g03.webp"
     credit: "anfasfoodproduct.com"
     source: "https://anfasfoodproduct.com/en"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "ANFAŞ Food Product 2027 — Event announcement image"
+    alt: "ANFAŞ Food Product 2027"
 ---
 Food, beverage and hospitality suppliers meet industry buyers at this professional trade fair in Aksu.
 

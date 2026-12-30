@@ -21,13 +21,13 @@ photos_official:
     source: "https://biletinial.com/tr-tr/muzik/madrigal-konseri"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Madrigal Konseri — Archive photo of the performer"
+    alt: "Madrigal Konseri"
   - src: "/images/uploads/venue-madrigal-konseri-2026-12-04-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/madrigal-konseri"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Madrigal Konseri — Artist promo photo"
+    alt: "Madrigal Konseri"
 ---
 Madrigal performs at The Bar in Antalya's old town.
 

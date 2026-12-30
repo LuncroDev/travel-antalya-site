@@ -23,7 +23,7 @@ photos_official:
     source: "https://iticket.com.tr/etkinlikler/tiyatro/antalya/rumba-tiyatro-oyunu-12-aralik-antalya-bilet"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Rumba (Румба) — Event announcement image"
+    alt: "Rumba (Румба)"
 ---
 **Rumba** (*Румба*) is a Russian-language drama staged by the **Otrazheniya** ("Reflections") theatre company, listed in Turkish as Yansımalar, at **Kemer Belediyesi Kültür Salonu** on **Saturday 12 December 2026 at 19:00**. It is played in Russian with Turkish subtitles.
 

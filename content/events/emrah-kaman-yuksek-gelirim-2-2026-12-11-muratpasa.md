@@ -21,13 +21,13 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/emrah-kaman-yuksek-gelirim-2"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Emrah Kaman Yüksek Gelirim 2 — Artist promo photo"
+    alt: "Emrah Kaman Yüksek Gelirim 2"
   - src: "/images/uploads/venue-emrah-kaman-yuksek-gelirim-2-2026-12-11-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/emrah-kaman-yuksek-gelirim-2"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Emrah Kaman Yüksek Gelirim 2 — Event announcement image"
+    alt: "Emrah Kaman Yüksek Gelirim 2"
 ---
 Emrah Kaman shares comic observations about everyday life and relationships.
 

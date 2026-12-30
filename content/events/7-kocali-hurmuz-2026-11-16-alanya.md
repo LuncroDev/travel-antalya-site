@@ -29,7 +29,7 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/7-kocali-hurmuz-oyunu"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "7 Kocalı Hürmüz — Event announcement image"
+    alt: "7 Kocalı Hürmüz"
 ---
 A traditional Turkish musical comedy follows Hürmüz and her complicated marriages.
 

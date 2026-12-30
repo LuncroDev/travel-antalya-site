@@ -49,7 +49,7 @@ A sign at the site gave 24 December 2026 as the end date for this phase. On 25 D
 
 ## What it held
 
-The museum was the best place on the coast to see what came out of the ground around Antalya. Its stars included the Weary Herakles statue and the Herakles Sarcophagus, the marble figures from [Perge](/things-to-do/perge-ancient-city/), a hall of Roman emperors, and finds from [Karain Cave](/things-to-do/karain-cave/). The photo above shows Roman statues in one of its galleries before the closure.
+The museum was the best place on the coast to see what came out of the ground around Antalya. Its stars included the Weary Herakles statue and the Herakles Sarcophagus, the marble figures from [Perge](/things-to-do/perge-ancient-city/), a hall of Roman emperors, and finds from [Karain Cave](/things-to-do/karain-cave/).
 
 ## What to see instead
 

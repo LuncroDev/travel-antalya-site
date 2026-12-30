@@ -9,7 +9,6 @@ seo_description: "Lara public beaches: five cliff platforms 5–7 km from the ce
 excerpt: "Lara public beaches: Muratpaşa's cliff platforms, the sandy Blue Flag sections and Aksu's new Kundu beaches, with hours, access and winter notes."
 photo_id: "commons-antalya-lara"
 photo_exact: false
-photo_label: "Sunset over the Beydağları from the Lara cliffs · area photo, not one of the beaches below"
 featured: false
 last_checked: "2026-11-18"
 source_url: "https://www.antalya.bel.tr/en/plajlar-ve-koylar"

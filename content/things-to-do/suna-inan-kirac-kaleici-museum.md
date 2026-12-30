@@ -34,5 +34,3 @@ This is a different stop from [Antalya Museum](/things-to-do/antalya-museum/). C
 The official address is Barbaros Mahallesi, Kocatepe Sokak No. 25, Kaleiçi, Muratpaşa, Antalya. Use the museum's full name when searching a map to avoid confusing it with Antalya's other museums.
 
 Current opening hours, entry charges and step-free arrangements were not confirmed for this guide. Check with the museum before making a dedicated journey, particularly if you need accessible entry or are visiting on a public holiday. Treat online prices from older travel articles as historical until confirmed.
-
-The photograph shows a real reconstructed interior at Kaleiçi Museum. It is an archive image, not a promise that every display remains arranged exactly as photographed.

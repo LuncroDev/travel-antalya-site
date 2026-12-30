@@ -21,19 +21,19 @@ photos_official:
     source: "https://www.bizimizmir.net/sumru-yavrucuk-tan-muhtesem-performans-48286"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "Shirley Valentine — Photo from another performance of this production"
+    alt: "Shirley Valentine"
   - src: "/images/uploads/venue-shirley-valentine-2026-12-14-muratpasa-g02.webp"
     credit: "gazetekadikoy.com.tr"
     source: "https://www.gazetekadikoy.com.tr/kultur-sanat/ve-kadin-sahnede"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "Shirley Valentine — Photo from another performance of this production"
+    alt: "Shirley Valentine"
   - src: "/images/uploads/venue-shirley-valentine-2026-12-14-muratpasa-g03.webp"
     credit: "gazetekadikoy.com.tr"
     source: "https://www.gazetekadikoy.com.tr/kultur-sanat/her-evde-bir-shirley-var"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "Shirley Valentine — Photo from another performance of this production"
+    alt: "Shirley Valentine"
 ---
 Sumru Yavrucuk performs a one-woman comedy about rediscovering life beyond daily routine.
 

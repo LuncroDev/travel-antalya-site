@@ -21,13 +21,13 @@ photos_official:
     source: "https://artafricamagazine.org/lines-of-survival-imagining-tomorrow/"
     label: "Photo of a work from the same exhibition"
     caption: "Photo of a work from the same exhibition"
-    alt: "Hayatta Kalma Çizgileri Exhibition — Photo of a work from the same exhibition"
+    alt: "Hayatta Kalma Çizgileri Exhibition"
   - src: "/images/uploads/venue-hayatta-kalma-cizgileri-2026-g02.webp"
     credit: "jollin.com.tr"
     source: "https://jollin.com.tr/etkinlik/hayatta-kalma-cizgileri-yasamak-uyum-saglamak-dcn8r7/"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Hayatta Kalma Çizgileri Exhibition — Event announcement image"
+    alt: "Hayatta Kalma Çizgileri Exhibition"
 ---
 **Hayatta Kalma Çizgileri: Yaşamak, Uyum Sağlamak, Yarını Hayal Etmek** brings together work by African artists in an exhibition presented in collaboration with Africa Soft Power. The first stop was at Bülent Ecevit Kültür Merkezi. This listing is for the second stop, at the **Antalya Metropolitan Municipality service building foyer from 16 to 27 November 2026**.
 

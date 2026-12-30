@@ -21,13 +21,13 @@ photos_official:
     source: "https://www.vijesti.me/sport/rukomet/677318/podrska-za-djinu-i-2-poluvrijeme-kao-najava-velikih-stvari"
     label: "Archive match photo"
     caption: "Archive match photo"
-    alt: "Women's EHF EURO 2026 – Day 2 — Archive match photo"
+    alt: "Women's EHF EURO 2026 – Day 2"
   - src: "/images/uploads/venue-womens-ehf-euro-2026-day-2-g02.webp"
     credit: "biletix.com"
     source: "https://www.biletix.com/etkinlik/5FIT2/TURKIYE/tr/kadinlar-avrupa-hentbol-sampiyonasi-2026-2-gun-05-12-2026-antalya"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Women's EHF EURO 2026 – Day 2 — Event announcement image"
+    alt: "Women's EHF EURO 2026 – Day 2"
 ---
 Day 2 of the Women's EHF EURO 2026 Group C programme at Antalya Sports Hall, with Türkiye, Denmark, Spain and Greece in the group.
 

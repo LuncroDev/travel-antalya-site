@@ -26,19 +26,19 @@ photos_official:
     source: "https://www.flickr.com/photos/unfccc/55647307714/in/album-72177720336858632"
     label: "Photo from this event"
     caption: "Photo from this event"
-    alt: "COP31 Antalya — Photo from this event"
+    alt: "COP31 Antalya"
   - src: "/images/uploads/venue-cop31-antalya-g02.webp"
     credit: "UN Climate Change"
     source: "https://www.flickr.com/photos/unfccc/55642297028/in/album-72177720336959699"
     label: "Photo from this event"
     caption: "Photo from this event"
-    alt: "COP31 Antalya — Photo from this event"
+    alt: "COP31 Antalya"
   - src: "/images/uploads/venue-cop31-antalya-g03.webp"
     credit: "COP31 Türkiye • Fotoğraf künyesi kaynak sayfasında"
     source: "https://www.flickr.com/photos/cop31turkiye/55646347334/"
     label: "Photo from this event"
     caption: "Photo from this event"
-    alt: "COP31 Antalya — Photo from this event"
+    alt: "COP31 Antalya"
 ---
 COP31 is scheduled in Antalya from 9 to 20 November 2026. This is a major international conference, not an open-admission visitor attraction. Consult UNFCCC participant information for accreditation and access rules.
 

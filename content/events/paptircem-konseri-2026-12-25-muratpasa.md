@@ -27,13 +27,13 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/paptircem-konseri"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Paptircem Konseri — Artist promo photo"
+    alt: "Paptircem Konseri"
   - src: "/images/uploads/venue-paptircem-konseri-2026-12-25-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/paptircem-konseri"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Paptircem Konseri — Artist promo photo"
+    alt: "Paptircem Konseri"
 ---
 Singer, songwriter and producer Sena Gül, known as Paptircem, performs at Holly Stone Antalya.
 

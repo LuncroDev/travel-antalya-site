@@ -26,7 +26,7 @@ Water storage and flood risk are linked. Water released from snow and ice helps 
 
 This session has ended. For the wider conference and its public programme, see [COP31 in Antalya](/events/cop31-antalya/).
 
-Source: [Asian Development Bank’s transcript of the 12 November Mountain Agenda session](https://www.adb.org/news/speeches/high-level-event-advancing-mountain-agenda-masato-kanda). Photo credit and reuse terms accompany the image.
+Source: [Asian Development Bank’s transcript of the 12 November Mountain Agenda session](https://www.adb.org/news/speeches/high-level-event-advancing-mountain-agenda-masato-kanda).
 
 
 For other subjects discussed in the city, see [COP31 city events](/events/cop31-city-events-2026/) and the [Tourism and Cultural Heritage Day listing](/events/cop31-tourism-cultural-heritage-day-2026/).

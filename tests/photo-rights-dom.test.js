@@ -2,9 +2,9 @@
 const test=require('node:test'), assert=require('node:assert/strict'), fs=require('node:fs');
 const {JSDOM}=require('jsdom');
 const matter=require('gray-matter');
-const {photoGalleryFor,cardPhoto,matchedVenuePhotos,matchedVenuePhoto,opt}=require('../lib/ui');
+const {photoGalleryFor,cardPhoto,matchedVenuePhotos,matchedVenuePhoto,photoCaption,opt}=require('../lib/ui');
 const pending=require('../docs/import/official-photo-pending.json').venues;
-test('all remediated heroes use the documented replacement and clear captions',()=>{
+test('all remediated heroes use the documented replacement and say only what they show',()=>{
   for(const key of Object.keys(pending)) {
     const data=matter(fs.readFileSync(pending[key].source_file,'utf8')).data;
     const expected=(key.startsWith('restaurants/') ? matchedVenuePhotos(data) : photoGalleryFor(data)).slice(0,3);
@@ -15,9 +15,9 @@ test('all remediated heroes use the documented replacement and clear captions',(
       const f=figures[i], p=expected[i], img=f.querySelector('img');
       assert.equal(img.getAttribute('src'),opt(p.src,i===0?1280:640),key);
       // Credits and licences are published on /photography/, not under each photo.
-      if(p.contextual)assert.ok(f.querySelector('figcaption').textContent.startsWith('Area photo · '),key);
+      assert.equal(!!p.contextual,false,key);
+      assert.equal(f.querySelector('figcaption')?.textContent||'',photoCaption(p),key);
       if(p.preserve_framing){assert.equal(img.style.objectFit,'contain',key);assert.equal(img.style.transform,'none',key);}
-      if(p.archive_warning||p.usage_note)assert.ok(f.textContent.includes(p.archive_warning||p.usage_note),key);
       assert.equal(f.querySelectorAll('a[href=""]').length,0,key);
     }
     doc.defaultView.close();
@@ -34,7 +34,7 @@ test('no pending official photo is embedded anywhere in the generated site',()=>
     assert.ok(!html.includes('Official website</a>'),file);
   }
 });
-test('venue cards keep explicit area labels and property framing',()=>{
+test('venue cards show the venue itself or a drawn panel, and keep property framing',()=>{
   for(const kind of ['hotels','restaurants','golf']) {
     const doc=new JSDOM(fs.readFileSync('_site/'+kind+'/index.html','utf8')).window.document;
     for(const card of doc.querySelectorAll('[data-hotel], [data-venue]')) {
@@ -43,10 +43,9 @@ test('venue cards keep explicit area labels and property framing',()=>{
       if(kind==='restaurants') {
         assert.equal(card.querySelector('.card-media a').getAttribute('href'),card.querySelector('h3 a').getAttribute('href'),slug);
         assert.equal(card.querySelector('img')?.getAttribute('src') || null,p ? opt(p.src) : null,slug);
-        if (!p) continue;
-        assert.equal(!!p.contextual,false,slug);
       }
-      if(p.contextual){assert.ok(card.querySelector('.card-area').textContent.includes(p.caption),slug);assert.match(card.querySelector('.card-area').textContent,/not the venue/);}
+      if (!p) { assert.equal(card.querySelector('.card-media img, .row-card-media img'),null,slug); continue; }
+      assert.equal(!!p.contextual,false,slug);
       if(p.preserve_framing){assert.equal(card.querySelector('img').style.objectFit,'contain',slug);assert.equal(card.querySelector('img').style.transform,'none',slug);}
     }
     doc.defaultView.close();
@@ -70,8 +69,7 @@ test('event cards show a documented topic match or no image, never a generic fal
     const exact = eventPhoto(d);
     assert.equal(card.querySelector('.card-media a').getAttribute('href'), href);
     assert.equal(card.querySelector('.card-media img')?.getAttribute('src') || null, exact ? opt(exact.src) : null, href);
-    // No label on the photo. The drawn cover is always there, for events without a photo and for photos that fail to load.
-    assert.equal(card.querySelector('.card-area'), null, href);
+    // The drawn cover is always there, for events without a photo and for photos that fail to load.
     assert.ok(card.querySelector('.card-media .ev-cover b')?.textContent, href);
   }
   for (const [slug, hasPhoto] of [['cop31-city-events-2026', true], ['altin-gun-konseri-2026-11-18-muratpasa', true], ['efkan-sesen-2026-12-08-muratpasa', true]]) {

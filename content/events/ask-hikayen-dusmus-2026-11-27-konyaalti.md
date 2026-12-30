@@ -27,13 +27,13 @@ photos_official:
     source: "https://sahnedragos.com/oyun/ask-hikayen-dusmus"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "Aşk Hikayen Düşmüş — Photo from another performance of this production"
+    alt: "Aşk Hikayen Düşmüş"
   - src: "/images/uploads/venue-ask-hikayen-dusmus-2026-11-27-konyaalti-g02.webp"
     credit: "magazinci.com"
     source: "https://www.magazinci.com/icerikler/kultur-sanat/-rsquo--rsquo-ask-hikayen-dusmus-rsquo--rsquo-baba-sahne-rsquo-de_77144.html"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Aşk Hikayen Düşmüş — Artist promo photo"
+    alt: "Aşk Hikayen Düşmüş"
 ---
 A theatrical love story follows two soulmates who have never met.
 

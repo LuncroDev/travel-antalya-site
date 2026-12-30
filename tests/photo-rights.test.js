@@ -37,16 +37,15 @@ test('build rejects undocumented official selections', () => {
     assert.equal(validate(root,{approved:[valid()],excluded:[]}),1);
   } finally { fs.rmSync(root,{recursive:true,force:true}); }
 });
-test('every quarantined venue has documented replacements and correct area labels', () => {
+test('every quarantined venue has documented replacements, never a photo of another place', () => {
   const matter=require('gray-matter');const pending=require('../docs/import/official-photo-pending.json').venues;
   assert.equal(Object.keys(pending).length,117);assert.equal(registry().excluded.length,6);
   for (const key of Object.keys(pending)) {
     const data=matter(fs.readFileSync(pending[key].source_file,'utf8')).data;
     if (data.photos_official?.length) { assert.equal(officialPhotos(data).length,data.photos_official.length,key); continue; }
     const card=cardPhoto(data),gallery=photoGalleryFor(data);
-    assert.ok(card&&gallery.length>=1,key);
-    for (const p of [card,...gallery]) { assert.ok(p.author&&p.license&&p.source_url&&p.changes,p.id);assert.ok(fs.existsSync('.'+p.src),p.src);if(!p.contextual)assert.ok(p.property_slug===data.slug||(p.property_slugs||[]).includes(data.slug),p.id); }
-    if(card.contextual)assert.equal(card.areaLabel,card.caption,key);
+    if (!card) { assert.equal(gallery.length,0,key); continue; }
+    for (const p of [card,...gallery]) { assert.ok(p.author&&p.license&&p.source_url&&p.changes,p.id);assert.ok(fs.existsSync('.'+p.src),p.src);assert.equal(!!p.contextual,false,key);assert.ok(p.property_slug===data.slug||(p.property_slugs||[]).includes(data.slug),p.id); }
   }
 });
 test('candidate importer cannot restore pending or excluded photos', () => {

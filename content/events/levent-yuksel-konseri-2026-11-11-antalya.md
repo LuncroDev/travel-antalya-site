@@ -22,13 +22,13 @@ photos_official:
     source: "https://www.antalyagundem.com.tr/levent-yuksel-antalyayi-costurmaya-geliyor-konser-ne-zaman-ve-nerede-gerceklesecek"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Levent Yüksel Konseri — Archive photo of the performer"
+    alt: "Levent Yüksel Konseri"
   - src: "/images/uploads/venue-levent-yuksel-konseri-2026-11-11-antalya-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/-levent-yuksel-konseri"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Levent Yüksel Konseri — Artist promo photo"
+    alt: "Levent Yüksel Konseri"
 ---
 Levent Yüksel performs a seated outdoor concert at Antalya Açıkhava.
 

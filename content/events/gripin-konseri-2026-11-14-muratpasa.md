@@ -21,13 +21,13 @@ photos_official:
     source: "https://www.radyod.com/fotogaleri/foto-galeriler/grup-gripinden-yeni-single-mesaji"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Gripin Konseri — Archive photo of the performer"
+    alt: "Gripin Konseri"
   - src: "/images/uploads/venue-gripin-konseri-2026-11-14-muratpasa-g02.webp"
     credit: "haberturk.com"
     source: "https://www.haberturk.com/rock-muzigin-en-basarili-gruplarindan-gripin-dun-gece-istanbullu-muzikseverlerle-bulustu-3838246-magazin"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Gripin Konseri — Archive photo of the performer"
+    alt: "Gripin Konseri"
 ---
 Gripin brings its Turkish rock songs to a standing concert at The Bar in Kaleiçi.
 

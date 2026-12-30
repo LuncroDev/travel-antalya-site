@@ -21,19 +21,19 @@ photos_official:
     source: "https://www.dergy.com/gokhan-turkmenin-12-kasim-konser-biletleri-tukendi/"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Gökhan Türkmen — Archive photo of the performer"
+    alt: "Gökhan Türkmen"
   - src: "/images/uploads/venue-gokhan-turkmen-2027-01-20-muratpasa-g02.webp"
     credit: "dergy.com"
     source: "https://www.dergy.com/gokhan-turkmen-aralik-ayinda-konserlerine-devam-ediyor/"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Gökhan Türkmen — Archive photo of the performer"
+    alt: "Gökhan Türkmen"
   - src: "/images/uploads/venue-gokhan-turkmen-2027-01-20-muratpasa-g03.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/gokhan-turkmen-konseri"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Gökhan Türkmen — Artist promo photo"
+    alt: "Gökhan Türkmen"
 ---
 Singer Gökhan Türkmen performs a standing concert at The Bar in Kaleiçi.
 

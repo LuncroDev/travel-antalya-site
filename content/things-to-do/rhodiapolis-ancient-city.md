@@ -32,7 +32,7 @@ Opramoas lived in the reign of Antoninus Pius (AD 138–161). The directorate sa
 - **The theatre.** Small and Greek in plan, facing south, with room for about **1,500** people according to the city card. The orchestra is 10.52 m across, and only the ground floor of the stage building survives, with five doors.
 - **The Opramoas monument.** Behind the stage building, south-west of the theatre. Its walls carry **64 documents**: 12 imperial letters, 19 letters from Roman procurators and 33 decisions of the Lycian League. The city card calls it possibly the longest inscription in Lycia, perhaps in Anatolia.
 - **The agora and baths.** An agora with a stoa along its covered west side, and at the eastern edge a Roman bath of 998 m², more than half of it an exercise yard.
-- **Temples and churches.** The university lists a Temple of Athena Pollias, a Hadrianeum, an Asklepieion and a church; the photo above shows the ruins with the plain behind them.
+- **Temples and churches.** The university lists a Temple of Athena Pollias, a Hadrianeum, an Asklepieion and a church.
 - **Tombs.** Necropoleis lie to the east, south-east and north, mostly Roman sarcophagi.
 
 ## Excavations

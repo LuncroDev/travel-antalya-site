@@ -1,7 +1,7 @@
 {# Body of one health guide in every language. Needs hp (the guide), H (all texts) and T (H.ui). #}
 {% from 'ui.njk' import icon, pic, pageHero, card %}
 {% from 'health-kit.njk' import healthNav, faqList, sourceList, asideNote %}
-{% set heroPhoto = editorialPhotos | photoById(hp.photo) | localPhoto(T.photos) %}{{ pageHero(heroPhoto, '', hp.h1 or hp.title, hp.sub, [{label: T.crumb, href: T.base}, {label: hp.nav}], T.home) }}{% if heroPhoto.label %}<p class="container hl-example">{{ icon('camera') }}{{ heroPhoto.label }}</p>{% endif %}
+{% set heroPhoto = editorialPhotos | photoById(hp.photo) | localPhoto(T.photos) %}{{ pageHero(heroPhoto, '', hp.h1 or hp.title, hp.sub, [{label: T.crumb, href: T.base}, {label: hp.nav}], T.home) }}
 {{ healthNav(T, H.pages, hp.slug) }}
 <div class="container hl-top">
   <p class="hl-lead">{{ hp.lead }}</p>
@@ -11,7 +11,7 @@
 {% for b in hp.blocks %}
 {% if b.type == 'split' %}{% set ph = editorialPhotos | photoById(b.photo) | localPhoto(T.photos) %}
 <section class="section-tight"><div class="container"><div class="split{% if loop.index is odd %} reverse{% endif %} split-navy">
-  <div class="split-media">{{ pic(ph.src, ph.alt, '(max-width: 860px) 100vw, 55vw', false, ph.width, ph.height) }}{% if ph.label %}<span class="card-area">{{ icon('camera') }} {{ ph.label }}</span>{% endif %}</div>
+  <div class="split-media">{{ pic(ph.src, ph.alt, '(max-width: 860px) 100vw, 55vw', false, ph.width, ph.height) }}</div>
   <div class="split-copy"><h2>{{ b.title }}</h2>{{ b.html | safe }}<div class="button-row"><a class="btn btn-light" href="{{ b.href }}">{{ b.link }}</a></div></div>
 </div></div></section>
 {% else %}

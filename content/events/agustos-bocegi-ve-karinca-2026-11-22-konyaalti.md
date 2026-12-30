@@ -27,7 +27,7 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/agustos-bocegi-ve-karinca"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Ağustos Böceği ve Karınca — Event announcement image"
+    alt: "Ağustos Böceği ve Karınca"
 ---
 A musical children's play explores work and sharing through the grasshopper and ant fable.
 

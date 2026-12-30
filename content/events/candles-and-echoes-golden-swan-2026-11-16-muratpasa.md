@@ -27,7 +27,7 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/candles-and-echoes-golden-swan"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Candles and Echoes: Golden Swan — Event announcement image"
+    alt: "Candles and Echoes: Golden Swan"
 ---
 Live chamber musicians and ballet dancers share the stage in a candlelit performance.
 

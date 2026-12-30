@@ -41,5 +41,3 @@ Take water, suitable walking shoes and a layer for changing conditions. Carry wh
 Our [Köprülü Canyon guide](/things-to-do/koprulu-canyon/) helps place the site within the wider area. A canyon activity and a ruin visit can compete for daylight: choose a relaxed itinerary rather than squeezing an unconfirmed transfer between bookings.
 
 For a different theatre experience closer to the coastal touring circuit, compare [Aspendos](/things-to-do/aspendos-theatre/). The [Manavgat district guide](/destinations/manavgat/) gives the broader coastal context.
-
-The cover is an actual photograph of Selge’s theatre taken by Dosseman in December 2013. It is labelled as an archive image, not a claim about current route conditions.

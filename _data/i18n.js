@@ -80,7 +80,6 @@ module.exports = {
     whereToEat: 'Restaurants (Englisch)',
     keepExploring: 'Weiter entdecken',
     seeAll: 'Alle ansehen',
-    areaPhoto: 'Foto der Umgebung',
     topPick: 'Top-Tipp'
   },
   ru: {
@@ -159,7 +158,6 @@ module.exports = {
     whereToEat: 'Рестораны (на английском)',
     keepExploring: 'Что ещё посмотреть',
     seeAll: 'Смотреть все',
-    areaPhoto: 'Фото окрестностей',
     topPick: 'Выбор редакции'
   }
 };

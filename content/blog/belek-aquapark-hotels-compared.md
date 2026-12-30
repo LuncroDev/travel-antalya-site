@@ -76,7 +76,7 @@ Sirene's [beach and pools page](https://www.sirene.com.tr/en/our-hotels/sirene-b
 
 [Limak Atlantis](https://www.limakhotels.com/limak-atlantis-activities) has five pools, four slides and one indoor pool over 4,500 m², on a two-level layout, plus a Mini Club pool. Limak's FAQ says the indoor pool is there for guests outside the summer months.
 
-[Limak Arcadia](https://www.limakhotels.com/limak-arcadia-activities) lists five pools and four slides, three large and one mini. Its semi-Olympic pool and Pamukkale-style travertine pool open in summer, and the children's pool has child-sized sinks and toilets nearby. Our archive photo shows Arcadia's pool, a slide and the white cascade in May 2015; today's layout may differ.
+[Limak Arcadia](https://www.limakhotels.com/limak-arcadia-activities) lists five pools and four slides, three large and one mini. Its semi-Olympic pool and Pamukkale-style travertine pool open in summer, and the children's pool has child-sized sinks and toilets nearby.
 
 ### Xanadu Resort: slides with set hours
 

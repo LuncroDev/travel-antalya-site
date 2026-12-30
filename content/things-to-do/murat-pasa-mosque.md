@@ -53,4 +53,4 @@ Murat Paşa Mosque is on **Milli Egemenlik Caddesi**, in Kızılsaray, north of 
 
 ## Good to know
 
-The dates in the sources differ slightly. The inscription and the endowment deed give 1570–71 and 1574; some websites give other years, such as 1558. We follow the inscription, as the TDV encyclopaedia and AKMED do. The photo on this page is a Commons picture from June 2007, credited in the photo notes.
+The dates in the sources differ slightly. The inscription and the endowment deed give 1570–71 and 1574; some websites give other years, such as 1558. We follow the inscription, as the TDV encyclopaedia and AKMED do.

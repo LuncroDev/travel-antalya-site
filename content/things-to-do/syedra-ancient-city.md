@@ -24,7 +24,7 @@ The official address is Seki Mahallesi, Asar Mevkii, Alanya. Use the archaeologi
 
 The [Ministry of Culture and Tourism’s site profile](https://turkishmuseums.com/museum/detail/1973-antalya-syedra-archeological-site/1973/4) identifies a colonnaded street, temple, acropolis church and spring cave among the structures investigated here. The remains are spread across the site; follow the marked visitor route rather than treating every visible ruin as an accessible path.
 
-The setting is part of the appeal. The photograph above shows the acropolis in December 2023, before the latest visitor-centre arrangements. It is an actual Syedra archive image, not a picture of present-day facilities.
+The setting is part of the appeal.
 
 ## Tickets: do not rely on old “free entry” listings
 

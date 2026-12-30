@@ -35,4 +35,4 @@ Current opening hours, ticket prices and access restrictions were not verified f
 
 Wear footwear suitable for sightseeing and leave enough time to return without rushing. Avoid treating the historic waterfront as an unrestricted swimming or climbing area: follow the signs and staff directions on the day.
 
-The photograph is a real 2024 view from the Red Tower. The five shipyard bays appear on the left beneath the fortifications; it is an overview of the site, not a photograph of today's visitor arrangements.
+From the Red Tower you see the whole site at once: the five shipyard bays stand at the water's edge, below the fortifications.

@@ -27,13 +27,13 @@ photos_official:
     source: "https://www.haberler.com/gokhan-ozen/"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Gökhan Özen - Live In Concert — Archive photo of the performer"
+    alt: "Gökhan Özen - Live In Concert"
   - src: "/images/uploads/venue-gokhan-ozen-live-in-concert-2026-11-14-muratpasa-g02.webp"
     credit: "radyod.com"
     source: "https://www.radyod.com/fotogaleri/haberler/gokhan-ozen-7-yil-aradan-sonra-ilk-konserini-verdi"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Gökhan Özen - Live In Concert — Archive photo of the performer"
+    alt: "Gökhan Özen - Live In Concert"
 ---
 Gökhan Özen performs a seated concert at Antalya's AKM Aspendos Hall.
 

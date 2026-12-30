@@ -29,13 +29,13 @@ photos_official:
     source: "https://halktv.com.tr/turkiye/prime-orchestra-turkiyeye-geliyor-10-sehirde-konser-verecek-968955h"
     label: "Photo from a previous edition"
     caption: "Photo from a previous edition"
-    alt: "Rock Sympho Show 2027 — Photo from a previous edition"
+    alt: "Rock Sympho Show 2027"
   - src: "/images/uploads/venue-rock-sympho-show-2027-02-02-kepez-g02.webp"
     credit: "haberler.com"
     source: "https://www.haberler.com/guncel/prime-orchestra-antalya-da-savas-magdurlarina-destek-konseri-verdi-19080037-haberi/"
     label: "Photo from a previous edition"
     caption: "Photo from a previous edition"
-    alt: "Rock Sympho Show 2027 — Photo from a previous edition"
+    alt: "Rock Sympho Show 2027"
 ---
 Prime Orchestra's **Rock Sympho Show** now plays Antalya on **Wednesday 3 February 2027 at 20:00**, in the **Aspendos Hall of the Atatürk Cultural Centre (AKM)** in [Muratpaşa](/destinations/muratpasa/). That is a change: when we first listed it in November, the show was set for Tuesday 2 February at Mimar Sinan Kongre Merkezi in Kepez. We read Biletinial's event page on 29 December 2026. Antalya opens a short Türkiye tour, followed by Ankara on 4 February, Bursa on 6 February and İzmir on 7 February.
 

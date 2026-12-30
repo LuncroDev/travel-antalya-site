@@ -12,6 +12,21 @@ seo_description: "Göynük Canyon (Göynük Kanyonu) near Kemer: a 4.5 km nation
 source_url: "https://gocanyons.goturkiye.com/canyons-mediterranean"
 source_urls: ["https://gocanyons.goturkiye.com/canyons-mediterranean","https://goturkiye.com/blog/kemer","https://bolge6.tarimorman.gov.tr/Menu/17/Milli-Parklar","https://www.kemer.bel.tr/tr/haberler/19-likya-yolu-yuruyusune-dogru.html","https://www.antalya.bel.tr/en/plajlar-ve-koylar","https://en.wikipedia.org/wiki/G%C3%B6yn%C3%BCk_Canyon"]
 last_checked: "2026-12-06"
+photos_official:
+  - src: "/images/uploads/venue-goynuk-canyon-cc-1.jpg"
+    alt: "Turquoise river pools between green, wooded slopes in Göynük Canyon"
+    caption: "River pools in Göynük Canyon"
+    credit: "Tanya Dedyukhina / Wikimedia Commons"
+    source: "https://commons.wikimedia.org/wiki/File:G%C3%B6yn%C3%BCk_Kanyon_-_panoramio_(31).jpg"
+    license: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0/deed.en"
+  - src: "/images/uploads/venue-goynuk-canyon-cc-2.jpg"
+    alt: "Steep grey and ochre rock walls of Göynük Canyon under a blue sky"
+    caption: "The rock walls of Göynük Canyon"
+    credit: "Tanya Dedyukhina / Wikimedia Commons"
+    source: "https://commons.wikimedia.org/wiki/File:G%C3%B6yn%C3%BCk_Kanyon_-_panoramio_(14).jpg"
+    license: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0/deed.en"
 ---
 **Göynük Canyon** (Göynük Kanyonu) is a forested gorge in the mountains behind Göynük, a beach resort town just north of Kemer. A stream has cut it through limestone, leaving cold pools, small waterfalls and narrow rock walls. GoTürkiye, the Turkish tourism ministry's site, calls it one of Antalya's most beautiful natural sights. It is the kind of place to go for a morning walk and a swim rather than for a sight to tick off. We checked the official pages listed below on 6 December 2026.
 

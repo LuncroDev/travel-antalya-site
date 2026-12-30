@@ -21,13 +21,13 @@ photos_official:
     source: "https://www.sinematiyatro.com/tiyatrolar/bu-hikaye-senden-uzun-osman"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Bu Hikaye Senden Uzun Osman — Artist promo photo"
+    alt: "Bu Hikaye Senden Uzun Osman"
   - src: "/images/uploads/venue-bu-hikaye-senden-uzun-osman-2026-12-10-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/bu-hikaye-senden-uzun-osman"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Bu Hikaye Senden Uzun Osman — Event announcement image"
+    alt: "Bu Hikaye Senden Uzun Osman"
 ---
 Şenay Gürler portrays a woman whose letters after a breakup become a journey of self-discovery.
 

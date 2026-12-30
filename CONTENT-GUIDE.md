@@ -112,8 +112,15 @@ German and Russian, distances in Russian (`_data/infoPages.js`). Do not write th
    photos the owner supplied). Add each to `_data/editorialPhotos.json` with author, licence, licence URL,
    source URL, caption, `kind` (`property` or `destination`), `district_slug`, and for properties
    `property_slug`. Save the file under `images/editorial/` and run `python3 scripts/optimize-images.py`.
-   If image downloads are blocked, add no photo — the site automatically shows a labelled area photo.
-7. **Never** label a district photo as the venue. Never use AI-generated images as real places.
+7. **No text about photos, on any page (owner's rule, 30 December 2026).** Never write "example photo", "area photo", "archive
+   photo", "stock photo", "illustrative", "not the venue", "the photo above shows", or a photographer's name: not on a picture, not
+   under it, not in an alt text, not in the article. A caption says what the picture shows in a few words, with the year if the
+   photo is old: `The main pool, 2015`. Photographer, source and licence appear only on `/photography/`, which fills itself.
+   `npm run validate` fails when such a text comes back.
+8. **The right photo or none.** A hotel, golf club or sight needs a photo of the place itself; without one, do not add the entry
+   yet (a test checks this). A restaurant without a photo gets a drawn panel by itself. Never use a district photo, another
+   place's photo or an AI-generated image for a place. If image downloads are blocked, queue the address in
+   `docs/import/selfhost.json`: GitHub fetches it after the push.
 
 ## 3. Front matter templates
 
@@ -155,8 +162,8 @@ Sports, Culture, Nightlife, Conferences, Ballet & music. Body 200–350 words.
 An event without a photo of its own gets a drawn cover by itself: the event's name on a coloured ground with a drawing that
 fits the category (`lib/event-covers.js`, drawings in `images/covers/event-art.svg`). So do not add a venue, stock or AI photo
 to fill the space. The same cover appears when a photo fails to load. Keep `title` short and put a translation in brackets at
-the end, `Dantel (Lace)`: the cover shows it as a second line. Photo labels (`label`) are not printed on the photos; they show
-on the event's own page under *About the photo*, with the photographer and licence.
+the end, `Dantel (Lace)`: the cover shows it as a second line. The `label` of a photo in `photos_official` only decides which
+one comes first; it is never printed.
 
 **Things to do**
 ```yaml
@@ -168,8 +175,8 @@ map_lat: 36.88
 map_lng: 30.70
 excerpt: "≤160 characters."
 district_slug: "muratpasa"
-photo_id: "editorial-photo-id"   # optional
-photo_exact: true                # false if the photo shows the area, not the place
+photo_id: "editorial-photo-id"   # a photo of the place itself, or use photos_official
+photo_exact: true
 featured: false
 ---
 ```
@@ -258,7 +265,7 @@ The wording for `/de/health/` and `/ru/health/` lives in `lib/health-i18n/de.js`
 - **Sources:** NHS, national regulators, surgeons' colleges, aviation authorities, Turkish law and ministry pages. Never a clinic's own marketing. Every number needs a source in that page's `sources`, opened on the date in `checked`. Where sources disagree, show the more careful figure and say so.
 - **Risks get the same space as benefits.** Never promise a result or say a place is safe, best or leading.
 - **Hospital list:** only places on the Antalya Health Directorate's lists. Alphabetical. `emergency24` is true only when the hospital's own site says so. `exact` is true only for a published marker; otherwise the pin is shown as approximate. Leave a pin out rather than guess.
-- **Photos:** real places in Antalya, or an example photo with a `label` such as "Example photo, not Antalya".
+- **Photos:** real places in Antalya, or a neutral scene without a name, logo or recognisable clinic. No text on or under them.
 
 ## Practical guides (`/airport-to-hotel/`, `/accessible-antalya/`, `/long-stay/`)
 

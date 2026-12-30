@@ -22,7 +22,7 @@ photos_official:
     source: "https://www.gazeteyenigun.com.tr/amp/haber/23324000/telefon-sinyalinden-yakalandi-kerimcan-durmaz-gozaltinda"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Kerimcan Durmaz — Archive photo of the performer"
+    alt: "Kerimcan Durmaz"
 ---
 ## Status uncertain: check before buying or travelling
 

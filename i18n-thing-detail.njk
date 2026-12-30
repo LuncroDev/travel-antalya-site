@@ -15,8 +15,7 @@ ogType: "website"
 {% set siblings = collections.thingsDe if t.lang == 'de' else collections.thingsRu %}
 <section class="page-hero">
   <div class="page-hero-media">
-    {{ pic(hero.src, hero.alt, '100vw', true, hero.width, hero.height) }}
-    {% if hero.contextual %}<span class="card-area" style="top:16px;bottom:auto;left:16px">{{ icon('camera') }} {{ L.areaPhoto }} · {{ hero.areaLabel }}</span>{% endif %}
+    {% if hero %}{{ pic(hero.src, hero.alt, '100vw', true, hero.width, hero.height) }}{% endif %}
     {{ credit(hero) }}
     {{ wave('var(--bg)') }}
   </div>

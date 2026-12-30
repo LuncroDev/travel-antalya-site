@@ -27,7 +27,7 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/ari-maya"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Arı Maya — Event announcement image"
+    alt: "Arı Maya"
 ---
 Maya's flower-growing plans lead to an encounter with a lost pirate.
 

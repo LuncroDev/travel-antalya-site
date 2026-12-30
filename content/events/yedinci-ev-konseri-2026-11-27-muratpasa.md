@@ -27,13 +27,13 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/yedinci-ev-konseri"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Yedinci Ev Konseri — Archive photo of the performer"
+    alt: "Yedinci Ev Konseri"
   - src: "/images/uploads/venue-yedinci-ev-konseri-2026-11-27-muratpasa-g02.webp"
     credit: "babylon.com.tr"
     source: "https://www.babylon.com.tr/en/event-detail/17-aralik-2025/yedinci-ev-akustik"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Yedinci Ev Konseri — Archive photo of the performer"
+    alt: "Yedinci Ev Konseri"
 ---
 Yedinci Ev brings its guitar-led live sound to Holly Stone Antalya.
 

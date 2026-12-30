@@ -24,13 +24,13 @@ photos_official:
     source: "https://www.bimhuis.nl/en/calendar/the-bad-plus-chris-potter-craig-taborn"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Chris Potter Trio — Archive photo of the performer"
+    alt: "Chris Potter Trio"
   - src: "/images/uploads/venue-chris-potter-trio-2026-11-27-muratpasa-g02.webp"
     credit: "biletix.com"
     source: "https://www.biletix.com/etkinlik/5BHM4/ANTALYA/en/music-chris-potter-trio-27-11-2026-antalya"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Chris Potter Trio — Event announcement image"
+    alt: "Chris Potter Trio"
 ---
 **Chris Potter Trio** plays **The 251 Soul**, the music stage inside the Akra Antalya hotel, on **Friday 27 and Saturday 28 November 2026**, starting at **21:00** each night.
 

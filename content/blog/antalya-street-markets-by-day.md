@@ -7,7 +7,6 @@ category: "Food"
 seo_title: "Antalya Street Markets by Day: 30 Weekly Pazars"
 seo_description: "Antalya street markets by day: all 30 weekly pazars on Muratpaşa's official list, which are covered, the streets they fill, markets near Lara and tips."
 excerpt: "Antalya street markets by day: all 30 weekly pazars on Muratpaşa Municipality's list, open-air and covered, with streets and tips for visitors."
-photo_id: "antalya-street-market-illustration"
 featured: false
 last_checked: "2026-11-22"
 source_url: "https://muratpasa-bld.gov.tr/pazar-yerleri"

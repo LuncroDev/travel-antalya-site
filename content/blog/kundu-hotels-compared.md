@@ -9,7 +9,6 @@ seo_description: "Nine Kundu hotels east of Lara compared: beaches and piers, up
 excerpt: "Kundu hotels compared: nine resorts east of Lara, with beaches, piers, slides, kids' clubs, airport distances and winter details from their own sites."
 photo_id: "commons-miracle-entrance-view-2023"
 photo_exact: false
-photo_label: "Area photo · Kundu seen from Miracle Resort Hotel in Lara, May 2023; not one of the hotels in this guide"
 featured: false
 last_checked: "2026-12-03"
 source_url: "https://www.swandorhotels.com/swandor-topkapi-palace/home"

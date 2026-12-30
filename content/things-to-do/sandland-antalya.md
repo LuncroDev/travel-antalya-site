@@ -6,15 +6,20 @@ map_lat: 36.848763
 map_lng: 30.81428
 excerpt: "Sandland, Lara: Antalya's open-air sand sculpture museum, open all year. What it is, opening hours, tickets, the night visit and how to get there."
 district_slug: "muratpasa"
-photo_id: "commons-antalya-lara"
-photo_exact: false
-photo_label: "Lara cliffs at sunset"
 featured: false
 seo_title: "Sandland Antalya: Sand Sculpture Museum in Lara"
 seo_description: "Sandland in Lara, Antalya: an open-air sand sculpture museum open all year. Opening hours, tickets, night visits, accessibility and getting there."
 source_url: "https://www.sandlandantalya.com/en/general-information-about-sandland/"
 source_urls: ["https://www.sandlandantalya.com/en/general-information-about-sandland/","https://www.sandlandantalya.com/en/visiting-hours/","https://www.sandlandantalya.com/en/sss-2/","https://www.sandlandantalya.com/en/exhibition/","https://www.sandlandantalya.com/en/contact/","https://www.sandlandantalya.com/en/home/","https://www.sandlandantalya.com/en/transfer-3/","https://www.sandlandantalya.com/en/space-observation/","https://www.mavibayrak.org.tr/turkiye/plaj.aspx?plaj_refno=1192","https://en.wikipedia.org/wiki/Sandland_(Antalya)"]
 last_checked: "2026-12-12"
+photos_official:
+  - src: "/images/uploads/venue-sandland-antalya-cc-1.jpg"
+    alt: "A large sand sculpture of a mermaid with other sculptures behind it at Sandland in Lara"
+    caption: "A sand mermaid at Sandland, 2015"
+    credit: "Dat doris / Wikimedia Commons"
+    source: "https://commons.wikimedia.org/wiki/File:Sandland,_Internationales_Sandskulpturenfestival_in_Lara,_Antalya.JPG"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
 ---
 **Sandland** is an open-air sand sculpture museum on the public stretch of [Lara Beach](/things-to-do/lara-beach/), east of central Antalya. Sculptors build a whole exhibition out of river sand and water, the museum keeps it standing for a year, then knocks it down and starts again with a new theme. It's an easy, low-key hour, and one of the few things in Lara that works as well in January as in July. We read Sandland's own pages on 12 December 2026.
 

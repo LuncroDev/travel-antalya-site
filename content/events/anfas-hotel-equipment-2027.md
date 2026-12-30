@@ -29,19 +29,19 @@ photos_official:
     source: "https://www.yenikemer.com/turizm/antalya-anfas-ta-iki-fuar-birden-acildi-1669"
     label: "Photo from a previous edition"
     caption: "Photo from a previous edition"
-    alt: "ANFAŞ Hotel Equipment 2027 — Photo from a previous edition"
+    alt: "ANFAŞ Hotel Equipment 2027"
   - src: "/images/uploads/venue-anfas-hotel-equipment-2027-g02.webp"
     credit: "turkey.redblueguide.com"
     source: "https://turkey.redblueguide.com/en/anfas-hotel-equipment-2026-36th-international-accommodation-and-hospitality-equipment-specialized-fair"
     label: "Photo from a previous edition"
     caption: "Photo from a previous edition"
-    alt: "ANFAŞ Hotel Equipment 2027 — Photo from a previous edition"
+    alt: "ANFAŞ Hotel Equipment 2027"
   - src: "/images/uploads/venue-anfas-hotel-equipment-2027-g03.webp"
     credit: "anfashotelequipment.com"
     source: "https://anfashotelequipment.com/en"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "ANFAŞ Hotel Equipment 2027 — Event announcement image"
+    alt: "ANFAŞ Hotel Equipment 2027"
 ---
 Hospitality equipment suppliers and industry buyers meet at this professional trade fair in Aksu.
 

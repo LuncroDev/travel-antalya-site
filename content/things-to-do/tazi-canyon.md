@@ -6,14 +6,27 @@ map_lat: 37.23656
 map_lng: 31.17568
 excerpt: "Tazı Canyon, Manavgat: the Valley of Wisdom gorge in Köprülü Canyon National Park. What you see, getting there, fees and staying safe at the edge."
 district_slug: "manavgat"
-photo_id: "sight-koprulu-canyon-2"
-photo_exact: false
 featured: false
 seo_title: "Tazı Canyon, Manavgat: Visiting the Valley of Wisdom"
 seo_description: "Tazı Canyon (Tazı Kanyonu) in Köprülü Canyon National Park: cliff heights, the viewing terrace, getting there from Manavgat, fees and safety tips."
 source_url: "https://goturkiye.com/blog/hidden-gems-in-turkiye"
 source_urls: ["https://goturkiye.com/blog/hidden-gems-in-turkiye","https://www.manavgat.bel.tr/guncel-haberler/tazi-kanyonu-manavgatlilarin","https://www.manavgat.bel.tr/sonuclanan-ihaleler/kiralama-ihalesi-tazi","https://www.manavgat.bel.tr/guncel-haberler/akdeniz-belediyeler-birligi-nden-manavgat-belediyesi-ne-anlamli-odul","https://www.ktb.gov.tr/EN-99777/antalya---koprulu-canyon-national-park.html","https://cnnturk.com/ekonomi/tazi-kanyonunda-zipline-tartismasi-1017744","https://cnnturk.com/seyahat/tazi-kanyonuna-sahip-cikalim-cagrisi-1635186","https://www.dailysabah.com/life/travel/hidden-gems-of-anatolia-tazi-canyon-antalyas-secret-natural-wonder","https://mapcarta.com/N1695962229"]
 last_checked: "2026-12-15"
+photos_official:
+  - src: "/images/uploads/venue-tazi-canyon-cc-1.jpg"
+    alt: "Sheer cliffs and the forested gorge of Tazı Canyon, seen from the rim"
+    caption: "Tazı Canyon from the rim"
+    credit: "Fatih Demir / Wikimedia Commons"
+    source: "https://commons.wikimedia.org/wiki/File:Taz%C4%B1_Kanyonu.jpg"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+  - src: "/images/uploads/venue-tazi-canyon-cc-2.jpg"
+    alt: "Wide view over the cliffs of Tazı Canyon from the viewpoint under a blue sky"
+    caption: "The viewpoint at Tazı Canyon, 2024"
+    credit: "TurtleIdiot / Wikimedia Commons"
+    source: "https://commons.wikimedia.org/wiki/File:Tazi_Canyon_viewpoint,_2024.jpg"
+    license: "CC0 1.0"
+    license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
 ---
 **Tazı Canyon** (*Tazı Kanyonu*) is a deep, narrow gorge cut by the Köprüçay river in the mountains above Manavgat. Its other name is the Valley of Wisdom (*Bilgelik Vadisi*). Most people come for one view: from the rim near the village of Gaziler, sheer rock walls drop to a thin line of emerald water far below. It's a long drive for a short walk. We read the sources for this page on 15 December 2026.
 

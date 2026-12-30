@@ -21,13 +21,13 @@ photos_official:
     source: "https://www.eventworld.co/emre-aydin-tickets/"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Emre Aydın Konseri — Archive photo of the performer"
+    alt: "Emre Aydın Konseri"
   - src: "/images/uploads/venue-emre-aydin-konseri-2026-12-12-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/emre-aydin-konseri"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Emre Aydın Konseri — Artist promo photo"
+    alt: "Emre Aydın Konseri"
 ---
 Alternative-rock singer Emre Aydın performs at The Bar in Kaleiçi.
 

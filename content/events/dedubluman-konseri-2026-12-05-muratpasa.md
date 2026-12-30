@@ -21,13 +21,13 @@ photos_official:
     source: "https://www.gazetekadikoy.com.tr/kultur-sanat/ismi-zor-dinlemesi-keyifli-grup-dedubluman"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Dedublüman Konseri — Archive photo of the performer"
+    alt: "Dedublüman Konseri"
   - src: "/images/uploads/venue-dedubluman-konseri-2026-12-05-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/dedubluman-konseri"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Dedublüman Konseri — Artist promo photo"
+    alt: "Dedublüman Konseri"
 ---
 Turkish rock group Dedublüman performs a standing concert at The Bar in Kaleiçi.
 

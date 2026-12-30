@@ -13,7 +13,6 @@ last_checked: "2026-11-18"
 source_url: "https://www.muratpasa-bld.gov.tr/Uploads/e38f3e84a8a94d5781ee296c0d6bfc65.pdf"
 source_urls: ["https://www.muratpasa-bld.gov.tr/Uploads/e38f3e84a8a94d5781ee296c0d6bfc65.pdf", "https://www.muratpasa-bld.gov.tr/haber/11140/cop-town-gundem-ozel-de-cop31-den-insanin-gelecegine-basligi-tartisilacak", "https://muratpasa-bld.gov.tr/haber/11129/kaleici-nde-sanatla-cevresel-donusum-cagrisi"]
 photo_exact: false
-photo_label: "Hıdırlık Tower, February 2022 · archive location photo"
 inline_photos: ["hadrians-gate-cop-town-2022"]
 ---
 Muratpaşa Municipality’s COP TOWN brings a separate programme of climate discussions and exhibitions to Kaleiçi during COP31. These listings are in Antalya’s old town, not at the conference venue in Aksu. Three afternoon talks close the programme, alongside exhibitions that the municipality lists through Friday, 20 November.
@@ -31,7 +30,6 @@ The talk listings do not specify prices, registration, or interpretation. Check 
 ## Pair the talks with an exhibition
 
 Arif Durukan’s sculptures at Atelya Art Hotel (Civelek Sokak No. 21) use locally quarried Limra stone to portray faces inspired by ancient Lycia. The official programme lists the exhibition through 20 November. At Hadrian’s Gate, Serkan Türk’s video exhibition explores how objects become waste, also through 20 November. Özgül Kahraman’s “Silent Contact”, at the Suna İnan Kıraç Kaleiçi Museum (Kocatepe Sokak No. 22), uses the fingerprint as a metaphor for the mark people leave on nature. The municipality’s brochure lists the exhibition dates, not daily gallery hours; confirm directly before setting off.
-
 
 ## Further planning
 

@@ -27,19 +27,19 @@ photos_official:
     source: "https://barankeski.com/lil-zey-istanbul-kucukciftlik-park-concert"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Lil Zey Konseri — Archive photo of the performer"
+    alt: "Lil Zey Konseri"
   - src: "/images/uploads/venue-lil-zey-konseri-2026-11-20-muratpasa-g02.webp"
     credit: "gercekgundem.com"
     source: "https://www.gercekgundem.com/kultur-sanat/356125/lil-zey-ilk-solo-konserini-evim-dedigi-izmir-fuarinda-verdi"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Lil Zey Konseri — Archive photo of the performer"
+    alt: "Lil Zey Konseri"
   - src: "/images/uploads/venue-lil-zey-konseri-2026-11-20-muratpasa-g03.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/lil-zey-konseri"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Lil Zey Konseri — Artist promo photo"
+    alt: "Lil Zey Konseri"
 ---
 Rapper Lil Zey brings her live performance to Holly Stone Antalya.
 

@@ -27,7 +27,7 @@ photos_official:
     source: "https://commons.wikimedia.org/wiki/File:Kendimden_Hallice.jpg"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Kendimden Hallice Konseri — Artist promo photo"
+    alt: "Kendimden Hallice Konseri"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
   - src: "/images/uploads/venue-kendimden-hallice-konseri-2026-11-11-muratpasa-g02.webp"
@@ -35,13 +35,13 @@ photos_official:
     source: "https://artukluhaber.net/haber/kendimden_halliceden_cosku_dolu_ilk_konser-74488"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Kendimden Hallice Konseri — Archive photo of the performer"
+    alt: "Kendimden Hallice Konseri"
   - src: "/images/uploads/venue-kendimden-hallice-konseri-2026-11-11-muratpasa-g03.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/kendimden-hallice-konseri"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Kendimden Hallice Konseri — Artist promo photo"
+    alt: "Kendimden Hallice Konseri"
 ---
 Kendimden Hallice brings its alternative-rock sound to Holly Stone Antalya.
 

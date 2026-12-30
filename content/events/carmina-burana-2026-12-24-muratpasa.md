@@ -22,7 +22,7 @@ photos_official:
     source: "https://www.turkiyetoday.com/culture/carmina-burana-staged-in-antalya-festival-under-22-year-old-conductor-3228499"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "Carmina Burana in Antalya — Photo from another performance of this production"
+    alt: "Carmina Burana in Antalya"
   - src: "/images/uploads/venue-carmina-burana-antalya-g02.webp"
     alt: "Antalya State Opera and Ballet's Carmina Burana poster: a man with raised arms stands before a huge golden wheel in the clouds."
     caption: "The company's Carmina Burana poster"

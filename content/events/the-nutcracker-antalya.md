@@ -22,19 +22,19 @@ photos_official:
     source: "https://www.kulturportali.gov.tr/turkiye/antalya/etkinlik/findikkiran-63"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "The Nutcracker in Antalya — Photo from another performance of this production"
+    alt: "The Nutcracker in Antalya"
   - src: "/images/uploads/venue-the-nutcracker-antalya-g02.webp"
     credit: "kulturportali.gov.tr"
     source: "https://www.kulturportali.gov.tr/turkiye/antalya/etkinlik/findikkiran-63"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "The Nutcracker in Antalya — Photo from another performance of this production"
+    alt: "The Nutcracker in Antalya"
   - src: "/images/uploads/venue-the-nutcracker-antalya-g03.webp"
     credit: "dha.com.tr"
     source: "https://www.dha.com.tr/amp/foto-galeri/yeni-yil-masali-findikkiran-geri-donuyor-2766741"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "The Nutcracker in Antalya — Photo from another performance of this production"
+    alt: "The Nutcracker in Antalya"
 ---
 The official culture portal lists Fındıkkıran (The Nutcracker) on 28 November 2026 from 15:00 to 17:10 at Haşim İşcan Cultural Center.
 

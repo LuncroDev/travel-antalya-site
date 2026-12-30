@@ -29,13 +29,13 @@ photos_official:
     source: "https://www.biletix.com/etkinlik/5OF1D/TURKIYE/en/yung-ouzo-04-12-2026-antalya"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Yung Ouzo — Artist promo photo"
+    alt: "Yung Ouzo"
   - src: "/images/uploads/venue-yung-ouzo-2026-12-04-muratpasa-g02.webp"
     credit: "biletix.com"
     source: "https://www.biletix.com/etkinlik/5OF1D/TURKIYE/en/yung-ouzo-04-12-2026-antalya"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Yung Ouzo — Artist promo photo"
+    alt: "Yung Ouzo"
 ---
 **Yung Ouzo** plays **Holly Stone Performance Hall Antalya** on **Friday 4 December 2026 at 22:00**.
 

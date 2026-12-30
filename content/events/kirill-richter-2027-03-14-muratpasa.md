@@ -23,13 +23,13 @@ photos_official:
     source: "https://legenda-digital.ru/cases/richter/"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Kirill Richter: Towards the Beloved City — Archive photo of the performer"
+    alt: "Kirill Richter: Towards the Beloved City"
   - src: "/images/uploads/venue-kirill-richter-2027-03-14-muratpasa-g02.webp"
     credit: "biletix.com"
     source: "https://www.biletix.com/etkinlik/6WEM0/TURKIYE/en/kirill-richter-towards-the-belove-14-03-2027-antalya"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Kirill Richter: Towards the Beloved City — Event announcement image"
+    alt: "Kirill Richter: Towards the Beloved City"
 ---
 Composer and pianist **Kirill Richter** brings his album *Towards the Beloved City* to the **Aspendos hall of the Atatürk Kültür Merkezi (AKM)** on **Sunday 14 March 2027 at 20:00**.
 

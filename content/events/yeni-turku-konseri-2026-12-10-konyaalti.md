@@ -21,13 +21,13 @@ photos_official:
     source: "https://www.sondakika.com/magazin/haber-yeni-turku-40-yasinda-12480957/"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Yeni Türkü Konseri — Archive photo of the performer"
+    alt: "Yeni Türkü Konseri"
   - src: "/images/uploads/venue-yeni-turku-konseri-2026-12-10-konyaalti-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/yeni-turku-konseri"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Yeni Türkü Konseri — Artist promo photo"
+    alt: "Yeni Türkü Konseri"
 ---
 Yeni Türkü performs its blend of traditional and modern instrumentation at The Sponge Performance Hall.
 

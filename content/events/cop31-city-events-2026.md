@@ -21,19 +21,19 @@ photos_official:
     source: "https://antalyakenthaber.com/antalya-buyuksehir-belediyesi-cop31-kapsaminda-kentin-tarihi-mekanlarinda-etkinlik-duzenliyor-49051"
     label: "Photo from this event"
     caption: "Photo from this event"
-    alt: "COP31 Antalya City Events 2026 — Photo from this event"
+    alt: "COP31 Antalya City Events 2026"
   - src: "/images/uploads/venue-cop31-city-events-2026-g02.webp"
     credit: "antalyakenthaber.com"
     source: "https://antalyakenthaber.com/antalya-buyuksehir-belediyesi-cop31-kapsaminda-kentin-tarihi-mekanlarinda-etkinlik-duzenliyor-49051"
     label: "Photo from this event"
     caption: "Photo from this event"
-    alt: "COP31 Antalya City Events 2026 — Photo from this event"
+    alt: "COP31 Antalya City Events 2026"
   - src: "/images/uploads/venue-cop31-city-events-2026-g03.webp"
     credit: "antalyakenthaber.com"
     source: "https://antalyakenthaber.com/antalya-buyuksehir-belediyesi-cop31-kapsaminda-kentin-tarihi-mekanlarinda-etkinlik-duzenliyor-49051"
     label: "Photo from this event"
     caption: "Photo from this event"
-    alt: "COP31 Antalya City Events 2026 — Photo from this event"
+    alt: "COP31 Antalya City Events 2026"
 ---
 Antalya Metropolitan Municipality has announced a **9–20 November 2026 city programme** alongside COP31, with cultural, sporting and environmental activities at several city locations. This listing covers the city programme, **not admission to the COP31 conference**.
 

@@ -21,13 +21,13 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/bengi-idil-uras-ile-beng-beng-show"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Bengi İdil Uras ile Beng Beng Show — Artist promo photo"
+    alt: "Bengi İdil Uras ile Beng Beng Show"
   - src: "/images/uploads/venue-bengi-idil-uras-ile-beng-beng-show-2026-11-14-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/bengi-idil-uras-ile-beng-beng-show"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Bengi İdil Uras ile Beng Beng Show — Event announcement image"
+    alt: "Bengi İdil Uras ile Beng Beng Show"
 ---
 Bengi İdil Uras explores the comic mishaps behind stage dreams and show business.
 

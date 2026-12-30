@@ -27,19 +27,19 @@ photos_official:
     source: "https://biletinial.com/tr-tr/tiyatro/hayvan-ciftligi"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Hayvan Çiftliği — Artist promo photo"
+    alt: "Hayvan Çiftliği"
   - src: "/images/uploads/venue-hayvan-ciftligi-2026-11-22-konyaalti-g02.webp"
     credit: "biletinial.com"
     source: "https://biletinial.com/tr-tr/tiyatro/hayvan-ciftligi"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Hayvan Çiftliği — Artist promo photo"
+    alt: "Hayvan Çiftliği"
   - src: "/images/uploads/venue-hayvan-ciftligi-2026-11-22-konyaalti-g03.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/-hayvan--ciftligi-"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Hayvan Çiftliği — Event announcement image"
+    alt: "Hayvan Çiftliği"
 ---
 Orwell's Animal Farm becomes a stage story of rebellion and the abuse of power.
 

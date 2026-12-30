@@ -29,7 +29,7 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/hastalik-hastasi-oyunu"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Hastalık Hastası — Event announcement image"
+    alt: "Hastalık Hastası"
 photo_source: "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-kongre-merkezi-966"
 ---
 Prömiyer Sanat brings **Hastalık Hastası**, a Turkish adaptation of Molière's *The Imaginary Invalid*, to the **Konyaaltı Belediyesi Nazım Hikmet Fuar ve Kongre Merkezi** on **Saturday 9 January 2027 at 20:00**. The play is in Turkish.

@@ -21,7 +21,7 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/-kadin-"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Kadın — Event announcement image"
+    alt: "Kadın"
 ---
 Altan Erkekli and Veysel Diker tell women's stories through theatre and live music.
 

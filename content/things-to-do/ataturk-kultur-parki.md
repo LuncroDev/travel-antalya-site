@@ -7,13 +7,19 @@ map_lng: 30.6765
 excerpt: "Atatürk Kültür Parkı, Antalya: the Green Flag park above Konyaaltı Beach with the Glass Pyramid, AKM, a boating lake, endemic plants and festival venues."
 district_slug: "muratpasa"
 featured: false
-photo_id: "konyaalti-cliffs"
-photo_exact: false
 seo_title: "Atatürk Kültür Parkı Antalya: Glass Pyramid and Lake"
 seo_description: "Atatürk Culture Park in Antalya: Green Flag park above Konyaaltı Beach with the Glass Pyramid, AKM, open-air theatre, boating lake, 300 wild plant species."
 source_url: "https://yesilkent.antalya.bel.tr/Home/Page/ataturk-kultur-parki-ve-biyocesitlilik"
 source_urls: ["https://yesilkent.antalya.bel.tr/Home/Page/ataturk-kultur-parki-ve-biyocesitlilik","https://yesilkent.antalya.bel.tr/Home/Page/alinan-sertifikalar","https://yesilkent.antalya.bel.tr/Guncel/HaberDetay/32","https://www.greenflagaward.org/park-summary/?park=4991","https://www.dha.com.tr/foto-galeri/antalyaya-doganin-oscari-yesil-bayrak-odulu-2739476"]
 last_checked: "2026-12-26"
+photos_official:
+  - src: "/images/uploads/venue-ataturk-kultur-parki-cc-1.jpg"
+    alt: "The Glass Pyramid behind trees and flower beds in Atatürk Kültür Parkı"
+    caption: "The Glass Pyramid in the park, 2015"
+    credit: "Onur / Wikimedia Commons"
+    source: "https://commons.wikimedia.org/wiki/File:Cam_Piramit_-_23.6.15.JPG"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
 ---
 **Atatürk Kültür Parkı**, the Atatürk Culture Park, is the large public park on the cliffs where the city meets the eastern end of [Konyaaltı Beach](/things-to-do/konyaalti-beach/). It is Antalya's main stage for festivals and fairs, home to the Glass Pyramid congress hall and the AKM concert halls, and at the same time a green lung with lawns, ponds and wild Mediterranean plants. Antalya Metropolitan Municipality runs it through its Park and Gardens Department. We read the municipality's green-city pages, the Green Flag Award's park summary and a DHA news report on 26 December 2026. We have not visited for this page.
 

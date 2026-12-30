@@ -239,6 +239,8 @@ ul, ol { padding-left: 1.2em; }
 .card { position: relative; display: flex; flex-direction: column; }
 .card-media { position: relative; border-radius: var(--radius); overflow: hidden; background: var(--sky); aspect-ratio: 4 / 3; margin-bottom: 16px; }
 .card-media img, .card-blank { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; display: block; }
+.card-blank { display: grid; place-content: center; background: var(--sky); color: var(--blue); }
+.card-blank .i { width: 64px; height: 64px; stroke-width: 1.2; }
 .card:hover .card-media img, .row-card:hover .row-card-media img { transform: scale(1.04); }
 .card-eyebrow { font-size: .95rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--orange); margin: 0 0 6px; }
 .card-title { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; font-size: var(--fs-card); line-height: 1.2; color: var(--blue); margin: 0; padding-bottom: 12px; border-bottom: 2px solid var(--orange); }
@@ -253,9 +255,6 @@ ul, ol { padding-left: 1.2em; }
 .clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .card-badge { position: absolute; z-index: 2; top: 14px; left: 14px; background: var(--orange); color: #fff; font-size: .85rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; }
-.card-area { position: absolute; z-index: 2; left: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 6px; background: rgba(7,43,68,.78); color: #fff; font-size: .8rem; font-weight: 500; padding: 5px 10px; border-radius: 999px; max-width: calc(100% - 60px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.card-area .i { width: 14px; height: 14px; }
-.card-area-sm { font-size: .75rem; }
 
 /* Event covers: shown when an event has no photo, or when its photo fails to load (the photo then removes itself).
    Drawings: images/covers/event-art.svg. Kind, colour and letter size: lib/event-covers.js. */
@@ -414,14 +413,13 @@ ul, ol { padding-left: 1.2em; }
 /* Editorial gallery (detail pages & photo credits page) */
 .editorial-gallery { margin: 2.5em 0; }
 .editorial-gallery h2 { font-size: clamp(1.8rem, 2.8vw, 2.4rem); }
-.gallery-context { color: var(--muted); font-size: 1rem; }
 .editorial-photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .editorial-photo { margin: 0; }
 .editorial-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-sm); background: var(--sky); }
 .editorial-photo img[data-preserve-framing] { object-fit: contain; background: var(--sand); }
 .editorial-photo figcaption { font-size: .95rem; color: var(--muted); margin-top: 10px; line-height: 1.45; }
 .editorial-photo figcaption strong { color: var(--blue-deep); }
-.photo-credit, .photo-context-note { display: block; font-size: .85rem; margin-top: 4px; }
+.photo-credit { display: block; font-size: .85rem; margin-top: 4px; }
 
 /* Article (blog) */
 .article-hero { position: relative; }
@@ -771,8 +769,6 @@ html.lb-open{overflow:hidden}
 }
 /* Faces sit near the top of this photo, so a wide crop keeps the top. */
 .page-hero-media > img[src*="pexels-consultation-example"] { object-position: 50% 12%; }
-.hl-example { display: flex; align-items: center; gap: 8px; font-size: 1rem; color: var(--muted); margin-top: -8px; margin-bottom: 20px; }
-.hl-example .i { width: 18px; height: 18px; }
 
 /* German and Russian: longer words. Smaller menu and headings, and words may break when nothing else fits. */
 html:lang(de) .nav-link, html:lang(ru) .nav-link { font-size: 1.125rem; padding: 10px 12px; }

@@ -20,19 +20,19 @@ photos_official:
     source: "https://www.dha.com.tr/yerel-haberler/antalya/kaleici-old-town-festivali-sona-erdi-2961026"
     label: "Photo from this event"
     caption: "Photo from this event"
-    alt: "Kaleiçi Old Town Festival — Photo from this event"
+    alt: "Kaleiçi Old Town Festival"
   - src: "/images/uploads/venue-kaleiçi-old-town-festival-g02.webp"
     credit: "muratpasa-bld.gov.tr"
     source: "https://www.muratpasa-bld.gov.tr/haber/11096/dunya-sehirleri-antalya-da-11-uluslararasi-kaleici-old-town-festivali-gala-gecesiyle-basladi"
     label: "Photo from this event"
     caption: "Photo from this event"
-    alt: "Kaleiçi Old Town Festival — Photo from this event"
+    alt: "Kaleiçi Old Town Festival"
   - src: "/images/uploads/venue-kaleiçi-old-town-festival-g03.webp"
     credit: "muratpasa-bld.gov.tr"
     source: "https://www.muratpasa-bld.gov.tr/haber/11096/dunya-sehirleri-antalya-da-11-uluslararasi-kaleici-old-town-festivali-gala-gecesiyle-basladi"
     label: "Photo from this event"
     caption: "Photo from this event"
-    alt: "Kaleiçi Old Town Festival — Photo from this event"
+    alt: "Kaleiçi Old Town Festival"
 ---
 The organizer’s website identifies the 11th Kaleiçi Old Town Festival as 8–11 October 2026. Organized by Muratpaşa Municipality, the festival connects historic cities and celebrates living heritage.
 

@@ -21,13 +21,13 @@ photos_official:
     source: "https://www.magazinsortie.com/kadikoyde-rap-ruzgari-esti"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Murda Tour — Archive photo of the performer"
+    alt: "Murda Tour"
   - src: "/images/uploads/venue-murda-tour-2026-12-02-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/murda-tour"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Murda Tour — Artist promo photo"
+    alt: "Murda Tour"
 ---
 Murda's tour visits The Bar in Kaleiçi for a live performance.
 

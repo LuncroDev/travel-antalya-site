@@ -21,13 +21,13 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/olay-yeri-inceleme"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Yunus Yılmaz - Olay Yeri İnceleme — Archive photo of the performer"
+    alt: "Yunus Yılmaz - Olay Yeri İnceleme"
   - src: "/images/uploads/venue-yunus-yilmaz-olay-yeri-inceleme-2026-11-29-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/olay-yeri-inceleme"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Yunus Yılmaz - Olay Yeri İnceleme — Event announcement image"
+    alt: "Yunus Yılmaz - Olay Yeri İnceleme"
 ---
 Yunus Yılmaz brings his playful observations of family and culture to the stage.
 

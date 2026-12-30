@@ -23,7 +23,7 @@ test('homepage photo credits work without scripts and keep source links separate
   await sources.click();
   await expect(page).toHaveURL(/\/photography\/$/);
   const credit = page.locator('.photo-credit', { has: page.locator('a[href^="https://commons.wikimedia.org/"]') }).first();
-  await expect(credit.getByRole('link', { name: 'Original source and licence evidence', exact: true }).first()).toHaveAttribute('href', /^https:\/\/commons\.wikimedia\.org\//);
+  await expect(credit.getByRole('link', { name: 'Source', exact: true }).first()).toHaveAttribute('href', /^https:\/\/commons\.wikimedia\.org\//);
   await expect(credit.locator('a[href*="creativecommons.org/"]').first()).toBeVisible();
   await context.close();
 });

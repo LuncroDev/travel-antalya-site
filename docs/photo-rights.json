@@ -8258,6 +8258,69 @@
       "src": "/images/uploads/venue-megasaray-hotels-open-2027-02-23-serik-1.webp",
       "source_page": "https://www.megasarayhotels.com/megasaray-club-belek/sports-area",
       "accepted_on": "2026-12-29"
+    },
+    {
+      "venue_slug": "elmali-museum",
+      "venue_title": "Elmalı Museum",
+      "src": "/images/uploads/venue-elmali-museum-1.jpg",
+      "source_page": "https://www.turkishmuseums.com/museum/detail/1957-antalya-elmali-museum/1957/4",
+      "accepted_on": "2026-12-30"
+    },
+    {
+      "venue_slug": "elmali-museum",
+      "venue_title": "Elmalı Museum",
+      "src": "/images/uploads/venue-elmali-museum-2.jpg",
+      "source_page": "https://www.turkishmuseums.com/museum/detail/1957-antalya-elmali-museum/1957/4",
+      "accepted_on": "2026-12-30"
+    },
+    {
+      "venue_slug": "elmali-museum",
+      "venue_title": "Elmalı Museum",
+      "src": "/images/uploads/venue-elmali-museum-3.jpg",
+      "source_page": "https://www.turkishmuseums.com/museum/detail/1957-antalya-elmali-museum/1957/4",
+      "accepted_on": "2026-12-30"
+    },
+    {
+      "venue_slug": "antalya-natural-life-park",
+      "venue_title": "Antalya Natural Life Park",
+      "src": "/images/uploads/venue-antalya-natural-life-park-1.jpg",
+      "source_page": "https://zoo.antalya.bel.tr/",
+      "accepted_on": "2026-12-30"
+    },
+    {
+      "venue_slug": "antalya-natural-life-park",
+      "venue_title": "Antalya Natural Life Park",
+      "src": "/images/uploads/venue-antalya-natural-life-park-2.jpg",
+      "source_page": "https://zoo.antalya.bel.tr/",
+      "accepted_on": "2026-12-30"
+    },
+    {
+      "venue_slug": "selectum-luxury-resort-belek",
+      "venue_title": "Selectum Luxury Resort Belek",
+      "src": "/images/uploads/venue-selectum-luxury-resort-belek-1.jpg",
+      "source_page": "https://luxuryresortbelek.selectumhotels.com/en/pool-and-beach/pools",
+      "accepted_on": "2026-12-30"
+    },
+    {
+      "venue_slug": "selectum-luxury-resort-belek",
+      "venue_title": "Selectum Luxury Resort Belek",
+      "src": "/images/uploads/venue-selectum-luxury-resort-belek-2.jpg",
+      "source_page": "https://luxuryresortbelek.selectumhotels.com/en/pool-and-beach/pools",
+      "accepted_on": "2026-12-30"
+    },
+    {
+      "venue_slug": "selectum-luxury-resort-belek",
+      "venue_title": "Selectum Luxury Resort Belek",
+      "src": "/images/uploads/venue-selectum-luxury-resort-belek-3.jpg",
+      "source_page": "https://luxuryresortbelek.selectumhotels.com/en/pool-and-beach/pools",
+      "accepted_on": "2026-12-30"
+    },
+    {
+      "venue_slug": "selectum-luxury-resort-belek",
+      "venue_title": "Selectum Luxury Resort Belek",
+      "src": "/images/uploads/venue-selectum-luxury-resort-belek-4.jpg",
+      "source_page": "https://luxuryresortbelek.selectumhotels.com/en/pool-and-beach/pools",
+      "accepted_on": "2026-12-30"
     }
   ]
 }

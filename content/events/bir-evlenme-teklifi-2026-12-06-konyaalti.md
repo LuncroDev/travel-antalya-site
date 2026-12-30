@@ -29,7 +29,7 @@ photos_official:
     source: "https://www.biletix.com/etkinlik/5PSTO/DIGER/tr/bir-evlenme-teklifi-06-12-2026-antalya"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Bir Evlenme Teklifi — Artist promo photo"
+    alt: "Bir Evlenme Teklifi"
 ---
 **Reverans Sanat** brings Anton Chekhov's comedy **Bir Evlenme Teklifi** (*A Marriage Proposal*) to the **Konyaaltı Belediyesi Nazım Hikmet Fuar ve Kongre Merkezi** on **Sunday 6 December 2026 at 20:00**. The play is in Turkish.
 

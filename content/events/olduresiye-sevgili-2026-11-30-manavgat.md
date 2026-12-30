@@ -21,7 +21,7 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/olduresiye-sevgili-tiyatro-oyunu"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Öldüresiye Sevgili — Event announcement image"
+    alt: "Öldüresiye Sevgili"
 ---
 A planned romantic evening becomes a comedy of suspicion and misunderstandings.
 

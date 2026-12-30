@@ -7,7 +7,6 @@ category: "Itineraries"
 seo_title: "Saklıkent Ski Center from Antalya: Season, Road, Snow"
 seo_description: "Saklıkent Ski Center, 50 km from Antalya at about 2,000 m: the mid-December to early-April season, road and bus, four pistes and why snow isn't guaranteed."
 excerpt: "Saklıkent ski day trip from Antalya: 50 km to slopes at 2,000–2,400 m, past opening dates, why snow isn't guaranteed and a plan B on the coast."
-photo_id: "saklikent-ski-slope-illustration"
 inline_photos:
   - "tahtali-aerial-tram"
   - "commons-tahtali-mountains"

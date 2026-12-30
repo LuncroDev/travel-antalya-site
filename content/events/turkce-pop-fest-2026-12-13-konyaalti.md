@@ -23,7 +23,7 @@ photos_official:
     source: "https://www.biletix.com/etkinlik/5SPB1/ANTALYA/en/music-turkce-pop-fest-celik-reyhan-karaca-mansur-ark-umit-sayin-dj-hakan-kufundur-13-12-2026-antalya"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Türkçe Pop Fest — Event announcement image"
+    alt: "Türkçe Pop Fest"
 ---
 **Türkçe Pop Fest** ("Turkish Pop Fest") comes to **The Sponge Performance Hall** in Konyaaltı on **Sunday 13 December 2026 at 22:00**.
 

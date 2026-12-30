@@ -9,7 +9,6 @@ seo_description: "Where to eat in Lara, Antalya: cliff-top fish houses on Lara C
 excerpt: "Where to eat in Lara, Antalya: cliff-top fish houses, kebab and ocakbaşı grills and late-night tables, with menu prices read on 2 December 2026."
 photo_id: "commons-yesilbahce-lara-cd-65-a-07160-muratpasa-antalya-turkey-panoramio"
 photo_exact: false
-photo_label: "Area photo · the Muratpaşa cliffs towards Lara, seen from the sea; not one of the restaurants in this guide"
 featured: false
 last_checked: "2026-12-02"
 source_url: "https://gozbalik.com/menu/?lang=tr"

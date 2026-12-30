@@ -26,19 +26,19 @@ photos_official:
     source: "https://www.humintech.com/es/growtech-antalya-2025-el-punto-de-encuentro-mundial-de-la-industria-agricola"
     label: "Photo from a previous edition"
     caption: "Photo from a previous edition"
-    alt: "Growtech Antalya — Photo from a previous edition"
+    alt: "Growtech Antalya"
   - src: "/images/uploads/venue-growtech-antalya-g02.webp"
     credit: "humintech.com"
     source: "https://www.humintech.com/growtech-2024-humintech-impresses-at-the-german-pavilion-successful-2nd-day-of-the-trade-fair-in-antalya"
     label: "Photo from a previous edition"
     caption: "Photo from a previous edition"
-    alt: "Growtech Antalya — Photo from a previous edition"
+    alt: "Growtech Antalya"
   - src: "/images/uploads/venue-growtech-antalya-g03.webp"
     credit: "hortibiz.com"
     source: "https://www.hortibiz.com/newsitem/news/event/first-impressions-from-growtech-antalya-2025"
     label: "Photo from a previous edition"
     caption: "Photo from a previous edition"
-    alt: "Growtech Antalya — Photo from a previous edition"
+    alt: "Growtech Antalya"
 ---
 The venue calendar lists Growtech for 24–27 November 2026. This is an industry exhibition focused on agriculture, greenhouse technologies and livestock.
 

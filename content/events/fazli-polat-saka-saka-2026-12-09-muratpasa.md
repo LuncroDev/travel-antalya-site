@@ -21,13 +21,13 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/fazli-polat-saka-saka-stand-up"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Fazlı Polat - Şaka Şaka — Artist promo photo"
+    alt: "Fazlı Polat - Şaka Şaka"
   - src: "/images/uploads/venue-fazli-polat-saka-saka-2026-12-09-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/fazli-polat-saka-saka-stand-up"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Fazlı Polat - Şaka Şaka — Event announcement image"
+    alt: "Fazlı Polat - Şaka Şaka"
 ---
 Fazlı Polat presents his energetic stand-up show Şaka Şaka.
 

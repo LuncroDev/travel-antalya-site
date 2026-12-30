@@ -21,13 +21,13 @@ photos_official:
     source: "https://www.cumhuriyet.com.tr/kultur-sanat/mahser-i-cumbus-trump-sahnede-1896445"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Mahşer-i Cümbüş — Archive photo of the performer"
+    alt: "Mahşer-i Cümbüş"
   - src: "/images/uploads/venue-mahser-i-cumbus-2026-12-02-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/mahser-i-cumbus-oyunu"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Mahşer-i Cümbüş — Event announcement image"
+    alt: "Mahşer-i Cümbüş"
 ---
 An improvisational ensemble creates comic scenes with audience participation.
 

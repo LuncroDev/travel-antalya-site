@@ -27,13 +27,13 @@ photos_official:
     source: "https://www.turob.com/haberler/turizm-ve-kulturel-miras-gunu-programina-davet"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "COP31 Tourism and Cultural Heritage Day — Event announcement image"
+    alt: "COP31 Tourism and Cultural Heritage Day"
   - src: "/images/uploads/venue-cop31-tourism-cultural-heritage-day-2026-h02.webp"
     credit: "Türkiye Turizm Tanıtım ve Geliştirme Ajansı"
     source: "https://tr.linkedin.com/posts/tr-tga_cop31-cop31t%C3%BCrkiye-s%C3%BCrd%C3%BCr%C3%BClebilirturizm-activity-7528399480833011713-xwiX"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "COP31 Tourism and Cultural Heritage Day — Event announcement image"
+    alt: "COP31 Tourism and Cultural Heritage Day"
 ---
 The Türkiye Tourism Promotion and Development Agency (TGA) lists the **Tourism and Cultural Heritage Day** for **Wednesday, 18 November 2026, 13:30–17:30 Antalya time**. Its programme places the opening and four panels in the COP31 **Green Zone**, not in the Blue Zone. The [17 November TÜROB invitation](https://www.turob.com/haberler/turizm-ve-kulturel-miras-gunu-programina-davet) gives the same hours.
 
@@ -49,4 +49,4 @@ The Türkiye Tourism Promotion and Development Agency (TGA) lists the **Tourism 
 
 The programme is at the **Nurol Holding Congress Centre in the COP31 Green Zone, D6, Ahmed Yesevi Halls 1, 2 and 3 (combined)**. Free Green Zone visitor registration is required. Use the official [registration page](https://cop31.tr/register-to-visit) and check your confirmation for the entry QR code. We could not verify live registration availability or room capacity. Check the [official programme calendar](https://cop31.tr/programme-calendar) for any last-minute change before travelling. Green Zone registration does not give Blue Zone access.
 
-The [Governorship's venue map](https://www.gocop31.com/en/yesil-bolge) shows the site. For transport and conference access see our [COP31 overview](/events/cop31-antalya/) and [shuttle and tram guide](/blog/cop31-antalya-shuttles-trams-green-zone/). The header image is an archival view of the site before COP31, not a photo of the session or entrance.
+The [Governorship's venue map](https://www.gocop31.com/en/yesil-bolge) shows the site. For transport and conference access see our [COP31 overview](/events/cop31-antalya/) and [shuttle and tram guide](/blog/cop31-antalya-shuttles-trams-green-zone/).

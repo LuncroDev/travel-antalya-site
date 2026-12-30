@@ -12,6 +12,21 @@ seo_description: "Sapadere Canyon near Alanya: the walkway and waterfall, the 3,
 source_url: "https://www.alanya.bel.tr/Haber/114146/SAPADERE-KANYONU-YENIDEN-ZIYARETE-ACILDI"
 source_urls: ["https://www.alanya.bel.tr/Haber/114146/SAPADERE-KANYONU-YENIDEN-ZIYARETE-ACILDI","https://www.alanya.bel.tr/Haber/49490/SAPADERE-KANYONUNDA-EKOTURIZM-YURUYUS-PARKURU-HAYATA-GECIRILDI","https://www.alanya.bel.tr/Haber/56566/SAPADERE-KANYONU-EKOTURIZM-PARKURUNA-YOGUN-ILGI","https://www.alanya.bel.tr/Haber/20246/ENGELSIZ-PARK-VE-YASAM-MERKEZI-MUDAVIMLERI-SAPADERE-DE","https://goturkiye.com/canyons/canyons-mediterranean","https://mapcarta.com/12949472"]
 last_checked: "2026-12-23"
+photos_official:
+  - src: "/images/uploads/venue-sapadere-canyon-cc-1.jpg"
+    alt: "Clear green and blue pools linked by a small waterfall between smooth rocks in Sapadere Canyon"
+    caption: "Rock pools in Sapadere Canyon"
+    credit: "Anika Levchuk / Wikimedia Commons"
+    source: "https://commons.wikimedia.org/wiki/File:Sapadere_Waterfalls_19.jpg"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+  - src: "/images/uploads/venue-sapadere-canyon-cc-2.jpg"
+    alt: "A deep green pool above a small fall, held by smooth grey rocks in Sapadere Canyon"
+    caption: "A pool above a small fall"
+    credit: "Anika Levchuk / Wikimedia Commons"
+    source: "https://commons.wikimedia.org/wiki/File:Sapadere_Waterfalls_07.jpg"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
 ---
 Sapadere Canyon (Sapadere Kanyonu) is a narrow limestone gorge cut by the Sapadere stream, in the hills east of [Alanya](/destinations/alanya/) town. A walkway takes you up the gorge past clear pools to a waterfall, and a longer trail now continues through the forest above. It closed after a rockfall in December 2024 and reopened in July 2025 with steel tunnels over the path. We read Alanya Municipality's news pages about the canyon, GoTürkiye's canyons page and the Mapcarta entry for Sapadere village on 23 December 2026. We have not walked it ourselves.
 

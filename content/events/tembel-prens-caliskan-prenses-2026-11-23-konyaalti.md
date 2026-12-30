@@ -27,7 +27,7 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/tembel-prens-caliskan-prenses"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Tembel Prens & Çalışkan Prenses — Event announcement image"
+    alt: "Tembel Prens & Çalışkan Prenses"
 ---
 A children's stage show celebrates effort and kindness.
 

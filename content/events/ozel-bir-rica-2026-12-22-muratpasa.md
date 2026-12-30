@@ -29,7 +29,7 @@ photos_official:
     source: "https://www.biletix.com/etkinlik/5BR31/TURKIYE/tr/ozel-bir-rica-22-12-2026-antalya"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Özel Bir Rica — Event announcement image"
+    alt: "Özel Bir Rica"
 photo_source: "https://muratpasa-bld.gov.tr/haber/4876/muratpasa-ya-mimarlik-odulu"
 ---
 Sevinç Erbulak, Tayanç Ayaydın, Emel Çölgeçen and Kaya Akkaya star in **Özel Bir Rica** ("A Special Request") at the **Türkan Şoray Kültür Merkezi** on **Tuesday 22 December 2026**. The play is in Turkish, and the ticket sites disagree on the start time (see below).

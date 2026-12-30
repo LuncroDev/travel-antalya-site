@@ -23,13 +23,13 @@ photos_official:
     source: "https://www.aa.com.tr/tr/kultur/iclal-aydin-tek-kisilik-gosterisi-ama-degil-ragmeni-aaya-anlatti/3767011"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "İclal Aydın: Ama Değil, Rağmen — Photo from another performance of this production"
+    alt: "İclal Aydın: Ama Değil, Rağmen"
   - src: "/images/uploads/venue-iclal-aydin-ama-degil-ragmen-2026-11-27-muratpasa-g02.webp"
     credit: "yeniankara.com.tr"
     source: "https://www.yeniankara.com.tr/yenimahalle/yenimahallede-iclal-aydin-ruzgari-153720"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "İclal Aydın: Ama Değil, Rağmen — Photo from another performance of this production"
+    alt: "İclal Aydın: Ama Değil, Rağmen"
 ---
 İclal Aydın brings **Ama Değil, Rağmen** ("Not 'But' — 'Despite'") to the **Türkan Şoray Kültür Merkezi** on **Friday 27 November 2026 at 20:30**. The play is in Turkish.
 

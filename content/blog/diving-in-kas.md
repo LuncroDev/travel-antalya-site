@@ -9,7 +9,6 @@ seo_description: "Diving in Kaş: 28 official dive sites, an April to January se
 excerpt: "Diving in Kaş: 28 official dive sites, an April–January season, a sunken Dakota, the Kekova no-dive zones and how to check a dive centre."
 photo_id: "kas-harbour"
 photo_exact: false
-photo_label: "Area photo · Kaş harbour on the Lycian coast, not a dive site"
 featured: false
 last_checked: "2026-11-20"
 source_url: "https://webdosya.csb.gov.tr/db/tabiat/icerikler/kekova-20211124130122.pdf"

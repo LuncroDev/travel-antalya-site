@@ -9,7 +9,6 @@ seo_description: "Accessible beaches in Antalya: Blue Flag ticks for ramps, acce
 excerpt: "Accessible beaches in Antalya: which Blue Flag beaches list ramps, accessible WCs, floating sunbeds or ramped sea entry, and what is not published."
 photo_id: "konyaalti-coast"
 photo_exact: false
-photo_label: "Konyaaltı Beach and the Beydağları · general view of the beach, not a specific accessible section"
 featured: false
 last_checked: "2026-12-04"
 source_url: "https://mavibayrak.org.tr/english/city.aspx?il_refno=7"

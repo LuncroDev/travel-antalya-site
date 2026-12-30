@@ -21,13 +21,13 @@ photos_official:
     source: "https://ankara.jollyjoker.com.tr/galeri/WG91S/emir-can-igrek-jj-ankara/2025-03-15"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Emir Can İğrek Konseri — Archive photo of the performer"
+    alt: "Emir Can İğrek Konseri"
   - src: "/images/uploads/venue-emir-can-igrek-konseri-2026-12-19-muratpasa-g02.webp"
     credit: "gazetemerhaba.com"
     source: "https://gazetemerhaba.com/amp/magazin/emir-can-igrekten-zafer-coskusu-99169"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Emir Can İğrek Konseri — Archive photo of the performer"
+    alt: "Emir Can İğrek Konseri"
 ---
 Singer-songwriter Emir Can İğrek performs at The Bar in Kaleiçi.
 

@@ -13,8 +13,7 @@ ogType: "website"
 {% set hero = t | cardPhoto(editorialPhotos) %}{% set around = collections | dayAround(t.title | slugify) %}
 <section class="page-hero">
   <div class="page-hero-media">
-    {{ pic(hero.src, hero.alt, '100vw', true, hero.width, hero.height) }}
-    {% if hero.contextual %}<span class="card-area" style="top:16px;bottom:auto;left:16px">{{ icon('camera') }} Area photo · {{ hero.areaLabel }}</span>{% endif %}
+    {% if hero %}{{ pic(hero.src, hero.alt, '100vw', true, hero.width, hero.height) }}{% endif %}
     {{ credit(hero) }}
     {{ wave('var(--bg)') }}
   </div>

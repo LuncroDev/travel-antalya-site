@@ -22,7 +22,7 @@ photos_official:
     source: "https://commons.wikimedia.org/wiki/File:2018_Samsun_Gen%C3%A7lik_Festivali_(Pinhani).jpg"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Pinhani Konseri — Archive photo of the performer"
+    alt: "Pinhani Konseri"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0"
   - src: "/images/uploads/venue-pinhani-konseri-2026-11-13-muratpasa-g02.webp"
@@ -30,13 +30,13 @@ photos_official:
     source: "https://haberglobal.com/kultur-sanat/pinhani-istanbul-festivali-seyircisiyle-bulustu-370444"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Pinhani Konseri — Archive photo of the performer"
+    alt: "Pinhani Konseri"
   - src: "/images/uploads/venue-pinhani-konseri-2026-11-13-muratpasa-g03.webp"
     credit: "tv100.com"
     source: "https://www.tv100.com/pinhani-29-eylulde-kucukciftlik-parkta-konser-verecek-haber-683358"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Pinhani Konseri — Archive photo of the performer"
+    alt: "Pinhani Konseri"
 ---
 Pinhani performs a standing concert at The Bar in Kaleiçi.
 

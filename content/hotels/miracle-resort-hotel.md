@@ -13,7 +13,7 @@ source_urls:
   - "https://miraclehotel.com/en/faq/"
   - "https://miraclehotel.com/en/about-us/"
 last_checked: "2026-11-17"
-excerpt: "A beachfront ultra all-inclusive resort in Lara, with family facilities and swim-up accommodation. Gallery photographs show the hotel in 2023."
+excerpt: "A beachfront ultra all-inclusive resort in Lara, with family facilities and swim-up accommodation."
 seo_title: "Miracle Resort Lara: Beach, Aquapark, Rooms"
 seo_description: "Miracle Resort Hotel in Güzeloba, Lara: a beachfront ultra all-inclusive with a pier, a kids' aquapark, swim-up rooms, an outdoor heated pool and a spa."
 booking_note: "Confirm the exact building, room category and seasonal facilities. The 2023 gallery predates the advertised 2026 new building."
@@ -56,8 +56,6 @@ The official address is **Güzeloba Mah., Yaşar Sobutay Bulvarı No:34, Muratpa
 ## The setting
 
 The hotel describes a sandy beachfront with a pier, swimming pools and water slides. Its family facilities include a children’s aquapark, splash park and kids club; age and height restrictions apply to some slides. There is also an indoor pool connected to the spa and an outdoor heated pool. Check operating dates and heating arrangements for your stay, especially outside summer.
-
-**About these photographs:** all three gallery images were taken in **March or May 2023**. They show the identified property, but predate the hotel’s advertised **2026 new building**. They are archival views, not a record of today’s rooms, landscaping or facility condition. Dates and Creative Commons credits accompany each image.
 
 ## Rooms and dining
 

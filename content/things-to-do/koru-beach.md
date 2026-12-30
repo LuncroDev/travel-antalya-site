@@ -21,7 +21,7 @@ last_checked: "2026-12-14"
 
 The Antalya Metropolitan Municipality's beach guide puts Koru in the Koru neighbourhood of Gazipaşa and says the three pools make it an ideal place for beginner swimmers. Locals call the rock shelves *Yalıtaşı*. GoTürkiye, the tourism ministry's site, describes the pools as enclosed by rocks, warm and shallow, and suggests that stronger swimmers and divers look for marine life in the clear water beyond them.
 
-The photo above shows the layout well: long fingers of grey rock, sheltered water between them, and a headland closing the view.
+The layout is simple: long fingers of grey rock, sheltered water between them, and a headland closing the view.
 
 ## Facts from the Blue Flag register
 

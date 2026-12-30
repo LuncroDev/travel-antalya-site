@@ -54,7 +54,6 @@ So in winter, aim to be at the desk by 17:00. **Fees, as published on 15 Novembe
 - **Families:** the museum has a children's activity room with game-based archaeology lessons, an education area and a playground.
 - **Access:** Turkish Museums lists wheelchair access and toilets.
 - **Combine tickets in your head:** the castle is a separate €12 ticket, so the museum adds little to a castle day.
-- **Photo:** the entrance photo above dates from 2010; the hours on the gate sign are out of date.
 
 ## What's nearby
 

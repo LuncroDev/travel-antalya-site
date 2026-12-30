@@ -6,14 +6,29 @@ map_lat: 36.7384
 map_lng: 29.9184
 excerpt: "Elmalı Museum: free entry, rebuilt painted tombs from Karaburun and Kızılbel, copies of the Elmalı Treasure and prehistoric finds. Hours and how to plan a visit."
 district_slug: "elmali"
-photo_id: "area-elmali-1"
-photo_exact: false
 featured: false
 seo_title: "Elmalı Museum, Antalya: Free Entry, Hours, Treasure"
 seo_description: "Elmalı Museum in Antalya's highlands: free entry, painted Karaburun and Kızılbel tomb replicas, copies of the Elmalı Treasure, three sets of hours."
 source_url: "https://muze.gov.tr/muze-detay?SectionId=AEL01&DistId=MRK"
 source_urls: ["https://muze.gov.tr/muze-detay?SectionId=AEL01&DistId=MRK","https://www.turkishmuseums.com/museum/detail/1957-antalya-elmali-museum/1957/4","https://muze.gov.tr/s3/MysFileLibrary/Antalya%20Elmal%C4%B1%20M%C3%BCzesi-c847e078-4c65-4a7c-948a-bdf87955ab91.pdf","https://en.wikipedia.org/wiki/Elmal%C4%B1","https://mapcarta.com/Elmali"]
 last_checked: "2026-12-19"
+photos_official:
+  - src: "/images/uploads/venue-elmali-museum-1.jpg"
+    alt: "The long two-storey museum building with its red tiled roof among trees in Elmalı, seen from above"
+    caption: "The museum in Elmalı's old Government House"
+    credit: "Turkish Museums"
+    source: "https://www.turkishmuseums.com/museum/detail/1957-antalya-elmali-museum/1957/4"
+  - src: "/images/uploads/venue-elmali-museum-2.jpg"
+    alt: "Inside a rebuilt tomb chamber with painted figures on yellow walls and a painted stone couch"
+    caption: "A painted tomb chamber, rebuilt at full size"
+    credit: "Turkish Museums"
+    source: "https://www.turkishmuseums.com/museum/detail/1957-antalya-elmali-museum/1957/4"
+  - src: "/images/uploads/venue-elmali-museum-3.jpg"
+    alt: "A gabled tomb chamber of rough stone blocks with a lit doorway, standing in a dark hall"
+    caption: "A stone tomb chamber in the museum"
+    credit: "Turkish Museums"
+    source: "https://www.turkishmuseums.com/museum/detail/1957-antalya-elmali-museum/1957/4"
+photo_source: "https://www.turkishmuseums.com/museum/detail/1957-antalya-elmali-museum/1957/4"
 ---
 The Elmalı Museum is a small state museum in the highland town of Elmalı, about 110 km west of Antalya. It fills the restored old Government House (Eski Hükümet Konağı) on Hükümet Caddesi and tells the story of the Elmalı plain, which the ministry says goes back 5,000 years. Entry is free. Its two big draws are full-size reconstructions of painted burial chambers from Karaburun and Kızılbel, and copies of the Elmalı Treasure, a hoard of silver coins found nearby in 1984. We read the Ministry of Culture and Tourism's museum page, its Turkish Museums entry and the museum leaflet on 19 December 2026.
 

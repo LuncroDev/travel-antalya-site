@@ -21,13 +21,13 @@ photos_official:
     source: "https://bianet.org/haber/yolcu-tiyatrodan-yeni-oyun-muhammed-ali-302012"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "Muhammed Ali — Photo from another performance of this production"
+    alt: "Muhammed Ali"
   - src: "/images/uploads/venue-muhammed-ali-2026-11-30-muratpasa-g02.webp"
     credit: "tiyatronline.com"
     source: "https://tiyatronline.com/oyunlar/muhammed-ali-15017"
     label: "Photo from another performance of this production"
     caption: "Photo from another performance of this production"
-    alt: "Muhammed Ali — Photo from another performance of this production"
+    alt: "Muhammed Ali"
 ---
 A young man's story explores family expectations, social identity and personal freedom.
 

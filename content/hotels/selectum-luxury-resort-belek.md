@@ -25,6 +25,20 @@ seo_title: "Selectum Luxury Resort Belek: Kadriye Beach Guide"
 seo_description: "Selectum Luxury Resort Belek in Kadriye: 250 m Blue Flag sand beach with a pier, 4,700 m² main pool, heated indoor sea-water pool, six à la carte venues."
 booking_note: "Selectum publishes no season dates, room count or airport distance, and doesn't say whether the outdoor pools are heated. Ask before you book a winter stay."
 vibes: ["beach", "kids"]
+photos_official:
+  - src: "/images/uploads/venue-selectum-luxury-resort-belek-1.jpg"
+    alt: "The large curved main pool with white cabanas, and the beach and pier behind it"
+    caption: "The main pool and the pier"
+  - src: "/images/uploads/venue-selectum-luxury-resort-belek-2.jpg"
+    alt: "The two hotel wings lit at dusk and mirrored in the pool"
+    caption: "The hotel at dusk"
+  - src: "/images/uploads/venue-selectum-luxury-resort-belek-3.jpg"
+    alt: "A guest room with a turquoise bed, a round ceiling and a carved black mirror"
+    caption: "A guest room"
+  - src: "/images/uploads/venue-selectum-luxury-resort-belek-4.jpg"
+    alt: "Rows of straw parasols and striped loungers along the sandy beach"
+    caption: "The beach"
+photo_source: "https://luxuryresortbelek.selectumhotels.com/en/pool-and-beach/pools"
 ---
 Selectum Luxury Resort Belek is a large beach resort in Kadriye, the busy western end of the Belek coast in [Serik](/destinations/serik/). Its own pages sell it on space: a long main pool, a separate family club area, a private pier and a list of à la carte restaurants. We read the resort's room, pool, beach, restaurant, kids, spa, sports and contact pages on 23 December 2026. We have not stayed here.
 

@@ -54,15 +54,27 @@ test('photo credits live on the credits page, not on the images', () => {
   assert.ok(fs.existsSync('_site/photography/index.html'));
 });
 
-test('area photos are labelled so they are never mistaken for the venue', () => {
+test('a hotel card never shows a photo of somewhere else', () => {
   const hotels = new JSDOM(fs.readFileSync('_site/hotels/index.html', 'utf8')).window.document;
   for (const card of hotels.querySelectorAll('[data-hotel]')) {
     const slug = card.querySelector('h3 a').getAttribute('href').split('/')[2];
-    const img = card.querySelector('img');
+    const img = card.querySelector('img'); if (!img) continue; // drawn panel
     if (img.getAttribute('src').startsWith('/.netlify/images')) continue; // official website photo
     if (img.getAttribute('src').includes(`/venue-${slug}-`)) continue; // self-hosted official website photo
     const own = photos.some(p => p.kind === 'property' && (p.property_slug === slug || (p.property_slugs || []).includes(slug)) && img.getAttribute('src').includes(p.src.split('/').pop().replace(/\.[a-z]+$/, '')));
-    if (!own) assert.ok(card.querySelector('.card-area'), `unlabelled area photo on ${slug}`);
+    assert.ok(own, `photo of another place on ${slug}`);
+  }
+});
+
+// Owner's rule (30 December 2026): no page says "example photo", "area photo", "archive photo" or anything like it.
+test('no page talks about its own pictures', () => {
+  const words = /example photo|area photo|surrounding area — not|archiv(?:e|al) (?:photo|image|view|band|artist|location|reference|match)|property archive|stock photo|illustrative (?:photo|image|archive)|AI-generated|not the venue|photo, not |photo coming soon|venue photo|promo photo|photo from (?:another|a previous|this)|About the photo|· Photo: |Beispielfoto|Symbol(?:foto|bild)|Archiv(?:foto|bild)|Foto der Umgebung|Пример, не|Фото окрестностей|архивн\S* (?:фото|снимок)/i;
+  const pages = fs.readdirSync('_site', { recursive: true }).filter(f => f.endsWith('.html') && !f.startsWith('admin/'));
+  assert.ok(pages.length > 900);
+  for (const f of pages) {
+    const html = fs.readFileSync('_site/' + f, 'utf8').replace(/<(script|style|template)\b[\s\S]*?<\/\1>/g, ' ');
+    const seen = [...html.matchAll(/\salt="([^"]*)"/g)].map(m => m[1]).join(' | ') + ' | ' + html.replace(/<[^>]+>/g, ' ');
+    const hit = seen.match(words); assert.equal(hit && seen.slice(Math.max(0, hit.index - 60), hit.index + 90), null, f);
   }
 });
 

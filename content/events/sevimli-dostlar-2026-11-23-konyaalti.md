@@ -27,7 +27,7 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/sevimli-dostlar"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Sevimli Dostlar — Event announcement image"
+    alt: "Sevimli Dostlar"
 ---
 A children's performance encourages audiences to care for the planet.
 

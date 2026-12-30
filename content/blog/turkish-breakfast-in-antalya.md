@@ -60,7 +60,7 @@ GoTürkiye says a breakfast usually brings between one and four cheeses. Taste t
 
 ### Eggs and hot pans
 
-- **Menemen:** eggs cooked with tomatoes and green peppers, often served in a small copper pan, sometimes with cheese. The photo at the top of this page shows menemen at a café in Kaleiçi. It is a Wikimedia Commons image, not a picture of any place in this guide.
+- **Menemen:** eggs cooked with tomatoes and green peppers, often served in a small copper pan, sometimes with cheese.
 - **Sucuklu yumurta:** eggs cooked slowly in butter with slices of sucuk, a spiced sausage.
 - **Sahanda yumurta:** fried eggs served in the small pan (sahan) they were cooked in.
 - **Çılbır:** poached eggs on garlic yoghurt, topped with pepper butter.

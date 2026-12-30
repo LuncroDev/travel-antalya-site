@@ -27,7 +27,7 @@ photos_official:
     source: "https://www.bubilet.com.tr/antalya/etkinlik/anaf-reunion-tour"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Anaf Reunion Tour — Event announcement image"
+    alt: "Anaf Reunion Tour"
 ---
 The Reunion Tour features D3, 2Run and Abugat with Akca's contributions in a rhythm-led electronic music night.
 

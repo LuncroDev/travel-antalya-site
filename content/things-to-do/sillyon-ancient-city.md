@@ -10,7 +10,6 @@ excerpt: "Sillyon: a hilltop Pamphylian city near Belek with Hellenistic walls, 
 district_slug: "serik"
 photo_id: "perge-colonnade"
 photo_exact: false
-photo_label: "Nearby, not Sillyon: the colonnaded street at Perge, about 12 km west"
 featured: false
 source_url: "https://www.pau.edu.tr/sillyon/en/sayfa/sightseeing-route"
 source_urls: ["https://www.pau.edu.tr/sillyon/en/sayfa/sightseeing-route","https://www.pau.edu.tr/sillyon/en/sayfa/location-and-transportation","https://www.pau.edu.tr/sillyon/en/sayfa/history-25","https://www.pau.edu.tr/sillyon/en/sayfa/2021-17","https://www.pau.edu.tr/sillyon/en/sayfa/2022-9","https://haber.pau.edu.tr/Haber/pau-arkeo-jeolojik-bir-park-olan-antik-kent-sillyonda","https://kulturenvanteri.com/en/yer/sillyon/","https://www.hurriyetdailynews.com/ancient-walls-of-sillyon-restored-220847"]

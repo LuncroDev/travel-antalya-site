@@ -27,13 +27,13 @@ photos_official:
     source: "https://www.kralmuzik.com.tr/haberler/bora-duranin-sahnesine-surpriz-konuk"
     label: "Archive photo of the performer"
     caption: "Archive photo of the performer"
-    alt: "Bora Duran Konseri — Archive photo of the performer"
+    alt: "Bora Duran Konseri"
   - src: "/images/uploads/venue-bora-duran-konseri-2026-11-28-muratpasa-g02.webp"
     credit: "bubilet.com.tr"
     source: "https://www.bubilet.com.tr/antalya/etkinlik/bora-duran--konseri"
     label: "Artist promo photo"
     caption: "Artist promo photo"
-    alt: "Bora Duran Konseri — Artist promo photo"
+    alt: "Bora Duran Konseri"
 ---
 Bora Duran performs at Holly Stone Performance Hall in Kaleiçi.
 

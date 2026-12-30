@@ -11,6 +11,10 @@ The site owner directed that each hotel's, restaurant's and golf club's **own we
 - Takedown: remove promptly on request from the venue or photographer (via /contact/), then add it to `excluded`.
 - Photos the owner adds through the admin panel are covered by the same decision (`auto_accept_listed`).
 
+## Owner decision (2026-12-30) — no text about photos on the pages
+
+No page says "example photo", "area photo", "archive photo" or anything like it, and no credit stands beside a picture. What a picture shows may stand under it in a few words. Author, source and licence of every photo are on `/photography/`, linked from every footer. Because no label warns the visitor, a hotel, golf club or sight is shown only with a photo of the place itself, and a restaurant without one gets a drawn panel (`cardPhoto` in `lib/ui.js`). `archive_warning` and `usage_note` in `_data/editorialPhotos.json` are records for editors and are never printed.
+
 ## Earlier remediation (superseded by the owner decision above)
 
 The 117 venue selections from main `22b3107` are retained in `docs/import/official-photo-pending.json`, outside the published site. Their 365 selected source references are not active front matter. Existing documented property archives and clearly labelled destination photographs fill the same hero and card components. Layout, CSS and venue prose are unchanged. Dated property images remain archival, with full framing and changes/credit notices. Destination pictures identify the actual subject and are not presented as the venue.

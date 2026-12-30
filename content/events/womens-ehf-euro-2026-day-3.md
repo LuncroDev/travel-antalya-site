@@ -21,13 +21,13 @@ photos_official:
     source: "https://gazeteoksijen.com/spor/a-milli-kadin-hentbol-takimi-avrupa-sampiyonasina-maglubiyetle-basladi-229308"
     label: "Photo from a previous edition"
     caption: "Photo from a previous edition"
-    alt: "Women's EHF EURO 2026 – Day 3 — Photo from a previous edition"
+    alt: "Women's EHF EURO 2026 – Day 3"
   - src: "/images/uploads/venue-womens-ehf-euro-2026-day-3-g02.webp"
     credit: "biletix.com"
     source: "https://www.biletix.com/etkinlik/5FIT3/TURKIYE/tr/kadinlar-avrupa-hentbol-sampiyonasi-2026-3-gun-07-12-2026-antalya"
     label: "Event announcement image"
     caption: "Event announcement image"
-    alt: "Women's EHF EURO 2026 – Day 3 — Event announcement image"
+    alt: "Women's EHF EURO 2026 – Day 3"
 ---
 Day 3 of the Women's EHF EURO 2026 Group C programme at Antalya Sports Hall, with Türkiye, Denmark, Spain and Greece in the group.
 

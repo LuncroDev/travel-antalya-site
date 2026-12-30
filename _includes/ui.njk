@@ -85,13 +85,15 @@
 {# Photo credits live on /photography/ (linked from the footer), not on the images. #}
 {% macro credit(photo) -%}{%- endmacro %}
 
+{# A place without a photo of its own: a quiet drawn panel. No text on it, and none on photos either. #}
+{% macro blank(href) -%}<span class="card-blank">{% if '/restaurants/' in href %}{{ icon('food') }}{% elif '/golf/' in href %}{{ icon('golf') }}{% elif '/hotels/' in href %}{{ icon('bed') }}{% else %}{{ icon('compass') }}{% endif %}</span>{%- endmacro %}
+
 {# Miami-style editorial card: photo, serif title with arrow, short text. #}
 {% macro card(href, photo, title, text='', eyebrow='', badge='', meta='', sizes='(max-width: 700px) 92vw, (max-width: 1100px) 45vw, 24vw', attrs='') -%}
 <article class="card"{{ attrs | safe }}>
   <div class="card-media">
-    <a href="{{ href }}" tabindex="-1" aria-hidden="true">{% if photo %}{{ pic(photo.src, photo.alt or title, sizes, false, photo.width, photo.height, '', photo.preserve_framing) }}{% else %}<span class="card-blank"></span>{% endif %}</a>
+    <a href="{{ href }}" tabindex="-1" aria-hidden="true">{% if photo %}{{ pic(photo.src, photo.alt or title, sizes, false, photo.width, photo.height, '', photo.preserve_framing) }}{% else %}{{ blank(href) }}{% endif %}</a>
     {% if badge %}<span class="card-badge">{{ badge }}</span>{% endif %}
-    {% if photo and photo.label %}<span class="card-area">{{ icon('camera') }} {{ photo.label }}</span>{% elif photo and photo.contextual and photo.areaLabel %}<span class="card-area">{{ icon('camera') }} Area photo · {{ photo.areaLabel }} · not the venue</span>{% endif %}
     {{ credit(photo) }}
   </div>
   {% if eyebrow %}<p class="card-eyebrow">{{ eyebrow }}</p>{% endif %}
@@ -105,9 +107,8 @@
 {% macro rowCard(href, photo, title, text='', chips=[], badge='', attrs='', side='') -%}
 <article class="row-card"{{ attrs | safe }}>
   <div class="row-card-media">
-    <a href="{{ href }}" tabindex="-1" aria-hidden="true">{% if photo %}{{ pic(photo.src, photo.alt or title, '(max-width: 700px) 92vw, 280px', false, photo.width, photo.height, '', photo.preserve_framing) }}{% else %}<span class="card-blank"></span>{% endif %}</a>
+    <a href="{{ href }}" tabindex="-1" aria-hidden="true">{% if photo %}{{ pic(photo.src, photo.alt or title, '(max-width: 700px) 92vw, 280px', false, photo.width, photo.height, '', photo.preserve_framing) }}{% else %}{{ blank(href) }}{% endif %}</a>
     {% if badge %}<span class="card-badge">{{ badge }}</span>{% endif %}
-    {% if photo and photo.label %}<span class="card-area card-area-sm">{{ photo.label }}</span>{% elif photo and photo.contextual %}<span class="card-area card-area-sm">Area photo · {{ photo.areaLabel or photo.caption }} · not the venue</span>{% endif %}
     {{ credit(photo) }}
   </div>
   <div class="row-card-body" data-search-text>

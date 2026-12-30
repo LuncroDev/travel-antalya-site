@@ -12,6 +12,18 @@ seo_description: "Antalya's municipal zoo at Kepezaltı, Kepez: lions, bears and
 source_url: "https://zoo.antalya.bel.tr/"
 source_urls: ["https://zoo.antalya.bel.tr/","https://zoo.antalya.bel.tr/iletisim/","https://zoo.antalya.bel.tr/hakkimizda/","https://zoo.antalya.bel.tr/misyonumuz/","https://zoo.antalya.bel.tr/hayvanlar/","https://zoo.antalya.bel.tr/bahce-kurallari/","https://zoo.antalya.bel.tr/ortak-alanlar/","https://zoo.antalya.bel.tr/haberler/","https://zoo.antalya.bel.tr/2026/12/15/antalya-dogal-yasam-parki-nda-dunya-maymun-gunu-etkinligi/","https://zoo.antalya.bel.tr/2026/07/07/dogadan-gelen-canlar-emin-ellerde/","https://zoo.antalya.bel.tr/2025/06/27/dogal-yasam-parkinda-bin-600-hayvan-sicakta-buzlu-meyve-kokteyli-ve-fiskiyelerle-serinletiliyor/","https://hurriyetdailynews.com/rescued-wild-animals-safe-in-antalya-180301"]
 last_checked: "2026-12-22"
+photos_official:
+  - src: "/images/uploads/venue-antalya-natural-life-park-1.jpg"
+    alt: "White and pink flamingos standing by the water in their enclosure"
+    caption: "Flamingos at the park"
+    credit: "Antalya Doğal Yaşam Parkı"
+    source: "https://zoo.antalya.bel.tr/"
+  - src: "/images/uploads/venue-antalya-natural-life-park-2.jpg"
+    alt: "A chestnut pony with a long blond mane"
+    caption: "A pony at the park"
+    credit: "Antalya Doğal Yaşam Parkı"
+    source: "https://zoo.antalya.bel.tr/"
+photo_source: "https://zoo.antalya.bel.tr/"
 ---
 Antalya Natural Life Park (Antalya Doğal Yaşam Parkı) is the zoo run by Antalya Metropolitan Municipality. It sits inside the Kepezaltı picnic grounds in Kepez, on the north-western edge of the city, and many English-language sites simply call it Antalya Zoo. Work on it began in 1989. Today it has shelters for lions, tigers and hoofed animals, a reptile house, a bird house, ponds and small waterfalls, picnic tables and a café. We read the park's own website and its recent news on 22 December 2026, along with a 2023 report in Hürriyet Daily News. We have not visited.
 
