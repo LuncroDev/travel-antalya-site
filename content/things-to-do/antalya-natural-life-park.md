@@ -14,7 +14,7 @@ source_urls: ["https://zoo.antalya.bel.tr/","https://zoo.antalya.bel.tr/iletisim
 last_checked: "2026-12-22"
 photos_official:
   - src: "/images/uploads/venue-antalya-natural-life-park-1.jpg"
-    alt: "White and pink flamingos standing by the water in their enclosure"
+    alt: "White and pink flamingos standing in their enclosure"
     caption: "Flamingos at the park"
     credit: "Antalya Doğal Yaşam Parkı"
     source: "https://zoo.antalya.bel.tr/"

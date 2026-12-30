@@ -20,6 +20,7 @@ photos_official:
     source: "https://commons.wikimedia.org/wiki/File:Sandland,_Internationales_Sandskulpturenfestival_in_Lara,_Antalya.JPG"
     license: "CC BY-SA 4.0"
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+    changes: "Cropped, resized and converted to WebP for the web."
 ---
 **Sandland** is an open-air sand sculpture museum on the public stretch of [Lara Beach](/things-to-do/lara-beach/), east of central Antalya. Sculptors build a whole exhibition out of river sand and water, the museum keeps it standing for a year, then knocks it down and starts again with a new theme. It's an easy, low-key hour, and one of the few things in Lara that works as well in January as in July. We read Sandland's own pages on 12 December 2026.
 
