@@ -1495,12 +1495,11 @@
  "hotels/voyage-belek-golf-spa-w": {
   "page": "https://www.voyagehotel.com/en/voyage-belek-spa",
   "saved": [
-   "/images/uploads/venue-voyage-belek-golf-spa-w-1.jpg"
+   "/images/uploads/venue-voyage-belek-golf-spa-w-1.jpg",
+   "/images/uploads/venue-voyage-belek-golf-spa-w-2.jpg",
+   "/images/uploads/venue-voyage-belek-golf-spa-w-3.jpg"
   ],
-  "errors": [
-   "https://voyagecdn.blob.core.windows.net/mediafiles/uploads/Voyage-Belek-General-View-2637207412574962909.jpg: 200 application/octet-stream",
-   "https://voyagecdn.blob.core.windows.net/mediafiles/uploads/Voyage-Belek-Dublex-Villa-Garden-2637189349395447984.jpg: 200 application/octet-stream"
-  ]
+  "errors": []
  },
  "hotels/nirvana-cosmopolitan-w": {
   "page": "https://www.nirvanahotels.com.tr/oteller/nirvana-cosmopolitan",
@@ -1788,11 +1787,11 @@
  },
  "hotels/voyage-sorgun-w": {
   "page": "https://www.voyagehotel.com/en/voyage-sorgun",
-  "saved": [],
-  "errors": [
-   "https://voyagecdn.blob.core.windows.net/mediafiles/voyage_sorgun/VSO_main_375x375.jpg: 200 application/octet-stream",
-   "https://voyagecdn.blob.core.windows.net/mediafiles/uploads/Voyage-Sorgun-Standard-Room-Bungalow-2637217924229477665.jpg: 200 application/octet-stream"
-  ]
+  "saved": [
+   "/images/uploads/venue-voyage-sorgun-w-1.jpg",
+   "/images/uploads/venue-voyage-sorgun-w-2.jpg"
+  ],
+  "errors": []
  },
  "hotels/carruba-boutique-hotel-kas-w": {
   "page": "https://carrubahotel.com/en",
@@ -1841,6 +1840,467 @@
   "page": "https://www.kirmanpremium.com/leodikya-kirman-premium",
   "saved": [
    "/images/uploads/venue-leodikya-kirman-premium-w-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/1984-2027-01-10-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/1984-angora",
+  "saved": [
+   "/images/uploads/venue-1984-2027-01-10-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-1984-2027-01-10-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/alevli-gunler-2027-01-29-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/alevli-gunler-",
+  "saved": [
+   "/images/uploads/venue-alevli-gunler-2027-01-29-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-alevli-gunler-2027-01-29-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/ayi-2027-04-30-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/ayi-aspendos",
+  "saved": [
+   "/images/uploads/venue-ayi-2027-04-30-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-ayi-2027-04-30-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/barok-ruyasi-2027-01-28-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/opera-bale/barok-ruyasi-antalya-dob",
+  "saved": [
+   "/images/uploads/venue-barok-ruyasi-2027-01-28-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-barok-ruyasi-2027-01-28-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/bir-idam-mahkumunun-son-gunu-2027-03-18-alanya-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/bir-idam-mahkumunun-son-gunu-tiyatro-oyunuu",
+  "saved": [
+   "/images/uploads/venue-bir-idam-mahkumunun-son-gunu-2027-03-18-alanya-bn-1.jpg",
+   "/images/uploads/venue-bir-idam-mahkumunun-son-gunu-2027-03-18-alanya-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/bir-evlilik-muzikali-2027-02-13-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/bir-evlilik-muzikali",
+  "saved": [
+   "/images/uploads/venue-bir-evlilik-muzikali-2027-02-13-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-bir-evlilik-muzikali-2027-02-13-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/birbirimizi-hic-goremeyecekmisiz-2027-03-21-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/birbirimizi-hic-goremeyecekmisiz",
+  "saved": [
+   "/images/uploads/venue-birbirimizi-hic-goremeyecekmisiz-2027-03-21-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-birbirimizi-hic-goremeyecekmisiz-2027-03-21-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/boeing-boeing-2027-02-09-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/boeing-boeing-tiyatro-oyunu",
+  "saved": [
+   "/images/uploads/venue-boeing-boeing-2027-02-09-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-boeing-boeing-2027-02-09-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/ceviz-adam-muzikali-2027-03-21-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/ceviz-adam-muzikali",
+  "saved": [
+   "/images/uploads/venue-ceviz-adam-muzikali-2027-03-21-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-ceviz-adam-muzikali-2027-03-21-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/bremen-mizikacilari-2027-04-30-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/bremen-mizikacilari-aspendos",
+  "saved": [
+   "/images/uploads/venue-bremen-mizikacilari-2027-04-30-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-bremen-mizikacilari-2027-04-30-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/dantel-2027-02-17-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/dantel-tiyatro-oyunu",
+  "saved": [
+   "/images/uploads/venue-dantel-2027-02-17-konyaalti-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/cok-guzel-hareketler-2-2027-02-13-muratpasa-bn": {
+  "page": "https://biletinial.com/en-tr/theatre/cok-guzel-hareketler",
+  "saved": [
+   "/images/uploads/venue-cok-guzel-hareketler-2-2027-02-13-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-cok-guzel-hareketler-2-2027-02-13-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/dil-tengi-alican-ozveren-2027-01-10-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/muzik/dil-tengi-ile-alican-ozveren-ile-deyisler-turkuler",
+  "saved": [
+   "/images/uploads/venue-dil-tengi-alican-ozveren-2027-01-10-konyaalti-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/davetli-misafir-2027-03-19-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/davetli-misafir",
+  "saved": [
+   "/images/uploads/venue-davetli-misafir-2027-03-19-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-davetli-misafir-2027-03-19-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/dogu-demirkol-2027-01-09-muratpasa-bn": {
+  "page": "https://biletinial.com/en-tr/theatre/dogu-demirkol-stand-up-gosterisi",
+  "saved": [
+   "/images/uploads/venue-dogu-demirkol-2027-01-09-muratpasa-bn-1.png",
+   "/images/uploads/venue-dogu-demirkol-2027-01-09-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/dogu-ekspresinde-cinayet-2027-03-21-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-",
+  "saved": [
+   "/images/uploads/venue-dogu-ekspresinde-cinayet-2027-03-21-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-dogu-ekspresinde-cinayet-2027-03-21-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/donusum-franz-kafka-2027-04-27-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/donusum-franz-kafka-tiyatro-",
+  "saved": [
+   "/images/uploads/venue-donusum-franz-kafka-2027-04-27-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-donusum-franz-kafka-2027-04-27-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/fareler-ve-insanlar-2027-03-31-muratpasa-bn": {
+  "page": "https://biletinial.com/en-tr/tiyatro/fareler-ve-insanlar-tiyatro",
+  "saved": [
+   "/images/uploads/venue-fareler-ve-insanlar-2027-03-31-muratpasa-bn-1.png",
+   "/images/uploads/venue-fareler-ve-insanlar-2027-03-31-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/grup-gundogarken-hal-ve-gidis-2027-01-14-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/grup-gundogarken-hal-ve-gidis",
+  "saved": [
+   "/images/uploads/venue-grup-gundogarken-hal-ve-gidis-2027-01-14-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-grup-gundogarken-hal-ve-gidis-2027-01-14-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/fehim-pasa-konagi-2027-02-28-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/fehim-pasa-konagi-baskent",
+  "saved": [
+   "/images/uploads/venue-fehim-pasa-konagi-2027-02-28-konyaalti-bn-1.png",
+   "/images/uploads/venue-fehim-pasa-konagi-2027-02-28-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/etekler-ve-pantolonlar-2027-01-30-muratpasa-bn": {
+  "page": "https://biletinial.com/en-tr/theatre/etekler-ve-pantolonlar",
+  "saved": [
+   "/images/uploads/venue-etekler-ve-pantolonlar-2027-01-30-muratpasa-bn-1.png",
+   "/images/uploads/venue-etekler-ve-pantolonlar-2027-01-30-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/kiz-nesesi-komedi-gecesi-2027-01-27-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/kiz-nesesi-komedi-gecesi",
+  "saved": [
+   "/images/uploads/venue-kiz-nesesi-komedi-gecesi-2027-01-27-konyaalti-bn-1.png",
+   "/images/uploads/venue-kiz-nesesi-komedi-gecesi-2027-01-27-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/icimizdeki-seytan-2027-02-10-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/icimizdeki-seytan",
+  "saved": [
+   "/images/uploads/venue-icimizdeki-seytan-2027-02-10-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-icimizdeki-seytan-2027-02-10-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/kredi-2027-02-21-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/kredi",
+  "saved": [
+   "/images/uploads/venue-kredi-2027-02-21-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-kredi-2027-02-21-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/kurk-mantolu-madonna-2027-01-10-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/kurk-mantolu-madonna-oyun",
+  "saved": [
+   "/images/uploads/venue-kurk-mantolu-madonna-2027-01-10-konyaalti-bn-1.png",
+   "/images/uploads/venue-kurk-mantolu-madonna-2027-01-10-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/ozanlarin-izinden-2027-01-10-alanya-bn": {
+  "page": "https://biletinial.com/tr-tr/muzik/ozanlarin-izinden",
+  "saved": [
+   "/images/uploads/venue-ozanlarin-izinden-2027-01-10-alanya-bn-1.jpg",
+   "/images/uploads/venue-ozanlarin-izinden-2027-01-10-alanya-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/rammstein-symphonic-experience-2027-02-03-muratpasa-bn": {
+  "page": "https://biletinial.com/en-tr/muzik/rammstein-symphonic-experience",
+  "saved": [
+   "/images/uploads/venue-rammstein-symphonic-experience-2027-02-03-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-rammstein-symphonic-experience-2027-02-03-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/ozge-arslan-solo-konser-2027-01-19-muratpasa-bn": {
+  "page": "https://biletinial.com/en-tr/music/ozge-arslan-solo-konser",
+  "saved": [
+   "/images/uploads/venue-ozge-arslan-solo-konser-2027-01-19-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-ozge-arslan-solo-konser-2027-01-19-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/romeo-juliet-2027-01-19-konyaalti-bn": {
+  "page": "https://biletinial.com/en-tr/theatre/romeo-juliet-sek",
+  "saved": [
+   "/images/uploads/venue-romeo-juliet-2027-01-19-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-romeo-juliet-2027-01-19-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/secmen-lazim-2027-02-04-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/secmen-lazim",
+  "saved": [
+   "/images/uploads/venue-secmen-lazim-2027-02-04-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-secmen-lazim-2027-02-04-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/sefa-doganay-tek-mi-sandiniz-2027-04-12-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/sefa-doganay-kokpit",
+  "saved": [
+   "/images/uploads/venue-sefa-doganay-tek-mi-sandiniz-2027-04-12-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-sefa-doganay-tek-mi-sandiniz-2027-04-12-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/soytarilar-2027-03-25-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/soytarilar-tiyatro-oyunu",
+  "saved": [
+   "/images/uploads/venue-soytarilar-2027-03-25-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-soytarilar-2027-03-25-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/sefiller-2027-02-02-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/sefiller-sek",
+  "saved": [
+   "/images/uploads/venue-sefiller-2027-02-02-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-sefiller-2027-02-02-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/turan-sengul-konseri-2027-06-05-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/muzik/turan-sengul-konseri",
+  "saved": [
+   "/images/uploads/venue-turan-sengul-konseri-2027-06-05-konyaalti-bn-1.png",
+   "/images/uploads/venue-turan-sengul-konseri-2027-06-05-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/yaralarim-asktandir-2027-02-05-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/yaralarim-asktandir-moda",
+  "saved": [
+   "/images/uploads/venue-yaralarim-asktandir-2027-02-05-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-yaralarim-asktandir-2027-02-05-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/suc-ve-ceza-2027-01-06-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/suc-ve-ceza-sek",
+  "saved": [
+   "/images/uploads/venue-suc-ve-ceza-2027-01-06-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-suc-ve-ceza-2027-01-06-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/world-ballet-gala-2027-03-13-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/world-ballet-gala",
+  "saved": [
+   "/images/uploads/venue-world-ballet-gala-2027-03-13-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-world-ballet-gala-2027-03-13-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/yunus-emre-oratoryosu-2027-01-30-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/opera-bale/yunus-emre-oratoryosu-antalya-dob",
+  "saved": [
+   "/images/uploads/venue-yunus-emre-oratoryosu-2027-01-30-muratpasa-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/yeraltindan-notlar-2027-01-18-muratpasa-bn": {
+  "page": "https://biletinial.com/en-tr/theatre/yeraltindan-notlar-ays",
+  "saved": [
+   "/images/uploads/venue-yeraltindan-notlar-2027-01-18-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-yeraltindan-notlar-2027-01-18-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/ahududu-2027-01-04-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/ahududu-ss",
+  "saved": [
+   "/images/uploads/venue-ahududu-2027-01-04-muratpasa-bn-1.png",
+   "/images/uploads/venue-ahududu-2027-01-04-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/ali-congun-adliye-cayi-2027-01-27-muratpasa-bn": {
+  "page": "https://biletinial.com/en-tr/theatre/ali-congun-adliye-cayi-stand-up",
+  "saved": [
+   "/images/uploads/venue-ali-congun-adliye-cayi-2027-01-27-muratpasa-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/bosanma-teklifi-2027-03-31-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/bosanma-teklifi",
+  "saved": [
+   "/images/uploads/venue-bosanma-teklifi-2027-03-31-muratpasa-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/ben-fidel-2027-01-08-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/ben-fidel",
+  "saved": [
+   "/images/uploads/venue-ben-fidel-2027-01-08-konyaalti-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/cambazin-cenazesi-2027-03-18-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/cambazin-cenazesi-bati",
+  "saved": [
+   "/images/uploads/venue-cambazin-cenazesi-2027-03-18-muratpasa-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/bengi-apak-buyulu-degil-2027-01-17-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/theatre/bengi-apak-stand-up",
+  "saved": [
+   "/images/uploads/venue-bengi-apak-buyulu-degil-2027-01-17-muratpasa-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/cizmeli-kedi-muzikali-2027-01-24-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/cizmeli-kedi-muzikali-f-prod",
+  "saved": [
+   "/images/uploads/venue-cizmeli-kedi-muzikali-2027-01-24-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-cizmeli-kedi-muzikali-2027-01-24-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/emrah-kaman-yuksek-gelirim-2-2027-02-19-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/emrah-kaman-yuksek-gelirim-versiyon-iki",
+  "saved": [
+   "/images/uploads/venue-emrah-kaman-yuksek-gelirim-2-2027-02-19-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-emrah-kaman-yuksek-gelirim-2-2027-02-19-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/cem-isciler-acik-konusuyorum-2027-01-21-muratpasa-bn": {
+  "page": "https://biletinial.com/en-tr/theatre/cem-isciler-stand-up",
+  "saved": [
+   "/images/uploads/venue-cem-isciler-acik-konusuyorum-2027-01-21-muratpasa-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/findikkiran-the-nutcracker-2027-01-12-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/opera-bale/findikkiran-antdob",
+  "saved": [
+   "/images/uploads/venue-findikkiran-the-nutcracker-2027-01-12-muratpasa-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/haybeden-gercekustu-ask-2027-01-31-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/haybeden-gercekustu-ask-kyb",
+  "saved": [
+   "/images/uploads/venue-haybeden-gercekustu-ask-2027-01-31-konyaalti-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/hastalik-hastasi-2027-01-09-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/hastalik-hastasi-promiyer",
+  "saved": [
+   "/images/uploads/venue-hastalik-hastasi-2027-01-09-konyaalti-bn-1.jpg",
+   "/images/uploads/venue-hastalik-hastasi-2027-01-09-konyaalti-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/olaganustu-bir-gece-2027-02-26-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece",
+  "saved": [
+   "/images/uploads/venue-olaganustu-bir-gece-2027-02-26-muratpasa-bn-1.jpg",
+   "/images/uploads/venue-olaganustu-bir-gece-2027-02-26-muratpasa-bn-2.jpg"
+  ],
+  "errors": []
+ },
+ "events/kuyucakli-yusuf-2027-01-14-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius",
+  "saved": [
+   "/images/uploads/venue-kuyucakli-yusuf-2027-01-14-konyaalti-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/kocamin-karisi-2027-02-25-muratpasa-bn": {
+  "page": "https://biletinial.com/en-tr/tiyatro/kocamin-karisi-tiyatro-oyunu",
+  "saved": [
+   "/images/uploads/venue-kocamin-karisi-2027-02-25-muratpasa-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/olunce-ara-2027-01-26-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/olunce-ara",
+  "saved": [
+   "/images/uploads/venue-olunce-ara-2027-01-26-muratpasa-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/ozgur-turhan-yepyenisi-2027-01-22-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/ozgur-turhan-yepyenisi",
+  "saved": [
+   "/images/uploads/venue-ozgur-turhan-yepyenisi-2027-01-22-muratpasa-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/rock-sympho-show-2027-02-02-kepez-bn": {
+  "page": "https://biletinial.com/tr-tr/muzik/prime-orchestra-rock-sympho-show",
+  "saved": [
+   "/images/uploads/venue-rock-sympho-show-2027-02-02-kepez-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/emir-can-igrek-konseri-2027-04-10-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/muzik/emir-can-igrek-jj",
+  "saved": [
+   "/images/uploads/venue-emir-can-igrek-konseri-2027-04-10-konyaalti-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/sergen-deveci-ketenpere-olan-2027-01-29-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/sergen-deveci-ketenpere-olan-stand-up",
+  "saved": [
+   "/images/uploads/venue-sergen-deveci-ketenpere-olan-2027-01-29-konyaalti-bn-1.jpg"
+  ],
+  "errors": []
+ },
+ "events/tut-elimden-rovni-2027-01-24-konyaalti-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/tut-elimden-rovni-tiyatro",
+  "saved": [
+   "/images/uploads/venue-tut-elimden-rovni-2027-01-24-konyaalti-bn-1.jpg"
   ],
   "errors": []
  }
