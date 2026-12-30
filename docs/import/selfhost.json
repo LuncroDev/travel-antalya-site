@@ -1201,5 +1201,13 @@
    "https://content.selectumhotels.com/v1/selectum-luxury-resort-belek/db8f589eaa714a27adb4b1b8425cee09.jpg",
    "https://content.selectumhotels.com/v1/selectum-luxury-resort-belek/c0890f0bd609431b853ed0ef4be06fd4.jpg"
   ]
+ },
+ "hotels/papillon-ayscha": {
+  "page": "https://papillon.com.tr/en/papillon-ayscha/",
+  "images": [
+   "https://papillon.com.tr/wp-content/uploads/2026/01/Papillon-Ayscha-Inspire-Drone-10.jpg",
+   "https://papillon.com.tr/wp-content/uploads/2026/01/Papillon-Ayscha-Inspire-Drone-13.jpg",
+   "https://papillon.com.tr/wp-content/uploads/2026/01/Papillon-Ayscha-Restaurant-Coral-02.jpg"
+  ]
  }
 }
