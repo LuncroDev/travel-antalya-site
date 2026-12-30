@@ -1373,5 +1373,14 @@
    "/images/uploads/venue-selectum-luxury-resort-belek-4.jpg"
   ],
   "errors": []
+ },
+ "hotels/papillon-ayscha": {
+  "page": "https://papillon.com.tr/en/papillon-ayscha/",
+  "saved": [
+   "/images/uploads/venue-papillon-ayscha-1.jpg",
+   "/images/uploads/venue-papillon-ayscha-2.jpg",
+   "/images/uploads/venue-papillon-ayscha-3.jpg"
+  ],
+  "errors": []
  }
 }
