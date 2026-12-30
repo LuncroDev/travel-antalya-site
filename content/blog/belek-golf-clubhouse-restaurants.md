@@ -102,7 +102,7 @@ The Golf Club Restaurant & Terrace looks over the course and promises a range of
 
 ### ROBINSON Nobilis
 
-ROBINSON describes a "stately clubhouse in ancient Roman style" with an outdoor terrace across the course. That's the building in our cover photo, taken in 2009. The resort lists:
+ROBINSON describes a "stately clubhouse in ancient Roman style" with an outdoor terrace across the course. The resort lists:
 
 - **Golf clubhouse bar:** 08:00–19:00. ROBINSON's own guests get drinks all day, except selected wines, sparkling wines, spirits and specialities.
 - **Golf Clubhouse restaurant:** additional charge, open "certain evenings".

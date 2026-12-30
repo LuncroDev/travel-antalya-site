@@ -75,7 +75,7 @@ To sleep out here, [Wyndham Garden Antalya Konyaaltı](/hotels/wyndham-garden-an
 
 ## 4. Spend a rainy afternoon at Antalya Aquarium
 
-The aquarium stands at Dumlupınar Bulvarı No. 502 in Arapsuyu, about 70 m from the beach. Its centrepiece is a 131 m walk-through tunnel under one huge tank, which opens beside the wreck of the Italian bomber in our photo. Add Snow World, a cold hall full of real snow, and WildPark, a reptile house.
+The aquarium stands at Dumlupınar Bulvarı No. 502 in Arapsuyu, about 70 m from the beach. Its centrepiece is a 131 m walk-through tunnel under one huge tank, which opens beside the wreck of an Italian bomber. Add Snow World, a cold hall full of real snow, and WildPark, a reptile house.
 
 - **Hours:** 10:00–20:00 on the contact page and the FAQ. The visiting-hours page says every day, though another line on it says weekdays, so ring 0242 245 65 65 before a weekend visit.
 - **Last entry:** arrive at least 30 minutes before closing.

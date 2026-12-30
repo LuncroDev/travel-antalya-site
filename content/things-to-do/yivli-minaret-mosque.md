@@ -47,4 +47,4 @@ Use Yivli Minaret as a short, flexible stop rather than the anchor for a tightly
 
 For six more historic mosques nearby, including [Murat Paşa](/things-to-do/murat-pasa-mosque/), see our guide to [historic mosques in Antalya](/blog/historic-mosques-in-antalya/).
 
-There are no admission prices or fixed sightseeing hours in this guide because we have not verified a current schedule. Check local notices on arrival. The licensed photograph shows the actual mosque and minaret, not a substitute building elsewhere in Türkiye.
+There are no admission prices or fixed sightseeing hours in this guide because we have not verified a current schedule. Check local notices on arrival.

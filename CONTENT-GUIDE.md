@@ -113,9 +113,11 @@ German and Russian, distances in Russian (`_data/infoPages.js`). Do not write th
    source URL, caption, `kind` (`property` or `destination`), `district_slug`, and for properties
    `property_slug`. Save the file under `images/editorial/` and run `python3 scripts/optimize-images.py`.
 7. **No text about photos, on any page (owner's rule, 30 December 2026).** Never write "example photo", "area photo", "archive
-   photo", "stock photo", "illustrative", "not the venue", "the photo above shows", or a photographer's name: not on a picture, not
-   under it, not in an alt text, not in the article. A caption says what the picture shows in a few words, with the year if the
-   photo is old: `The main pool, 2015`. Photographer, source and licence appear only on `/photography/`, which fills itself.
+   photo", "stock photo", "illustrative", "not the venue", "the photo above shows", "our photo", "the photos on this page", or a
+   photographer's name: not on a picture, not under it, not in an alt text, not in the article. A caption says what the picture
+   shows in a few words, without the date it was taken: `The main pool`, not `The main pool, 2015`. In
+   `_data/editorialPhotos.json` that date goes into `taken`, which is never printed. A hotel with current photos of its own
+   shows only those. Photographer, source and licence appear only on `/photography/`, which fills itself.
    `npm run validate` fails when such a text comes back.
 8. **The right photo or none.** A hotel, golf club or sight needs a photo of the place itself; without one, do not add the entry
    yet (a test checks this). A restaurant without a photo gets a drawn panel by itself. Never use a district photo, another

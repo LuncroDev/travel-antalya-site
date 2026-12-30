@@ -31,7 +31,7 @@ The ministry's Turkish Museums portal traces Patara back a long way:
 
 ## Highlights
 
-- **The assembly hall (bouleuterion).** The building in our photo: 42.80 × 32.60 m, built in the late 2nd or early 1st century BC, for about 1,400 people. The portal says it was restored with the support of Türkiye's Grand National Assembly, a fitting patron for a parliament building.
+- **The assembly hall (bouleuterion).** It measures 42.80 × 32.60 m and was built in the late 2nd or early 1st century BC, for about 1,400 people. The portal says it was restored with the support of Türkiye's Grand National Assembly, a fitting patron for a parliament building.
 - **The theatre.** On the north slope of Kurşunlu Hill, with 34 rows of seats for about 5,000 people and a stage building 41.5 m long. Its first phase is Hellenistic; muze.gov.tr says it was rebuilt after an earthquake in AD 147.
 - **Nero's lighthouse.** Its inscription records that Emperor Nero ordered it built in AD 64/65 "for the safety of sailors". Today it stands about 500 m from the shore.
 - **The harbour street.** A colonnaded street 12.60 m wide, which the portal calls the largest and best-preserved ancient street in Anatolia.

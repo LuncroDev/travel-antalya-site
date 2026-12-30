@@ -77,7 +77,7 @@ BAYOU Madventure Park has several slides, led by one called King Cobra; no count
 
 ## Galen Spa by Natura Bissé
 
-The spa has a Turkish hammam, a Finnish sauna, a relaxation pool and a thalasso pool, with Natura Bissé facials and body treatments. Prices sit in a treatment menu we couldn't open. Some photos in our gallery are older pictures from before the BAYOU rebrand and may not match today's rooms.
+The spa has a Turkish hammam, a Finnish sauna, a relaxation pool and a thalasso pool, with Natura Bissé facials and body treatments. Prices sit in a treatment menu we couldn't open.
 
 ## Questions before you book
 

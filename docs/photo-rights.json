@@ -8321,6 +8321,27 @@
       "src": "/images/uploads/venue-selectum-luxury-resort-belek-4.jpg",
       "source_page": "https://luxuryresortbelek.selectumhotels.com/en/pool-and-beach/pools",
       "accepted_on": "2026-12-30"
+    },
+    {
+      "venue_slug": "papillon-ayscha",
+      "venue_title": "Papillon Ayscha",
+      "src": "/images/uploads/venue-papillon-ayscha-1.jpg",
+      "source_page": "https://papillon.com.tr/en/papillon-ayscha/",
+      "accepted_on": "2026-12-30"
+    },
+    {
+      "venue_slug": "papillon-ayscha",
+      "venue_title": "Papillon Ayscha",
+      "src": "/images/uploads/venue-papillon-ayscha-2.jpg",
+      "source_page": "https://papillon.com.tr/en/papillon-ayscha/",
+      "accepted_on": "2026-12-30"
+    },
+    {
+      "venue_slug": "papillon-ayscha",
+      "venue_title": "Papillon Ayscha",
+      "src": "/images/uploads/venue-papillon-ayscha-3.jpg",
+      "source_page": "https://papillon.com.tr/en/papillon-ayscha/",
+      "accepted_on": "2026-12-30"
     }
   ]
 }

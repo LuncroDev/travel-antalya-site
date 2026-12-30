@@ -19,7 +19,7 @@ Kaleiçi Museum is a good choice if your old-town walk leaves you wondering what
 
 ## Two buildings, two perspectives
 
-The museum occupies two protected historic buildings restored by Suna and İnan Kıraç in 1993–1995. The house presents late Ottoman domestic life through reconstructed scenes, including coffee service, a groom's shave and a henna night. These are staged historical displays, not photographs of living residents.
+The museum occupies two protected historic buildings restored by Suna and İnan Kıraç in 1993–1995. The house presents late Ottoman domestic life through reconstructed scenes, including coffee service, a groom's shave and a henna night. These are staged historical displays.
 
 Across the courtyard, the former Aya Yorgi church offers a different setting. The provincial culture directorate records its restoration in 1863 and identifies Çanakkale ceramics among the museum displays. The house and church together make this more than a collection of objects: the buildings themselves deserve attention. [Official museum description](https://antalya.ktb.gov.tr/TR-310233/suna--inan-kirac-kaleici-muzesi.html).
 

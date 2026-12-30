@@ -31,13 +31,19 @@ faq:
   - q: "Can a family of four use a Standard Room?"
     a: "The 28 m² Standard Room in the main building takes up to three adults and one child, with a double and a single bed. Larger families should look at the Family, Connection Family or Select Family categories."
 photos_official:
+  - src: "/images/uploads/venue-papillon-ayscha-1.jpg"
+    alt: "The main pool with white parasols among palms and pines, hotel buildings behind it and mountains on the horizon"
+    caption: "The main pool among the pines"
+  - src: "/images/uploads/venue-papillon-ayscha-2.jpg"
+    alt: "The pools, water slides and gardens from above, with the beach and two piers on a turquoise sea"
+    caption: "The pools, the beach and the piers"
   - src: "/images/uploads/venue-papillon-ayscha-p01.webp"
-  - src: "/images/uploads/venue-papillon-ayscha-p02.webp"
-    credit: "edykbo / Wikimedia Commons"
-    license: "CC BY 3.0"
-    license_url: "https://creativecommons.org/licenses/by/3.0/"
-    source: "https://commons.wikimedia.org/wiki/File:PAPILLON_AYSCHA_5_(2015)_-_panoramio_(19).jpg"
-photo_source: "https://papillon.com.tr/en/papillon-hotels-6/"
+    alt: "Villas with tiled roofs around long curved pools, seen from straight above"
+    caption: "The villas and their pools"
+  - src: "/images/uploads/venue-papillon-ayscha-3.jpg"
+    alt: "White tables and turquoise chairs under hanging glass lamps in the Coral restaurant"
+    caption: "Coral, one of the à la carte restaurants"
+photo_source: "https://papillon.com.tr/en/papillon-ayscha/"
 vibes: ["lux", "kids"]
 ---
 Papillon Ayscha is the villa resort of Papillon Hotels, the Belek group that also runs Papillon Zeugma Relaxury and Papillon Belvil. Papillon presents it as its ultra all-inclusive hotel, and it is the only one of the three with a collection of large private-pool villas. We read the hotel's official English pages on 21 December 2026; its fact sheet PDF would not open for us, so some details below are marked as unpublished.

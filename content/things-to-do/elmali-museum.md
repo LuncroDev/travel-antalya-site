@@ -67,6 +67,6 @@ Our [Elmalı day trip guide](/blog/elmali-and-bey-mountains-day-trip/) covers th
 ## Tips
 
 - **Start upstairs if time is short.** The painted tombs and the treasure room are the highlights.
-- **Combine with a walk.** Elmalı's old streets of timber houses, like the one in our photo, are worth a wander after your visit.
+- **Combine with a walk.** Elmalı's old streets of timber houses are worth a wander after your visit.
 - **See the real tombs another way.** For Lycian tombs in their landscape, read our [guide to Lycian rock tombs](/blog/lycian-rock-tombs/).
 - **More museums:** our [rainy-day museums guide](/blog/antalya-museums-rainy-day/) lists what's open around Antalya, and the [Elmalı district page](/destinations/elmali/) has more on the area.

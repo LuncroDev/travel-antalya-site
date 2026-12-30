@@ -28,7 +28,7 @@ Recent reports describe hoardings and a building site at the old address on Kony
 
 ### A landmark building, judged unsafe
 
-From 1972 until 2025 the museum used one building on Konyaaltı Caddesi. The provincial culture directorate notes that it won a special award from the Council of Europe in 1988 and had 13 exhibition halls. The ministry's page lists what made it famous: statues from Perge, including the Weary Herakles and the Dancer; a hall of Roman emperors; the Herakles Sarcophagus; the Elmalı coin hoard; and Neanderthal bones from Karain Cave. The statue in our photo is a marble dancing woman from Perge, photographed in those galleries before the closure.
+From 1972 until 2025 the museum used one building on Konyaaltı Caddesi. The provincial culture directorate notes that it won a special award from the Council of Europe in 1988 and had 13 exhibition halls. The ministry's page lists what made it famous: statues from Perge, including the Weary Herakles and the Dancer; a hall of Roman emperors; the Herakles Sarcophagus; the Elmalı coin hoard; and Neanderthal bones from Karain Cave.
 
 In 2025 the ministry decided the building could not stay. The news agency DHA reported in September 2025 that it had been judged not earthquake-resistant and that the ministry ordered its demolition. Birol İnceciköz, the ministry's director general of cultural heritage and museums, told DHA in March 2025 that the building's structural problems made a new museum necessary. Not everyone agreed. Cumhuriyet reported in August 2025 that the ministry had not shared its structural analysis with the Chamber of Civil Engineers, and that professional bodies had gone to court.
 

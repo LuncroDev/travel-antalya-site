@@ -36,31 +36,29 @@ test('no JavaScript still exposes hotel and event content',async({browser,baseUR
 test('dining and golf filters, clear, and profile links',async({page})=>{
  for(const section of ['restaurants','golf']){await page.goto('/'+section+'/');const total=await page.locator('[data-venue]').count();expect(total).toBeGreaterThan(0);await page.locator('input[name=q]').fill('not-a-real-venue-123');await expect(page.locator('[data-venue-empty]')).toBeVisible();await page.locator('[data-venue-reset]').click();await expect(page.locator('[data-venue]:not([hidden])')).toHaveCount(total);await page.locator('[data-venue] h3 a').first().click();await expect(page.locator('h1')).not.toBeEmpty();await expect(page.locator('.related-guide a').first()).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();await page.screenshot({path:test.info().outputPath(section+'-profile.png'),fullPage:true});}
 });
-test('hotel galleries show the hotel first, then the area, with plain captions',async({page})=>{
- await page.goto('/hotels/rixos-premium-belek/');expect(await page.locator('.editorial-photo').count()).toBeGreaterThan(0);await expect(page.locator('.editorial-gallery h2')).toHaveText(['Photos','Around the area']);await expect(page.locator('.editorial-gallery').first()).toContainText('2015');await expect(page.locator('.editorial-gallery').first()).not.toContainText(/archiv|may differ/i);await expect(page.getByRole('link',{name:'Photo sources',exact:true}).first()).toHaveAttribute('href','/photography/');await page.screenshot({path:test.info().outputPath('hotel-gallery.png'),fullPage:true});
+test('hotel pages show the hotel at the top and the area below, with plain captions',async({page})=>{
+ await page.goto('/hotels/rixos-premium-belek/');await expect(page.locator('.detail-gallery img')).toHaveCount(3);await expect(page.locator('.editorial-gallery h2')).toHaveText(['Around the area']);
+ for(const text of await page.locator('figcaption').allTextContents())expect(text).not.toMatch(/archiv|may differ|\b(19|20)\d\d\b/i);
+ await expect(page.getByRole('link',{name:'Photo sources',exact:true}).first()).toHaveAttribute('href','/photography/');await page.screenshot({path:test.info().outputPath('hotel-gallery.png'),fullPage:true});
  // Credits sit on the photo sources page, not on the images (owner decision, November 2026).
  await page.goto('/photography/');await expect(page.locator('.editorial-photo .photo-credit a[href*="RIXOS_PREMIUM_BELEK"]').first()).toHaveAttribute('href',/^https:/);
 });
 test('homepage fits tablet widths',async({page})=>{for(const width of [768,1024]){await page.setViewportSize({width,height:900});await page.goto('/');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();}});
 
-test('reviewed property photographs load with intact framing',async({page})=>{
+test('the free hotel pictures of earlier years stay off the hotel pages and keep their framing on the sources page',async({page})=>{
  test.setTimeout(180000);
  const reviewedSlugs=new Set(require('../../docs/hotel-photo-sources.json').photos.map(p=>p.property_slug));
  for(const slug of [...reviewedSlugs].sort()){
   await page.goto('/hotels/'+slug+'/');
-  const propertyImages=page.locator('.editorial-gallery img[data-preserve-framing]');
-  const count=await propertyImages.count();expect(count).toBeGreaterThan(0);expect(count).toBeLessThanOrEqual(4);
-  for(const image of await propertyImages.all()){
-   await image.scrollIntoViewIfNeeded();
-   await expect.poll(()=>image.evaluate(el=>el.complete&&el.naturalWidth>0)).toBeTruthy();
-   await expect(image).toHaveCSS('object-fit','contain');
-  }
+  await expect(page.locator('.detail-gallery img').first()).toBeVisible();
+  await expect(page.locator('.editorial-gallery img[data-preserve-framing]')).toHaveCount(0);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBeTruthy();
   if(slug==='lara-barut-collection')await expect(page.locator('h1')).toContainText('BAYOU Lara');
-  if(slug==='the-marmara-antalya')await page.locator('.editorial-gallery').first().screenshot({path:test.info().outputPath('marmara-gallery.png')});
  }
+ await page.goto('/photography/');const image=page.locator('.editorial-photo img[data-preserve-framing]').first();
+ await image.scrollIntoViewIfNeeded();await expect.poll(()=>image.evaluate(el=>el.complete&&el.naturalWidth>0)).toBeTruthy();await expect(image).toHaveCSS('object-fit','contain');
  // The watermark note travels with the credit, which is on the photo sources page.
- await page.goto('/photography/');await expect(page.locator('.editorial-photo',{hasText:'The Marmara Antalya'}).filter({hasText:'watermark retained'})).toHaveCount(1);
+ await expect(page.locator('.editorial-photo',{hasText:'The Marmara Antalya'}).filter({hasText:'watermark retained'})).toHaveCount(1);
 });
 
 test('ANFAS trade fairs have inclusive date filters and clear visitor eligibility',async({page})=>{

@@ -33,6 +33,4 @@ Use our [Alanya in a day](/blog/alanya-in-a-day/) guide to organise the wider ou
 
 Historic stairs are part of the experience, not a minor detail. Wear shoes you can climb in and ask staff about the route before buying a ticket if steep steps are a concern. Do not assume that reaching the harbour means every interior level is accessible without stairs.
 
-Current admission prices, last-entry times and any combined-ticket arrangements were not confirmed for this guide. Check with the ticket desk or the [municipality's monument service](https://isletmeler.alanya.bel.tr/alanya-oren-yerleri/) before planning a tight connection. A photograph taken outside does not establish whether the interior is open that day.
-
-Our real photograph shows the Red Tower in the foreground with the castle hillside behind. It illustrates their relationship, not a direct, level walking route between them.
+Current admission prices, last-entry times and any combined-ticket arrangements were not confirmed for this guide. Check with the ticket desk or the [municipality's monument service](https://isletmeler.alanya.bel.tr/alanya-oren-yerleri/) before planning a tight connection.

@@ -16,7 +16,7 @@ test('all remediated heroes use the documented replacement and say only what the
       assert.equal(img.getAttribute('src'),opt(p.src,i===0?1280:640),key);
       // Credits and licences are published on /photography/, not under each photo.
       assert.equal(!!p.contextual,false,key);
-      assert.equal(f.querySelector('figcaption')?.textContent||'',photoCaption(p),key);
+      assert.equal(f.querySelector('figcaption')?.textContent||'',photoCaption(p)===data.title?'':photoCaption(p),key);
       if(p.preserve_framing){assert.equal(img.style.objectFit,'contain',key);assert.equal(img.style.transform,'none',key);}
       assert.equal(f.querySelectorAll('a[href=""]').length,0,key);
     }

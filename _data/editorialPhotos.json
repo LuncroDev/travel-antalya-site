@@ -199,8 +199,8 @@
  {
   "id": "gloria-golf",
   "src": "/images/editorial/gloria-golf.jpg",
-  "alt": "Gloria golf course in Belek, April 2005",
-  "caption": "Gloria golf course in Belek, April 2005",
+  "alt": "Gloria golf course in Belek",
+  "caption": "Gloria golf course in Belek",
   "region": "belek",
   "kind": "destination",
   "author": "R-E-AL",
@@ -223,13 +223,14 @@
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/2005-04_Belek_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "historical": true,
   "width": 1792,
-  "height": 1200
+  "height": 1200,
+  "taken": "April 2005"
  },
  {
   "id": "nobilis-golf",
   "src": "/images/editorial/nobilis-golf.jpg",
-  "alt": "Nobilis golf clubhouse in Belek, November 2009",
-  "caption": "Nobilis golf clubhouse in Belek, November 2009",
+  "alt": "Nobilis golf clubhouse in Belek",
+  "caption": "Nobilis golf clubhouse in Belek",
   "region": "belek",
   "kind": "destination",
   "author": "R-E-AL",
@@ -252,7 +253,8 @@
   "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2009-11-12-Belek-Nobilis-2.JPG/1920px-2009-11-12-Belek-Nobilis-2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "historical": true,
   "width": 1920,
-  "height": 1440
+  "height": 1440,
+  "taken": "November 2009"
  },
  {
   "id": "alanya-tower",
@@ -453,8 +455,8 @@
  {
   "id": "kaleici-museum",
   "src": "/images/editorial/kaleici-museum.jpg",
-  "alt": "Reconstructed Ottoman room at the Suna and İnan Kıraç Kaleiçi Museum, 2012",
-  "caption": "Reconstructed Ottoman room at the Suna and İnan Kıraç Kaleiçi Museum, 2012",
+  "alt": "Reconstructed Ottoman room at the Suna and İnan Kıraç Kaleiçi Museum",
+  "caption": "Reconstructed Ottoman room at the Suna and İnan Kıraç Kaleiçi Museum",
   "region": "muratpasa",
   "kind": "destination",
   "author": "Dosseman",
@@ -476,13 +478,14 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Antalya_Kaleici_museum_2012_5844.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
   "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Antalya_Kaleici_museum_2012_5844.jpg/1920px-Antalya_Kaleici_museum_2012_5844.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "width": 1920,
-  "height": 1278
+  "height": 1278,
+  "taken": "2012"
  },
  {
   "id": "konyaalti-cliffs",
   "src": "/images/editorial/konyaalti-cliffs.jpg",
-  "alt": "View west towards Konyaaltı Beach and the Bey Mountains, February 2018",
-  "caption": "View west towards Konyaaltı Beach and the Bey Mountains, February 2018",
+  "alt": "View west towards Konyaaltı Beach and the Bey Mountains",
+  "caption": "View west towards Konyaaltı Beach and the Bey Mountains",
   "region": "konyaalti",
   "kind": "destination",
   "author": "Esginmurat",
@@ -504,13 +507,14 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Falezlerden_Antalya_Konyaalt%C4%B1_Plaj%C4%B1na_do%C4%9Fru_bir_g%C3%B6r%C3%BCn%C3%BCm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
   "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Falezlerden_Antalya_Konyaalt%C4%B1_Plaj%C4%B1na_do%C4%9Fru_bir_g%C3%B6r%C3%BCn%C3%BCm.jpg/1920px-Falezlerden_Antalya_Konyaalt%C4%B1_Plaj%C4%B1na_do%C4%9Fru_bir_g%C3%B6r%C3%BCn%C3%BCm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "width": 1920,
-  "height": 1080
+  "height": 1080,
+  "taken": "February 2018"
  },
  {
   "id": "konyaalti-welcome",
   "src": "/images/editorial/konyaalti-welcome.jpg",
-  "alt": "Welcome sign at Konyaaltı Beach, March 2022",
-  "caption": "Welcome sign at Konyaaltı Beach, March 2022",
+  "alt": "Welcome sign at Konyaaltı Beach",
+  "caption": "Welcome sign at Konyaaltı Beach",
   "region": "konyaalti",
   "kind": "destination",
   "author": "Sharon Hahn Darlin",
@@ -532,7 +536,8 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Konyaalt%C4%B1_Beach%2C_Antalya%2C_Turkey%2C_March_2022_-_Welcome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
   "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Konyaalt%C4%B1_Beach%2C_Antalya%2C_Turkey%2C_March_2022_-_Welcome.jpg/1920px-Konyaalt%C4%B1_Beach%2C_Antalya%2C_Turkey%2C_March_2022_-_Welcome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "width": 1920,
-  "height": 1070
+  "height": 1070,
+  "taken": "March 2022"
  },
  {
   "id": "manavgat-waterfall",
@@ -565,8 +570,8 @@
  {
   "id": "side-theatre",
   "src": "/images/editorial/side-theatre.jpg",
-  "alt": "Roman theatre seating at Side, January 2023",
-  "caption": "Roman theatre seating at Side, January 2023",
+  "alt": "Roman theatre seating at Side",
+  "caption": "Roman theatre seating at Side",
   "region": "manavgat",
   "kind": "destination",
   "author": "Maksym Kozlenko",
@@ -588,7 +593,8 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/2023-01-15_Roman_theatre_cavea%2C_Side%2C_Turkey_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
   "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2023-01-15_Roman_theatre_cavea%2C_Side%2C_Turkey_1.jpg/1920px-2023-01-15_Roman_theatre_cavea%2C_Side%2C_Turkey_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "width": 1920,
-  "height": 1440
+  "height": 1440,
+  "taken": "January 2023"
  },
  {
   "id": "alanya-castle",
@@ -677,8 +683,8 @@
  {
   "id": "phaselis-harbour",
   "src": "/images/editorial/phaselis-harbour.jpg",
-  "alt": "South harbour bay at ancient Phaselis, September 2024",
-  "caption": "South harbour bay at ancient Phaselis, September 2024",
+  "alt": "South harbour bay at ancient Phaselis",
+  "caption": "South harbour bay at ancient Phaselis",
   "region": "kemer",
   "kind": "destination",
   "author": "Rigorius",
@@ -700,7 +706,8 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Phaselis_South-Harbour_20240930_095728.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
   "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Phaselis_South-Harbour_20240930_095728.jpg/1920px-Phaselis_South-Harbour_20240930_095728.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "width": 1920,
-  "height": 1081
+  "height": 1081,
+  "taken": "September 2024"
  },
  {
   "id": "kemer-marina",
@@ -761,8 +768,8 @@
  {
   "id": "patara-beach",
   "src": "/images/editorial/patara-beach.jpg",
-  "alt": "Patara Beach in Kaş district, November 2015",
-  "caption": "Patara Beach in Kaş district, November 2015",
+  "alt": "Patara Beach in Kaş district",
+  "caption": "Patara Beach in Kaş district",
   "region": "kas",
   "kind": "destination",
   "author": "Esginmurat",
@@ -784,7 +791,8 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Patara_Plaj%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
   "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Patara_Plaj%C4%B1.jpg/1920px-Patara_Plaj%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "width": 1920,
-  "height": 1080
+  "height": 1080,
+  "taken": "November 2015"
  },
  {
   "id": "aspendos-entrance",
@@ -818,7 +826,7 @@
   "id": "rixos-belek-2015-1",
   "src": "/images/editorial/rixos-belek-2015-1.jpg",
   "alt": "An elevated view of tan crenellated villa buildings and blue pools amid trees.",
-  "caption": "Historic villa buildings and pools at Rixos Premium Belek in May 2015",
+  "caption": "Historic villa buildings and pools at Rixos Premium Belek",
   "region": "serik",
   "kind": "property",
   "author": "edykbo",
@@ -860,13 +868,14 @@
    "commons_upload": "2017-06-21",
    "license_review": "2017-06-21",
    "researched": "2026-11-09"
-  }
+  },
+  "taken": "May 2015"
  },
  {
   "id": "rixos-belek-2015-2",
   "src": "/images/editorial/rixos-belek-2015-2.jpg",
   "alt": "Tan crenellated buildings, a curved path, lawns and palm trees in the historical Rixos Premium Belek grounds.",
-  "caption": "Rixos Premium Belek grounds in May 2015",
+  "caption": "Rixos Premium Belek grounds",
   "region": "serik",
   "kind": "property",
   "author": "edykbo",
@@ -908,13 +917,14 @@
    "commons_upload": "2017-06-21",
    "license_review": "2017-06-21",
    "researched": "2026-11-09"
-  }
+  },
+  "taken": "May 2015"
  },
  {
   "id": "rixos-belek-2015-3",
   "src": "/images/editorial/rixos-belek-2015-3.jpg",
   "alt": "A white hotel wing beside a pale-blue ornamental water feature and landscaped gardens, viewed under a bridge.",
-  "caption": "Rixos Premium Belek beside its ornamental water feature in May 2015",
+  "caption": "Rixos Premium Belek beside its ornamental water feature",
   "region": "serik",
   "kind": "property",
   "author": "edykbo",
@@ -956,13 +966,14 @@
    "commons_upload": "2017-06-21",
    "license_review": "2017-06-21",
    "researched": "2026-11-09"
-  }
+  },
+  "taken": "May 2015"
  },
  {
   "id": "mardan-palace-2012-1",
   "src": "/images/editorial/mardan-palace-2012-1.jpg",
-  "alt": "Mardan Palace pool, 2012",
-  "caption": "Mardan Palace pool, 2012",
+  "alt": "Mardan Palace pool",
+  "caption": "Mardan Palace pool",
   "region": "aksu",
   "kind": "property",
   "author": "FoxZh",
@@ -991,13 +1002,14 @@
   ],
   "historical": true,
   "usage_note": "Archival image of the identified property; does not establish its current facilities, branding or condition.",
-  "gallery_enabled": false
+  "gallery_enabled": false,
+  "taken": "2012"
  },
  {
   "id": "mardan-palace-2012-2",
   "src": "/images/editorial/mardan-palace-2012-2.jpg",
-  "alt": "Mardan Palace lobby, 2012",
-  "caption": "Mardan Palace lobby, 2012",
+  "alt": "Mardan Palace lobby",
+  "caption": "Mardan Palace lobby",
   "region": "aksu",
   "kind": "property",
   "author": "Валерий Дед",
@@ -1026,13 +1038,14 @@
   ],
   "historical": true,
   "usage_note": "Archival image of the identified property; does not establish its current facilities, branding or condition.",
-  "gallery_enabled": false
+  "gallery_enabled": false,
+  "taken": "2012"
  },
  {
   "id": "mardan-palace-2012-3",
   "src": "/images/editorial/mardan-palace-2012-3.jpg",
-  "alt": "Mardan Palace exterior, 2012",
-  "caption": "Mardan Palace exterior, 2012",
+  "alt": "Mardan Palace exterior",
+  "caption": "Mardan Palace exterior",
   "region": "aksu",
   "kind": "property",
   "author": "Валерий Дед",
@@ -1061,13 +1074,14 @@
   ],
   "historical": true,
   "usage_note": "Archival image of the identified property; does not establish its current facilities, branding or condition.",
-  "gallery_enabled": false
+  "gallery_enabled": false,
+  "taken": "2012"
  },
  {
   "id": "maxx-royal-belek-2015",
   "src": "/images/editorial/maxx-royal-belek-2015.jpg",
-  "alt": "Curved wing at Maxx Royal Belek, May 2015",
-  "caption": "Curved wing at Maxx Royal Belek, May 2015",
+  "alt": "Curved wing at Maxx Royal Belek",
+  "caption": "Curved wing at Maxx Royal Belek",
   "region": "serik",
   "kind": "property",
   "author": "edykbo",
@@ -1095,13 +1109,14 @@
    "maxx-royal-belek-golf-resort"
   ],
   "historical": true,
-  "usage_note": "Archival image of the identified property; does not establish its current facilities, branding or condition."
+  "usage_note": "Archival image of the identified property; does not establish its current facilities, branding or condition.",
+  "taken": "May 2015"
  },
  {
   "id": "regnum-carya-golf-2022",
   "src": "/images/editorial/regnum-carya-golf-2022.jpg",
-  "alt": "Golf setting at Regnum Carya, Belek, March 2022",
-  "caption": "Golf setting at Regnum Carya, Belek, March 2022",
+  "alt": "Golf setting at Regnum Carya, Belek",
+  "caption": "Golf setting at Regnum Carya, Belek",
   "region": "serik",
   "kind": "property",
   "author": "Sharon Hahn Darlin",
@@ -1130,13 +1145,14 @@
   ],
   "historical": true,
   "usage_note": "Archival image of the identified property; does not establish its current facilities, branding or condition.",
-  "gallery_enabled": false
+  "gallery_enabled": false,
+  "taken": "March 2022"
  },
  {
   "id": "voyage-belek-minigolf-2009",
   "src": "/images/editorial/voyage-belek-minigolf-2009.jpg",
-  "alt": "Mini golf at Voyage Belek, September 2009",
-  "caption": "Mini golf at Voyage Belek, September 2009",
+  "alt": "Mini golf at Voyage Belek",
+  "caption": "Mini golf at Voyage Belek",
   "region": "serik",
   "kind": "property",
   "author": "Doomych",
@@ -1164,13 +1180,14 @@
    "voyage-belek-golf-spa"
   ],
   "historical": true,
-  "usage_note": "Archival image of the identified property; does not establish its current facilities, branding or condition."
+  "usage_note": "Archival image of the identified property; does not establish its current facilities, branding or condition.",
+  "taken": "September 2009"
  },
  {
   "id": "belconti-garden-2016",
   "src": "/images/editorial/belconti-garden-2016.jpg",
   "alt": "Flowering vines over a walkway beside fenced sports courts at Belconti Resort Hotel.",
-  "caption": "A flower-covered walkway beside Belconti's sports courts in October 2016",
+  "caption": "A flower-covered walkway beside Belconti's sports courts",
   "region": "serik",
   "area": "serik",
   "district_slug": "serik",
@@ -1207,13 +1224,14 @@
   "review_batch": "hotel-photo-review-2026-11-09",
   "original_upload_date": null,
   "date_basis": "Uploader summary records 31 October 2016, 15:49:30; EXIF agrees. Six seconds before file 02, but distinctly different subjects.",
-  "dates": null
+  "dates": null,
+  "taken": "October 2016"
  },
  {
   "id": "limak-arcadia-2015",
   "src": "/images/editorial/limak-arcadia-2015.jpg",
-  "alt": "Seafront lawn at Limak Arcadia, May 2015",
-  "caption": "Seafront lawn at Limak Arcadia, May 2015",
+  "alt": "Seafront lawn at Limak Arcadia",
+  "caption": "Seafront lawn at Limak Arcadia",
   "region": "serik",
   "area": "serik",
   "district_slug": "serik",
@@ -1243,13 +1261,14 @@
   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/LIMAK_ARCADIA_5%282015%29_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
   "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/LIMAK_ARCADIA_5%282015%29_-_panoramio.jpg/1280px-LIMAK_ARCADIA_5%282015%29_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "attribution": "Seafront lawn at Limak Arcadia, archival photograph from May 2015. Photo: edykbo / Wikimedia Commons / CC BY 3.0.",
-  "gallery_enabled": false
+  "gallery_enabled": false,
+  "taken": "May 2015"
  },
  {
   "id": "papillon-ayscha-2015",
   "src": "/images/editorial/papillon-ayscha-2015.jpg",
-  "alt": "Garden terrace at Papillon Ayscha, May 2015.",
-  "caption": "Garden terrace at Papillon Ayscha, May 2015.",
+  "alt": "Garden terrace at Papillon Ayscha.",
+  "caption": "Garden terrace at Papillon Ayscha.",
   "region": "serik",
   "area": "serik",
   "district_slug": "serik",
@@ -1292,13 +1311,14 @@
    "original_publication_date_text": null,
    "commons_upload_date_text": "20:43, 21 June 2017",
    "checked_on": "2026-11-09"
-  }
+  },
+  "taken": "May 2015"
  },
  {
   "id": "susesi-grounds-2015",
   "src": "/images/editorial/susesi-grounds-2015.jpg",
-  "alt": "Susesi gardens and water features, May 2015",
-  "caption": "Susesi gardens and water features, May 2015",
+  "alt": "Susesi gardens and water features",
+  "caption": "Susesi gardens and water features",
   "region": "serik",
   "area": "serik",
   "district_slug": "serik",
@@ -1335,13 +1355,14 @@
   "review_batch": "hotel-photo-review-2026-11-09",
   "original_upload_date": null,
   "date_basis": "Commons taken-on date and EXIF agree; 2017 is the Commons import date.",
-  "dates": null
+  "dates": null,
+  "taken": "May 2015"
  },
  {
   "id": "akra-exterior-2022",
   "src": "/images/editorial/akra-exterior-2022.jpg",
-  "alt": "Akra Antalya exterior, 14 January 2022",
-  "caption": "Akra Antalya exterior, 14 January 2022",
+  "alt": "Akra Antalya exterior",
+  "caption": "Akra Antalya exterior",
   "region": "muratpasa",
   "area": "muratpasa",
   "district_slug": "muratpasa",
@@ -1378,7 +1399,8 @@
   "review_batch": "hotel-photo-review-2026-11-09",
   "original_upload_date": null,
   "date_basis": "See the source record for the capture and upload dates.",
-  "dates": null
+  "dates": null,
+  "taken": "14 January 2022"
  },
  {
   "id": "perge-colonnade",
@@ -1555,8 +1577,8 @@
  {
   "id": "upper-duden-2021",
   "src": "/images/editorial/upper-duden-2021.jpg",
-  "alt": "Upper Düden waterfall in Kepez district, 2021",
-  "caption": "Upper Düden waterfall in Kepez district, 2021",
+  "alt": "Upper Düden waterfall in Kepez district",
+  "caption": "Upper Düden waterfall in Kepez district",
   "region": "kepez",
   "kind": "destination",
   "author": "Emine Beyza Batyar",
@@ -1578,7 +1600,8 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Upper_waterfall_in_Antalya-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
   "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Upper_waterfall_in_Antalya-2021.jpg/1920px-Upper_waterfall_in_Antalya-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "width": 1920,
-  "height": 3413
+  "height": 3413,
+  "taken": "2021"
  },
  {
   "id": "mardan-lobby-2012",
@@ -1601,7 +1624,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Antalia_Msrdan_Palace_-_panoramio.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Antalia_Msrdan_Palace_-_panoramio.jpg",
   "alt": "Ornate Mardan Palace lobby with a double staircase, chandeliers and patterned seating.",
-  "caption": "Mardan Palace lobby, 2012",
+  "caption": "Mardan Palace lobby",
   "archive_warning": "Uploaded in February 2012; the capture date is unconfirmed. The hotel’s present-day appearance may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -1609,7 +1632,8 @@
   "original_upload_date": "2012-02-16",
   "date_basis": "Commons explicitly identifies this as the original upload date, not the capture date.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "2012"
  },
  {
   "id": "mardan-tower-2012",
@@ -1632,7 +1656,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D1%88%D0%BD%D1%8F_%D1%80%D0%B5%D1%81%D1%82%D0%BE%D1%80%D0%B0%D0%BD_-_panoramio.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/%D0%91%D0%B0%D1%88%D0%BD%D1%8F_%D1%80%D0%B5%D1%81%D1%82%D0%BE%D1%80%D0%B0%D0%BD_-_panoramio.jpg",
   "alt": "A tower rising above a blue pool, with Mardan Palace hotel wings behind it.",
-  "caption": "Mardan Palace tower and pool, 2012",
+  "caption": "Mardan Palace tower and pool",
   "archive_warning": "Uploaded in February 2012; the capture date is unconfirmed. The hotel’s present-day appearance may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -1640,7 +1664,8 @@
   "original_upload_date": "2012-02-19",
   "date_basis": "Commons explicitly identifies the date as original upload date.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "2012"
  },
  {
   "id": "mardan-poolside-2012",
@@ -1663,7 +1688,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8C_2012_-_panoramio_(1).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/%D0%A4%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8C_2012_-_panoramio_%281%29.jpg",
   "alt": "Palm trees and a paved poolside walkway beside Mardan Palace hotel buildings.",
-  "caption": "Poolside gardens at Mardan Palace, 2012",
+  "caption": "Poolside gardens at Mardan Palace",
   "archive_warning": "Uploaded in February 2012; the capture date is unconfirmed. The hotel’s present-day appearance may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -1671,7 +1696,8 @@
   "original_upload_date": "2012-02-19",
   "date_basis": "Title says February 2012; the exact date shown by Commons is the original upload date, not a verified capture date.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "2012"
  },
  {
   "id": "belconti-pool-2016",
@@ -1694,7 +1720,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Belconti_Resort_Hotel,_Belek_04.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Belconti_Resort_Hotel%2C_Belek_04.jpg",
   "alt": "A curved pool and shaded loungers at Belconti Resort Hotel",
-  "caption": "Belconti Resort Hotel pool, October 2016",
+  "caption": "Belconti Resort Hotel pool",
   "archive_warning": "Photographed in 2016, before the 2024–2025 renovation. Current buildings, rooms and facilities may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -1702,7 +1728,8 @@
   "original_upload_date": null,
   "date_basis": "Uploader date and EXIF timestamp agree: 31 October 2016 at 16:30:32.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "October 2016"
  },
  {
   "id": "belconti-grounds-sea-2016",
@@ -1725,7 +1752,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Belconti_Resort_Hotel,_Belek_07.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Belconti_Resort_Hotel%2C_Belek_07.jpg",
   "alt": "Gardens, pools, slides and the sea at Belconti Resort Hotel, seen from above",
-  "caption": "Belconti pools and gardens looking toward the sea, October 2016",
+  "caption": "Belconti pools and gardens looking toward the sea",
   "archive_warning": "Photographed in 2016, before the 2024–2025 renovation. Current buildings, rooms and facilities may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -1733,7 +1760,8 @@
   "original_upload_date": null,
   "date_basis": "Uploader date and EXIF timestamp agree: 31 October 2016 at 16:40:53.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "October 2016"
  },
  {
   "id": "mardan-entrance-2012",
@@ -1756,7 +1784,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%8A%D0%B5%D0%B7%D0%B4_%D0%B2_%D0%BE%D1%82%D0%B5%D0%BB%D1%8C_-_panoramio.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/%D0%92%D1%8A%D0%B5%D0%B7%D0%B4_%D0%B2_%D0%BE%D1%82%D0%B5%D0%BB%D1%8C_-_panoramio.jpg",
   "alt": "Cream and gold Mardan Palace entrance facade and driveway",
-  "caption": "The entrance of Mardan Palace, 2012",
+  "caption": "The entrance of Mardan Palace",
   "archive_warning": "Uploaded in February 2012; the capture date is unconfirmed. The hotel’s present-day appearance may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -1764,7 +1792,8 @@
   "original_upload_date": "2012-02-14",
   "date_basis": "Commons explicitly labels 14 February 2012 as the original upload date, not capture date.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "2012"
  },
  {
   "id": "belconti-mini-golf-2016",
@@ -1787,7 +1816,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Belconti_Resort_Hotel,_Belek_02.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Belconti_Resort_Hotel%2C_Belek_02.jpg",
   "alt": "Two miniature-golf lanes among trees in Belconti Resort Hotel's grounds.",
-  "caption": "Mini-golf lanes in Belconti's grounds in October 2016",
+  "caption": "Mini-golf lanes in Belconti's grounds",
   "archive_warning": "Photographed in 2016, before the 2024–2025 renovation. Current buildings, rooms and facilities may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -1795,7 +1824,8 @@
   "original_upload_date": null,
   "date_basis": "Uploader summary records 31 October 2016, 15:49:36; EXIF agrees.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "October 2016"
  },
  {
   "id": "rixos-interior-arcade-2015",
@@ -1818,7 +1848,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:RIXOS_PREMIUM_BELEK_5_(2015)_-_panoramio_(2).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/RIXOS_PREMIUM_BELEK_5_%282015%29_-_panoramio_%282%29.jpg",
   "alt": "A tall indoor shopping arcade with storefronts, benches and a blue-lit decorative ceiling.",
-  "caption": "An interior arcade at Rixos Premium Belek in May 2015",
+  "caption": "An interior arcade at Rixos Premium Belek",
   "archive_warning": "Photographed on 27 May 2015. Current buildings, pool access, room categories and facilities may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -1831,7 +1861,8 @@
    "license_review": "2017-06-21",
    "researched": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "gloria-pool-pavilion-2005",
@@ -1853,8 +1884,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:2005-04_Belek_(31).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/2005-04_Belek_%2831%29.jpg",
-  "alt": "A blue pool with a thatched pavilion, footbridge and slide at Gloria Golf Resort in 2005.",
-  "caption": "Gloria Golf Resort pool and pavilion in April 2005",
+  "alt": "A blue pool with a thatched pavilion, footbridge and slide at Gloria Golf Resort.",
+  "caption": "Gloria Golf Resort pool and pavilion",
   "archive_warning": "Photographed on 24 April 2005. Present-day accommodation, slides, furnishings and pool layout may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -1866,7 +1897,8 @@
    "commons_upload": "2009-12-05",
    "researched": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "April 2005"
  },
  {
   "id": "gloria-building-pool-overview-2005",
@@ -1889,7 +1921,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:2005-04_Belek_(36).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/2005-04_Belek_%2836%29.jpg",
   "alt": "Red-roofed hotel buildings behind a large pool, thatched pavilion, footbridges and palms.",
-  "caption": "Gloria Golf Resort buildings and pool in April 2005",
+  "caption": "Gloria Golf Resort buildings and pool",
   "archive_warning": "Photographed on 24 April 2005. Present-day accommodation, slides, furnishings and pool layout may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -1901,7 +1933,8 @@
    "commons_upload": "2009-11-22",
    "researched": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "April 2005"
  },
  {
   "id": "susesi-terrace-pool-2015",
@@ -1924,7 +1957,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:SU_SESI_DELUXE_5(2015)_-_panoramio_(3).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/SU_SESI_DELUXE_5%282015%29_-_panoramio_%283%29.jpg",
   "alt": "A curved blue terrace pool with a ladder and balcony seating overlooking gardens and the Mediterranean.",
-  "caption": "A terrace pool overlooking the sea at Susesi in May 2015",
+  "caption": "A terrace pool overlooking the sea at Susesi",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -1937,7 +1970,8 @@
    "license_review": "2017-06-21",
    "researched": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "susesi-tiered-buildings-2015",
@@ -1960,7 +1994,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:SU_SESI_DELUXE_5(2015)_-_panoramio_(4).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/SU_SESI_DELUXE_5%282015%29_-_panoramio_%284%29.jpg",
   "alt": "White tiered resort buildings with repeated triangular rooflines surrounding blue pools and landscaped courtyards.",
-  "caption": "Susesi accommodation buildings and pools in May 2015",
+  "caption": "Susesi accommodation buildings and pools",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -1973,7 +2007,8 @@
    "license_review": "2017-06-21",
    "researched": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "limak-atlantis-04-2020",
@@ -1996,7 +2031,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Limak_Atlantis_Resort_%26_Hotel_(Antalya)-2020-02-16_-04.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Limak_Atlantis_Resort_%26_Hotel_%28Antalya%29-2020-02-16_-04.jpg",
   "alt": "Blue entrance building with the Limak Atlantis wordmark beside the driveway.",
-  "caption": "Limak Atlantis entrance in February 2020",
+  "caption": "Limak Atlantis entrance",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2004,7 +2039,8 @@
   "original_upload_date": "2020-02-26",
   "date_basis": "Commons uploader's capture-date statement and visible EXIF date agree. Commons upload date is from the file history; it is not the capture date.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "February 2020"
  },
  {
   "id": "limak-atlantis-06-2020",
@@ -2027,7 +2063,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Limak_Atlantis_Resort_%26_Hotel_(Antalya)-2020-02-16_-06.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Limak_Atlantis_Resort_%26_Hotel_%28Antalya%29-2020-02-16_-06.jpg",
   "alt": "Multi-storey Limak Atlantis building above a pool, pine trees and a small arched red bridge.",
-  "caption": "Limak Atlantis main building and courtyard pool in February 2020",
+  "caption": "Limak Atlantis main building and courtyard pool",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2035,7 +2071,8 @@
   "original_upload_date": "2020-02-26",
   "date_basis": "Commons uploader's capture-date statement and visible EXIF date agree. Commons upload date is from the file history; it is not the capture date.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "February 2020"
  },
  {
   "id": "limak-atlantis-10-2020",
@@ -2058,7 +2095,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Limak_Atlantis_Resort_%26_Hotel_(Antalya)-2020-02-16_-10.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Limak_Atlantis_Resort_%26_Hotel_%28Antalya%29-2020-02-16_-10.jpg",
   "alt": "Long dark-blue patterned swimming pool, small bridges, palms and domed pavilion at Limak Atlantis.",
-  "caption": "Limak Atlantis pool landscape in February 2020",
+  "caption": "Limak Atlantis pool landscape",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2066,7 +2103,8 @@
   "original_upload_date": "2020-02-26",
   "date_basis": "Commons uploader's capture-date statement and visible EXIF date agree. Commons upload date is from the file history; it is not the capture date.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "February 2020"
  },
  {
   "id": "limak-atlantis-16-2020",
@@ -2089,7 +2127,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Limak_Atlantis_Resort_%26_Hotel_(Antalya)-2020-02-18_-16.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Limak_Atlantis_Resort_%26_Hotel_%28Antalya%29-2020-02-18_-16.jpg",
   "alt": "Turquoise slides beside white domed structures and a pool at Limak Atlantis.",
-  "caption": "Limak Atlantis domed waterslide area in February 2020",
+  "caption": "Limak Atlantis domed waterslide area",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2097,7 +2135,8 @@
   "original_upload_date": "2020-02-26",
   "date_basis": "Commons uploader's capture-date statement and visible EXIF date agree. Commons upload date is from the file history; it is not the capture date.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "February 2020"
  },
  {
   "id": "limak-arcadia-13-2015",
@@ -2120,7 +2159,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:LIMAK_ARCADIA_5(2015)_-_panoramio_(13).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/LIMAK_ARCADIA_5%282015%29_-_panoramio_%2813%29.jpg",
   "alt": "Low-rise yellow guest accommodation with balconies, tiled roofs and landscaped paths at Limak Arcadia.",
-  "caption": "Limak Arcadia accommodation buildings in May 2015",
+  "caption": "Limak Arcadia accommodation buildings",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2128,7 +2167,8 @@
   "original_upload_date": "2017-06-21",
   "date_basis": "Commons uploader's capture-date statement and visible EXIF date agree. Commons upload date is from the file history; it is not the capture date.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "limak-arcadia-11-2015",
@@ -2151,7 +2191,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:LIMAK_ARCADIA_5(2015)_-_panoramio_(11).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/LIMAK_ARCADIA_5%282015%29_-_panoramio_%2811%29.jpg",
   "alt": "A blue courtyard water feature surrounding a small pyramid-shaped skylight at Limak Arcadia.",
-  "caption": "Limak Arcadia courtyard water feature in May 2015",
+  "caption": "Limak Arcadia courtyard water feature",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2159,7 +2199,8 @@
   "original_upload_date": "2017-06-21",
   "date_basis": "Commons uploader's capture-date statement and visible EXIF date agree. Commons upload date is from the file history; it is not the capture date.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "limak-arcadia-2-2015",
@@ -2182,7 +2223,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:LIMAK_ARCADIA_5(2015)_-_panoramio_(2).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/LIMAK_ARCADIA_5%282015%29_-_panoramio_%282%29.jpg",
   "alt": "Arcadia-branded white stepped cascade and blue waterslide beside a swimming pool.",
-  "caption": "Limak Arcadia pool, slides and cascade in May 2015",
+  "caption": "Limak Arcadia pool, slides and cascade",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2190,7 +2231,8 @@
   "original_upload_date": "2017-06-21",
   "date_basis": "Commons uploader's capture-date statement and visible EXIF date agree. Commons upload date is from the file history; it is not the capture date.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "limak-arcadia-10-2015",
@@ -2213,7 +2255,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:LIMAK_ARCADIA_5(2015)_-_panoramio_(10).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/LIMAK_ARCADIA_5%282015%29_-_panoramio_%2810%29.jpg",
   "alt": "A landscaped paved path beside a yellow guest building at Limak Arcadia.",
-  "caption": "Limak Arcadia landscaped grounds and guest building in May 2015",
+  "caption": "Limak Arcadia landscaped grounds and guest building",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2221,7 +2263,8 @@
   "original_upload_date": "2017-06-21",
   "date_basis": "Commons uploader's capture-date statement and visible EXIF date agree. Commons upload date is from the file history; it is not the capture date.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "kaya-belek-01ee0d467f",
@@ -2243,8 +2286,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hotel_Kaya_Belek,_2014_(41084).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Hotel_Kaya_Belek%2C_2014_%2841084%29.jpg",
-  "alt": "Pool, gardens and coast at Kaya Belek, July 2014.",
-  "caption": "Pool, gardens and coast at Kaya Belek, July 2014.",
+  "alt": "Pool, gardens and coast at Kaya Belek.",
+  "caption": "Pool, gardens and coast at Kaya Belek.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2258,7 +2301,8 @@
    "commons_upload_date_text": "21:29, 22 March 2025",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "July 2014"
  },
  {
   "id": "kaya-belek-5a0cf04f4b",
@@ -2280,8 +2324,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hotel_Kaya_Belek,_2014_(22205).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Hotel_Kaya_Belek%2C_2014_%2822205%29.jpg",
-  "alt": "Garden path and pavilion overlooking the sea at Kaya Belek, July 2014.",
-  "caption": "Garden path and pavilion overlooking the sea at Kaya Belek, July 2014.",
+  "alt": "Garden path and pavilion overlooking the sea at Kaya Belek.",
+  "caption": "Garden path and pavilion overlooking the sea at Kaya Belek.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2295,7 +2339,8 @@
    "commons_upload_date_text": "21:28, 22 March 2025",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "July 2014"
  },
  {
   "id": "kaya-belek-8eeb6b1406",
@@ -2317,8 +2362,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hotel_Kaya_Belek,_2014_(54142).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Hotel_Kaya_Belek%2C_2014_%2854142%29.jpg",
-  "alt": "Kaya Belek beach and parasols, July 2014.",
-  "caption": "Kaya Belek beach and parasols, July 2014.",
+  "alt": "Kaya Belek beach and parasols.",
+  "caption": "Kaya Belek beach and parasols.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2332,7 +2377,8 @@
    "commons_upload_date_text": "21:28, 22 March 2025",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "July 2014"
  },
  {
   "id": "regnum-carya-82d9cd0c01",
@@ -2354,8 +2400,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Regnum_Carya_02.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Regnum_Carya_02.jpg",
-  "alt": "Villas, pools and wooded surroundings at Regnum Carya, May 2022.",
-  "caption": "Villas, pools and wooded surroundings at Regnum Carya, May 2022.",
+  "alt": "Villas, pools and wooded surroundings at Regnum Carya.",
+  "caption": "Villas, pools and wooded surroundings at Regnum Carya.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2369,7 +2415,8 @@
    "commons_upload_date_text": "14:20, 15 July 2022",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2022"
  },
  {
   "id": "regnum-carya-9a025e53f2",
@@ -2391,8 +2438,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Regnum_Carya_09.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Regnum_Carya_09.jpg",
-  "alt": "Palm-lined lawn and hotel grounds at Regnum Carya, May 2022.",
-  "caption": "Palm-lined lawn and hotel grounds at Regnum Carya, May 2022.",
+  "alt": "Palm-lined lawn and hotel grounds at Regnum Carya.",
+  "caption": "Palm-lined lawn and hotel grounds at Regnum Carya.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2406,7 +2453,8 @@
    "commons_upload_date_text": "14:21, 15 July 2022",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2022"
  },
  {
   "id": "regnum-carya-982a8737ac",
@@ -2428,8 +2476,8 @@
   "license_url": "https://creativecommons.org/licenses/by/2.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Regnum_Carya_Golf_%26_Spa_Resort,_Belek,_Serik_District,_Antalya,_Turkey_-_51932408905.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Regnum_Carya_Golf_%26_Spa_Resort%2C_Belek%2C_Serik_District%2C_Antalya%2C_Turkey_-_51932408905.jpg",
-  "alt": "Pine-lined grounds at Regnum Carya, March 2022.",
-  "caption": "Pine-lined grounds at Regnum Carya, March 2022.",
+  "alt": "Pine-lined grounds at Regnum Carya.",
+  "caption": "Pine-lined grounds at Regnum Carya.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2443,7 +2491,8 @@
    "commons_upload_date_text": "16:41, 11 March 2022",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "March 2022"
  },
  {
   "id": "regnum-carya-43008a46ba",
@@ -2465,8 +2514,8 @@
   "license_url": "https://creativecommons.org/licenses/by/2.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Regnum_Carya_Hotel,_Belek,_Serik_District,_Antalya,_Turkey,_11_March_2022.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Regnum_Carya_Hotel%2C_Belek%2C_Serik_District%2C_Antalya%2C_Turkey%2C_11_March_2022.jpg",
-  "alt": "Regnum Carya entrance and reflecting basin, March 2022.",
-  "caption": "Regnum Carya entrance and reflecting basin, March 2022.",
+  "alt": "Regnum Carya entrance and reflecting basin.",
+  "caption": "Regnum Carya entrance and reflecting basin.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2480,7 +2529,8 @@
    "commons_upload_date_text": "17:30, 11 March 2022",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "March 2022"
  },
  {
   "id": "papillon-ayscha-0f26df62f7",
@@ -2502,8 +2552,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:PAPILLON_AYSCHA_5_(2015)_-_panoramio_(19).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/PAPILLON_AYSCHA_5_%282015%29_-_panoramio_%2819%29.jpg",
-  "alt": "Papillon Ayscha hotel facade and landscaped garden, May 2015.",
-  "caption": "Papillon Ayscha hotel facade and landscaped garden, May 2015.",
+  "alt": "Papillon Ayscha hotel facade and landscaped garden.",
+  "caption": "Papillon Ayscha hotel facade and landscaped garden.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2517,7 +2567,8 @@
    "commons_upload_date_text": "20:49, 21 June 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "papillon-ayscha-b9ff88a945",
@@ -2539,8 +2590,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:PAPILLON_AYSCHA_5_(2015)_-_panoramio_(22).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/PAPILLON_AYSCHA_5_%282015%29_-_panoramio_%2822%29.jpg",
-  "alt": "Pool and low-rise accommodation at Papillon Ayscha, May 2015.",
-  "caption": "Pool and low-rise accommodation at Papillon Ayscha, May 2015.",
+  "alt": "Pool and low-rise accommodation at Papillon Ayscha.",
+  "caption": "Pool and low-rise accommodation at Papillon Ayscha.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2554,7 +2605,8 @@
    "commons_upload_date_text": "20:50, 21 June 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "papillon-ayscha-c56a2b5032",
@@ -2576,8 +2628,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:PAPILLON_AYSCHA_5_(2015)_-_panoramio_(6).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/PAPILLON_AYSCHA_5_%282015%29_-_panoramio_%286%29.jpg",
-  "alt": "Covered bar pavilion at Papillon Ayscha, May 2015.",
-  "caption": "Covered bar pavilion at Papillon Ayscha, May 2015.",
+  "alt": "Covered bar pavilion at Papillon Ayscha.",
+  "caption": "Covered bar pavilion at Papillon Ayscha.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2591,7 +2643,8 @@
    "commons_upload_date_text": "20:45, 21 June 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "pine-beach-belek-c64464c24c",
@@ -2613,8 +2666,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:MARITIM_PINE_BEACH_5(2015)_-_panoramio.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/MARITIM_PINE_BEACH_5%282015%29_-_panoramio.jpg",
-  "alt": "Hotel wing and pine gardens at Pine Beach Belek, May 2015.",
-  "caption": "Hotel wing and pine gardens at Pine Beach Belek, May 2015.",
+  "alt": "Hotel wing and pine gardens at Pine Beach Belek.",
+  "caption": "Hotel wing and pine gardens at Pine Beach Belek.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2628,7 +2681,8 @@
    "commons_upload_date_text": "20:09, 21 June 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "pine-beach-belek-7ab3117d67",
@@ -2650,8 +2704,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:MARITIM_PINE_BEACH_5(2015)_-_panoramio_(4).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/MARITIM_PINE_BEACH_5%282015%29_-_panoramio_%284%29.jpg",
-  "alt": "Pool and palm promenade at Pine Beach Belek, May 2015.",
-  "caption": "Pool and palm promenade at Pine Beach Belek, May 2015.",
+  "alt": "Pool and palm promenade at Pine Beach Belek.",
+  "caption": "Pool and palm promenade at Pine Beach Belek.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2665,7 +2719,8 @@
    "commons_upload_date_text": "20:11, 21 June 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "pine-beach-belek-90a840d6cd",
@@ -2687,8 +2742,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:MARITIM_PINE_BEACH_5(2015)_-_panoramio_(6).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/MARITIM_PINE_BEACH_5%282015%29_-_panoramio_%286%29.jpg",
-  "alt": "Accommodation and garden path at Pine Beach Belek, May 2015.",
-  "caption": "Accommodation and garden path at Pine Beach Belek, May 2015.",
+  "alt": "Accommodation and garden path at Pine Beach Belek.",
+  "caption": "Accommodation and garden path at Pine Beach Belek.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2702,7 +2757,8 @@
    "commons_upload_date_text": "20:11, 21 June 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "pine-beach-belek-92673a96ea",
@@ -2724,8 +2780,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:MARITIM_PINE_BEACH_5(2015)_-_panoramio_(8).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/MARITIM_PINE_BEACH_5%282015%29_-_panoramio_%288%29.jpg",
-  "alt": "Pine-shaded garden path at Pine Beach Belek, May 2015.",
-  "caption": "Pine-shaded garden path at Pine Beach Belek, May 2015.",
+  "alt": "Pine-shaded garden path at Pine Beach Belek.",
+  "caption": "Pine-shaded garden path at Pine Beach Belek.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2739,7 +2795,8 @@
    "commons_upload_date_text": "20:12, 21 June 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "lara-barut-collection-d29aea7179",
@@ -2761,8 +2818,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Barut_Lara_Hotel._Main_building_-_panoramio.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Barut_Lara_Hotel._Main_building_-_panoramio.jpg",
-  "alt": "Main building and pool at Barut Lara, April 2012.",
-  "caption": "Main building and pool at Barut Lara, April 2012.",
+  "alt": "Main building and pool at Barut Lara.",
+  "caption": "Main building and pool at Barut Lara.",
   "archive_warning": "Photographed in 2012, before the 2022 renovation and 2026 BAYOU Lara rebrand. Current facilities and appearance may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2776,7 +2833,8 @@
    "commons_upload_date_text": "16:47, 2 January 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "April 2012"
  },
  {
   "id": "lara-barut-collection-0a9c4371c7",
@@ -2798,8 +2856,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Barut_Lara_Hotel_-_panoramio.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Barut_Lara_Hotel_-_panoramio.jpg",
-  "alt": "Pools, gardens and coastline at Barut Lara, April 2012.",
-  "caption": "Pools, gardens and coastline at Barut Lara, April 2012.",
+  "alt": "Pools, gardens and coastline at Barut Lara.",
+  "caption": "Pools, gardens and coastline at Barut Lara.",
   "archive_warning": "Photographed in 2012, before the 2022 renovation and 2026 BAYOU Lara rebrand. Current facilities and appearance may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2813,7 +2871,8 @@
    "commons_upload_date_text": "16:47, 2 January 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "April 2012"
  },
  {
   "id": "lara-barut-collection-da56835963",
@@ -2835,8 +2894,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Barut_Lara_Hotel_-_panoramio_(3).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Barut_Lara_Hotel_-_panoramio_%283%29.jpg",
-  "alt": "Barut Lara hotel and illuminated pool at night, May 2012.",
-  "caption": "Barut Lara hotel and illuminated pool at night, May 2012.",
+  "alt": "Barut Lara hotel and illuminated pool at night.",
+  "caption": "Barut Lara hotel and illuminated pool at night.",
   "archive_warning": "Photographed in 2012, before the 2022 renovation and 2026 BAYOU Lara rebrand. Current facilities and appearance may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2850,7 +2909,8 @@
    "commons_upload_date_text": "16:51, 2 January 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2012"
  },
  {
   "id": "lara-barut-collection-be4a83d4c5",
@@ -2872,8 +2932,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Barut_Hotel_Lara_-_panoramio.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Barut_Hotel_Lara_-_panoramio.jpg",
-  "alt": "Palm-lined gardens at Barut Lara, May 2012.",
-  "caption": "Palm-lined gardens at Barut Lara, May 2012.",
+  "alt": "Palm-lined gardens at Barut Lara.",
+  "caption": "Palm-lined gardens at Barut Lara.",
   "archive_warning": "Photographed in 2012, before the 2022 renovation and 2026 BAYOU Lara rebrand. Current facilities and appearance may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2887,7 +2947,8 @@
    "commons_upload_date_text": "18:38, 2 January 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2012"
  },
  {
   "id": "ali-bey-resort-sorgun-a4594ea88e",
@@ -2909,8 +2970,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Alibey_Resort_Side_5_-_panoramio_(1).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Alibey_Resort_Side_5_-_panoramio_%281%29.jpg",
-  "alt": "Accommodation buildings at Ali Bey Resort Sorgun, May 2015.",
-  "caption": "Accommodation buildings at Ali Bey Resort Sorgun, May 2015.",
+  "alt": "Accommodation buildings at Ali Bey Resort Sorgun.",
+  "caption": "Accommodation buildings at Ali Bey Resort Sorgun.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2924,7 +2985,8 @@
    "commons_upload_date_text": "15:04, 21 June 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "ali-bey-resort-sorgun-8c4d203a15",
@@ -2946,8 +3008,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Alibey_Resort_Side_5_-_panoramio_(7).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Alibey_Resort_Side_5_-_panoramio_%287%29.jpg",
-  "alt": "Pool terrace at Ali Bey Resort Sorgun, May 2015.",
-  "caption": "Pool terrace at Ali Bey Resort Sorgun, May 2015.",
+  "alt": "Pool terrace at Ali Bey Resort Sorgun.",
+  "caption": "Pool terrace at Ali Bey Resort Sorgun.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2961,7 +3023,8 @@
    "commons_upload_date_text": "15:07, 21 June 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "ali-bey-resort-sorgun-0c0a65bb98",
@@ -2983,8 +3046,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Alibey_Resort_Side_5_-_panoramio_(16).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Alibey_Resort_Side_5_-_panoramio_%2816%29.jpg",
-  "alt": "Pine-shaded walkway at Ali Bey Resort Sorgun, May 2015.",
-  "caption": "Pine-shaded walkway at Ali Bey Resort Sorgun, May 2015.",
+  "alt": "Pine-shaded walkway at Ali Bey Resort Sorgun.",
+  "caption": "Pine-shaded walkway at Ali Bey Resort Sorgun.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -2998,7 +3061,8 @@
    "commons_upload_date_text": "15:10, 21 June 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "ali-bey-resort-sorgun-3b8f9fdef4",
@@ -3020,8 +3084,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Alibey_Resort_Side_5_-_panoramio_(18).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Alibey_Resort_Side_5_-_panoramio_%2818%29.jpg",
-  "alt": "Garden entrance at Ali Bey Resort Sorgun, May 2015.",
-  "caption": "Garden entrance at Ali Bey Resort Sorgun, May 2015.",
+  "alt": "Garden entrance at Ali Bey Resort Sorgun.",
+  "caption": "Garden entrance at Ali Bey Resort Sorgun.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -3035,7 +3099,8 @@
    "commons_upload_date_text": "15:10, 21 June 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "May 2015"
  },
  {
   "id": "delphin-botanik-platinum-3ad9d7a6f1",
@@ -3057,8 +3122,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Delphin_Botanik_Platinum_-_panoramio.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Delphin_Botanik_Platinum_-_panoramio.jpg",
-  "alt": "Delphin Botanik Platinum exterior and pool, 2014",
-  "caption": "Delphin Botanik Platinum exterior and pool, 2014",
+  "alt": "Delphin Botanik Platinum exterior and pool",
+  "caption": "Delphin Botanik Platinum exterior and pool",
   "archive_warning": "Published by 28 August 2014; the capture date is unconfirmed. The 2017 Commons import is not the capture date. Current appearance may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -3072,7 +3137,8 @@
    "commons_upload_date_text": "00:08, 14 April 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "2014"
  },
  {
   "id": "titanic-deluxe-lara-13b47d5719",
@@ -3094,8 +3160,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F_-_panoramio.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F_-_panoramio.jpg",
-  "alt": "Titanic Beach Lara exterior from the street, June 2008.",
-  "caption": "Titanic Beach Lara exterior from the street, June 2008.",
+  "alt": "Titanic Beach Lara exterior from the street.",
+  "caption": "Titanic Beach Lara exterior from the street.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -3109,7 +3175,8 @@
    "commons_upload_date_text": "19:38, 8 November 2016",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "June 2008"
  },
  {
   "id": "rixos-sungate-b8ae660a3a",
@@ -3131,8 +3198,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B2%D1%85%D0%BE%D0%B4_Rixos_Sungate._%D0%9A%D0%B5%D0%BC%D0%B5%D1%80._%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F._%D0%98%D1%8E%D0%BD%D1%8C_2012_-_panoramio.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B2%D1%85%D0%BE%D0%B4_Rixos_Sungate._%D0%9A%D0%B5%D0%BC%D0%B5%D1%80._%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F._%D0%98%D1%8E%D0%BD%D1%8C_2012_-_panoramio.jpg",
-  "alt": "Entrance fountain at Rixos Sungate, June 2012.",
-  "caption": "Entrance fountain at Rixos Sungate, June 2012.",
+  "alt": "Entrance fountain at Rixos Sungate.",
+  "caption": "Entrance fountain at Rixos Sungate.",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -3146,7 +3213,8 @@
    "commons_upload_date_text": "13:17, 18 January 2017",
    "checked_on": "2026-11-09"
   },
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "June 2012"
  },
  {
   "id": "alp-pasa-courtyard-2015",
@@ -3168,8 +3236,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hotel_Alp_Pasa_-_panoramio_(2).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Hotel_Alp_Pasa_-_panoramio_%282%29.jpg",
-  "alt": "Historic stone entrance wall and upper-storey windows at Alp Paşa Hotel, March 2015",
-  "caption": "Alp Paşa entrance courtyard, 2015",
+  "alt": "Historic stone entrance wall and upper-storey windows at Alp Paşa Hotel",
+  "caption": "Alp Paşa entrance courtyard",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -3177,7 +3245,8 @@
   "original_upload_date": null,
   "date_basis": "See the source record for the capture and upload dates.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "2015"
  },
  {
   "id": "alp-pasa-pool-courtyard-2015",
@@ -3199,8 +3268,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hotel_Alp_Pasa_-_nádvoří_-_panoramio.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Hotel_Alp_Pasa_-_n%C3%A1dvo%C5%99%C3%AD_-_panoramio.jpg",
-  "alt": "Small pool and stone-and-timber courtyard at Alp Paşa Hotel in March 2015",
-  "caption": "Alp Paşa pool courtyard, 2015",
+  "alt": "Small pool and stone-and-timber courtyard at Alp Paşa Hotel",
+  "caption": "Alp Paşa pool courtyard",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -3208,7 +3277,8 @@
   "original_upload_date": null,
   "date_basis": "See the source record for the capture and upload dates.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "2015"
  },
  {
   "id": "alp-pasa-street-night-2015",
@@ -3230,8 +3300,8 @@
   "license_url": "https://creativecommons.org/licenses/by/3.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hotel_Alp_Pasa_v_Kaleči_-_panoramio.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Hotel_Alp_Pasa_v_Kale%C4%8Di_-_panoramio.jpg",
-  "alt": "Illuminated historic stone frontage and pavement seating outside Alp Paşa Hotel in March 2015",
-  "caption": "Alp Paşa at night, 2015",
+  "alt": "Illuminated historic stone frontage and pavement seating outside Alp Paşa Hotel",
+  "caption": "Alp Paşa at night",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -3239,7 +3309,8 @@
   "original_upload_date": null,
   "date_basis": "See the source record for the capture and upload dates.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "2015"
  },
  {
   "id": "alp-pasa-night-facade-archive",
@@ -3292,8 +3363,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Antalya_Barut_Hotel_%C4%B1n_2015_01.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Antalya_Barut_Hotel_%C4%B1n_2015_01.jpg",
-  "alt": "Akra Antalya entrance in February 2015",
-  "caption": "Akra Antalya entrance in February 2015",
+  "alt": "Akra Antalya entrance",
+  "caption": "Akra Antalya entrance",
   "archive_warning": "Photographed before the reported 2025 renovation. Current rooms, facilities and appearance may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -3301,7 +3372,8 @@
   "original_upload_date": null,
   "date_basis": "See the source record for the capture and upload dates.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "February 2015"
  },
  {
   "id": "the-marmara-antalya-54e5ede2a4",
@@ -3323,8 +3395,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Antalya_The_Marmara_Hotel_%C4%B1n_2013_02.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Antalya_The_Marmara_Hotel_%C4%B1n_2013_02.jpg",
-  "alt": "The Marmara Antalya tower entrance, March 2013",
-  "caption": "The Marmara Antalya tower entrance, March 2013",
+  "alt": "The Marmara Antalya tower entrance",
+  "caption": "The Marmara Antalya tower entrance",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -3332,7 +3404,8 @@
   "original_upload_date": null,
   "date_basis": "See the source record for the capture and upload dates.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "March 2013"
  },
  {
   "id": "the-marmara-antalya-befbdd57ef",
@@ -3354,8 +3427,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Antalya_The_Marmara_Hotel_%C4%B1n_2013_03.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Antalya_The_Marmara_Hotel_%C4%B1n_2013_03.jpg",
-  "alt": "The Marmara Antalya tower and revolving building, March 2013",
-  "caption": "The Marmara Antalya tower and revolving building, March 2013",
+  "alt": "The Marmara Antalya tower and revolving building",
+  "caption": "The Marmara Antalya tower and revolving building",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -3363,7 +3436,8 @@
   "original_upload_date": null,
   "date_basis": "See the source record for the capture and upload dates.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "March 2013"
  },
  {
   "id": "the-marmara-antalya-7dcd4c39a1",
@@ -3385,8 +3459,8 @@
   "license_url": "https://creativecommons.org/licenses/by/2.0/",
   "source_url": "https://www.flickr.com/photos/10908506@N03/22876203861/",
   "original_url": "https://live.staticflickr.com/577/22876203861_bf4a7ba952_c.jpg",
-  "alt": "The Marmara Antalya pool and revolving building, September 2015",
-  "caption": "The Marmara Antalya pool and revolving building, September 2015",
+  "alt": "The Marmara Antalya pool and revolving building",
+  "caption": "The Marmara Antalya pool and revolving building",
   "archive_warning": "Historical photograph; current buildings, furnishings, landscaping, facilities and seasonal access may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -3394,7 +3468,8 @@
   "original_upload_date": null,
   "date_basis": "See the source record for the capture and upload dates.",
   "dates": null,
-  "changes": "Flickr image rendition converted to WebP without cropping; photographer watermark retained. Licensed under CC BY 2.0."
+  "changes": "Flickr image rendition converted to WebP without cropping; photographer watermark retained. Licensed under CC BY 2.0.",
+  "taken": "September 2015"
  },
  {
   "id": "nirvana-dolce-vita-df191c7e55",
@@ -3417,7 +3492,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Amara_Dolce_Vita,_07995_Tekirova-Kemer-Antalya,_Turkey_-_panoramio_(1).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Amara_Dolce_Vita%2C_07995_Tekirova-Kemer-Antalya%2C_Turkey_-_panoramio_%281%29.jpg",
   "alt": "White hotel facade with two pointed towers, a central dome, beach and sea, with Tahtalı Mountain behind.",
-  "caption": "Nirvana Dolce Vita’s beachfront building, as Amara Dolce Vita in June 2014",
+  "caption": "Nirvana Dolce Vita’s beachfront building, as Amara Dolce Vita",
   "archive_warning": "Historical view under the former Amara Dolce Vita name. Current branding, facilities and appearance may differ.",
   "verifiedOn": "2026-11-09",
   "review_batch": "hotel-photo-review-2026-11-09",
@@ -3425,7 +3500,8 @@
   "original_upload_date": null,
   "date_basis": "See the source record for the capture and upload dates.",
   "dates": null,
-  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence."
+  "changes": "Resized and converted to WebP; displayed without cropping. The image retains its stated licence.",
+  "taken": "June 2014"
  },
  {
   "id": "commons-kemer-beach-antalya",
@@ -3506,8 +3582,8 @@
  {
   "id": "commons-karaalioglu-park-antalya-turkey-feb-2022-vista",
   "src": "/images/editorial/commons-karaalioglu-park-antalya-turkey-feb-2022-vista.jpg",
-  "alt": "The view from Karaalioğlu Park, February 2022",
-  "caption": "The view from Karaalioğlu Park, February 2022",
+  "alt": "The view from Karaalioğlu Park",
+  "caption": "The view from Karaalioğlu Park",
   "region": null,
   "kind": "destination",
   "author": "Sharon Hahn Darlin",
@@ -3520,13 +3596,14 @@
   "height": 1107,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "February 2022"
  },
  {
   "id": "commons-karaalioglu-park-antalya-turkey-feb-2022-landscape-and-dog",
   "src": "/images/editorial/commons-karaalioglu-park-antalya-turkey-feb-2022-landscape-and-dog.jpg",
-  "alt": "Karaalioğlu Park, February 2022",
-  "caption": "Karaalioğlu Park, February 2022",
+  "alt": "Karaalioğlu Park",
+  "caption": "Karaalioğlu Park",
   "region": null,
   "kind": "destination",
   "author": "Sharon Hahn Darlin",
@@ -3539,7 +3616,8 @@
   "height": 1200,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "February 2022"
  },
  {
   "id": "commons-antalya-view-from-karaalioglu-park-to-the-sea",
@@ -3601,8 +3679,8 @@
  {
   "id": "commons-phaselis-august-2019-01",
   "src": "/images/editorial/commons-phaselis-august-2019-01.jpg",
-  "alt": "Low ruined walls among pine trees at ancient Phaselis, August 2019",
-  "caption": "Low ruined walls among pine trees at ancient Phaselis, August 2019",
+  "alt": "Low ruined walls among pine trees at ancient Phaselis",
+  "caption": "Low ruined walls among pine trees at ancient Phaselis",
   "region": null,
   "kind": "destination",
   "author": "Лобачев Владимир",
@@ -3615,13 +3693,14 @@
   "height": 580,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "August 2019"
  },
  {
   "id": "commons-phaselis-august-2019-02",
   "src": "/images/editorial/commons-phaselis-august-2019-02.jpg",
-  "alt": "Ruined stone wall under pine trees at ancient Phaselis, August 2019",
-  "caption": "Ruined stone wall under pine trees at ancient Phaselis, August 2019",
+  "alt": "Ruined stone wall under pine trees at ancient Phaselis",
+  "caption": "Ruined stone wall under pine trees at ancient Phaselis",
   "region": null,
   "kind": "destination",
   "author": "Лобачев Владимир",
@@ -3634,13 +3713,14 @@
   "height": 1200,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "August 2019"
  },
  {
   "id": "commons-phaselis-august-2019-09",
   "src": "/images/editorial/commons-phaselis-august-2019-09.jpg",
-  "alt": "Sun behind a mountain seen through pine branches at Phaselis, August 2019",
-  "caption": "Sun behind a mountain seen through pine branches at Phaselis, August 2019",
+  "alt": "Sun behind a mountain seen through pine branches at Phaselis",
+  "caption": "Sun behind a mountain seen through pine branches at Phaselis",
   "region": null,
   "kind": "destination",
   "author": "Лобачев Владимир",
@@ -3653,13 +3733,14 @@
   "height": 1003,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "August 2019"
  },
  {
   "id": "commons-miracle-resort-hotel-2",
   "src": "/images/editorial/commons-miracle-resort-hotel-2.jpg",
-  "alt": "Miracle Resort Hotel’s curved white buildings and connecting bridge behind the swimming pool in March 2023.",
-  "caption": "Miracle Resort Hotel exterior and pool, March 2023.",
+  "alt": "Miracle Resort Hotel’s curved white buildings and connecting bridge behind the swimming pool.",
+  "caption": "Miracle Resort Hotel exterior and pool.",
   "region": "muratpasa",
   "kind": "property",
   "author": "Jörg Fuhrmann (Intermerker)",
@@ -3682,7 +3763,8 @@
   "archive_warning": "Photographed in 2023, before the hotel’s advertised 2026 new building. Current buildings, landscaping and facilities may differ.",
   "gallery_order": 1,
   "date_taken": "2023-03-09",
-  "date_basis": "Commons description and EXIF identify 9 March 2023; upload date is not capture date."
+  "date_basis": "Commons description and EXIF identify 9 March 2023; upload date is not capture date.",
+  "taken": "March 2023"
  },
  {
   "id": "commons-tor-miracle-hotel",
@@ -3877,8 +3959,8 @@
  {
   "id": "commons-antalya-clock-tower-in-2015-06",
   "src": "/images/editorial/commons-antalya-clock-tower-in-2015-06.jpg",
-  "alt": "The Clock Tower in Antalya, 2015",
-  "caption": "The Clock Tower in Antalya, 2015",
+  "alt": "The Clock Tower in Antalya",
+  "caption": "The Clock Tower in Antalya",
   "region": null,
   "kind": "destination",
   "author": "Dosseman",
@@ -3891,13 +3973,14 @@
   "height": 1065,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "2015"
  },
  {
   "id": "commons-konyaalt-beach-antalya-turkey-2022-waiter",
   "src": "/images/editorial/commons-konyaalt-beach-antalya-turkey-2022-waiter.jpg",
-  "alt": "A waiter at Konyaaltı Beach, 2022",
-  "caption": "A waiter at Konyaaltı Beach, 2022",
+  "alt": "A waiter at Konyaaltı Beach",
+  "caption": "A waiter at Konyaaltı Beach",
   "region": null,
   "kind": "destination",
   "author": "Sharon Hahn Darlin",
@@ -3910,13 +3993,14 @@
   "height": 1142,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "2022"
  },
  {
   "id": "commons-konyaalt-beach-antalya-turkey-march-2022-cafe",
   "src": "/images/editorial/commons-konyaalt-beach-antalya-turkey-march-2022-cafe.jpg",
-  "alt": "A café at Konyaaltı Beach, March 2022",
-  "caption": "A café at Konyaaltı Beach, March 2022",
+  "alt": "A café at Konyaaltı Beach",
+  "caption": "A café at Konyaaltı Beach",
   "region": null,
   "kind": "destination",
   "author": "Sharon Hahn Darlin",
@@ -3929,7 +4013,8 @@
   "height": 1080,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "March 2022"
  },
  {
   "id": "commons-corvus-cornix-konyaalt-beach-antalya-turkey-2022",
@@ -4067,8 +4152,8 @@
  {
   "id": "commons-turkey-alanya-cleopatra-beach-from-cable-car-december-2023",
   "src": "/images/editorial/commons-turkey-alanya-cleopatra-beach-from-cable-car-december-2023.jpg",
-  "alt": "Cleopatra Beach from the Alanya cable car, December 2023",
-  "caption": "Cleopatra Beach from the Alanya cable car, December 2023",
+  "alt": "Cleopatra Beach from the Alanya cable car",
+  "caption": "Cleopatra Beach from the Alanya cable car",
   "region": null,
   "kind": "destination",
   "author": "Kawon Kez Sel",
@@ -4081,7 +4166,8 @@
   "height": 1200,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "December 2023"
  },
  {
   "id": "commons-alanya-cleopatra-beach-view-to-citadel-5831",
@@ -4124,8 +4210,8 @@
  {
   "id": "commons-2023-01-16-side-turkey-15",
   "src": "/images/editorial/commons-2023-01-16-side-turkey-15.jpg",
-  "alt": "Side, January 2023",
-  "caption": "Side, January 2023",
+  "alt": "Side",
+  "caption": "Side",
   "region": null,
   "kind": "destination",
   "author": "Maksym Kozlenko",
@@ -4138,7 +4224,8 @@
   "height": 1200,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "January 2023"
  },
  {
   "id": "commons-side-turkey-beach-122502321",
@@ -4181,8 +4268,8 @@
  {
   "id": "commons-hadrian-s-gate-kaleici-side-in-2011-23",
   "src": "/images/editorial/commons-hadrian-s-gate-kaleici-side-in-2011-23.jpg",
-  "alt": "The view from the tower beside Hadrian’s Gate, 2011",
-  "caption": "The view from the tower beside Hadrian’s Gate, 2011",
+  "alt": "The view from the tower beside Hadrian’s Gate",
+  "caption": "The view from the tower beside Hadrian’s Gate",
   "region": null,
   "kind": "destination",
   "author": "Dosseman",
@@ -4195,13 +4282,14 @@
   "height": 1065,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "2011"
  },
  {
   "id": "commons-hadrian-s-gate-kaleici-side-in-2011-21",
   "src": "/images/editorial/commons-hadrian-s-gate-kaleici-side-in-2011-21.jpg",
-  "alt": "The view from the tower beside Hadrian’s Gate, 2011",
-  "caption": "The view from the tower beside Hadrian’s Gate, 2011",
+  "alt": "The view from the tower beside Hadrian’s Gate",
+  "caption": "The view from the tower beside Hadrian’s Gate",
   "region": null,
   "kind": "destination",
   "author": "Dosseman",
@@ -4214,7 +4302,8 @@
   "height": 1065,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "2011"
  },
  {
   "id": "commons-antalya-kaleici-2",
@@ -4238,8 +4327,8 @@
  {
   "id": "commons-antalya-cliff-june-15-2022",
   "src": "/images/editorial/commons-antalya-cliff-june-15-2022.jpg",
-  "alt": "Cliffs and clear turquoise water on the Lara side of Antalya, June 2022",
-  "caption": "Cliffs and clear turquoise water on the Lara side of Antalya, June 2022",
+  "alt": "Cliffs and clear turquoise water on the Lara side of Antalya",
+  "caption": "Cliffs and clear turquoise water on the Lara side of Antalya",
   "region": null,
   "kind": "destination",
   "author": "My-view2U",
@@ -4252,7 +4341,8 @@
   "height": 1200,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "June 2022"
  },
  {
   "id": "commons-antalya-undercut-lr",
@@ -4371,8 +4461,8 @@
  {
   "id": "commons-gulf-of-antalya-2",
   "src": "/images/editorial/commons-gulf-of-antalya-2.jpg",
-  "alt": "The Gulf of Antalya from space, 2002",
-  "caption": "The Gulf of Antalya from space, 2002",
+  "alt": "The Gulf of Antalya from space",
+  "caption": "The Gulf of Antalya from space",
   "region": null,
   "kind": "destination",
   "author": "NASA",
@@ -4385,13 +4475,14 @@
   "height": 1089,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "2002"
  },
  {
   "id": "commons-gulf-of-antalya-1",
   "src": "/images/editorial/commons-gulf-of-antalya-1.jpg",
-  "alt": "The Gulf of Antalya from space, 2010",
-  "caption": "The Gulf of Antalya from space, 2010",
+  "alt": "The Gulf of Antalya from space",
+  "caption": "The Gulf of Antalya from space",
   "region": null,
   "kind": "destination",
   "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
@@ -4404,7 +4495,8 @@
   "height": 1063,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "2010"
  },
  {
   "id": "commons-tahtal-dag-zirvesi",
@@ -4485,8 +4577,8 @@
  {
   "id": "commons-20230117-historic-tram-antalya-turkey",
   "src": "/images/editorial/commons-20230117-historic-tram-antalya-turkey.jpg",
-  "alt": "The nostalgic tram, January 2023",
-  "caption": "The nostalgic tram, January 2023",
+  "alt": "The nostalgic tram",
+  "caption": "The nostalgic tram",
   "region": null,
   "kind": "destination",
   "author": "Maksym Kozlenko",
@@ -4499,13 +4591,14 @@
   "height": 1200,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "January 2023"
  },
  {
   "id": "commons-antalya-turkey-25-feb-2022-tram-5",
   "src": "/images/editorial/commons-antalya-turkey-25-feb-2022-tram-5.jpg",
-  "alt": "The old red tram, line 5, on a palm-lined street in Antalya, February 2022",
-  "caption": "The old red tram, line 5, on a palm-lined street in Antalya, February 2022",
+  "alt": "The old red tram, line 5, on a palm-lined street in Antalya",
+  "caption": "The old red tram, line 5, on a palm-lined street in Antalya",
   "region": null,
   "kind": "destination",
   "author": "Sharon Hahn Darlin",
@@ -4518,13 +4611,14 @@
   "height": 1147,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "February 2022"
  },
  {
   "id": "commons-antalya-turkey-feb-2022-tram",
   "src": "/images/editorial/commons-antalya-turkey-feb-2022-tram.jpg",
-  "alt": "A blue and white tram at a city-centre stop in Antalya, February 2022",
-  "caption": "Tram at a city stop in Antalya, February 2022",
+  "alt": "A blue and white tram at a city-centre stop in Antalya",
+  "caption": "Tram at a city stop in Antalya",
   "region": null,
   "kind": "destination",
   "author": "Sharon Hahn Darlin",
@@ -4537,7 +4631,8 @@
   "height": 1191,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "February 2022"
  },
  {
   "id": "commons-aspendos-amphitheatre",
@@ -4943,8 +5038,8 @@
  {
   "id": "commons-kaleici-old-town-antalya-turkey-2022-mekan-mudavim",
   "src": "/images/editorial/commons-kaleici-old-town-antalya-turkey-2022-mekan-mudavim.jpg",
-  "alt": "Tables at Mekan Müdavim in Kaleiçi, 2022",
-  "caption": "Tables at Mekan Müdavim in Kaleiçi, 2022",
+  "alt": "Tables at Mekan Müdavim in Kaleiçi",
+  "caption": "Tables at Mekan Müdavim in Kaleiçi",
   "region": null,
   "kind": "destination",
   "author": "Sharon Hahn Darlin",
@@ -4957,13 +5052,14 @@
   "height": 1200,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "2022"
  },
  {
   "id": "commons-kaleici-old-town-antalya-turkey-26-feb-2022",
   "src": "/images/editorial/commons-kaleici-old-town-antalya-turkey-26-feb-2022.jpg",
   "alt": "A cobbled lane in Kaleiçi between old stone houses, with a hanging sign reading Mekan Müdavim and a woman at a high table outside a bar door",
-  "caption": "A cobbled lane in Kaleiçi, Antalya's old town, February 2022",
+  "caption": "A cobbled lane in Kaleiçi, Antalya's old town",
   "region": "muratpasa",
   "district_slug": "muratpasa",
   "kind": "destination",
@@ -4977,7 +5073,8 @@
   "height": 1200,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "February 2022"
  },
  {
   "id": "commons-menemen-varuna-gezgin-cafe-kaleici-old-town-antalya-turkey",
@@ -5096,8 +5193,8 @@
  {
   "id": "commons-antalya-airport-ayt-turkey-2022",
   "src": "/images/editorial/commons-antalya-airport-ayt-turkey-2022.jpg",
-  "alt": "Antalya Airport, 2022",
-  "caption": "Antalya Airport, 2022",
+  "alt": "Antalya Airport",
+  "caption": "Antalya Airport",
   "region": null,
   "kind": "destination",
   "author": "Sharon Hahn Darlin",
@@ -5110,7 +5207,8 @@
   "height": 1105,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "2022"
  },
  {
   "id": "commons-bus-no-800-antalya-airport-ayt-turkey",
@@ -5134,8 +5232,8 @@
  {
   "id": "commons-antalya-airport-ayt-turkey-feb-2022",
   "src": "/images/editorial/commons-antalya-airport-ayt-turkey-feb-2022.jpg",
-  "alt": "Antalya Airport, February 2022",
-  "caption": "Antalya Airport, February 2022",
+  "alt": "Antalya Airport",
+  "caption": "Antalya Airport",
   "region": null,
   "kind": "destination",
   "author": "Sharon Hahn Darlin",
@@ -5148,7 +5246,8 @@
   "height": 990,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "February 2022"
  },
  {
   "id": "commons-antalya-lara-da-bir-otel-abdullah-kiyga-panoramio",
@@ -5268,8 +5367,8 @@
  {
   "id": "commons-2023-11-06-sunset-in-kas-seen-from-eski-antalya-caddesi",
   "src": "/images/editorial/commons-2023-11-06-sunset-in-kas-seen-from-eski-antalya-caddesi.jpg",
-  "alt": "Sunset in Kaş, November 2023",
-  "caption": "Sunset in Kaş, November 2023",
+  "alt": "Sunset in Kaş",
+  "caption": "Sunset in Kaş",
   "region": null,
   "kind": "destination",
   "author": "Alexkom000",
@@ -5282,7 +5381,8 @@
   "height": 1067,
   "changes": "Resized to 1600 px wide; displayed with responsive cropping.",
   "verifiedOn": "2026-11-09",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "November 2023"
  },
  {
   "id": "commons-sunset-at-omi-beach-antalya",
@@ -6148,7 +6248,7 @@
   "id": "alanya-museum-entrance",
   "src": "/images/editorial/alanya-museum-entrance.jpg",
   "alt": "Entrance gate and garden of the Alanya Museum, with MÜZE in large letters on the building",
-  "caption": "Entrance of the Alanya Museum, September 2010",
+  "caption": "Entrance of the Alanya Museum",
   "region": "alanya",
   "kind": "destination",
   "author": "Gmihail (Serbian Wikipedia)",
@@ -6172,7 +6272,8 @@
   "date_taken": "2010-09-01",
   "usage_note": "Commons file page would not load on 2026-11-15; author, year and licence taken from the Commons credit mirrored on Kültür Envanteri (kulturenvanteri.com/en/yer/alanya-arkeoloji-muzesi/), date taken from the file's EXIF data. Archive photo: signage and opening hours shown on the gate are out of date.",
   "width": 1793,
-  "height": 1247
+  "height": 1247,
+  "taken": "September 2010"
  },
  {
   "kind": "property",
@@ -6189,8 +6290,8 @@
   "changes": "Resized to 1280 pixels wide and converted to WebP. A 640-pixel variant is used for smaller displays.",
   "id": "commons-miracle-pool-sunset-2023",
   "src": "/images/editorial/commons-miracle-pool-sunset-2023.webp",
-  "caption": "Miracle Resort Hotel pool at sunset, March 2023.",
-  "alt": "Evening sun behind palm trees and a pavilion reflected in Miracle Resort Hotel’s pool, March 2023.",
+  "caption": "Miracle Resort Hotel pool at sunset.",
+  "alt": "Evening sun behind palm trees and a pavilion reflected in Miracle Resort Hotel’s pool.",
   "author": "Jörg Fuhrmann (Intermerker)",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -6204,7 +6305,8 @@
   "originalHeight": 4082,
   "date_taken": "2023-03-09",
   "gallery_order": 2,
-  "date_basis": "Commons own-work description and EXIF identify the capture date; uploaded 29 May 2023."
+  "date_basis": "Commons own-work description and EXIF identify the capture date; uploaded 29 May 2023.",
+  "taken": "March 2023"
  },
  {
   "kind": "property",
@@ -6221,8 +6323,8 @@
   "changes": "Resized to 1280 pixels wide and converted to WebP. A 640-pixel variant is used for smaller displays.",
   "id": "commons-miracle-entrance-view-2023",
   "src": "/images/editorial/commons-miracle-entrance-view-2023.webp",
-  "caption": "View over Miracle Resort Hotel’s entrance and Kundu, May 2023.",
-  "alt": "Elevated view across Miracle Resort Hotel’s tennis courts and entrance toward Kundu, May 2023.",
+  "caption": "View over Miracle Resort Hotel’s entrance and Kundu.",
+  "alt": "Elevated view across Miracle Resort Hotel’s tennis courts and entrance toward Kundu.",
   "author": "Jörg Fuhrmann (Intermerker)",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -6236,7 +6338,8 @@
   "originalHeight": 2129,
   "date_taken": "2023-05-24",
   "gallery_order": 3,
-  "date_basis": "Commons own-work description and EXIF identify the capture date; uploaded 29 May 2023."
+  "date_basis": "Commons own-work description and EXIF identify the capture date; uploaded 29 May 2023.",
+  "taken": "May 2023"
  },
  {
   "id": "antalya-piyaz-basak",
@@ -6266,8 +6369,8 @@
  {
   "id": "commons-antalya-expo-2016-archive",
   "src": "/images/editorial/expo-antalya-west-view-2016.webp",
-  "alt": "Westward view over Expo 2016 Antalya grounds, gardens and lake from the Expo Tower in June 2016.",
-  "caption": "Expo 2016 Antalya from the Expo Tower, June 2016",
+  "alt": "Westward view over Expo 2016 Antalya grounds, gardens and lake from the Expo Tower.",
+  "caption": "Expo 2016 Antalya from the Expo Tower",
   "author": "Hendric Stattmann",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -6291,13 +6394,14 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Expo_2016_Antalya_-_West_View.jpg",
   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Expo_2016_Antalya_-_West_View.jpg",
   "notPropertyPhotography": true,
-  "archive": true
+  "archive": true,
+  "taken": "June 2016"
  },
  {
   "id": "altin-gun-live-2025",
   "src": "/images/editorial/altin-gun-live-2025.webp",
-  "alt": "Altın Gün performing onstage at Festival du Bout du Monde in August 2025.",
-  "caption": "Altın Gün on stage at Festival du Bout du Monde, August 2025",
+  "alt": "Altın Gün performing onstage at Festival du Bout du Monde.",
+  "caption": "Altın Gün on stage at Festival du Bout du Monde",
   "author": "MFonzatti",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -6323,7 +6427,8 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:BDM25_008_Altin_G%C3%BCn.jpg",
   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/BDM25_008_Altin_G%C3%BCn.jpg",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "August 2025"
  },
  {
   "id": "ed-burtynsky-portrait-2009",
@@ -6335,8 +6440,8 @@
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Ed_Burtynsky_1.jpg",
   "flickr_source": "https://www.flickr.com/photos/39057810@N00/3391104488",
   "license_evidence": "Commons FlickreviewR reviewed 29 May 2011 and confirmed CC BY 2.0.",
-  "caption": "Edward Burtynsky, March 2009",
-  "alt": "Edward Burtynsky beside presentation equipment, wearing a dark jacket and light striped shirt, March 2009",
+  "caption": "Edward Burtynsky",
+  "alt": "Edward Burtynsky beside presentation equipment, wearing a dark jacket and light striped shirt",
   "changes": "Resized from 1224×1632 to 1200×1600 and converted to WebP; no crop or generative alterations.",
   "width": 1200,
   "height": 1600,
@@ -6350,7 +6455,8 @@
   "notPropertyPhotography": true,
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ed_Burtynsky_1.jpg",
-  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Ed_Burtynsky_1.jpg"
+  "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Ed_Burtynsky_1.jpg",
+  "taken": "March 2009"
  },
  {
   "id": "birsen-tezer-kadikoy-2017",
@@ -6361,15 +6467,16 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Birsen_Tezer_at_Kad%C4%B1k%C3%B6y_Sahne_4.jpg",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birsen_Tezer_at_Kad%C4%B1k%C3%B6y_Sahne_4.jpg",
-  "caption": "Birsen Tezer at Kadıköy Sahne, February 2017",
-  "alt": "Birsen Tezer singing onstage at Kadıköy Sahne in February 2017",
+  "caption": "Birsen Tezer at Kadıköy Sahne",
+  "alt": "Birsen Tezer singing onstage at Kadıköy Sahne",
   "district_slug": "konyaalti",
   "kind": "destination",
   "width": 1500,
   "height": 844,
   "changes": "Resized and converted to WebP; original Creative Commons licence retained.",
   "verifiedOn": "2026-11-18",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "February 2017"
  },
  {
   "id": "simena-castle-kekova-view-2021",
@@ -6380,7 +6487,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:KAL_-_View_of_Kekova_from_Simena_Castle,_Kalekoy,_Turkey,_2021.jpg",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:KAL_-_View_of_Kekova_from_Simena_Castle,_Kalekoy,_Turkey,_2021.jpg",
-  "caption": "The view from Simena Castle over Kekova, 2021.",
+  "caption": "The view from Simena Castle over Kekova.",
   "alt": "Kekova and its small islands seen from Simena Castle above Kaleköy",
   "district_slug": "demre",
   "kind": "destination",
@@ -6388,7 +6495,8 @@
   "height": 996,
   "changes": "Resized and converted to WebP; original Creative Commons licence retained.",
   "verifiedOn": "2026-11-18",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "2021"
  },
  {
   "id": "hidirlik-tower-cop-town-2022",
@@ -6399,15 +6507,16 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hidirlik_Tower,_Kalei%C3%A7i_old_town,_Antalya,_Turkey_(cropped).jpg",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hidirlik_Tower,_Kalei%C3%A7i_old_town,_Antalya,_Turkey_(cropped).jpg",
-  "caption": "Hıdırlık Tower, February 2022",
-  "alt": "Stone Hıdırlık Tower in Antalya’s Kaleiçi old town in February 2022",
+  "caption": "Hıdırlık Tower",
+  "alt": "Stone Hıdırlık Tower in Antalya’s Kaleiçi old town",
   "district_slug": "muratpasa",
   "kind": "destination",
   "width": 1440,
   "height": 1184,
   "changes": "Source version cropped and rotated; resized and converted to WebP for Travel Antalya.",
   "verifiedOn": "2026-11-18",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "February 2022"
  },
  {
   "id": "hadrians-gate-cop-town-2022",
@@ -6418,15 +6527,16 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hadrian%E2%80%99s_Gate,_Antalya,_Turkey.jpg",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hadrian%E2%80%99s_Gate,_Antalya,_Turkey.jpg",
-  "caption": "Hadrian’s Gate, February 2022",
-  "alt": "The three arches of Hadrian’s Gate in Kaleiçi, February 2022",
+  "caption": "Hadrian’s Gate",
+  "alt": "The three arches of Hadrian’s Gate in Kaleiçi",
   "district_slug": "muratpasa",
   "kind": "destination",
   "width": 1080,
   "height": 1440,
   "changes": "Resized and converted to WebP for Travel Antalya.",
   "verifiedOn": "2026-11-18",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "February 2022"
  },
  {
   "id": "lyrbe-agora-icomos-2016",
@@ -6437,15 +6547,16 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Lyrbe%2C_Agora.jpg",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lyrbe%2C_Agora.jpg",
-  "caption": "The agora of Lyrbe near Manavgat, June 2016",
-  "alt": "Stone columns in the ancient agora of Lyrbe in 2016",
+  "caption": "The agora of Lyrbe near Manavgat",
+  "alt": "Stone columns in the ancient agora of Lyrbe",
   "district_slug": "manavgat",
   "kind": "destination",
   "width": 1600,
   "height": 899,
   "changes": "Resized and converted to WebP from the Wikimedia Commons source.",
   "verifiedOn": "2026-11-18",
-  "notPropertyPhotography": true
+  "notPropertyPhotography": true,
+  "taken": "June 2016"
  },
  {
   "id": "cop31-mountain-agenda-session-2026",
@@ -6456,7 +6567,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:President_Masato_Kanda_Joins_Leaders_from_Bhutan%2C_the_Kyrgyz_Republic%2C_Nepal%2C_Pakistan%2C_and_Tajikistan_to_Accelerate_Financing_for_Glacier_Resilience._%2855650099973%29.jpg",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Masato_Kanda_Joins_Leaders_from_Bhutan%2C_the_Kyrgyz_Republic%2C_Nepal%2C_Pakistan%2C_and_Tajikistan_to_Accelerate_Financing_for_Glacier_Resilience._%2855650099973%29.jpg",
-  "caption": "Asian Development Bank President Masato Kanda with other participants at the Mountain Agenda session at COP31 in Antalya on 12 November 2026.",
+  "caption": "Asian Development Bank President Masato Kanda with other participants at the Mountain Agenda session at COP31 in Antalya.",
   "alt": "Asian Development Bank President Masato Kanda and other participants at the COP31 Mountain Agenda session in Antalya",
   "district_slug": "aksu",
   "kind": "destination",
@@ -6469,8 +6580,8 @@
  {
   "id": "syedra-acropolis-2023",
   "src": "/images/editorial/syedra-archive.webp",
-  "alt": "Syedra’s acropolis in December 2023",
-  "caption": "Syedra’s acropolis in December 2023",
+  "alt": "Syedra’s acropolis",
+  "caption": "Syedra’s acropolis",
   "region": "antalya",
   "kind": "attraction",
   "author": "Kawon Kez Sel",
@@ -6492,13 +6603,14 @@
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Turkey%2C_Syedra%2C_Acropolis%2C_December_2023.jpg",
   "width": 1440,
   "height": 1080,
-  "recommended_hero": true
+  "recommended_hero": true,
+  "taken": "December 2023"
  },
  {
   "id": "selge-theatre-2013",
   "src": "/images/editorial/selge-archive.webp",
-  "alt": "Inside Selge’s theatre in December 2013",
-  "caption": "Inside Selge’s theatre in December 2013",
+  "alt": "Inside Selge’s theatre",
+  "caption": "Inside Selge’s theatre",
   "region": "antalya",
   "kind": "attraction",
   "author": "Dosseman",
@@ -6520,13 +6632,14 @@
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Selge_Theatre_Inside_5112.jpg",
   "width": 1440,
   "height": 958,
-  "recommended_hero": true
+  "recommended_hero": true,
+  "taken": "December 2013"
  },
  {
   "id": "alanya-shipyard-from-tower-2024",
   "src": "/images/editorial/alanya-shipyard-from-tower-2024.webp",
   "alt": "The five arched bays of Alanya Shipyard at the left of the fortified waterfront, seen from the Red Tower",
-  "caption": "The Alanya Shipyard and the waterfront from the Red Tower, August 2024",
+  "caption": "The Alanya Shipyard and the waterfront from the Red Tower",
   "region": "alanya",
   "kind": "attraction",
   "author": "Julian Lupyan",
@@ -6548,7 +6661,8 @@
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Alanya_Shipyard_from_Red_Tower,_2024.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/View_of_Alanya_Shipyard_from_Red_Tower%2C_2024.jpg",
-  "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/View_of_Alanya_Shipyard_from_Red_Tower%2C_2024.jpg"
+  "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/View_of_Alanya_Shipyard_from_Red_Tower%2C_2024.jpg",
+  "taken": "August 2024"
  },
  {
   "id": "st-nicholas-church-council-fresco",
@@ -6643,7 +6757,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Hidirlik_Tower,_Kalei%C3%A7i_old_town,_Antalya,_Turkey_(cropped).jpg",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hidirlik_Tower,_Kalei%C3%A7i_old_town,_Antalya,_Turkey_(cropped).jpg",
-  "caption": "Hıdırlık Tower in Kaleiçi, February 2022",
+  "caption": "Hıdırlık Tower in Kaleiçi",
   "alt": "The round stone drum of Hıdırlık Tower on its square base, with a Turkish flag on top, the sea and snow-capped mountains behind",
   "district_slug": "muratpasa",
   "kind": "destination",
@@ -6655,7 +6769,8 @@
   "region": "muratpasa",
   "area": "muratpasa",
   "attribution": "Hıdırlık Tower, Kaleiçi, Antalya. Photo: Sharon Hahn Darlin / Wikimedia Commons / CC BY 2.0.",
-  "usage_note": "Same file as hidirlik-tower-cop-town-2022 (credit verified 2026-11-18), re-captioned for the Hıdırlık Tower page on 2026-11-24. Taken in February 2022, before the 2026 terrace and walkway works around the tower."
+  "usage_note": "Same file as hidirlik-tower-cop-town-2022 (credit verified 2026-11-18), re-captioned for the Hıdırlık Tower page on 2026-11-24. Taken in February 2022, before the 2026 terrace and walkway works around the tower.",
+  "taken": "February 2022"
  },
  {
   "id": "letoon-temple-area",
@@ -6715,7 +6830,7 @@
   "id": "antiphellos-theatre",
   "src": "/images/editorial/antiphellos-theatre.jpg",
   "alt": "The stone seating of the Hellenistic theatre of Antiphellos curving down to an open orchestra, with olive trees, the bay of Kaş and the Greek island of Meis beyond",
-  "caption": "The Hellenistic theatre of Antiphellos above Kaş, looking out to Meis (Kastellorizo), October 2014",
+  "caption": "The Hellenistic theatre of Antiphellos above Kaş, looking out to Meis (Kastellorizo)",
   "region": "kas",
   "kind": "destination",
   "author": "rheins",
@@ -6736,13 +6851,14 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Antiphellus_Ancient_Theatre_-_2014.10_-_panoramio.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Antiphellus_Ancient_Theatre_-_2014.10_-_panoramio.jpg",
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Antiphellus_Ancient_Theatre_-_2014.10_-_panoramio.jpg/1920px-Antiphellus_Ancient_Theatre_-_2014.10_-_panoramio.jpg",
-  "usage_note": "Commons file and category pages returned url_not_found on 2026-11-27; author (rheins) and licence (CC BY 3.0) taken from the Wiki Loves Monuments Turkey monument page for Antiphellos (vikianitlariseviyor.toolforge.org/monuments/Q4775098), which lists this Commons file as its lead image. Month (October 2014) from the file name; the photo was checked by eye and shows the theatre with Meis island behind."
+  "usage_note": "Commons file and category pages returned url_not_found on 2026-11-27; author (rheins) and licence (CC BY 3.0) taken from the Wiki Loves Monuments Turkey monument page for Antiphellos (vikianitlariseviyor.toolforge.org/monuments/Q4775098), which lists this Commons file as its lead image. Month (October 2014) from the file name; the photo was checked by eye and shows the theatre with Meis island behind.",
+  "taken": "October 2014"
  },
  {
   "id": "kesik-minare",
   "src": "/images/editorial/kesik-minare.jpg",
   "alt": "The restored stone minaret of the Kesik Minare with its pointed cap, rising behind a carved stone entablature fragment set on two columns, behind an iron railing in Kaleiçi",
-  "caption": "Kesik Minare (Şehzade Korkut Mosque) in Kaleiçi, Antalya, after its restoration, January 2023",
+  "caption": "Kesik Minare (Şehzade Korkut Mosque) in Kaleiçi, Antalya, after its restoration",
   "region": "muratpasa",
   "kind": "destination",
   "author": "Maksym Kozlenko",
@@ -6763,7 +6879,8 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:2023-01-17_Old_Town,_Antalya_36.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/2023-01-17_Old_Town%2C_Antalya_36.jpg",
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/2023-01-17_Old_Town%2C_Antalya_36.jpg/1920px-2023-01-17_Old_Town%2C_Antalya_36.jpg",
-  "usage_note": "Commons file pages returned url_not_found on 2026-11-28; author (Maksym Kozlenko) and licence (CC BY-SA 4.0) taken from the Wiki Loves Monuments Turkey monument page for Kesik Minare (vikianitlariseviyor.toolforge.org/monuments/Q6395079), which lists this Commons file in its gallery. Date (17 January 2023) from the file name. Checked by eye: it shows the minaret with its restored conical cap (news reports date the cap to 2019) and a carved entablature fragment raised on two columns in the courtyard."
+  "usage_note": "Commons file pages returned url_not_found on 2026-11-28; author (Maksym Kozlenko) and licence (CC BY-SA 4.0) taken from the Wiki Loves Monuments Turkey monument page for Kesik Minare (vikianitlariseviyor.toolforge.org/monuments/Q6395079), which lists this Commons file in its gallery. Date (17 January 2023) from the file name. Checked by eye: it shows the minaret with its restored conical cap (news reports date the cap to 2019) and a carved entablature fragment raised on two columns in the courtyard.",
+  "taken": "January 2023"
  },
  {
   "id": "rhodiapolis",
@@ -6823,7 +6940,7 @@
   "id": "kaleici-old-harbour",
   "src": "/images/editorial/kaleici-old-harbour.jpg",
   "alt": "Looking down over red-tiled old-town roofs and trees to Antalya's old harbour, with wooden gulets and motor boats moored in the basin, a long breakwater with a small lighthouse, the cliff-top houses of Kaleiçi and the open sea",
-  "caption": "Antalya's old harbour below Kaleiçi, with its gulets, breakwater and cliffs, October 2014",
+  "caption": "Antalya's old harbour below Kaleiçi, with its gulets, breakwater and cliffs",
   "region": "muratpasa",
   "kind": "destination",
   "author": "rheins",
@@ -6844,13 +6961,14 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_(1).jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_%281%29.jpg",
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_%281%29.jpg/1920px-Roman_Harbour_of_Antalya_-_2014.10_-_panoramio_%281%29.jpg",
-  "usage_note": "Commons and Wikipedia file pages returned url_not_found on 2026-12-01. Author (rheins, Panoramio import) and licence (CC BY 3.0) taken from Mapcarta's page for OSM node 1420290795 'Antalya Harbour' (mapcarta.com/N1420290795), which shows this Commons file as its main image; the date (October 2014) comes from the file title. Checked by eye: the harbour basin with gulets, the breakwater and lighthouse, the cliffs and Kaleiçi, seen from above the quay."
+  "usage_note": "Commons and Wikipedia file pages returned url_not_found on 2026-12-01. Author (rheins, Panoramio import) and licence (CC BY 3.0) taken from Mapcarta's page for OSM node 1420290795 'Antalya Harbour' (mapcarta.com/N1420290795), which shows this Commons file as its main image; the date (October 2014) comes from the file title. Checked by eye: the harbour basin with gulets, the breakwater and lighthouse, the cliffs and Kaleiçi, seen from above the quay.",
+  "taken": "October 2014"
  },
  {
   "id": "commons-pamukkale-terraces",
   "src": "/images/editorial/commons-pamukkale-terraces.jpg",
   "alt": "White travertine terraces at Pamukkale filled with shallow pale-blue water, stepping down the hillside in the low evening sun, with the hazy plain and mountains beyond",
-  "caption": "Water-filled travertine pools at Pamukkale, Denizli, August 2007",
+  "caption": "Water-filled travertine pools at Pamukkale, Denizli",
   "region": "pamukkale",
   "kind": "destination",
   "author": "P. Vasiliadis (Pvasiliadis)",
@@ -6873,13 +6991,14 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Pamukkale_Hierapolis_Travertine_pools.JPG",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pamukkale_Hierapolis_Travertine_pools.JPG",
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Pamukkale_Hierapolis_Travertine_pools.JPG/1920px-Pamukkale_Hierapolis_Travertine_pools.JPG",
-  "usage_note": "Commons and Wikipedia file pages returned url_not_found on 2026-12-13. Author (Pvasiliadis, who asks for credit as P. Vasiliadis), date (12 August 2007) and licence (CC BY-SA 3.0 Unported, dual-licensed with GFDL 1.2+) read from the SolarSPELL offline mirror of the Wikipedia file page (solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1200/120047.jpg.htm, 'File:Pamukkale Hierapolis Travertine pools.JPG'). Downloaded by the selfhost Action (original 2,848 × 2,136) and checked by eye: water-filled travertine terraces at Pamukkale. Pamukkale is in Denizli province, outside Antalya."
+  "usage_note": "Commons and Wikipedia file pages returned url_not_found on 2026-12-13. Author (Pvasiliadis, who asks for credit as P. Vasiliadis), date (12 August 2007) and licence (CC BY-SA 3.0 Unported, dual-licensed with GFDL 1.2+) read from the SolarSPELL offline mirror of the Wikipedia file page (solarspell-dls.sfis.asu.edu/mea/wikipedia/images/1200/120047.jpg.htm, 'File:Pamukkale Hierapolis Travertine pools.JPG'). Downloaded by the selfhost Action (original 2,848 × 2,136) and checked by eye: water-filled travertine terraces at Pamukkale. Pamukkale is in Denizli province, outside Antalya.",
+  "taken": "August 2007"
  },
  {
   "id": "commons-sagalassos-hadrianic-nymphaeum-2012",
   "src": "/images/editorial/commons-sagalassos-hadrianic-nymphaeum-2012.jpg",
   "alt": "Ruined marble fountain wall at Sagalassos with carved figures in shallow niches and a decorated cornice, below rough stone blocks and grass under a deep blue sky",
-  "caption": "The Hadrianic Nymphaeum at Sagalassos, Burdur, June 2012",
+  "caption": "The Hadrianic Nymphaeum at Sagalassos, Burdur",
   "region": "burdur",
   "kind": "destination",
   "author": "Dick Osseman (Dosseman)",
@@ -6902,13 +7021,14 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Sagalassos_Hadrianic_Nymphaeum_in_2012_2763.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Sagalassos_Hadrianic_Nymphaeum_in_2012_2763.jpg",
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Sagalassos_Hadrianic_Nymphaeum_in_2012_2763.jpg/1920px-Sagalassos_Hadrianic_Nymphaeum_in_2012_2763.jpg",
-  "usage_note": "Commons file pages returned url_not_found on 2026-12-17. Uploader Dosseman (EXIF author Dick Osseman), CC BY-SA 4.0 International, taken 19 June 2012 (EXIF), original 4,928 × 3,280, read on the OsmAnd mirror of the file page (download.osmand.net/wiki/File:Sagalassos_Hadrianic_Nymphaeum_in_2012_2763.jpg), whose description quotes the Leuven excavation team on the Hadrianic nymphaeum (AD 128–138). Downloaded by the selfhost Action and checked by eye: the carved fountain wall with relief figures. Sagalassos is in Burdur province, outside Antalya."
+  "usage_note": "Commons file pages returned url_not_found on 2026-12-17. Uploader Dosseman (EXIF author Dick Osseman), CC BY-SA 4.0 International, taken 19 June 2012 (EXIF), original 4,928 × 3,280, read on the OsmAnd mirror of the file page (download.osmand.net/wiki/File:Sagalassos_Hadrianic_Nymphaeum_in_2012_2763.jpg), whose description quotes the Leuven excavation team on the Hadrianic nymphaeum (AD 128–138). Downloaded by the selfhost Action and checked by eye: the carved fountain wall with relief figures. Sagalassos is in Burdur province, outside Antalya.",
+  "taken": "June 2012"
  },
  {
   "id": "commons-sagalassos-antonine-nymphaeum",
   "src": "/images/editorial/commons-sagalassos-antonine-nymphaeum.jpg",
   "alt": "The rebuilt Antonine Nymphaeum at Sagalassos: a long two-storey marble fountain front with columns, arched niches and statues, water falling into the basin, and bare limestone mountains behind",
-  "caption": "The rebuilt Antonine Nymphaeum on the Upper Agora at Sagalassos, June 2012",
+  "caption": "The rebuilt Antonine Nymphaeum on the Upper Agora at Sagalassos",
   "region": "burdur",
   "kind": "destination",
   "author": "Ingo Mehling",
@@ -6931,7 +7051,8 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Sagalassos_-_Nymphaeum.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sagalassos_-_Nymphaeum.jpg",
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Sagalassos_-_Nymphaeum.jpg/1920px-Sagalassos_-_Nymphaeum.jpg",
-  "usage_note": "Commons file pages returned url_not_found on 2026-12-17. Author Ingo Mehling (own work), CC BY-SA 3.0 Unported, dated 1 June 2012, original 6,993 × 2,190 (a wide panorama), read on a mirror of the Wikipedia file page (wiki.riteme.site/wiki/File:Sagalassos_-_Nymphaeum.jpg). Downloaded by the selfhost Action and checked by eye: the restored Antonine fountain with water running. Used inline, not as a hero, because of its 3.2:1 shape. Sagalassos is in Burdur province, outside Antalya."
+  "usage_note": "Commons file pages returned url_not_found on 2026-12-17. Author Ingo Mehling (own work), CC BY-SA 3.0 Unported, dated 1 June 2012, original 6,993 × 2,190 (a wide panorama), read on a mirror of the Wikipedia file page (wiki.riteme.site/wiki/File:Sagalassos_-_Nymphaeum.jpg). Downloaded by the selfhost Action and checked by eye: the restored Antonine fountain with water running. Used inline, not as a hero, because of its 3.2:1 shape. Sagalassos is in Burdur province, outside Antalya.",
+  "taken": "June 2012"
  },
  {
   "id": "commons-antalya-ataturk-muzesi",
@@ -6993,7 +7114,7 @@
   "id": "commons-patara-bath-nero-vespasian-2013-4720",
   "src": "/images/editorial/commons-patara-bath-nero-vespasian-2013-4720.jpg",
   "alt": "Tall walls of squared limestone blocks of a Roman bath building with low doorways, standing among scattered stones and scrub below a green hill under a grey sky",
-  "caption": "The Bath of Nero and Vespasian at Patara, among the earliest Roman baths in Lycia, in 2013",
+  "caption": "The Bath of Nero and Vespasian at Patara, among the earliest Roman baths in Lycia",
   "region": "kas",
   "kind": "destination",
   "author": "Dosseman",
@@ -7014,7 +7135,8 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Patara_Bath_of_Nero-Vespasian_in_2013_4720.jpg",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Patara_Bath_of_Nero-Vespasian_in_2013_4720.jpg",
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Patara_Bath_of_Nero-Vespasian_in_2013_4720.jpg/1920px-Patara_Bath_of_Nero-Vespasian_in_2013_4720.jpg",
-  "usage_note": "Commons file pages returned url_not_found on 2026-12-18. Author and licence read from the Wiki Loves Monuments Turkey page 'Patara Nero Hamamı' (vikianitlariseviyor.toolforge.org/monuments/Q131738913), which lists this file with the credit 'Dosseman CC BY-SA 4.0'; year from the file name. Original size not read. Downloaded by the selfhost Action on the second try (Wikimedia answered 429 first) and checked by eye: the standing walls of the bath at Patara. The companion file 4719 (the site's information sign) was rejected."
+  "usage_note": "Commons file pages returned url_not_found on 2026-12-18. Author and licence read from the Wiki Loves Monuments Turkey page 'Patara Nero Hamamı' (vikianitlariseviyor.toolforge.org/monuments/Q131738913), which lists this file with the credit 'Dosseman CC BY-SA 4.0'; year from the file name. Original size not read. Downloaded by the selfhost Action on the second try (Wikimedia answered 429 first) and checked by eye: the standing walls of the bath at Patara. The companion file 4719 (the site's information sign) was rejected.",
+  "taken": "2013"
  },
  {
   "id": "commons-altinbesik-cave-lake",
@@ -7101,7 +7223,7 @@
   "id": "commons-akseki-state-hospital-2",
   "src": "/images/editorial/commons-akseki-state-hospital-2.jpg",
   "alt": "Entrance of Akseki State Hospital with a sign reading “Acil Servis”, Turkish for emergency department",
-  "caption": "Emergency entrance at Akseki State Hospital, in the mountains of Antalya Province, March 2024",
+  "caption": "Emergency entrance at Akseki State Hospital, in the mountains of Antalya Province",
   "region": "turkiye",
   "kind": "illustration",
   "author": "Bluetime93",
@@ -7117,7 +7239,8 @@
   "notPropertyPhotography": true,
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source_url": "https://commons.wikimedia.org/wiki/File:Akseki_State_Hospital_2.jpg",
-  "usage_note": "Used on the health pages only. Does not depict a recommended provider."
+  "usage_note": "Used on the health pages only. Does not depict a recommended provider.",
+  "taken": "March 2024"
  },
  {
   "id": "commons-emergency-ambulance-turkiye",
@@ -7238,7 +7361,7 @@
   "id": "commons-murat-pasa-mosque-antalya-ont",
   "src": "/images/editorial/commons-murat-pasa-mosque-antalya-ont.jpg",
   "alt": "Murat Paşa Mosque in Antalya: a large grey lead dome on a square stone prayer hall, a small dome over the porch with a two-coloured pointed arch, and a tall stone minaret with two balconies, behind trees in the garden",
-  "caption": "Murat Paşa Mosque (1570–71) in its garden north of Kaleiçi, Antalya, June 2007",
+  "caption": "Murat Paşa Mosque (1570–71) in its garden north of Kaleiçi, Antalya",
   "region": "antalya",
   "kind": "destination",
   "author": "Ont",
@@ -7259,6 +7382,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Antalya_Muratpa%C5%9Fa_Mosque.JPG",
   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Antalya_Muratpa%C5%9Fa_Mosque.JPG",
   "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Antalya_Muratpa%C5%9Fa_Mosque.JPG",
-  "usage_note": "Commons file and category pages returned url_not_found on 2026-12-27. Author and licence read from Mapcarta's page for Murat Pasha Mosque (mapcarta.com/W91735627), which shows the Commons file 'Antalya_Muratpaşa_Mosque.JPG' by Ont under CC BY-SA 3.0. Downloaded by the selfhost Action; the camera data gives 12 June 2007 (Olympus FE190). Checked by eye: the dome, porch and two-balcony minaret match the TDV and AKMED descriptions of Murat Paşa Mosque. Not a property photograph."
+  "usage_note": "Commons file and category pages returned url_not_found on 2026-12-27. Author and licence read from Mapcarta's page for Murat Pasha Mosque (mapcarta.com/W91735627), which shows the Commons file 'Antalya_Muratpaşa_Mosque.JPG' by Ont under CC BY-SA 3.0. Downloaded by the selfhost Action; the camera data gives 12 June 2007 (Olympus FE190). Checked by eye: the dome, porch and two-balcony minaret match the TDV and AKMED descriptions of Murat Paşa Mosque. Not a property photograph.",
+  "taken": "June 2007"
  }
 ]

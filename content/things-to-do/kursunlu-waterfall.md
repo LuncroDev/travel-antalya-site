@@ -31,9 +31,9 @@ Wear shoes with grip and keep your hands free on uneven sections. A woodland set
 
 For children, make the visit a slow observation walk. Look for shapes in leaves, listen for birds and pause before moving to the next viewpoint. Keep children beside you near water and edges; do not leave the marked visitor route to get closer to an animal or improve a photograph.
 
-## Water, photographs and expectations
+## Water and weather
 
-Use the photographs here to recognise the place, not to predict the waterfall's exact appearance on your travel date. They are licensed real photographs, not a live report. Rainfall and local conditions can affect a nature visit, so check the forecast and ask about any restrictions after severe weather.
+Rainfall and local conditions can change how the waterfall looks and affect your visit, so check the forecast and ask about any restrictions after severe weather.
 
 Plan this as a sightseeing walk, not a swimming stop. Follow posted rules, avoid entering the pools and carry out your litter. Bring drinking water rather than relying on a particular refreshment stand being open. A small bag and a cloth for your camera are more useful than bulky beach equipment.
 

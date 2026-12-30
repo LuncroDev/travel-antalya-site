@@ -15,7 +15,7 @@ last_checked: "2026-12-26"
 photos_official:
   - src: "/images/uploads/venue-ataturk-kultur-parki-cc-1.jpg"
     alt: "The Glass Pyramid behind trees and flower beds in Atatürk Kültür Parkı"
-    caption: "The Glass Pyramid in the park, 2015"
+    caption: "The Glass Pyramid in the park"
     credit: "Onur / Wikimedia Commons"
     source: "https://commons.wikimedia.org/wiki/File:Cam_Piramit_-_23.6.15.JPG"
     license: "CC BY-SA 4.0"

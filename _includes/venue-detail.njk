@@ -10,7 +10,7 @@
       {% if loop.first or gallery.length >= 3 %}
       <figure>
         {{ pic(ph.src, ph.alt, ('(max-width: 860px) 100vw, 66vw' if loop.first else '33vw'), loop.first, ph.width, ph.height, '', ph.preserve_framing) }}
-        {% set cap = ph | photoCaption %}{% if cap %}<figcaption>{{ cap }}</figcaption>{% endif %}
+        {# The name stands in the heading below: a picture does not repeat it. #}{% set cap = ph | photoCaption %}{% if cap and cap != v.title %}<figcaption>{{ cap }}</figcaption>{% endif %}
         {{ credit(ph) }}
       </figure>
       {% endif %}

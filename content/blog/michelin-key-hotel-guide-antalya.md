@@ -153,8 +153,6 @@ A Michelin listing tells you inspectors liked the place. It does not tell you wh
 
 If you are choosing by area first, start with [where to stay in Kaleiçi](/blog/kaleici-hotels-where-to-stay-old-town/), our [Kemer guide](/destinations/kemer/) or the [Serik and Belek guide](/destinations/serik/). For food, see [where to eat in Kaleiçi](/blog/where-to-eat-in-kaleici/) and our full [restaurant directory](/restaurants/). The [trip planning guide](/plan-your-trip/) ties it together, and all [19 districts](/destinations/) have their own pages.
 
-The photograph on this page shows Kaleiçi harbour, not a hotel; [source and licence credits](/photography/) are available separately.
-
 Editorial correction, 9 November 2026: the earlier version of this article blurred hotel selection, hotel Keys and restaurant recognition. The distinction is clarified here without assigning unverified awards.
 
 Editorial update, 22 December 2026: the MICHELIN Guide Türkiye 2027, published on 4 December 2026, now covers Antalya restaurants. We have added what the official site lists and rechecked every hotel entry.

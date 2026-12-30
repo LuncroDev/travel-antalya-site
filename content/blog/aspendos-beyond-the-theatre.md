@@ -128,7 +128,7 @@ GoTürkiye puts [Side Ancient City](/things-to-do/side-ancient-city/) about 27 k
 
 ## Check before travelling
 
-The theatre and aqueducts are on Türkiye's UNESCO Tentative List, not an inscribed World Heritage property. The nomination is useful history, not a live access bulletin, so check the official listing for closures. The photograph with this guide is a licensed real image of the Aspendos aqueduct. It shows the monument, not today's access, condition or weather.
+The theatre and aqueducts are on Türkiye's UNESCO Tentative List, not an inscribed World Heritage property. The nomination is useful history, not a live access bulletin, so check the official listing for closures.
 
 ## Frequently asked questions
 

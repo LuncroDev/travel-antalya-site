@@ -68,13 +68,36 @@ test('a hotel card never shows a photo of somewhere else', () => {
 
 // Owner's rule (30 December 2026): no page says "example photo", "area photo", "archive photo" or anything like it.
 test('no page talks about its own pictures', () => {
-  const words = /example photo|area photo|surrounding area — not|archiv(?:e|al) (?:photo|image|view|band|artist|location|reference|match)|property archive|stock photo|illustrative (?:photo|image|archive)|AI-generated|not the venue|photo, not |photo coming soon|venue photo|promo photo|photo from (?:another|a previous|this)|About the photo|· Photo: |Beispielfoto|Symbol(?:foto|bild)|Archiv(?:foto|bild)|Foto der Umgebung|Пример, не|Фото окрестностей|архивн\S* (?:фото|снимок)/i;
+  const words = /example photo|area photo|surrounding area — not|archiv(?:e|al) (?:photo|image|view|band|artist|location|reference|match)|property archive|stock photo|illustrative (?:photo|image|archive)|AI-generated|not the venue|photo, not |photo coming soon|venue photo|promo photo|photo from (?:another|a previous|this)|About the photo|· Photo: |Beispielfoto|Symbol(?:foto|bild)|Archiv(?:foto|bild)|Foto der Umgebung|Пример, не|Фото окрестностей|архивн\S* (?:фото|снимок)|\bour (?:cover |real |own |main )?(?:photo|photograph|picture|gallery)\b|(?:photo|photograph|picture|image)s? (?:on|with|in|above|below|at the top of) this (?:page|guide|article)|the photographs? here|licen[sc]ed (?:real )?(?:photo|image|picture)|real photograph|vibe tiles|does the photo show/i;
+  // "Hadrian's Gate, February 2022": when a picture was taken is a remark about the picture too.
+  const dated = /(?:,| in| ?\() ?(?:\d{1,2} )?(?:(?:January|February|March|April|May|June|July|August|September|October|November|December) )?(?:19|20)\d\d\)?\.?$/;
   const pages = fs.readdirSync('_site', { recursive: true }).filter(f => f.endsWith('.html') && !f.startsWith('admin/'));
   assert.ok(pages.length > 900);
   for (const f of pages) {
     const html = fs.readFileSync('_site/' + f, 'utf8').replace(/<(script|style|template)\b[\s\S]*?<\/\1>/g, ' ');
     const seen = [...html.matchAll(/\salt="([^"]*)"/g)].map(m => m[1]).join(' | ') + ' | ' + html.replace(/<[^>]+>/g, ' ');
     const hit = seen.match(words); assert.equal(hit && seen.slice(Math.max(0, hit.index - 60), hit.index + 90), null, f);
+    for (const [, text] of [...html.matchAll(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/g), ...html.matchAll(/\salt="([^"]*)"/g)]) {
+      assert.doesNotMatch(text.replace(/<[^>]+>/g, '').trim(), dated, f);
+    }
+  }
+});
+
+test('a picture at the top of a page does not repeat the name of the place', () => {
+  for (const dir of ['hotels', 'restaurants', 'golf']) for (const slug of fs.readdirSync('_site/' + dir)) {
+    const file = `_site/${dir}/${slug}/index.html`; if (!fs.existsSync(file)) continue;
+    const html = fs.readFileSync(file, 'utf8'); const plain = t => t.replace(/<[^>]+>/g, '').trim();
+    const name = plain((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || '');
+    for (const [, text] of html.matchAll(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/g)) assert.notEqual(plain(text), name, file);
+  }
+});
+
+test('a hotel with current photos of its own shows only those', () => {
+  const matter = require('gray-matter');
+  const { photoGalleryFor, officialPhotos } = require('../lib/ui');
+  for (const file of fs.readdirSync('content/hotels').filter(f => f.endsWith('.md'))) {
+    const { data } = matter(fs.readFileSync('content/hotels/' + file, 'utf8'));
+    if (officialPhotos(data).length) assert.ok(photoGalleryFor(data, photos).every(p => p.official), file);
   }
 });
 

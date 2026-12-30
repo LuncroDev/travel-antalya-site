@@ -13,7 +13,9 @@ The site owner directed that each hotel's, restaurant's and golf club's **own we
 
 ## Owner decision (2026-12-30) — no text about photos on the pages
 
-No page says "example photo", "area photo", "archive photo" or anything like it, and no credit stands beside a picture. What a picture shows may stand under it in a few words. Author, source and licence of every photo are on `/photography/`, linked from every footer. Because no label warns the visitor, a hotel, golf club or sight is shown only with a photo of the place itself, and a restaurant without one gets a drawn panel (`cardPhoto` in `lib/ui.js`). `archive_warning` and `usage_note` in `_data/editorialPhotos.json` are records for editors and are never printed.
+No page says "example photo", "area photo", "archive photo" or anything like it, and no credit stands beside a picture. What a picture shows may stand under it in a few words. Author, source and licence of every photo are on `/photography/`, linked from every footer. Because no label warns the visitor, a hotel, golf club or sight is shown only with a photo of the place itself, and a restaurant without one gets a drawn panel (`cardPhoto` in `lib/ui.js`). `archive_warning`, `usage_note`, `dates` and `taken` in `_data/editorialPhotos.json` are records for editors and are never printed.
+
+Captions and alt texts do not say when a picture was taken either ("The main pool", not "The main pool, 2015"). Instead of a date that warns the visitor, a hotel with current photos of its own shows only those; the free pictures of 2005 to 2023 stand in only for a place that has none (`photoGalleryFor` in `lib/ui.js`).
 
 ## Earlier remediation (superseded by the owner decision above)
 

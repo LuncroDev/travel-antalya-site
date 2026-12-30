@@ -35,7 +35,7 @@ The page calls it a hotel "near Konyaaltı Beach" and lists the Sarısu beach an
 
 ## The setting
 
-There is an **outdoor pool** and a **kids' pool**; Wyndham does not say whether either is heated. Its two exterior photos show a six-storey building with curved white balconies right under a steep rock face. The pool and restaurant images in the gallery look like architectural renderings rather than photographs, so we show only the exterior shots.
+There is an **outdoor pool** and a **kids' pool**; Wyndham does not say whether either is heated. Its two exterior photos show a six-storey building with curved white balconies right under a steep rock face. The pool and restaurant images in the gallery look like architectural renderings.
 
 Facilities named are a spa with a **Turkish bath**, a gym, a business centre and **107 m² of event space** in two rooms, for up to 85 people at a conference or 65 at a banquet. Free parking, free Wi-Fi, a 24-hour front desk, car and bike rental and local and airport shuttles are also listed.
 

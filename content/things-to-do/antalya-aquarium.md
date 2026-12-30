@@ -48,7 +48,7 @@ The tunnel is 131 m long and 3 m wide. The aquarium calls it the largest tunnel 
 
 ## Highlights
 
-- **The aircraft wreck.** The tunnel opens beside a full-size wreck of an Italian Savoia-Marchetti SM.79 "Sparviero", the bomber in our photo. The aquarium says the 1935-model plane took off from an air base on Rhodes and went down off Meis (Kastellorizo) after being hit. It doesn't say whether this is the original aircraft or a reconstruction.
+- **The aircraft wreck.** The tunnel opens beside a full-size wreck of an Italian Savoia-Marchetti SM.79 "Sparviero" bomber. The aquarium says the 1935-model plane took off from an air base on Rhodes and went down off Meis (Kastellorizo) after being hit. It doesn't say whether this is the original aircraft or a reconstruction.
 - **The main tank route.** After the wreck come a tropical reef display and an underwater cave with viewing windows, then a sunken "Atlantis" and Mediterranean scenes, and a pirate-wreck viewpoint with tiered seats for watching the sharks. The longest stretch passes a submarine while sharks and rays glide overhead.
 - **The themed aquariums.** Separate rooms cover the Indian Ocean, Red Sea, Atlantic and Pacific; underwater caves; the Nile, Amazon and Asian rivers; a dark corridor of morays; Turkish seas, including a tank for the Demre river mouth; and a living coral reef with clownfish, seahorses, lionfish and octopus. A cylindrical tank shows local Antalya sea life.
 - **Feeding times.** The English home page lists fish feeding at 12:00 and shark feeding at 13:30.

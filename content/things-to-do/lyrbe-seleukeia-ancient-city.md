@@ -15,7 +15,7 @@ source_url: "https://kulturenvanteri.com/en/yer/lyrbe/"
 source_urls: ["https://kulturenvanteri.com/en/yer/lyrbe/","https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y2/T7/WebOnergeMetni/4505cb08-0ea5-4c68-93b1-d847a34196b1.pdf","https://www.dainst.blog/daistanbul_blog/?p=5897","https://www.wikiwand.com/en/articles/Seleucia_(Pamphylia)","https://wikiwand.com/en/Lyrbe","https://wiki.riteme.site/wiki/File:Lyrbe_4449.jpg"]
 last_checked: "2026-12-24"
 ---
-Lyrbe is a ruined Greco-Roman city on a forested hilltop in the hills above [Manavgat](/destinations/manavgat/), where the long stone façade of its market building still stands two storeys high, doorways and windows intact. For decades signs and maps called it **Seleukeia**, and you'll still see both names. We read the Kültür Envanteri heritage record, a 2024 ministry reply to a parliamentary question, the survey team's blog post, the Wikipedia articles on Lyrbe and Seleucia (Pamphylia) and the description of our photo on 24 December 2026. We haven't visited it ourselves.
+Lyrbe is a ruined Greco-Roman city on a forested hilltop in the hills above [Manavgat](/destinations/manavgat/), where the long stone façade of its market building still stands two storeys high, doorways and windows intact. For decades signs and maps called it **Seleukeia**, and you'll still see both names. We read the Kültür Envanteri heritage record, a 2024 ministry reply to a parliamentary question, the survey team's blog post, the Wikipedia articles on Lyrbe and Seleucia (Pamphylia) and a Wikimedia Commons entry on 24 December 2026. We haven't visited it ourselves.
 
 ## Where it is
 
@@ -23,7 +23,7 @@ The ruins sit about 1 km north of the village of **Bucakşeyhler** (also spelled
 
 ## Lyrbe or Seleukeia?
 
-The site was long identified as Pamphylian **Seleukeia**. Wikipedia explains that scholars now place Seleukeia elsewhere, near Şıhlar west of Side, and take these ruins to be **Lyrbe**, a city known from its coins and from ancient geographers. The Commons description of our photo notes a sign from 2012 that already called the site Lyrbe. Lyrbe also appears in church records as a bishopric under Side: a bishop named Caius attended the Council of Constantinople in 381, and Taurianus the Council of Ephesus in 431. In the Middle Ages, portolan sailing charts marked the town as Scandalor.
+The site was long identified as Pamphylian **Seleukeia**. Wikipedia explains that scholars now place Seleukeia elsewhere, near Şıhlar west of Side, and take these ruins to be **Lyrbe**, a city known from its coins and from ancient geographers. A sign from 2012 already called the site Lyrbe, according to Wikimedia Commons. Lyrbe also appears in church records as a bishopric under Side: a bishop named Caius attended the Council of Constantinople in 381, and Taurianus the Council of Ephesus in 431. In the Middle Ages, portolan sailing charts marked the town as Scandalor.
 
 ## What you'll see
 

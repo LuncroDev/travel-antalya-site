@@ -52,7 +52,7 @@ The lunch and rakı sets are for two or more.
 
 ## The setting
 
-The Land of Legends page describes a place built around food, décor and music. The evening set and Happier Hours both come with a henna artist. The music is unclear: the events list promises Turkish oriental music on Rakı Night, but the event's own page says background music. No seat count, terrace details or dress code are published. The award badges on the shared website are for the brand and the Dubai branch, not this restaurant. For the same reason, the photos on this page come from The Land of Legends' own Asil page, where the terrace looks out on the park's castle.
+The Land of Legends page describes a place built around food, décor and music. The evening set and Happier Hours both come with a henna artist. The music is unclear: the events list promises Turkish oriental music on Rakı Night, but the event's own page says background music. No seat count, terrace details or dress code are published. The award badges on the shared website are for the brand and the Dubai branch, not this restaurant. On The Land of Legends' own Asil page, the terrace looks out on the park's castle.
 
 ## When to go
 

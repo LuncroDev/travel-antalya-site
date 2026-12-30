@@ -15,7 +15,7 @@ last_checked: "2026-12-12"
 photos_official:
   - src: "/images/uploads/venue-sandland-antalya-cc-1.jpg"
     alt: "A large sand sculpture of a mermaid with other sculptures behind it at Sandland in Lara"
-    caption: "A sand mermaid at Sandland, 2015"
+    caption: "A sand mermaid at Sandland"
     credit: "Dat doris / Wikimedia Commons"
     source: "https://commons.wikimedia.org/wiki/File:Sandland,_Internationales_Sandskulpturenfestival_in_Lara,_Antalya.JPG"
     license: "CC BY-SA 4.0"

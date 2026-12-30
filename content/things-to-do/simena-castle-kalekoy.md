@@ -32,7 +32,3 @@ The climb from the waterfront is the reason to leave time in the village. Choose
 ## Opening and admission
 
 The ministry gives the site address as Üçağız Mahallesi, Kale Köyü Mevkii. Check its current hours and the last ticket-office time before departure, especially in winter. Ask the operator which costs are separate from the boat fare. The ministry’s Müzekart listing is explicitly for Turkish citizens; it does not establish that every visitor can use that card.
-
-## What does the photo show?
-
-The photograph was taken from the Simena Castle hillside in 2021. It shows the view across Kekova, not the underwater ruins and not today’s conditions at the landing.

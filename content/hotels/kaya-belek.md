@@ -27,11 +27,6 @@ seo_title: "Kaya Belek: Reopening May 2027 as Kaya Signature Belek"
 seo_description: "Kaya Belek reopens in May 2027 as Kaya Signature Belek: 466 rooms and suites, 40 Lagoon Suites, a five-section pool, aqua park and seaside à la carte."
 photos_official:
   - src: "/images/uploads/venue-kaya-belek-p01.webp"
-  - src: "/images/uploads/venue-kaya-belek-p02.webp"
-    credit: "Lee Vilenski / Wikimedia Commons"
-    license: "CC BY-SA 4.0"
-    license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
-    source: "https://commons.wikimedia.org/wiki/File:Hotel_Kaya_Belek,_2014_(41084).jpg"
 photo_source: "https://www.kayahotels.com/en/oteller/kaya-belek"
 vibes: ["golf", "fun"]
 ---

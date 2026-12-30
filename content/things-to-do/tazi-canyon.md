@@ -22,7 +22,7 @@ photos_official:
     license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
   - src: "/images/uploads/venue-tazi-canyon-cc-2.jpg"
     alt: "Wide view over the cliffs of Tazı Canyon from the viewpoint under a blue sky"
-    caption: "The viewpoint at Tazı Canyon, 2024"
+    caption: "The viewpoint at Tazı Canyon"
     credit: "TurtleIdiot / Wikimedia Commons"
     source: "https://commons.wikimedia.org/wiki/File:Tazi_Canyon_viewpoint,_2024.jpg"
     license: "CC0 1.0"

@@ -18,7 +18,7 @@ source_urls:
 ---
 Antalya piyaz is a bean dish with a generous tahini-based dressing, not simply a white-bean salad with an optional spoonful of sesame paste. Order it by its full name, **Antalya piyazı**, or ask for **tahinli piyaz**. Those few words make your intention clear: you want the city's local version.
 
-This guide is for choosing and ordering a plate, rather than following a home recipe. It explains the defining sauce, the toppings you can ask about and one restaurant menu checked directly on 17 November 2026. The photograph shows real tahinli Antalya piyaz photographed by Basak in September 2024. It illustrates the dish, not the current serving at any restaurant named below.
+This guide is for choosing and ordering a plate, rather than following a home recipe. It explains the defining sauce, the toppings you can ask about and one restaurant menu checked directly on 17 November 2026.
 
 ## What makes Antalya piyaz different?
 
@@ -56,7 +56,7 @@ You do not need to deliver a long explanation. Start with the dish name, then as
 - **Köftenin yanında piyaz dahil mi?** Is piyaz included with the köfte?
 - **Güncel menüyü görebilir miyim?** May I see the current menu?
 
-Make topping requests before the dish is prepared. A request is not a guarantee that the kitchen can change its preparation. If the answer is unclear, ask the server to confirm with the kitchen rather than relying on the photograph or a translated menu heading.
+Make topping requests before the dish is prepared. A request is not a guarantee that the kitchen can change its preparation. If the answer is unclear, ask the server to confirm with the kitchen rather than relying on a menu photo or a translated heading.
 
 For a vegan order, do not treat removing the visible egg as a complete check of a restaurant's preparation. Explain the requirement and ask about the whole dish. For any food allergy, tell the restaurant directly and ask it to confirm ingredients and preparation; this article is not an allergen declaration for a particular kitchen. Tahini is sesame paste, so a tahini-based sauce is not a sesame-free alternative.
 
@@ -81,7 +81,3 @@ A restaurant may serve egg as standard, as the checked Lara menu does. Ask for i
 ### Do I need to order köfte too?
 
 No. Decide whether you want the bean dish alone or alongside another dish. Ask what is included and how large the portions are before ordering both.
-
-### Is the photograph from Şişçi İbo?
-
-No. It is a separately licensed photograph of tahinli Antalya piyaz by Basak, dated 7 September 2024. It is used to show the food, not to claim a visit, review or current restaurant presentation.
