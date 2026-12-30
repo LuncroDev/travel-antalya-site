@@ -13,13 +13,18 @@ const path = require('node:path');
 const root = path.resolve(__dirname, '../..');
 const out = p => path.join(root, p);
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
+// Wikimedia asks programs to say who they are, and answers bursts with 429: its files are asked for one at a time,
+// slowly, and once more after a pause when it says no.
+const isWikimedia = url => /(^|\.)wikimedia\.org$/.test(new URL(url).hostname);
+const WIKI_UA = 'TravelAntalyaPhotoImport/1.1 (https://travel-antalya.com/contact/)';
+const pause = s => new Promise(done => setTimeout(done, s * 1000));
 const EXT = { 'image/jpeg': 'jpg', 'image/webp': 'webp', 'image/png': 'png', 'image/avif': 'avif' };
 
 async function fetchImage(url, referer) {
   const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), 30000);
   try {
     const r = await fetch(url, { signal: ctrl.signal, redirect: 'follow', headers: {
-      'User-Agent': UA, Accept: 'image/avif,image/webp,image/jpeg,image/*;q=0.8', 'Accept-Language': 'en,tr;q=0.8', Referer: referer || url } });
+      'User-Agent': isWikimedia(url) ? WIKI_UA : UA, Accept: 'image/avif,image/webp,image/jpeg,image/*;q=0.8', 'Accept-Language': 'en,tr;q=0.8', Referer: referer || url } });
     const type = (r.headers.get('content-type') || '').split(';')[0].trim();
     if (!r.ok || !EXT[type]) return { error: `${r.status} ${type || 'no type'}` };
     const buf = Buffer.from(await r.arrayBuffer());
@@ -40,9 +45,9 @@ async function main() {
     for (const [i, url] of (v.images || []).entries()) {
       const existing = fs.readdirSync(out('images/uploads')).find(f => f.startsWith(`venue-${slug}-${i + 1}.`));
       if (existing) { saved.push(`/images/uploads/${existing}`); continue; }
-      // Wikimedia answers bursts with 429, so its files are asked for one at a time, slowly.
-      if (/(^|\.)wikimedia\.org$/.test(new URL(url).hostname)) await new Promise(done => setTimeout(done, 20000));
-      const got = await fetchImage(url, v.page);
+      if (isWikimedia(url)) await pause(10);
+      let got = await fetchImage(url, v.page);
+      for (let tries = 0; tries < 2 && isWikimedia(url) && /^429/.test(got.error || ''); tries++) { await pause(45); got = await fetchImage(url, v.page); }
       if (got.error) { errors.push(`${url}: ${got.error}`); continue; }
       const name = `venue-${slug}-${i + 1}.${got.ext}`;
       fs.writeFileSync(out(`images/uploads/${name}`), got.buf);
