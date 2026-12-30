@@ -1144,5 +1144,62 @@
    "https://irp.cdn-website.com/7d6c3314/dms3rep/multi/opt/MSCB-Tennis-9-1920w.jpg",
    "https://irp.cdn-website.com/7d6c3314/dms3rep/multi/opt/MSCB-TennisDrone-13-1920w.jpg"
   ]
+ },
+ "things-to-do/goynuk-canyon-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6yn%C3%BCk_Kanyon_-_panoramio_(31).jpg",
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/G%C3%B6yn%C3%BCk_Kanyon_-_panoramio_%2831%29.jpg/1920px-G%C3%B6yn%C3%BCk_Kanyon_-_panoramio_%2831%29.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/G%C3%B6yn%C3%BCk_Kanyon_-_panoramio_%2814%29.jpg/1920px-G%C3%B6yn%C3%BCk_Kanyon_-_panoramio_%2814%29.jpg"
+  ]
+ },
+ "things-to-do/sapadere-canyon-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sapadere_Waterfalls_19.jpg",
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sapadere_Waterfalls_19.jpg/1920px-Sapadere_Waterfalls_19.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Sapadere_Waterfalls_07.jpg/1920px-Sapadere_Waterfalls_07.jpg"
+  ]
+ },
+ "things-to-do/tazi-canyon-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Taz%C4%B1_Kanyonu.jpg",
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Taz%C4%B1_Kanyonu.jpg/1920px-Taz%C4%B1_Kanyonu.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tazi_Canyon_viewpoint%2C_2024.jpg/1920px-Tazi_Canyon_viewpoint%2C_2024.jpg"
+  ]
+ },
+ "things-to-do/sandland-antalya-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Sandland,_Internationales_Sandskulpturenfestival_in_Lara,_Antalya.JPG",
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Sandland%2C_Internationales_Sandskulpturenfestival_in_Lara%2C_Antalya.JPG/1920px-Sandland%2C_Internationales_Sandskulpturenfestival_in_Lara%2C_Antalya.JPG"
+  ]
+ },
+ "things-to-do/ataturk-kultur-parki-cc": {
+  "page": "https://commons.wikimedia.org/wiki/File:Cam_Piramit_-_23.6.15.JPG",
+  "images": [
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cam_Piramit_-_23.6.15.JPG/1920px-Cam_Piramit_-_23.6.15.JPG"
+  ]
+ },
+ "things-to-do/elmali-museum": {
+  "page": "https://www.turkishmuseums.com/museum/detail/1957-antalya-elmali-museum/1957/4",
+  "images": [
+   "https://www.turkishmuseums.com/Uploads/M%C3%BCze/Foto/Foto%C4%9Fraflar/3726d0b9-24b0-4d4a-bcb1-a30f8c1cac42.jpg",
+   "https://www.turkishmuseums.com/Uploads/M%C3%BCze/Foto/Foto%C4%9Fraflar/bfd137da-c166-431f-b4ab-af44f00e5828.jpg",
+   "https://www.turkishmuseums.com/Uploads/M%C3%BCze/Foto/Foto%C4%9Fraflar/96c90bb8-c346-4f4d-8799-5cb298c4cb25.jpg"
+  ]
+ },
+ "things-to-do/antalya-natural-life-park": {
+  "page": "https://zoo.antalya.bel.tr/",
+  "images": [
+   "https://zoo.antalya.bel.tr/wp-content/uploads/2024/11/289A0750.jpg",
+   "https://zoo.antalya.bel.tr/wp-content/uploads/2024/11/midilli-scaled.jpg"
+  ]
+ },
+ "hotels/selectum-luxury-resort-belek": {
+  "page": "https://luxuryresortbelek.selectumhotels.com/en/pool-and-beach/pools",
+  "images": [
+   "https://content.selectumhotels.com/v1/selectum-luxury-resort-belek/9aebed76bcf04e8e857255fdea8cdcc0.jpg",
+   "https://content.selectumhotels.com/v1/selectum-luxury-resort-belek/22f69d98fbd64e2eaefa2a60c3e430c9.jpg",
+   "https://content.selectumhotels.com/v1/selectum-luxury-resort-belek/db8f589eaa714a27adb4b1b8425cee09.jpg",
+   "https://content.selectumhotels.com/v1/selectum-luxury-resort-belek/c0890f0bd609431b853ed0ef4be06fd4.jpg"
+  ]
  }
 }
