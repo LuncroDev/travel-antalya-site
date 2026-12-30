@@ -2005,5 +2005,45 @@
   "images": [
    "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/73289/Kapak-2f43efb89e704f82af555ef880498865.jpg"
   ]
+ },
+ "events/hayrettin-ile-kaos-night-2027-01-16-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/tiyatro/hayrettin-ile-kaos-night",
+  "images": [
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hayrettin-ile-kaos-night-20251022040388dc3ee9cf91b460ca2ec136336183b8b.jpg",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/54659/Kapak-6679a53b684f4cd39b73b368c4328d53.jpg"
+  ]
+ },
+ "events/gokhan-turkmen-2027-01-20-muratpasa-bn": {
+  "page": "https://biletinial.com/tr-tr/muzik/gokhan-turkmen",
+  "images": [
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/gokhan-turkmen-ortak-202658131984cc101fea1974e92a8453ea30e3ce600.jpg",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/1759/Kapak-e42bbcf1aafe4c46b2c8c2c1144155ea.jpg"
+  ]
+ },
+ "events/yaramazlar-sirki-cocuk-tiyatrosu-2027-01-31-konyaalti-bn": {
+  "page": "https://www.bubilet.com.tr/antalya/etkinlik/yaramazlar-sirki-cocuk-tiyatrosu",
+  "images": [
+   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1080,quality=85,format=auto/files/Etkinlik/yaramazlar-sirki-cocuk-tiyatrosu-20260828120117907-c9deb69f0f00.jpg",
+   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1920,quality=85,format=auto/files/Etkinlik/yaramazlar-sirki-cocuk-tiyatrosu-20260828120106054-74337320f6f4.jpg"
+  ]
+ },
+ "events/baturay-ozdemir-maskara-2027-02-28-muratpasa-bn": {
+  "page": "https://www.biletix.com/etkinlik/6BO08/TURKIYE/tr/baturay-ozdemir-maskara-28-02-2027-antalya",
+  "images": [
+   "https://www.biletix.com/static/images/live/event/eventimages/6BO15-OBmaskara2-1920.png",
+   "https://www.biletix.com/static/images/live/event/eventimages/wide/6BO15-OBmaskara2-wide.avif"
+  ]
+ },
+ "events/lady-macbeth-2027-04-03-konyaalti-bn": {
+  "page": "https://www.biletix.com/etkinlik/6PST0/ANTALYA/tr/lady-macbeth-03-04-2027-antalya",
+  "images": [
+   "https://www.biletix.com/static/images/live/event/eventimages/wide/Ladymacbeth-30-9-26-suwde.avif"
+  ]
+ },
+ "events/kirill-richter-2027-03-14-muratpasa-bn": {
+  "page": "https://www.biletix.com/etkinlik/6WEM0/TURKIYE/en/kirill-richter-towards-the-belove-14-03-2027-antalya",
+  "images": [
+   "https://www.biletix.com/static/images/live/event/eventimages/wide/5WEM8-2-9-26wide.avif"
+  ]
  }
 }
