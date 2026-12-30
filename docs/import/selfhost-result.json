@@ -2349,5 +2349,41 @@
    "/images/uploads/venue-kirill-richter-2027-03-14-muratpasa-bn-1.avif"
   ],
   "errors": []
+ },
+ "hotels/royal-wings-hotel-x": {
+  "page": "https://www.royalwingshotel.com/en",
+  "saved": [
+   "/images/uploads/venue-royal-wings-hotel-x-1.webp",
+   "/images/uploads/venue-royal-wings-hotel-x-2.webp",
+   "/images/uploads/venue-royal-wings-hotel-x-3.webp"
+  ],
+  "errors": []
+ },
+ "hotels/ng-phaselis-bay-x": {
+  "page": "https://ngphaselisbay.com/en/",
+  "saved": [
+   "/images/uploads/venue-ng-phaselis-bay-x-1.webp",
+   "/images/uploads/venue-ng-phaselis-bay-x-2.webp",
+   "/images/uploads/venue-ng-phaselis-bay-x-3.webp"
+  ],
+  "errors": []
+ },
+ "hotels/voyage-sorgun-x": {
+  "page": "https://www.voyagehotel.com/en/voyage-sorgun",
+  "saved": [
+   "/images/uploads/venue-voyage-sorgun-x-1.jpg",
+   "/images/uploads/venue-voyage-sorgun-x-2.jpg",
+   "/images/uploads/venue-voyage-sorgun-x-3.jpg"
+  ],
+  "errors": []
+ },
+ "hotels/cornelia-diamond-golf-resort-spa-x": {
+  "page": "https://corneliaresort.com/EN/Cornelia-Diamond-Luxury-Golf-Resort-Spa-Hotel-Belek-Antalya",
+  "saved": [
+   "/images/uploads/venue-cornelia-diamond-golf-resort-spa-x-1.jpg",
+   "/images/uploads/venue-cornelia-diamond-golf-resort-spa-x-2.jpg",
+   "/images/uploads/venue-cornelia-diamond-golf-resort-spa-x-3.jpg"
+  ],
+  "errors": []
  }
 }
