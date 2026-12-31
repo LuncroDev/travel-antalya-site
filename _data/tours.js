@@ -57,7 +57,7 @@ const companies = {
 
 const kinds = [
   {
-    slug: 'boat-trips', label: 'Boat trips', icon: 'boat', photo: 'tours-boat-day',
+    slug: 'boat-trips', label: 'Boat trips', icon: 'boat', photo: 'tours-suluada-boats',
     h1: 'Boat trips in Antalya', sub: 'Islands, caves & a green lake',
     line: 'Kekova, Suluada, Alanya’s caves and private yachts',
     seo_title: 'Antalya Boat Trips: Kekova, Suluada, Green Canyon',
@@ -78,7 +78,7 @@ const kinds = [
           o('xanthos', 'https://xanthostravel.com/en/tur/tekne-turu', '€50', 'Kaş hotel pick-up, on to Aperlai'),
           o('define', 'https://definetours.com/kekova-boat-trips', '£50', 'From Kalkan by road and boat'),
           o('kekova-travel', 'https://kekovatekneturu.com/tur/ucagiz-kekova-gunluk-tekne-gezisi/', '1,700 TL', 'From Üçağız harbour')] },
-      { id: 'suluada', title: 'Suluada island', photo: 'tours-suluada-boats', where: 'From Adrasan', time: '10:00 to 17:00', season: 'April or May to October or November',
+      { id: 'suluada', title: 'Suluada island', photo: 'tours-suluada-island', where: 'From Adrasan', time: '10:00 to 17:00', season: 'April or May to October or November',
         text: 'White sand and very clear water, with lunch on board. The boats leave from Adrasan, not Antalya.', read: 'suluada-boat-trip',
         offers: [
           o('ramazan-kaptan', 'https://www.ramazankaptan.com/tekneturlari', '900 TL', 'Every day, April to November'),
@@ -210,7 +210,7 @@ const kinds = [
           o('raftingo', 'https://www.raftingo.com/antalya-jeep-safari', '1,800 TL', 'About 4 hours with lunch, 2027 price; transfer 300 TL'),
           o('dopamin', 'https://dopamintravel.com.tr/turlar/jeep-safari', 'about €40', 'Hotel transfer and lunch included')] },
       { id: 'taurus-from-antalya', title: 'Taurus villages from Antalya', photo: 'tours-forest-jeep', where: 'From Konyaaltı, the centre, Lara and Kundu', time: '7 hours', winter: true, season: 'All year: Tuesday, Wednesday, Friday and Saturday',
-        text: 'About six hours in an open jeep on mountain tracks, with lunch.', read: 'jeep-safari-antalya',
+        text: 'Open jeeps on mountain tracks, with a stop for lunch.', read: 'jeep-safari-antalya',
         offers: [o('vigo', 'https://vigotours.com/antalya-turkey/antalya-jeep-safari-tour', '€39', 'Hotel transfer and lunch included')] },
       { id: 'from-alanya', title: 'Dim River from Alanya', photo: 'tours-dim-river', where: 'From Alanya hotels', time: '7 hours', season: 'Ask for winter dates',
         text: 'Open Land Rovers into the hills, then a stop by the cold Dim River.', read: 'things-to-do-in-alanya',
@@ -245,7 +245,7 @@ const kinds = [
     read: ['jeep-safari-antalya', 'canyons-near-antalya', 'things-to-do-in-alanya']
   },
   {
-    slug: 'diving-and-kayaking', label: 'Diving & kayaking', icon: 'fish', photo: 'tours-diver',
+    slug: 'diving-and-kayaking', label: 'Diving & kayaking', icon: 'fish', photo: 'tours-kas-divers',
     h1: 'Diving and sea kayaking', sub: 'Wrecks, reefs & a sunken city',
     line: 'First dives, wreck dives and kayaks over Kekova',
     seo_title: 'Diving & Sea Kayaking in Antalya: Kaş, Kekova, Kemer',
@@ -312,7 +312,7 @@ const kinds = [
         offers: [
           o('dragoman', 'https://dragoman-turkey.com/outdoor-activities/ufakdere-to-kas-hike/', '€55', 'From 4 people'),
           o('xanthos', 'https://www.xanthostravel.com/en/tur/trekking', '€50', 'Guide, lunch and transfer included')] },
-      { id: 'cedar-forest', title: 'Cedar forest above Kaş', photo: '', where: 'From Kaş', time: 'About 13 km', season: 'Ask for dates: snow is possible in winter',
+      { id: 'cedar-forest', title: 'Cedar forest above Kaş', photo: 'commons-07580-kemerkoy-kas-antalya-turkey-panoramio', where: 'From Kaş', time: 'About 13 km', season: 'Ask for dates: snow is possible in winter',
         text: 'A cool day at 1,850 metres among old cedars. A good escape from August.', read: 'elmali-and-bey-mountains-day-trip',
         offers: [o('dragoman', 'https://dragoman-turkey.com/outdoor-activities/kuruova-susuz-dag-ucoluk-plateau-hike/', '€65', 'From 4 people')] },
       { id: 'alanya-taurus', title: 'Taurus hike from Alanya', photo: 'alanya-castle', where: 'From Alanya hotels', time: '8 to 15 km', season: 'Sundays; ask for dates',
