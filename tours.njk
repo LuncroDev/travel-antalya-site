@@ -3,7 +3,7 @@ layout: base.njk
 pageTitle: "Antalya Tours: Boat Trips, Rafting, Jeep & Day Trips"
 pageDescription: "Antalya tours sorted by what you feel like doing: boats, day trips, rafting, jeeps, diving, hiking, history and food, with the companies, prices and seasons."
 permalink: /tours/index.html
-ogImage: /images/editorial/tours-suluada-boats.jpg
+ogImage: /images/editorial/tours-kekova-kalekoy.jpg
 tours_checked: "2026-12-31"
 schema:
   "@context": https://schema.org
@@ -13,7 +13,7 @@ schema:
     - { "@type": ListItem, position: 2, name: Tours, item: "https://travel-antalya.com/tours/" }
 ---
 {% from 'ui.njk' import icon, pic, pageHero, sectionHead, card %}
-{{ pageHero(editorialPhotos | photoById('tours-suluada-boats'), 'Tours & activities', 'Antalya tours', 'Pick what you feel like doing', [{label: 'Tours'}]) }}
+{{ pageHero(editorialPhotos | photoById('tours-kekova-kalekoy'), 'Tours & activities', 'Antalya tours', 'Pick what you feel like doing', [{label: 'Tours'}]) }}
 <section class="tour-lead" aria-label="Kinds of tour"><div class="container">
   <p class="tour-intro">{{ tours.tourCount }} tours from {{ tours.companyCount }} companies. Choose a kind, compare, then book with the company itself.</p>
   {% include 'tour-tiles.njk' %}
