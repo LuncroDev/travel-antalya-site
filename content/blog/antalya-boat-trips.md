@@ -48,7 +48,10 @@ Antalya boat trips come in two sizes. There are the tours from the old harbour i
 - **Alanya:** sea caves on the castle peninsula, some entered by boat.
 - **Kaş and Üçağız:** the Kekova sunken city and the castle village of Kaleköy.
 - **Adrasan and Olympos:** Suluada island and coves with no road.
+- **The hills above Side:** a calm lake with winter sailings, in our [Green Canyon guide](/blog/green-canyon-boat-trip/).
 - **Prices and timetables:** not published by any official source we found, anywhere in the province.
+
+Want names and prices? Our [boat trips page](/tours/boat-trips/) lists companies for each route, with the prices on their own pages.
 
 ## The old harbour in Kaleiçi
 
@@ -98,7 +101,7 @@ The Ministry of Environment's leaflet dates the Kaş–Kekova Special Environmen
 
 ## Adrasan and Suluada
 
-Turkish newspapers like to compare Suluada to the Maldives. The metropolitan municipality says it can be reached only by sea, with tour boats from Adrasan and Olympos. The same page lists two coves on these trips:
+Turkish newspapers like to compare Suluada to the Maldives. Times, prices and rules are in our [Suluada boat trip guide](/blog/suluada-boat-trip/). The metropolitan municipality says it can be reached only by sea, with tour boats from Adrasan and Olympos. The same page lists two coves on these trips:
 
 - **Sazak:** by tour boat from Adrasan or a forest road, with no electricity or phone signal.
 - **Ceneviz:** between Olympos and Adrasan, reached only by sea.

@@ -95,7 +95,7 @@ On tickets, an undated item in the municipality's current news section says its 
 ## What else sits along the river
 
 - **Side and its ancient water supply:** the ministry says ancient Side drew water from the Manavgat River through carved channels and aqueducts. Its district history gives about 30 km. Its English page names the Dumanlı spring, now inside the Oymapınar dam lake, about 25 km away, and counts ten aqueducts, the largest near Oymapınar. Spend the afternoon in [Side Ancient City](/things-to-do/side-ancient-city/) for the temple at sunset.
-- **Green Canyon:** GoTürkiye's canyons page shows only a photo captioned "Green Canyon Antalya", with no location, access or boat details. We found no other official page about it, so it stays out of this plan.
+- **Green Canyon:** this is a different boat day, on the lake behind the Oymapınar dam, where GoTürkiye describes a full-day cruise of 17 km with swimming breaks (checked 31 December 2026). Our [Green Canyon boat trip guide](/blog/green-canyon-boat-trip/) has the prices, hours and winter days.
 - **Rafting:** for white water, head to [Köprülü Canyon](/things-to-do/koprulu-canyon/) instead.
 - **A longer trip:** our [7-day Antalya itinerary](/blog/7-day-antalya-itinerary/) pairs Side with the waterfall on day three.
 

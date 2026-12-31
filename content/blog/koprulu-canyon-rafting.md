@@ -58,10 +58,10 @@ Things worth knowing before you book:
 
 ## The rules: who may run a rafting trip
 
-Rafting in Türkiye is covered by the *Turizm Amaçlı Sportif Faaliyet Yönetmeliği*, the Ministry of Culture and Tourism's regulation on sporting activities for tourism, published in the Official Gazette on 23 February 2011 (no. 27855). We read it from a copy published by TÜRSAB, the travel agents' association, and did not confirm later amendments. In summary, it says:
+Rafting in Türkiye is covered by the *Turizm Amaçlı Sportif Faaliyet Yönetmeliği*, the Ministry of Culture and Tourism's regulation on sporting activities for tourism, published in the Official Gazette on 23 February 2011 (no. 27855). We read it from a copy published by TÜRSAB, the travel agents' association, and checked the permit rule below in the ministry's own copy. In summary, it says:
 
 - Rafting is one of the listed tourism sporting activities.
-- Operators need a permit from the provincial governorate for each type of activity, valid for one year.
+- Operators need a permit from the provincial governorate for each type of activity. Since an amendment of 1 June 2018 it is valid for [one to five years](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.14736.pdf).
 - Activities may only take place in areas that the governorates set and announce each year.
 - Staff need a licence issued by the relevant sports federation, and operators must carry first-aid equipment.
 - Operators must insure both staff and participants against accidents and liability.

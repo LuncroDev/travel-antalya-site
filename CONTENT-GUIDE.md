@@ -15,6 +15,7 @@ and pages about Turkish-language shows brought no visitors. So the run improves 
 | 2 | **Rewrites** | The next two posts from the list in §1b. |
 | 2 | **Thin or old pages** | From `_data/thinPages.json` (run `node scripts/thin-pages.js` first), see §1a. When it is empty: the pages with the oldest `last_checked`, hotels first (season dates, prices, what is new for 2027). |
 | 0–1 | New page | Only from §1c, or a topic with its monthly searches written next to it. Check first that no page covers it already. |
+| 1 | Tour article | The first open topic from the list under "Tours", §"Tour articles". One a day, never two. Read its rules first. |
 | 0–2 | Events | Only what a visitor without Turkish can enjoy: concerts by known names, ballet, opera, classical music, sport, festivals. The date must be confirmed on the organiser or ticket page. **No new pages for Turkish plays, stand-up or children's theatre.** |
 
 **Every day, also on a day with nothing to add: check the ticket pages** of all events in the next 14 days, plus the 10 other upcoming
@@ -82,7 +83,7 @@ Only these for now, one at a time. Volumes are searches a month in the UK, Germa
 - Uber and taxis in Antalya (uber turkey 390, uber antalya 90) — done, 2026-12-30: `/blog/uber-antalya/`
 - Can you drink tap water in Turkey? (260, KD 8) — done, 2026-12-31: `/blog/tap-water-in-turkey/`
 - All-inclusive hotels in Antalya compared: how to choose by area and budget (1,600)
-- Antalya excursions: which day trips are worth it, with prices (720)
+- Antalya excursions: which day trips are worth it, with prices (720) — done, 2026-12-31: `/blog/antalya-excursions/`
 - German: Privattransfer vom Flughafen Antalya, Preise nach Ort (2,400), under `/de/`
 - German: Sehenswürdigkeiten in Antalya, die besten zehn (1,900 + 1,600, KD 19–22), under `/de/`
 - German: Ausflüge ab Antalya (390, KD 16)
@@ -334,6 +335,61 @@ Text and facts live in `_data/guides.js`. Change them there, move `checked` to t
 - **Airport:** drive times come from `js/ta-core.js`. Taxi sums are worked out from the tariff in `_data/fares.json` (shared with the planner), so a new council tariff is one edit. Bus and tram routes come from the city's timetable form; times from anywhere else are called unofficial.
 - **Accessibility:** only what the venue or an authority says, in its own words. Nothing published means we write that. Never infer that a place is accessible or isn't. Beaches use the ticks on TÜRÇEV's pages.
 - **Long stay:** visa, residence and tax lines need an official source. No legal advice, no fees that change yearly. The day counter in `js/stay-days.js` has its own tests.
+
+## Tours (`/tours/`)
+
+Owner's wish (31 December 2026): visitors pick what they feel like doing and land on ready-made tours of that kind, on calm pages.
+Everything is in `_data/tours.js`; pages, homepage tiles, search and the "Ready-made tours" boxes beside articles build themselves.
+
+- **Eight kinds, one page each.** Do not add a ninth without the owner. The tiles on the homepage are these kinds.
+- **A card is a place or a route, not a company.** Title, one or two short sentences, where from, how long, season, then at most four companies.
+- **To add a company:** put it in `companies` (name, own site, `licence`), then add an `o(company, page, price, note)` line to the card. `page` is the
+  company's own page for that very tour, never a booking platform.
+- **A travel agency needs a match in the public register** (https://online.tursab.org.tr/publicpages/embedded/agencysearch/en/, search by number):
+  the number on its site must belong to that company, by name, address or website. No number or somebody else's number: leave it out.
+- **Boat owners, dive centres, a canyon or a stable are not in that register.** List one only when its own site shows its own boat or centre and a sign of the
+  current season. Write what it runs in `runs` instead of a number.
+- **Price as printed,** with its currency, on the day in `checked`. No price on the page: leave it empty. Never convert, never "from about".
+- **`winter: true` only** when a company's own page gives winter dates or says all year. `season` says which company or which days.
+- **Photos show the place or the activity,** never a company's boat, car or guests presented as theirs. No photo of the place: leave `photo` empty, a drawn panel appears.
+- No ratings, no "best", no "most popular", no order of merit. No partner links. The section does not sell anything and says so on `/tours/#how-chosen`.
+- Left out on purpose in December 2026: paragliding in Alanya (no licence we could match), paragliding in Kaş (reported suspended since June 2022, no news of a restart),
+  cooking classes (no organiser with its own checkable page), foam-party boats. Add them only when that has changed.
+- Read all company pages again every three months (next: end of March 2027, when summer prices appear) and change `checked`.
+
+### Tour articles
+
+One a day in the daily run, from the top. When it is live, write "done, date, URL" behind it. Semrush was not available on 31 December 2026, so only the first
+volume below is measured; the order follows what we list and what our articles do not answer yet.
+
+1. How to check a tour company in Türkiye: the TÜRSAB number, the guide's licence, boat papers (every tour page and article can link to it)
+2. Which tours run in January and February in Antalya (it is winter now; one table, only dated or all-year tours)
+3. Alanya boat trip: castle, caves and quiet boats or party boats (the biggest resort without a boat article)
+4. Kemer boat trips: Phaselis and the coves (no article covers boats from Kemer)
+5. Tazı Canyon: by tour or by car (our sight page has no tour comparison)
+6. Quad and buggy safari in Antalya: driving age, licence, what you ride (jeep has its own article, do not repeat it)
+7. Kekova by sea kayak: is it for beginners (the boat article does not cover it)
+8. Paragliding from Tahtalı: price, weight limits, wind, permits
+9. Private yacht hire in Antalya: what a day costs in Kemer, Side and Antalya
+10. First dive in Kemer or Side (`diving-in-kas` covers Kaş, link it)
+11. Lycian Way with a guide: day walks that need no tent (`lycian-way-near-antalya` covers walking alone)
+12. Sapadere and Dim River from Alanya: tour or own car
+13. Lower Düden waterfall by boat: which harbour, how long, what you see
+14. Horse riding near Antalya
+15. Göynük Canyon: tickets, zipline and when it opens again (write in April, when the canyon opens)
+16. Kaş boat hire and the islands (spring) · 17. Kalkan boat trips (spring) · 18. Food tour or on your own: eating through old Antalya
+19. Tours with small children: what works at 2, 5 and 8
+20. German: Ausflüge ab Antalya (390 a month, KD 16), under `/de/`
+
+Rules for these articles, on top of §2 and §4:
+
+- 800 to 1,250 words, the answer in bold in the first sentence, one table of prices, times or seasons, `faq` as in §1b.
+- Every price, hour, age and season from a company or official page opened today, with the date in the text. Put each URL in `source_urls`.
+- Name companies as examples, never as the best. Only companies that are in `_data/tours.js`, or that pass the same check: then add them there too.
+- Say honestly if it does not run now and when it starts again. Say who should not book it.
+- Link the matching kind page under `/tours/` and at least two related articles; add a link back from one of them. In `_data/tours.js` set `read` of the matching card
+  to the new slug when it fits better: the box "Ready-made tours" then appears beside the article.
+- Check the list of articles first. If one already answers the search, improve that one and cross the topic off.
 
 ## Booking links and holiday homes
 

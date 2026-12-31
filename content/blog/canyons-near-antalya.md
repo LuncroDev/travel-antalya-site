@@ -57,7 +57,7 @@ This is the canyon for a hot day and a swim. The water is cold, the rocks are sl
 
 ## Green Canyon and Kapuz
 
-GoTürkiye's list includes two more names. **Green Canyon** is the boat-tour lake in the hills above Manavgat; the tours are private and publish no official prices, and our guide to [things to do in Manavgat](/blog/things-to-do-in-manavgat/) explains what to check. **Kapuz Canyon** appears only as a name and photo on GoTürkiye's page, with no location or access details, so we don't cover it yet.
+GoTürkiye's list includes two more names. **Green Canyon** is the boat-tour lake in the hills above Manavgat; our [Green Canyon guide](/blog/green-canyon-boat-trip/) compares the companies' prices and winter days. **Kapuz Canyon** appears only as a name and photo on GoTürkiye's page, with no location or access details, so we don't cover it yet. For ready-made days, see [rafting and canyon tours](/tours/rafting-and-canyons/).
 
 ## Canyons for hikers
 

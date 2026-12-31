@@ -49,6 +49,8 @@ faq:
 ---
 Winter is the best time for day trips from Antalya. The ruins are quiet, the light is clear and the temperatures suit walking. The catch is the calendar: days are short, ticket offices close mid-afternoon and rain comes in spells. This guide sets out six easy winter day trips from Antalya, with the winter hours we checked on 22 December 2026, how to pick one for the weather, and links to the full plan for each.
 
+Rather not drive? Our [tours page](/tours/#winter-title) lists the guided trips that run in winter.
+
 ## Winter day trips from Antalya at a glance
 
 | Trip | Direction | Main winter limit | Best for |

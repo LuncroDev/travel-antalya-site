@@ -23,7 +23,7 @@ All three cities sit on the plain east of Antalya, in a line that runs from the 
 2. **[Sillyon](/things-to-do/sillyon-ancient-city/)**, on a flat-topped hill in Serik, about 8 km north of the Antalya–Alanya highway according to Pamukkale University's excavation team. Our Sillyon page, from the team's location notes, gives it as about 12 km from Perge and 17 km from Aspendos.
 3. **[Aspendos](/things-to-do/aspendos-theatre/)**, in Belkıs, Serik, near the Köprüçay.
 
-You need a car, a taxi for the day or a tour. Sillyon has no ticket office or bus stop, and the official pages give no public transport details for any of the three.
+You need a car, a taxi for the day or a [tour](/tours/history-and-old-town/). Sillyon has no ticket office or bus stop, and the official pages give no public transport details for any of the three.
 
 ## Perge: start early with the colonnades
 

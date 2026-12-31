@@ -49,6 +49,7 @@ ogType: "website"
     {% if around %}<a class="btn btn-outline" href="{{ around.href }}">Make a day of it</a>{% if around.others.length %}<p class="small">Our day: {{ t.title }}{% for o in around.others %}, <a href="{{ o.u }}">{{ o.t }}</a>{% endfor %}.</p>{% endif %}{% endif %}
     <p class="small">Opening hours and tickets change by season. Check the official site before you go.</p>
     <div class="side-links">
+      {% set guided = tours | tourForPlace(t.title | slugify) %}{% if guided %}<a href="{{ guided.href }}">Go with a tour {{ icon('arrow-right') }}</a>{% endif %}
       <a href="/things-to-do/">More things to do {{ icon('arrow-right') }}</a>
       <a href="/hotels/">Places to stay {{ icon('arrow-right') }}</a>
       <a href="/restaurants/">Where to eat {{ icon('arrow-right') }}</a>

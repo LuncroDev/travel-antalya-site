@@ -82,6 +82,13 @@ schema:
   </div>
 </section>
 
+<section class="section" aria-labelledby="tours-title">
+  <div class="container">
+    {{ sectionHead('Ready-made days out', 'What do you feel like doing?', '/tours/', 'All tours', 'tours-title', 'Pick one. See the tours, who runs them and what they cost.') }}
+    {% include 'tour-tiles.njk' %}
+  </div>
+</section>
+
 {% set upcoming = collections.events | activeEvents(4) %}
 {% if upcoming.length %}
 <section class="section" aria-labelledby="events-title">
