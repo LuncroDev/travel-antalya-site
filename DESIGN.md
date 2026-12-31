@@ -90,6 +90,7 @@ This is ≈1.25× the previous site, as requested.
 | `.split` (+ `split-orange`, `split-navy`, `reverse`) | Big feature blocks |
 | `.tile` | Destination tiles with title overlay |
 | `.scroller[data-scroller]` | Horizontal carousels with arrow buttons |
+| `.tour-tiles` (`tour-tiles.njk`), `.tour-card`, `.tour-offers` | Tours: square photo tiles with the name below; cards with companies as plain rows |
 | `.detail-gallery`, `.facts`, `.side-card`, `.good-to-know` | Detail pages |
 
 ## 5. Speed

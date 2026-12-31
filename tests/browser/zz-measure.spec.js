@@ -5,7 +5,7 @@ const measure = () => { const r = e => { const b = e.getBoundingClientRect(); re
   const out = ['doc ' + document.documentElement.scrollHeight];
   document.querySelectorAll('h1,main h2').forEach(e => out.push(e.tagName + ' ' + e.textContent.slice(0, 30) + ' ' + r(e) + ' lines ' + lines(e)));
   document.querySelectorAll('.tour-tile').forEach(e => out.push('tile ' + r(e) + ' label lines ' + lines(e.querySelector('strong')) + ' text lines ' + lines(e.querySelector('.tour-tile-line'))));
-  document.querySelectorAll('.tour-card').forEach(e => out.push('card ' + e.id + ' ' + r(e) + ' photo ' + r(e.querySelector('.tour-photo')) + ' img ' + (e.querySelector('.tour-photo > *') ? r(e.querySelector('.tour-photo > *')) : '-')));
+  document.querySelectorAll('.tour-card').forEach(e => out.push('card ' + e.id + ' ' + r(e) + ' photo ' + r(e.querySelector('.tour-photo')) + ' offers ' + r(e.querySelector('.tour-offers'))));
   document.querySelectorAll('.tour-offers a').forEach(e => { const p = e.querySelector('.tour-price'), w = e.querySelector('.tour-who'); if (lines(w) > 1 || (p && lines(p) > 1)) out.push('wrap ' + w.textContent.trim().slice(0, 24) + ' ' + lines(w) + ' / ' + (p ? p.textContent + ' ' + lines(p) : '')); });
   document.querySelectorAll('main *').forEach(e => { if (e.scrollWidth > e.clientWidth + 2 && e.clientWidth && getComputedStyle(e).overflowX !== 'visible' && !e.closest('.wave,svg,.sr-only,.scroller,.xp') && !e.classList.contains('sr-only')) out.push('clipped ' + e.tagName + '.' + e.className + ' ' + r(e)); });
   return out.join('\n'); };
