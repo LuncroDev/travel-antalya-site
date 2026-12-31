@@ -88,7 +88,7 @@ Maybe not. Dozens of hotels in Belek, Lara and Side have their own slides, free 
 
 ## Water slides in winter
 
-The parks are shut, but a few hotels keep something going. Nickelodeon Hotels lists its [Aqua Nick](/hotels/nickelodeon-hotels-resorts-antalya/) as open all year, and [Cullinan Belek](/hotels/cullinan-belek/) heats its aquapark pool from November to March. More ideas: [Antalya with kids in winter](/blog/antalya-with-kids-in-winter-2026-27/).
+The parks are shut, but a few hotels keep something going. Nickelodeon Hotels lists its [Aqua Nick](/hotels/nickelodeon-hotels-resorts-antalya/) as open all year, and [Cullinan Belek](/hotels/cullinan-belek/) heats its aquapark pool from November to March. More ideas: [Antalya with kids in winter](/blog/antalya-with-kids-in-winter-2026-27/) and our year-round list of [things to do in Antalya with kids](/blog/is-antalya-good-for-families-things-to-do-in-antalya-with-kids/).
 
 ## Questions people ask
 

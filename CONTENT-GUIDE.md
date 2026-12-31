@@ -40,8 +40,6 @@ These 17 posts are long, vague and unchecked, but they stand on the searches wit
 
 | Post (`content/blog/`) | The search it should win (UK searches a month) |
 |---|---|
-| a-brief-history-of-antalya-from-ancient-times-to-today | antalya history, history of antalya |
-| is-antalya-good-for-families-things-to-do-in-antalya-with-kids | things to do in antalya with kids |
 | what-food-is-antalya-known-for-local-dishes-to-try | antalya food, what to eat in antalya |
 | how-to-get-to-antalya-flights-airport-transport-options | how to get to antalya (flight times have their own post, link it) |
 | what-country-is-antalya-in-and-why-its-so-popular | what country is antalya in |
@@ -57,6 +55,8 @@ These 17 posts are long, vague and unchecked, but they stand on the searches wit
 | top-attractions-in-antalya-you-shouldnt-miss | antalya attractions (1,600), places to visit in antalya (590) — done, 2026-12-29 |
 | is-antalya-good-for-a-beach-holiday-best-beaches-explained | antalya beach holiday ("antalya beaches" stays with `best-beaches-in-antalya`) — done, 2026-12-30 |
 | antalya-travel-guide-everything-you-need-to-know-before-visiting | antalya travel guide, travel to antalya — done, 2026-12-30 |
+| a-brief-history-of-antalya-from-ancient-times-to-today | antalya history, history of antalya — done, 2026-12-31 |
+| is-antalya-good-for-families-things-to-do-in-antalya-with-kids | things to do in antalya with kids — done, 2026-12-31 |
 
 How a rewrite looks. Models: `is-antalya-safe-for-tourists-what-travelers-should-know`, `car-hire-in-antalya`,
 `is-antalya-weather-good-in-april-for-a-holiday-or-too-risky`.
@@ -77,7 +77,7 @@ Only these for now, one at a time. Volumes are searches a month in the UK, Germa
 - Turkey plug type: do you need an adapter in Antalya? (turkey plug type 2,900 + plug socket 1,000 + adapter 480, KD 20–24) — done, 2026-12-28: `/blog/turkey-plug-type/`
 - eSIM or SIM card in Turkey (esim turkey 5,400 + turkey esim 2,900, KD 20–31). Türkiye has blocked some eSIM shops, so check on official and provider pages what works today — done, 2026-12-29: `/blog/esim-turkey/`
 - Uber and taxis in Antalya (uber turkey 390, uber antalya 90) — done, 2026-12-30: `/blog/uber-antalya/`
-- Can you drink tap water in Turkey? (260, KD 8)
+- Can you drink tap water in Turkey? (260, KD 8) — done, 2026-12-31: `/blog/tap-water-in-turkey/`
 - All-inclusive hotels in Antalya compared: how to choose by area and budget (1,600)
 - Antalya excursions: which day trips are worth it, with prices (720)
 - German: Privattransfer vom Flughafen Antalya, Preise nach Ort (2,400), under `/de/`

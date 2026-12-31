@@ -94,7 +94,7 @@ For mobile data, set up an eSIM or roaming pass before you fly, because Türkiye
 
 Antalya is safe for most visitors. Our [safety guide](/blog/is-antalya-safe-for-tourists-what-travelers-should-know/) covers the real risks: the sea, the roads, fake alcohol and theft. Call 112 in an emergency.
 
-Take travel insurance. The UK government says the GHIC and EHIC are not valid in Türkiye, so they won't cover treatment. Most visitors drink bottled water, which is cheap and sold everywhere.
+Take travel insurance. The UK government says the GHIC and EHIC are not valid in Türkiye, so they won't cover treatment. The mains water is treated and tested, but most visitors drink bottled water, which is cheap and sold everywhere; our [tap water guide](/blog/tap-water-in-turkey/) explains why.
 
 ## Food to try
 

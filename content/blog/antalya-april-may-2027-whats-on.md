@@ -34,7 +34,7 @@ April and May are when Antalya wakes up. The resorts reopen, the ruins switch to
 | Mon 12 Apr | [Sefa Doğanay – Tek mi Sandınız?](/events/sefa-doganay-tek-mi-sandiniz-2027-04-12-muratpasa/), stand-up and impressions (20:30) | Türkan Şoray Kültür Merkezi |
 | Fri 23 Apr | National Sovereignty and Children's Day, a public holiday | Nationwide |
 | Tue 27 Apr | [Dönüşüm – Franz Kafka](/events/donusum-franz-kafka-2027-04-27-konyaalti/), a one-actor *Metamorphosis* (20:00) | Nazım Hikmet centre |
-| 29 Apr – 2 May | Turkish Airlines Open, DP World Tour golf | National Golf Club, Belek |
+| 29 Apr – 2 May | [Turkish Airlines Open](/events/turkish-airlines-open-2027-04-29-serik/), DP World Tour golf | National Golf Club, Belek |
 | Fri 30 Apr | Two plays: *Bremen Mızıkacıları* and [*Ayı*](/events/ayi-2027-04-30-konyaalti/) | Nazım Hikmet centre |
 | Sat 1 May | Labour Day, a public holiday | Nationwide |
 | Sat 1 May | [Bremen Mızıkacıları](/events/bremen-mizikacilari-2027-05-01-alanya/), a children's play (16:00) | Alanya Kültür Merkezi |

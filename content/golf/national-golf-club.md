@@ -54,7 +54,7 @@ The club's course page says the **last nine holes** are floodlit, and prices a f
 
 ## Tournament pedigree
 
-The club hosted the Turkish Seniors Open in 1996 and 1997, and its about page lists Challenge Tour, Access Tour, Ladies European Tour and Senior Tour events without dates. Its big week came from 30 April to 3 May 2026, when it staged the **Turkish Airlines Open** for the first time; Sweden's Mikael Lindberg won. The DP World Tour then said the event would return to National in 2027, and Golf Magic's copy of the 2027 schedule (7 December 2026) lists it for **29 April–2 May 2027**. If you plan a round around those dates, ask the club whether visitors can play.
+The club hosted the Turkish Seniors Open in 1996 and 1997, and its about page lists Challenge Tour, Access Tour, Ladies European Tour and Senior Tour events without dates. Its big week came from 30 April to 3 May 2026, when it staged the **Turkish Airlines Open** for the first time; Sweden's Mikael Lindberg won. The DP World Tour then said the event would return to National in 2027, and the tour's own event page lists it for **29 April–2 May 2027** (see our [event page](/events/turkish-airlines-open-2027-04-29-serik/)). If you plan a round around those dates, ask the club whether visitors can play.
 
 ## Green fees for 2026–27
 

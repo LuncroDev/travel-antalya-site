@@ -52,3 +52,4 @@ The red nostalgic tram that used to pass nearby is not running. Antalya Ulaşım
 - **Go early or late.** Morning and evening light suit the marble, and the street is calmer.
 - **Walk on into the old town.** Through the gate, Hesapçı Sokak, which the municipality calls ancient Attaleia's main street, leads down through Kaleiçi to [Hıdırlık Tower](/things-to-do/hidirlik-tower/) on the cliffs.
 - **Make a morning of it.** The gate is Stop 1 on our [Kaleiçi walking route](/blog/kaleici-walking-route/), which ends at the old harbour.
+- **Put it in context.** Our [Antalya history timeline](/blog/a-brief-history-of-antalya-from-ancient-times-to-today/) shows where the gate fits, from Attaleia's founding to the Seljuks and Ottomans.

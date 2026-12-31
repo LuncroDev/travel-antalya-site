@@ -1,164 +1,137 @@
 ---
-title: 'A Brief History of Antalya: From Ancient Times to Today'
+title: "Antalya History: From Attaleia to Today, With Dates"
 slug: a-brief-history-of-antalya-from-ancient-times-to-today
 date: '2026-11-01T09:00:00+03:00'
 date_display: 'November 1, 2026'
+last_checked: "2026-12-31"
 category: History
 featured: false
-seo_title: "History of Antalya: Attalus II to the Ottomans and Today"
-seo_description: "Antalya history in brief: founded around 150 BC by King Attalus II of Pergamon, then Roman, Byzantine, Seljuk and Ottoman rule, and the sites that show it."
-excerpt: >-
-  Antalya is one of Turkey’s most famous cities. It is known around the world
-  for its beautiful coastlines, sunny weather, and rich cultural life. But…
-focus_keyword: history of antalya
+seo_title: "Antalya History: A Short Timeline From Attaleia to Today"
+seo_description: "Antalya history in dates: founded as Attaleia about 158 BC, Roman from 133 BC, Seljuk from 1207, Ottoman from 1391, and where to see each period today."
+excerpt: "Antalya history in brief: Attalus II founds Attaleia, Hadrian visits in AD 130, the Seljuks arrive in 1207, the Ottomans in 1391. A timeline and where to see it."
+focus_keyword: antalya history
 photo_id: commons-dancing-woman-antalya-museum-p9281518
 inline_photos:
-  - commons-antalya-museum-mosaic-p9281528
-  - commons-antalya-museum-06022022-002
+  - hadrians-gate
+  - commons-yivli-minaret-mosque-antalya
 source_doc: >-
   https://docs.google.com/document/d/1drwkrS0RhX8FuL_bKjM_MULEsZtlMjYRaaUAQCpRvPE/edit
+source_url: "https://www.antalya.bel.tr/en/kaleici"
+source_urls:
+  - "https://www.antalya.bel.tr/en/kaleici"
+  - "https://www.yeniasir.com.tr/cumartesi/2026/12/12/antalyanin-adi-bergama-kralindan"
+  - "https://www.sozcu.com.tr/selcuklu-nun-800-yillik-kayip-kitabeleri-bulundu-p300014"
+  - "https://akmed.ku.edu.tr/en/?p=7973"
+  - "https://turkishmuseums.com/museum/detail/1969-antalya-perge-archaeological-site/1969/4"
+  - "https://tuba.gov.tr/en/publications/non-periodical-publications/history/local-history-of-the-national-struggle-1918-1923-vol-2-denizli-isparta-burdur-antalya-mugla/antalya-during-the-national-struggle"
+  - "https://en.wikipedia.org/wiki/Antalya"
+  - "https://www.dunya.com/gundem/antalyanin-nufusu-ne-kadar-antalyada-kac-kisi-yasiyor-haberi-763490"
+faq:
+  - q: "Who founded Antalya?"
+    a: "King Attalus II of Pergamon, who ruled from 159 to 138 BC. He named the new port Attaleia after himself. Antalya Metropolitan Municipality gives 158 BC as the founding date; other sources say about 150 BC."
+  - q: "How old is Antalya?"
+    a: "The city itself is about 2,180 years old, counting from the municipality's founding date of 158 BC. People lived in the area much longer: the ministry says Karain Cave, 30 km away, was used as a home over roughly 500,000 years."
+  - q: "What was Antalya called in the past?"
+    a: "Attaleia in Greek, Attalia in Latin and in the Bible, and Adalya under the Ottomans. The modern name grew out of these."
+  - q: "Is Antalya mentioned in the Bible?"
+    a: "Yes. The Acts of the Apostles (14:25–26) says Paul and Barnabas came down to Attalia and sailed from there to Antioch."
+  - q: "What is the oldest building you can see in Antalya?"
+    a: "Hadrian's Gate, built for Emperor Hadrian's visit around AD 130, is the oldest monument you can walk through. The harbour and parts of the walls go back to the 2nd century BC, and Hıdırlık Tower was a Roman tomb of the 1st or 2nd century AD."
+  - q: "Where can I see Antalya's history while the museum is closed?"
+    a: "Walk Kaleiçi for Hadrian's Gate, the Yivli Minaret and Hıdırlık Tower, visit the free Ethnography Museum, and drive 30 minutes to Perge (€11) or 55 minutes to Aspendos (€15). The Antalya Museum is being rebuilt, with an opening promised for 2027."
 ---
-{% raw %}
-Antalya is one of Turkey’s most famous cities. It is known around the world for its beautiful coastlines, sunny weather, and rich cultural life. But behind all these great features lies a very long and interesting story. Understanding the history of Antalya helps us see why this city has been important for many people for thousands of years. Antalya stands on the southwest coast of Turkey along the Mediterranean Sea. Its location made it a very special place for trade, travel, and culture through different periods of time. People from many civilizations came here, lived here, and left marks that still remain today. The [**history of Antalya**](https://travel-antalya.com/) is deep and full of important events that shaped not only this city but the surrounding region as well. In this article, we will explore the history of Antalya from ancient times until the present. The article explains each period in simple words so that everyone can understand how the city changed and grew over time.
+**Antalya was founded in the 2nd century BC by King Attalus II of Pergamon, who named it Attaleia; it became Roman in 133 BC, Byzantine after that, Seljuk Turkish in 1207 and Ottoman in 1391, and grew into a modern provincial capital in the 20th century.** Antalya Metropolitan Municipality gives the founding year as 158 BC. Most periods left something you can still see in Kaleiçi, the walled old town.
 
-## Where Is Antalya, and Why Location Matters
+Today the province has about 2.7 million people (2,722,103 at the end of 2024, according to the state statistics office TÜİK), and the city is one of the Mediterranean's busiest holiday bases.
 
-Before we begin the timeline of the history of Antalya, it is useful to understand why its location is so significant. Antalya sits on the southern coast of Turkey, facing the Mediterranean Sea, with the towering Taurus Mountains behind it. This strategic position offered several advantages:
+## Antalya history timeline
 
-* **Natural Protection:** The mountains provided defense against invasions and helped settlers feel secure.
+| When | What happened | Where to see it | From Kaleiçi | Entry |
+|---|---|---|---|---|
+| Over ~500,000 years | People use Karain Cave as a home | [Karain Cave](/things-to-do/karain-cave/) | 30 km, 40 min | €5 |
+| 334–333 BC | Alexander the Great passes Perge; Aspendos surrenders | [Perge](/things-to-do/perge-ancient-city/) | 19 km, 30 min | €11 |
+| 158 BC (or c. 150 BC) | Attalus II founds Attaleia | [Old harbour](/things-to-do/antalya-old-harbour/) | On foot | Free |
+| 133 BC | Pergamon passes to Rome | [Aspendos theatre](/things-to-do/aspendos-theatre/) (2nd century AD) | 49 km, 55 min | €15 |
+| AD 130 | Emperor Hadrian visits | [Hadrian's Gate](/things-to-do/gate-of-hadrian/) | On foot | Free |
+| 1st–2nd century AD | A Roman tomb rises on the cliff | [Hıdırlık Tower](/things-to-do/hidirlik-tower/) | On foot | Free |
+| 6th century | A church is built on the old agora | [Kesik Minare](/things-to-do/kesik-minare/) | On foot | Free |
+| 5 Mar 1207 | Seljuk Sultan Keyhüsrev I takes the city | City walls, [Ethnography Museum](/things-to-do/antalya-ethnography-museum/) | On foot | Free |
+| 1220s | Alaaddin Keykubad I builds | [Yivli Minaret](/things-to-do/yivli-minaret-mosque/) | On foot | Free |
+| 1391 | The Ottomans take the city | [Murat Paşa Mosque](/things-to-do/murat-pasa-mosque/) (1570) | Short walk north | Free |
+| 1930 and 1935 | Atatürk visits | [Atatürk House Museum](/things-to-do/antalya-ataturk-house-museum/) | On foot | Free |
 
-* **Access for Trade:** Its coastal location allowed easy access for ships, making Antalya an important hub for sea trade.
+Drive times are by car without heavy traffic, from our [distances tool](/distances/). Perge's fee was read on Turkish Museums today; the others come from our own checked pages. At state sites, foreign children under 8 go in free.
 
-* **Fertile Lands and Climate:** The region’s mild Mediterranean climate and fertile lands supported agriculture and settlement.
+## Before the city: caves and Pamphylian towns
 
-* **Scenic Beauty:** The combination of sea and mountains created stunning landscapes that attracted people to live and trade there.
+The Ministry of Culture says Karain Cave in Döşemealtı was used as a home over roughly 500,000 years. On the plain to the east, Perge was settled from the Early Bronze Age, and Hittite texts name a place called "Parha". Greek settlers founded [Side](/things-to-do/side-ancient-city/) probably in the 7th century BC.
 
-For centuries, these factors made Antalya a preferred settlement. The city became a meeting point for different cultures, languages, and traditions. This is why the history of Antalya is not just local history—it is a story connected to many civilizations around the Mediterranean, reflecting a rich blend of influences from the Romans, Byzantines, Seljuks, Ottomans, and more.
+This coast was called Pamphylia. Alexander the Great marched through in 334 and 333 BC. Perge let him pass, Aspendos surrendered on hard terms, and he decided not to besiege [Termessos](/things-to-do/termessos/), the mountain city 34 km from Kaleiçi.
 
-## Early Settlers and Ancient Beginnings
+## Who founded Antalya?
 
-The earliest known history of Antalya goes back thousands of years. Before written records, people lived in this area as farmers and fishermen. Archaeological research shows that the region was active long before the Common Era (B.C.).The first major civilization to rise in this area was the Lycians. The Lycians were known in the ancient world for their unique culture and strong city-states. They built towns and traded goods with neighbors. The Lycians used stone for building and made strong communities based on cooperation. Later, parts of the Antalya region became connected with the Pamphylian people. The Pamphylians lived closer to the coast and shared many cultural traditions with the Lycians and other groups. Despite the presence of these early groups, the city we know today as Antalya had not yet been founded. That important moment came at the beginning of the Classical era.
+Attalus II, king of Pergamon from 159 to 138 BC, founded a port here and named it Attaleia. The metropolitan municipality says the walls go back to the same century and calls the old harbour a natural port of the Hellenistic period. Boat trips still leave from that harbour.
 
-## The Founding of Antalya — A City with a Name
+In 133 BC the last king of Pergamon left his kingdom to Rome, and Attaleia went with it.
 
-The modern city of Antalya was founded in 150 B.C. by King Attalus II of Pergamon, a ruler from a powerful kingdom in western Asia Minor. He named the city Attaleia after himself. The name changed over time and eventually became Antalya, as we know it today. At this time, the city was very important because it was close to the sea and served as a port for trade ships. The harbor was protected by natural bays and hills, meaning it was safe for ships to dock even during bad weather. The establishment of Attaleia marked the beginning of urban development. City walls were built, houses were constructed, and public buildings were created. The early city became strong, connected to trade routes, and open to many ideas and cultures. This part of the history of Antalya shows how the city first became a known center in the Mediterranean world.
+## Roman Attaleia and Hadrian's Gate
 
-## Roman and Byzantine Rule — A Time of Stability
+Under Rome the town was the harbour for the roads to Perge, Aspendos and Side. The municipality says Hadrian's Gate was built when the emperor visited in AD 130. Koç University's AKMED centre thinks work may have started earlier, in the 120s.
 
-Soon after its founding, the Antalya region came under the control of the Roman Empire. The Romans were well-known for their strong governance, building durable roads, bridges, and organized city systems throughout their territories. During this period, Antalya—then called Attaleia—became increasingly connected with major cities across the empire.  
-The city experienced significant growth under Roman rule:
+In the Bible, the Acts of the Apostles says Paul and Barnabas sailed from Attalia to Antioch.
 
-* **Public Buildings and Markets:** Forums, marketplaces, and civic buildings were constructed, providing spaces for trade and community life.
+## Byzantine Antalya: walls and churches
 
-* **Defense Systems:** City walls and fortifications were reinforced to protect inhabitants and trade routes.
+In the Byzantine centuries Antalya stayed a harbour and a bishop's seat. The municipality says the walls were repaired against Arab raids, and Hadrian's Gate was walled in and disappeared from view. On the old agora a church to the Virgin was built; its ruins, with a minaret added later, are the Kesik Minare, the "broken minaret", restored from 2017 and open again as a mosque.
 
-* **Trade Expansion:** With peace and law enforcement, commerce flourished, and Antalya’s harbor became an important hub for merchants traveling between the East and West.
+## The Seljuk conquest of 1207
 
-The Romans appreciated Antalya not only for its strategic harbor but also for its fertile surroundings and scenic beauty. This era brought stability, allowing residents to focus on trade, culture, and everyday life.
+Seljuk Sultan Gıyaseddin Keyhüsrev I took the city on 5 March 1207. A local rising won it back in 1212, and İzzeddin Keykavus I retook it on 22 January 1216. He had a long conquest inscription cut into the walls, described in that report as the largest known Seljuk inscription.
 
-After the fall of the Western Roman Empire, Antalya came under the control of the Eastern Roman Empire, known as the Byzantine Empire. Byzantine rule lasted for many centuries and added new layers to the city’s landscape, including churches, administrative buildings, and urban infrastructure.
+In March 2026 Sözcü reported that 45 Seljuk inscriptions in Kaleiçi had been photographed and translated. Twenty-nine are still on the walls, nine are in the free Ethnography Museum and seven are lost.
 
-Throughout both Roman and Byzantine periods, Antalya was an integral part of the Mediterranean world. People of diverse backgrounds lived, worked, and traded together, forming a multicultural environment. This era of Antalya’s history is crucial because it laid the foundation for the city’s rich cultural identity, which still resonates today.
+The Yivli Minaret, with its fluted brick shaft, is credited to Sultan Alaaddin Keykubad I, and AKMED dates his rebuilding of the north tower of Hadrian's Gate to 1220. In Alanya he built the [Red Tower](/things-to-do/alanya-red-tower-kizilkule/) in 1226. Our [Seljuk monuments guide](/blog/seljuk-monuments-antalya/) follows this period across the province.
 
-## The Arrival of the Seljuks and a New Era
+## Cyprus, the Teke beys and the Ottomans
 
-In the 11th century A.D., new groups from Central Asia began arriving in Anatolia, including the Seljuks, a powerful Muslim Turkic empire. The Seljuks expanded their influence across the region and eventually took control of Antalya, leaving a lasting impact on the city.  
-The Seljuk period brought significant changes to Antalya:
+Kings of Cyprus held Antalya from 1361 to 1373. The municipality says the mosque at the Yivli Minaret was destroyed then and rebuilt in 1373. A local Turkish dynasty, the Teke beys, ruled the region next. The Ottomans took the city in 1391, and the Teke line was gone by the 1420s.
 
-* **New Architectural Styles:** Distinctive Seljuk designs appeared in buildings, showcasing intricate stonework and decorative motifs.
+Under the Ottomans the town was called Adalya and was the seat of the Teke sanjak, an Ottoman province. The municipality dates Balibey Mosque to 1486–1495, Murat Paşa Mosque to 1570 and Tekeli Mehmet Paşa Mosque to 1606–1617. The ministry counts about 3,000 tile-roofed houses inside the old walls; our [Kaleiçi page](/things-to-do/kaleici-old-town/) explains them. Our [historic mosques guide](/blog/historic-mosques-in-antalya/) has the walk.
 
-* **Mosques and Caravanserais:** Religious and civic structures were built, including mosques for worship and caravanserais, which served as resting places for travelers and traders along trade routes.
+## Modern Antalya: from occupation to resort city
 
-* **Islamic Cultural Influence:** Daily life in Antalya began to reflect Islamic traditions, from art and education to public rituals.
+Italian troops occupied Antalya in March 1919, after the First World War, and left during the Turkish War of Independence. The municipality says the [Clock Tower](/things-to-do/antalya-clock-tower/) at Kalekapısı was built in 1921. Atatürk stayed in the city in 1930 and 1935.
 
-* **Trade and Connectivity:** The city became an important hub for commerce, connecting the Seljuk territories with other regions in the Islamic world.
+The municipality says most of the walls were pulled down by the mid-1930s. In the 1950s Hadrian's Gate came back into view, and AKMED dates its restoration to 1958. Antalya became a metropolitan municipality in 1993, covering the whole province from 2013.
 
-One of the most iconic structures from this era is the Yivli Minare (Fluted Minaret). This tall, elegant minaret still stands today and serves as a symbol of Antalya’s Seljuk heritage.  
-The Seljuk era is a vital chapter in Antalya’s history because it introduced a new cultural and architectural layer to the city, one that continues to influence its identity and landscape even today.
+Tourism shapes the city now: the hoteliers' association AKTOB counted more than 15.6 million visitors in the first eleven months of 2026, DHA reported. Read [what Antalya is famous for](/blog/what-is-antalya-famous-for-culture-history-nature/) for the city today.
 
-## Ottoman Rule and Long‑Term Stability
+## Where to see Antalya's history in one day
 
-After the Seljuk period, Antalya came under the control of the Ottoman Empire in the late 14th century. The Ottomans ruled the city for several centuries, up until the early 20th century, leaving a strong mark on its culture, architecture, and society.  
-During Ottoman rule, Antalya experienced significant developments:
+Start at Hadrian's Gate and follow our [Kaleiçi walking route](/blog/kaleici-walking-route/) past the Yivli Minaret, the Kesik Minare and Hıdırlık Tower to the old harbour. After lunch, drive 30 minutes to Perge. The [Antalya Museum](/things-to-do/antalya-museum/) is closed for rebuilding, with an opening promised for 2027, so the [free museums guide](/blog/free-museums-in-antalya/) lists what is open instead.
 
-* **Improved Administration:** The Ottomans established a structured governmental system, which helped maintain order and provide public services efficiently.
+## Questions people ask
 
-* **Expanded Trade:** Antalya’s position as a Mediterranean port allowed it to increase trade with Europe, Asia, and other parts of the Ottoman Empire, boosting its economy.
+### Who founded Antalya?
 
-* **Population Growth:** The city grew steadily as it became a stable and prosperous place to live, attracting settlers from different regions.
+King Attalus II of Pergamon, who ruled from 159 to 138 BC. He named the new port Attaleia after himself. Antalya Metropolitan Municipality gives 158 BC as the founding date; other sources say about 150 BC.
 
-* **Peace and Social Development:** Long periods of stability allowed local communities to thrive, creating opportunities for cultural and social activities.
+### How old is Antalya?
 
-Many Ottoman-era buildings—including mosques, baths, markets, and traditional houses—still stand today, especially in Kaleiçi (Old Town), preserving the historical charm of the city.
+The city itself is about 2,180 years old, counting from the municipality's founding date of 158 BC. People lived in the area much longer: the ministry says Karain Cave, 30 km away, was used as a home over roughly 500,000 years.
 
-This extensive period under the Ottomans is a crucial chapter in Antalya’s history. It transformed the city into a peaceful, organized, and culturally rich urban center, laying the foundation for the modern city that travelers enjoy today.
+### What was Antalya called in the past?
 
-## Antalya in Modern Turkey
+Attaleia in Greek, Attalia in Latin and in the Bible, and Adalya under the Ottomans. The modern name grew out of these.
 
-After the Seljuk period, Antalya came under the control of the Ottoman Empire in the late 14th century. The Ottomans ruled the city for several centuries, up until the early 20th century, leaving a strong mark on its culture, architecture, and society.  
-During Ottoman rule, Antalya experienced significant developments:
+### Is Antalya mentioned in the Bible?
 
-* **Improved Administration:** The Ottomans established a structured governmental system, which helped maintain order and provide public services efficiently.
+Yes. The Acts of the Apostles (14:25–26) says Paul and Barnabas came down to Attalia and sailed from there to Antioch.
 
-* **Expanded Trade:** Antalya’s position as a Mediterranean port allowed it to increase trade with Europe, Asia, and other parts of the Ottoman Empire, boosting its economy.
+### What is the oldest building you can see in Antalya?
 
-* **Population Growth:** The city grew steadily as it became a stable and prosperous place to live, attracting settlers from different regions.
+Hadrian's Gate, built for Emperor Hadrian's visit around AD 130, is the oldest monument you can walk through. The harbour and parts of the walls go back to the 2nd century BC, and Hıdırlık Tower was a Roman tomb of the 1st or 2nd century AD.
 
-* **Peace and Social Development:** Long periods of stability allowed local communities to thrive, creating opportunities for cultural and social activities.
+### Where can I see Antalya's history while the museum is closed?
 
-Many Ottoman-era buildings—including mosques, baths, markets, and traditional houses—still stand today, especially in Kaleiçi (Old Town), preserving the historical charm of the city.
-
-This extensive period under the Ottomans is a crucial chapter in Antalya’s history. It transformed the city into a peaceful, organized, and culturally rich urban center, laying the foundation for the modern city that travelers enjoy today.
-
-## Why the History of Antalya Matters Today
-
-The [**history of Antalya**](https://travel-antalya.com/) is not just about ancient ruins or past empires; it is a living story of people, culture, and connections that have shaped the city over centuries. From its early days under the Romans and Byzantines to the Seljuk and Ottoman periods, Antalya has been a meeting point for civilizations, ideas, and traditions.  
-This long and layered history helped Antalya develop into:
-
-* **A city with rich cultural traditions:** Festivals, cuisine, music, and crafts reflect centuries of cultural exchange.
-
-* **A place where different religions and arts coexisted:** Mosques, churches, and theaters highlight the diversity of Antalya’s past.
-
-* **A center for trade and commerce:** Its strategic location on the Mediterranean made it a hub for merchants and travelers throughout history.
-
-* **A destination that attracts tourists worldwide:** Today, visitors from around the globe come to enjoy both its historical sites and modern attractions.
-
-* **A home for people with diverse backgrounds:** Generations of settlers, traders, and travelers have created a multicultural community.
-
-For anyone visiting Antalya today, the combination of ancient city walls, old mosques, Roman theaters, and modern beaches makes the experience truly unique. Walking through the streets of Antalya is like stepping through the pages of history — you are not only witnessing a beautiful city, but also connecting with the stories and lives of countless people who have shaped it over thousands of years.
-
-## Antalya’s Historic Sites That Tell Its Story
-
-To truly understand the history of Antalya, visiting its historical sites is essential. Some of the key places include:
-
-* **Kaleiçi (Old Town):** The heart of historic Antalya, this area is full of narrow streets, Ottoman-era houses, old city gates, and bustling markets. Walking through Kaleiçi feels like stepping back in time, as each corner reflects the city’s rich past.
-
-* **Hadrian’s Gate:** Built to honor the Roman Emperor Hadrian, this stone gate has welcomed visitors for centuries. Its architecture and inscriptions provide insight into the Roman influence on Antalya.
-
-* **Ancient Theaters:** From Roman and Byzantine times, these theaters were centers for arts, performances, and public gatherings. They show how Antalya once played a key role in culture and entertainment.
-
-* **Yivli Minare Mosque:** This iconic mosque represents the Seljuk era and is one of the best examples of early Turkish architecture. Its fluted minaret stands as a landmark of Antalya’s Islamic heritage.
-
-* **Old Harbor:** A historic port that highlights Antalya’s continuous connection with the Mediterranean Sea. The harbor reflects the city’s long-standing role in trade, travel, and cultural exchange.
-
-Visiting these sites allows travelers to see the different layers of Antalya’s past. Every stone, gate, and pathway tells a part of the city’s long story — from its ancient beginnings through the Roman, Byzantine, Seljuk, and Ottoman periods, all the way to modern life. It is a journey that blends history, architecture, and culture in one unforgettable experience.
-
-## Antalya: A Bridge Between Past and Present
-
-The history of Antalya is unique because it reflects the blending of many cultures and civilizations over thousands of years. This city was originally part of the Lycian lands, then became a thriving Roman town, later a center under the Seljuks, and finally an important city within the Ottoman Empire. Today, Antalya is a modern Turkish city that welcomes millions of visitors from around the globe each year.  
-Antalya’s history demonstrates:
-
-* **How geography shapes human life:** Its coastal location and surrounding mountains made it a strategic and fertile settlement.
-
-* **How cultures mix and evolve:** Roman, Byzantine, Seljuk, and Ottoman influences coexist in architecture, traditions, and daily life.
-
-* **How traditions persist in modern life:** Ancient festivals, crafts, and culinary habits continue alongside contemporary urban life.
-
-* **How the past integrates into the present:** Historical sites, old streets, and ancient ports remain part of everyday city life.
-
-The story of Antalya is more than dates and empires; it is a story of human resilience, connection, and cultural blending. History here is not confined to books or museums — it lives in the streets, buildings, people, and landscapes, offering every visitor a chance to witness the layers of time firsthand.
-
-## Conclusion: Understanding the Full Story of Antalya
-
-In summary, the [**history of Antalya**](https://travel-antalya.com/) is a long and beautiful journey from ancient times to the present day. It begins with early settlers and ancient civilizations, continues through Greek and Roman influence, unfolds during the Seljuk and Ottoman periods, and grows into the modern city we see today. Antalya is more than just a destination for sea and sun. It is a living historical story that welcomes everyone who wants to learn about culture, life, and human connections. The city’s past adds meaning to its present and shows why Antalya has remained important for thousands of years. When you visit Antalya, you are not just seeing a city — you are exploring a story that has been written by many generations. Each part of Antalya’s history is a chapter that helps us better understand the world and the people who shaped it. The history of Antalya is not only important to Turkey — it is part of the shared history of the Mediterranean and of human civilization itself.
-{% endraw %}
+Walk Kaleiçi for Hadrian's Gate, the Yivli Minaret and Hıdırlık Tower, visit the free Ethnography Museum, and drive 30 minutes to Perge (€11) or 55 minutes to Aspendos (€15). The Antalya Museum is being rebuilt, with an opening promised for 2027.

@@ -134,7 +134,7 @@ See also our [heated pools guide](/blog/antalya-hotels-with-heated-pools-winter/
 - **[Antalya Aquarium](/things-to-do/antalya-aquarium/):** across town in Konyaaltı, daily 10:00–20:00 (last entry 30 minutes before). Pushchairs are welcome.
 - **[The Land of Legends](/things-to-do/the-land-of-legends-theme-park/):** the theme park lists 10:00–21:00 daily, but marks three water areas, Aqua Land among them, "Closed for the Season".
 
-Our [things to do in Lara](/blog/things-to-do-in-lara/) guide plans a full day, and [Antalya with kids in winter](/blog/antalya-with-kids-in-winter-2026-27/) covers rainy days. The [Aksu](/destinations/aksu/) and [Muratpaşa](/destinations/muratpasa/) guides cover Kundu and Lara.
+Our [things to do in Antalya with kids](/blog/is-antalya-good-for-families-things-to-do-in-antalya-with-kids/) guide compares prices and drive times, [things to do in Lara](/blog/things-to-do-in-lara/) plans a full day, and [Antalya with kids in winter](/blog/antalya-with-kids-in-winter-2026-27/) covers rainy days. The [Aksu](/destinations/aksu/) and [Muratpaşa](/destinations/muratpasa/) guides cover Kundu and Lara.
 
 ## FAQ
 

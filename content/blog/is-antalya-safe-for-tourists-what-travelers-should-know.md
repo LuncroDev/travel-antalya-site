@@ -33,7 +33,7 @@ faq:
 - q: "Are Side, Alanya, Belek and Kemer safe too?"
   a: "The same advice applies to the whole Antalya coast. No resort here is named as a risk area."
 - q: "Can you drink the tap water in Antalya?"
-  a: "Most visitors drink bottled water, which is cheap and sold everywhere."
+  a: "Antalya's mains water passed all of the city water authority's tests in July 2026, but most visitors drink bottled water, which is cheap and sold everywhere. Our tap water guide explains the results."
 ---
 **Yes, Antalya is safe for most visitors.** Neither the British nor the American government advises against travelling here. The things that go wrong on holiday are ordinary ones: the sea, the roads, bad alcohol and theft.
 
@@ -124,4 +124,4 @@ The same advice applies to the whole Antalya coast. No resort here is named as a
 
 ### Can you drink the tap water in Antalya?
 
-Most visitors drink bottled water, which is cheap and sold everywhere.
+Antalya's mains water passed all of the city water authority's tests in July 2026, but most visitors drink bottled water, which is cheap and sold everywhere. Our [tap water guide](/blog/tap-water-in-turkey/) explains the results.

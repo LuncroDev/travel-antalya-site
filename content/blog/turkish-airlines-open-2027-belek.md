@@ -27,7 +27,7 @@ source_urls:
   - "https://www.biletix.com/mekan/07A03/IZMIR/en"
   - "https://www.biletix.com/etkinlik-grup/526833798/TURKIYE/en"
 ---
-The **Turkish Airlines Open 2027** comes back to Belek from **29 April to 2 May 2027**, at the National Golf Club. It's the national open of Türkiye and a full DP World Tour event, and for golf fans on holiday on the Antalya coast it's the week when DP World Tour players tee it up a short drive from Belek's beach hotels. This guide sets out what is confirmed for 2027, how spectators got in last time, who has won since 2013 and how to plan a stay around it. We read the DP World Tour's event and news pages, Regnum Hotels' tournament pages, the Montgomerie Maxx Royal's tournament history and Biletix's 2026 ticket pages on 19 December 2026.
+The **Turkish Airlines Open 2027** comes back to Belek from **29 April to 2 May 2027**, at the National Golf Club. It's the national open of Türkiye and a full DP World Tour event, and for golf fans on holiday on the Antalya coast it's the week when DP World Tour players tee it up a short drive from Belek's beach hotels. This guide sets out what is confirmed for 2027, how spectators got in last time, who has won since 2013 and how to plan a stay around it. We read the DP World Tour's event and news pages, Regnum Hotels' tournament pages, the Montgomerie Maxx Royal's tournament history and Biletix's 2026 ticket pages on 19 December 2026. The tournament also has its own [event page](/events/turkish-airlines-open-2027-04-29-serik/) in our calendar.
 
 ## Turkish Airlines Open 2027: what's confirmed
 

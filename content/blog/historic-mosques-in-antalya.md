@@ -23,7 +23,7 @@ source_urls:
 ---
 Antalya's skyline has one landmark everyone photographs, the fluted red-brick minaret above Kaleiçi. But the **historic mosques in Antalya** tell a longer story than that one tower: a Byzantine church that became a mosque and then a ruin for 126 years, an Ottoman governor's mosque that gave a whole district its name, and a tiny harbour mosque built over a spring. This guide picks out seven of them, all in the central district of Muratpaşa, with what to look at in each and how to visit without getting in the way of people who come to pray.
 
-We read UNESCO's tentative-list entry for the Yivli Minaret, the Ministry of Culture and Tourism's March 2025 release on the Kesik Minare, the TDV Encyclopaedia of Islam, and the inventory of Antalya monuments kept by AKMED, Koç University's research centre in Kaleiçi, on 27 December 2026. Most of the AKMED and TDV pages came back as stored copies. All seven buildings are working mosques, so there are no tickets and no sightseeing timetables.
+We read UNESCO's tentative-list entry for the Yivli Minaret, the Ministry of Culture and Tourism's March 2025 release on the Kesik Minare, the TDV Encyclopaedia of Islam, and the inventory of Antalya monuments kept by AKMED, Koç University's research centre in Kaleiçi, on 27 December 2026. Most of the AKMED and TDV pages came back as stored copies. All seven buildings are working mosques, so there are no tickets and no sightseeing timetables. For the wider story, from the Roman port to the Seljuk conquest of 1207 and the Ottomans, see our [short history of Antalya](/blog/a-brief-history-of-antalya-from-ancient-times-to-today/).
 
 ## How to visit a mosque in Antalya
 
