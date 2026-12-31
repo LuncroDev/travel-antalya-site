@@ -17,6 +17,9 @@ and pages about Turkish-language shows brought no visitors. So the run improves 
 | 0–1 | New page | Only from §1c, or a topic with its monthly searches written next to it. Check first that no page covers it already. |
 | 0–2 | Events | Only what a visitor without Turkish can enjoy: concerts by known names, ballet, opera, classical music, sport, festivals. The date must be confirmed on the organiser or ticket page. **No new pages for Turkish plays, stand-up or children's theatre.** |
 
+**Every day, also on a day with nothing to add: check the ticket pages** of all events in the next 14 days, plus the 10 other upcoming
+events checked longest ago. What to look for and which field to change: §3, "Daily ticket check".
+
 On a day with nothing worth adding, do the rewrites and the old pages only. When the list in §1b is finished, take posts with
 many impressions and few clicks from the newest Search Console export in `docs/`, or the oldest `last_checked`.
 
@@ -179,10 +182,30 @@ tickets:
   checked: "YYYY-MM-DD"           # the day you read the page
 ```
 - `time_display` starts with the start time (`"20:30"`), because the search data reads it from there.
-- When you open an event again, update `tickets` and its `checked` date, and the price in `admission_note` and the article.
-- **Moved to another day:** change `start_date`, put the old one in `previous_start_date`, keep the slug, and say so in the first line.
-- **Cancelled:** add `cancelled: true`, remove `ticket_url` and `tickets`, and say who says so in `admission_note`. The page stays, marked "Cancelled".
-- **Gone from the ticket page without a word:** `status_uncertain: true`, remove `ticket_url`. Never call it cancelled unless a page does.
+
+**Daily ticket check (since 1 January 2027).** Which events: every one that starts in the next 14 days, then the 10 other upcoming
+ones with the oldest check date. The check date is `tickets.checked`; an event without `tickets` uses `last_checked`. Open the
+event's `ticket_url` (or `source_url`), find the Antalya session and compare date, start time, price and status with the file.
+
+| What the page shows | What to write in the file |
+|---|---|
+| Nothing changed | `tickets.checked` and `last_checked` to today, for example `checked: "2027-01-02"` |
+| Another price | `price_from: 877` under `tickets`, the lowest price for this session, and the same price in `admission_note` and the article |
+| Sold out | `status: "sold_out"` under `tickets` |
+| Sales have opened | `status: "on_sale"` and the price; keep `sale_opens: "2026-12-29T10:30"` |
+| Another start time | the time first in `time_display: "20:30"`, and in `excerpt` and the article |
+| Another date | `start_date: "2027-03-13"` and `previous_start_date: "2027-01-29"`; keep the slug; start the article with `**New date: Saturday 13 March 2027.**` and say what the page listed before |
+| The word cancelled ("İptal", "Cancelled") | `cancelled: true`; delete `ticket_url` and the whole `tickets` block; the first word of `admission_note` is "Cancelled", then who says so and when; start the article with `**This show is cancelled.**` |
+| The Antalya session is gone and no page says why | `status_uncertain: true`; delete `ticket_url` and `tickets`; say in `admission_note` that the seller no longer lists the date. Never call it cancelled unless a page does |
+
+- `source_url` must point to the page that shows the change. Add what you read and the day to `verification_note`.
+- A surprise (cancelled, moved, gone) needs a second look: open the page again, then the venue's list or another seller.
+- A page that doesn't open is not a change. Leave the file and its check date as they are, and name the event in the report.
+- An uncertain event whose date is on sale again: remove `status_uncertain`, put `ticket_url` and `tickets` back.
+- When an event is cancelled, moved or gone, correct the other pages that mention it: `grep -rl "<slug>" content/`.
+- Finished examples in `content/events/`: `kirill-richter-2027-03-14-muratpasa.md` (cancelled), `mavi-gri-konseri-2027-01-29-muratpasa.md`
+  (moved), `boeing-boeing-2027-02-09-konyaalti.md` (uncertain), `barok-ruyasi-2027-01-28-muratpasa.md` (price and sales date).
+- `time_display` starts with the start time, because the search data reads it from there.
 
 **Every event gets its own photo (owner's rule, 30 December 2026).** Its page shows the poster upright above the ticket box and a
 wide picture across the top. A Biletinial event page has both in its source: the poster
@@ -250,12 +273,13 @@ photo_id: "editorial-photo-id"
 
 1. `git pull`, `npm ci`.
 2. Run `node scripts/thin-pages.js` and read `_data/thinPages.json`; read `docs/content-queue.md`; list existing slugs in each folder to avoid duplicates.
-3. Research each item (official sites, municipality, ticketing pages, GoTürkiye). Write files.
-4. Photos: §2.6. Then `python3 scripts/optimize-images.py`.
-5. Move used topics in `docs/content-queue.md` to *Done* with the date; add 5+ new ideas.
-6. `npm run validate` — must pass. Fix, never skip.
-7. One commit: `content: YYYY-MM-DD — N rewritten, N upgraded, M new`; push to `main` (one deploy).
-8. Report what was added, with links, and anything skipped and why.
+3. Check the ticket pages (§3, "Daily ticket check").
+4. Research each item (official sites, municipality, ticketing pages, GoTürkiye). Write files.
+5. Photos: §2.6. Then `python3 scripts/optimize-images.py`.
+6. Move used topics in `docs/content-queue.md` to *Done* with the date; add 5+ new ideas.
+7. `npm run validate` — must pass. Fix, never skip.
+8. One commit: `content: YYYY-MM-DD — N rewritten, N upgraded, M new`; push to `main` (one deploy).
+9. Report what was added, with links, what the ticket check changed, and anything skipped and why.
 
 ## Venue photos
 
