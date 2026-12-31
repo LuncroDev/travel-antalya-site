@@ -95,7 +95,7 @@ Cross the 2nd-century [Oluk Bridge](/things-to-do/oluk-bridge/) and the ministry
 
 ## 10. See the Oymapınar Dam and the Green Canyon
 
-Upstream of the waterfall, the river is held back by the **Oymapınar Dam**. Wikipedia describes a 185 m concrete arch dam, finished in 1984, about 12 km north of the falls, with a 540 MW power station. The metropolitan municipality's district page calls it an engineering marvel and says Green Canyon tours run from the dam. These are private boat and jeep tours with no official prices, so compare what's included before you book.
+Upstream of the waterfall, the river is held back by the **Oymapınar Dam**. Wikipedia describes a 185 m concrete arch dam, finished in 1984, about 12 km north of the falls, with a 540 MW power station. The metropolitan municipality's district page calls it an engineering marvel and says Green Canyon tours run from the dam. These are private boat and jeep tours with no official prices. Our [Green Canyon guide](/blog/green-canyon-boat-trip/) compares what five companies charge and include.
 
 For lunch by the water, [Panorama Lake](/restaurants/panorama-lake-manavgat/) in Değirmenli village serves smoked fish and grills; its own posts tag the Oymapınar Dam.
 

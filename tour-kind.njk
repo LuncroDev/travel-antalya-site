@@ -1,0 +1,47 @@
+---
+layout: base.njk
+pagination:
+  data: tours.kinds
+  size: 1
+  alias: tk
+permalink: "/tours/{{ tk.slug }}/index.html"
+eleventyExcludeFromCollections: true
+---
+{% from 'ui.njk' import icon, pic, pageHero, sectionHead, card %}
+{{ pageHero(editorialPhotos | photoById(tk.photo), '', tk.h1, tk.sub, [{label: 'Tours', href: '/tours/'}, {label: tk.label}]) }}
+<section class="tour-lead" aria-label="{{ tk.label }}"><div class="container">
+  <p class="tour-intro">{{ tk.lead }}</p>
+  <ul class="tour-list">
+    {% for c in tk.cards %}{% set ph = c.photo | tourPhoto(editorialPhotos, collections.thingsToDo) %}
+    <li class="tour-card" id="{{ c.id }}">
+      <div class="tour-photo">{% if ph %}{{ pic(ph.src, ph.alt or c.title, '(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 30vw', false, ph.width, ph.height) }}{% else %}<span class="card-blank">{{ icon(tk.icon) }}</span>{% endif %}</div>
+      <h2>{{ c.title }}</h2>
+      <p>{{ c.text }}{% if c.read %} <a href="/blog/{{ c.read }}/">Read the guide<span class="sr-only"> that goes with {{ c.title }}</span></a>{% endif %}</p>
+      <ul class="tour-facts">
+        <li>{{ icon('pin') }}<span>{{ c.where }}</span></li>
+        <li>{{ icon('clock') }}<span>{{ c.time }}</span></li>
+        <li{% if c.winter %} class="is-winter"{% endif %}>{{ icon('calendar') }}<span>{{ c.season }}</span></li>
+      </ul>
+      <ul class="tour-offers" aria-label="Companies: {{ c.title }}">{% for f in c.offers %}{% set co = tours.companies[f.by] %}
+        <li><a href="{{ f.url }}" target="_blank" rel="noopener"><span class="tour-who">{{ co.name }}{{ icon('external') }}<span class="sr-only"> (opens in a new tab)</span></span>{% if f.price %}<span class="tour-price">{{ f.price }}</span>{% endif %}</a>
+          <p>{% if f.note %}{{ f.note }}. {% endif %}<span class="tour-licence">{% if co.licence %}TÜRSAB {{ co.licence }}{% else %}{{ co.runs }}{% endif %}</span></p></li>{% endfor %}
+      </ul>
+    </li>{% endfor %}
+  </ul>
+  <p class="tour-note">Prices are per adult unless they say otherwise, as printed on each company’s own page on <time datetime="{{ tk.checked }}">{{ tk.checked | shortDay }}</time>. No price means the company gives it when you ask. We don’t sell tours and nobody paid to be here: <a href="/tours/#how-chosen">how we chose them</a>.</p>
+</div></section>
+<section class="section section-sand" aria-labelledby="ask-first"><div class="container">
+  <h2 id="ask-first">Ask before you book</h2>
+  <ul class="tour-tips">{% for t in tk.tips %}<li>{{ icon('check') }}<span>{{ t }}</span></li>{% endfor %}</ul>
+</div></section>
+<section class="section" aria-labelledby="kind-reading"><div class="container">
+  {{ sectionHead('Read first', 'Guides that help', '/blog/', 'All articles', 'kind-reading') }}
+  <div class="card-grid cols-3">
+    {% for slug in tk.read %}{% set post = collections.blog | postBySlug(slug) %}{% if post %}{% set ph = post.data | cardPhoto(editorialPhotos) %}
+    {{ card('/blog/' + slug + '/', ph, post.data.title, post.data.excerpt | shorten(110), post.data.category, '', '', '(max-width: 700px) 92vw, 32vw') }}{% endif %}{% endfor %}
+  </div>
+</div></section>
+<section class="section section-sand" aria-labelledby="other-kinds"><div class="container">
+  {{ sectionHead('Something else?', 'Other kinds of tour', '/tours/', 'All tours', 'other-kinds') }}
+  <ul class="tour-more">{% for k in tours.kinds %}{% if k.slug != tk.slug %}<li><a href="/tours/{{ k.slug }}/">{{ icon(k.icon) }}<span>{{ k.label }}</span></a></li>{% endif %}{% endfor %}</ul>
+</div></section>

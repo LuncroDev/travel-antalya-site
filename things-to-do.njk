@@ -74,6 +74,13 @@ eleventyExcludeFromCollections: true
   </div>
 </section>
 
+<section class="section section-sky" aria-labelledby="todo-tours">
+  <div class="container">
+    {{ sectionHead('Ready-made days out', 'Prefer to join a tour?', '/tours/', 'All tours', 'todo-tours', 'Pick what you feel like. We list who runs it, and what it costs.') }}
+    {% include 'tour-tiles.njk' %}
+  </div>
+</section>
+
 <section class="section section-sand" id="guide" aria-labelledby="guide-title">
   <div class="container">
     {{ sectionHead('The full guide', 'The best things to do in Antalya', '', '', 'guide-title', 'City, ruins, nature, beaches and day trips') }}

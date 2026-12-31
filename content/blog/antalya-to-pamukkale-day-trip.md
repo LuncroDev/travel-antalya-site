@@ -148,7 +148,7 @@ We couldn't open the Highways Directorate's distance tables today, so we can't g
 
 ### On an organised tour
 
-A tour takes the driving off your hands. We found no operator price we could check, so we don't quote one. Before you book, ask:
+A tour takes the driving off your hands. Licensed agencies list €39 to €79 per person, some without the site ticket; see [Pamukkale day tours](/tours/day-trips/#pamukkale) for names and prices checked on 31 December 2026. Before you book, ask:
 
 1. What time is pick-up, and from which area?
 2. How many hours do you get at the site?

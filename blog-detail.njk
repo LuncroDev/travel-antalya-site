@@ -57,6 +57,11 @@ ogType: "article"
       <div class="side-links">{% for p in weatherCluster.places %}<a href="{{ p[1] }}">{{ p[0] }} {{ icon('arrow-right') }}</a>{% endfor %}</div>
     </nav>
     {% endif %}
+    {% set ready = tours | toursForPost(post.data.slug) %}{% if ready.length %}
+    <nav class="side-card" style="position:static" aria-label="Ready-made tours">
+      <h2>Ready-made tours</h2>
+      <div class="side-links">{% for t in ready %}<a href="{{ t.href }}">{{ t.title }} {{ icon('arrow-right') }}</a>{% endfor %}<a href="/tours/">All tours {{ icon('arrow-right') }}</a></div>
+    </nav>{% endif %}
     <div class="side-card" style="position:static">
       <h2>Plan your trip</h2>
       <div class="side-links">

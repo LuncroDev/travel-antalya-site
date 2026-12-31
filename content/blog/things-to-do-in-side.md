@@ -98,7 +98,7 @@ In Kumköy, [Bistro 2000](/restaurants/bistro-2000-kumkoy/) prints its prices in
 
 - **[Aspendos](/things-to-do/aspendos-theatre/):** the Roman theatre you *can* go inside, about 44 km from Manavgat. [Aspendos and Side in one day](/blog/aspendos-and-side-in-one-day/) links the two.
 - **[Köprülü Canyon](/things-to-do/koprulu-canyon/):** a green river gorge with a Roman bridge. GoTürkiye calls the [rafting](/blog/koprulu-canyon-rafting/) moderate.
-- **Green Canyon:** the reservoir in the hills above Manavgat. GoTürkiye suggests a jeep safari. For lunch by the water, try [Panorama Lake](/restaurants/panorama-lake-manavgat/).
+- **Green Canyon:** the reservoir in the hills above Manavgat. GoTürkiye suggests a jeep safari; a [boat trip on the lake](/blog/green-canyon-boat-trip/) is the calmer way. For lunch by the water, try [Panorama Lake](/restaurants/panorama-lake-manavgat/).
 - **[Ormana](/things-to-do/ormana-village/):** a mountain village of stone-and-cedar "button houses", often paired with the underground lake at Altınbeşik.
 - **[Alanya](/blog/alanya-in-a-day/):** a Seljuk castle, a red tower and a cable car.
 

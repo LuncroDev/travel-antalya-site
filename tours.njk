@@ -1,0 +1,49 @@
+---
+layout: base.njk
+pageTitle: "Antalya Tours: Boat Trips, Rafting, Jeep & Day Trips"
+pageDescription: "Antalya tours sorted by what you feel like doing: boats, day trips, rafting, jeeps, diving, hiking, history and food, with the companies, prices and seasons."
+permalink: /tours/index.html
+ogImage: /images/editorial/tours-suluada-boats.jpg
+tours_checked: "2026-12-31"
+schema:
+  "@context": https://schema.org
+  "@type": BreadcrumbList
+  itemListElement:
+    - { "@type": ListItem, position: 1, name: Travel Antalya, item: "https://travel-antalya.com/" }
+    - { "@type": ListItem, position: 2, name: Tours, item: "https://travel-antalya.com/tours/" }
+---
+{% from 'ui.njk' import icon, pic, pageHero, sectionHead, card %}
+{{ pageHero(editorialPhotos | photoById('tours-suluada-boats'), 'Tours & activities', 'Antalya tours', 'Pick what you feel like doing', [{label: 'Tours'}]) }}
+<section class="tour-lead" aria-label="Kinds of tour"><div class="container">
+  <p class="tour-intro">{{ tours.tourCount }} tours from {{ tours.companyCount }} companies. Choose a kind, compare, then book with the company itself.</p>
+  {% include 'tour-tiles.njk' %}
+</div></section>
+{% if tours | isTourWinter %}
+<section class="section section-sand" aria-labelledby="winter-title"><div class="container">
+  {{ sectionHead('Here between November and March?', 'These run in winter', '', '', 'winter-title', 'At least one company gives winter days on its own page.') }}
+  <ul class="tour-winter">{% for w in tours.winter %}<li><a href="{{ w.href }}">{{ icon(w.icon) }}<span><strong>{{ w.title }}</strong><small>{{ w.season }}</small></span>{{ icon('arrow-right') }}</a></li>{% endfor %}</ul>
+</div></section>{% endif %}
+<section class="section" id="how-chosen" aria-labelledby="how-title"><div class="container">
+  <h2 id="how-title">How we chose the companies</h2>
+  <div class="hh-how">
+    <div><h3>They exist, and they run it</h3><p>We looked up every travel agency in the <a href="{{ tours.register }}" target="_blank" rel="noopener">public register of travel agencies</a> (TÜRSAB) and show its number. Boat owners and dive centres are not in that register. We list one only if its own site shows its own boat or centre and signs of the current season.</p></div>
+    <div><h3>The facts are theirs</h3><p>Prices, days and ages come from each company’s own page, read on <time datetime="{{ tours.checked }}">{{ tours.checked | shortDay }}</time>. If a page doesn’t say, we don’t guess. Prices change, so check before you pay.</p></div>
+    <div><h3>We don’t sell tours</h3><p>You book with the company. Nobody paid to be here, and we earn nothing from the links. We haven’t been on these tours, so the order is not a ranking.</p></div>
+  </div>
+</div></section>
+<section class="section section-sand" id="before-you-book" aria-labelledby="book-title"><div class="container">
+  <h2 id="book-title">Before you pay</h2>
+  <ul class="tour-tips">
+    <li>{{ icon('check') }}<span><strong>Ask for the TÜRSAB number.</strong> In Türkiye only a licensed travel agency may sell tours, and its website must show the number.</span></li>
+    <li>{{ icon('check') }}<span><strong>Ask what is not included.</strong> Site tickets, drinks, photos and the hotel transfer are the usual extras.</span></li>
+    <li>{{ icon('check') }}<span><strong>Ask what happens in bad weather.</strong> Get the answer in writing: a new date or your money back.</span></li>
+    <li>{{ icon('check') }}<span><strong>For rafting, riding or flying, ask for the activity permit.</strong> The governor’s office gives it for each activity.</span></li>
+  </ul>
+</div></section>
+<section class="section" aria-labelledby="tour-reading"><div class="container">
+  {{ sectionHead('Read first', 'Help me decide', '/blog/', 'All articles', 'tour-reading') }}
+  <div class="card-grid cols-3">
+    {% for slug in ['antalya-excursions', 'antalya-boat-trips', 'jeep-safari-antalya', 'green-canyon-boat-trip', 'suluada-boat-trip', 'winter-day-trips-from-antalya'] %}{% set post = collections.blog | postBySlug(slug) %}{% if post %}{% set ph = post.data | cardPhoto(editorialPhotos) %}
+    {{ card('/blog/' + slug + '/', ph, post.data.title, post.data.excerpt | shorten(120), post.data.category, '', '', '(max-width: 700px) 92vw, 32vw') }}{% endif %}{% endfor %}
+  </div>
+</div></section>

@@ -15,6 +15,7 @@ module.exports = {
       label: 'Explore', href: '/things-to-do/', icon: 'compass',
       groups: [
         { title: 'Things to do', href: '/things-to-do/', links: [
+          { label: 'Tours & activities', href: '/tours/' },
           { label: 'Kaleiçi Old Town', href: '/things-to-do/kaleici-old-town/' },
           { label: 'Aspendos Theatre', href: '/things-to-do/aspendos-theatre/' },
           { label: 'Perge Ancient City', href: '/things-to-do/perge-ancient-city/' },
@@ -46,7 +47,7 @@ module.exports = {
         ] }
       ],
       features: [
-        { photo: 'kaputas-beach', title: 'Turquoise coves worth the drive', href: '/blog/kaputas-beach-travel-antalya/' },
+        { photo: 'tours-suluada-boats', title: 'Pick a tour: boats, rafting, jeeps', href: '/tours/' },
         { photo: 'aspendos-theatre', title: 'A Roman stage that still sings', href: '/things-to-do/aspendos-theatre/' }
       ]
     },

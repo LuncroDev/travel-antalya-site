@@ -31,7 +31,7 @@ Pine, cypress and cedar cover the slopes. The ministry singles out a 400-hectare
 
 This is the main reason people come. The ministry describes the route like this. Beginners put in at the Roman [Oluk Bridge](/things-to-do/oluk-bridge/), where a calm pool about 100 m upstream lets new crews practise. The first canyon runs for about 3 km with class 2–3 water, and novices should get out before a concrete bridge about 10 km downstream. The second canyon is strictly off limits, because the river runs under rocks.
 
-**Who runs it.** Private companies run day trips, and some offer tents, pensions or bungalows, according to the Antalya culture and tourism directorate. Under the 2011 tourism sport regulation, a rafting operator needs a yearly permit from the governorate, guides licensed by the sports federation, and accident and liability insurance for staff and guests. Ask about all three before you book, and check whether hotel transfers are included.
+**Who runs it.** Private companies run day trips, and some offer tents, pensions or bungalows, according to the Antalya culture and tourism directorate. Under the 2011 tourism sport regulation, a rafting operator needs a permit from the governorate (valid for one to five years since a 2018 amendment), guides licensed by the sports federation, and accident and liability insurance for staff and guests. Ask about all three before you book, and check whether hotel transfers are included.
 
 **The season.** The directorate says rafting is possible for about eight months a year. No official source names the months, so check with operators, especially from November to March.
 

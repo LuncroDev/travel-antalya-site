@@ -4,6 +4,7 @@ const { healthSchema } = require('../lib/health');
 const { guideSchema, weatherSchema, hubSchema } = require('../lib/guides');
 const { placeSchema } = require('../lib/places');
 const { eventSchema } = require('../lib/event-list');
+const { tourSchema } = require('../lib/tours');
 const { eventPhoto, cardPhoto, isRemote, opt } = require('../lib/ui');
 const { statSync } = require('node:fs'), { join } = require('node:path');
 // Practical guide shown on this page (front matter `guide_page`, text in _data/guides.js).
@@ -75,12 +76,12 @@ module.exports = {
   // Language of the page ('en', 'de' or 'ru') and the English URL it translates.
   locale: localeOf,
   altKey: data => data.wm?.translationOf || data.wp?.data.translationOf || data.thing?.data.translationOf || data.hp?.translationOf || data.hl?.translationOf || data.tp?.translationOf || data.translationOf || publicUrl(data.page.url),
-  pageTitle: data => data.wm?.seo_title || data.ip?.seo_title || entity(data)?.data.seo_title || data.hp?.seo_title || data.hl?.seo_title || data.tp?.title || guide(data)?.seo_title || listingTitle(data) || entity(data)?.data.title || data.cat?.name && (CATEGORY[data.cat.name]?.[0] || `${data.cat.name} events in Antalya`) || data.pageTitle || 'Travel Antalya',
-  pageDescription: data => data.wm?.seo_description || data.ip?.seo_description || entity(data)?.data.seo_description || data.hp?.seo_description || data.hl?.seo_description || data.tp?.description || guide(data)?.seo_description || fuller(data, entity(data)?.data.excerpt) || data.cat?.name && (CATEGORY[data.cat.name]?.[1] || `${data.cat.name} in Antalya: upcoming dates with checked venues and ticket links, and past editions.`) || data.pageDescription || 'An independent guide to Antalya and its coast.',
+  pageTitle: data => data.wm?.seo_title || data.ip?.seo_title || entity(data)?.data.seo_title || data.hp?.seo_title || data.hl?.seo_title || data.tp?.title || data.tk?.seo_title || guide(data)?.seo_title || listingTitle(data) || entity(data)?.data.title || data.cat?.name && (CATEGORY[data.cat.name]?.[0] || `${data.cat.name} events in Antalya`) || data.pageTitle || 'Travel Antalya',
+  pageDescription: data => data.wm?.seo_description || data.ip?.seo_description || entity(data)?.data.seo_description || data.hp?.seo_description || data.hl?.seo_description || data.tp?.description || data.tk?.seo_description || guide(data)?.seo_description || fuller(data, entity(data)?.data.excerpt) || data.cat?.name && (CATEGORY[data.cat.name]?.[1] || `${data.cat.name} in Antalya: upcoming dates with checked venues and ticket links, and past editions.`) || data.pageDescription || 'An independent guide to Antalya and its coast.',
   pageUrl: data => publicUrl(data.page.url),
-  ogImage: data => absoluteUrl(((data.wm || data.ip) && `/images/editorial/${(data.wm || data.ip).photo}.jpg`) || entity(data)?.data.cover || sharePhoto(entity(data)?.data) || data.cat?.events?.[0]?.data.cover || ((data.hp || data.hl) && `/images/editorial/${(data.hp || data.hl).photo}.jpg`) || data.ogImage),
+  ogImage: data => absoluteUrl(((data.wm || data.ip) && `/images/editorial/${(data.wm || data.ip).photo}.jpg`) || entity(data)?.data.cover || sharePhoto(entity(data)?.data) || data.cat?.events?.[0]?.data.cover || ((data.hp || data.hl || data.tk) && `/images/editorial/${(data.hp || data.hl || data.tk).photo}.jpg`) || data.ogImage),
   // Last time the page's facts were checked; used for the sitemap's <lastmod>.
-  lastModified: data => { const item = entity(data)?.data; return item ? (isoDay(item.last_checked) || isoDay(item.date)) : (data.wm?.checked || data.ip?.checked || data.hp?.checked || data.hl?.checked || data.tp?.checked || guide(data)?.checked || (data.hub_faq && data[data.hub_faq].checked) || data.health_checked || ''); },
+  lastModified: data => { const item = entity(data)?.data; return item ? (isoDay(item.last_checked) || isoDay(item.date)) : (data.wm?.checked || data.ip?.checked || data.hp?.checked || data.hl?.checked || data.tp?.checked || data.tk?.checked || data.tours_checked || guide(data)?.checked || (data.hub_faq && data[data.hub_faq].checked) || data.health_checked || ''); },
   // Thin venue pages and finished one-off events stay out of Google (and get no ads)
   // until they are expanded; see scripts/thin-pages.js.
   noindex: data => {
@@ -100,6 +101,7 @@ module.exports = {
     if (data.hl) return healthSchema(absoluteUrl(publicUrl(data.page.url)), { ...data.hl, title: data.hl.seo_title, description: data.hl.seo_description });
     if (data.health_page) return healthSchema(absoluteUrl(publicUrl(data.page.url)), { ...data.health[data.health_page], title: data.pageTitle, description: data.pageDescription });
     if (data.tp) return hubSchema(absoluteUrl(publicUrl(data.page.url)), { name: data.tp.h1, description: data.tp.description, hub: data.tp, lang: data.tp.lang });
+    if (data.tk) return tourSchema(absoluteUrl(publicUrl(data.page.url)), data.tk);
     if (data.hub_faq) { const hub = data[data.hub_faq]; return hubSchema(absoluteUrl(publicUrl(data.page.url)), { name: data.hub_name || data.pageTitle, description: data.pageDescription, hub, items: (hub.clubs || []).map(c => [c.name, `/golf/${c.slug}/`]) }); }
     if (!item) return data.schema ? JSON.parse(JSON.stringify(data.schema)) : null;
     if (data.dg) return placeSchema(absoluteUrl(publicUrl(data.page.url)), item);

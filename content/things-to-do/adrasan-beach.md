@@ -34,7 +34,7 @@ The village itself sits a few kilometres inland. Its older name is **Çavuşköy
 
 Boats run **roughly from May to October**. In winter they stop because the sea is too rough. A standard day, as one operator describes it, leaves at about 10:00 and returns at 17:00–18:00, with four or five swimming stops and lunch and drinks included. Other boats keep their own times.
 
-We found no official price list, and the operators' pages we read show no prices. Ask three things before you pay: how many people the boat takes, whether lunch and drinks are included, and how long it stops at Suluada. July and August are the busiest months. Go in June or September if you can.
+We found no official price list. One captain lists 900 TL with lunch; most others give a price when you ask. Our [Suluada boat trip guide](/blog/suluada-boat-trip/) has the times, coves and rules, and our [boat trips page](/tours/boat-trips/#suluada) names three companies. Ask three things before you pay: how many people the boat takes, whether lunch and drinks are included, and how long it stops at Suluada. July and August are the busiest months. Go in June or September if you can.
 
 ## How to get there
 

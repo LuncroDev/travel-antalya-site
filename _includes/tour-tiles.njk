@@ -1,0 +1,10 @@
+{# The eight kinds of tour as square photo tiles (homepage, /tours/ and /things-to-do/). The name stands under the photo, never on it. #}
+<ul class="tour-tiles">
+  {% for k in tours.kinds %}{% if not tk or tk.slug != k.slug %}{% set ph = editorialPhotos | photoById(k.photo) %}
+  <li><a class="tour-tile" href="/tours/{{ k.slug }}/">
+    <span class="tour-tile-photo">{{ pic(ph.src, ph.alt, '(max-width: 700px) 46vw, 23vw', false, ph.width, ph.height) }}</span>
+    <strong>{{ k.label }}{{ icon('arrow-right') }}</strong>
+    <span class="tour-tile-line">{{ k.line }}</span>
+  </a></li>{% endif %}
+  {% endfor %}
+</ul>
