@@ -168,7 +168,7 @@ const kinds = [
     seo_description: 'Rafting in Köprülü Canyon, canyoning, ziplines, Göynük and Saklıkent gorge: which companies run the tours, prices, minimum ages and what is open in winter.',
     lead: 'The main season is April to October. In winter the river runs only when the weather allows.',
     cards: [
-      { id: 'koprulu-rafting', title: 'Rafting in Köprülü Canyon', photo: 'sight-koprulu-canyon-1', where: 'From hotels between Antalya and Alanya', time: '2.5 to 3 hours on the river', season: 'April to October; winter if the weather allows',
+      { id: 'koprulu-rafting', title: 'Rafting in Köprülü Canyon', photo: 'commons-koprulu-kanyon-national-park', where: 'From hotels between Antalya and Alanya', time: '2.5 to 3 hours on the river', season: 'April to October; winter if the weather allows',
         text: 'About 14 km of easy rapids and cold, clear water, with lunch by the river.', read: 'koprulu-canyon-rafting',
         offers: [
           o('raftingo', 'https://www.raftingo.com/', '800 TL', '1,100 TL with hotel transfer, 2027 price; from age 5'),
@@ -227,7 +227,7 @@ const kinds = [
           o('dopamin', 'https://dopamintravel.com.tr/turlar/quad-bike', 'about €40 per quad', 'From Antalya and Belek'),
           o('tursay', 'https://tursaytravel.com/side-quad-atv-safari-tour/', '€25 per driver', 'From Side, 2026 price; passenger €10'),
           o('minister', 'https://www.ministertours.com/en/alanya/quad-biking', '£20 per driver', 'From Alanya, 2026 price; passenger £5')] },
-      { id: 'buggy', title: 'Buggy by the river', photo: 'commons-koprulu-kanyon-national-park', where: 'Köprülü Canyon', time: 'About 50 minutes', season: 'Ask for winter dates',
+      { id: 'buggy', title: 'Buggy by the river', photo: 'sight-koprulu-canyon-1', where: 'Köprülü Canyon', time: 'About 50 minutes', season: 'Ask for winter dates',
         text: 'Drive a buggy beside the Köprüçay. You must be 18 to drive.', read: 'koprulu-canyon-rafting',
         offers: [
           o('raftingo', 'https://www.raftingo.com/buggy-safari-turlari', '1,000 TL', 'Shared buggy; no transfer'),
@@ -252,7 +252,7 @@ const kinds = [
     seo_description: 'Try your first dive in Kaş, Kalkan, Kemer or Side, dive the Kaş wrecks, or paddle over the sunken city at Kekova, with companies, prices and minimum ages.',
     lead: 'Kaş is the best base. One dive centre and one kayak company there work all year.',
     cards: [
-      { id: 'first-dive-kas', title: 'Your first dive in Kaş', photo: 'kas-harbour', where: 'From Kaş harbour', time: 'Half a day or a day', winter: true, season: 'All year with Dragoman; others April to November',
+      { id: 'first-dive-kas', title: 'Your first dive in Kaş', photo: 'tours-kas-bay', where: 'From Kaş harbour', time: 'Half a day or a day', winter: true, season: 'All year with Dragoman; others April to November',
         text: 'No certificate needed. One instructor stays with you, down to about 5 metres.', read: 'diving-in-kas',
         offers: [
           o('dragoman', 'https://dragoman-turkey.com/diving/try-dive/', '€50', 'One guest, one instructor'),
@@ -266,7 +266,7 @@ const kinds = [
           o('subaqua', 'https://www.subaquadive.com/en/prices/', '€40', 'One dive with equipment'),
           o('kas-diving', 'https://www.kas-diving.com/en/divepackages/', '€53', 'One dive with equipment, 2027 price'),
           o('naturablue', 'https://www.naturablue.com/en/aboutus', '', 'Boats leave at 10:00 and 15:00')] },
-      { id: 'kayak-kekova', title: 'Kayak over the sunken city', photo: 'simena-castle-kekova-view-2021', where: 'From Üçağız, with transfer from Kaş', time: '5 to 7 hours', winter: true, season: 'All year with Sea Kayak Türkiye',
+      { id: 'kayak-kekova', title: 'Kayak over the sunken city', photo: 'tours-kekova-kalekoy', where: 'From Üçağız, with transfer from Kaş', time: '5 to 7 hours', winter: true, season: 'All year with Sea Kayak Türkiye',
         text: 'About 8 km of calm paddling past sunken walls and Kaleköy castle. Beginners are welcome.', read: 'kekova-boat-trips',
         offers: [
           o('go-lycia', 'https://www.seakayakturkiye.com/', '€40', 'Transfer from Kaş €10 extra'),
@@ -298,7 +298,7 @@ const kinds = [
     seo_description: 'Guided day hikes on the Lycian Way, the Tahtalı cable car with hotel pick-up and tandem paragliding above Tekirova: companies, prices and seasons.',
     lead: 'Spring, autumn and mild winter days are best for walking. Flights and the cable car depend on the wind.',
     cards: [
-      { id: 'lycian-way-phaselis', title: 'Lycian Way to Phaselis', photo: 'phaselis-coast', where: 'From Antalya', time: 'About 4 hours on foot', winter: true, season: 'All year',
+      { id: 'lycian-way-phaselis', title: 'Lycian Way to Phaselis', photo: 'phaselis-harbour', where: 'From Antalya', time: 'About 4 hours on foot', winter: true, season: 'All year',
         text: 'A coast path through pine woods to the ruins of Phaselis, with a licensed guide.', read: 'lycian-way-near-antalya',
         offers: [o('likya-nature', 'https://www.likyanaturetravel.com/en/antalya-tours/daily-hiking-tour-throughout-the-year.html', '', '11 km; transfer included')] },
       { id: 'cable-car', title: 'Tahtalı cable car with pick-up', photo: 'commons-cable-car-antalya', where: 'From Antalya, Belek or Kemer', time: '4 to 5 hours', season: 'Ask on the day: it stops in strong wind',
@@ -312,7 +312,7 @@ const kinds = [
         offers: [
           o('dragoman', 'https://dragoman-turkey.com/outdoor-activities/ufakdere-to-kas-hike/', '€55', 'From 4 people'),
           o('xanthos', 'https://www.xanthostravel.com/en/tur/trekking', '€50', 'Guide, lunch and transfer included')] },
-      { id: 'cedar-forest', title: 'Cedar forest above Kaş', photo: 'area-elmali-1', where: 'From Kaş', time: 'About 13 km', season: 'Ask for dates: snow is possible in winter',
+      { id: 'cedar-forest', title: 'Cedar forest above Kaş', photo: '', where: 'From Kaş', time: 'About 13 km', season: 'Ask for dates: snow is possible in winter',
         text: 'A cool day at 1,850 metres among old cedars. A good escape from August.', read: 'elmali-and-bey-mountains-day-trip',
         offers: [o('dragoman', 'https://dragoman-turkey.com/outdoor-activities/kuruova-susuz-dag-ucoluk-plateau-hike/', '€65', 'From 4 people')] },
       { id: 'alanya-taurus', title: 'Taurus hike from Alanya', photo: 'alanya-castle', where: 'From Alanya hotels', time: '8 to 15 km', season: 'Sundays; ask for dates',
