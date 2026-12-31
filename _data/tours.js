@@ -408,7 +408,7 @@ const places = {
 module.exports = {
   checked, places, companies, kinds,
   register: 'https://online.tursab.org.tr/publicpages/embedded/agencysearch/en/',
-  companyCount: used.size,
+  companyCount: new Set([...used].map(id => companies[id].licence || id)).size, // two names under one licence are one company
   tourCount: kinds.reduce((n, k) => n + k.cards.length, 0),
   winter: kinds.flatMap(k => k.cards.filter(c => c.winter).map(c => ({ title: c.title, season: c.season, icon: k.icon, href: `/tours/${k.slug}/#${c.id}` })))
 };

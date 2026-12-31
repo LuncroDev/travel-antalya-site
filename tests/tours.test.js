@@ -37,7 +37,7 @@ test('every company is a registered agency or runs its own boat, centre or site,
     if (o.price) assert.match(o.price, /\d/, o.url);
   }
   for (const [id, co] of Object.entries(tours.companies)) { assert.ok(used.has(id), id + ' is not used'); assert.ok(Number.isInteger(co.licence) !== Boolean(co.runs), id); }
-  assert.equal(tours.companyCount, used.size); assert.equal(tours.tourCount, cards.length);
+  assert.equal(tours.companyCount, new Set([...used].map(id => tours.companies[id].licence || id)).size); assert.equal(tours.tourCount, cards.length);
 });
 test('nothing on the tours pages ranks or praises a company', () => {
   assert.doesNotMatch(JSON.stringify(tours.kinds), /most popular|best[- ]?(?:seller|company|rated)|top[- ]rated|\d(?:\.\d)? stars|we recommend|number one|guaranteed/i);
