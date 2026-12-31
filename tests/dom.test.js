@@ -41,7 +41,7 @@ test('category pages still filter by status',async()=>{
 });
 test('event search data only for checked dates still to come',()=>{
  const {eventSchema}=require('../lib/event-list'),{todayInAntalya}=require('../js/events');
- for(const e of events){const s=eventSchema(e,'https://travel-antalya.com/events/x/',null),ok=['current','upcoming'].includes(eventStatus(e));assert.equal(Boolean(s),ok,e.title);if(s){assert.match(s.startDate,/^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}:00\+03:00)?$/);assert.ok((s.endDate||s.startDate).slice(0,10)>=todayInAntalya());assert.ok(s.location.name);}}
+ for(const e of events){const s=eventSchema(e,'https://travel-antalya.com/events/x/',null),ok=['current','upcoming'].includes(eventStatus(e))||(e.cancelled===true&&(e.end_date||e.start_date)>=todayInAntalya());assert.equal(Boolean(s),ok,e.title);if(s){assert.match(s.startDate,/^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}:00\+03:00)?$/);assert.ok((s.endDate||s.startDate).slice(0,10)>=todayInAntalya());assert.ok(s.location.name);}}
 });
 test('mobile menu opens, closes repeatedly and escapes accessibly',()=>{
  const dom=new JSDOM(fs.readFileSync('_site/index.html','utf8'),{url:'https://travel-antalya.com/',runScripts:'outside-only'}),w=dom.window,d=w.document;

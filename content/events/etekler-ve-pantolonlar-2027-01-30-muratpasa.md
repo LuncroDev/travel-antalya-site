@@ -12,11 +12,24 @@ source_url: "https://biletinial.com/en-tr/theatre/etekler-ve-pantolonlar"
 source_urls: ["https://biletinial.com/en-tr/theatre/etekler-ve-pantolonlar","https://biletinial.com/tr-tr/mekan/antalya-turkan-soray-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/en-tr/theatre/etekler-ve-pantolonlar"
-last_checked: "2026-12-10"
+last_checked: "2026-12-31"
 excerpt: "Etekler ve Pantolonlar, a Turkish comedy with Nurseli İdiz and Nergis Kumbasar, plays Türkan Şoray, Antalya, on Saturday 30 January 2027 at 20:00. 12+."
 tagline: "Two old school friends, one unfaithful husband and a plan for revenge, in an 80-minute Turkish comedy with a cast of five women."
-admission_note: "On 10 December 2026 Biletinial's event page showed three prices for Antalya: 1.680 ₺, 1.960 ₺ (first category) and 2.240 ₺ (protocol). The venue's own list showed ₺1500, probably before fees. Age limit 12+, running time 80 minutes. ID is checked for age limits and discounted tickets. The page says there are no refunds for BAM Yapım events; cancellations through Biletinial need at least 48 hours' notice."
-verification_note: "Biletinial's event page lists twenty sessions from 10 December 2026 to 28 February 2027. The Antalya line reads Saturday, 30 January 2027, 20:00, Antalya Türkan Şoray Kültür Merkezi, organiser BAM Yapım, and the venue page also shows '30 Ocak 2027'. 30 January 2027 is a Saturday. Credits on the page: written by Mine Artu, directed by Serkan Budak, with Nergis Kumbasar, Nazlı Kar, Melda Gür, Nurseli İdiz and Kimya Gökçe Aytaç; produced by Ali Temiz and Batuhan Mümünoğlu. Checked 10 December 2026."
+admission_note: "On 31 December 2026 Biletinial's event page priced the Antalya show from 1.500 ₺, with category 1 at 1.750 ₺. Age limit 12+, running time 80 minutes. ID is checked for age limits and discounted tickets. Cancellations through Biletinial need at least 48 hours' notice."
+verification_note: "Biletinial's event page lists twenty sessions from 10 December 2026 to 28 February 2027. The Antalya line reads Saturday, 30 January 2027, 20:00, Antalya Türkan Şoray Kültür Merkezi, organiser BAM Yapım, and the venue page also shows '30 Ocak 2027'. 30 January 2027 is a Saturday. Credits on the page: written by Mine Artu, directed by Serkan Budak, with Nergis Kumbasar, Nazlı Kar, Melda Gür, Nurseli İdiz and Kimya Gökçe Aytaç; produced by Ali Temiz and Batuhan Mümünoğlu. Checked 10 December 2026. Read again on 31 December 2026: the Antalya session now names Tiyatro Yeditepe as organiser."
+running_time: 80
+organizer: "Tiyatro Yeditepe"
+performers:
+  - "Melda Gür"
+  - "Nurseli İdiz"
+  - "Kimya Gökçe Aytaç"
+  - "Nergis Kumbasar"
+  - "Nazlı Kar"
+tickets:
+  status: "on_sale"
+  price_from: 1500
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-etekler-ve-pantolonlar-2027-01-30-muratpasa-bn-1.png"
     alt: "Etekler ve Pantolonlar poster: three women side by side, in trousers, a long dress and a black dress"
@@ -43,7 +56,7 @@ photo_source: "https://muratpasa-bld.gov.tr/haber/4876/muratpasa-ya-mimarlik-odu
 
 Nurcan turns up at the door of Aysel, a friend from school, and asks for help getting back at her cheating husband. Aysel says yes. But the more they plot, the more she starts to look hard at her own marriage. Both women end up asking how much of their lives was chosen by them, and how much by their families and the people around them.
 
-It's billed as a comedy, and it runs 80 minutes with no interval listed. The play is by Mine Artu and directed by Serkan Budak, and BAM Yapım is taking it round Türkiye this winter. The night before, it's in Aydın; the night after, in Burdur.
+It's billed as a comedy, and it runs 80 minutes with no interval listed. The play is by Mine Artu and directed by Serkan Budak. BAM Yapım runs most of the tour; Tiyatro Yeditepe organises the Antalya night. The night before, it's in Aydın; the night after, in Burdur.
 
 ## Is it worth it without Turkish?
 
@@ -51,10 +64,10 @@ Only if you follow some Turkish. The comedy comes from dialogue between friends,
 
 ## Tickets and rules
 
-Tickets start at **1,680 TL**, with first-category seats at 1,960 TL and protocol seats at 2,240 TL.
+On 31 December 2026 tickets started at **1,500 TL**, with first-category seats at 1,750 TL.
 
 - Age limit 12+, and ID may be checked.
-- BAM Yapım events can't be refunded.
+- Ask about refunds before you buy.
 - Tickets are valid only for the date and time printed on them.
 
 ## Venue and the same weekend

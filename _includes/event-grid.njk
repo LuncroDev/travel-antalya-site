@@ -5,7 +5,7 @@
     <div class="search-pill">{{ icon('search') }}<label class="sr-only" for="ev-q">Search events</label><input id="ev-q" type="search" name="query" placeholder="Event, venue or category" autocomplete="off"></div>
     <div class="filter-row">
       {% if showCategory %}<label for="ev-cat">Category</label><select id="ev-cat" name="category" class="select-pill"><option value="">All categories</option>{% for cat in collections.eventCategories %}<option value="{{ cat.name | escape }}">{{ cat.name }}</option>{% endfor %}</select>{% endif %}
-      <label for="ev-period">Show</label><select id="ev-period" name="period" class="select-pill"><option value="active">On now &amp; upcoming</option><option value="current">On now</option><option value="upcoming">Upcoming</option><option value="uncertain">Status uncertain</option><option value="awaiting">Awaiting verified dates</option><option value="archive">Past editions</option><option value="all">All listings</option></select>
+      <label for="ev-period">Show</label><select id="ev-period" name="period" class="select-pill"><option value="active">On now &amp; upcoming</option><option value="current">On now</option><option value="upcoming">Upcoming</option><option value="uncertain">Status uncertain</option><option value="cancelled">Cancelled</option><option value="awaiting">Awaiting verified dates</option><option value="archive">Past editions</option><option value="all">All listings</option></select>
       <label for="ev-from">From</label><input id="ev-from" type="date" name="from">
       <label for="ev-to">Until</label><input id="ev-to" type="date" name="to">
       <button type="reset" class="btn btn-sm btn-outline">Reset filters</button>

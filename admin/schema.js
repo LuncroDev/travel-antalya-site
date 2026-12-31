@@ -102,6 +102,8 @@
         { name: 'ticket_url', label: 'Ticket link', type: 'url' },
         { name: 'source_url', label: 'Source page', type: 'url' },
         { name: 'source_name', label: 'Source name', type: 'text', hint: 'e.g. Biletix' },
+        { name: 'organizer', label: 'Organiser', type: 'text', hint: 'As the ticket page names it. Leave empty when it names none.' },
+        { name: 'cancelled', label: 'Cancelled', type: 'bool' },
         { name: 'admission_note', label: 'Entry conditions', type: 'textarea' },
         { name: 'excerpt', label: 'Short description', type: 'textarea', max: 160 },
         { name: 'last_checked', label: 'Checked on', type: 'date' },

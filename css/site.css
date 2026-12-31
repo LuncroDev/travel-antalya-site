@@ -390,6 +390,8 @@ img.ev-photo { object-position: var(--focus, 50% 35%); }
 .side-card dl { margin: 0; display: grid; gap: 12px; }
 .side-card dt { font-size: .85rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
 .side-card dd { margin: 2px 0 0; font-size: 1.125rem; font-weight: 500; color: var(--blue-deep); }
+.side-card dl.ev-more { padding-top: 14px; border-top: 1px solid var(--line); }
+.ev-more dd small { display: block; font-size: .95rem; font-weight: 400; color: var(--muted); line-height: 1.4; }
 .side-card .small, .source-note { font-size: .95rem; color: var(--muted); line-height: 1.5; margin: 0; }
 .side-links { display: grid; gap: 4px; }
 .side-links a { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); text-decoration: none; font-weight: 500; }
@@ -418,6 +420,7 @@ img.ev-photo { object-position: var(--focus, 50% 35%); }
   .ev-side .side-card { display: contents; }
   .ev-side .side-card > *, .ev-page.no-poster .ev-side .side-card > * { grid-column: 1 / -1; margin: 0; }
   .ev-side .side-card > .ev-when, .ev-side .side-card > dl { grid-column: 2; }
+  .ev-side .side-card > dl.ev-more { grid-column: 1 / -1; }
   .ev-poster { grid-column: 1; grid-row: 1 / span 2; align-self: start; margin: 0; border-radius: 14px; box-shadow: none; }
   .ev-when { gap: 10px; }
   .ev-when .date-badge { display: none; }

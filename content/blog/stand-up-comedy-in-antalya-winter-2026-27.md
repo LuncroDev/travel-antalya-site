@@ -40,9 +40,9 @@ All times are Antalya time. Prices are the lowest price the seller showed on 30 
 | Fri 25 Dec 2026 | [Doğru Kaynana Nasıl Seçilir?](/events/dogru-kaynana-nasil-secilir-2026-12-25-muratpasa/) | Türkan Şoray, Muratpaşa | 20:15 | 335 TL | Biletinial |
 | Sat 16 Jan 2027 | [Hayrettin ile Kaos Night](/events/hayrettin-ile-kaos-night-2027-01-16-muratpasa/) | AKM Aspendos, Muratpaşa | 20:30 | 1,425 TL | Biletix |
 | Sun 17 Jan 2027 | [Bengi Apak – Büyülü Değil](/events/bengi-apak-buyulu-degil-2027-01-17-muratpasa/) | Türkan Şoray, Muratpaşa | 20:00 | 548 TL (pre-sale) | Biletinial |
-| Fri 22 Jan 2027 | [Özgür Turhan – Yepyenisi](/events/ozgur-turhan-yepyenisi-2027-01-22-muratpasa/) | Türkan Şoray, Muratpaşa | 20:00 | 1,120 TL | Biletinial |
+| Fri 22 Jan 2027 | [Özgür Turhan – Yepyenisi](/events/ozgur-turhan-yepyenisi-2027-01-22-muratpasa/) | Türkan Şoray, Muratpaşa | 20:30 | 1,120 TL | Biletinial |
 | Wed 27 Jan 2027 | [Ali Congun – Adliye Çayı](/events/ali-congun-adliye-cayi-2027-01-27-muratpasa/) | Türkan Şoray, Muratpaşa | 20:30 | 1,344 TL (category 2) | Biletinial |
-| Fri 29 Jan 2027 | [Sergen Deveci – Ketenpere / Olan](/events/sergen-deveci-ketenpere-olan-2027-01-29-konyaalti/) | Nazım Hikmet, Tarık Akan Salonu | 21:00 | 750 TL | Biletinial |
+| Fri 29 Jan 2027 | [Sergen Deveci – Ketenpere / Olan](/events/sergen-deveci-ketenpere-olan-2027-01-29-konyaalti/) | Nazım Hikmet, Tarık Akan Salonu | 21:00 | 500 TL | Biletinial |
 | Sun 28 Feb 2027 | [Baturay Özdemir – MASKARA](/events/baturay-ozdemir-maskara-2027-02-28-muratpasa/) (18+) | AKM Aspendos, Muratpaşa | 21:00 | 1,250 TL | Biletix |
 
 Biletix prints the weekday, day, month and year on its venue pages. Biletinial prints the year in the month heading above each session ("Aralık 2026", "Ocak 2027") on its event pages. For new dates, check our [comedy listings](/events/category/comedy/).
@@ -78,13 +78,13 @@ January has four nights, all in the second half of the month:
 - **Bengi Apak, 17 January.** The final season of her one-woman show *Büyülü Değil* ("Not Magical"), 70 minutes, 16+, organised by Sud Yapım. Seats were on pre-sale at 548–877 TL.
 - **Özgür Turhan, 22 January.** A second Antalya date for *Yepyenisi*, this time at Türkan Şoray, same prices as in December. (We first listed it as 21 January; on 2 December 2026 Biletinial's event page showed Friday 22 January for Antalya, with 21 January in Burdur.)
 - **Ali Congun, 27 January.** *Adliye Çayı* runs 75 minutes in one act, 16+. Category 2 is 1,344 TL, category 1 is 1,568 TL and protocol seats 1,848 TL. The venue list says "from ₺1000".
-- **Sergen Deveci, 29 January.** *Ketenpere / Olan*, 75 minutes, 18+, organised by Tight Five, from 750 TL. Biletinial was running a "2 Biletin 1'i Bedava" offer (one of two tickets free).
+- **Sergen Deveci, 29 January.** *Ketenpere / Olan*, 75 minutes, 18+, organised by Tight Five, from 500 TL on 31 December. Biletinial was running a "2 Biletin 1'i Bedava" offer (one of two tickets free).
 
 The rest of the month is in [Antalya in January 2027](/blog/antalya-in-january-2027-whats-on/).
 
 ## February and March: nothing dated yet
 
-On 30 November we found no stand-up dated in February or March 2027. Biletix's Türkan Şoray page lists plays for those months, including *Kocamın Karısı*, *Olağanüstü Bir Gece*, *Cambazın Cenazesi*, *Soytarılar* and *Boşanma Teklifi*, and its AKM page has Kirill Richter on 14 March. Tours announce late, so this will change. Our [February and March 2027 guide](/blog/antalya-february-march-2027-whats-on/) covers the theatre.
+On 30 November we found no stand-up dated in February or March 2027. Biletix's Türkan Şoray page lists plays for those months, including *Kocamın Karısı*, *Olağanüstü Bir Gece*, *Cambazın Cenazesi*, and *Soytarılar*. Tours announce late, so this will change. Our [February and March 2027 guide](/blog/antalya-february-march-2027-whats-on/) covers the theatre.
 
 ## The three halls that host stand-up
 

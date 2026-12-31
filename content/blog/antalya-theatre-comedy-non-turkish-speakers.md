@@ -57,7 +57,7 @@ Antalya Devlet Opera ve Balesi is a Ministry of Culture and Tourism company. It 
 | Tue 12, Thu 14, Sat 16 Jan, 20:00 | [*The Nutcracker*](/events/findikkiran-the-nutcracker-2027-01-12-muratpasa/) (Fındıkkıran) | Ballet | Ages 7+, ₺125.01 to ₺400.01 |
 | Tue 19 Jan, 20:00 | *Nefes* | Staged concert of Anatolian folk songs with poetry and dance | Ages 7+ |
 | Sat 23 and Tue 26 Jan, 20:00 | *Kanlı Nigar* | Musical | Ages 7+; sales open 24 and 27 Dec at 10:30 |
-| Thu 28 Jan, 20:00 | [*Barok Rüyası*](/events/barok-ruyasi-2027-01-28-muratpasa/) ("A Baroque Dream") | Bach, Handel, Purcell, Rameau, Lully and Vivaldi | Ages 7+; sales open 29 Dec at 10:30 |
+| Thu 28 Jan, 20:00 | [*Barok Rüyası*](/events/barok-ruyasi-2027-01-28-muratpasa/) ("A Baroque Dream") | Bach, Handel, Purcell, Rameau, Lully and Vivaldi | Ages 7+; from 125 ₺ |
 | Sat 30 Jan, 20:00 | [*Yunus Emre Oratoryosu*](/events/yunus-emre-oratoryosu-2027-01-30-muratpasa/) | Oratorio for choir, soloists and orchestra, sung in Turkish | Ages 7+; sales open 31 Dec at 10:30 |
 
 The pick for visitors is **The Nutcracker**: Tchaikovsky's ballet, three evenings, and nothing to translate. *Carmina Burana* on Christmas Eve is the other easy choice.

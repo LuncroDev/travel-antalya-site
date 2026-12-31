@@ -1,7 +1,7 @@
 {# One event as a card (photo) or as a line in a list. Both carry the data the filters need. #}
 {% from 'ui.njk' import icon %}{% from 'event-cover.njk' import eventMedia %}
 {% macro eventAttrs(d) -%}
-data-event data-title="{{ d.title | escape }}" data-venue="{{ d.venue | escape }}" data-category="{{ d.category | escape }}" data-start="{{ d.start_date | eventDate }}" data-end="{{ d.end_date | eventDate }}" data-verified="{{ d.date_verified }}" data-uncertain="{{ d.status_uncertain }}" data-status="{{ d | eventStatus }}"
+data-event data-title="{{ d.title | escape }}" data-venue="{{ d.venue | escape }}" data-category="{{ d.category | escape }}" data-start="{{ d.start_date | eventDate }}" data-end="{{ d.end_date | eventDate }}" data-verified="{{ d.date_verified }}" data-uncertain="{{ d.status_uncertain }}" data-cancelled="{{ d.cancelled }}" data-status="{{ d | eventStatus }}"
 {%- endmacro %}
 {% macro eventCard(e, photos) -%}
 {% set d = e.data %}{% set href = '/events/' + (d.slug or (d.title | slugify)) + '/' %}{% set note = d | cardNote %}{% set time = d | cardTime %}

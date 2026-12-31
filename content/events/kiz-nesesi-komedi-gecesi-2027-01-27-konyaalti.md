@@ -12,11 +12,19 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/kiz-nesesi-komedi-gecesi?cinem
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/kiz-nesesi-komedi-gecesi?cinemaBranchId=17215","https://biletinial.com/mekan/konyaalti-nazim-hikmet-km-yeditepe","https://biletinial.com/tr-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/kiz-nesesi-komedi-gecesi?cinemaBranchId=17215"
-last_checked: "2026-12-21"
+last_checked: "2026-12-31"
 excerpt: "An all-women comedy night with stand-up, darbuka, music and dance, hosted by Merve Polat in Konyaaltı on Wednesday 27 January 2027 at 20:00. Ages 18+."
 tagline: "Stand-up, darbuka drumming, chat, music and dance from an all-female line-up led by host Merve Polat. Only women on stage; anyone can buy a seat."
 admission_note: "On 21 December 2026 Biletinial's event page priced the show from 548 ₺, with 2nd category at 1.096 ₺ and 1st category at 1.425 ₺; the Nazım Hikmet venue list (a stored copy dated 20 December 2026) showed ₺500. Age limit 18+. The details box gives a running time of 120 minutes, while the description speaks of a three-hour night. Organiser: Turuncu Sanat Ankara. No performer other than host Merve Polat is named. Tickets not used on the printed date and time are void and can't be refunded or changed; for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start. The organiser may change seats, ID may be checked for the age limit and for discounted tickets, and Biletinial takes no responsibility for admitting latecomers. In Turkish."
 verification_note: "Biletinial's event page, opened on 21 December 2026 (no stored-copy date shown), has the month heading 'Ocak 2027', the tile 'OCA 27', 'Antalya Çarşamba 2027 · 20:00' at 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi', 'Organizasyon: Turuncu Sanat Ankara', 'Başlangıç Fiyatı 548 ₺', '2. Kategori 1.096 ₺', '1. Kategori 1.425 ₺' and the summary 'Antalya'da 1 seans · 27 Ocak – 27 Ocak', with no sold-out, cancelled, postponed or 'Bu Etkinlik Gerçekleşti' label. Etkinlik Türü 'Stand up, Gösteri', Süre '120 dakika', Yaş Sınırı '18+'. 27 January 2027 is a Wednesday, matching 'Çarşamba'. Biletinial's two Nazım Hikmet venue lists (stored copies dated 20 December 2026) show 'Kız Neşesi Komedi Gecesi', '27 Ocak 2027', ₺500. Checked 21 December 2026."
+organizer: "Turuncu Sanat Ankara"
+performers:
+  - "Merve Polat"
+tickets:
+  status: "on_sale"
+  price_from: 548
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-kiz-nesesi-komedi-gecesi-2027-01-27-konyaalti-bn-1.png"
     alt: "Kız Neşesi poster: a laughing group of women in sunglasses, one with a tambourine"

@@ -12,11 +12,21 @@ source_url: "https://biletinial.com/tr-tr/muzik/renkler-ve-yansimalar-aslihan-an
 source_urls: ["https://biletinial.com/tr-tr/muzik/renkler-ve-yansimalar-aslihan-and-say-can-ozhan-ve-muge-hendekli?cinemaBranchId=13605","https://biletinial.com/tr-tr/mekan/re-kultursanat","https://biletinial.com/en-tr/venue/re-kultursanat","https://biletinial.com/tr-tr/muzik/ii-uluslararasi-antalya-oda-muzigi-festivali-kombine"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/muzik/renkler-ve-yansimalar-aslihan-and-say-can-ozhan-ve-muge-hendekli?cinemaBranchId=13605"
-last_checked: "2026-11-22"
+last_checked: "2026-12-31"
 excerpt: "Flute, violin and piano: Aslıhan And Say, Can Özhan and Müge Hendekli play Doppler, Ibert, Kreisler and Martinů at Re22 in Kaleiçi, 18 January 2027, 20:00."
 tagline: "A flute, violin and piano evening in a small Kaleiçi concert hall, part of the second Antalya Chamber Music Festival."
 admission_note: "On 22 November 2026 Biletinial's event page showed a starting price of ₺1,232, while its venue listing showed ₺1,100 for the same concert; the full price bands did not load. Age limit 8+. Biletinial's rules: unused tickets can't be refunded or changed, changes are at the organiser's discretion, ID is checked for age-limited and discounted tickets, and late arrivals are not guaranteed entry."
 verification_note: "Biletinial's event page shows one Antalya session: month heading 'Ocak 2027', session line 'Antalya Pazartesi 2027 · 20:00', '18 Ocak – 18 Ocak'. 18 January 2027 is a Monday. The Re22 venue listing on Biletinial also shows '18 Ocak 2027'. The event page names the performers, the composers (no individual works), the 8+ age limit and the organiser, Re22 Kültür Sanat. No cancellation or sold-out notice was shown. Checked 22 November 2026."
+organizer: "Re22 Kültür Sanat"
+performers:
+  - "Aslıhan And Say"
+  - "Can Özhan"
+  - "Müge Hendekli"
+tickets:
+  status: "on_sale"
+  price_from: 1232
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-renkler-ve-yansimalar-2027-01-18-muratpasa-r01.jpg"
     alt: "Festival poster for Renkler ve Yansımalar on 18 January 2027 at Re22, listing composers and performers beside a flautist playing with her eyes closed."

@@ -161,6 +161,29 @@ Body 300–500 words: *The food*, *The setting*, *When to go*, *Booking*.
 `source_name`, `verification_note`). Categories: Concerts, Theatre, Comedy, Festivals, Family,
 Sports, Culture, Nightlife, Conferences, Ballet & music. Body 200–350 words.
 
+Every event still to come also needs these keys. The ticket box prints them and Google's event data repeats them, so copy them from
+the event's own ticket or organiser page and never guess. `tests/event-schema.test.js` fails when `organizer` or `performers` is
+missing, or `tickets` where there is a `ticket_url`.
+```yaml
+running_time: 70                  # minutes, only when the page prints it
+organizer: "Angora Tiyatro"       # the "Organizasyon" line; "" when the page names none. Never the ticket seller
+organizer_url: "https://..."      # optional, the organiser's own site
+performers:                       # who is on stage, not the director or writer; [] for sport, fairs, or when nobody is named
+  - "Adem Güngör"
+  - { name: "Prime Orchestra", type: "MusicGroup" }   # MusicGroup | DanceGroup | TheaterGroup | PerformingGroup
+tickets:
+  status: "on_sale"               # on_sale | sold_out | not_yet_on_sale | none (no tickets published)
+  price_from: 750                 # lowest price on the page as a number, 0 for free; leave out when unknown
+  currency: "TRY"                 # TRY | EUR | USD | GBP
+  sale_opens: "2026-12-31T10:30"  # only when the page prints when sales open, Antalya time
+  checked: "YYYY-MM-DD"           # the day you read the page
+```
+- `time_display` starts with the start time (`"20:30"`), because the search data reads it from there.
+- When you open an event again, update `tickets` and its `checked` date, and the price in `admission_note` and the article.
+- **Moved to another day:** change `start_date`, put the old one in `previous_start_date`, keep the slug, and say so in the first line.
+- **Cancelled:** add `cancelled: true`, remove `ticket_url` and `tickets`, and say who says so in `admission_note`. The page stays, marked "Cancelled".
+- **Gone from the ticket page without a word:** `status_uncertain: true`, remove `ticket_url`. Never call it cancelled unless a page does.
+
 **Every event gets its own photo (owner's rule, 30 December 2026).** Its page shows the poster upright above the ticket box and a
 wide picture across the top. A Biletinial event page has both in its source: the poster
 (`https://b6s54eznn8xq.merlincdn.net/Uploads/Films/….jpg`, 600 × 800) and the wide picture in `og:image`

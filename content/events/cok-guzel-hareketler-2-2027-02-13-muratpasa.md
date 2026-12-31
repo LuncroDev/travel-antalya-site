@@ -7,16 +7,25 @@ venue: "Atatürk Kültür Merkezi"
 district_slug: "muratpasa"
 neighborhood: "Meltem"
 category: "Comedy"
-time_display: "15:30 and 20:30 (120 minutes)"
+time_display: "15:30 and 21:00 (120 minutes)"
 source_url: "https://biletinial.com/en-tr/theatre/cok-guzel-hareketler"
 source_urls: ["https://biletinial.com/en-tr/theatre/cok-guzel-hareketler","https://biletinial.com/en-tr/tiyatro/antalya?date=&filmTypeId=0&loc=0&thisweekend="]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/en-tr/theatre/cok-guzel-hareketler"
-last_checked: "2026-12-11"
-excerpt: "BKM Mutfak's sketch comedy Çok Güzel Hareketler 2 plays Antalya's AKM twice on Saturday 13 February 2027, at 15:30 and 20:30. Two hours, in Turkish, 8+."
+last_checked: "2026-12-31"
+excerpt: "BKM Mutfak's sketch comedy Çok Güzel Hareketler 2 plays Antalya's AKM twice on Saturday 13 February 2027, at 15:30 and 21:00. Two hours, in Turkish, 8+."
 tagline: "A cast of about twenty young comedians from the BKM workshop in a two-hour run of new sketches, with a matinee and an evening show."
 admission_note: "On 11 December 2026 Biletinial's event page listed both Antalya shows from 1.900 ₺, with category 2 at 2.300 ₺, category 1 at 2.750 ₺ and protocol seats at 3.850 ₺. Running time 120 minutes; age limit 8+, and children under 8 are not admitted. Tickets can't be cancelled, refunded or changed and are checked on your phone at the door. Leaving the hall means buying a new ticket to come back in. No outside food or drink, cameras or recording devices; the organiser may film the show."
-verification_note: "Biletinial's event page lists 40 sessions under the organiser BKM Mutfak. Under 'Feb 2027' it shows 'Antalya Saturday 2027 · 15:30' and 'Antalya Saturday 2027 · 20:30', both at 'Antalya Atatürk Kültür Merkezi'. Biletinial's Antalya theatre list gives 'Çok Güzel Hareketler 2', '13 February 2027', 'Antalya Atatürk Kültür Merkezi'. 13 February 2027 is a Saturday. The page doesn't name the hall inside AKM, the writers or the cast. The tour plays Isparta the evening before and Burdur the day after. Checked 11 December 2026."
+verification_note: "Biletinial's event page lists 40 sessions under the organiser BKM Mutfak. Under 'Feb 2027' it shows 'Antalya Saturday 2027 · 15:30' and 'Antalya Saturday 2027 · 20:30', both at 'Antalya Atatürk Kültür Merkezi'. Biletinial's Antalya theatre list gives 'Çok Güzel Hareketler 2', '13 February 2027', 'Antalya Atatürk Kültür Merkezi'. 13 February 2027 is a Saturday. The page doesn't name the hall inside AKM, the writers or the cast. The tour plays Isparta the evening before and Burdur the day after. Checked 11 December 2026. Read again on 31 December 2026: the evening show is now at 21:00; the matinee is unchanged."
+running_time: 120
+organizer: "BKM Mutfak"
+performers:
+  - { name: "BKM Mutfak", type: "TheaterGroup" }
+tickets:
+  status: "on_sale"
+  price_from: 1900
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-cok-guzel-hareketler-2-2027-02-13-muratpasa-bn-1.jpg"
     alt: "Çok Güzel Hareketler 2 poster: the cast in rows under the round show logo on bright stripes"
@@ -37,7 +46,7 @@ photos_official:
     label: "Venue photo · Antalya Atatürk Cultural Centre"
 photo_source: "https://www.petarpejcic.com/concerts/antalya"
 ---
-**Çok Güzel Hareketler 2** brings its sketch comedy to **Antalya's Atatürk Cultural Centre (AKM)** on **Saturday 13 February 2027**. There are two shows, a matinee at **15:30** and an evening show at **20:30**. Each runs two hours. It's produced by **BKM Mutfak**, the company behind the stand-up tour of [Doğu Demirkol](/events/dogu-demirkol-2027-01-09-muratpasa/). We read Biletinial's event page and its Antalya theatre list on 11 December 2026.
+**Çok Güzel Hareketler 2** brings its sketch comedy to **Antalya's Atatürk Cultural Centre (AKM)** on **Saturday 13 February 2027**. There are two shows, a matinee at **15:30** and an evening show at **21:00**. Each runs two hours. It's produced by **BKM Mutfak**, the company behind the stand-up tour of [Doğu Demirkol](/events/dogu-demirkol-2027-01-09-muratpasa/). We read Biletinial's event page and its Antalya theatre list on 11 December 2026.
 
 ## What kind of show it is
 

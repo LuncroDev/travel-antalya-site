@@ -13,11 +13,19 @@ source_url: "https://tournaments.uskidsgolf.com/tournaments/international/find-t
 source_urls: ["https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/519631/antalya-turkish-open-2027","https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/519631/antalya-turkish-open-2027/registration","https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/519631/antalya-turkish-open-2027/location","https://www.regnumhotels.com/en/golf/carya-golf-club/"]
 source_name: "U.S. Kids Golf"
 ticket_url: "https://tournaments.uskidsgolf.com/tournaments/international/find-tournament/519631/antalya-turkish-open-2027/registration"
-last_checked: "2026-11-19"
+last_checked: "2026-12-31"
 excerpt: "U.S. Kids Golf's Antalya Turkish Open for ages 5–12 is played at Carya Golf Club in Belek on 30–31 January 2027. Entry fees and how to register."
 tagline: "An international junior championship for golfers aged 5 to 12 on Carya's heathland-style course."
 admission_note: "This is a playing event for juniors aged 5–12, not a ticketed show. On 19 November 2026 U.S. Kids Golf listed entry fees of $165 for 9-hole divisions and $265 for 18-hole divisions (two rounds, caddie bib, tee gift and awards; practice round not included). General registration closes on 26 January 2027 at 23:59 US Eastern Time. No spectator information is published."
 verification_note: "The U.S. Kids Golf tournament page gives 'January 30-31, 2027' at Carya Golf Club, with a tournament age date of 15 January 2027; the registration page says general registration closes 'January 26, 2027'. The location page's schedule (without a year) runs from registration on Thursday 28 January to Sunday 31 January and mentions three rounds per division, while the description page and the fee note say two rounds — the three-round format appears to belong to the separate teen event at National. The accommodation rule also differs between pages. Checked 19 November 2026."
+organizer: "U.S. Kids Golf"
+organizer_url: "https://tournaments.uskidsgolf.com/"
+performers: []
+tickets:
+  status: "on_sale"
+  price_from: 165
+  currency: "USD"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-carya-golf-club-p01.webp"
     credit: "caryagolf.com"

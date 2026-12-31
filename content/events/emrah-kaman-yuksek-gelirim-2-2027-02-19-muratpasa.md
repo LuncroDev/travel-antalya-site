@@ -12,11 +12,20 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/emrah-kaman-yuksek-gelirim-ver
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/emrah-kaman-yuksek-gelirim-versiyon-iki","https://biletinial.com/en-tr/tiyatro/antalya?date=&filmTypeId=0&loc=0&thisweekend="]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/emrah-kaman-yuksek-gelirim-versiyon-iki"
-last_checked: "2026-12-12"
+last_checked: "2026-12-31"
 excerpt: "Emrah Kaman's stand-up show Yüksek Gelirim 2 returns to Türkan Şoray Kültür Merkezi, Muratpaşa, on Friday 19 February 2027 at 21:00. In Turkish."
 tagline: "A second Antalya night for the comedian's show of stories from his own life, 90 minutes in two halves with an opening act."
 admission_note: "On 12 December 2026 Biletinial's event page sold the Antalya session from 1.008 ₺, with '1. Kategori' at 1.232 ₺ and 'Protokol Fiyat' at 1.456 ₺; the Antalya theatre list showed 'from ₺900'. A '2 Biletin 1'i Bedava' (buy two, get one free) offer was shown on each session. Running time 90 minutes in two parts, with an opening comedian. No age limit is printed; ID is checked at the door for age-limited and discounted tickets. Unused tickets can't be refunded, exchanged or changed, the organiser may change seats, and Biletinial is not responsible for admitting latecomers. In Turkish."
 verification_note: "Biletinial's event page lists three sessions: Ankara (Çankaya Sahne) on 13 December 2026 and Sakarya (Kale Sahne) on 22 December 2026, both 20:30, then under the heading 'Şubat 2027' the line 'ŞUB 19 · Antalya Cuma 2027 · 21:00' at Antalya Türkan Şoray Kültür Merkezi. 19 February 2027 is a Friday, matching 'Cuma'. Biletinial's Antalya theatre list shows 'Emrah Kaman Yüksek Gelirim 2', '19 February 2027', Antalya Türkan Şoray Kültür Merkezi, from ₺900. No organiser is named. This is a separate night from the show's 11 December 2026 date at the same hall. Checked 12 December 2026."
+running_time: 90
+organizer: ""
+performers:
+  - "Emrah Kaman"
+tickets:
+  status: "on_sale"
+  price_from: 1008
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-emrah-kaman-yuksek-gelirim-2-2027-02-19-muratpasa-bn-1.jpg"
     alt: "Yüksek Gelirim 2 poster: Emrah Kaman with lightning between his fingertips above the Istanbul skyline"

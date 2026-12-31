@@ -8,12 +8,15 @@ date_verified: true
 venue: "Antalya; 2027 venue awaiting organizer confirmation"
 source_name: "Antalya Metropolitan Municipality"
 source_url: "https://www.antalya.bel.tr/tr/haber-detay/16-antalya-kitap-fuarini-1-milyon-173-bin-627-kisi-ziyaret-etti"
-last_checked: "2026-11-10"
+last_checked: "2026-12-31"
 time_display: "Daily opening times not yet verified"
 admission_note: "2027 admission conditions and prices have not been verified. Do not assume free entry."
 excerpt: "The 17th Antalya Book Fair is announced for 1–10 October 2027. Programme and visitor arrangements are still to be confirmed."
 tagline: "Ten announced dates for Antalya's next book fair; visitor details still to follow."
 verification_note: "Dates announced by Antalya Metropolitan Municipality on 12 October 2026 and corroborated by DHA. The announcement does not confirm the 2027 venue, daily hours, programme or admission conditions."
+organizer: "Antalya Metropolitan Municipality"
+organizer_url: "https://www.antalya.bel.tr/"
+performers: []
 photos_official:
   - src: "/images/uploads/venue-antalya-book-fair-2027-g01.webp"
     credit: "dha.com.tr"

@@ -12,11 +12,21 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/olunce-ara"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/olunce-ara","https://biletinial.com/tr-tr/tiyatro/antalya","https://biletinial.com/tr-tr/mekan/antalya-turkan-soray-kultur-merkezi-19-2"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/olunce-ara"
-last_checked: "2026-11-21"
+last_checked: "2026-12-31"
 excerpt: "Pamela and Murat Ergür in Ölünce Ara, a Turkish comedy about a cheating partner caught out, at Türkan Şoray Kültür Merkezi on 26 January 2027, 20:30."
 tagline: "A two-hander comedy about infidelity and forgiveness, on a one-night stop in Antalya."
 admission_note: "On 21 November 2026 Biletinial listed four price bands for the Antalya date: 950 TL, 1,200 TL (category 2), 1,450 TL (category 1) and 1,650 TL (VIP). The play is for ages 15 and up. Biletinial says tickets not used on the day and time are void and can't be refunded or changed, and that for events linked to Anıl Medya tickets are refunded only for health problems backed by a medical report. ID is checked at the venue for age-limited and discounted tickets, and Biletinial is not responsible for admitting latecomers."
 verification_note: "Biletinial's event page lists one Antalya session in its January 2027 calendar: day 26, 'Antalya Salı 2027 · 20:30' at Antalya Türkan Şoray Kültür Merkezi; 26 January 2027 is a Tuesday. Biletinial's Antalya theatre list also shows '26 Ocak 2027' at the same venue from ₺950. The event page gives the credits, '80 dakika' and a 15+ age limit; the venue page gives the address. No cancellation or sold-out notice was shown. Checked 21 November 2026."
+running_time: 80
+organizer: "Celebirity"
+performers:
+  - "Pamela"
+  - "Murat Ergür"
+tickets:
+  status: "on_sale"
+  price_from: 950
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-olunce-ara-2027-01-26-muratpasa-bn-1.jpg"
     alt: "A man in a black suit and a woman with white hair on a green background"

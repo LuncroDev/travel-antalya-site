@@ -12,11 +12,22 @@ source_url: "https://www.biletix.com/mekan/070TT/ANTALYA/en"
 source_urls: ["https://www.biletix.com/mekan/070TT/ANTALYA/en","https://biletinial.com/en-tr/venue/antalya-konyaalti-nazim-hikmet-kultur-merkezi","https://biletinial.com/tr-tr/tiyatro/hastalik-hastasi-promiyer"]
 source_name: "Biletix"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/hastalik-hastasi-promiyer"
-last_checked: "2026-11-15"
+last_checked: "2026-12-31"
 excerpt: "Prömiyer Sanat's 70-minute Turkish take on Molière's The Imaginary Invalid plays Konyaaltı's Nazım Hikmet centre on Saturday 9 January 2027 at 20:00."
 tagline: "A tragicomic Turkish adaptation of Molière's last play, about a man ruled by his fear of illness."
-admission_note: "Neither seller publishes an age limit. Biletinial says tickets not used on the day and time are void and cannot be refunded or exchanged, the organiser may change seats, ID is required for age-limited and discounted tickets, and it is not responsible for admitting latecomers. If you can't attend for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start."
-verification_note: "The Biletix venue page for the Nazım Hikmet centre lists Hastalık Hastası on 'Saturday, 9 January 2027' at 20:00, on sale from 1.100,00₺. Biletinial's venue page lists it on '9 January 2027' from ₺1000 but shows no time. Biletinial's event page gives the company (Prömiyer Sanat), the adaptation and direction by Fulya Selvi and a 70-minute running time; its credits name Kenan Pekdiker, Fulya Selvi, Özge Durmuşcan and Barış Ozan Doğru, while its description names Defne Üçkardeş in place of Barış Ozan Doğru. The Biletix event page could not be opened. Checked 15 November 2026."
+admission_note: "On 31 December 2026 Biletinial sold the show from 877 TL and Biletix from 1,100 TL. Neither seller publishes an age limit. Biletinial says tickets not used on the day and time are void and cannot be refunded or exchanged, the organiser may change seats, ID is required for age-limited and discounted tickets, and it is not responsible for admitting latecomers. If you can't attend for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start."
+verification_note: "The Biletix venue page for the Nazım Hikmet centre lists Hastalık Hastası on 'Saturday, 9 January 2027' at 20:00, on sale from 1.100,00₺. Biletinial's venue page lists it on '9 January 2027' from ₺1000 but shows no time. Biletinial's event page gives the company (Prömiyer Sanat), the adaptation and direction by Fulya Selvi and a 70-minute running time; its credits name Kenan Pekdiker, Fulya Selvi, Özge Durmuşcan and Barış Ozan Doğru, while its description names Defne Üçkardeş in place of Barış Ozan Doğru. The Biletix event page could not be opened. Checked 15 November 2026. Read again on 31 December 2026: Biletinial names Reverans Sanat as organiser and shows a starting price of 877 ₺."
+running_time: 70
+organizer: "Reverans Sanat"
+performers:
+  - "Kenan Pekdiker"
+  - "Fulya Selvi"
+  - "Özge Durmuşcan"
+tickets:
+  status: "on_sale"
+  price_from: 877
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-hastalik-hastasi-2027-01-09-konyaalti-bn-1.jpg"
     alt: "Hastalık Hastası poster: five actors in 17th-century costume around a patient’s chair"
@@ -54,7 +65,7 @@ This listing is for **2027-01-09 at 20:00**, local time (Europe/Istanbul). Bilet
 
 ## Tickets and rules
 
-On 15 November 2026, Biletix listed tickets from 1,100 TL and Biletinial from 1,000 TL; prices change, so check before you buy. No age limit is published. Biletinial's rules:
+On 31 December 2026, Biletinial sold tickets from 877 TL and Biletix from 1,100 TL; prices change, so check before you buy. No age limit is published. Biletinial's rules:
 
 - Tickets not used on the day and time are void, with no refund or exchange of the price or service fee.
 - If you can't go for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start.

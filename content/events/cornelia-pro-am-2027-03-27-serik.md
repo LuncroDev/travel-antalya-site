@@ -13,11 +13,17 @@ source_url: "https://corneliaresort.com/EN/Cornelia-Golf-Club/belek-golf-tournam
 source_urls: ["https://corneliaresort.com/EN/Cornelia-Golf-Club/belek-golf-tournament","https://corneliaresort.com/DE/Cornelia-Golf-Club/belek-golf-tournament","https://corneliaresort.com/EN/Cornelia-Golf-Club/prices"]
 source_name: "Cornelia Golf Club"
 ticket_url: "https://corneliaresort.com/EN/Cornelia-Golf-Club/belek-golf-tournament"
-last_checked: "2026-11-16"
+last_checked: "2026-12-31"
 excerpt: "A week-long pro-am at Cornelia in Belek, 27 March–3 April 2027: practice rounds, a Texas scramble, two pro-am days and a gala night. Packages from €2,880."
 tagline: "Seven nights at Cornelia with six rounds, a scramble, two pro-am days and an individual final day."
 admission_note: "Play is sold only as a package with accommodation at Cornelia Diamond: amateurs €2,880 per person sharing or €3,260 single; non-golfing partners €1,380 sharing or €2,070 single (prices seen 16 November 2026). Professionals play free when they bring three amateurs. Cornelia's golf price page says a handicap certificate is required (maximum 28 men, 36 ladies). No entry deadline or spectator information is published."
 verification_note: "Cornelia's English tournament page says the Cornelia Pro-Am 'will take place between 27 March - 03 April 2027'; the German page gives the same dates. The day-by-day programme below it shows dates without a year. The page does not name the course, scoring format or tee times. Checked 16 November 2026."
+organizer: ""
+performers: []
+tickets:
+  price_from: 2880
+  currency: "EUR"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-cornelia-golf-club-p01.webp"
     credit: "corneliaresort.com"

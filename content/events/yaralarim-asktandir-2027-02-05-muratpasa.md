@@ -12,11 +12,20 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/yaralarim-asktandir-moda"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/yaralarim-asktandir-moda","https://biletinial.com/tr-tr/mekan/antalya-turkan-soray-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/yaralarim-asktandir-moda"
-last_checked: "2026-12-26"
+last_checked: "2026-12-31"
 excerpt: "Nazan Kesal plays the Iranian poet Forough Farrokhzad in the solo play Yaralarım Aşktandır at Türkan Şoray, Antalya: Friday 5 February 2027, 20:30. Ages 12+."
 tagline: "A one-woman play about the Iranian poet Forough Farrokhzad, written by Şebnem İşigüzel and performed by Nazan Kesal, in Turkish."
 admission_note: "On 26 December 2026 Biletinial's event page priced the Antalya performance from 1.261 ₺, with 1. Kategori at 1.589 ₺; its Türkan Şoray venue page (stored copy) showed it from ₺1150. Age limit 12+. Running time 75 minutes. Biletinial checks ID for age limits and discounted tickets. In Turkish; no surtitles are mentioned."
 verification_note: "Biletinial's event page, opened on 26 December 2026 (footer 'Copyright © 2026 www.biletinial.com', no stored-copy note), lists two sessions under 'Şubat 2027': Moda Sahnesi, İstanbul, Monday 1 February, and 'ŞUB 5', 'Cuma', 20:30 at 'Antalya Türkan Şoray Kültür Merkezi', 'Organizasyon: Sufle Organizasyon', from 1.261 ₺ (1. Kategori 1.589 ₺), with no sold-out, cancelled or postponed label. 5 February 2027 is a Friday, matching 'Cuma'. The page gives Etkinlik Türü 'Trajedi, Dram, Tek Kişilik Gösteri', Süre '75 dakika', Yaş Sınırı '12+', cast Nazan Kesal, writer Şebnem İşigüzel, director Berfin Zenderlioğlu and Poyraz Yapım as producer. Biletinial's Türkan Şoray venue page lists 'Yaralarım Aşktandır', '5 Şubat 2027', from ₺1150. Checked 26 December 2026."
+running_time: 75
+organizer: "Sufle Organizasyon"
+performers:
+  - "Nazan Kesal"
+tickets:
+  status: "on_sale"
+  price_from: 1261
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-yaralarim-asktandir-2027-02-05-muratpasa-bn-1.jpg"
     alt: "Yaralarım Aşktandır poster: Nazan Kesal in black, white and red"

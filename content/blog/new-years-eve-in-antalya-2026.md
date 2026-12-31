@@ -31,7 +31,7 @@ New Year's Eve in Antalya happens mostly in hotels. We found no published city-w
 
 | Hotel | Area | On 31 December | Outside guests? | Price published? |
 |---|---|---|---|---|
-| [Megasaray Westbeach](/events/megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti/) | Konyaaltı | Gala with Erkan Güleryüz and orchestra, Jale, a mezdeke show and a DJ | Yes, gala-only tickets | Yes: 10,000–15,000 TL a person |
+| [Megasaray Westbeach](/events/megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti/) | Konyaaltı | Gala with Erkan Güleryüz and orchestra, Jale, a mezdeke show and a DJ | Yes, gala-only tickets | Yes: 7,500–12,500 TL a person |
 | [Kempinski The Dome](/hotels/kempinski-hotel-the-dome-belek/) | Belek | Cocktails, then a gala dinner with a band, a saxophonist and a DJ | Package guests | No |
 | [Rixos Downtown Antalya](/hotels/rixos-downtown-antalya/) | Antalya city | Gala dinner, live music, DJs, kids' programme | Not stated | No |
 | Rixos Beldibi | Kemer | Festive buffet, live trio, DJ, oriental show, fireworks | Not stated | No |
@@ -42,11 +42,11 @@ New Year's Eve in Antalya happens mostly in hotels. We found no published city-w
 
 If you're staying in a flat or a small hotel and want a big night out, this is the one that publishes a ticket price. **[Megasaray Westbeach](/hotels/megasaray-westbeach-antalya/)** on the Konyaaltı seafront sells gala-only seats for **31 December 2026**, "to welcome 2027":
 
-- **Front-row tables:** 15,000 TL a person, nine tables nearest the stage.
-- **Stage-side tables:** 13,000 TL a person, the ten tables behind.
-- **Hall tables:** from 10,000 TL a person, 61 tables, with prices rising in stages as they sell.
+- **Front-row tables:** 12,500 TL a person, nine tables nearest the stage.
+- **Stage-side tables:** 10,000 TL a person, the ten tables behind.
+- **Hall tables:** 7,500 TL a person, 61 tables.
 
-Tables seat ten. The night opens with a welcome cocktail in the foyer and a classical group. Then comes the gala show with **Erkan Güleryüz and his orchestra**, singer **Jale**, a *mezdeke* (belly-dance and music) show and a DJ. A late buffet runs from midnight to 02:30. Children get their own buffet and shows in the Mini Club, 19:00–23:30. Stay packages are on request. Book on +90 242 744 07 07 or by WhatsApp, +90 501 750 73 76. Our [event page](/events/megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti/) has the details.
+Prices read again on 31 December. Tables seat ten. The night opens with a welcome cocktail in the foyer and a classical group. Then comes the gala show with **Erkan Güleryüz and his orchestra**, singer **Jale**, a *mezdeke* (belly-dance and music) show and a DJ. A late buffet runs from midnight to 02:30. Children get their own buffet and shows in the Mini Club, 19:00–23:30. Stay packages are on request. Book on +90 242 744 07 07 or by WhatsApp, +90 501 750 73 76. Our [event page](/events/megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti/) has the details.
 
 ## Belek: Kempinski The Dome
 

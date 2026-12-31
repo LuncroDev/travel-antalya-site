@@ -34,6 +34,8 @@ The Antalya Exclusive Jewellery Show was not added. Its organizer confirms 30 Ap
 
 ## Data contract
 
+Ticket, organiser, performer, cancelled and moved fields: `CONTENT-GUIDE.md`, "Event".
+
 Each markdown entry has `source_url`, `source_name`, `last_checked` (quoted ISO date), `date_verified` (boolean), `verification_note`, and optional quoted ISO `start_date` / `end_date`. Missing end date means a single-day event. `time_display` is optional, local Antalya time. `admission_note` is optional and displays verified eligibility restrictions on listings and detail pages. Images are identified as illustrative destination scenery, not event photography.
 
 Never fabricate a date for sorting. Only `date_verified: true` plus valid dates can produce current/upcoming/archive status. Awaiting listings keep their historic title-derived URL but publish no dates. Past editions never imply next year's dates.

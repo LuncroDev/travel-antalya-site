@@ -12,11 +12,20 @@ source_url: "https://biletinial.com/tr-tr/muzik/turan-sengul-konseri"
 source_urls: ["https://biletinial.com/tr-tr/muzik/turan-sengul-konseri","https://biletinial.com/mekan/konyaalti-nazim-hikmet-km-hun"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/muzik/turan-sengul-konseri"
-last_checked: "2026-12-25"
+last_checked: "2026-12-31"
 excerpt: "Folk singer-songwriter Turan Şengül live at Konyaaltı's Nazım Hikmet centre, Saturday 5 June 2027, 20:30: a two-hour concert, from 1.100 ₺."
 tagline: "The Batman-born singer-songwriter of Pêl and Zemheri plays a two-hour folk concert in Konyaaltı at the start of summer."
 admission_note: "On 25 December 2026 Biletinial's event page priced the Antalya concert from 1.100 ₺ and its Nazım Hikmet venue page listed it from ₺1100; no seating categories were shown. Running time 120 minutes. No age limit is given; Biletinial's rules say ID may be checked where one applies."
 verification_note: "Biletinial's event page, opened on 25 December 2026 (live page, footer 'Copyright © 2026 www.biletinial.com', no stored-copy note), shows the month heading 'Haziran 2027', day tile 'HAZ 5', 'Cumartesi 2027 · 20:30' at 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi', 'Organizasyon: Amidart', from 1.100 ₺, Etkinlik Türü 'Halk Müziği', Süre '120 dakika', with no sold-out, cancelled or postponed label. 5 June 2027 is a Saturday, matching 'Cumartesi'. Other sessions on the page: Cizre (5 February 2027) and Mardin Brecht Sahne (3 April 2027). Biletinial's Nazım Hikmet venue page lists 'Turan Şengül Konseri', '5 Haziran 2027', from ₺1100. Checked 25 December 2026."
+running_time: 120
+organizer: "Amidart"
+performers:
+  - "Turan Şengül"
+tickets:
+  status: "on_sale"
+  price_from: 1100
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-turan-sengul-konseri-2027-06-05-konyaalti-bn-1.png"
     alt: "Turan Şengül in a black shirt on a black background"

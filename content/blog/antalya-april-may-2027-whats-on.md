@@ -30,7 +30,6 @@ April and May are when Antalya wakes up. The resorts reopen, the ruins switch to
 |---|---|---|
 | Sat 3 Apr | [Lady Macbeth](/events/lady-macbeth-2027-04-03-konyaalti/), a one-woman play, and *Ağustos Böceği ile Karınca* | Nazım Hikmet centre, Konyaaltı |
 | 8–11 Apr | [Auto World Expo Antalya](/events/auto-world-expo-antalya-2027/) | ANFAŞ Expo Center, Aksu |
-| Sat 10 Apr | [Emir Can İğrek](/events/emir-can-igrek-konseri-2027-04-10-konyaalti/) in concert | Nazım Hikmet centre |
 | Mon 12 Apr | [Sefa Doğanay – Tek mi Sandınız?](/events/sefa-doganay-tek-mi-sandiniz-2027-04-12-muratpasa/), stand-up and impressions (20:30) | Türkan Şoray Kültür Merkezi |
 | Fri 23 Apr | National Sovereignty and Children's Day, a public holiday | Nationwide |
 | Tue 27 Apr | [Dönüşüm – Franz Kafka](/events/donusum-franz-kafka-2027-04-27-konyaalti/), a one-actor *Metamorphosis* (20:00) | Nazım Hikmet centre |
@@ -38,6 +37,7 @@ April and May are when Antalya wakes up. The resorts reopen, the ruins switch to
 | Fri 30 Apr | Two plays: *Bremen Mızıkacıları* and [*Ayı*](/events/ayi-2027-04-30-konyaalti/) | Nazım Hikmet centre |
 | Sat 1 May | Labour Day, a public holiday | Nationwide |
 | Sat 1 May | [Bremen Mızıkacıları](/events/bremen-mizikacilari-2027-05-01-alanya/), a children's play (16:00) | Alanya Kültür Merkezi |
+| Sun 9 May | [Emir Can İğrek](/events/emir-can-igrek-konseri-2027-04-10-konyaalti/) in concert (21:00; moved from 10 April) | Nazım Hikmet centre |
 | Tue 11 May | [Bir İdam Mahkumunun Son Günü](/events/bir-idam-mahkumunun-son-gunu-2027-03-18-alanya/), Victor Hugo as a one-man show | Nazım Hikmet centre |
 | 15–19 May | Kurban Bayramı (Feast of the Sacrifice): eve on the 15th, holiday 16–19 May | Nationwide |
 
@@ -46,7 +46,6 @@ April and May are when Antalya wakes up. The resorts reopen, the ruins switch to
 Most of Antalya's spring stage programme isn't on sale yet. The Konyaaltı Municipality's **Nazım Hikmet** congress centre is the exception: its Biletinial list already shows these dates with the year.
 
 - **3 April:** *Lady Macbeth*, Özge Durmuşcan's one-woman retelling of Shakespeare, and *Ağustos Böceği ile Karınca* (*The Grasshopper and the Ant*), from 500 TL.
-- **10 April:** singer **Emir Can İğrek** at 21:00. See the [event page](/events/emir-can-igrek-konseri-2027-04-10-konyaalti/).
 - **27 April:** Onur Gözeten alone on stage in *Dönüşüm*, Atakan Yılmaz's version of Kafka's *Metamorphosis*, 20:00, 10+, from 750 TL. See the [event page](/events/donusum-franz-kafka-2027-04-27-konyaalti/).
 - **30 April:** *Bremen Mızıkacıları* (*The Town Musicians of Bremen*) from 450 TL, and [*Ayı*](/events/ayi-2027-04-30-konyaalti/) (Chekhov's *The Bear*, 20:00) from 750 TL on the venue list, 840 TL on the event page.
 - **11 May:** Oğuz Öztaş in *Bir İdam Mahkumunun Son Günü*, 20:00, 16+, 1,344 TL on the event page.

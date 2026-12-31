@@ -12,11 +12,22 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/davetli-misafir"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/davetli-misafir","https://cdn.biletinial.com/sq-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/davetli-misafir"
-last_checked: "2026-12-18"
+last_checked: "2026-12-31"
 excerpt: "Clément Michel's comedy Davetli Misafir, with Ufuk Özkan and Mehtap Bayri, at Konyaaltı's Nazım Hikmet centre, Friday 19 March 2027, 20:00. Ages 13+."
 tagline: "A guest invited for 'just one week' and a plan nobody else knows about: ODD Entertainment's touring Turkish comedy for three actors."
 admission_note: "Biletinial's event page (a stored copy dated 17 December 2026) priced the Antalya session from 987 ₺, with 3rd category at 1,096 ₺, 2nd category at 1,315 ₺ and 1st category at 1,644 ₺; its Nazım Hikmet venue page, read on 18 December 2026, listed the play from ₺900. Age limit 13+, running time 90 minutes; the page doesn't mention an interval. Tickets not used on the printed date and time are void and can't be refunded or changed; if you can't go for a reason other than force majeure or cancellation, the page asks you to contact Biletinial at least 48 hours before the start. The organiser may move seats within the seating plan, ID is required at the venue for the age limit and for discounted tickets, and Biletinial takes no responsibility for admitting latecomers. In Turkish; no surtitles are mentioned."
 verification_note: "Biletinial's event page, opened on 18 December 2026, came back as a stored copy dated 17 December 2026 (02:26 UTC). It shows the month heading 'Mart 2027' and the Antalya session: tile 'MAR 19' with 'Antalya Cuma 2027 · 20:00' at 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi', 'Organizasyon: ODD Entertainment', 'Başlangıç Fiyatı 987 ₺', '3. Kategori 1.096 ₺', '2. Kategori 1.315 ₺', '1. Kategori 1.644 ₺', inside the tour summary '17 şehirde 19 seans · 17 Aralık – 27 Nisan' (Antalya has this one session), with no sold-out, cancelled, postponed or 'Bu Etkinlik Gerçekleşti' label. 19 March 2027 is a Friday, matching 'Cuma'. An earlier check on 17 December found no Antalya hall name on the page; this copy names it. Credits on the page: writer Clement Michel; director İrfan Kangı; assistant director Atakan Yılmaz; producer Onurcan Taş; production manager Binali Polat; production ODD Entertainment; set design Orhan Şimşek; poster C-ONE Creative; cast Ufuk Özkan, Onur Büyüktopçu, Mehtap Bayri. No translator and no original title are given. Etkinlik Türü 'Komedi', Süre '90 dakika', Yaş Sınırı '13+'. Biletinial's Nazım Hikmet venue page (Albanian-language version on cdn.biletinial.com, read 18 December 2026, no copy date shown) lists 'Davetli Misafir', '19 mars 2027', from ₺900. Checked 18 December 2026."
+running_time: 90
+organizer: "ODD Entertainment"
+performers:
+  - "Ufuk Özkan"
+  - "Onur Büyüktopçu"
+  - "Mehtap Bayri"
+tickets:
+  status: "on_sale"
+  price_from: 987
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-davetli-misafir-2027-03-19-konyaalti-bn-1.jpg"
     alt: "Davetli Misafir poster: two men and a woman squeezed onto a sofa inside a small wooden house"
@@ -44,7 +55,7 @@ Biletinial gives little away: an innocent-looking invitation, and a guest whose 
 
 ## Davetli Misafir in Konyaaltı: cast and running time
 
-**İrfan Kangı** directs **Ufuk Özkan, Mehtap Bayri and Onur Büyüktopçu**. Orhan Şimşek designed the set, and Onurcan Taş produces for ODD Entertainment, the company that brings [Boeing Boeing](/events/boeing-boeing-2027-02-09-konyaalti/) to the same hall in February. Biletinial credits Michel as the writer but names no translator and gives no original French title.
+**İrfan Kangı** directs **Ufuk Özkan, Mehtap Bayri and Onur Büyüktopçu**. Orhan Şimşek designed the set, and Onurcan Taş produces for ODD Entertainment. Biletinial credits Michel as the writer but names no translator and gives no original French title.
 
 The show lasts **90 minutes**; with no interval mentioned, expect to be out at about 21:30. The age limit is **13+**. It's in Turkish, with no surtitles mentioned.
 

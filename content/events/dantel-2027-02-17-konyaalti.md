@@ -12,11 +12,18 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/dantel-tiyatro-oyunu?cinemaBra
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/dantel-tiyatro-oyunu?cinemaBranchId=17215","https://biletinial.com/mekan/konyaalti-nazim-hikmet-km-yeditepe","https://biletinial.com/tr-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/dantel-tiyatro-oyunu?cinemaBranchId=17215"
-last_checked: "2026-12-21"
+last_checked: "2026-12-31"
 excerpt: "Özlem Tokaslan's comedy Dantel mixes meddah storytelling with live songs and dance, at Konyaaltı's Nazım Hikmet centre on Wed 17 February 2027, 20:30."
 tagline: "A comedy in the spirit of traditional meddah storytelling, with live songs and dances, that starts with a woman's imagined return to the street she grew up on."
 admission_note: "Biletinial's event page (a stored copy dated 20 December 2026) priced the show from 877 ₺, with a 1st category at 1.096 ₺; the Nazım Hikmet venue list (also a stored copy of 20 December) showed ₺800. The page names no organiser or company and gives no cast, running time or age limit. Tickets not used on the printed date and time are void and can't be refunded or changed; for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start. The organiser may change seats, ID is required at the venue for age limits and discounted tickets, and Biletinial takes no responsibility for admitting latecomers. In Turkish; no surtitles are mentioned."
 verification_note: "Biletinial's event page for the Konyaaltı venue, opened on 21 December 2026, came back as a stored copy dated 20 December 2026 (02:27 UTC); no live copy could be loaded on 21 December. It shows the month heading 'Şubat 2027', the tile 'ŞUB 17', 'Antalya Çarşamba 2027 · 20:30' at 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi', 'Başlangıç Fiyatı 877 ₺', '1. Kategori 1.096 ₺' and the summary 'Antalya'da 1 seans · 17 Şubat – 17 Şubat', with no sold-out, cancelled, postponed or 'Bu Etkinlik Gerçekleşti' label. Etkinlik Türü 'Komedi'; there is no Organizasyon, Süre or Yaş Sınırı line and no cast list. Credits: 'Yazan ve Yöneten: Özlem Tokaslan', assistant director Gülben Başer, dramaturg Dilek Tekintaş, set Tayfun Çebi, costumes Funda Çebi, visual design Sena Şat, music repertoire adviser Mercan Erzincan, first music director Erdal Erzincan, original music and second music director Gürkan Güleç, lighting Alev Topal, poster Çise Demir and Sena Şat, production coordinator Ferda Sandıkcı. 17 February 2027 is a Wednesday, matching 'Çarşamba'. Biletinial's two Nazım Hikmet venue lists (stored copies dated 20 December 2026) show 'Dantel', '17 Şubat 2027', ₺800. Checked 21 December 2026."
+organizer: ""
+performers: []
+tickets:
+  status: "on_sale"
+  price_from: 877
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-dantel-2027-02-17-konyaalti-bn-1.jpg"
     alt: "Dantel poster: the same woman in a blue dress four times in front of lace curtains"

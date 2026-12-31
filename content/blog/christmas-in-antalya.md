@@ -52,7 +52,7 @@ The next night, Konyaaltı's Nazım Hikmet centre stages this Turkish comedy, ad
 
 ### Hastalık Hastası, Saturday 9 January 2027
 
-If you're staying into January, this Turkish version of Molière's *The Imaginary Invalid* plays Konyaaltı's Nazım Hikmet centre. Biletinial shows "9 January 2027", from ₺1,000, but no start time. Our [Hastalık Hastası page](/events/hastalik-hastasi-2027-01-09-konyaalti/) has the time Biletix gave on 15 November.
+If you're staying into January, this Turkish version of Molière's *The Imaginary Invalid* plays Konyaaltı's Nazım Hikmet centre. Biletinial shows "9 January 2027", at 20:00, from ₺877 on 31 December. More on our [Hastalık Hastası page](/events/hastalik-hastasi-2027-01-09-konyaalti/).
 
 ### Why the list is short
 
@@ -70,7 +70,7 @@ The news item gives no prices and doesn't say whether non-residents can book the
 
 **Update, 26 November 2026:** two more hotels have published New Year's Eve details on their own sites.
 
-- **Megasaray Westbeach, Konyaaltı:** a gala on 31 December 2026 with Erkan Güleryüz & Orchestra, a mezdeke show and a DJ, open to outside guests at 10,000–15,000 TL a person for the gala only. See our [event listing](/events/megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti/).
+- **Megasaray Westbeach, Konyaaltı:** a gala on 31 December 2026 with Erkan Güleryüz & Orchestra, a mezdeke show and a DJ, open to outside guests at 7,500–12,500 TL a person for the gala only. See our [event listing](/events/megasaray-westbeach-new-years-eve-gala-2026-12-31-konyaalti/).
 - **Kempinski Hotel The Dome, Belek:** a stay package for stays between 24 December 2026 and 3 January 2027 (updated 10 December; it first said four nights from 31 December), with a minimum of three nights, two gala-dinner invitations in the Karatay Ballroom (premium drinks and live music included) and a New Year's Day brunch. Full prepayment is required, with free cancellation up to 21 days before arrival. No price is published. See our [Kempinski The Dome page](/hotels/kempinski-hotel-the-dome-belek/).
 
 **Update, 10 December 2026:** Rixos Downtown Antalya and Rixos Beldibi have now published 2027 programmes, and Titanic's Lara and Belek hotels have announced their New Year acts. All of them are in our new [New Year's Eve in Antalya guide](/blog/new-years-eve-in-antalya-2026/). Other [Belek resorts](/hotels/?area=Belek) advertise New Year packages too. We'll add them here once we've read the dates on each hotel's own site. Before you book any New Year stay, ask:
