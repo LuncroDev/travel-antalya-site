@@ -12,11 +12,20 @@ source_url: "https://biletinial.com/en-tr/theatre/yeraltindan-notlar-ays?cinemaB
 source_urls: ["https://biletinial.com/en-tr/theatre/yeraltindan-notlar-ays?cinemaBranchId=15160","https://biletinial.com/en-tr/mekan/antalya-turkan-soray-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/en-tr/theatre/yeraltindan-notlar-ays?cinemaBranchId=15160"
-last_checked: "2026-12-08"
+last_checked: "2026-12-31"
 excerpt: "Dostoevsky's Notes from Underground as a 50-minute solo play in Turkish at Türkan Şoray, Antalya, on Monday 18 January 2027, 19:00. 13+, from ₺1,176."
 tagline: "Nihat Gülses alone on stage as Dostoevsky's bitter narrator, in a 50-minute solo play from Ankara Yeni Sahne."
 admission_note: "On 8 December 2026 Biletinial's event page showed a starting price of 1.176 ₺, while its venue page listed the play from ₺1050. No category prices were visible. Age limit 13+, running time 50 minutes. ID is required at the venue for age-limited and discounted tickets. Unused tickets can't be refunded or exchanged; cancellation requests need at least 48 hours."
 verification_note: "Biletinial's event page lists a single session: Monday 18 January 2027, 19:00, Antalya Türkan Şoray Kültür Merkezi, organiser Ankara Yeni Sahne, with no sold-out label. The venue page also shows '18 January 2027'. 18 January 2027 is a Monday. Credits: performed by Nihat Gülses, directed by Elif Tükenmez. The venue page lists a second play, Martin Eden, on the same day with no details opened. Checked 8 December 2026."
+running_time: 50
+organizer: "Ankara Yeni Sahne"
+performers:
+  - "Nihat Gülses"
+tickets:
+  status: "on_sale"
+  price_from: 1176
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-yeraltindan-notlar-2027-01-18-muratpasa-bn-1.jpg"
     alt: "Yeraltından Notlar poster: a man’s face drawn in red and black"

@@ -1,5 +1,5 @@
 const { absoluteUrl, publicUrl, slugify } = require('../lib/content');
-const { eventStatus, eventDate } = require('../lib/events');
+const { eventStatus, eventDate, todayInAntalya } = require('../lib/events');
 const { healthSchema } = require('../lib/health');
 const { guideSchema, weatherSchema, hubSchema } = require('../lib/guides');
 const { placeSchema } = require('../lib/places');
@@ -31,7 +31,7 @@ function eventTitle(item, where) {
   const full = { day: 'numeric', month: 'short', year: 'numeric' }, sameYear = from.slice(0, 4) === to.slice(0, 4), sameMonth = from.slice(0, 7) === to.slice(0, 7);
   const when = from === to ? say(from, full) : `${say(from, sameMonth ? { day: 'numeric' } : sameYear ? { day: 'numeric', month: 'short' } : full)}${sameMonth ? '–' : ' – '}${say(to, full)}`;
   const name = item.title.replace(new RegExp(`\\s+${to.slice(0, 4)}$`), ''), bare = name.replace(/\s*\([^)]*\)/g, '').trim(), place = where && !mentions(item.title, where) ? ` in ${where}` : '';
-  const date = (item.status_uncertain === true ? 'Listed date: ' : '') + when, all = [`${name}${place}, ${date}`, `${name}, ${date}`, `${bare}${place}, ${date}`, `${bare}, ${date}`];
+  const date = (item.cancelled === true ? 'Cancelled: ' : item.status_uncertain === true ? 'Listed date: ' : '') + when, all = [`${name}${place}, ${date}`, `${name}, ${date}`, `${bare}${place}, ${date}`, `${bare}, ${date}`];
   return all.find(x => x.length <= 60) || all[3];
 }
 // Short event summaries get one more useful sentence for Google.
@@ -88,7 +88,7 @@ module.exports = {
     const item = entity(data)?.data; if (!item) return false;
     if (item.lang) return false; // translated pages are only made from expanded English pages
     const kind = kindOf(data);
-    if (kind === 'events') return eventStatus(item) === 'archive' && /\d{4}-\d{2}-\d{2}/.test(String(item.slug || ''));
+    if (kind === 'events') return (eventStatus(item) === 'archive' || (item.cancelled === true && eventDate(item.start_date) < todayInAntalya())) && /\d{4}-\d{2}-\d{2}/.test(String(item.slug || ''));
     const slug = item.slug || slugify(item.title);
     return Boolean((data.thinPages || {})[`${kind}/${slug}`]);
   },

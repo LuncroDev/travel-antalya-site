@@ -16,7 +16,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter('mapPoints', require('./lib/map').mapPoints);
   for (const [name, fn] of Object.entries(require('./lib/explore'))) eleventyConfig.addFilter(name, fn);
   for (const [name, fn] of Object.entries(require('./lib/places'))) eleventyConfig.addFilter(name, fn);
-  for (const [name, fn] of Object.entries(require('./lib/event-list'))) if (name !== 'eventSchema') eleventyConfig.addFilter(name, fn);
+  for (const [name, fn] of Object.entries(require('./lib/event-list'))) if (name !== 'eventSchema' && typeof fn === 'function') eleventyConfig.addFilter(name, fn);
   const { healthRows, localPhoto, jsonText } = require('./lib/health');
   eleventyConfig.addFilter('healthRows', healthRows);
   eleventyConfig.addFilter('localPhoto', localPhoto);

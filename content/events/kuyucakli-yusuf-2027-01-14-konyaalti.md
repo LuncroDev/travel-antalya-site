@@ -12,11 +12,20 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius","https://biletinial.com/tr-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi-entropi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius"
-last_checked: "2026-11-26"
+last_checked: "2026-12-31"
 excerpt: "Kuyucaklı Yusuf, a 70-minute stage version of Sabahattin Ali's novel, plays Konyaaltı's Nazım Hikmet centre on Thursday 14 January 2027 at 20:00."
 tagline: "Sabahattin Ali's novel of love and injustice in a small Anatolian town, adapted for the stage by Atakan Yılmaz and on tour across Türkiye this winter."
 admission_note: "On 26 November 2026 Biletinial showed the Antalya session from ₺858, with VIP seats at ₺965. Running time 70 minutes; age limit 10+. The play is in Turkish and no surtitles are mentioned. Earlier in November, Biletinial's Konyaaltı venue list showed ₺800, so compare prices before you buy."
 verification_note: "Biletinial's event page lists 27 sessions of the Sirius Entertainment tour under month headings from 'Kasım 2026' to 'Şubat 2027'. Under 'Ocak 2027' it shows day 14 as 'Antalya Perşembe 2027 · 20:00' at Antalya Konyaaltı Nazım Hikmet Kültür Merkezi, from 858 ₺ (VIP 965 ₺), with no cancelled, postponed or sold-out label. 14 January 2027 is a Thursday. Credits from Biletinial: Sabahattin Ali (writer), Atakan Yılmaz (adaptation and director), Nur Koyuncu (set and costume), Senay Arslan (movement), Berk Atasoy (sound), Lev Lebovicky (lighting), Hande Akman and Selin Özdemir (assistant directors), Mahmut Eker (producer), Mehmet Yiğit Eker (assistant producer); Yusuf Arslan is the only performer listed. Checked 26 November 2026."
+running_time: 70
+organizer: "Sirius Entertainment"
+performers:
+  - "Yusuf Arslan"
+tickets:
+  status: "on_sale"
+  price_from: 858
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-kuyucakli-yusuf-2027-01-14-konyaalti-bn-1.jpg"
     alt: "A man holding a woman in his arms beside golden curtains"

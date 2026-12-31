@@ -23,10 +23,10 @@ Antalya in February and March 2027 is a quieter, cheaper city than in summer, bu
 | Wed 3 Feb | [Rock Sympho Show](/events/rock-sympho-show-2027-02-02-kepez/) | AKM, Aspendos Hall (moved from 2 Feb, Kepez) | Concert |
 | Wed 3 Feb | [Rammstein Symphonic Experience](/events/rammstein-symphonic-experience-2027-02-03-muratpasa/) | Türkan Şoray Kültür Merkezi | Concert |
 | Wed 3 and Thu 4 Feb | [Seçmen Lazım](/events/secmen-lazim-2027-02-04-muratpasa/) | Alanya Kültür Merkezi (3rd), Türkan Şoray (4th) | Comedy |
-| Tue 9 Feb | [Boeing Boeing](/events/boeing-boeing-2027-02-09-konyaalti/) (20:30) | Nazım Hikmet, Konyaaltı | Theatre |
+| Thu 4 Feb | [Doğu Demirkol](/events/dogu-demirkol-2027-01-09-muratpasa/) (stand-up, 8+, 20:30; moved from 9 January) | AKM, Aspendos hall | Comedy |
 | Wed 10 Feb | [İçimizdeki Şeytan](/events/icimizdeki-seytan-2027-02-10-muratpasa/) (20:30) | Türkan Şoray Kültür Merkezi | Theatre |
 | Sat 13 Feb | [Bir Evlilik Müzikali](/events/bir-evlilik-muzikali-2027-02-13-konyaalti/) (20:00) | Nazım Hikmet, Konyaaltı | Musical |
-| Sat 13 Feb | [Çok Güzel Hareketler 2](/events/cok-guzel-hareketler-2-2027-02-13-muratpasa/) (15:30 and 20:30) | AKM, Muratpaşa | Comedy |
+| Sat 13 Feb | [Çok Güzel Hareketler 2](/events/cok-guzel-hareketler-2-2027-02-13-muratpasa/) (15:30 and 21:00) | AKM, Muratpaşa | Comedy |
 | Sat 13 Feb | Grand Prix Antalya | Antalya | Cycling |
 | Wed 17 Feb | [Dantel](/events/dantel-2027-02-17-konyaalti/) (20:30) | Nazım Hikmet, Konyaaltı | Theatre |
 | Fri 19 Feb | [Emrah Kaman: Yüksek Gelirim 2](/events/emrah-kaman-yuksek-gelirim-2-2027-02-19-muratpasa/) (21:00) | Türkan Şoray Kültür Merkezi | Comedy |
@@ -38,14 +38,14 @@ Antalya in February and March 2027 is a quieter, cheaper city than in summer, bu
 | Sun 28 Feb | Fehim Paşa Konağı | Nazım Hikmet, Konyaaltı | Theatre |
 | Sun 28 Feb | [Baturay Özdemir: MASKARA](/events/baturay-ozdemir-maskara-2027-02-28-muratpasa/) (stand-up, 18+, 21:00) | AKM, Aspendos hall | Comedy |
 | 4–7 Mar | Tour of Antalya | Antalya province | Cycling |
-| Sun 14 Mar | [Kirill Richter](/events/kirill-richter-2027-03-14-muratpasa/) | AKM, Aspendos hall | Concert |
+| Sat 13 Mar | [Mavi Gri](/events/mavi-gri-konseri-2027-01-29-muratpasa/) (22:00; moved from 29 January) | Holly Stone Performance Hall | Concert |
 | Thu 18 Mar | [Cambazın Cenazesi](/events/cambazin-cenazesi-2027-03-18-muratpasa/) | Türkan Şoray Kültür Merkezi | Theatre |
 | Sun 21 Mar | [Ceviz Adam Müzikali](/events/ceviz-adam-muzikali-2027-03-21-konyaalti/) (13:00, 15:00, 17:00) | Nazım Hikmet, Konyaaltı | Children's show |
 | Sun 21 Mar | [Birbirimizi Hiç Göremeyecekmişiz](/events/birbirimizi-hic-goremeyecekmisiz-2027-03-21-konyaalti/) (20:30) | Nazım Hikmet, Konyaaltı | Theatre |
 | Thu 25 Mar | Soytarılar | Türkan Şoray Kültür Merkezi | Theatre |
 | Sat 27 Mar | Süper Patiler | Nazım Hikmet, Konyaaltı | Children's show |
 | 27 Mar–3 Apr | [Cornelia Pro-Am](/events/cornelia-pro-am-2027-03-27-serik/) | Cornelia Golf Club, Belek | Golf |
-| Wed 31 Mar | Boşanma Teklifi | Türkan Şoray Kültür Merkezi | Theatre |
+| Wed 31 Mar | [Fareler ve İnsanlar](/events/fareler-ve-insanlar-2027-03-31-muratpasa/) (Of Mice and Men, 20:30) | Türkan Şoray Kültür Merkezi | Theatre |
 
 Linked titles have their own page on our [events calendar](/events/). The rest are confirmed on Biletix or Biletinial with the year shown, but have no full listing yet.
 
@@ -55,10 +55,9 @@ Linked titles have their own page on our [events calendar](/events/). The rest a
 
 - **Rammstein Symphonic Experience**, Wednesday 3 February, 20:00, from ₺2,190 — the highest starting price on this list.
 - **Kocamın Karısı** ("My Husband's Wife"), Thursday 25 February, 20:00. A comedy about a ship's captain who sails between the two sides of the Aegean and keeps a wife on each, until Leda and Leyla find out about each other. Serkan Budak adapts and directs a story by Leda Sotirios, with Selda Özbek Orpak, Ebru Karanfilci and Hakkı Ergök. Biletinial sold it from ₺1,072 and Biletix from ₺1,430.
-- **[Olağanüstü Bir Gece](/events/olaganustu-bir-gece-2027-02-26-muratpasa/)**, Friday 26 February, 20:30, from ₺750 on Biletix (Biletinial showed from ₺900 on 5 December).
+- **[Olağanüstü Bir Gece](/events/olaganustu-bir-gece-2027-02-26-muratpasa/)**, Friday 26 February, 20:30, from ₺750 on both Biletix and Biletinial (Biletinial read on 31 December).
 - **[Cambazın Cenazesi](/events/cambazin-cenazesi-2027-03-18-muratpasa/)**, Thursday 18 March, 20:00: Firuze Engin's comedy-drama about a tightrope walker's funeral, with Ünal Yeter and Bülent Seyran.
 - **Soytarılar**, Thursday 25 March, 20:00, from ₺780 on Biletix.
-- **Boşanma Teklifi** ("A Divorce Proposal"), Wednesday 31 March, 20:30. Barbaros Uzunöner wrote it and plays opposite Merve Sevi: a man who backs the government and a woman who backs the opposition run their marriage like a quarrelsome coalition, until one asks the other for a divorce. It runs 75 minutes and is for ages 13 and up. Biletinial started at ₺900 and Biletix at ₺750.
 
 Prices on the two sites differ, sometimes by several hundred lira, because each runs its own discounts. Compare both before you pay.
 
@@ -67,14 +66,13 @@ Prices on the two sites differ, sometimes by several hundred lira, because each 
 The **Nazım Hikmet** congress and culture centre in Konyaaltı shows the year only on its 2027 dates, which makes them easy to trust. Biletinial's venue page lists:
 
 - [**Sefiller**](/events/sefiller-2027-02-02-konyaalti/) (Les Misérables), Tuesday 2 February at 20:00 — a 70-minute two-hander, from 560 ₺ on the event page.
-- [**Boeing Boeing**](/events/boeing-boeing-2027-02-09-konyaalti/), Tuesday 9 February at 20:30 — Camoletti's airline farce in Turkish, 120 minutes, 13+, from 1,370 ₺ on the event page (checked 17 December).
 - [**Bir Evlilik Müzikali**](/events/bir-evlilik-muzikali-2027-02-13-konyaalti/), Saturday 13 February at 20:00 — Öner Ateş's 70-minute musical comedy, 12+, from 767 ₺ on the event page (checked 17 December).
 - **Fehim Paşa Konağı**, Sunday 28 February, from ₺660.
 - **Süper Patiler**, Saturday 27 March, from ₺400 — a children's show, handy for a family trip.
 
 A few days later the same stage has [Lady Macbeth](/events/lady-macbeth-2027-04-03-konyaalti/) on 3 April. If you are in town at the end of January, Sergen Deveci's [Ketenpere / Olan](/events/sergen-deveci-ketenpere-olan-2027-01-29-konyaalti/) stand-up plays here on 29 January.
 
-Almost everything on these stages is in Turkish. Our guide to [theatre and comedy for non-Turkish speakers](/blog/antalya-theatre-comedy-non-turkish-speakers/) explains what works without the language: concerts and music shows such as Rock Sympho and Kirill Richter are the safest bets.
+Almost everything on these stages is in Turkish. Our guide to [theatre and comedy for non-Turkish speakers](/blog/antalya-theatre-comedy-non-turkish-speakers/) explains what works without the language: concerts and music shows such as Rock Sympho are the safest bets.
 
 ## Cycling: the Tour of Antalya and the Grand Prix races
 

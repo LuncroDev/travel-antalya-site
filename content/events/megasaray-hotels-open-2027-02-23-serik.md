@@ -13,11 +13,16 @@ source_url: "https://www.wtatennis.com/tournaments/1124/antalya-125-1/2027"
 source_urls: ["https://www.wtatennis.com/tournaments/1124/antalya-125-1/2027","https://www.wtatennis.com/tournaments/1124/antalya-125-1/2026","https://www.megasarayhotels.com/megasaray-club-belek/sports-area"]
 source_name: "WTA"
 ticket_url: "https://www.wtatennis.com/tournaments/1124/antalya-125-1/2027"
-last_checked: "2026-12-29"
+last_checked: "2026-12-31"
 excerpt: "Women's professional tennis on clay in Belek: the WTA 125 Megasaray Hotels Open, 23–28 February 2027, with 32 players in the singles draw."
 tagline: "A week of WTA 125 tennis on the Megasaray academy's outdoor clay courts in Belek. No Turkish needed."
 admission_note: "The WTA page publishes no ticket or spectator information, and the Megasaray pages we read don't mention the tournament. Ask the hotel or the academy before you travel to watch."
 verification_note: "The WTA tournament page gives 'February 23 - February 28, 2027' for the Megasaray Hotels Open in Antalya, Türkiye, status 'Upcoming', WTA 125, outdoor clay, 'Total $ Commitment' $115,000, singles draw 32 and doubles draw 16, played on 'outdoor clay courts at the Megasaray Tennis Academy'. The page opened as a stored copy of unknown date. The 2026 edition ran from 24 February to 1 March 2026. Checked 29 December 2026."
+organizer: ""
+performers: []
+tickets:
+  status: "none"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-megasaray-hotels-open-2027-02-23-serik-2.webp"
     alt: "A red clay tennis court with a covered terrace, pine trees and Megasaray Tennis Academy banners along the back fence"

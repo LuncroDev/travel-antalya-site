@@ -12,11 +12,21 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/secmen-lazim"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/secmen-lazim","https://biletinial.com/tr-tr/mekan/antalya-turkan-soray-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/secmen-lazim"
-last_checked: "2026-12-09"
+last_checked: "2026-12-31"
 excerpt: "Yunus Günçe's comedy Seçmen Lazım plays Türkan Şoray, Antalya, on Thursday 4 February 2027 at 20:30, after Alanya on the 3rd. In Turkish, 13+, from ₺920."
 tagline: "One day, four people and everything a country is going through, in an 85-minute Turkish comedy written by and starring Yunus Günçe."
 admission_note: "On 9 December 2026 Biletinial's event page showed a starting price of 920 ₺ and 1.097 ₺ for the first category, for both Antalya and Alanya. The venue's own list showed ₺830, probably before fees. A banner advertised a 30% December campaign ending on 31 December 2026 at 23:59. Age limit 13+, running time 85 minutes. ID may be checked. Unused tickets can't be refunded or exchanged; cancellations are accepted up to 48 hours before."
 verification_note: "Biletinial's event page lists, under February 2027, Wednesday 3 February 20:30 at Alanya Kültür Merkezi A Salonu and Thursday 4 February 20:30 at Antalya Türkan Şoray Kültür Merkezi, organiser CUK Fikir Prodüksiyon. The venue page also shows '4 Şubat 2027'. 4 February 2027 is a Thursday. Credits: written by Yunus Günçe, directed by Necmi Yapıcı, with Yunus Günçe and Işık Selin Günçe. Checked 9 December 2026."
+running_time: 85
+organizer: "CUK Fikir Prodüksiyon"
+performers:
+  - "Yunus Günçe"
+  - "Işık Selin Günçe"
+tickets:
+  status: "on_sale"
+  price_from: 920
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-secmen-lazim-2027-02-04-muratpasa-bn-1.jpg"
     alt: "Seçmen Lazım poster: four startled actors inside a yellow circle"

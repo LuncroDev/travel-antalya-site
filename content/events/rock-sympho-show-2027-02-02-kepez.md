@@ -12,11 +12,19 @@ source_url: "https://biletinial.com/tr-tr/muzik/prime-orchestra-rock-sympho-show
 source_urls: ["https://www.biletix.com/etkinlik/5UCOS/ANTALYA/en/rock-sympho-show-2027-02-02-2027-antalya","https://www.biletix.com/etkinlik-grup/5653617013/ANTALYA/en/rock-sympho-show-2027","https://biletinial.com/tr-tr/muzik/prime-orchestra-rock-sympho-show"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/muzik/prime-orchestra-rock-sympho-show"
-last_checked: "2026-12-29"
+last_checked: "2026-12-31"
 excerpt: "Prime Orchestra brings its Rock Sympho Show to the Aspendos Hall of Antalya's AKM on Wednesday 3 February 2027 at 20:00. The date and venue have changed."
 tagline: "Prime Orchestra's rock programme with orchestra, singers and a light show, on its 2027 Türkiye tour."
 admission_note: "Biletinial lists an age limit of 3+. ID is required at the door for age-restricted or discounted tickets."
 verification_note: "On 29 December 2026 Biletinial's event page listed one Antalya session, Wednesday 3 February 2027 at 20:00, at Antalya Atatürk Kültür Merkezi - Aspendos Salonu, and the tour as '4 şehirde 4 seans · 03 Şubat – 07 Şubat' (Ankara 4, Bursa 6, İzmir 7 February). 3 February 2027 is a Wednesday. When we first checked on 9 November 2026, Biletix and Biletinial gave Tuesday 2 February at Mimar Sinan Kongre Merkezi in Kepez; we could not reopen the Biletix page on 29 December. No end time, running order or setlist is published."
+organizer: "U Concert"
+performers:
+  - { name: "Prime Orchestra", type: "MusicGroup" }
+tickets:
+  status: "on_sale"
+  price_from: 1556
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-rock-sympho-show-2027-02-02-kepez-bn-1.jpg"
     alt: "Rock Sympho Show poster: a winged red and silver logo above a conductor and a cheering crowd"

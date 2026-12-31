@@ -12,11 +12,25 @@ source_url: "https://biletinial.com/tr-tr/muzik/floransa-anilari-cihat-askin-goz
 source_urls: ["https://biletinial.com/tr-tr/muzik/floransa-anilari-cihat-askin-gozde-yasar-ve-cameratalia?cinemaBranchId=13605","https://biletinial.com/tr-tr/mekan/re-kultursanat","https://biletinial.com/en-tr/venue/re-kultursanat","https://biletinial.com/tr-tr/muzik/ii-uluslararasi-antalya-oda-muzigi-festivali-kombine"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/muzik/floransa-anilari-cihat-askin-gozde-yasar-ve-cameratalia?cinemaBranchId=13605"
-last_checked: "2026-11-22"
+last_checked: "2026-12-31"
 excerpt: "Tchaikovsky's Souvenir de Florence with Cihat Aşkın, Gözde Yaşar and Cameratalia closes the Antalya Chamber Music Festival at Re22, 21 January 2027, 20:00."
 tagline: "A string sextet closing night in Kaleiçi: Tchaikovsky's Florence souvenir, played by six string players."
 admission_note: "On 22 November 2026 Biletinial's event page showed a starting price of ₺1,232, while its venue listing showed ₺1,100 for the same concert; the full price bands did not load. Age limit 8+. Biletinial's rules: unused tickets can't be refunded or changed, changes are at the organiser's discretion, ID is checked for age-limited and discounted tickets, and late arrivals are not guaranteed entry."
 verification_note: "Biletinial's event page shows one Antalya session: month heading 'Ocak 2027', session line 'Antalya Perşembe 2027 · 20:00', '21 Ocak – 21 Ocak'. 21 January 2027 is a Thursday. The Re22 venue listing on Biletinial also shows '21 Ocak 2027'. The event page names the six players, the work and the organiser (Re22 Kültür Sanat) and calls it the festival's closing concert. No cancellation or sold-out notice was shown. Checked 22 November 2026."
+organizer: "Re22 Kültür Sanat"
+performers:
+  - "Cihat Aşkın"
+  - "Gözde Yaşar"
+  - { name: "Cameratalia", type: "MusicGroup" }
+  - "Can Özhan"
+  - "Sevinç Duran Yalaz"
+  - "Sonat Serbest"
+  - "Pelin Baysal Ateşok"
+tickets:
+  status: "on_sale"
+  price_from: 1232
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-floransa-anilari-2027-01-21-muratpasa-r01.jpg"
     alt: "Festival poster for Floransa Anıları on 21 January 2027 at Re22, a Tchaikovsky programme with Cihat Aşkın and Cameratalia, showing a violinist in a dark suit."

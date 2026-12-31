@@ -18,6 +18,11 @@ excerpt: "Türkiye's national golf open, a DP World Tour event, at National Golf
 tagline: "Four days of DP World Tour golf at Belek's oldest course, a short drive from the beach hotels. No Turkish needed."
 admission_note: "No 2027 tickets were on sale on 31 December 2026: the DP World Tour's event page has a Tickets button but no prices or on-sale date. In 2026 Biletix sold daily tickets, valid only on the date printed, with gates opening at 07:00 on the final day."
 verification_note: "The DP World Tour's event page gives '29 Apr - 2 May 2027', 'National GC', 'Belek, Antalya, Türkiye', filed under the 'Asian Swing'. The tour's 2027 schedule page lists 'Apr 29 - May 02, 2027'. Read on 31 December 2026. Prize fund, field and tee times are not published yet."
+organizer: ""
+performers: []
+tickets:
+  status: "not_yet_on_sale"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-national-golf-club-p01.webp"
     alt: "A green guarded by a stone-edged pond with a fountain and a bunker, umbrella pines behind and the white clubhouse on the right"

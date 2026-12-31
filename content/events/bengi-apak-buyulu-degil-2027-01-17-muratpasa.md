@@ -12,11 +12,20 @@ source_url: "https://biletinial.com/tr-tr/theatre/bengi-apak-stand-up"
 source_urls: ["https://biletinial.com/tr-tr/theatre/bengi-apak-stand-up","https://biletinial.com/en-tr/venue/antalya-turkan-soray-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/theatre/bengi-apak-stand-up"
-last_checked: "2026-12-04"
+last_checked: "2026-12-27"
 excerpt: "Bengi Apak brings the final season of her stand-up show Büyülü Değil to Türkan Şoray, Muratpaşa, on Sunday 17 January 2027 at 20:00. 16+, 70 minutes."
 tagline: "A one-night Antalya stop for a podcast comedian's three-season solo set, on its farewell tour."
 admission_note: "On 4 December 2026 Biletinial's event page showed the Antalya session on pre-sale ('Ön Satış') with a starting price of 548 TL and two bands: '2. Kategori Ön Satış' at 767 TL and '1. Kategori Ön Satış' at 877 TL. Biletinial's Türkan Şoray venue page showed 'from ₺500' for the same show, so check the total at checkout. Age limit 16+ ('Yaş Sınırı'); running time '70 dakika'; no interval is mentioned. Organiser: Sud Yapım. Biletinial's rules: tickets not used on the day and at the time are void, with no refund or change of the ticket or service fee; if you can't use a ticket for a reason other than force majeure or cancellation, contact Biletinial at least 48 hours before the start ('en geç etkinlik saatinden 48 saat önceye kadar'); the organiser may change seats if the seating plan requires it; ID is checked for age-limited and discounted tickets; Biletinial takes no responsibility for admission if you arrive late. The page does not say what language the show is in."
 verification_note: "Biletinial's event page shows the month heading 'Ocak 2027' ('5 seans') with the Antalya session tile 'OCA 17' and the line 'Antalya Pazar 2027 · 20:00' at 'Antalya Türkan Şoray Kültür Merkezi', labelled 'Ön Satış', with no İptal, Ertelendi or Tükendi label; the tour summary reads '8 şehirde 9 seans · 10 Aralık – 08 Nisan'. 17 January 2027 is a Sunday, matching 'Pazar'. The page gives 'Yaş Sınırı' 16+, 'Süre' '70 dakika' and Sud Yapım as organiser, and its description says Apak is touring with the last season ('son sezonuyla') of a show she has staged for three seasons. Biletinial's Türkan Şoray venue page lists the show on '17 January 2027' from ₺500 and gives the address 'Yeşilbahçe, Çınarlı Cd. No:7, 07160 Muratpaşa/Antalya'. Checked 4 December 2026."
+running_time: 70
+organizer: "Sud Yapım"
+performers:
+  - "Bengi Apak"
+tickets:
+  status: "on_sale"
+  price_from: 548
+  currency: "TRY"
+  checked: "2026-12-27"
 photos_official:
   - src: "/images/uploads/venue-bengi-apak-buyulu-degil-2027-01-17-muratpasa-bn-1.jpg"
     alt: "Bengi Apak on stage with a microphone"

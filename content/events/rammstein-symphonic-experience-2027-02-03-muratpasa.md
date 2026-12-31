@@ -12,11 +12,19 @@ source_url: "https://biletinial.com/en-tr/muzik/rammstein-symphonic-experience"
 source_urls: ["https://biletinial.com/en-tr/muzik/rammstein-symphonic-experience","https://www.biletix.com/etkinlik/6GSS1/TURKIYE/tr/music-rammstein-symphonic-experience-03-02-2027-antalya","https://biletinial.com/en-tr/mekan/antalya-turkan-soray-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/en-tr/muzik/rammstein-symphonic-experience"
-last_checked: "2026-12-08"
+last_checked: "2026-12-31"
 excerpt: "A live orchestra plays Rammstein's music at Türkan Şoray, Antalya, on Wednesday 3 February 2027, 20:00. A tribute show, not the band. From ₺2,190."
 tagline: "A symphonic tribute to Rammstein with a full live orchestra, lights and visuals. The band itself does not appear."
 admission_note: "On 8 December 2026 Biletinial showed a starting price of 2.190 ₺, with category 3 at 2.990 ₺, category 2 at 4.100 ₺ and category 1 at 4.990 ₺. Biletix also sells from 2.190 ₺. Running time 75 minutes. No age limit is printed, but Biletinial's rules say ID may be needed. Unused tickets can't be refunded or exchanged, and cancellation requests must be made at least 48 hours before the show."
 verification_note: "Biletinial's event page lists one session: Wednesday 3 February 2027, 20:00, Antalya Türkan Şoray Kültür Merkezi, organiser GSS Performans Sanatları, with no sold-out or cancelled label. Biletix's event page gives the same date, year, time and venue. 3 February 2027 is a Wednesday. Both pages say the show is not a concert by the band's original members. The orchestra, conductor and singers are not named. Checked 8 December 2026."
+running_time: 75
+organizer: "GSS Performans Sanatları"
+performers: []
+tickets:
+  status: "on_sale"
+  price_from: 2190
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-rammstein-symphonic-experience-2027-02-03-muratpasa-bn-1.jpg"
     alt: "Rammstein Symphonic Experience poster: an orchestra and its conductor in red light"

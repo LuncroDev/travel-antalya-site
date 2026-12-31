@@ -7,7 +7,7 @@ venue: "The Bar Kaleiçi"
 district_slug: "muratpasa"
 source_url: "https://www.bubilet.com.tr/antalya/etkinlik/gokhan-turkmen-konseri"
 source_name: "Bubilet"
-last_checked: "2026-11-09"
+last_checked: "2026-12-31"
 ticket_url: "https://www.bubilet.com.tr/antalya/etkinlik/gokhan-turkmen-konseri"
 category: "Concerts"
 neighborhood: "Kaleiçi"
@@ -15,6 +15,14 @@ excerpt: "Singer Gökhan Türkmen performs a standing concert at The Bar in Kale
 tagline: "Singer Gökhan Türkmen performs a standing concert at The Bar in Kaleiçi."
 time_display: "22:00"
 verification_note: "Day, month, start time and venue are shown on the individual primary ticketing page. The year is established from the current upcoming listing and its matching weekday/date calendar. End time and age restrictions were not verified. Check the linked source before travel."
+organizer: "The Bar Kaleiçi"
+performers:
+  - "Gökhan Türkmen"
+tickets:
+  status: "on_sale"
+  price_from: 1200
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-gokhan-turkmen-2027-01-20-muratpasa-bn-1.jpg"
     alt: "Gökhan Türkmen in a red jacket and white vest"

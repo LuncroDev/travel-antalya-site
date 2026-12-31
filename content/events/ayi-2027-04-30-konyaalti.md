@@ -12,11 +12,21 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/ayi-aspendos?cinemaBranchId=17
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/ayi-aspendos?cinemaBranchId=17215","https://biletinial.com/tr-tr/tiyatro/ayi-aspendos?cinemaBranchId=16161","https://biletinial.com/mekan/konyaalti-nazim-hikmet-km-yeditepe"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/ayi-aspendos?cinemaBranchId=17215"
-last_checked: "2026-12-20"
+last_checked: "2026-12-31"
 excerpt: "Aspendos Tiyatro plays Chekhov's comedy Ayı (The Bear) at Konyaaltı's Nazım Hikmet centre on Friday 30 April 2027 at 20:00, and in Alanya on 1 May."
 tagline: "Chekhov's short comedy of a grieving widow, a furious creditor and a quarrel that turns into love, played by Aspendos Tiyatro."
 admission_note: "On 20 December 2026 Biletinial's event page priced the Konyaaltı show from 840 ₺, with categories at 896 ₺ (3rd), 1.008 ₺ (2nd) and 1.120 ₺ (1st); the venue list showed ₺750, probably before fees. The Alanya session on 1 May 2027 is priced from 840 ₺ (896, 952 and 1.120 ₺). No age limit or running time is given. Unused tickets are void; for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start. The organiser may change seats, ID is needed for age limits and discounts, and Biletinial takes no responsibility for latecomers."
 verification_note: "Biletinial's event page for the Konyaaltı venue, opened on 20 December 2026, shows 'Ayı', 'Nisan 2027', '30 Nisan – 30 Nisan', 'Antalya Cuma 2027 · 20:00', 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi' and organiser 'Aspendos Tiyatro', with playwright Anton Çehov, director Fulya Selvi and cast Kenan Pekdiker, Fulya Selvi and Berker Selvi. The Alanya session reads 'Mayıs 2027', '01 Mayıs – 01 Mayıs', 'Antalya Cumartesi 2027 · 18:00', Alanya Kültür Merkezi. The Nazım Hikmet venue list shows 'Ayı | 30 Nisan 2027 | ₺750'. 30 April 2027 is a Friday and 1 May 2027 a Saturday. Checked 20 December 2026."
+organizer: "Aspendos Tiyatro"
+performers:
+  - "Kenan Pekdiker"
+  - "Fulya Selvi"
+  - "Berker Selvi"
+tickets:
+  status: "on_sale"
+  price_from: 840
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-ayi-2027-04-30-konyaalti-bn-1.jpg"
     alt: "Ayı poster: a woman in a red dress and a man in a green coat point at each other in an old drawing room"

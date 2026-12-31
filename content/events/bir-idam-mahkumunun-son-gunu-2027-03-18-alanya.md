@@ -12,11 +12,20 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/bir-idam-mahkumunun-son-gunu-t
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/bir-idam-mahkumunun-son-gunu-tiyatro-oyunuu","https://biletinial.com/tr-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/bir-idam-mahkumunun-son-gunu-tiyatro-oyunuu"
-last_checked: "2026-12-10"
+last_checked: "2026-12-31"
 excerpt: "Oğuz Öztaş's one-man stage version of Victor Hugo's novel plays Alanya on Thursday 18 March 2027 and Konyaaltı on Tuesday 11 May 2027, both 20:00. 16+."
 tagline: "Victor Hugo's novel of a man waiting for the guillotine, as a 70-minute one-man show in Turkish, in Alanya in March and Antalya in May."
 admission_note: "On 10 December 2026 Biletinial's event page showed 896 ₺, 1.120 ₺ and 1.344 ₺ for Alanya (18 March 2027) and a single price of 1.344 ₺ for Konyaaltı (11 May 2027); the Konyaaltı venue list showed ₺1200, probably before fees. Every session carried a 'buy two, get one free' offer. Age limit 16+, running time 70 minutes. ID is checked for age limits and discounted tickets. Unused tickets can't be refunded or changed."
 verification_note: "Biletinial's event page lists six sessions from 12 December 2026 to 11 May 2027, all organised by Venorganizasyon. The two in Antalya province read Thursday 18 March 2027, 20:00, Alanya Kültür Merkezi B Salonu, and Tuesday 11 May 2027, 20:00, Konyaaltı Nazım Hikmet Kültür Merkezi; the Konyaaltı venue page also shows '11 Mayıs 2027'. 18 March 2027 is a Thursday and 11 May 2027 a Tuesday. Credits on the page: Victor Hugo (author), Oğuz Öztaş (stage adaptation and sole performer), Sertaç Yekeboğa (director), produced by Tiyatro Go. Checked 10 December 2026."
+running_time: 70
+organizer: "Venorganizasyon"
+performers:
+  - "Oğuz Öztaş"
+tickets:
+  status: "on_sale"
+  price_from: 896
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-bir-idam-mahkumunun-son-gunu-2027-03-18-alanya-bn-1.jpg"
     alt: "Bir İdam Mahkumunun Son Günü poster: a bearded man behind the bars of a prison cell"

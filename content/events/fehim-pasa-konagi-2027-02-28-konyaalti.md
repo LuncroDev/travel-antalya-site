@@ -12,11 +12,35 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/fehim-pasa-konagi-baskent?cine
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/fehim-pasa-konagi-baskent?cinemaBranchId=17215","https://biletinial.com/tr-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi","https://www.haberturk.com/fehim-pasa-konagi-cso-ada-ankara-da-3776614"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/fehim-pasa-konagi-baskent?cinemaBranchId=17215"
-last_checked: "2026-11-30"
+last_checked: "2026-12-31"
 excerpt: "Fehim Paşa Konağı, a musical comedy with live music and dance from Başkent Sanat Merkezi, plays Konyaaltı on Sunday 28 February 2027 at 20:00."
 tagline: "A playful son, a pasha's harem that wants a party and a love affair with the pasha's daughter: a traditional Turkish comedy with songs, live music and dance."
 admission_note: "On 30 November 2026 Biletinial sold the Antalya date from ₺660, the same figure as its venue list, and showed category 1 at ₺850. Running time 120 minutes. No age limit is given; the rules only say that age limits apply and ID may be checked. Biletinial's rules say unused tickets can't be refunded or changed, you should contact Biletinial at least 48 hours ahead if you can't attend, and latecomers are not guaranteed entry. The play is in Turkish, with no surtitles mentioned."
-verification_note: "Biletinial's event page lists one session only. Under the month heading 'Şubat 2027' it shows day 28 ('ŞUB 28') as 'Antalya Pazar 2027 · 20:00' at Konyaaltı Nazım Hikmet KM Tarık Akan Salonu, from 660 ₺, organiser Başkent Sanat Merkezi, with no cancelled, postponed or sold-out label. Biletinial's Nazım Hikmet venue list shows '28 Şubat 2027'. 28 February 2027 is a Sunday. The event page gives the plot, genre (comedy) and running time, but names no writer, director or cast. Biletix's Nazım Hikmet venue page (070TT) could not be opened today. Background on the 1908 setting and the traditional forms comes from a Habertürk listing for a March 2025 Ankara performance, not from the Antalya listing. Checked 30 November 2026."
+verification_note: "Biletinial's event page lists one session only. Under the month heading 'Şubat 2027' it shows day 28 ('ŞUB 28') as 'Antalya Pazar 2027 · 20:00' at Konyaaltı Nazım Hikmet KM Tarık Akan Salonu, from 660 ₺, organiser Başkent Sanat Merkezi, with no cancelled, postponed or sold-out label. Biletinial's Nazım Hikmet venue list shows '28 Şubat 2027'. 28 February 2027 is a Sunday. The event page gives the plot, genre (comedy) and running time, but named no writer, director or cast then. Biletix's Nazım Hikmet venue page (070TT) could not be opened today. Background on the 1908 setting and the traditional forms comes from a Habertürk listing for a March 2025 Ankara performance, not from the Antalya listing. Checked 30 November 2026. Read again on 31 December 2026: the page now names the writer, the director and a cast of 16."
+running_time: 120
+organizer: "Başkent Sanat Merkezi"
+performers:
+  - "Aytekin Kobat"
+  - "Volkan Özbay"
+  - "Burcu Demiralay"
+  - "Tamer Aykut"
+  - "Banu Güngören İnal"
+  - "Behice Şafak Ermiş"
+  - "İlayda Şallı Vural"
+  - "Ece Erdoğan"
+  - "Halil Kılıç"
+  - "Kıvanç Şeran"
+  - "Serdar Koşal"
+  - "Erdeniz Altın"
+  - "Suat Sekmen"
+  - "Ramazan Çulhaoğlu"
+  - "Didem Yılmaz"
+  - "Özlem Berat"
+tickets:
+  status: "on_sale"
+  price_from: 660
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-fehim-pasa-konagi-2027-02-28-konyaalti-bn-1.png"
     alt: "Fehim Paşa Konağı poster: a carved red armchair in front of theatre curtains"
@@ -42,7 +66,7 @@ photo_source: "https://www.biletimgo.com/mekan/konyaalti-nazim-hikmet-fuar-ve-ko
 
 Rasim, who once did the rough work for Fehim Paşa, is unhappy with his son. Yusuf is playful and soft-hearted, not the tough lad his father wanted, so Rasim takes him to the pasha's mansion. At the same time the harem hears about a party at a rival household and presses the pasha to throw one of his own. Word gets round that Yusuf can do puppet shows and impressions, so he is hired to entertain the women. Then he falls for the pasha's daughter, Mihriban.
 
-Biletinial describes it as a traditional musical comedy with live music, cheerful songs and dancing. A Habertürk listing for an Ankara performance in March 2025 adds that the story is set in 1908 Istanbul and borrows from orta oyunu, meddah storytelling and shadow theatre. The Antalya listing names no writer, director or cast.
+Biletinial describes it as a traditional musical comedy with live music, cheerful songs and dancing. A Habertürk listing for an Ankara performance in March 2025 adds that the story is set in 1908 Istanbul and borrows from orta oyunu, meddah storytelling and shadow theatre. **Turgut Özakman** wrote it, and **Aytekin Kobat** directs and leads a cast of sixteen.
 
 ## Date, venue and running time
 

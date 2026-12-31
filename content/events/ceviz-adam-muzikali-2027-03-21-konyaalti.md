@@ -12,11 +12,19 @@ source_url: "https://biletinial.com/de-tr/TIYATRO/ceviz-adam-muzikali"
 source_urls: ["https://biletinial.com/de-tr/TIYATRO/ceviz-adam-muzikali","https://biletinial.com/tr-tr/theatre/ceviz-adam-muzikali","https://biletinial.com/tr-tr/tiyatro/ceviz-adam-muzikali","https://biletinial.com/mekan/konyaalti-nazim-hikmet-km-hun"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/ceviz-adam-muzikali"
-last_checked: "2026-12-22"
+last_checked: "2026-12-31"
 excerpt: "Poetika Yapım's 45-minute Ceviz Adam musical for children plays Konyaaltı's Nazım Hikmet centre on Sunday 21 March 2027 at 13:00, 15:00 and 17:00."
 tagline: "The YouTube favourite Ceviz Adam and his friends sing and dance through road safety, saving water and recycling in a 45-minute family musical."
 admission_note: "On 22 December 2026 Biletinial's event page priced all three Konyaaltı shows from 784 ₺, with no other seat categories shown; its Nazım Hikmet venue list showed ₺700. Every audience member needs a ticket, parents included ('Veli bilete tabidir. Tüm izleyiciler bilete tabidir.'). Rated suitable for a general audience, with no lower age limit given; running time 45 minutes. Tickets not used on the printed date and time are void and can't be refunded or changed; for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start. The organiser may change seats, ID is required at the venue for age limits and discounted tickets, and Biletinial takes no responsibility for admitting latecomers. The listing is in Turkish and mentions no other language."
 verification_note: "Biletinial's event page, opened on 22 December 2026 in its de-tr version (no stored-copy date shown), has the month heading 'Mart 2027' and three tiles 'MAR 21' with 'Antalya Pazar 2027 · 13:00', 'Antalya Pazar 2027 · 15:00' and 'Antalya Pazar 2027 · 17:00' at 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi', each with 'Organizasyon: Poetika Yapım' and 'Başlangıç Fiyatı 784 ₺' and no category prices, inside the summary '3 şehirde 7 seans · 26 Aralık – 21 Mart', with no sold-out, cancelled, postponed or 'Bu Etkinlik Gerçekleşti' label. 21 March 2027 is a Sunday, matching 'Pazar'. The tr-tr/theatre version came back as a stored copy dated 19 December 2026 with the same three sessions; the tr-tr/tiyatro version came back as an older stored copy dated 15 December 2026 that lists the 20 December 2026 Konyaaltı shows but no March date yet. Etkinlik Türü 'Çocuk Oyunu', Süre '45 dakika', 'Genel İzleyici İçin Uygundur', 'Pedagog onaylıdır'. Credits: Yönetmen Hüseyin Öztürk, Müzik Murat Aşkan, Dekor Tasarım Tuğçe Öztürk, Koordinatör Emre Öztürk, Sahne Amiri Miray Çelik, Afiş Tasarım Yaşar Kumral, Organizatör Berkan Öz, Psikolog Sedanur Korkmaz; the page has no cast list with roles. The rules also mention 'Hilltown Seyirlik Sahne', a venue that is not on the session list. Biletinial's Nazım Hikmet venue page (no stored-copy date shown) lists 'Ceviz Adam Müzikali', '21 Mart 2027', ₺700, between 'Davetli Misafir' (19 Mart 2027, ₺900) and 'Süper Patiler' (27 Mart 2027, ₺400). Checked 22 December 2026."
+running_time: 45
+organizer: "Poetika Yapım"
+performers: []
+tickets:
+  status: "on_sale"
+  price_from: 784
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-ceviz-adam-muzikali-2027-03-21-konyaalti-bn-1.jpg"
     alt: "Ceviz Adam poster: a smiling cartoon walnut with a dinosaur, a caterpillar and a unicorn"

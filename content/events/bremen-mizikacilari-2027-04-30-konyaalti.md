@@ -12,11 +12,18 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/bremen-mizikacilari-aspendos"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/bremen-mizikacilari-aspendos","https://cdn.biletinial.com/sq-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi","https://biletinial.com/tr-tr/tiyatro/ayi-aspendos"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/bremen-mizikacilari-aspendos"
-last_checked: "2026-12-18"
+last_checked: "2026-12-31"
 excerpt: "Aspendos Tiyatro's children's play of the Grimm tale, ages 2+, at Konyaaltı's Nazım Hikmet centre on Friday 30 April 2027 at 18:00, from 504 ₺."
 tagline: "A donkey, a dog and a rooster run away to become musicians: the Grimm tale as a Turkish children's play by Aspendos Tiyatro."
 admission_note: "On 18 December 2026 Biletinial's event page priced the Antalya session from 504 ₺, with 3rd category at 560 ₺, 2nd category at 616 ₺ and 1st category at 672 ₺; its Nazım Hikmet venue page, read the same day, listed the play from ₺450. Age limit 2+. The page gives no running time and doesn't say whether children need their own ticket or must come with an adult. Tickets not used on the printed date and time are void; if you can't go for a reason other than force majeure or cancellation, the page asks you to contact Biletinial at least 48 hours before the start. The organiser may change seats, ID is required at the venue for the age limit and for discounted tickets, and the rules include a clause on late arrival. The page doesn't state a language; the listing and description are in Turkish."
 verification_note: "Biletinial's event page, opened on 18 December 2026 (no stored-copy date shown), has the month heading 'Nisan 2027' and the Antalya session: tile 'NİS 30' with 'Antalya Cuma 2027 · 18:00' at 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi', 'Organizasyon: Aspendos Tiyatro', 'Başlangıç Fiyatı 504 ₺', '3. Kategori 560 ₺', '2. Kategori 616 ₺', '1. Kategori 672 ₺', inside the tour summary '12 şehirde 13 seans · 19 Aralık – 04 Mayıs', with no sold-out, cancelled, postponed or 'Bu Etkinlik Gerçekleşti' label. 30 April 2027 is a Friday, matching 'Cuma'. Under 'Mayıs 2027' a second Antalya-province session follows: tile 'MAY 1', 'Antalya Cumartesi 2027 · 16:00' at 'Alanya Kültür Merkezi', from 448 ₺ (1 May 2027 is a Saturday). Etkinlik Türü 'Çocuk Oyunu', Yaş Sınırı '2+'. The page names no writer, director or cast and gives no running time; its description says the play is inspired by the Grimm brothers' tale. Biletinial's Nazım Hikmet venue page (Albanian-language version on cdn.biletinial.com, read 18 December 2026, no copy date shown) lists 'Bremen Mızıkacıları', '30 prill 2027', from ₺450, and 'Ayı' on the same date from ₺750. The Ayı event page (a stored copy dated 3 December 2026) calls it Chekhov's classic comedy and names Aspendos Tiyatro as organiser. Checked 18 December 2026."
+organizer: "Aspendos Tiyatro"
+performers: []
+tickets:
+  status: "on_sale"
+  price_from: 504
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-bremen-mizikacilari-2027-04-30-konyaalti-bn-1.jpg"
     alt: "Bremen Mızıkacıları poster: a rooster on a dog on a donkey in a forest"
@@ -57,4 +64,4 @@ Can't make Friday? The same production plays the **Alanya Kültür Merkezi** the
 
 ## More that week
 
-The same company plays [*Ayı*](/events/ayi-2027-04-30-konyaalti/), its Chekhov comedy, at 20:00 that evening. Earlier in the month, [Lady Macbeth](/events/lady-macbeth-2027-04-03-konyaalti/) and [Emir Can İğrek](/events/emir-can-igrek-konseri-2027-04-10-konyaalti/) play the same venue. See the season in [Antalya in April and May 2027](/blog/antalya-april-may-2027-whats-on/), get ideas from [is Antalya good for families?](/blog/is-antalya-good-for-families-things-to-do-in-antalya-with-kids/), browse [family events in Antalya](/events/category/family/), or read our [Konyaaltı](/destinations/konyaalti/) and [Alanya](/destinations/alanya/) guides.
+The same company plays [*Ayı*](/events/ayi-2027-04-30-konyaalti/), its Chekhov comedy, at 20:00 that evening. [Lady Macbeth](/events/lady-macbeth-2027-04-03-konyaalti/) plays the same venue on 3 April, and [Emir Can İğrek](/events/emir-can-igrek-konseri-2027-04-10-konyaalti/) on 9 May. See the season in [Antalya in April and May 2027](/blog/antalya-april-may-2027-whats-on/), get ideas from [is Antalya good for families?](/blog/is-antalya-good-for-families-things-to-do-in-antalya-with-kids/), browse [family events in Antalya](/events/category/family/), or read our [Konyaaltı](/destinations/konyaalti/) and [Alanya](/destinations/alanya/) guides.

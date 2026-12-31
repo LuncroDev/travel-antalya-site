@@ -11,7 +11,7 @@ eleventyExcludeFromCollections: true
 {% set ev = event.data %}{% set shots = ev | eventPhotos(editorialPhotos) %}{% set poster = shots.poster %}{% set md = ev.start_date | monthDay %}
 <section class="page-hero">{{ eventHero(ev, shots.strip) }}</section>
 <div class="container" data-event-directory>
-  <div class="ev-page{% if not poster %} no-poster{% endif %}" data-event data-title="{{ ev.title | escape }}" data-venue="{{ ev.venue | escape }}" data-category="{{ ev.category | escape }}" data-start="{{ ev.start_date | eventDate }}" data-end="{{ ev.end_date | eventDate }}" data-verified="{{ ev.date_verified }}" data-uncertain="{{ ev.status_uncertain }}">
+  <div class="ev-page{% if not poster %} no-poster{% endif %}" data-event data-title="{{ ev.title | escape }}" data-venue="{{ ev.venue | escape }}" data-category="{{ ev.category | escape }}" data-start="{{ ev.start_date | eventDate }}" data-end="{{ ev.end_date | eventDate }}" data-verified="{{ ev.date_verified }}" data-uncertain="{{ ev.status_uncertain }}" data-cancelled="{{ ev.cancelled }}">
     <div class="ev-head">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/events/">Events</a> <span aria-hidden="true">/</span> <a href="/events/category/{{ ev.category | slugify }}/">{{ ev.category }}</a></nav>
       <p class="eyebrow">{{ ev.category }}</p>
@@ -23,6 +23,14 @@ eleventyExcludeFromCollections: true
       <div class="side-card detail-side">
         {% if md.day and ev.date_verified %}<div class="ev-when"><span class="date-badge"><small>{{ md.month }}</small><strong>{{ md.day }}</strong></span><div><strong>{{ ev | eventDateLabel }}</strong>{% if ev | cardTime %}<span class="muted">{{ ev | cardTime }}</span>{% endif %}</div></div>{% endif %}
         <dl><div><dt>Venue</dt><dd>{{ ev.venue }}</dd></div><div><dt>Area</dt><dd>{{ ev.neighborhood }}</dd></div></dl>
+        {% set price = ev | ticketPrice %}{% set state = ev | ticketState %}{% set stage = ev | performerNames %}
+        {% if ev.previous_start_date or ev.running_time or stage or ev.organizer or (not ev.cancelled and (price or state)) %}<dl class="ev-more">
+          {% if ev.previous_start_date %}<div><dt>New date</dt><dd>Moved from {{ {start_date: ev.previous_start_date, date_verified: true} | eventDateLabel }}</dd></div>{% endif %}
+          {% if not ev.cancelled and (price or state) %}<div><dt>{{ 'Price' if price else 'Tickets' }}</dt><dd>{{ price or state }}{% if price and state %}<small>{{ state }}</small>{% endif %}</dd></div>{% endif %}
+          {% if stage %}<div><dt>{{ 'Performing' if ev.category in ['Concerts', 'Ballet & music'] else 'On stage' }}</dt><dd>{{ stage }}</dd></div>{% endif %}
+          {% if ev.running_time %}<div><dt>Length</dt><dd>{{ ev.running_time }} minutes</dd></div>{% endif %}
+          {% if ev.organizer %}<div><dt>Organiser</dt><dd>{{ ev.organizer }}</dd></div>{% endif %}
+        </dl>{% endif %}
         {% if ev.admission_note %}{% if ev.admission_note | length > 220 %}<details class="event-admission-note"><summary>Entry and ticket rules</summary><p>{{ ev.admission_note }}</p></details>{% else %}<p class="event-admission-note"><strong>Entry:</strong> {{ ev.admission_note }}</p>{% endif %}{% endif %}
         <a href="{{ (ev.ticket_url or ev.source_url) | escape }}" target="_blank" rel="noopener noreferrer" class="btn btn-orange">{{ 'Tickets & info' if ev.ticket_url else ev.source_name }} {{ icon('external') }}</a>
         <p class="small">Via {{ ev.source_name }}. Schedules and entry conditions can change — verify before you buy or travel.</p>

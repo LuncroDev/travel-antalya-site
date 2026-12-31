@@ -12,11 +12,23 @@ source_url: "https://biletinial.com/tr-tr/opera-bale/yunus-emre-oratoryosu-antal
 source_urls: ["https://biletinial.com/tr-tr/opera-bale/yunus-emre-oratoryosu-antalya-dob","https://biletinial.com/en-tr/opera-ballet/yunus-emre-oratoryosu-antalya-dob?cinemaBranchId=1271","https://biletinial.com/tr-tr/opera-bale/antalya"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/opera-bale/yunus-emre-oratoryosu-antalya-dob"
-last_checked: "2026-12-29"
+last_checked: "2026-12-31"
 excerpt: "Antalya State Opera and Ballet performs the Yunus Emre Oratorio, for choir, soloists and orchestra, on Saturday 30 January 2027 at 20:00."
 tagline: "A landmark Turkish oratorio for choir, soloists and orchestra, by the city's state opera company. Sung in Turkish."
 admission_note: "On 29 December 2026 Biletinial's event page showed the session as 'Yakında' (coming soon), with sales opening on Thursday 31 December at 10:30, and printed no prices yet. The company's other January shows start from 125 ₺. Age limit 7+. No running time is printed."
 verification_note: "Biletinial's event page shows one session on 30 Ocak 2027, Cumartesi, at 20:00, at 'Antalya Haşim İşcan K.M. Opera Sahnesi', event type 'Senfonik Konser', age limit 7+, with sales opening '31 Aralık Perşembe 10:30'. 30 January 2027 is a Saturday, matching 'Cumartesi'. Biletinial's Antalya opera and ballet list also shows the date as 30 Ocak 2027. The page text names no performers, but the company's poster on the same page reads 'A. Adnan Saygun', '30 OCAK, CTS | 20.00' and lists the conductor, chorus master, four soloists and concertmaster named on this page. Checked 29 December 2026."
+organizer: "Antalya State Opera and Ballet"
+performers:
+  - "Hasan Niyazi Tura"
+  - "Sema Çavuşoğlu"
+  - "Tuğçe Oğuzülgen"
+  - "Devrim Demirel"
+  - "Engin Suna"
+  - { name: "Antalya State Opera and Ballet", type: "PerformingGroup" }
+tickets:
+  status: "not_yet_on_sale"
+  sale_opens: "2026-12-31T10:30"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-yunus-emre-oratoryosu-2027-01-30-muratpasa-bn-1.jpg"
     alt: "Yunus Emre Oratoryosu poster: a robed figure seen from behind on a hill at sunrise"

@@ -27,9 +27,7 @@ For the weather side of the question, read [is January a bad time to visit Antal
 | 6 January | [Suç ve Ceza](/events/suc-ve-ceza-2027-01-06-konyaalti/) (Crime and Punishment, theatre, Turkish, 20:00) | Nazım Hikmet centre, Konyaaltı |
 | 8 January | [Doğudan Batıya Senfonik Renkler](/events/dogudan-batiya-senfonik-renkler-2027-01-08-muratpasa/) (Antalya State Symphony Orchestra) | AKM, Muratpaşa |
 | 9 January | [Hastalık Hastası](/events/hastalik-hastasi-2027-01-09-konyaalti/) (theatre, Turkish) | Nazım Hikmet centre, Konyaaltı |
-| 9 January | [Doğu Demirkol](/events/dogu-demirkol-2027-01-09-muratpasa/) (stand-up, Turkish, 8+, 20:30) | AKM Aspendos Hall, Muratpaşa |
 | 9–10 January | U.S. Kids Golf local tour | National, Belek |
-| 10 January | [Dil Tengi and Alican Özveren](/events/dil-tengi-alican-ozveren-2027-01-10-konyaalti/) (folk songs, 18:00) | Nazım Hikmet centre, Konyaaltı |
 | 10 January | [1984](/events/1984-2027-01-10-konyaalti/) (Orwell's novel on stage, Angora Tiyatro, Turkish, 18:00) | Nazım Hikmet centre, Konyaaltı |
 | 10 January | [Kürk Mantolu Madonna](/events/kurk-mantolu-madonna-2027-01-10-konyaalti/) (Madonna in a Fur Coat with Sezen Aksu songs, theatre, Turkish, 20:00) | Nazım Hikmet centre, Konyaaltı |
 | 10 January | [Ozanların İzinden](/events/ozanlarin-izinden-2027-01-10-alanya/) (minstrel poets' songs and stories, Turkish folk, 10+, 19:30) | Alanya Kültür Merkezi, Alanya |
@@ -44,7 +42,7 @@ For the weather side of the question, read [is January a bad time to visit Antal
 | 20 January | [Gökhan Türkmen](/events/gokhan-turkmen-2027-01-20-muratpasa/) concert | The Bar Kaleiçi |
 | 21 January | [Cem İşçiler: Açık Konuşuyorum](/events/cem-isciler-acik-konusuyorum-2027-01-21-muratpasa/) (stand-up, Turkish, 15+, 20:30) | Simurg Cafe, Kaleiçi |
 | 22 January | [22 Ocak Konseri](/events/22-ocak-konseri-2027-01-22-muratpasa/) (Brahms and Debussy, Antalya State Symphony Orchestra) | AKM, Muratpaşa |
-| 22 January | [Özgür Turhan: Yepyenisi](/events/ozgur-turhan-yepyenisi-2027-01-22-muratpasa/) (stand-up, 20:00) | Türkan Şoray Kültür Merkezi, Muratpaşa |
+| 22 January | [Özgür Turhan: Yepyenisi](/events/ozgur-turhan-yepyenisi-2027-01-22-muratpasa/) (stand-up, 20:30) | Türkan Şoray Kültür Merkezi, Muratpaşa |
 | 23–24 January | U.S. Kids Golf local tour | Carya, Belek |
 | 24 January | [Çizmeli Kedi Müzikali](/events/cizmeli-kedi-muzikali-2027-01-24-konyaalti/) (children's musical) | Nazım Hikmet centre, Konyaaltı |
 | 27 January | [Kız Neşesi Komedi Gecesi](/events/kiz-nesesi-komedi-gecesi-2027-01-27-konyaalti/) (all-women comedy night, Turkish, 18+, 20:00) | Nazım Hikmet centre, Konyaaltı |
@@ -58,7 +56,7 @@ Right after the month ends, [Rock Sympho Show 2027](/events/rock-sympho-show-202
 
 ## Theatre, concerts and family shows
 
-The municipal Nazım Hikmet centre in Konyaaltı has the most theatre in January. Our listings show *Hastalık Hastası* on 9 January at 20:00 (about 70 minutes per Biletinial) and *Haybeden Gerçeküstü Aşk* on 31 January, with the start time not yet published. Both are in Turkish. If you do not speak the language, read our [guide to theatre in Antalya for non-Turkish speakers](/blog/antalya-theatre-comedy-non-turkish-speakers/) before you book.
+The municipal Nazım Hikmet centre in Konyaaltı has the most theatre in January. Our listings show *Hastalık Hastası* on 9 January at 20:00 (about 70 minutes per Biletinial) and *Haybeden Gerçeküstü Aşk* on 31 January at 20:00. Both are in Turkish. If you do not speak the language, read our [guide to theatre in Antalya for non-Turkish speakers](/blog/antalya-theatre-comedy-non-turkish-speakers/) before you book.
 
 For children, the hall's list includes *Çizmeli Kedi Müzikali* (Puss in Boots) on 24 January, a 60-minute Turkish musical for ages 3 and up, with tickets from 500 TL on Biletinial when we checked. See [Antalya with kids in winter](/blog/antalya-with-kids-in-winter-2026-27/) for more.
 

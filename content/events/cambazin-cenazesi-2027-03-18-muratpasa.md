@@ -12,11 +12,21 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/cambazin-cenazesi-bati"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/cambazin-cenazesi-bati","https://www.biletix.com/etkinlik/6BP04/TURKIYE/tr/cambazin-cenazesi-18-03-2027-antalya","https://www.biletix.com/mekan/070B6/TURKIYE/tr","https://biletinial.com/tr-tr/tiyatro/antalya"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/cambazin-cenazesi-bati"
-last_checked: "2026-11-28"
+last_checked: "2026-12-31"
 excerpt: "Cambazın Cenazesi, Firuze Engin's award-winning comedy-drama with Ünal Yeter and Bülent Seyran, plays Türkan Şoray on Thursday 18 March 2027 at 20:00."
 tagline: "A tightrope walker's funeral becomes a funny, touching look at what we lose and what we gain: a two-hander from Batı Performans Sanatları."
 admission_note: "On 28 November 2026 Biletinial sold the Antalya date from ₺1,072, with category 2 at ₺1,394 and category 1 at ₺1,715; Biletix listed it from ₺1,430. Both showed a short-lived discount, so compare totals at checkout. The play runs 75 minutes and is for ages 11 and up. It is performed in Turkish, with no surtitles mentioned."
 verification_note: "Biletinial's event page lists six sessions in five cities between 3 December and 18 March. Under the heading 'Mart 2027' it shows day 18 as 'Antalya Perşembe 2027 · 20:00' at Antalya Türkan Şoray Kültür Merkezi, organisation Batı Performans Sanatları Prodüksiyon, with no cancelled, postponed or sold-out label. Biletix's Türkan Şoray venue page lists 'Perşembe, 18 Mart 2027, 20:00' as on sale. 18 March 2027 is a Thursday. Credits from Biletinial: Firuze Engin (writer), Eyüp Emre Uçaray (director), Şenay Cevrioğlu (producer); cast Ünal Yeter and Bülent Seyran. Checked 28 November 2026."
+running_time: 75
+organizer: "Batı Performans Sanatları Prodüksiyon"
+performers:
+  - "Ünal Yeter"
+  - "Bülent Seyran"
+tickets:
+  status: "on_sale"
+  price_from: 1072
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-cambazin-cenazesi-2027-03-18-muratpasa-bn-1.jpg"
     alt: "Two actors in white headscarves reading from a book on wooden stools"

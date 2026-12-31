@@ -12,11 +12,18 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/bremen-mizikacilari-aspendos"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/bremen-mizikacilari-aspendos","https://biletinial.com/tr-tr/mekan/alanya-kultur-merkezi","https://www.bubilet.com.tr/antalya/etkinlik/bremen--mizikacilari","https://www.bubilet.com.tr/mekan/alanya-kultur-merkezi-b-salonu","https://biletinial.com/tr-tr/tiyatro/ayi-aspendos","https://www.gazetebirlik.com/yasam/2027-yili-resmi-tatil-gunleri-ve-dini-bayram-tarihleri-aciklandi/1127768"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/bremen-mizikacilari-aspendos"
-last_checked: "2026-12-22"
+last_checked: "2026-12-31"
 excerpt: "Aspendos Tiyatro's Grimm-tale children's play, ages 2+, at the Alanya Kültür Merkezi on Saturday 1 May 2027 at 16:00, from 448 ₺ on Biletinial."
 tagline: "A donkey, a dog and a rooster run off to Bremen to make music: Aspendos Tiyatro's children's play stops in Alanya on the 1 May holiday."
 admission_note: "On 22 December 2026 Biletinial's event page priced the Alanya session from 448 ₺, with 3rd category at 504 ₺, 2nd category at 560 ₺ and 1st category at 616 ₺. Biletinial's Alanya Kültür Merkezi venue list (a stored copy dated 21 December 2026) showed ₺400, and Bubilet sold it from 500 ₺ with seat selection. Age limit 2+. Neither seller gives a running time or says whether children under two need their own ticket. Tickets not used on the printed date and time are void and can't be refunded or changed; for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start. The organiser may change seats, ID is required at the venue for age limits and discounted tickets, and Biletinial takes no responsibility for admitting latecomers. The listing is in Turkish and mentions no other language."
 verification_note: "Biletinial's event page, opened on 22 December 2026 (no stored-copy date shown), has the month heading 'Mayıs 2027' and the tile 'MAY 1' with 'Antalya Cumartesi 2027 · 16:00' at 'Alanya Kültür Merkezi', 'Organizasyon: Aspendos Tiyatro', 'Başlangıç Fiyatı 448 ₺', '3. Kategori 504 ₺', '2. Kategori 560 ₺' and '1. Kategori 616 ₺', inside the tour summary '11 şehirde 12 seans · 02 Ocak – 04 Mayıs', with no sold-out, cancelled, postponed or 'Bu Etkinlik Gerçekleşti' label. 1 May 2027 is a Saturday, matching 'Cumartesi'. The same page lists the Konyaaltı session under 'Nisan 2027': 'NİS 30', 'Antalya Cuma 2027 · 18:00', from 504 ₺. Etkinlik Türü 'Çocuk Oyunu', Yaş Sınırı '2+'; no running time, writer, director or cast. Biletinial's Alanya Kültür Merkezi venue page (a stored copy dated 21 December 2026, 21:03 UTC) lists 'Bremen Mızıkacıları', '1 Mayıs 2027', ₺400, and 'Ayı', '1 Mayıs 2027', ₺750. Bubilet's event page (rendered 22 December 2026, 02:27 UTC) shows '1 Mayıs, Cumartesi•16:00' at 'Alanya Kültür Merkezi - B Salonu', '500 ₺'den itibaren', organiser Aspendos Tiyatro; its session text shows no year, but the page metadata dates the tour's first Antalya session 2027-04-30. The Ayı event page, opened the same day, shows 'Mayıs 2027', 'MAY 1', 'Antalya Cumartesi 2027 · 18:00' at Alanya Kültür Merkezi, from 840 ₺. Gazete Birlik's 2027 public-holiday table (11 December 2026; stored copy of 22 December) lists '1 Mayıs 2027', 'Cumartesi', as Labour Day. Checked 22 December 2026."
+organizer: "Aspendos Tiyatro"
+performers: []
+tickets:
+  status: "on_sale"
+  price_from: 448
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-bremen-mizikacilari-2027-04-30-konyaalti-bn-1.jpg"
     alt: "Bremen Mızıkacıları poster: a rooster on a dog on a donkey in a forest"

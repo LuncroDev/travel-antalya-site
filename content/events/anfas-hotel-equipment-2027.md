@@ -6,7 +6,7 @@ venue: "ANFAŞ Expo Center, Aksu, Antalya"
 district_slug: "aksu"
 neighborhood: "Aksu"
 source_name: "ANFAŞ official fair profile"
-last_checked: "2026-11-09"
+last_checked: "2026-12-31"
 category: "Trade fairs"
 time_display: "10:00–18:00"
 title: "ANFAŞ Hotel Equipment 2027"
@@ -17,6 +17,13 @@ excerpt: "Hospitality equipment suppliers and industry buyers meet at this profe
 tagline: "Hospitality equipment suppliers and industry buyers meet at this professional trade fair in Aksu."
 admission_note: "Industry decision-makers with purchasing authority; not open to the general public. Visitor registration requires company details and a business-card photo."
 verification_note: "The organizer confirms the date range, venue and visiting hours. Professional eligibility and registration requirements are stated on its visitor pages. No event-wide minimum age was found in the public pages reviewed."
+organizer: "ANFAŞ"
+organizer_url: "https://www.anfas.com.tr/"
+performers: []
+tickets:
+  price_from: 0
+  currency: "TRY"
+  checked: "2026-11-09"
 photos_official:
   - src: "/images/uploads/event-anfas-expo-center.webp"
     credit: "azuuhotel.com"

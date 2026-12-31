@@ -10,7 +10,7 @@ source_url: "https://www.tursetsports.com/en/races/runtalya-register"
 source_name: "Turset Sports, the organiser"
 source_urls: ["https://www.tursetsports.com/en/races/runtalya-register","https://worldsmarathons.com/marathon/international-antalya-marathon-runtalya","https://runtalya.tursetsports.com/"]
 ticket_url: "https://www.tursetsports.com/en/races/runtalya-register"
-last_checked: "2026-12-27"
+last_checked: "2026-12-31"
 date_verified: true
 time_display: "09:00 marathon, 09:15 half marathon, 09:20 5K, 09:45 10K"
 admission_note: "€45 to €60 for the marathon, half and 10K, €40 to €50 for the 5K, plus a small federation fee."
@@ -19,6 +19,14 @@ seo_description: "Runtalya, the Antalya marathon, is on Sunday 4 April 2027. Sta
 excerpt: "Runtalya, the Antalya marathon, takes place on Sunday 4 April 2027 with 5K, 10K, half marathon and marathon races from the Glass Pyramid."
 featured: true
 verification_note: "Date, distances and fees read on the organiser's registration page; start times, ages and kit pick-up on World's Marathons, its sales partner, both on 27 December 2026."
+organizer: "Turset Sports"
+organizer_url: "https://www.tursetsports.com/"
+performers: []
+tickets:
+  status: "on_sale"
+  price_from: 40
+  currency: "EUR"
+  checked: "2026-12-31"
 start_date: "2027-04-04"
 end_date: "2027-04-04"
 district_slug: "muratpasa"

@@ -12,11 +12,21 @@ source_url: "https://biletinial.com/en-tr/tiyatro/kocamin-karisi-tiyatro-oyunu"
 source_urls: ["https://biletinial.com/en-tr/tiyatro/kocamin-karisi-tiyatro-oyunu","https://www.biletix.com/etkinlik/6BP02/TURKIYE/tr/kocamin-karisi-25-02-2027-antalya","https://www.biletix.com/mekan/070B6/TURKIYE/tr"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/en-tr/tiyatro/kocamin-karisi-tiyatro-oyunu"
-last_checked: "2026-11-29"
+last_checked: "2026-12-28"
 excerpt: "Kocamın Karısı, Serkan Budak's comedy about a sea captain with two wives, plays Türkan Şoray on Thursday 25 February 2027 at 20:00."
 tagline: "A sea captain working both shores of the Aegean has built two lives, until his two wives meet: a comedy adapted and directed by Serkan Budak for Batı Performans Sanatları."
 admission_note: "On 29 November 2026 Biletinial sold the Antalya date from ₺1,072, with category 2 at ₺1,394 and category 1 at ₺1,715; Biletix listed it from ₺1,430. Neither seller gives a running time or an age limit. The play is in Turkish, with no surtitles mentioned."
 verification_note: "Biletinial's event page lists six sessions in four cities between 19 December and 25 February. Under the month heading 'February 2027' it shows day 25 as 'Antalya Thursday 2027 · 20:00' at Antalya Türkan Şoray Kültür Merkezi, organisation Batı Performans Sanatları Prodüksiyon, with no cancelled, postponed or sold-out label. Biletix's Türkan Şoray venue page lists 'Perşembe, 25 Şubat 2027 • 20:00' as on sale, and its event page shows '25 Şub 2027 • 20:00'. An earlier check had Biletix on 21 February; on 29 November 2026 both sellers showed 25 February. 25 February 2027 is a Thursday. Credits from Biletinial: story Leda Sotirios; adapted and directed by Serkan Budak; producer Şenay Cevrioğlu; cast Selda Özbek Orpak, Ebru Karanfilci and Hakkı Ergök. Checked 29 November 2026."
+organizer: "Batı Performans Sanatları Prodüksiyon"
+performers:
+  - "Selda Özbek Orpak"
+  - "Ebru Karanfilci"
+  - "Hakkı Ergök"
+tickets:
+  status: "on_sale"
+  price_from: 1072
+  currency: "TRY"
+  checked: "2026-12-28"
 photos_official:
   - src: "/images/uploads/venue-kocamin-karisi-2027-02-25-muratpasa-bn-1.jpg"
     alt: "A man in a captain’s cap between two women, with the title Kocamın Karısı"

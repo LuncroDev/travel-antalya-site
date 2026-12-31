@@ -54,7 +54,7 @@ hub_name: Events in Antalya
     <div data-event-empty hidden class="empty-state"><h2>No confirmed events match</h2><p>Try other dates or another category. We never invent dates to fill the calendar.</p><a class="btn btn-outline" href="https://www.antalya.bel.tr/tr/etkinlikler" target="_blank" rel="noopener noreferrer">Municipal events calendar</a></div>
 
     {% set open = collections.events | openEvents %}{% if open.length %}
-    <details class="ev-list"><summary>Dates not confirmed yet</summary><ul>{% for e in open %}<li><span class="ev-when">{{ e.data | eventStatus | eventStatusLabel }}</span><span class="ev-what"><a href="/events/{{ e.data.slug or (e.data.title | slugify) }}/">{{ e.data.title }}</a><small>{{ e.data.category }} · {{ e.data.venue }}</small></span></li>{% endfor %}</ul></details>
+    <details class="ev-list"><summary>Cancelled or not confirmed</summary><ul>{% for e in open %}<li><span class="ev-when">{{ e.data | eventStatus | eventStatusLabel }}</span><span class="ev-what"><a href="/events/{{ e.data.slug or (e.data.title | slugify) }}/">{{ e.data.title }}</a><small>{{ e.data.category }} · {{ e.data.venue }}</small></span></li>{% endfor %}</ul></details>
     {% endif %}
     <p style="margin-top:28px"><a class="text-link" href="/events/past/">See past events {{ icon('arrow-right') }}</a></p>
   </div>

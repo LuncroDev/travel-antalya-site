@@ -12,11 +12,19 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/sefa-doganay-kokpit"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/sefa-doganay-kokpit","https://biletinial.com/tr-tr/tiyatro/antalya"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/sefa-doganay-kokpit"
-last_checked: "2026-12-25"
+last_checked: "2026-12-31"
 excerpt: "Impressionist and stand-up Sefa Doğanay brings Tek mi Sandınız? back to Türkan Şoray, Antalya: Monday 12 April 2027, 20:30. Ages 10+, from 950 ₺."
 tagline: "The comedian famous for his impressions returns to Antalya on a 2027 tour: a two-act stand-up show, in Turkish."
 admission_note: "On 25 December 2026 Biletinial's event page priced the Antalya show from 950 ₺, with Category 2 at 1.050 ₺, Category 1 at 1.150 ₺ and Protokol at 1.500 ₺; its Antalya theatre list showed the same night from ₺950. Age limit 10+. No running time is given. Biletinial checks ID for age limits and discounted tickets, and tickets are valid only for the printed date and time. In Turkish; no surtitles are mentioned."
 verification_note: "Biletinial's event page, opened on 25 December 2026 (live page, footer 'Copyright © 2026 www.biletinial.com', no stored-copy note), shows the month heading 'Nisan 2027', day tile 'NİS 12', 'Pazartesi' and '2027 · 20:30' at 'Antalya Türkan Şoray Kültür Merkezi', 'Organizasyon: Fuego Yapım', prices from 950 ₺ (Kategori 2 1.050 ₺, Kategori 1 1.150 ₺, Protokol 1.500 ₺), Etkinlik Türü 'Stand up', Yaş Sınırı '10+', '2 Perde', with no sold-out, cancelled or postponed label. 12 April 2027 is a Monday, matching 'Pazartesi'. The tour lists 13 sessions in 10 cities from 23 January to 29 May 2027. The page title is 'Sefa Doğanay – Tek mi Sandınız?' but its URL and blurb mention a new show called 'Kokpit'. Biletinial's Antalya theatre list also shows 'Sefa Doğanay – Tek mi Sandınız?', '12 Nisan 2027', from ₺950, at Türkan Şoray. Sefa Doğanay also played Türkan Şoray on 13 December 2026 (separate page). Checked 25 December 2026."
+organizer: "Fuego Yapım"
+performers:
+  - "Sefa Doğanay"
+tickets:
+  status: "on_sale"
+  price_from: 950
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-sefa-doganay-tek-mi-sandiniz-2027-04-12-muratpasa-bn-1.jpg"
     alt: "Tek mi Sandınız? poster: Sefa Doğanay three times in a dark suit"

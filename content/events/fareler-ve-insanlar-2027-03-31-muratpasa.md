@@ -12,11 +12,19 @@ source_url: "https://biletinial.com/en-tr/tiyatro/fareler-ve-insanlar-tiyatro"
 source_urls: ["https://biletinial.com/en-tr/tiyatro/fareler-ve-insanlar-tiyatro","https://biletinial.com/tr-tr/mekan/antalya-turkan-soray-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/en-tr/tiyatro/fareler-ve-insanlar-tiyatro"
-last_checked: "2026-12-27"
+last_checked: "2026-12-31"
 excerpt: "Ankara Yeni Sahne's stage version of Steinbeck's Of Mice and Men (Fareler ve İnsanlar) at Türkan Şoray, Antalya: Wednesday 31 March 2027, 20:30. Ages 14+."
 tagline: "John Steinbeck's story of George and Lennie, two farmhands chasing a dream through the Great Depression, staged in Turkish by an Ankara company on tour."
 admission_note: "On 27 December 2026 Biletinial's event page priced the Antalya performance from 844 ₺, with 1. Kategori at 877 ₺; its Türkan Şoray venue page (stored copy of 26 December) showed it from ₺770. Age limit 14+. Running time 130 minutes. In Turkish; no surtitles are mentioned."
 verification_note: "Biletinial's event page, opened on 27 December 2026 (footer 'Copyright © 2026 www.biletinial.com', no stored-copy note), lists six sessions between 7 January and 31 March 2027 in Ankara, Adana and Antalya. The Antalya session is Wednesday 31 March 2027 at 20:30, 'Antalya Türkan Şoray Kültür Merkezi', organiser Sufle Organizasyon, from 844 ₺ (Category 1 877 ₺), with no sold-out or cancelled label; the Ankara and Adana dates are organised by Ankara Yeni Sahne. 31 March 2027 is a Wednesday. The page gives genre Drama, duration 130 minutes and age limit 14+, describes the play as adapted from John Steinbeck's classic work, and names no cast, translator or director. Biletinial's Türkan Şoray venue page lists 'Fareler Ve İnsanlar', '31 Mart 2027', from ₺770. Checked 27 December 2026."
+running_time: 130
+organizer: "Sufle Organizasyon"
+performers: []
+tickets:
+  status: "on_sale"
+  price_from: 844
+  currency: "TRY"
+  checked: "2026-12-31"
 photos_official:
   - src: "/images/uploads/venue-fareler-ve-insanlar-2027-03-31-muratpasa-bn-1.png"
     alt: "Fareler ve İnsanlar poster: a drawn farmhouse on a green hill above a red field"

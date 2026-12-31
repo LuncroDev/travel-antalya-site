@@ -3,6 +3,7 @@ title: "Kirill Richter: Towards the Beloved City"
 slug: "kirill-richter-2027-03-14-muratpasa"
 start_date: "2027-03-14"
 date_verified: true
+cancelled: true
 venue: "Atatürk Kültür Merkezi - Aspendos Salonu"
 district_slug: "muratpasa"
 neighborhood: "Meltem"
@@ -11,12 +12,14 @@ time_display: "20:00 (arrive 30 minutes early)"
 source_url: "https://www.biletix.com/etkinlik/6WEM0/TURKIYE/en/kirill-richter-towards-the-belove-14-03-2027-antalya"
 source_urls: ["https://www.biletix.com/etkinlik/6WEM0/TURKIYE/en/kirill-richter-towards-the-belove-14-03-2027-antalya","https://www.biletix.com/mekan/070A1/TURKIYE/en","https://iticket.com.tr/en/venues/ataturk-kultur-merkezi"]
 source_name: "Biletix"
-ticket_url: "https://www.biletix.com/etkinlik/6WEM0/TURKIYE/en/kirill-richter-towards-the-belove-14-03-2027-antalya"
-last_checked: "2026-11-11"
-excerpt: "Neoclassical composer and pianist Kirill Richter presents his album Towards the Beloved City at AKM's Aspendos hall on Sunday 14 March 2027, 20:00."
+last_checked: "2026-12-31"
+excerpt: "Cancelled: composer and pianist Kirill Richter was due to play Towards the Beloved City at AKM's Aspendos hall, Antalya, on Sunday 14 March 2027."
 tagline: "A Sunday-evening piano concert of new neoclassical music at the Atatürk Kültür Merkezi."
-admission_note: "Biletix says seats are assigned, no one is admitted once the concert starts, food, drink and cameras are not allowed, and tickets cannot be refunded or exchanged. No age limit is published."
-verification_note: "The Biletix event page shows 'Mar 14, 2027•20:00' at Atatürk Culture Center - Aspendos Saloon, and its address carries 14-03-2027. The Biletix venue page lists the concert on Sunday 14 March 2027 at 20:00. No running time or full programme is published. The event page also calls this his first performance in Türkiye; other listings show a 2026 concert in Ankara, so we do not repeat that line. Checked 11 November 2026."
+admission_note: "Cancelled. Biletix's event page marks the 14 March concert 'Cancelled' (read on 31 December 2026). If you bought a ticket, ask Biletix about a refund."
+verification_note: "On 31 December 2026 Biletix's event page showed '14 March', 20:00, 'Cancelled' and no price; the address carries 14-03-2027. We found no statement from the pianist or an organiser. On 11 November the same page still sold the concert. Checked 31 December 2026."
+organizer: ""
+performers:
+  - "Kirill Richter"
 photos_official:
   - src: "/images/uploads/venue-kirill-richter-2027-03-14-muratpasa-bn-p.jpg"
     alt: "Kirill Richter between a cellist and a violinist"
@@ -42,7 +45,9 @@ photos_official:
     caption: "Event announcement image"
     alt: "Kirill Richter: Towards the Beloved City"
 ---
-Composer and pianist **Kirill Richter** brings his album *Towards the Beloved City* to the **Aspendos hall of the Atatürk Kültür Merkezi (AKM)** on **Sunday 14 March 2027 at 20:00**.
+**This concert is cancelled.** Biletix marks the Antalya date of 14 March 2027 as cancelled. We checked on 31 December 2026. Below is the concert as it was announced.
+
+Composer and pianist **Kirill Richter** was due to bring his album *Towards the Beloved City* to the **Aspendos hall of the Atatürk Kültür Merkezi (AKM)** on **Sunday 14 March 2027 at 20:00**.
 
 ## The concert
 
@@ -50,10 +55,10 @@ Biletix describes Richter as one of the most prominent names in today's neoclass
 
 ## The date and venue
 
-This listing is for **2027-03-14 at 20:00**, local time (Europe/Istanbul). The ticket page asks you to be at the entrance at least 30 minutes before the start. AKM's address is Sakıp Sabancı Bulvarı No. 7 in Meltem, west of the old town. The same hall hosts other concerts this season, including [Gökhan Özen](/events/gokhan-ozen-live-in-concert-2026-11-14-muratpasa/) in November. Our [Muratpaşa district guide](/destinations/muratpasa/) covers the area.
+The cancelled date is **2027-03-14 at 20:00**. AKM's address is Sakıp Sabancı Bulvarı No. 7 in Meltem, west of the old town. The same hall hosts other concerts this season, including [Gökhan Özen](/events/gokhan-ozen-live-in-concert-2026-11-14-muratpasa/) in November. Our [Muratpaşa district guide](/destinations/muratpasa/) covers the area.
 
 ## Tickets and practical planning
 
-Tickets were on sale when we checked; see the ticket page for current prices. The venue rules are strict: you must stay in your assigned seat, latecomers are not let in once the concert has begun, and food, drink and cameras are not allowed. Tickets are non-refundable and cannot be exchanged, and the organiser says the venue and time may change, so check the page again before the day.
+Tickets are no longer sold. If you bought one, ask Biletix about a refund.
 
-March is a good month for a city break. Read [Antalya weather in March](/blog/antalya-weather-in-march-can-you-enjoy-the-city-yet/) before you pack, spend the afternoon in [Kaleiçi](/things-to-do/kaleici-old-town/), and browse more [concerts in Antalya](/events/category/concerts/).
+March is a good month for a city break all the same. Read [Antalya weather in March](/blog/antalya-weather-in-march-can-you-enjoy-the-city-yet/) before you pack, spend the afternoon in [Kaleiçi](/things-to-do/kaleici-old-town/), and browse more [concerts in Antalya](/events/category/concerts/).

@@ -68,7 +68,7 @@ For visitors who don't speak Turkish, this is the most rewarding small-venue mus
 AKM is in Atatürk Kültür Parkı on Sakıp Sabancı Bulvarı, between the old town and Konyaaltı. Biletix gives the address as Meltem Mah. Sakıp Sabancı Bulv., Atatürk Kültür Parkı İçi, AKM No: 7. Music on sale on 22 December:
 
 - **Tue 19 January, 20:00:** [Özge Arslan solo concert](/events/ozge-arslan-solo-konser-2027-01-19-muratpasa/), from ₺880 on Biletix.
-- **Sun 14 March, 20:00:** Kirill Richter, *Towards the Beloved City*. Biletix marked it **sold out**.
+- **Sun 14 March, 20:00:** Kirill Richter, *Towards the Beloved City*. **Cancelled**, according to Biletix on 31 December.
 - **Fridays at 20:30:** the Antalya State Symphony Orchestra (below).
 
 ### Türkan Şoray Kültür Merkezi
