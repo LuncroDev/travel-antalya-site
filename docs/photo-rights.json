@@ -8349,6 +8349,20 @@
       "src": "/images/uploads/venue-national-golf-club-p01.webp",
       "source_page": "https://nationalturkey.com/",
       "accepted_on": "2026-12-31"
+    },
+    {
+      "venue_slug": "nefes-2027-01-19-muratpasa",
+      "venue_title": "Nefes (Breath)",
+      "src": "/images/uploads/venue-nefes-2027-01-19-muratpasa-bn-1.jpg",
+      "source_page": "https://biletinial.com/tr-tr/opera-bale/nefes-antalya-dob",
+      "accepted_on": "2027-01-01"
+    },
+    {
+      "venue_slug": "nefes-2027-01-19-muratpasa",
+      "venue_title": "Nefes (Breath)",
+      "src": "/images/uploads/venue-nefes-2027-01-19-muratpasa-bn-2.jpg",
+      "source_page": "https://biletinial.com/tr-tr/opera-bale/nefes-antalya-dob",
+      "accepted_on": "2027-01-01"
     }
   ]
 }

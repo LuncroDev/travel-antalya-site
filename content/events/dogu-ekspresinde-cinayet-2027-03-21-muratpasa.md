@@ -12,7 +12,7 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-","https://biletinial.com/tr-tr/mekan/antalya-ataturk-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/dogu-ekspresinde-cinayet-"
-last_checked: "2026-12-29"
+last_checked: "2027-01-01"
 excerpt: "Agatha Christie's Murder on the Orient Express in Turkish at AKM Antalya on Sunday 21 March 2027, 20:30. Two acts, 13+, from ₺1,000."
 tagline: "Poirot, a snowbound train and a carriage full of suspects: Ken Ludwig's stage version, played in two acts by a cast of 13."
 admission_note: "On 7 December 2026 Biletinial's event page showed the Antalya session with a starting price of 1.000 ₺, '2. Kategori 1.250 ₺', '1. Kategori 1.500 ₺' and 'Protokol Tam 1.750 ₺'. The page gives an age limit of 13+, a running time of 120 minutes and two acts. Biletinial's general rules: tickets not used on the date and time shown can't be refunded or exchanged; the seating may be changed; ID may be asked for age limits and discounted tickets; latecomers may be refused entry. No hall name or language is printed."
@@ -37,7 +37,7 @@ tickets:
   status: "on_sale"
   price_from: 1000
   currency: "TRY"
-  checked: "2026-12-29"
+  checked: "2027-01-01"
 photos_official:
   - src: "/images/uploads/venue-dogu-ekspresinde-cinayet-2027-03-21-muratpasa-bn-1.jpg"
     alt: "Doğu Ekspresinde Cinayet poster: the cast in 1930s dress above a train in the snow"

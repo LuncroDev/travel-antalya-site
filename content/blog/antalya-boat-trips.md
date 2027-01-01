@@ -131,7 +131,7 @@ Türkiye's Maritime Tourism Regulation (Deniz Turizmi Yönetmeliği) was first p
 
 In March 2026, the head of Antalya's Chamber of Shipping told Anadolu Agency that about 1,200 boats between Kalkan and Gazipaşa hold that certificate. He added that 70% of day-trip passengers are foreign.
 
-So buy from the cooperative's sales points in Kaleiçi. Elsewhere, book a named boat, ask to see its certificate and keep the receipt. In an emergency at sea, call **112**: the Interior Ministry folded the coast guard's old 158 line into it in 2021.
+So buy from the cooperative's sales points in Kaleiçi. Elsewhere, book a named boat, ask to see its certificate and keep the receipt. Our guide to [checking a tour company](/blog/how-to-check-a-tour-company-in-turkey/) walks through agency numbers, guides' cards and boat papers step by step. In an emergency at sea, call **112**: the Interior Ministry folded the coast guard's old 158 line into it in 2021.
 
 ## Boat trips in winter: what really runs
 

@@ -12,7 +12,7 @@ source_url: "https://biletinial.com/tr-tr/muzik/dogudan-batiya-senfonik-renkler"
 source_urls: ["https://biletinial.com/tr-tr/muzik/dogudan-batiya-senfonik-renkler","https://biletinial.com/tr-tr/muzik/antalya?gad_source=1&gad_campaignid=21116864629"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/muzik/dogudan-batiya-senfonik-renkler"
-last_checked: "2026-12-31"
+last_checked: "2027-01-01"
 excerpt: "The Antalya State Symphony Orchestra, conductor Fuad İbrahimov and viola soloist Diyang Mei, at AKM's Aspendos Hall on Friday 8 January 2027, 20:30."
 tagline: "A Friday-night symphony concert by Antalya's state orchestra, with a guest conductor and a viola soloist."
 admission_note: "On 21 November 2026 Biletinial listed tickets at ₺430.01 full price and ₺355.01 discounted, with a lowest price of ₺215.01 that it doesn't explain. Biletinial says tickets not used on the day and time are void and can't be refunded or changed, refunds can't be requested through Biletinial, ID is checked at the venue for age-limited and discounted tickets, and it is not responsible for admitting latecomers."
@@ -26,7 +26,7 @@ tickets:
   status: "on_sale"
   price_from: 215.01
   currency: "TRY"
-  checked: "2026-12-31"
+  checked: "2027-01-01"
 photos_official:
   - src: "/images/uploads/venue-dogudan-batiya-senfonik-renkler-2027-01-08-muratpasa-r01.jpg"
     alt: "Antalya State Symphony Orchestra poster with viola player Diyang Mei and conductor Fuad Ibrahimov, listing 8 January 2027, 20:30, AKM Aspendos Hall and the programme."

@@ -12,7 +12,7 @@ source_url: "https://biletinial.com/tr-tr/muzik/iki-basyapit-unutulmaz-bir-gece-
 source_urls: ["https://biletinial.com/tr-tr/muzik/iki-basyapit-unutulmaz-bir-gece-adso?cinemaBranchId=700","https://biletinial.com/tr-tr/mekan/antalya-devlet-senfoni-orkestras%C4%B1","https://intermusica.com/artist/Maximilian-Hornung"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/muzik/iki-basyapit-unutulmaz-bir-gece-adso?cinemaBranchId=700"
-last_checked: "2026-12-31"
+last_checked: "2027-01-01"
 excerpt: "Cellist Maximilian Hornung plays Dvořák with the Antalya State Symphony Orchestra at AKM on Friday 15 January 2027 at 20:30. Tickets from ₺215."
 tagline: "Dvořák's Cello Concerto and Mussorgsky's Pictures at an Exhibition, conducted by Michał Nesterowicz."
 admission_note: "On 3 December 2026 Biletinial's event page listed 'Tam' (full price) at ₺430.01 and 'İndirimli' (discounted) at ₺355.01, plus a 'Başlangıç Fiyatı' (starting price) of ₺215.01 that matches no named category; the orchestra's Biletinial venue list also showed ₺215. A pop-up on the page asks for the first eight digits of a bank card to join a pre-sale ('Bu ön satışa katılmak için kartınızın ilk 8 hanesini giriniz') but doesn't say which cards qualify; DenizBank is named as main sponsor. Children aged six and under are not admitted and everyone over six needs a ticket ('6 yaş ve altı çocuklar etkinliğe alınmamaktadır'). Latecomers are let in only during applause ('yalnızca alkış arasında') and shown to seats where they won't disturb others; food and drink are not allowed in the hall; seats can't be changed during the concert; anyone who leaves may return only during applause; and the orchestra may change the time, date, hall or programme. The event page prints no refund terms, only a link to Biletinial's general cancellation, refund and exchange page, which we did not open. No running time or interval is published."
@@ -26,7 +26,7 @@ tickets:
   status: "on_sale"
   price_from: 215.01
   currency: "TRY"
-  checked: "2026-12-31"
+  checked: "2027-01-01"
 photos_official:
   - src: "/images/uploads/venue-iki-basyapit-unutulmaz-bir-gece-2027-01-15-muratpasa-r01.jpg"
     alt: "Orchestra poster featuring conductor Michał Nesterowicz in a white shirt and cellist Maximilian Hornung holding his cello, with the 15 January 2027 AKM date."

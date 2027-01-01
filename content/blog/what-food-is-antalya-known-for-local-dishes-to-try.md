@@ -1,153 +1,127 @@
 ---
-title: What Food Is Antalya Known For? Local Dishes to Try
+title: "What Food Is Antalya Known For? Local Dishes and Prices"
 slug: what-food-is-antalya-known-for-local-dishes-to-try
 date: '2026-11-03T09:00:00+03:00'
 date_display: 'November 3, 2026'
+last_checked: "2027-01-01"
 category: Food
 featured: false
-seo_title: "What Food Is Antalya Known For? Piyaz, Fish, Sweets"
-seo_description: "Fresh Mediterranean fish, tahini-dressed piyaz and charcoal şiş kebab, plus olive-oil dishes, börek, gözleme, baklava and künefe, and where to eat them."
-excerpt: >-
-  Antalya, located on Turkey’s breathtaking Mediterranean coast, is famous not
-  only for its crystal-clear turquoise waters, sun-soaked beaches, and historic…
-focus_keyword: antalya local food
+seo_title: "Antalya Food: What to Eat, Local Dishes and Prices"
+seo_description: "What to eat in Antalya: tahini piyaz (300 TL), şiş köfte (550–750 TL), sea bass (800–1,000 TL), hibeş, serpme börek and pumpkin with tahini."
+excerpt: "Antalya food on one page: tahini piyaz with şiş köfte, hibeş, serpme börek, pumpkin with tahini and fresh fish, with menu prices and where to try them."
+focus_keyword: antalya food
 photo_id: antalya-piyaz-basak
+inline_photos:
+  - tours-spices
 source_doc: >-
   https://docs.google.com/document/d/1xsbCXgUJqgPnqB9hlXi6EX-NuhoTc0Su3B2FAj0sE_g/edit
+source_url: "https://goturkiye.com/antalya/taste"
+source_urls:
+  - "https://goturkiye.com/antalya/taste"
+  - "https://ci.turkpatent.gov.tr/Files/GeographicalSigns/315.pdf"
+  - "https://antalya.ktb.gov.tr/TR-296660/antalya-piyazi-ve-piyazcilik.html"
+faq:
+  - q: "What food is Antalya known for?"
+    a: "Piyaz, a bean dish in a tahini, lemon and garlic sauce, eaten with şiş köfte grilled over charcoal. Also hibeş (a spicy tahini dip), serpme börek (hand-stretched pastry), pumpkin dessert with tahini and walnuts, fresh Mediterranean fish and, in winter, Finike oranges."
+  - q: "What is Antalya piyaz?"
+    a: "Small white beans served lukewarm under a thick tarator sauce of tahini, lemon juice, vinegar, garlic and salt, topped with tomato, parsley and often boiled egg. Locals eat it as a dish in its own right. It has been a registered geographical indication since 2017."
+  - q: "What should I eat first in Antalya?"
+    a: "A plate of piyaz with şiş köfte at a köfte house such as Şişçi İbo or Ertan Usta. Add a spoon of hibeş if you like heat, and finish with candied pumpkin under tahini if it is on the menu."
+  - q: "How much does a meal cost in Antalya?"
+    a: "On menus we read between November and December 2026, piyaz cost 300 TL, a plate of grilled köfte 550 to 750 TL, cold meze 275 to 350 TL and a grilled sea bass 800 to 1,000 TL. Resort towns and harbour terraces charge more."
+  - q: "Is Antalya food spicy?"
+    a: "Mostly not. Köfte, fish and piyaz are mild. Hibeş is the hot one, with chilli in the tahini, and Adana kebab is spicy too. Ask for acısız (not spicy) if you want to be sure."
+  - q: "Can vegetarians eat well in Antalya?"
+    a: "Yes. Piyaz without egg, hibeş, olive-oil vegetable dishes, cheese gözleme, börek and pumpkin dessert are all meat-free. Our vegan and vegetarian guide lists places with full plant-based menus."
 ---
-{% raw %}
-Antalya, located on Turkey’s breathtaking Mediterranean coast, is famous not only for its crystal-clear turquoise waters, sun-soaked beaches, and historic landmarks, but also for its rich, flavorful local cuisine. Many visitors often ask, “What food is Antalya known for?” or “Which dishes should I try while visiting?” The answer is simple: Antalya offers a vibrant food culture that combines fresh seafood, locally grown vegetables, traditional Turkish flavors, and sweet, indulgent desserts. The city’s cuisine reflects its history, geography, and cultural diversity. Its coastal location and fertile plains provide fresh, high-quality ingredients that make every meal unique and memorable. From hearty main dishes to tasty street foods and refreshing traditional desserts, Antalya’s culinary offerings have something to delight every taste. In this article, we will explore the must-try dishes, authentic traditional foods, and unique flavors that make Antalya a true destination for food lovers.
+**Antalya is known for piyaz, a plate of white beans under a thick tahini, lemon and garlic sauce, eaten with şiş köfte grilled over charcoal.** Around that pair sit hibeş (a spicy tahini dip), serpme börek (paper-thin pastry stretched by hand), candied pumpkin under tahini and walnuts, fresh fish, and in winter the oranges of Finike.
 
-## Why Antalya Local Food Is Special
+Tahini runs through the whole list, from the piyaz sauce to the pumpkin dessert. Four of these dishes are registered by name with Türkiye's patent office as Antalya products.
 
-The cuisine of Antalya is special because it perfectly blends Mediterranean freshness with traditional Turkish flavors and locally sourced ingredients. Unlike large city restaurants that may focus on elaborate dishes, Antalya emphasizes simple yet fresh cooking, using seasonal vegetables, olive oil, fresh seafood, and regional spices. Local food in Antalya is not only healthy and flavorful but also vibrant, with recipes passed down through generations. Eating here is more than just a meal—it is a cultural experience, a glimpse into the social life, traditions, and daily routines of the city. Every dish tells a story, from the savory street foods of Kaleiçi (Old Town) to family-run seaside restaurants. Visitors who explore Antalya’s local cuisine discover authentic, approachable, and unforgettable flavors that reflect the region's heart and history.
+## Antalya food at a glance: dishes and prices
 
-## Seafood: The Heart of Antalya Local Food
+| Dish | What it is | Where to try it | Price on a menu we read |
+|---|---|---|---|
+| **Piyaz** (Antalya piyazı) | Beans in tahini-lemon tarator, with tomato, parsley and egg | [Ertan Usta](/restaurants/ertan-usta-aksu-kofte-piyaz-kepez/), [Şişçi İbo](/restaurants/sisci-ibo/), [Kemer Pide](/restaurants/kemer-pide/) | 300 TL at Kemer Pide (7 Dec 2026) |
+| **Şiş köfte** | Minced meat and salt on a skewer, over charcoal, with warm pide | Şişçi İbo (180 g portions), Ertan Usta | Grilled köfte 550 TL at Kemer Pide, 750 TL at [Kaleiçi Deli Divane](/restaurants/kaleici-deli-divane/) (Nov–Dec 2026) |
+| **Hibeş** | Cold tahini dip with chilli, served as meze | [7 Kapı Ocakbaşı](/restaurants/7-kapi-ocakbasi-muratpasa/), Şişçi İbo | 350 TL at 7 Kapı (1 Dec 2026) |
+| **Grilled fish** (sea bass, bream) | Whole fish from the grill, with salad | [Chiaro](/restaurants/chiaro-garden-restaurant-kaleici/) in Kaleiçi, [Kaleiçi Meyhanesi](/restaurants/kaleici-meyhanesi-alanya/) in Alanya | 1,000 ₺ at Chiaro (27 Dec 2026), 800 TL in Alanya (17 Nov 2026) |
+| **Serpme börek** | Dough stretched in the air until thin, filled with mince or soft cheese | Not on the menus we checked; ask at börek shops | No published price found |
+| **Kabak tatlısı** | Pumpkin cooked slowly in its own syrup, under tahini and walnuts | Şişçi İbo lists it on its menu | No published price found |
+| **Paça çorbası** | Beef head-and-shin soup thickened with egg and a pinch of saffron | Soup houses; ask for paça | No published price found |
 
-One of the most celebrated aspects of Antalya’s cuisine is its seafood. Being a coastal city on the Mediterranean, Antalya has access to fresh fish, calamari, shrimp, and other seafood every day, making it a paradise for seafood lovers.  
-Popular Fish and Seafood Dishes
+Prices come from each restaurant's own menu on the date shown. Treat them as a guide to the level, not a quote.
 
-Restaurants across the city serve a wide variety of dishes:
+## Piyaz: the dish to try first
 
-* **Grilled Fish:** Local favorites include sea bass, red mullet, and bream, lightly seasoned with olive oil, lemon, and fresh herbs. Grilling enhances the natural flavors while keeping the fish tender and juicy.
+Antalya piyaz is not the dry bean-and-onion salad you find elsewhere in Türkiye. Here the beans come lukewarm under a thick sauce of tahini, lemon juice, vinegar, garlic and salt, with tomato, parsley and often egg on top. Türkiye's patent office registered it as a geographical indication in December 2017 (no. 315). The GoTürkiye page on Antalya food says locals eat it as a main dish, not a side salad.
 
-* **Calamari and Shrimp:** Often served lightly fried or cooked in tomato-based sauces, these dishes are popular both as appetizers and main courses. They are flavorful yet simple, letting the freshness of the seafood shine.
+Order **"bir porsiyon piyaz"** and ask if köfte comes with it. Our [piyaz guide](/blog/antalya-piyaz-tahini-bean-dish/) has more phrases and what to ask for.
 
-* **Seafood Meze:** Meze refers to small dishes served at the beginning of a meal. In Antalya, seafood meze might include shrimp salad, marinated octopus, or small fish fried in olive oil. These dishes are perfect for tasting a variety of flavors in one sitting.
+## Şiş köfte and other grills
 
-Seafood is typically accompanied by fresh bread, crisp salads, and lemon wedges, highlighting the freshness and quality of the ingredients. Antalya’s local food culture emphasizes natural flavors, simple preparation, and healthy, wholesome ingredients, making seafood one of the city’s culinary highlights.
+Antalya's şiş köfte is simple: minced meat and salt, shaped onto skewers and grilled over charcoal. GoTürkiye describes it served on warm pide with cumin, tomato, pepper and baked onion. Şişçi İbo, whose family started grilling in Korkuteli in the 1950s, says its köfte is made from male goat raised in the Beydağları mountains. Ertan Usta in Kepez does little else but köfte and piyaz, with set plates that include ayran and a dessert.
 
-## Traditional Dishes with Local Flavor
+GoTürkiye also names **Yörük kebabı**, a meat-and-vegetable dish from the nomads of the Taurus Mountains. For Adana, Urfa, İskender and the rest, read our guide to the [best kebab in Antalya](/blog/best-kebab-in-antalya/).
 
-Antalya’s local cuisine is not just about seafood; it also features many traditional Turkish dishes prepared in ways that are unique to this region.
+## Hibeş and the tahini table
 
-**Piyaz: The Antalya Salad**  
-Antalya piyaz is a white-bean dish defined by its tahini-based tarator sauce, not an oil-and-sumac salad with optional tahini. The [Culture Portal description](https://www.kulturportali.gov.tr/portal/antalyapiyazi) describes small beans dressed with tahini, garlic, lemon juice and vinegar, finished with tomato, parsley and olive oil; onion and boiled egg are optional. See our [focused guide to Antalya piyaz](/blog/antalya-piyaz-tahini-bean-dish/) for ordering tips and a verified menu example. Checked 17 November 2026.
+Hibeş is Antalya's own meze: tahini sharpened with chilli. It arrives cold, for dipping bread, next to meze such as şakşuka and haydari. An evening of meze and grills works best at an ocakbaşı; our guide to [ocakbaşı and meyhane nights](/blog/ocakbasi-and-meyhane-nights-in-antalya/) explains how the meal runs.
 
-**Kebabs and Meat Dishes**  
-Meat also plays a central role in Antalya’s cuisine. Local kebabs are typically made from lamb or beef and are grilled over charcoal, which gives them a distinct smoky aroma and flavor. Popular options include:
+## Fish and seafood
 
-* **Şiş Kebab:** Small chunks of marinated meat skewered and grilled until tender, often served with vegetables.
+Sea bass and bream are on almost every harbour menu, grilled whole and sold by the portion. GoTürkiye singles out **lagos**, a firm white fish caught around Antalya. It is baked in a crust of rock salt for over an hour, then cracked open at the table with a hammer. Before you choose a fish, ask whether it is priced by the portion or by weight. Our [seafood restaurant guide](/blog/best-seafood-restaurants-in-antalya/) goes area by area.
 
-* **Piyaz Kebab:** Grilled meat served alongside white beans and fresh herbs, offering a balanced and hearty meal.
+## Pastry, soup and breakfast
 
-These dishes are usually accompanied by rice, bulgur, or freshly baked flatbreads, completing the meal and making it satisfying for both locals and visitors. Antalya’s combination of fresh ingredients, simple preparation, and regional touches makes its traditional cuisine both flavorful and memorable.
+**Serpme börek** is dough stretched by hand in the air until paper-thin, with no rolling pin, then filled and baked for a few minutes. It is registered too (no. 736, 2021), and the registration says it is served at weddings and memorial gatherings. **Gözleme**, a thin flatbread folded around cheese, potato or mince, is on many casual menus, such as [Alanya Kale Muhtarın Yeri](/restaurants/alanya-kale-muhtarin-yeri/) on the castle road.
 
-## Olive Oil-Based Dishes
+**Paça çorbası**, registered in 2022, is a rich beef soup served over a local sesame-free roll called *koşma*, with the diced meat on top.
 
-Antalya, being part of Turkey’s Mediterranean region, heavily features olive oil in its cuisine. Olive oil is used in many dishes, giving them a light, fresh, and flavorful taste while highlighting the natural quality of local ingredients.
+Breakfast is a spread of cheeses, olives, eggs, honey and jams. See [Turkish breakfast in Antalya](/blog/turkish-breakfast-in-antalya/) for what to order.
 
-**Zeytinyağlı Vegetables**  
-This category includes seasonal vegetables such as green beans, carrots, and zucchini, which are gently cooked in olive oil. The process preserves their natural flavors and nutrients, creating a simple yet delicious dish that is both healthy and satisfying.
+## Sweets, fruit and citrus
 
-**Stuffed Vegetables**  
-Antalya is also known for its stuffed vegetables, called dolma. Peppers, eggplants, and tomatoes are filled with a mixture of rice, herbs, and sometimes pine nuts, then slowly cooked with olive oil. This method keeps the vegetables tender while infusing them with rich, aromatic flavors.
+**Antalya kabak tatlısı** is pumpkin simmered for hours in its own syrup, served at room temperature under double-roasted tahini and chopped walnuts. It is registered as a geographical indication (no. 719).
 
-These olive oil-based dishes reflect Antalya’s agricultural abundance and the Mediterranean lifestyle, emphasizing freshness, simplicity, and health. They are particularly popular among vegetarians and travelers seeking lighter, wholesome meals.
+Winter is citrus season. **Finike oranges** are seedless and sweet, and GoTürkiye puts Finike at about 23% of Türkiye's orange crop. GoTürkiye calls citrus-peel jam an important part of Antalya's table. GoTürkiye also lists a summer **burnt ice cream** made from Taurus goat's milk, cream, salep and sugar. Read more in our [Finike oranges guide](/blog/finike-oranges-antalya-winter-citrus/) and our list of [Antalya's protected food products](/blog/antalya-food-specialties-protected-products/).
 
-## Street Food in Antalya
+## Where to eat it
 
-For travelers who want to experience the authentic flavors of Antalya, sampling the local street food is a must. The city’s streets are full of small vendors and food stalls offering quick, tasty, and affordable options that give a real taste of Turkish culinary culture. Street food is not only delicious but also a fun way to explore the city while on the move.
+- **Kaleiçi, the old town:** meyhanes, garden restaurants and grill houses within a short walk. See [where to eat in Kaleiçi](/blog/where-to-eat-in-kaleici/).
+- **Köfte houses in the new city:** Şişçi İbo has several branches, and Ertan Usta is in Kepez. Both keep the menu short.
+- **Markets:** Antalya's weekly pazars are the place for olives, cheese and winter citrus. See our [street markets by day](/blog/antalya-street-markets-by-day/).
+- **MICHELIN picks:** in December 2026 the 2027 guide listed 21 Antalya restaurants, seven of them Bib Gourmands and none with a star. Our [Michelin list](/blog/michelin-restaurants-antalya/) has them all.
+- **Vegetarian or vegan:** see our [vegan and vegetarian guide](/blog/vegan-vegetarian-restaurants-antalya/).
 
-**Must-Try Street Foods**
+## Tips for eating in Antalya
 
-* **Börek:** This popular snack is made of thin layers of dough filled with cheese, spinach, or meat. Börek can be baked or fried and is enjoyed by both locals and visitors as a satisfying treat at any time of day.
+- **Ask what is included.** Bread, salad and starters brought to the table may be charged.
+- **Say what you don't eat.** *Etsiz* means without meat, *yumurtasız* without egg, *acısız* not spicy.
+- **Water:** Antalya's mains water passes its tests, but most people drink bottled. See [can you drink tap water in Turkey](/blog/tap-water-in-turkey/).
 
-* **Gözleme:** A traditional flat pastry filled with ingredients such as cheese, potatoes, or minced meat, cooked on a hot griddle. Gözleme is served fresh and hot, making it a perfect snack while strolling through Antalya’s lively streets.
+## Questions people ask
 
-* **Simit:** A circular bread covered in sesame seeds, similar to a bagel, often eaten with tea for breakfast or as a light snack. It is crunchy on the outside and soft on the inside, making it a favorite among locals and tourists alike.
+### What food is Antalya known for?
 
-Enjoying street food allows travelers to taste Antalya’s authentic flavors in a casual and relaxed setting. It also provides the perfect opportunity to explore neighborhoods like Kaleiçi (Old Town), watch the city’s daily life, and sample small bites of tradition while walking through historic streets. Street food in Antalya is not just about eating—it is a cultural experience that connects you to the city in a simple, enjoyable way.
+Piyaz, a bean dish in a tahini, lemon and garlic sauce, eaten with şiş köfte grilled over charcoal. Also hibeş (a spicy tahini dip), serpme börek (hand-stretched pastry), pumpkin dessert with tahini and walnuts, fresh Mediterranean fish and, in winter, Finike oranges.
 
-## Desserts and Sweet Treats
+### What is Antalya piyaz?
 
-No discussion of [**Antalya local food**](https://travel-antalya.com/) is complete without mentioning its delicious desserts. The city has a variety of traditional sweets that are both tasty and refreshing, offering a perfect end to any meal or a sweet treat during the day.
+Small white beans served lukewarm under a thick tarator sauce of tahini, lemon juice, vinegar, garlic and salt, topped with tomato, parsley and often boiled egg. Locals eat it as a dish in its own right. It has been a registered geographical indication since 2017.
 
-**Famous Antalya Desserts**
+### What should I eat first in Antalya?
 
-**Baklava:** This classic Turkish dessert consists of layers of thin filo dough filled with nuts such as pistachios or walnuts and soaked in sweet syrup. Baklava is rich, fragrant, and widely available in restaurants, cafes, and bakeries across Antalya. It is often served with Turkish tea or coffee, making it a delightful experience for visitors.
+A plate of piyaz with şiş köfte at a köfte house such as Şişçi İbo or Ertan Usta. Add a spoon of hibeş if you like heat, and finish with candied pumpkin under tahini if it is on the menu.
 
-**Künefe:** A unique dessert made from shredded pastry filled with soft cheese and drenched in syrup, usually served warm. The combination of crispy golden dough and melted cheese creates a flavor and texture contrast that is unforgettable. Many local cafes in Antalya take pride in preparing künefe fresh, giving visitors a true taste of the region.
+### How much does a meal cost in Antalya?
 
-**Dondurma (Turkish Ice Cream):** Unlike regular ice cream, dondurma is chewy and thick due to the addition of salep, a natural thickener made from orchid roots. Vendors often perform playful tricks while serving it, making it a fun and tasty treat for families and tourists alike.
+On menus we read between November and December 2026, piyaz cost 300 TL, a plate of grilled köfte 550 to 750 TL, cold meze 275 to 350 TL and a grilled sea bass 800 to 1,000 TL. Resort towns and harbour terraces charge more.
 
-Other desserts often feature local ingredients such as honey, almonds, figs, and fresh fruits, adding a distinctive Mediterranean flavor to the sweets. Whether enjoyed after a meal, at a street stall, or in a seaside cafe, Antalya’s desserts offer a delicious glimpse into the city’s culinary culture and traditions.
+### Is Antalya food spicy?
 
-## Drinks in Antalya Local Food
+Mostly not. Köfte, fish and piyaz are mild. Hibeş is the hot one, with chilli in the tahini, and Adana kebab is spicy too. Ask for acısız (not spicy) if you want to be sure.
 
-To fully enjoy Antalya’s local cuisine, drinks play an important role alongside food. Tea is the most common beverage and is traditionally served in small, elegant tulip-shaped glasses. Turkish coffee, rich and strong, is another cultural staple that offers a unique taste of local tradition. During the summer months, fresh fruit juices and ayran—a yogurt-based, slightly salty drink—are especially popular. Ayran pairs perfectly with kebabs, grilled meats, or fried fish, providing a refreshing balance to the meal. These beverages are not just drinks; they complement Antalya’s flavors, enhance the dining experience, and give visitors a true taste of Turkish hospitality and daily life.
+### Can vegetarians eat well in Antalya?
 
-## Markets and Local Ingredients
-
-Exploring Antalya’s markets is one of the best ways to experience the city’s vibrant food culture. These markets are full of fresh vegetables, seasonal fruits, aromatic spices, and fresh seafood, all essential ingredients in Antalya local food. Visiting them gives travelers a sense of how locals shop, cook, and enjoy their meals.
-
-**Some Famous Markets**
-
-**Kaleiçi Market:** Located in the heart of Antalya’s Old Town, this market offers a colorful mix of spices, olives, dried fruits, and handmade products. Walking through the narrow alleys, visitors can smell fresh herbs, taste samples, and enjoy the lively atmosphere of a traditional Turkish market.
-
-**Fish Markets:** Antalya’s fish markets showcase the fresh catch of the day from the Mediterranean. Shoppers can see a variety of fish and seafood being prepared for local restaurants and households, highlighting the region’s strong connection to the sea and its culinary traditions.
-
-**Why Visit Markets:** Visiting these markets allows travelers not only to buy fresh produce or snacks but also to learn about the local ingredients that shape Antalya cuisine. Children and adults alike can see, smell, and sometimes taste ingredients right at the source, making it a fun and educational experience. Markets in Antalya are more than shopping spots—they are windows into the city’s daily life, food traditions, and culture.
-
-## Why Antalya Local Food Reflects the Region
-
-Antalya’s cuisine is shaped by its unique location, climate, and long history. The combination of the Mediterranean Sea, fertile plains, and surrounding mountains provides a wide variety of fresh and high-quality ingredients that make the region’s food special.
-
-**Fresh Ingredients from Nature:**  
-Seafood is abundant thanks to the Mediterranean, with fresh fish, shrimp, and calamari available daily. Local farms supply vegetables and fruits that are often cooked with minimal seasoning to highlight their natural flavors. Olive oil from regional olive groves is a staple in many dishes, adding a healthy and rich taste.
-
-**Historical Influence:**  
-The flavors of Antalya are also deeply influenced by history. Roman, Byzantine, Seljuk, and Ottoman traditions all left their mark on local recipes. Each era introduced new ingredients, cooking methods, and styles, creating a cuisine that is diverse, flavorful, and uniquely Antalya.
-
-This combination of fresh ingredients and historical influence makes Antalya local food both authentic and interesting. Visitors can enjoy simple, natural dishes alongside rich and complex flavors, experiencing the true taste of the region in every meal.
-
-## Where to Try Antalya Local Food
-
-Travelers can enjoy [**Antalya local food**](https://travel-antalya.com/) in a variety of settings, each offering a unique experience of the city’s culinary culture.
-
-**Seaside Restaurants:** Along the Mediterranean coast, restaurants serve fresh seafood while offering stunning sea views. Diners can enjoy grilled fish, shrimp, and calamari while feeling the sea breeze, making every meal memorable.
-
-**Kaleiçi Cafes:** In the historic Old Town, small family-run cafes provide traditional dishes in a cozy, authentic setting. Visitors can taste local specialties like Piyaz, kebabs, and meze while soaking in the charm of ancient streets and Ottoman-era architecture.
-
-**Street Stalls and Markets:** For a quick and lively experience, street vendors and local markets are perfect. Travelers can try börek, gözleme, simit, or sweet treats while exploring colorful bazaars and observing daily life in Antalya.
-
-**Hotels and Resorts:** Many hotels and resorts offer traditional Antalya cuisine in comfortable, family-friendly environments. Guests can enjoy classic dishes prepared with fresh ingredients without leaving the convenience of their accommodation.
-
-No matter where you choose to eat, Antalya’s food always highlights fresh ingredients, time-honored recipes, and rich local flavors. Every meal provides a taste of the city’s culture and traditions, making dining an essential part of visiting Antalya.
-
-## Tips for Enjoying Antalya Local Food
-
-**Try Everything Fresh:** The best way to enjoy Antalya cuisine is to eat fresh and seasonal ingredients. Vegetables, fruits, and seafood taste their best when they are locally sourced and prepared the same day.
-
-**Explore Old Town:** Kaleiçi, Antalya’s historic Old Town, is full of small family-run restaurants and cafes. Walking through the narrow streets, you can find traditional dishes served in authentic settings, making the experience memorable and cultural.
-
-**Ask Locals for Recommendations:** Locals often know the hidden gems. Family-owned restaurants usually serve the most authentic meals, with recipes passed down through generations. Don’t hesitate to ask for their favorite dishes or daily specials.
-
-**Balance Flavors:** A typical Antalya meal is enjoyed in stages. Start with fresh salads or meze, continue with grilled meats, seafood, or olive oil-based vegetable dishes, and finish with a sweet dessert like baklava, künefe, or dondurma.
-
-**Enjoy the Experience:** Dining in Antalya is more than just eating. It’s about enjoying the culture, traditions, and atmosphere. Sharing meals with family or friends, watching the sunset by the sea, or exploring a local market all add to the richness of the culinary experience.
-
-## Conclusion
-
-In conclusion, Antalya’s local food is an essential part of experiencing the city. From fresh seafood and traditional meat dishes to olive oil-based meals, street food, and sweet desserts, every dish reflects Antalya’s rich culture, long history, and natural abundance. Exploring the city through its cuisine is more than just eating—it is a journey that connects travelers with local people, bustling markets, charming streets, and timeless traditions. Whether you enjoy a leisurely meal by the sparkling sea, a quick snack in the lively Old Town, or a fresh salad in a cozy local restaurant, Antalya’s food leaves a lasting impression. To truly experience Antalya, tasting its local cuisine is just as important as visiting its beaches, historical sites, or museums. Every bite tells a story, every dish shares a culture, and every meal creates a memory. Antalya’s local food is not only famous—it is a flavorful journey waiting to be discovered by every visitor.
-{% endraw %}
+Yes. Piyaz without egg, hibeş, olive-oil vegetable dishes, cheese gözleme, börek and pumpkin dessert are all meat-free. Our vegan and vegetarian guide lists places with full plant-based menus.

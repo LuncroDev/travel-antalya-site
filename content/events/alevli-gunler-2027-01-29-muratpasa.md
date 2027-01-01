@@ -13,7 +13,7 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/alevli-gunler-"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/alevli-gunler-","https://biletinial.com/tr-tr/tiyatro/alevli-gunler-?cinemaBranchId=15160","https://biletinial.com/tr-tr/tiyatro/alevli-gunler-?cinemaBranchId=16159","https://biletinial.com/en-tr/theatre/alevli-gunler-","https://biletinial.com/tr-tr/mekan/antalya-turkan-soray-kultur-merkezi-35-1","https://biletinial.com/tr-tr/mekan/antalya-ataturk-kultur-merkezi-6-1-1-1-1"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/alevli-gunler-"
-last_checked: "2026-12-29"
+last_checked: "2027-01-01"
 excerpt: "Güven Kıraç, Erkan Can, Bahtiyar Engin and Levent Ülgen in a comic drama: Türkan Şoray on Fri 29 Jan 2027 and AKM on Sat 30 Jan, both 20:30. From ₺1,261."
 tagline: "Three childhood friends take on the system over one last wish, in a two-act comic drama with Güven Kıraç and Erkan Can."
 admission_note: "On 6 December 2026 Biletinial's event page showed both Antalya sessions with the same prices: 'Başlangıç Fiyatı 1.261 ₺' (starting price), '2. Kategori 1.680 ₺' and '1. Kategori 2.241 ₺'. Biletinial's AKM venue page showed ₺1,178 on its card for 30 January, probably before the service fee; the event page price is the one to plan on. The page gives the age limit as 12+ ('Yaş Sınırı'), and ID may be checked at the door for age limits and discounted tickets. A stored English copy of the page from 5 December also printed 8+ in one place; the live Turkish page shows only 12+. Running time is 120 minutes in two acts ('2 Perde'); the interval is not stated. Biletinial's general rules: tickets not used on the day and at the time are void and can't be refunded, the organiser may change the seating, and Biletinial is not responsible for late arrivals. No hall name, language or sale-start date is printed."
@@ -29,7 +29,7 @@ tickets:
   status: "on_sale"
   price_from: 1261
   currency: "TRY"
-  checked: "2026-12-29"
+  checked: "2027-01-01"
 photos_official:
   - src: "/images/uploads/venue-alevli-gunler-2027-01-29-muratpasa-bn-1.jpg"
     alt: "Alevli Günler poster: four men, one in a red checked apron, among flying sparks"

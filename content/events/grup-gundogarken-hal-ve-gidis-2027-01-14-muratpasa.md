@@ -12,7 +12,7 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/grup-gundogarken-hal-ve-gidis"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/grup-gundogarken-hal-ve-gidis","https://biletinial.com/tr-tr/mekan/antalya-turkan-soray-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/grup-gundogarken-hal-ve-gidis"
-last_checked: "2026-12-31"
+last_checked: "2027-01-01"
 excerpt: "Grup Gündoğarken's musical story show Hal ve Gidiş at Türkan Şoray, Antalya: Thursday 14 January 2027, 20:30. Songs and stories from 50 years, from 1.096 ₺."
 tagline: "The Şeşen brothers of Grup Gündoğarken tell fifty years of their band's life in songs and stories, in Turkish."
 admission_note: "On 26 December 2026 Biletinial's event page priced the Antalya night from 1.096 ₺ with a '%30 İndirim!' (30% off) tag, then 1.370 ₺ (1. Kategori) and 1.480 ₺ (VIP). Its Türkan Şoray venue page listed the show from ₺1000. No age limit or running time is given; Biletinial checks ID where an age limit or a discounted ticket applies. In Turkish."
@@ -24,7 +24,7 @@ tickets:
   status: "on_sale"
   price_from: 1096
   currency: "TRY"
-  checked: "2026-12-31"
+  checked: "2027-01-01"
 photos_official:
   - src: "/images/uploads/venue-grup-gundogarken-hal-ve-gidis-2027-01-14-muratpasa-bn-1.jpg"
     alt: "Grup Gündoğarken: two men in black leaning on pillars in an empty hall, one with a guitar"

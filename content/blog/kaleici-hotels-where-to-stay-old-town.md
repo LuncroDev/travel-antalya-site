@@ -57,7 +57,7 @@ source_urls:
 | [Alp Paşa Hotel](/hotels/alp-pasa-hotel/) | 155 or 156 (two pages) | Two outdoor, 10:00–18:00 | Free, subject to availability | Hadrian's Gate 150 m | 15 km |
 | [Tuvana Hotel](/hotels/tuvana-hotel/) | Not published; seven room types | Stone-mosaic garden pool | Valet at the end of the lane | Clock Tower 100 m | 14 km |
 | [Casa Sur Antalya](/hotels/casa-sur-antalya/) | 6 or 14 (two pages) | None mentioned | A garage door; no details | Terrace faces Hadrian's Gate | Not published |
-| [Doğan Hotel](/hotels/dogan-hotel-kaleici/) | Not published; four room types | Outdoor and children's, 7 April–15 October | Not mentioned | Mermerli Beach 150 m | Not published |
+| [Doğan Hotel](/hotels/dogan-hotel-kaleici/) (now "by Prana Hotels & Resorts") | Not published; four room types | Outdoor and children's, 7 April–15 October | Not mentioned | Mermerli Beach 150 m | Not published |
 
 All figures come from the hotels' own pages. Browse all our [hotels in Kaleiçi](/hotels/?area=Kalei%C3%A7i) for more.
 

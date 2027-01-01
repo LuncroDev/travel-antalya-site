@@ -12,7 +12,7 @@ source_url: "https://biletinial.com/tr-tr/muzik/22-ocak-konseri-antalya-devlet-s
 source_urls: ["https://biletinial.com/tr-tr/muzik/22-ocak-konseri-antalya-devlet-senfoni-orkestrasi","https://biletinial.com/tr-tr/muzik/antalya","https://www.warnerclassics.com/release/luka-leo-ispir","https://www.thestrad.com/playing-hub/french-connection-the-ispir-brothers-following-in-the-footsteps-of-the-capucons/19740.article"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/muzik/22-ocak-konseri-antalya-devlet-senfoni-orkestrasi"
-last_checked: "2026-12-15"
+last_checked: "2027-01-01"
 excerpt: "Luka and Leo İspir play Brahms with Antalya's state orchestra at AKM on Friday 22 January 2027 at 20:30, then Debussy's La Mer. Tickets from ₺215."
 tagline: "Brahms's concerto for violin and cello and Debussy's La Mer, with Cornelia von Kerssenbrock conducting. No Turkish needed."
 admission_note: "On 4 December 2026 Biletinial's event page listed 'Tam' (full price) at ₺430.01 and 'İndirimli' (discounted) at ₺355.01, plus a 'Başlangıç Fiyatı' (starting price) of ₺215.01 that matches no named category; Biletinial's Antalya music list also showed ₺215. Pop-ups on the page ask for the first eight digits of a bank card to join a pre-sale and for an event entry code, without saying who qualifies; DenizBank is named as main sponsor. The page's rules: tickets not used on the day and at the time are void, the ticket price and service fee are not refunded, no changes are made, and no refund request can be made through Biletinial ('Gününde ve saatinde kullanılmayan biletler geçersiz olup, bilet bedeli ve hizmet bedeli iadesi…'); the organiser may move seats; ID may be checked for age limits and discounted tickets; the admission of latecomers and re-entry follow organiser and venue rules; photos and video may be taken at the event, and professional recording or live streaming needs the organiser's permission; the organiser may change the time, programme or stage layout; there may be a security check at the door. The page prints no specific age limit, no food and drink policy, and no running time or interval. Our listings for the orchestra's 18 December and 15 January concerts record a ban on children aged six and under on those pages, so check before bringing young children."
@@ -27,7 +27,7 @@ tickets:
   status: "on_sale"
   price_from: 215.01
   currency: "TRY"
-  checked: "2026-12-15"
+  checked: "2027-01-01"
 photos_official:
   - src: "/images/uploads/venue-22-ocak-konseri-2027-01-22-muratpasa-r01.jpg"
     alt: "Orchestra poster with conductor Cornelia von Kerssenbrock holding a baton beside cellist Léo İspir and violinist Luka İspir, for 22 January 2027 at AKM."

@@ -12,7 +12,7 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/ben-fidel"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/ben-fidel","https://biletinial.com/en-tr/venue/antalya-konyaalti-nazim-hikmet-kultur-merkezi","https://www.biletix.com/mekan/070TT/ANTALYA/tr/konyaalti-belediyesi-nazim-hikmet-kongre-ve-fuar-merkezi-antalya-antalya"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/ben-fidel"
-last_checked: "2026-12-31"
+last_checked: "2027-01-01"
 excerpt: "Ben Fidel, an 80-minute drama on Fidel Castro and the Cuban revolution with Tolga Pancaroğlu, plays Konyaaltı's Nazım Hikmet centre on 8 Jan 2027, 20:00."
 tagline: "Fidel Castro tells his own story in a one-act Turkish drama with a single actor on the cast list."
 admission_note: "On 24 November 2026 Biletinial's event page showed a starting price of ₺1,120 for the Antalya session, while its Konyaaltı venue listing showed ₺1,000; the event page also showed a single '1. Kategori' price of ₺840 without saying which session it belongs to. Age limit 12+, with ID checked at the venue. Biletinial's rules: tickets not used on the day are void, with no refund or exchange of the price or service fee; if you can't attend for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start; the organiser may change seating; ID is also checked for discounted tickets; Biletinial is not responsible for admitting latecomers."
@@ -25,7 +25,7 @@ tickets:
   status: "on_sale"
   price_from: 1120
   currency: "TRY"
-  checked: "2026-12-31"
+  checked: "2027-01-01"
 photos_official:
   - src: "/images/uploads/venue-ben-fidel-2027-01-08-konyaalti-bn-1.jpg"
     alt: "A bearded man in an olive uniform holding a hand puppet"

@@ -12,7 +12,7 @@ source_url: "https://www.biletix.com/mekan/070TT/ANTALYA/en"
 source_urls: ["https://www.biletix.com/mekan/070TT/ANTALYA/en","https://biletinial.com/en-tr/venue/antalya-konyaalti-nazim-hikmet-kultur-merkezi","https://biletinial.com/tr-tr/tiyatro/hastalik-hastasi-promiyer"]
 source_name: "Biletix"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/hastalik-hastasi-promiyer"
-last_checked: "2026-12-31"
+last_checked: "2027-01-01"
 excerpt: "Prömiyer Sanat's 70-minute Turkish take on Molière's The Imaginary Invalid plays Konyaaltı's Nazım Hikmet centre on Saturday 9 January 2027 at 20:00."
 tagline: "A tragicomic Turkish adaptation of Molière's last play, about a man ruled by his fear of illness."
 admission_note: "On 31 December 2026 Biletinial sold the show from 877 TL and Biletix from 1,100 TL. Neither seller publishes an age limit. Biletinial says tickets not used on the day and time are void and cannot be refunded or exchanged, the organiser may change seats, ID is required for age-limited and discounted tickets, and it is not responsible for admitting latecomers. If you can't attend for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start."
@@ -27,7 +27,7 @@ tickets:
   status: "on_sale"
   price_from: 877
   currency: "TRY"
-  checked: "2026-12-31"
+  checked: "2027-01-01"
 photos_official:
   - src: "/images/uploads/venue-hastalik-hastasi-2027-01-09-konyaalti-bn-1.jpg"
     alt: "Hastalık Hastası poster: five actors in 17th-century costume around a patient’s chair"

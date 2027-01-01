@@ -66,7 +66,7 @@ Make the food stop part of the neighbourhood you are already visiting. Our [Mura
 
 If your day starts with a large [Turkish breakfast](/blog/turkish-breakfast-in-antalya/), leave yourself room before planning a full grill meal. Piyaz can be the dish you want to investigate, not an extra ordered out of habit. If you are travelling with someone who prefers a different meal, look through the same restaurant's current menu before you set off.
 
-For a wider introduction, [GoTürkiye's Antalya food page](https://goturkiye.com/antalya/taste) places piyaz alongside other regional foods, including citrus products and burnt ice cream. Use that as a list of possibilities, not a requirement to fit every speciality into one sitting. One carefully chosen local dish is a better introduction than an overfull table you cannot finish.
+For a wider introduction, [GoTürkiye's Antalya food page](https://goturkiye.com/antalya/taste) places piyaz alongside other regional foods, including citrus products and burnt ice cream. Use that as a list of possibilities, not a requirement to fit every speciality into one sitting. One carefully chosen local dish is a better introduction than an overfull table you cannot finish. Our guide to [what food Antalya is known for](/blog/what-food-is-antalya-known-for-local-dishes-to-try/) lists the other local dishes, with prices from menus we read.
 
 ## Quick questions
 

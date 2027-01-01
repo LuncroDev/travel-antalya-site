@@ -109,7 +109,7 @@ For city tours, Perge and Aspendos, Demre and Pamukkale, we found agencies that 
 - **Ask your pick-up time by hotel.** Side and Alanya can be two hours earlier than Antalya.
 - **Ask about shopping stops** and the guide's language.
 
-To check a company, look up its TÜRSAB number in the [public register of travel agencies](https://online.tursab.org.tr/publicpages/embedded/agencysearch/en/). Our [tours page](/tours/#how-chosen) explains how we chose the ones we list.
+To check a company, look up its TÜRSAB number in the [public register of travel agencies](https://online.tursab.org.tr/publicpages/embedded/agencysearch/en/). Our [tours page](/tours/#how-chosen) explains how we chose the ones we list, and our guide to [how to check a tour company](/blog/how-to-check-a-tour-company-in-turkey/) shows what else to look for on the day.
 
 ## Questions people ask
 

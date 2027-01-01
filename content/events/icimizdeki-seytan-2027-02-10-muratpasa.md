@@ -12,7 +12,7 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/icimizdeki-seytan"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/icimizdeki-seytan","https://biletinial.com/tr-tr/mekan/antalya-turkan-soray-kultur-merkezi","https://www.bubilet.com.tr/antalya/etkinlik/icimizdeki-seytan","https://kureansiklopedi.com/detay/the-devil-within-book-3b395"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/icimizdeki-seytan"
-last_checked: "2026-12-30"
+last_checked: "2027-01-01"
 excerpt: "Sabahattin Ali's novel İçimizdeki Şeytan on stage at Türkan Şoray, Antalya: Wednesday 10 February 2027, 20:30, with Lütfi Can Bulut. Ages 13+, from 750 ₺."
 tagline: "Onur Erbilen's award-winning stage version of Sabahattin Ali's novel, now in its third season, with Lütfi Can Bulut: 75 minutes, in Turkish."
 admission_note: "On 24 December 2026 Biletinial's event page priced the Antalya show from 750 ₺, with VIP at 965 ₺, and its Türkan Şoray venue page listed it from ₺700. Bubilet showed the same night from 400 ₺ and calls it one act of 75 minutes. Age limit 13+, running time 75 minutes. Biletinial says tickets not used on the printed date and time are void, ID is checked, and it isn't responsible for latecomers. A presale pop-up asks for the first eight digits of your card. In Turkish; no surtitles are mentioned."
@@ -25,7 +25,7 @@ tickets:
   status: "on_sale"
   price_from: 750
   currency: "TRY"
-  checked: "2026-12-30"
+  checked: "2027-01-01"
 photos_official:
   - src: "/images/uploads/venue-icimizdeki-seytan-2027-02-10-muratpasa-bn-1.jpg"
     alt: "İçimizdeki Şeytan poster: a man in a suit looks at himself in a cracked mirror"

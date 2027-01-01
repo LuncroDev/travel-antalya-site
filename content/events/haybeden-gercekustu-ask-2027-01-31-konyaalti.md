@@ -12,7 +12,7 @@ source_url: "https://biletinial.com/tr-tr/mekan/antalya-konyaalti-nazim-hikmet-k
 source_urls: ["https://biletinial.com/tr-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi","https://biletinial.com/en-tr/venue/antalya-konyaalti-nazim-hikmet-kultur-merkezi","https://biletinial.com/tr-tr/tiyatro/antalya","https://biletinial.com/tr-tr/tiyatro/haybeden-gercekustu-ask-kyb","https://www.biletix.com/etkinlik-grup/362901883/TURKIYE/tr/haybeden-gercekustu-ask","https://iticket.com.tr/en/venues/konyaalti-belediyesi-nazim-hikmet-fuar-ve-kongre-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/haybeden-gercekustu-ask-kyb"
-last_checked: "2026-12-25"
+last_checked: "2027-01-01"
 excerpt: "A two-person comedy from Yılmaz Erdoğan's book, with Selen and Yusuf Kenan Adıgüzel, at Konyaaltı's Nazım Hikmet centre on Sunday 31 January 2027."
 tagline: "Yılmaz Erdoğan's book turned into a two-hander comedy that follows one relationship from first meeting to the end."
 admission_note: "Biletinial's venue page listed tickets from ₺920 on 20 November 2026, and the event page sets a 13+ age limit. Biletinial says tickets not used on the day and time are void and can't be refunded or changed; if you can't attend for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start. The organiser may refuse entry or change seats, ID is required at the venue for age-limited and discounted tickets, and Biletinial is not responsible for admitting latecomers."
@@ -26,7 +26,7 @@ tickets:
   status: "on_sale"
   price_from: 920
   currency: "TRY"
-  checked: "2026-12-25"
+  checked: "2027-01-01"
 photos_official:
   - src: "/images/uploads/venue-haybeden-gercekustu-ask-2027-01-31-konyaalti-bn-1.jpg"
     alt: "A couple on a bench as a silhouette in a cone of yellow light"

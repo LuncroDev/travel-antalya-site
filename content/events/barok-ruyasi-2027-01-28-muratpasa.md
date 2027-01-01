@@ -68,4 +68,4 @@ No. The arias are sung in German and Italian, and the rest is instrumental. For 
 
 ## Getting there and the same month
 
-The Haşim İşcan Cultural Center is on Evliya Çelebi Caddesi, a short walk from [Kaleiçi](/things-to-do/kaleici-old-town/). The Antalya State Symphony Orchestra plays [Handel to Tchaikovsky](/events/29-ocak-konseri-2027-01-29-muratpasa/) the next night. See everything else in [Antalya in January 2027](/blog/antalya-in-january-2027-whats-on/), or browse more [ballet and music](/events/category/ballet-music/).
+The Haşim İşcan Cultural Center is on Evliya Çelebi Caddesi, a short walk from [Kaleiçi](/things-to-do/kaleici-old-town/). The Antalya State Symphony Orchestra plays [Handel to Tchaikovsky](/events/29-ocak-konseri-2027-01-29-muratpasa/) the next night, and the company's own folk-song concert [Nefes](/events/nefes-2027-01-19-muratpasa/) comes nine days earlier, on 19 January. See everything else in [Antalya in January 2027](/blog/antalya-in-january-2027-whats-on/), or browse more [ballet and music](/events/category/ballet-music/).

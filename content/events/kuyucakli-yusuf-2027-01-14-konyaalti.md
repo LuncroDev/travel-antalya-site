@@ -12,7 +12,7 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius","https://biletinial.com/tr-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi-entropi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius"
-last_checked: "2026-12-31"
+last_checked: "2027-01-01"
 excerpt: "Kuyucaklı Yusuf, a 70-minute stage version of Sabahattin Ali's novel, plays Konyaaltı's Nazım Hikmet centre on Thursday 14 January 2027 at 20:00."
 tagline: "Sabahattin Ali's novel of love and injustice in a small Anatolian town, adapted for the stage by Atakan Yılmaz and on tour across Türkiye this winter."
 admission_note: "On 26 November 2026 Biletinial showed the Antalya session from ₺858, with VIP seats at ₺965. Running time 70 minutes; age limit 10+. The play is in Turkish and no surtitles are mentioned. Earlier in November, Biletinial's Konyaaltı venue list showed ₺800, so compare prices before you buy."
@@ -25,7 +25,7 @@ tickets:
   status: "on_sale"
   price_from: 858
   currency: "TRY"
-  checked: "2026-12-31"
+  checked: "2027-01-01"
 photos_official:
   - src: "/images/uploads/venue-kuyucakli-yusuf-2027-01-14-konyaalti-bn-1.jpg"
     alt: "A man holding a woman in his arms beside golden curtains"

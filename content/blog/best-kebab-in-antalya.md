@@ -33,7 +33,7 @@ Prices are usually per portion. Bread, a plate of grilled peppers and tomatoes, 
 
 ## Antalya's own: şiş köfte with tahini piyaz
 
-The local lunch is grilled **şiş köfte**, minced meat on a skewer, with **Antalya piyaz**: white beans dressed with tahini, lemon and vinegar rather than the plain olive oil used elsewhere in Türkiye. Our [Antalya piyaz guide](/blog/antalya-piyaz-tahini-bean-dish/) explains the dish.
+The local lunch is grilled **şiş köfte**, minced meat on a skewer, with **Antalya piyaz**: white beans dressed with tahini, lemon and vinegar rather than the plain olive oil used elsewhere in Türkiye. Our [Antalya piyaz guide](/blog/antalya-piyaz-tahini-bean-dish/) explains the dish, and our guide to [Antalya food](/blog/what-food-is-antalya-known-for-local-dishes-to-try/) covers hibeş, serpme börek and the rest of the local table.
 
 - **[Şişçi İbo](/restaurants/sisci-ibo/)**, a family grill house since 1974 with branches in Lara and Konyaaltı.
 - **[Ertan Usta Aksu Köfte Piyaz](/restaurants/ertan-usta-aksu-kofte-piyaz-kepez/)**, a no-frills Kepez grill serving köfte and piyaz as set plates with ayran, salad and dessert. Closed on Fridays.

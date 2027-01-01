@@ -1,16 +1,14 @@
 ---
-title: 'How to Get to Antalya: Flights, Airport & Transport Options'
+title: "How to Get to Antalya: Flights, Airport, Tram and Coach"
 slug: how-to-get-to-antalya-flights-airport-transport-options
 date: '2026-11-05T09:00:00+03:00'
 date_display: 'November 5, 2026'
+last_checked: "2027-01-01"
 category: Practical
 featured: false
-seo_title: "How to Get to Antalya: Flights, Airport Transfers, Buses"
-seo_description: "Antalya Airport is about 13 km from the centre and 1 hour 15 minutes by air from Istanbul. Airport buses, taxis and shuttles, plus coach and driving times."
-excerpt: >-
-  Antalya is one of Turkey’s most popular travel destinations, attracting
-  millions of visitors each year with its turquoise beaches, historic landmarks,
-  and…
+seo_title: "How to Get to Antalya: Flights, Airport Tram, Taxi, Coach"
+seo_description: "How to get to Antalya: 4 h 20 min direct from London, tram from the airport for 50 TL, taxi to the old town about 700 TL, coach from Istanbul about 12 h."
+excerpt: "How to get to Antalya: direct flights from the UK, the airport tram, buses and taxis to each resort, and the coach or car from Istanbul, with times and costs."
 focus_keyword: how to get to antalya
 photo_id: commons-antalya-airport-ayt-turkey-2022
 inline_photos:
@@ -18,103 +16,113 @@ inline_photos:
   - commons-antalya-airport-ayt-turkey-feb-2022
 source_doc: >-
   https://docs.google.com/document/d/17Zqj8XfSqEpXBbU4QWn0FfLSGv1BNqBXiIIf3_N3opQ/edit
+source_url: "https://www.obilet.com/otobus-bileti/istanbul-antalya"
+source_urls:
+  - "https://www.obilet.com/otobus-bileti/istanbul-antalya"
+  - "https://www.foreks.com/haber/detay/6b17e0e002cc4f6e7349ebf8/PICNEWS/tr/tav-havalimanlari-11-ayda-108-milyon-yolcuya-hizmet-verdi-antalya-da-yolcu-sayisi-geriledi-08-12-26/"
+  - "https://ulasim.antalya.bel.tr/Home/TarifeListesi"
+  - "https://www.havas.net/otobus-hizmetleri"
+faq:
+  - q: "What is the best way to get to Antalya?"
+    a: "Fly to Antalya Airport (AYT). Direct flights take about 4 hours 20 minutes from London and 4 hours 35 minutes from Manchester. From Istanbul the flight is about 1 hour 25 minutes, against roughly 12 hours by coach."
+  - q: "How do I get from Antalya Airport to the city centre?"
+    a: "By tram from the stop beside the Domestic terminal, about 31 minutes to İsmetpaşa by Hadrian's Gate, for 50 TL with a contactless bank card. From Terminal 2 take the free shuttle to Domestic first. A taxi takes about 25 minutes and costs about 700 TL on the meter."
+  - q: "Which terminal will I arrive at?"
+    a: "Terminal 2 if you fly in from abroad: every international flight has used it since October 2025. Domestic flights, including those from Istanbul, use the Domestic terminal, which is also where the tram stops."
+  - q: "Is there a bus from Antalya Airport to Belek, Side, Kemer or Alanya?"
+    a: "Not a direct city bus. You take the tram into town and change to a regional line, which means two or three hours with bags. Most visitors book a transfer or take a taxi: about 1,750 to 2,450 TL to Belek on the meter."
+  - q: "Can you get to Antalya by bus or car from Istanbul?"
+    a: "Yes. Antalya is about 725 km from Istanbul by road, around 11 hours by car with stops. Coaches take about 12 hours and cost 1,150 to 1,700 TL on a ticket site on 1 January 2027."
+  - q: "Should I fly into Gazipaşa or Dalaman instead?"
+    a: "Only for the far ends of the coast. Gazipaşa–Alanya Airport is better for eastern Alanya. Dalaman says Kaş is 110 km away, while Kaş is 204 km and about 3 hours 40 minutes from Antalya Airport."
 ---
-{% raw %}
-Antalya is one of Turkey’s most popular travel destinations, attracting millions of visitors each year with its turquoise beaches, historic landmarks, and pleasant Mediterranean climate. For travelers planning a visit, one of the first questions is often [**how to get to Antalya**](https://travel-antalya.com/). Fortunately, the city is very accessible, with excellent connections by air, road, and sea from both domestic and international locations. Antalya’s well-developed transportation network makes traveling to and around the city convenient and comfortable for all types of visitors. In this guide, we will explore all the main transportation options for reaching and moving around Antalya. This includes detailed information on flights and Antalya Airport, public transport such as buses and trams, taxis, and car rental services. By the end, you will have a clear understanding of how to reach Antalya efficiently and enjoy a smooth, hassle-free travel experience while exploring the city and its surroundings.
+**The easiest way to get to Antalya is to fly into Antalya Airport (AYT): a direct flight takes about 4 hours 20 minutes from London, and the airport is 13 km, about 25 minutes, from the old town.** From the airport you take the tram, a city bus, a taxi or a booked transfer to your hotel.
 
-To see Antalya on the map first, with road distances from Istanbul, Ankara and the resorts, read [where is Antalya](/blog/where-is-antalya-located-a-simple-guide-for-first-time-visitors/). For flight times from 40 cities, see [how long is the flight to Antalya](/blog/how-long-is-the-flight-to-antalya/).
+It is a busy airport. TAV, which runs it, counted 36.4 million passengers from January to November 2026, 4% fewer than a year earlier.
 
-## Arriving in Antalya by Air
+## How to get to Antalya: times and costs
 
-The easiest and most popular way for international travelers to reach Antalya is by air. Antalya Airport is a large, modern facility located about 13 kilometers from the city center, handling millions of passengers each year. It serves flights from almost every major European city as well as key destinations in the Middle East, making it highly accessible. The airport is equipped with modern amenities such as restaurants, cafes, duty-free shops, car rental services, and free Wi-Fi, ensuring a comfortable arrival for travelers. Whether you are visiting for leisure or business, flying directly to Antalya provides a fast, convenient, and stress-free way to start your trip.
+| Journey | Time | Cost | Good to know |
+|---|---|---|---|
+| London Gatwick or Stansted to Antalya, direct | 4 h 20 min | Varies by date | Fewer flights in winter |
+| Manchester to Antalya, direct | 4 h 35 min | Varies by date | Bristol and Leeds Bradford similar |
+| Istanbul to Antalya by air | 1 h 25 min | Varies by date | The usual change for smaller airports |
+| Istanbul to Antalya by coach | About 12 h | 1,150–1,700 TL | 13 companies on one ticket site |
+| Istanbul to Antalya by car | About 11 h | Fuel and tolls | 725 km |
+| Airport to Kaleiçi by tram | About 31 min from Domestic | 50 TL by bank card | Add the shuttle from T2 |
+| Airport to Kaleiçi by taxi | 25 min, 13 km | About 700 TL | Bring cash |
+| Airport to Lara by taxi | 15 min, 10 km | About 550 TL | Bus 800 runs along Lara road |
+| Airport to Konyaaltı | 30 min, 25 km | About 1,300 TL by taxi | Bus 400, 50–65 min |
+| Airport to Belek | 35 min, 34 km | About 1,750–2,450 TL by taxi | No direct bus |
+| Airport to Side or Kemer | About 1 h 5 min, 61–62 km | About 3,100–4,400 TL by taxi | Book a transfer |
+| Airport to Alanya | 2 h 5 min, 128 km | About 6,450–9,000 TL by taxi | Or fly to Gazipaşa |
 
-**Antalya Airport Overview**  
-Antalya Airport (IATA code: AYT) is located about 13 kilometers northeast of the city center and is one of Turkey’s main gateways to the Mediterranean. It is the country’s fifth-busiest airport, handling millions of travelers each year, and has two separate terminals: one for domestic flights and another for international flights, ensuring smooth operations for all passengers. The airport offers modern and convenient facilities, including restaurants, cafes, duty-free shops, car rental services, ATMs, currency exchange counters, luggage services, and free Wi-Fi. During the peak season, Antalya Airport receives flights from almost every major European city, making it highly accessible for international tourists, while throughout the year, it serves numerous domestic flights from cities like Istanbul, Ankara, and Izmir, providing easy connections for travelers within Turkey.
+Flight times come from our [flight times guide](/blog/how-long-is-the-flight-to-antalya/). Drive times and distances come from our [distances tool](/distances/), and taxi fares are worked out from the council's tariff as on our [airport to hotel page](/airport-to-hotel/), checked 24 December 2026. The coach times and prices were on obilet.com on 1 January 2027.
 
-**International Flights to Antalya**  
-Tourists traveling from Europe, the Middle East, or other regions usually arrive in Antalya via international flights. Major airlines such as Turkish Airlines, Pegasus, SunExpress, Lufthansa, EasyJet, Ryanair, and several others operate regular routes to the city. During the busy summer season, the number of international flights increases significantly, with popular routes from Germany, the UK, Russia, the Netherlands, France, and other European countries. For travelers looking to save money, booking tickets in advance is recommended, and choosing early morning or late-night flights can also help reduce costs. Antalya’s international airport receives direct flights from many major cities, so connecting through Istanbul is often unnecessary for visitors coming from Europe.
+## Flying to Antalya
 
-**Domestic Flights to Antalya**  
-Domestic flights are one of the easiest and most convenient ways to reach Antalya if you are traveling within Turkey. The city has regular connections with major destinations such as Istanbul, Ankara, Izmir, Bodrum, and Cappadocia, and airlines like Turkish Airlines, Pegasus, and AnadoluJet operate multiple flights every day. The flight from Istanbul to Antalya, for example, takes only about 1 hour and 15 minutes, which is far quicker and more comfortable than driving. These flights are generally affordable, especially when booked in advance, and they offer a smooth, stress-free way to travel. For anyone looking to save time while enjoying a comfortable journey, domestic flights are an excellent choice to reach Antalya quickly and efficiently, allowing more time to explore the city’s beaches, history, and attractions.
+Most visitors fly. From the UK, the shortest flights leave from Gatwick and Stansted. Birmingham and East Midlands take about 4 hours 30 minutes, Edinburgh 4 hours 50 minutes and Dublin 4 hours 55 minutes. Put your watch forward two hours in summer and three in winter.
 
-## Airport to City Center Transport
+In winter there are fewer direct flights. Look at Gatwick, Stansted, Manchester and Birmingham first, or change in Istanbul. With a change, the trip from London takes seven hours or more.
 
-Once you arrive at Antalya Airport, the next step is getting to your hotel or accommodation. Fortunately, Antalya offers several convenient and budget-friendly options.
+## Which terminal?
 
-Pick your area in our [airport to hotel guide](/airport-to-hotel/) to see the drive, the bus or tram and a rough taxi fare.
+Every international flight has used **Terminal 2** since October 2025. Domestic flights, including from Istanbul, use the **Domestic terminal**, joined to the old Terminal 1. That matters because the tram stop is on the Domestic side, not at T2. A free shuttle links the two; allow about 30 minutes for the change. Our [terminals guide](/blog/antalya-airport-terminals-guide/) covers lounges and services.
 
-**Airport Shuttle Services**  
-Many hotels in Antalya provide free or paid shuttle services for their guests. It is recommended to book a shuttle in advance, especially during the busy summer months. These shuttles are comfortable, reliable, and often cheaper than taxis, making them a stress-free option for families or travelers with luggage.
+## From the airport to your hotel
 
-**Public Buses**  
-Public buses connect the airport to key areas in the city, including Kaleiçi (Old Town), Lara Beach, and Konyaaltı. Tickets are very affordable and can be purchased at the bus counter or directly from the driver. Buses run frequently throughout the day, making them an excellent choice for budget-conscious travelers who don’t mind a little extra travel time.
+**Tram.** The AntRay tram runs from beside the Domestic terminal towards Meydan, the old town and the bus station. It takes about 31 minutes to İsmetpaşa, the stop by Hadrian's Gate. The fare is 50 TL with a contactless bank card, 42 TL with an AntalyaKart or 46 TL for a single ticket. The last tram from the airport is listed at 00:05; the first one back towards the airport leaves Fatih at 05:24. See our [tram guide](/blog/antalya-tram-guide/).
 
-**Taxis**  
-Taxis are available outside the airport terminal and provide direct and convenient transport to any location in Antalya. While they are more expensive than buses or shuttles, taxis are faster and especially useful for families or travelers carrying heavy luggage. Always confirm the fare before starting your ride or make sure the meter is running to avoid surprises.
+**City buses.** Bus 800 starts at T2 and Domestic and runs along Lara road, about once an hour from 06:45 to 23:45, but it doesn't reach the big Kundu resorts. Bus 400 goes to Konyaaltı, roughly every 90 minutes until 01:25. The same fares apply.
 
-**Car Rentals**  
-For travelers who want freedom and flexibility, renting a car at Antalya Airport is a great option. Multiple local and international rental companies operate at the airport. A car allows you to explore the city, beaches, and nearby attractions at your own pace. Driving in Antalya is generally safe, but be sure to follow local traffic rules and check parking options, especially in busy tourist areas.
+**Havaş coach.** It meets domestic arrivals and costs 230 TL, about 45 minutes to the city, with stops at the bus station and Konyaaltı Migros.
 
-## Traveling to Antalya by Road
+**Taxi.** Antalya's taxis run on the meter. Bring cash: card machines are only now arriving under a new national rule. Uber's own page lists the airport and says it calls local taxis there; read [Uber in Antalya](/blog/uber-antalya/).
 
-If you are already in Turkey or coming from neighboring countries, traveling by road is another popular and convenient option.
+**Transfers to the resorts.** For Belek, Side, Kemer, Alanya and Kaş there is no direct city bus. You would take the tram into town and change to a regional line. With bags, a booked transfer is easier. Our [airport transfer guide](/blog/antalya-airport-transfers-belek-side-kemer-kas/) compares the options, and the [airport to hotel page](/airport-to-hotel/) shows each area.
 
-**Long-Distance Buses**  
-Antalya has excellent long-distance bus connections to major cities like Istanbul, Ankara, and Izmir. Turkish bus companies operate modern, air-conditioned coaches that often include Wi-Fi, refreshments, and comfortable seating. The main bus terminal, Antalya Otogar, is well connected to the city center by public transport and taxis. Traveling by bus is usually more economical than flying, but it takes longer. For example, the trip from Istanbul to Antalya typically takes around 12 hours, giving you the chance to enjoy scenic views along the way.
+## Other airports: Gazipaşa and Dalaman
 
-**Driving to Antalya**  
-Many travelers enjoy the freedom of driving to Antalya, either with a rental car or their own vehicle. The highways are generally in good condition, and road signs are clear. Driving allows you to explore smaller towns, coastal areas, and historic sites along the route. The distance from Istanbul is approximately 700 kilometers, taking about 9–10 hours without stops, while from Ankara, it is around 480 kilometers, or roughly 6–7 hours. Planning your stops along the way can make the journey more enjoyable, offering opportunities to discover hidden gems and local cuisine.
+**Gazipaşa–Alanya Airport (GZP)** is east of Alanya and is the better choice for Mahmutlar, Kestel and eastern Alanya. It is a much smaller airport; see our [Gazipaşa airport guide](/blog/gazipasa-alanya-airport-guide/).
 
-## Traveling to Antalya by Sea
+**Dalaman Airport** lies west, in Muğla province. Dalaman says Kaş is 110 km away, against 204 km and about 3 hours 40 minutes from Antalya Airport. For Kaş and Kalkan it is worth comparing fares.
 
-Antalya also has a charming coastal port that connects it with other cities along Turkey’s Mediterranean coast. While this route is not the main choice for international travelers, it provides a scenic and leisurely way to reach the city. Travelers can use ferries or private yachts, enjoying the calm sea, coastal views, and warm sunshine along the journey. Some cruise lines include Antalya as a stop, giving visitors a unique perspective of the city from the water. Although traveling by sea is generally slower and more expensive than flying, it offers an unforgettable and picturesque experience, especially for those who appreciate maritime travel and want to start their Antalya visit in a truly memorable way.
+## By coach or car from Istanbul
 
-## Getting Around Antalya
+Antalya is about **725 km** from Istanbul and **550 km** from Ankara by road. By car that is around 11 hours from Istanbul and 8 from Ankara, with stops.
 
-After arriving in Antalya, getting around the city is easy thanks to several transport options suitable for all types of travelers.
+Coaches are the cheap way in. On 1 January 2027 obilet.com listed 13 companies from Istanbul, including Kamil Koç, Pamukkale and Metro, with fares from **1,150 to 1,700 TL** and an average journey of about 12 hours 8 minutes. Coaches arrive at Antalya's main bus station, the Otogar, which is on the tram line.
 
-**Public Transport**  
-Antalya has an efficient network of buses, trams, and minibuses that connect most tourist areas. The tram is particularly useful for reaching Konyaaltı Beach, the city center, and major shopping districts. Public transport is cheap, reliable, and safe, making it ideal for budget travelers. For convenience, you can get an AntalyaKart, which works on buses, trams, and some ferries, offering discounted fares and allowing seamless travel around the city.
+If you want to drive yourself around the region, read our [car hire guide](/blog/car-hire-in-antalya/): a small car costs about €20 to €31 a day in winter.
 
-**Taxis and Ride-Sharing**  
-Taxis are widely available in Antalya and can take you almost anywhere in the city. Fares are reasonable, but it’s recommended to use the meter to avoid overpaying. Ride-sharing apps like BiTaksi and iTaksi are also popular, offering transparent pricing and convenience. These apps are often cheaper for longer trips and provide an easy way to pay without cash.
+## Tips before you travel
 
-**Car Rentals in the City**  
-If you plan to explore areas outside the city center, renting a car is very practical. With a car, you can visit Lara Beach, Düden Waterfalls, Termessos, and the ancient cities of Perge and Aspendos at your own pace. Driving gives flexibility, saves time, and makes it easier to explore Antalya’s surroundings comfortably, especially for families or groups who want to see more in a single day. See [what car hire costs in Antalya](/blog/car-hire-in-antalya/).
+- **Passports:** UK visitors need no visa for short stays, but check the rules in our [travel guide](/blog/antalya-travel-guide-everything-you-need-to-know-before-visiting/).
+- **Early flights home:** the first tram from Fatih is listed at 05:24 and the first bus 800 from Meydan at 05:50. Book a car the evening before, or [sleep near the airport](/blog/hotels-near-antalya-airport/).
+- **Where is it?** Our [where is Antalya guide](/blog/where-is-antalya-located-a-simple-guide-for-first-time-visitors/) has a map and road distances.
 
-## Tips for Affordable Travel to Antalya
+## Questions people ask
 
-If you are concerned about costs while traveling to Antalya, there are several ways to save money and still enjoy a comfortable trip.
+### What is the best way to get to Antalya?
 
-**Book Flights Early:** Booking flights well in advance often gives you the best prices for both domestic and international flights. Flexible dates can also help you find cheaper options.
+Fly to Antalya Airport (AYT). Direct flights take about 4 hours 20 minutes from London and 4 hours 35 minutes from Manchester. From Istanbul the flight is about 1 hour 25 minutes, against roughly 12 hours by coach.
 
-**Use Public Transport:** Antalya has an affordable and reliable network of buses and trams. Using public transport instead of taxis can save a significant amount, especially if you plan to explore multiple areas of the city.
+### How do I get from Antalya Airport to the city centre?
 
-**Choose Budget Hotels or Hostels:** Accommodation in Antalya ranges from luxury resorts to low-cost guesthouses and hostels. Budget-friendly options are often clean, safe, and conveniently located near major attractions.
+By tram from the stop beside the Domestic terminal, about 31 minutes to İsmetpaşa by Hadrian's Gate, for 50 TL with a contactless bank card. From Terminal 2 take the free shuttle to Domestic first. A taxi takes about 25 minutes and costs about 700 TL on the meter.
 
-**Travel Off-Season:** Visiting Antalya during spring, autumn, or winter avoids the peak summer crowds and reduces prices for flights, hotels, and some attractions.
+### Which terminal will I arrive at?
 
-**Combine Airport Shuttles with Buses:** Many hotels offer free or low-cost airport shuttles. Pairing these with public buses can make transfers cheaper and stress-free.
+Terminal 2 if you fly in from abroad: every international flight has used it since October 2025. Domestic flights, including those from Istanbul, use the Domestic terminal, which is also where the tram stops.
 
-**Plan Sightseeing Efficiently:** Grouping attractions that are close to each other saves both travel time and money. Walking between nearby sites or using a single transport route reduces unnecessary expenses.
+### Is there a bus from Antalya Airport to Belek, Side, Kemer or Alanya?
 
-With a bit of planning and smart choices, traveling to Antalya can be comfortable, convenient, and affordable for travelers on any budget, allowing you to enjoy the city’s beaches, history, and cuisine without overspending.
+Not a direct city bus. You take the tram into town and change to a regional line, which means two or three hours with bags. Most visitors book a transfer or take a taxi: about 1,750 to 2,450 TL to Belek on the meter.
 
-## Summary: How to Get to Antalya
+### Can you get to Antalya by bus or car from Istanbul?
 
-In summary, getting to Antalya is easy and flexible for all travelers.
+Yes. Antalya is about 725 km from Istanbul by road, around 11 hours by car with stops. Coaches take about 12 hours and cost 1,150 to 1,700 TL on a ticket site on 1 January 2027.
 
-**Air:** Antalya Airport receives daily international and domestic flights, connecting the city to major destinations across Turkey and the world.
+### Should I fly into Gazipaşa or Dalaman instead?
 
-**Road:** Long-distance buses link Antalya to cities like Istanbul, Ankara, and Izmir, while driving a personal or rented car allows you to explore scenic routes and nearby towns at your own pace.
-
-**Sea:** Some cruise lines and ferries arrive at Antalya, offering a scenic and relaxing way to reach the city.
-
-Once you arrive, moving around Antalya is simple. Public buses, trams, taxis, and ride-sharing apps cover the main tourist areas, while car rentals provide flexibility for visiting beaches, waterfalls, ancient ruins, and mountain villages.
-
-Antalya’s transport system is modern, reliable, and affordable, making it easy to reach hotels, attractions, and natural sites. With a bit of planning and by choosing the right transport options, your trip to Antalya can be smooth, stress-free, and enjoyable from start to finish.
-
-## Conclusion
-
-If you are wondering [**how to get to Antalya**](https://travel-antalya.com/), the good news is that the city is extremely well-connected and easy to reach. Antalya offers a variety of travel options to suit every type of traveler, including a modern international airport, reliable public transportation, taxis, intercity buses, and car rental services. This makes traveling to and around Antalya convenient for budget travelers, families, and luxury tourists alike. By choosing the right combination of flights, transport, and accommodation, your journey to this beautiful Mediterranean city can be smooth, comfortable, and affordable. Whether you fly directly from Europe, take a domestic flight from another Turkish city, hop on a bus from Istanbul, or rent a car to explore the surrounding region, Antalya welcomes visitors with ease and flexibility. Planning and understanding your options ensures a stress-free start to your trip, allowing you to focus on enjoying the city’s stunning beaches, rich history, vibrant culture, and scenic landscapes from the very moment you arrive.
-{% endraw %}
+Only for the far ends of the coast. Gazipaşa–Alanya Airport is better for eastern Alanya. Dalaman says Kaş is 110 km away, while Kaş is 204 km and about 3 hours 40 minutes from Antalya Airport.

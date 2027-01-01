@@ -85,7 +85,7 @@ High winds over Europe mostly blow from west to east. They push you towards Turk
 
 ## Direct or with a stop?
 
-Direct flights are worth paying a little more for. With a change in Istanbul, the trip from London takes seven hours or more. It still makes sense in winter, from smaller airports, or if you want a night in Istanbul on the way.
+Direct flights are worth paying a little more for. With a change in Istanbul, the trip from London takes seven hours or more. It still makes sense in winter, from smaller airports, or if you want a night in Istanbul on the way. Once you land, our guide to [how to get to Antalya](/blog/how-to-get-to-antalya-flights-airport-transport-options/) covers the tram, buses and taxis from the airport, and the coach from Istanbul.
 
 **Winter flyers:** check Gatwick, Stansted, Manchester and Birmingham first. Then look at [what is open in the cold months](/blog/antalya-in-winter/).
 
