@@ -12,19 +12,18 @@ source_url: "https://www.biletix.com/etkinlik/6HAY9/TURKIYE/en/hayrettin-ile-kao
 source_urls: ["https://www.biletix.com/etkinlik/6HAY9/TURKIYE/en/hayrettin-ile-kaos-night-16-01-2027-antalya","https://www.biletix.com/etkinlik-grup/515726923/TURKIYE/en/hayrettin-ile-kaos-night","https://www.biletix.com/mekan/070A1/TURKIYE/en","https://www.biletix.com/artist/529422350/TURKIYE/en","https://www.bubilet.com.tr/antalya"]
 source_name: "Biletix"
 ticket_url: "https://www.biletix.com/etkinlik/6HAY9/TURKIYE/en/hayrettin-ile-kaos-night-16-01-2027-antalya"
-last_checked: "2026-12-31"
-excerpt: "Comedian and YouTube host Hayrettin brings his Kaos Night live show to AKM's Aspendos hall, Antalya, on Saturday 16 January 2027 at 20:30. From 1,425 ₺."
+last_checked: "2027-01-02"
+excerpt: "Comedian and YouTube host Hayrettin brings his Kaos Night live show to AKM's Aspendos hall, Antalya, on Saturday 16 January 2027 at 20:30. On sale on Biletix."
 tagline: "The live, on-stage version of Hayrettin's YouTube 'Kaos' show, on its winter tour of Türkiye with one Antalya night."
-admission_note: "On 19 December 2026 Biletix's event page priced the Antalya show 'From 1.425,00₺' and listed no seat categories; Bubilet's Antalya list showed the same starting price. The event page's 'About' and 'Event Rules' sections were empty, so no running time, language note or refund terms are published there. Bubilet's page gives an age limit of 18, with ages 14 to 18 allowed in with a parent and no one under 14 (read on 31 December 2026), so bring ID."
-verification_note: "Biletix's event page (performance code 6HAY9), opened on 19 December 2026, shows 'Hayrettin ile Kaos Night', 'Jan 16, 2027', '20:30', 'Atatürk Culture Center - Aspendos Saloon, Antalya', 'From 1.425,00₺', with the event group link 'Hayrettin ile Kaos Night - Jolly Joker Etkinlikleri'. The tour group page lists 19 dates from 19 Dec 2026 to 1 May 2027, with the Antalya date on sale (four other dates sold out). Biletix's AKM Aspendos venue page lists 'Hayrettin ile Kaos Night: Saturday, 16 January 2027, 20:30, from 1.425,00₺'. 16 January 2027 is a Saturday. Bubilet's Antalya listing (no year shown) also gives '16 Ocak Cts', 20:30, from 1.425₺ at the same hall. Biography from Biletix's artist page. Checked 19 December 2026."
+admission_note: "On 2 January 2027 Biletix showed the Antalya show on sale but printed no price. On 19 December 2026 its event page had priced it 'From 1.425,00₺' with no seat categories; Bubilet's Antalya list showed the same starting price. The event page's 'About' and 'Event Rules' sections were empty, so no running time, language note or refund terms are published there. Bubilet's page gives an age limit of 18, with ages 14 to 18 allowed in with a parent and no one under 14 (read on 31 December 2026), so bring ID."
+verification_note: "Biletix's event page (performance code 6HAY9), opened on 19 December 2026, shows 'Hayrettin ile Kaos Night', 'Jan 16, 2027', '20:30', 'Atatürk Culture Center - Aspendos Saloon, Antalya', 'From 1.425,00₺', with the event group link 'Hayrettin ile Kaos Night - Jolly Joker Etkinlikleri'. The tour group page lists 19 dates from 19 Dec 2026 to 1 May 2027, with the Antalya date on sale (four other dates sold out). Biletix's AKM Aspendos venue page lists 'Hayrettin ile Kaos Night: Saturday, 16 January 2027, 20:30, from 1.425,00₺'. 16 January 2027 is a Saturday. Bubilet's Antalya listing (no year shown) also gives '16 Ocak Cts', 20:30, from 1.425₺ at the same hall. Biography from Biletix's artist page. Checked 19 December 2026. Re-read on 2 January 2027: Biletix shows 'Jan 16, 2027', 20:30, Atatürk Culture Center – Aspendos Saloon, 'On sale', but prints no price for the Antalya show, so we no longer state one."
 organizer: "Jolly Joker"
 performers:
   - "Hayrettin"
 tickets:
   status: "on_sale"
-  price_from: 1425
   currency: "TRY"
-  checked: "2026-12-31"
+  checked: "2027-01-02"
 photos_official:
   - src: "/images/uploads/venue-hayrettin-ile-kaos-night-2027-01-16-muratpasa-bn-1.jpg"
     alt: "Hayrettin in a black suit being hit by a yellow boxing glove"
@@ -54,7 +53,7 @@ Biletix gives no description of the evening itself: the "About" section of the e
 
 ## Tickets and practical notes
 
-- **Price:** from 1,425 ₺ on Biletix; Bubilet listed the same starting price.
+- **Price:** on 2 January 2027 Biletix showed the show on sale without a price; on 19 December it said from 1,425 ₺. Check the price when you book.
 - **Age limit:** 18+; ages 14 to 18 with a parent, no one under 14, says Bubilet.
 - **Running time:** not published.
 - **Language:** the listing is in Turkish and gives no language note, so expect a Turkish-language show.

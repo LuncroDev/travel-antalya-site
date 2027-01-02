@@ -58,7 +58,7 @@ Drive times are by car without heavy traffic, from our [distances tool](/distanc
 
 ## Where Antalya is
 
-Antalya is a city and a province on Türkiye's Mediterranean coast, in the south-west of the country. When people say "a holiday in Antalya", they usually mean the whole coast, from Kalkan in the west to Gazipaşa in the east, about 400 km apart by road. The city sits in the middle, with the airport on its eastern edge. Our guide to [where Antalya is](/blog/where-is-antalya-located-a-simple-guide-for-first-time-visitors/) has maps and distances.
+Antalya is a city and a province on Türkiye's Mediterranean coast, in the south-west of the country. When people say "a holiday in Antalya", they usually mean the whole coast, from Kalkan in the west to Gazipaşa in the east, about 400 km apart by road. The city sits in the middle, with the airport on its eastern edge. Our guide to [where Antalya is](/blog/where-is-antalya-located-a-simple-guide-for-first-time-visitors/) has maps and distances, and [what country is Antalya in?](/blog/what-country-is-antalya-in-and-why-its-so-popular/) explains Turkey and Türkiye. The city is in Asia, not Europe: see [is Antalya in Europe or Asia?](/blog/is-antalya-in-europe-or-asia-geography-explained/)
 
 ## When to go
 

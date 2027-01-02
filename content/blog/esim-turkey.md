@@ -90,7 +90,7 @@ Longer stays are different. Türk Telekom says foreign visitors on a tourist sta
 
 ## Roaming from the UK and Europe
 
-Turkey is not in the EU, so EU roaming rules don't cover it. Check your own network before you go:
+Turkey is not in the EU, and Antalya is [in Asia, not Europe](/blog/is-antalya-in-europe-or-asia-geography-explained/), so EU roaming rules don't cover it. Check your own network before you go:
 
 - **O2** includes Turkey in O2 Travel: £7 a day, charged only on days you use it, with unlimited calls, texts and data capped at 2 Mbps. Text TRAVEL to 23336 to add it.
 - **Three** charges £7 a day for its Go Roam Around the World destinations, or £8 for customers who joined or upgraded from 18 December 2025.

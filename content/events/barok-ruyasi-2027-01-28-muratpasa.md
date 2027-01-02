@@ -12,11 +12,11 @@ source_url: "https://biletinial.com/tr-tr/opera-bale/barok-ruyasi-antalya-dob?ci
 source_urls: ["https://biletinial.com/tr-tr/opera-bale/barok-ruyasi-antalya-dob?cinemaBranchId=1271","https://biletinial.com/tr-tr/mekan/antalya-devlet-opera-balesi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/opera-bale/barok-ruyasi-antalya-dob?cinemaBranchId=1271"
-last_checked: "2026-12-31"
+last_checked: "2027-01-02"
 excerpt: "Antalya State Opera and Ballet plays Bach, Handel, Purcell, Rameau, Lully and Vivaldi at the Haşim İşcan opera stage, Thursday 28 January 2027, 20:00."
 tagline: "Arias and orchestral pieces from the 17th and 18th centuries by the city's state opera company. No Turkish needed."
 admission_note: "Tickets have been on sale since 29 December 2026. On 31 December Biletinial priced them from 125 ₺, with categories at 170,01 ₺, 205 ₺ and 210 ₺. Age limit 7+. Latecomers can't watch the first part. No running time is printed."
-verification_note: "Biletinial's event page shows the month heading 'Ocak 2027' and one session: the tile 'OCA 28' with 'Perşembe 2027 · 20:00' at 'Antalya Haşim İşcan K.M. Opera Sahnesi', labelled 'Yakında' and '29 Aralık Salı 10:30'da satışa açılacak'. 28 January 2027 is a Thursday, matching 'Perşembe'. The page gives 'Etkinlik Türü: Konser', 'Yaş Sınırı: 7+' and Antalya Devlet Opera ve Balesi as the company, with the eight works listed below, but no performers by name. Biletinial's Antalya DOB venue page also lists 'Barok Rüyası - Antalya DOB' on 28 Ocak 2027. Checked 28 December 2026. Read again on 31 December 2026: on sale from 125 ₺."
+verification_note: "Biletinial's event page shows the month heading 'Ocak 2027' and one session: the tile 'OCA 28' with 'Perşembe 2027 · 20:00' at 'Antalya Haşim İşcan K.M. Opera Sahnesi', labelled 'Yakında' and '29 Aralık Salı 10:30'da satışa açılacak'. 28 January 2027 is a Thursday, matching 'Perşembe'. The page gives 'Etkinlik Türü: Konser', 'Yaş Sınırı: 7+' and Antalya Devlet Opera ve Balesi as the company, with the eight works listed below, but no performers by name. Biletinial's Antalya DOB venue page also lists 'Barok Rüyası - Antalya DOB' on 28 Ocak 2027. Checked 28 December 2026. Read again on 31 December 2026: on sale from 125 ₺. Re-read on 2 January 2027 (the address without the branch code; the other came back as an old stored copy): Thursday 28 January at 20:00, Haşim İşcan opera stage, 'Başlangıç Fiyatı 125 ₺', on sale."
 organizer: "Antalya State Opera and Ballet"
 performers:
   - { name: "Antalya State Opera and Ballet", type: "PerformingGroup" }
@@ -25,7 +25,7 @@ tickets:
   price_from: 125
   currency: "TRY"
   sale_opens: "2026-12-29T10:30"
-  checked: "2026-12-31"
+  checked: "2027-01-02"
 photos_official:
   - src: "/images/uploads/venue-barok-ruyasi-2027-01-28-muratpasa-bn-1.jpg"
     alt: "Barok Rüyası poster: a dark palace stage with a chandelier and heavy curtains"

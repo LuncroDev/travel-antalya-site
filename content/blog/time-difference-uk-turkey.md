@@ -59,7 +59,7 @@ If your holiday covers one of these Sundays, check the time of your flight home 
 
 ## Does Turkey change its clocks?
 
-No. The whole country has stayed on summer time, UTC+3, since 2016. There is only one time zone, so Istanbul, Antalya, Bodrum, Dalaman and Cappadocia all show the same time.
+No. The whole country has stayed on summer time, UTC+3, since 2016. There is only one time zone, so Istanbul, Antalya, Bodrum, Dalaman and Cappadocia all show the same time. That holds on both sides of the Bosphorus: Antalya is [in Asia](/blog/is-antalya-in-europe-or-asia-geography-explained/), Istanbul is on both continents, and the country is [Türkiye, also called Turkey](/blog/what-country-is-antalya-in-and-why-its-so-popular/).
 
 One side effect is dark winter mornings. In January the sun rises in Antalya only after eight. Here are [sunrise and sunset for every month](/blog/sunrise-sunset-daylight-hours-antalya/).
 

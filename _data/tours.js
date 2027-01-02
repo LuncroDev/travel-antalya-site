@@ -148,7 +148,7 @@ const kinds = [
         text: 'Düden waterfall, the old town and lunch. Good for a first day out of a beach hotel.', read: 'waterfalls-in-antalya',
         offers: [
           o('antalya-daily', 'https://www.antalyadailytours.com/trip/antalya-city-tour/', '€25', 'Boat trip €6 extra'),
-          o('dopamin', 'https://dopamintravel.com.tr/turlar/antalya-city', 'about €30', 'Every day, with a 1-hour boat trip'),
+          o('dopamin', 'https://dopamintravel.com.tr/turlar/antalya-city', 'about €30', 'Every day, with a 1-hour boat trip; in winter pick-up only from central Antalya, Kundu, Belek and Kadriye'),
           o('belek-excursion', 'https://belekexcursion.com/en/tours/antalya-city-tour-with-waterfalls/', '€33', 'From Belek hotels'),
           o('side-turkey', 'https://side-turkey.com/en/regions/antalya/antalya-city-tour-from-side-explore-historical-and-natural-wonders', '€43', 'From Side, four days a week')] },
       { id: 'sagalassos', title: 'Sagalassos, the city in the clouds', photo: 'commons-sagalassos-antonine-nymphaeum', where: 'From Antalya', time: '5 to 7 hours', season: 'Ask for winter dates',
@@ -158,7 +158,7 @@ const kinds = [
           o('solymos', 'https://solymostravel.com/st_tour/sagalassos-ancient-city-tour-2/', 'from €400', 'Ask if that is per person or per group')] }
     ],
     tips: ['Add the site tickets. The cheaper tours often leave them out.', 'Ask for your own pick-up time: Side and Alanya leave hours before Antalya.', 'Ask how long you get at the sight, and about shopping stops.'],
-    read: ['antalya-excursions', 'winter-day-trips-from-antalya', 'antalya-to-cappadocia']
+    read: ['antalya-excursions', 'antalya-tours-january-february', 'winter-day-trips-from-antalya']
   },
   {
     slug: 'rafting-and-canyons', label: 'Rafting & canyons', icon: 'waves', photo: 'tours-koprulu-rafting',
@@ -211,7 +211,7 @@ const kinds = [
           o('dopamin', 'https://dopamintravel.com.tr/turlar/jeep-safari', 'about €40', 'Hotel transfer and lunch included')] },
       { id: 'taurus-from-antalya', title: 'Taurus villages from Antalya', photo: 'tours-forest-jeep', where: 'From Konyaaltı, the centre, Lara and Kundu', time: '7 hours', winter: true, season: 'All year: Tuesday, Wednesday, Friday and Saturday',
         text: 'Open jeeps on mountain tracks, with a stop for lunch.', read: 'jeep-safari-antalya',
-        offers: [o('vigo', 'https://vigotours.com/antalya-turkey/antalya-jeep-safari-tour', '€39', 'Hotel transfer and lunch included')] },
+        offers: [o('vigo', 'https://vigotours.com/antalya-turkey/antalya-jeep-safari-taurus-mountains', '€39', 'Hotel transfer and lunch included')] },
       { id: 'from-alanya', title: 'Dim River from Alanya', photo: 'tours-dim-river', where: 'From Alanya hotels', time: '7 hours', season: 'Ask for winter dates',
         text: 'Open Land Rovers into the hills, then a stop by the cold Dim River.', read: 'things-to-do-in-alanya',
         offers: [o('minister', 'https://www.ministertours.com/en/alanya/jeep-safari', '£16', 'Lunch included, 2026 price; cave ticket extra')] },
@@ -237,9 +237,9 @@ const kinds = [
         offers: [
           o('dragoman', 'https://dragoman-turkey.com/outdoor-activities/gursu-dirgenler-bike-tour/', '€60', '28 km, the first 20 km downhill'),
           o('xanthos', 'https://www.xanthostravel.com/en/tur/dag-bisikleti', '€60', 'Bike, helmet and village lunch included')] },
-      { id: 'horse-riding', title: 'Horse riding near Kemer', photo: '', where: 'Kuzdere, near Çamyuva', time: '1 to 4 hours', winter: true, season: 'All year',
+      { id: 'horse-riding', title: 'Horse riding near Kemer', photo: '', where: 'Kuzdere, near Çamyuva', time: '1 to 4 hours', season: 'Ask for winter dates',
         text: 'Forest rides from a hotel’s own stables. Not a guest there? Ask before you go.', read: 'things-to-do-in-kemer',
-        offers: [o('berke-ranch', 'https://hotelberke.com/en/ranch/', '1,250 TL per hour', 'Riders up to 95 kg')] }
+        offers: [o('berke-ranch', 'https://hotelberke.com/en/ranch/', '1,250 TL per hour', 'Forest ride; riders up to 95 kg')] }
     ],
     tips: ['Ask if you drive or only ride along. On most jeep tours a driver takes the wheel.', 'Ask about seat belts, helmets and insurance.', 'Bring sunglasses and clothes you don’t mind getting dirty.'],
     read: ['jeep-safari-antalya', 'canyons-near-antalya', 'things-to-do-in-alanya']
@@ -256,8 +256,8 @@ const kinds = [
         text: 'No certificate needed. One instructor stays with you, down to about 5 metres.', read: 'diving-in-kas',
         offers: [
           o('dragoman', 'https://dragoman-turkey.com/diving/try-dive/', '€50', 'One guest, one instructor'),
-          o('subaqua', 'https://www.subaquadive.com/en/prices/', '€50', 'Friends can join the boat for €25'),
-          o('kas-diving', 'https://www.kas-diving.com/en/discovery-scuba-dive/', '€60', 'A day on the boat, 2027 price; from age 12'),
+          o('subaqua', 'https://www.subaquadive.com/en/prices/', '€50', 'Friends can join the boat for €25; 2026 price'),
+          o('kas-diving', 'https://www.kas-diving.com/en/discovery-scuba-dive/', '€60', 'A day on the boat; from age 12'),
           o('apollo', 'https://www.apollodivingcenter.com/', '', 'April to November; from age 12')] },
       { id: 'boat-dives-kas', title: 'Wreck and reef dives in Kaş', photo: 'tours-kas-divers', where: 'From Kaş harbour', time: 'One or two dives a day', winter: true, season: 'All year with Dragoman',
         text: 'For certified divers: a sunken plane, wrecks and reefs in clear water.', read: 'diving-in-kas',
@@ -338,7 +338,7 @@ const kinds = [
         offers: [
           o('antalya-daily', 'https://www.antalyadailytours.com/trip/antalya-perge-aspendos-side-manavgat/', '€45', 'Lunch included; site tickets extra'),
           o('dopamin', 'https://dopamintravel.com.tr/turlar/perge-aspendos-side-manavgat', '€65', 'Every day; tickets and lunch included'),
-          o('vigo', 'https://vigotours.com/antalya-turkey/excursion-from-antalya-to-perge-aspendos-side', '€75', 'Daily; tickets and lunch included, 2026 price'),
+          o('vigo', 'https://vigotours.com/antalya-turkey/excursion-from-antalya-to-perge-aspendos-side', '€75', 'Wednesday, Friday and Saturday; tickets and lunch included'),
           o('nature-sea', 'https://natureandseatravel.com/st_tour/perge-aspendos-side-waterfall/', '€75', 'Tickets and lunch included')] },
       { id: 'kaleici-walk', title: 'Kaleiçi walk and gözleme', photo: 'tours-kaleici-lane', where: 'Hadrian’s Gate, Antalya', time: '3 to 4 hours', season: 'Ask for your date',
         text: 'The old town with a guide, then learn to roll and fill your own gözleme for lunch.', read: 'kaleici-walking-route',

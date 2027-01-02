@@ -12,11 +12,11 @@ time_display: "Daily hours not yet published"
 source_url: "https://anfas.com.tr/en/fairs/auto-world-expo-antalya"
 source_urls: ["https://anfas.com.tr/en/fairs/auto-world-expo-antalya","https://anfas.com.tr/en/fairs","https://autoworldexpo.com.tr/neden-antalya/"]
 source_name: "ANFAŞ fair calendar"
-last_checked: "2026-12-31"
+last_checked: "2027-01-02"
 excerpt: "A four-day car and motorcycle fair at ANFAŞ Expo Center in Aksu, 8–11 April 2027: new models, parts, servicing and car finance."
 tagline: "Cars, motorcycles, parts, servicing and finance under one roof at Antalya's main exhibition centre."
 admission_note: "Neither the venue nor the organiser says yet whether the fair is open to the general public or trade visitors only, or publishes ticket rules. Check before you travel."
-verification_note: "The dates 8–11 April 2027 appear on the ANFAŞ fair page and calendar, and the organiser's own site gives '8—11 Nisan 2027' at ANFAŞ. Daily opening hours, visitor eligibility and ticketing were not published when checked on 10 November 2026."
+verification_note: "The dates 8–11 April 2027 appear on the ANFAŞ fair page and calendar, and the organiser's own site gives '8—11 Nisan 2027' at ANFAŞ. Daily opening hours, visitor eligibility and ticketing were not published when checked on 10 November 2026. Re-read on 2 January 2027: the ANFAŞ fair page still gives '08 April – 11 April 2027', organised by AYT Fuarcılık; no daily hours yet."
 organizer: "AYT Fuarcılık"
 performers: []
 photos_official:

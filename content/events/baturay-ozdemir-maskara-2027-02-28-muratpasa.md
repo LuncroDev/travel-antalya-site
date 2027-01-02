@@ -12,11 +12,11 @@ source_url: "https://www.biletix.com/etkinlik/6BO08/TURKIYE/tr/baturay-ozdemir-m
 source_urls: ["https://www.biletix.com/etkinlik/6BO08/TURKIYE/tr/baturay-ozdemir-maskara-28-02-2027-antalya","https://www.biletix.com/etkinlik-grup/5686592909/TURKIYE/tr/baturay-ozdemir-maskara","https://www.biletix.com/artist/322586737/ANTALYA/en/baturay-ozdemir","https://www.biletix.com/mekan/070A1/TURKIYE/en","https://www.bubilet.com.tr/antalya"]
 source_name: "Biletix"
 ticket_url: "https://www.biletix.com/etkinlik/6BO08/TURKIYE/tr/baturay-ozdemir-maskara-28-02-2027-antalya"
-last_checked: "2026-12-31"
+last_checked: "2027-01-02"
 excerpt: "Stand-up comedian Baturay Özdemir brings his new show MASKARA to AKM's Aspendos hall, Antalya, on Sunday 28 February 2027 at 21:00. Over-18s only."
 tagline: "A rising stand-up's brand-new hour on everyday life, family and modern absurdities, on a ten-date tour with one Antalya night."
 admission_note: "On 19 December 2026 Biletix's event page priced the show from 1.250,00₺ with no separate categories; Bubilet's Antalya list gave 1.250₺ too. The page says under-18s are not admitted ('18 yaşından küçük katılımcılar etkinliğe alınmamaktadır'), tickets can't be cancelled, refunded or changed, and no one is let into the hall once the show has started. It asks you to arrive 15–20 minutes early, bans food, drink and cameras, and warns that the show will be professionally filmed, with buyers deemed to accept being recorded. No running time is given. In Turkish."
-verification_note: "Biletix's event page (performance code 6BO08), opened on 19 December 2026, shows 'Baturay Özdemir - MASKARA', '28 Şub 2027', '21:00', 'Atatürk Kültür Merkezi - Aspendos Salonu, Antalya', '1.250,00₺'den itibaren', the description 'Baturay Özdemir, Yeni Gösterisi MASKARA ile Şehrine Geliyor.' and the rules quoted in the admission note. The tour page lists ten MASKARA dates from 19 January to 31 March 2027, all on sale, with Antalya on 28 February. Biletix's AKM Aspendos venue page lists 'Baturay Özdemir - MASKARA: Sunday, 28 February 2027, 21:00, from 1.250,00₺'. 28 February 2027 is a Sunday. Bubilet's Antalya listing (no year shown) gives '28 Şubat Paz', 21:00, from 1.250₺. Biography from Biletix's artist page. Checked 19 December 2026."
+verification_note: "Biletix's event page (performance code 6BO08), opened on 19 December 2026, shows 'Baturay Özdemir - MASKARA', '28 Şub 2027', '21:00', 'Atatürk Kültür Merkezi - Aspendos Salonu, Antalya', '1.250,00₺'den itibaren', the description 'Baturay Özdemir, Yeni Gösterisi MASKARA ile Şehrine Geliyor.' and the rules quoted in the admission note. The tour page lists ten MASKARA dates from 19 January to 31 March 2027, all on sale, with Antalya on 28 February. Biletix's AKM Aspendos venue page lists 'Baturay Özdemir - MASKARA: Sunday, 28 February 2027, 21:00, from 1.250,00₺'. 28 February 2027 is a Sunday. Bubilet's Antalya listing (no year shown) gives '28 Şubat Paz', 21:00, from 1.250₺. Biography from Biletix's artist page. Checked 19 December 2026. Re-read on 2 January 2027: Biletix shows 28 Şub 2027, 21:00, Atatürk Kültür Merkezi – Aspendos Salonu, '1.250,00₺'den itibaren', Satışta."
 organizer: ""
 performers:
   - "Baturay Özdemir"
@@ -24,7 +24,7 @@ tickets:
   status: "on_sale"
   price_from: 1250
   currency: "TRY"
-  checked: "2026-12-31"
+  checked: "2027-01-02"
 photos_official:
   - src: "/images/uploads/venue-baturay-ozdemir-maskara-2027-02-28-muratpasa-bn-p.jpg"
     alt: "Baturay Özdemir in a jester’s collar in front of a burning street"

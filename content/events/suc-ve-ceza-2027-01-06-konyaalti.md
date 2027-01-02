@@ -12,11 +12,11 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/suc-ve-ceza-sek?cinemaBranchId
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/suc-ve-ceza-sek?cinemaBranchId=17215","https://biletinial.com/tr-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/suc-ve-ceza-sek?cinemaBranchId=17215"
-last_checked: "2027-01-01"
+last_checked: "2027-01-02"
 excerpt: "Crime and Punishment as a 65-minute Turkish two-hander at Konyaaltı's Nazım Hikmet centre, Wednesday 6 January 2027, 20:00. Ages 13+, from 560 ₺."
 tagline: "Dostoyevsky's novel cut down to two men in a room: Raskolnikov and the investigator Porfiry, in Sek Production's touring Turkish staging."
 admission_note: "On 13 December 2026 Biletinial's event page priced the Antalya session from 560 ₺, with no other categories shown; its Nazım Hikmet venue page listed the play from ₺500. Age limit 13+, running time 65 minutes; no interval is mentioned. Tickets not used on the printed date and time are void and can't be refunded or exchanged. If you can't attend for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start. The organiser may change seats, ID is checked at the venue for the age limit and discounted tickets, and Biletinial is not responsible for admitting latecomers. In Turkish; no surtitles are mentioned."
-verification_note: "Biletinial's event page shows the month heading 'Ocak 2027' and one session: the tile 'OCA 6' with 'Antalya Çarşamba 2027 · 20:00' at 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi', 'Organizasyon: Chaplin Sanat Organizasyon', 'Başlangıç Fiyatı 560 ₺', and the summary 'Antalya'da 1 seans · 06 Ocak – 06 Ocak', with no sold-out, cancelled or postponed label. 6 January 2027 is a Wednesday, matching 'Çarşamba'. Credits on the page: Yazan Fyodor Dostoyevski; Uyarlayan & Yöneten İhsan Ustaoğlu; Oyuncular Durancan Öz and İhsan Ustaoğlu; Yapımcı Serkan Boyacı; Kostüm Asuman Şeker; Afiş Tasarım Furkan Tepeyurt; Koordinatör Naz Kutluca; production by Sek Production. Süre '65 dakika', Yaş Sınırı '13+', genre 'Dram'. Biletinial's Nazım Hikmet venue page lists 'Suç ve Ceza', '6 Ocak 2027', from ₺500. Biletinial also sells other productions with the same title (…/suc-ve-ceza-dt and …/suc-ve-ceza-tiyatro); this listing is the Sek Production one. Checked 13 December 2026."
+verification_note: "Biletinial's event page shows the month heading 'Ocak 2027' and one session: the tile 'OCA 6' with 'Antalya Çarşamba 2027 · 20:00' at 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi', 'Organizasyon: Chaplin Sanat Organizasyon', 'Başlangıç Fiyatı 560 ₺', and the summary 'Antalya'da 1 seans · 06 Ocak – 06 Ocak', with no sold-out, cancelled or postponed label. 6 January 2027 is a Wednesday, matching 'Çarşamba'. Credits on the page: Yazan Fyodor Dostoyevski; Uyarlayan & Yöneten İhsan Ustaoğlu; Oyuncular Durancan Öz and İhsan Ustaoğlu; Yapımcı Serkan Boyacı; Kostüm Asuman Şeker; Afiş Tasarım Furkan Tepeyurt; Koordinatör Naz Kutluca; production by Sek Production. Süre '65 dakika', Yaş Sınırı '13+', genre 'Dram'. Biletinial's Nazım Hikmet venue page lists 'Suç ve Ceza', '6 Ocak 2027', from ₺500. Biletinial also sells other productions with the same title (…/suc-ve-ceza-dt and …/suc-ve-ceza-tiyatro); this listing is the Sek Production one. Checked 13 December 2026. Re-read on 2 January 2027 (English event page; the Turkish address came back as an old stored copy): Wednesday 6 January at 20:00, Nazım Hikmet, 560 ₺, 65 minutes, on sale."
 running_time: 65
 organizer: "Chaplin Sanat Organizasyon"
 performers:
@@ -26,7 +26,7 @@ tickets:
   status: "on_sale"
   price_from: 560
   currency: "TRY"
-  checked: "2027-01-01"
+  checked: "2027-01-02"
 photos_official:
   - src: "/images/uploads/venue-suc-ve-ceza-2027-01-06-konyaalti-bn-1.jpg"
     alt: "Suç ve Ceza poster: a painted portrait of Dostoevsky with folded hands"

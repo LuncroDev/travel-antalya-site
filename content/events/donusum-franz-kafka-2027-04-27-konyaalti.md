@@ -12,11 +12,11 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/donusum-franz-kafka-tiyatro-?c
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/donusum-franz-kafka-tiyatro-?cinemaBranchId=17215","https://biletinial.com/tr-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/donusum-franz-kafka-tiyatro-?cinemaBranchId=17215"
-last_checked: "2026-12-30"
+last_checked: "2027-01-02"
 excerpt: "Onur Gözeten alone on stage as Kafka's Gregor Samsa: Sirius's one-hour Dönüşüm at Konyaaltı's Nazım Hikmet centre, Tue 27 April 2027, 20:00. Ages 10+."
 tagline: "A travelling salesman wakes up as a giant insect: Kafka's The Metamorphosis as a one-actor show, adapted and directed by Atakan Yılmaz."
 admission_note: "On 23 December 2026 Biletinial's event page priced the Antalya session from 750 ₺, with a VIP category at 858 ₺; its Nazım Hikmet venue page listed the play from ₺700. Age limit 10+, running time 60 minutes. The page asks for the first eight digits of your card to verify a presale. Biletinial's usual terms apply: tickets not used on the printed date and time are void, the organiser may change seats, and ID is checked for age limits and discounted tickets. In Turkish; no surtitles are mentioned."
-verification_note: "Biletinial's event page, opened on 23 December 2026 (no stored-copy date shown; footer 'Copyright © 2026'), shows the month heading 'Nisan 2027' and one session: day tile 27 with the weekday Tuesday, 2027 and 20:00 at 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi', organiser Sirius Entertainment, from 750 TL and VIP 858 TL, with a 'BİLETİNİ AL' button and no sold-out, cancelled or postponed label. 27 April 2027 is a Tuesday. Credits: original work Franz Kafka; adapted and directed by Atakan Yılmaz; performer Onur Gözeten; set design Lev Lebovicky; movement Gülnara Golovina; costumes Nur Koyuncu; music and sound design Berk Atasoy; producer Mehmet Yiğit Eker; assistant director Hande Akman; set construction Babür Çetintaş. Genre 'Dram', age limit 10+, 60 minutes. Biletinial's Nazım Hikmet venue page, opened the same day, lists 'Dönüşüm - Franz Kafka', '27 Nisan 2027', from ₺700. Checked 23 December 2026."
+verification_note: "Biletinial's event page, opened on 23 December 2026 (no stored-copy date shown; footer 'Copyright © 2026'), shows the month heading 'Nisan 2027' and one session: day tile 27 with the weekday Tuesday, 2027 and 20:00 at 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi', organiser Sirius Entertainment, from 750 TL and VIP 858 TL, with a 'BİLETİNİ AL' button and no sold-out, cancelled or postponed label. 27 April 2027 is a Tuesday. Credits: original work Franz Kafka; adapted and directed by Atakan Yılmaz; performer Onur Gözeten; set design Lev Lebovicky; movement Gülnara Golovina; costumes Nur Koyuncu; music and sound design Berk Atasoy; producer Mehmet Yiğit Eker; assistant director Hande Akman; set construction Babür Çetintaş. Genre 'Dram', age limit 10+, 60 minutes. Biletinial's Nazım Hikmet venue page, opened the same day, lists 'Dönüşüm - Franz Kafka', '27 Nisan 2027', from ₺700. Checked 23 December 2026. Re-read on 2 January 2027: Tuesday 27 April at 20:00, Nazım Hikmet, from 750 ₺, 60 minutes, on sale."
 running_time: 60
 organizer: "Sirius Entertainment"
 performers:
@@ -25,7 +25,7 @@ tickets:
   status: "on_sale"
   price_from: 750
   currency: "TRY"
-  checked: "2026-12-30"
+  checked: "2027-01-02"
 photos_official:
   - src: "/images/uploads/venue-donusum-franz-kafka-2027-04-27-konyaalti-bn-1.jpg"
     alt: "Dönüşüm poster: a man in profile in red light with the title across his eyes"

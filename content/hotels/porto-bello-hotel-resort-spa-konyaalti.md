@@ -26,12 +26,15 @@ source_urls:
   - "https://www.portobello.com.tr/en/place-category/fitness-spa-wellness-3"
   - "https://www.portobello.com.tr/en/blog/antalya-spa-hotel-porto-bello-konyaalti"
   - "https://www.portobello.com.tr/en/promotion"
+  - "https://www.portobello.com.tr/en/place/kaydirakli-havuz-630"
+  - "https://www.portobello.com.tr/en/place-category/food-beverage-1"
+  - "https://www.sealifehotels.com/en"
   - "https://www.portobello.com.tr/en/contact"
-last_checked: "2026-11-14"
+last_checked: "2027-01-02"
 excerpt: "A 346-room hotel on Konyaaltı beach: a 150 m private Blue Flag beach, a 1,000 m² pool, a heated indoor pool, a hammam and a 450-seat buffet."
-seo_title: "Porto Bello Konyaaltı: Beach, Pools and Spa"
-seo_description: "Porto Bello Hotel Resort & Spa on Konyaaltı beach: 346 rooms, a 150 m Blue Flag private beach, a 1,000 m² pool, a heated indoor pool and a hammam."
-booking_note: "The site never names the board basis or gives any distances. Ask what your rate's concept includes and what the airport transfer costs before you book."
+seo_title: "Porto Bello Hotel Konyaaltı: Beach, Pools, Winter 2027"
+seo_description: "Porto Bello on Konyaaltı beach: 346 all-inclusive rooms, a 150 m Blue Flag beach, a 100 m² heated indoor pool, outdoor pools 1 April to 31 October."
+booking_note: "Rooms are sold all inclusive, but the site doesn't say what that covers. In winter only the indoor pool is open; ask what runs on your dates and what the transfer costs."
 photos_official:
   - src: "/images/uploads/venue-porto-bello-hotel-resort-spa-konyaalti-1.jpg"
     alt: "Main outdoor pool with sunbeds and the hotel tower behind it at Porto Bello Hotel Resort & Spa"
@@ -45,15 +48,15 @@ photos_official:
 photo_source: "https://www.portobello.com.tr/en"
 vibes: ["city", "beach"]
 ---
-Porto Bello Hotel Resort & Spa is a large beach hotel on the Konyaaltı seafront. Its about page says it was built in 2002 and last restored in 2019. The site is current: its campaigns page offers early-booking discounts on stays from November 2026 to the end of October 2027.
+Porto Bello Hotel Resort & Spa is a large beach hotel on the Konyaaltı seafront, open in winter as well as summer. Its about page says it was built in 2002 and last restored in 2019. Its campaigns page sells stays from 14 November 2026 to 31 October 2027, every room type as all inclusive.
 
 ## Where it is
 
-The address is Liman Mahallesi No. 4A/4B, Konyaaltı. The hotel says it sits on Konyaaltı Beach, close to the city centre, but publishes no distances, not even to the airport. Our [Konyaaltı Beach guide](/things-to-do/konyaalti-beach/) and [Konyaaltı district page](/destinations/konyaalti/) cover the promenade. In the same Liman neighbourhood, [Közz Liman](/restaurants/kozz-liman-ocakbasi-konyaalti/) grills over charcoal.
+The address is Liman Mahallesi No. 4A/4B, Konyaaltı. The hotel says it sits on Konyaaltı Beach, close to the city centre, but publishes no distances. Our [distances page](/distances/) gives about 30 minutes (25 km) from the airport to Konyaaltı and 15 minutes (8 km) to the city centre. Our [Konyaaltı Beach guide](/things-to-do/konyaalti-beach/) and [Konyaaltı district page](/destinations/konyaalti/) cover the promenade. In the same Liman neighbourhood, [Közz Liman](/restaurants/kozz-liman-ocakbasi-konyaalti/) grills over charcoal.
 
 ## The setting
 
-The hotel has a 150 m private beach with a Blue Flag, a lifeguard, sunbeds, umbrellas and towels. The main outdoor pool covers 1,000 m². A heated indoor pool of 100 m² is pitched as a year-round option, and the facilities list adds a pool with a water slide and a children's pool.
+The hotel has a 150 m private beach with a Blue Flag, a lifeguard, sunbeds, umbrellas and towels. The main outdoor pool covers 1,000 m², and a 40 m² pool has a single water slide; the facilities list adds a children's pool. These are seasonal: the hotel says the outdoor pools open from 1 April to 31 October and the beach service from 1 May to 15 October. In the cooler months you swim in the heated indoor pool of 100 m², which the hotel pitches for every season.
 
 The spa has a hammam, a sauna, massage rooms and a fitness centre. The hotel's blog says massages and skin care are for adult in-house guests. No spa prices or hours are published. For children there's a mini club, a playground and an animation team, but no age bands are given.
 
@@ -68,7 +71,11 @@ The about page counts 346 rooms: 282 standard rooms, 48 family rooms, eight juni
 
 The room pages list central heating but don't mention air conditioning.
 
-The Main Restaurant is a 450-seat open buffet for breakfast, lunch and dinner. A 60-seat à la carte restaurant serves Mediterranean food, and there are snack, lobby, pool and beach bars. The site never names the board basis: it only says a booking covers "the selected concept".
+The Main Restaurant is a 450-seat open buffet for breakfast, lunch and dinner. A 60-seat à la carte restaurant serves Mediterranean food, and there are the 100-seat Snack Restaurant & Bar, the 250-seat Porto Cafe, a 50-seat Beach Bar and lobby and pool bars. Opening times are given only as "during the week". The offers list every room as all inclusive, but the site doesn't spell out what the package includes, such as which drinks or the à la carte.
+
+## A Sealife hotel, or independent?
+
+The about page calls Porto Bello "independent", yet every page of its site lists the Sealife hotels under "our hotels", and the Sealife group's own site counts Porto Bello among its six. The group's [SeaLife Family Resort](/hotels/sealife-family-resort-konyaalti/) is also on Konyaaltı beach. The offers also name an "Economy Room" that the rooms page doesn't describe, so ask what it is if you see it in a quote.
 
 ## Who it suits
 
@@ -80,4 +87,4 @@ The hotel's blog says airport transfers are paid and should be booked ahead. The
 
 ## What to check for this stay
 
-Check-in is from 14:00 and check-out by 12:00, and pets are not allowed. The campaigns page is selling winter nights: 38% off stays from 14 November 2026 to 31 March 2027 if booked by 5 January 2027. Ask which pools, bars and restaurants run in winter and what your rate includes. Our [Antalya in winter guide](/blog/antalya-in-winter/) covers the weather.
+Check-in is from 14:00 and check-out by 12:00, and pets are not allowed. On 2 January 2027 the campaigns page showed 44% early-booking discounts for winter stays (14 November 2026 to 31 March 2027) and summer stays (1 April to 31 October 2027), both bookable only until 5 January 2027. In winter, ask which bars and restaurants are open and whether the outdoor pools are really closed on your dates. Our [Antalya in winter guide](/blog/antalya-in-winter/) and the [Konyaaltı beach hotels compared](/blog/konyaalti-beach-hotels-compared-winter/) help you weigh it up.

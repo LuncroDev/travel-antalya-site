@@ -44,8 +44,6 @@ These 17 posts are long, vague and unchecked, but they stand on the searches wit
 
 | Post (`content/blog/`) | The search it should win (UK searches a month) |
 |---|---|
-| what-country-is-antalya-in-and-why-its-so-popular | what country is antalya in |
-| is-antalya-in-europe-or-asia-geography-explained | is antalya in europe or asia |
 | is-antalya-worth-visiting-honest-pros-cons-for-travelers | is antalya worth visiting |
 | what-is-antalya-famous-for-culture-history-nature | what is antalya famous for |
 | what-to-do-in-antalya-besides-beaches-hidden-experiences | things to do in antalya besides the beach |
@@ -61,6 +59,8 @@ These 17 posts are long, vague and unchecked, but they stand on the searches wit
 | is-antalya-good-for-families-things-to-do-in-antalya-with-kids | things to do in antalya with kids — done, 2026-12-31 |
 | what-food-is-antalya-known-for-local-dishes-to-try | antalya food, what to eat in antalya — done, 2027-01-01 |
 | how-to-get-to-antalya-flights-airport-transport-options | how to get to antalya (flight times have their own post, link it) — done, 2027-01-01 |
+| what-country-is-antalya-in-and-why-its-so-popular | what country is antalya in — done, 2027-01-02 |
+| is-antalya-in-europe-or-asia-geography-explained | is antalya in europe or asia — done, 2027-01-02 |
 
 How a rewrite looks. Models: `is-antalya-safe-for-tourists-what-travelers-should-know`, `car-hire-in-antalya`,
 `is-antalya-weather-good-in-april-for-a-holiday-or-too-risky`.
@@ -363,7 +363,7 @@ One a day in the daily run, from the top. When it is live, write "done, date, UR
 volume below is measured; the order follows what we list and what our articles do not answer yet.
 
 1. How to check a tour company in Türkiye: the TÜRSAB number, the guide's licence, boat papers (every tour page and article can link to it) — done, 2027-01-01, /blog/how-to-check-a-tour-company-in-turkey/
-2. Which tours run in January and February in Antalya (it is winter now; one table, only dated or all-year tours)
+2. Which tours run in January and February in Antalya (it is winter now; one table, only dated or all-year tours) — done, 2027-01-02, /blog/antalya-tours-january-february/
 3. Alanya boat trip: castle, caves and quiet boats or party boats (the biggest resort without a boat article)
 4. Kemer boat trips: Phaselis and the coves (no article covers boats from Kemer)
 5. Tazı Canyon: by tour or by car (our sight page has no tour comparison)

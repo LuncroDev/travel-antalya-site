@@ -100,7 +100,7 @@ Compare them on our [day trips page](/tours/day-trips/).
 
 ## Which day trips from Antalya run in winter?
 
-For city tours, Perge and Aspendos, Demre and Pamukkale, we found agencies that run all year. SideTurkey's Pamukkale trip goes [Monday to Saturday until 28 February](https://side-turkey.com/en/regions/side/pamukkale-day-tour-from-side-discover-the-cotton-castle). Rafting depends on the weather, and Suluada boats wait for spring. Days are short, so pick a trip with little driving. See our [winter day trips](/blog/winter-day-trips-from-antalya/).
+For city tours, Perge and Aspendos, Demre and Pamukkale, we found agencies that run all year. SideTurkey's Pamukkale trip goes [Monday to Saturday until 28 February](https://side-turkey.com/en/regions/side/pamukkale-day-tour-from-side-discover-the-cotton-castle). Rafting depends on the weather, and Suluada boats wait for spring. Days are short, so pick a trip with little driving. Our [tours in January and February](/blog/antalya-tours-january-february/) lists every winter day and price we found, and [winter day trips](/blog/winter-day-trips-from-antalya/) covers going on your own.
 
 ## Before you book an excursion
 

@@ -38,7 +38,7 @@ All times are Antalya time. Prices are the lowest price the seller showed on 30 
 | Mon 14 Dec 2026 | [Musti Kusti – Stand Up (Yeni Gösteri)](/events/musti-kusti-stand-up-2026-12-14-alanya/) | Alanya Kültür Merkezi, A Salonu | 20:30 | 750 TL | Biletinial |
 | Fri 18 Dec 2026 | [Anlatanadam](/events/anlatanadam-stand-up-2026-12-18-konyaalti/) | Nazım Hikmet, Konyaaltı | 20:30 | 950 TL | Biletix |
 | Fri 25 Dec 2026 | [Doğru Kaynana Nasıl Seçilir?](/events/dogru-kaynana-nasil-secilir-2026-12-25-muratpasa/) | Türkan Şoray, Muratpaşa | 20:15 | 335 TL | Biletinial |
-| Sat 16 Jan 2027 | [Hayrettin ile Kaos Night](/events/hayrettin-ile-kaos-night-2027-01-16-muratpasa/) | AKM Aspendos, Muratpaşa | 20:30 | 1,425 TL | Biletix |
+| Sat 16 Jan 2027 | [Hayrettin ile Kaos Night](/events/hayrettin-ile-kaos-night-2027-01-16-muratpasa/) | AKM Aspendos, Muratpaşa | 20:30 | No price shown on 2 Jan (1,425 TL on 19 Dec) | Biletix |
 | Sun 17 Jan 2027 | [Bengi Apak – Büyülü Değil](/events/bengi-apak-buyulu-degil-2027-01-17-muratpasa/) | Türkan Şoray, Muratpaşa | 20:00 | 548 TL (pre-sale) | Biletinial |
 | Fri 22 Jan 2027 | [Özgür Turhan – Yepyenisi](/events/ozgur-turhan-yepyenisi-2027-01-22-muratpasa/) | Türkan Şoray, Muratpaşa | 20:30 | 1,120 TL | Biletinial |
 | Wed 27 Jan 2027 | [Ali Congun – Adliye Çayı](/events/ali-congun-adliye-cayi-2027-01-27-muratpasa/) | Türkan Şoray, Muratpaşa | 20:30 | 1,344 TL (category 2) | Biletinial |

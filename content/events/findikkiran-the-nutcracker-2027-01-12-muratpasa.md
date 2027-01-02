@@ -13,11 +13,11 @@ source_url: "https://biletinial.com/tr-tr/mekan/antalya-devlet-opera-balesi"
 source_urls: ["https://biletinial.com/tr-tr/mekan/antalya-devlet-opera-balesi","https://biletinial.com/tr-tr/opera-bale/findikkiran-antdob?cinemaBranchId=1271","https://www.kulturportali.gov.tr/turkiye/antalya/etkinlik/findikkiran-63"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/opera-bale/findikkiran-antdob?cinemaBranchId=1271"
-last_checked: "2027-01-01"
+last_checked: "2027-01-02"
 excerpt: "Tchaikovsky's Nutcracker by Antalya State Opera and Ballet at the Haşim İşcan opera stage, 12, 14 and 16 January 2027 at 20:00. From 125 ₺, ages 7+."
 tagline: "The Christmas ballet comes back for three more nights in January, danced by the city's state ballet. No Turkish needed."
-admission_note: "Biletinial's Antalya DOB venue page lists Fındıkkıran on 12, 14 and 16 Ocak 2027 from 125 ₺. When we read the event page on 22 December for our theatre guide, the three January sessions were at 20:00 with tickets from 125,01 ₺ to 400,01 ₺. The December run (15, 17 and 19 December 2026) sold out, with about 40 seats released 24 hours before each show. Age limit 7+. Latecomers can't watch the first act. Online sales open 30 days before each show. On 1 January 2027 the event page showed all three January nights at 20:00 from 125,01 ₺ (categories 400,01 and 290,01 ₺), with 'Son 6 Bilet' (last six tickets) on Saturday 16 January."
-verification_note: "Biletinial's venue page for Antalya Devlet Opera ve Bale, read on 28 December 2026 in a copy saved on 27 December, lists 'Fındıkkıran - Antalya DOB' with '12, 14, 16 Ocak 2027' and 'from ₺125'. The event page, read on 22 December 2026 for our guide to shows for non-Turkish speakers, gave Tuesday 12, Thursday 14 and Saturday 16 January at 20:00, from 125,01 ₺ to 400,01 ₺. On 28 December the event page only came back as an older copy showing the December run, so we could not re-read the January sessions that day. 12 January 2027 is a Tuesday, 14 a Thursday and 16 a Saturday. The Türkiye Culture Portal's listing of the same production gives two acts and 130 minutes. Re-read on 1 January 2027: Tuesday 12, Thursday 14 and Saturday 16 January at 20:00 on the Haşim İşcan opera stage, from 125,01 ₺, no sold-out label, 'Son 6 Bilet' on the 16th."
+admission_note: "Biletinial's Antalya DOB venue page lists Fındıkkıran on 12, 14 and 16 Ocak 2027 from 125 ₺. When we read the event page on 22 December for our theatre guide, the three January sessions were at 20:00 with tickets from 125,01 ₺ to 400,01 ₺. The December run (15, 17 and 19 December 2026) sold out, with about 40 seats released 24 hours before each show. Age limit 7+. Latecomers can't watch the first act. Online sales open 30 days before each show. On 1 January 2027 the event page showed all three January nights at 20:00 from 125,01 ₺ (categories 400,01 and 290,01 ₺), with 'Son 6 Bilet' (last six tickets) on Saturday 16 January. On 2 January 2027 the same page showed 'Son 5 Bilet' for the 16th."
+verification_note: "Biletinial's venue page for Antalya Devlet Opera ve Bale, read on 28 December 2026 in a copy saved on 27 December, lists 'Fındıkkıran - Antalya DOB' with '12, 14, 16 Ocak 2027' and 'from ₺125'. The event page, read on 22 December 2026 for our guide to shows for non-Turkish speakers, gave Tuesday 12, Thursday 14 and Saturday 16 January at 20:00, from 125,01 ₺ to 400,01 ₺. On 28 December the event page only came back as an older copy showing the December run, so we could not re-read the January sessions that day. 12 January 2027 is a Tuesday, 14 a Thursday and 16 a Saturday. The Türkiye Culture Portal's listing of the same production gives two acts and 130 minutes. Re-read on 1 January 2027: Tuesday 12, Thursday 14 and Saturday 16 January at 20:00 on the Haşim İşcan opera stage, from 125,01 ₺, no sold-out label, 'Son 6 Bilet' on the 16th. Re-read on 2 January 2027: 'Antalya'da 3 seans · 12 Ocak – 16 Ocak', all at 20:00, from 125,01 ₺; Saturday 16 January now shows 'Son 5 Bilet'. The DOB venue page also lists 12, 14 and 16 Ocak."
 organizer: "Antalya State Opera and Ballet"
 performers:
   - { name: "Antalya State Opera and Ballet", type: "PerformingGroup" }
@@ -25,7 +25,7 @@ tickets:
   status: "on_sale"
   price_from: 125.01
   currency: "TRY"
-  checked: "2027-01-01"
+  checked: "2027-01-02"
 photos_official:
   - src: "/images/uploads/venue-findikkiran-the-nutcracker-2027-01-12-muratpasa-bn-1.jpg"
     alt: "Fındıkkıran poster: a wooden nutcracker in front of a Christmas tree"

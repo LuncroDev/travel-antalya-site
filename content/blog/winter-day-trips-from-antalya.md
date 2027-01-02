@@ -155,7 +155,7 @@ Not every winter day suits a long drive. Two lighter choices:
 3. **Carry layers and a rain jacket.** Our [what to wear guide](/blog/what-to-wear-in-antalya-in-different-months-weather-based-guide/) covers the months.
 4. **Check opening hours the day before.** Hours change by season, and the ministry posts closures for restoration.
 5. **Consider a pass.** If you will visit several ministry sites, read our [MuseumPass guide](/blog/museumpass-the-mediterranean-antalya/).
-6. **Consider a driver.** [Antalya airport transfers](/blog/antalya-airport-transfers-belek-side-kemer-kas/) explains transport options; many hotels also arrange day trips.
+6. **Consider a driver.** [Antalya airport transfers](/blog/antalya-airport-transfers-belek-side-kemer-kas/) explains transport options; many hotels also arrange day trips. For guided tours with winter days and prices, see [Antalya tours in January and February](/blog/antalya-tours-january-february/).
 
 For more on the season, see [Antalya in winter](/blog/antalya-in-winter/).
 

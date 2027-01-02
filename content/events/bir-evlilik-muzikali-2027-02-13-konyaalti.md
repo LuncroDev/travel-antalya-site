@@ -12,11 +12,11 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/bir-evlilik-muzikali"
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/bir-evlilik-muzikali","https://biletinial.com/tr-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/bir-evlilik-muzikali?cinemaBranchId=17215"
-last_checked: "2026-12-31"
+last_checked: "2027-01-02"
 excerpt: "Öner Ateş's musical comedy about marriage, with six songs played live, Nazım Hikmet centre, Saturday 13 February 2027, 20:00. From 767 ₺."
 tagline: "A groom-to-be sings and jokes his way through marriage and its bargains, in Öner Ateş's comedy with live music."
 admission_note: "On 17 December 2026 Biletinial's event page priced the Antalya session from 767 ₺, with no other categories shown; its Nazım Hikmet venue page (a stored copy dated 16 December 2026) listed the show from ₺700. The page also carried a general 'Aralıksız Aralık' banner offering 50% off until 31 December 2026, 23:59, without saying which shows it covers. Age limit 12+, running time 70 minutes; no interval is mentioned. Tickets not used on the printed date and time are void and can't be refunded or exchanged. If you can't attend for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start. The organiser may change seats, ID is checked at the venue for the age limit and discounted tickets, and Biletinial is not responsible for admitting latecomers. In Turkish; no surtitles are mentioned."
-verification_note: "Biletinial's event page shows the month heading 'Şubat 2027' and one session: the tile 'ŞUB 13' with 'Antalya Cumartesi 2027 · 20:00' at 'Antalya Nazım Hikmet Kültür Merkezi', 'Organizasyon: C Sahne', 'Başlangıç Fiyatı 767 ₺', and the summary 'Antalya'da 1 seans · 13 Şubat – 13 Şubat', with no sold-out, cancelled or postponed label. 13 February 2027 is a Saturday, matching 'Cumartesi'. Credits on the page: Yazan-Oynayan Öner Ateş; Yöneten Bülent Çolak; Dekor ve Işık Tasarım Erkan Kaya; Müzik Direktörü Özer Ateş; Şarkı Sözleri Faruk Üstün; Reji Asistanı Seda Nur Aksu. No other performers, composers or song titles are named. Genre 'Komedi', Süre '70 dakika', Yaş Sınırı '12+'. The page showed no capture date, so we can't rule out a stored copy. Biletinial's Konyaaltı Nazım Hikmet venue page (stored copy dated 16 December 2026) lists 'Bir Evlilik Müzikali', '13 Şubat 2027', from ₺700. Checked 17 December 2026."
+verification_note: "Biletinial's event page shows the month heading 'Şubat 2027' and one session: the tile 'ŞUB 13' with 'Antalya Cumartesi 2027 · 20:00' at 'Antalya Nazım Hikmet Kültür Merkezi', 'Organizasyon: C Sahne', 'Başlangıç Fiyatı 767 ₺', and the summary 'Antalya'da 1 seans · 13 Şubat – 13 Şubat', with no sold-out, cancelled or postponed label. 13 February 2027 is a Saturday, matching 'Cumartesi'. Credits on the page: Yazan-Oynayan Öner Ateş; Yöneten Bülent Çolak; Dekor ve Işık Tasarım Erkan Kaya; Müzik Direktörü Özer Ateş; Şarkı Sözleri Faruk Üstün; Reji Asistanı Seda Nur Aksu. No other performers, composers or song titles are named. Genre 'Komedi', Süre '70 dakika', Yaş Sınırı '12+'. The page showed no capture date, so we can't rule out a stored copy. Biletinial's Konyaaltı Nazım Hikmet venue page (stored copy dated 16 December 2026) lists 'Bir Evlilik Müzikali', '13 Şubat 2027', from ₺700. Checked 17 December 2026. Re-read on 2 January 2027: Saturday 13 February at 20:00, Nazım Hikmet, from 767 ₺, 70 minutes, on sale."
 running_time: 70
 organizer: "C Sahne"
 performers:
@@ -25,7 +25,7 @@ tickets:
   status: "on_sale"
   price_from: 767
   currency: "TRY"
-  checked: "2026-12-31"
+  checked: "2027-01-02"
 photos_official:
   - src: "/images/uploads/venue-bir-evlilik-muzikali-2027-02-13-konyaalti-bn-1.jpg"
     alt: "Bir Evlilik Müzikali poster: a man in a dinner jacket on a chair among loose pages and a bent music stand"

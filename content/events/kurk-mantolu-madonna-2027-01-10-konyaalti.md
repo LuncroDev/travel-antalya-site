@@ -12,11 +12,11 @@ source_url: "https://biletinial.com/tr-tr/tiyatro/kurk-mantolu-madonna-oyun?cine
 source_urls: ["https://biletinial.com/tr-tr/tiyatro/kurk-mantolu-madonna-oyun?cinemaBranchId=17215","https://biletinial.com/tr-tr/mekan/antalya-konyaalti-nazim-hikmet-kultur-merkezi","https://en.wikipedia.org/wiki/Madonna_in_a_Fur_Coat"]
 source_name: "Biletinial"
 ticket_url: "https://biletinial.com/tr-tr/tiyatro/kurk-mantolu-madonna-oyun?cinemaBranchId=17215"
-last_checked: "2027-01-01"
+last_checked: "2027-01-02"
 excerpt: "Sabahattin Ali's Madonna in a Fur Coat with Sezen Aksu songs, Angora Tiyatro, Nazım Hikmet centre, Sunday 10 January 2027, 20:00. Ages 7+, from 590 ₺."
 tagline: "Sabahattin Ali's love story meets Sezen Aksu's songs in Angora Tiyatro's touring staging, with opera singer Seza Kırgız in the cast."
 admission_note: "On 14 December 2026 Biletinial's event page priced the Antalya session from 590 ₺, with a full-price (Tam) ticket at 890 ₺; its Nazım Hikmet venue page listed the play from ₺590. Age limit 7+, running time 90 minutes; no interval is mentioned. Tickets not used on the printed date and time are void and can't be refunded or exchanged. If you can't attend for reasons other than force majeure or cancellation, contact Biletinial at least 48 hours before the start. The organiser may change seats, ID is checked at the venue for the age limit and discounted tickets, and Biletinial is not responsible for admitting latecomers. In Turkish; no surtitles are mentioned."
-verification_note: "Biletinial's event page shows the month heading 'Ocak 2027' and one session: the tile 'OCA 10' with 'Antalya Pazar 2027 · 20:00' at 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi', 'Organizasyon: Angora Tiyatro', 'Başlangıç Fiyatı 590 ₺', 'Tam 890 ₺', and the summary '1 seans · 10 Ocak – 10 Ocak', with no sold-out, cancelled or postponed label. 10 January 2027 is a Sunday, matching 'Pazar'. Credits on the page: Yazan and Yöneten Mesut Kuşcu; Oyuncular Adem Güngör, Mesut Kuşcu, Natalia Çebi, Seza Kırgız; Kostüm Adem Güngör; Teknik, Ses ve Işık Fatih Önal. Süre '90 dakika', Yaş Sınırı '7+', genre 'Dram'. Biletinial's Nazım Hikmet venue page lists 'Kürk Mantolu Madonna', '10 Ocak 2027', from ₺590. Biletinial also sells other stage versions with the same title (…/kurk-mantolu-madonna-oyunu, …/kurk-mantolu-madonna-kyb and others); this listing is the Angora Tiyatro one. Checked 14 December 2026."
+verification_note: "Biletinial's event page shows the month heading 'Ocak 2027' and one session: the tile 'OCA 10' with 'Antalya Pazar 2027 · 20:00' at 'Antalya Konyaaltı Nazım Hikmet Kültür Merkezi', 'Organizasyon: Angora Tiyatro', 'Başlangıç Fiyatı 590 ₺', 'Tam 890 ₺', and the summary '1 seans · 10 Ocak – 10 Ocak', with no sold-out, cancelled or postponed label. 10 January 2027 is a Sunday, matching 'Pazar'. Credits on the page: Yazan and Yöneten Mesut Kuşcu; Oyuncular Adem Güngör, Mesut Kuşcu, Natalia Çebi, Seza Kırgız; Kostüm Adem Güngör; Teknik, Ses ve Işık Fatih Önal. Süre '90 dakika', Yaş Sınırı '7+', genre 'Dram'. Biletinial's Nazım Hikmet venue page lists 'Kürk Mantolu Madonna', '10 Ocak 2027', from ₺590. Biletinial also sells other stage versions with the same title (…/kurk-mantolu-madonna-oyunu, …/kurk-mantolu-madonna-kyb and others); this listing is the Angora Tiyatro one. Checked 14 December 2026. Re-read on 2 January 2027: Sunday 10 January at 20:00, Nazım Hikmet, from 590 ₺, 90 minutes, on sale."
 running_time: 90
 organizer: "Angora Tiyatro"
 performers:
@@ -28,7 +28,7 @@ tickets:
   status: "on_sale"
   price_from: 590
   currency: "TRY"
-  checked: "2027-01-01"
+  checked: "2027-01-02"
 photos_official:
   - src: "/images/uploads/venue-kurk-mantolu-madonna-2027-01-10-konyaalti-bn-1.png"
     alt: "Kürk Mantolu Madonna poster: a couple in a hat and a fur coat, with a woman’s face above them"
